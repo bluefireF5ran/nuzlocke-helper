@@ -1,4 +1,4 @@
-"""Analysis routes — coverage, E4 prep, EXP, future value, gauntlets."""
+"""Analysis routes — coverage, E4 prep, EXP, future value, gauntlets (moved from analysis.py)."""
 
 import json
 import queue
