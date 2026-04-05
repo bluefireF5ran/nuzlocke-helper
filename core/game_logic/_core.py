@@ -1,6 +1,6 @@
 """
 Game data facade — loads all data from JSON via the game registry
-and re-exports named symbols that consumers expect.
+and re-exports named symbols that consumers expect (moved from game_logic.py).
 
 Supports any game via ACTIVE_GAME config. All names are generic (no game prefix).
 """
