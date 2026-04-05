@@ -1,4 +1,4 @@
-"""Matchup evaluation, damage calculation, and capability assessment.
+"""Matchup evaluation, damage calculation, and capability assessment (moved from matchup.py).
 
 Core combat math: AI simulation, damage prediction, and readiness checks.
 All functions operate on Smogon bridge matchup dicts.
