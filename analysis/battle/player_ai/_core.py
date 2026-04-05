@@ -1,19 +1,4 @@
-"""Nuzlocke-optimized player move selection and switching logic.
-
-Safety-first tactical AI that evaluates ALL available player moves
-(status, setup, screens, priority, damage) instead of always picking
-the highest-damage attack.  Used by the Monte Carlo simulator to produce
-realistic win rates for Nuzlocke runs.
-
-Decision priority:
-  1. KO the boss this turn (prefer priority moves for speed ties)
-  2. Desperation — dying next turn, maximize damage or use priority
-  3. Status infliction — Sleep > Paralysis > Toxic > Burn
-  4. Setup sweeping — Swords Dance / Dragon Dance / Calm Mind if safe
-  5. Screen support — Reflect / Light Screen if team benefits
-  6. Best damage — move that KOs boss fastest
-  7. Priority finisher — priority move if it finishes even when weaker
-"""
+"""Player AI core implementation (moved from player_ai.py)."""
 
 from __future__ import annotations
 
