@@ -2,9 +2,9 @@
    Nuzlocke Helper — UI Components (tooltips, mon cards, panels, tabs)
    ═══════════════════════════════════════════════════════════════════ */
 
-import { NATURE_MODS } from "./config.js";
-import { $, $$, spriteUrl, typeBadges } from "./utils.js";
-import { state, TAB_LOADERS, TAB_MIGRATION } from "./state.js";
+import { NATURE_MODS } from "../config.js";
+import { $, $$, spriteUrl, typeBadges } from "../utils.js";
+import { state, TAB_LOADERS, TAB_MIGRATION } from "../state.js";
 
 // ── Tooltip ─────────────────────────────────────────────────────────────────
 

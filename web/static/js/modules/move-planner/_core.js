@@ -3,11 +3,11 @@
    Preview how teaching a move changes boss matchups before committing.
    ═══════════════════════════════════════════════════════════════════ */
 
-import { $ } from "./utils.js";
-import { spriteUrl, speciesNameToSprite } from "./utils.js";
-import { api, showToast } from "./api.js";
-import { state } from "./state.js";
-import { TYPE_COLORS } from "./config.js";
+import { $ } from "../utils.js";
+import { spriteUrl, speciesNameToSprite } from "../utils.js";
+import { api, showToast } from "../api.js";
+import { state } from "../state.js";
+import { TYPE_COLORS } from "../config.js";
 
 // ── State ────────────────────────────────────────────────────────────────────
 let _partyMoves = null; // cached learnable moves per species

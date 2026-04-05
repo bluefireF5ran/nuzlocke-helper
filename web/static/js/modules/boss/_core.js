@@ -2,10 +2,10 @@
    Nuzlocke Helper — Boss Analysis Module
    ═══════════════════════════════════════════════════════════════════ */
 
-import { api, showToast } from "./api.js";
-import { $, spriteUrl, typeBadges, speciesNameToSprite, formatAction, hpClass, showSkeleton } from "./utils.js";
-import { state } from "./state.js";
-import { monCard, restoreCollapsible, switchTab } from "./ui.js";
+import { api, showToast } from "../api.js";
+import { $, spriteUrl, typeBadges, speciesNameToSprite, formatAction, hpClass, showSkeleton } from "../utils.js";
+import { state } from "../state.js";
+import { monCard, restoreCollapsible, switchTab } from "../ui/index.js";
 
 // ── Plan Export ──────────────────────────────────────────────────────────────
 
@@ -746,7 +746,7 @@ export function renderPlanCards(container, plans) {
       if (replayDiv.style.display === "none") {
         replayDiv.style.display = "";
         // Lazy import to avoid circular deps
-        import("./battle-replay.js").then(m => m.renderReplayUI(replayDiv, plan));
+        import("../battle-replay.js").then(m => m.renderReplayUI(replayDiv, plan));
       } else {
         replayDiv.style.display = "none";
         replayDiv.innerHTML = "";

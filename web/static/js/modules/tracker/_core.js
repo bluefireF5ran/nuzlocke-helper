@@ -2,12 +2,12 @@
    Nuzlocke Helper — Encounter Tracker & Route Management
    ═══════════════════════════════════════════════════════════════════ */
 
-import { $ } from "./utils.js";
-import { spriteUrl, speciesNameToSprite } from "./utils.js";
-import { api, showToast } from "./api.js";
-import { state } from "./state.js";
-import { restoreCollapse } from "./ui.js";
-import { loadDeepEncounters, buildBestSection } from "./deep-encounters.js";
+import { $ } from "../utils.js";
+import { spriteUrl, speciesNameToSprite } from "../utils.js";
+import { api, showToast } from "../api.js";
+import { state } from "../state.js";
+import { restoreCollapse } from "../ui/index.js";
+import { loadDeepEncounters, buildBestSection } from "../deep-encounters.js";
 
 // ── Tracker Card Builder ────────────────────────────────────────────────────
 

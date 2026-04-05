@@ -8,12 +8,12 @@
 import { state, TAB_LOADERS, resetAndReloadAll } from "./modules/state.js";
 import { switchTab, loadTeamTab, loadResourcesTab,
          initKeyboardShortcuts, initTabClickHandlers, initPanelButtons,
-         initSubTabs, toggleAdvancedAnalysis } from "./modules/ui.js";
+         initSubTabs, toggleAdvancedAnalysis } from "./modules/ui/index.js";
 
 // ── Feature modules ─────────────────────────────────────────────────────────
 import { loadDashboard } from "./modules/dashboard.js";
-import { loadBossList, runBossAnalysis, initBossButtons } from "./modules/boss-analysis.js";
-import { loadTracker, claimRoute, skipRoute } from "./modules/tracker.js";
+import { loadBossList, runBossAnalysis, initBossButtons } from "./modules/boss/index.js";
+import { loadTracker, claimRoute, skipRoute } from "./modules/tracker/index.js";
 import { loadGraveyard, initDeathModal } from "./modules/graveyard.js";
 import { loadItems, toggleCollect } from "./modules/items.js";
 import { loadCoverage } from "./modules/coverage.js";
@@ -21,12 +21,12 @@ import { loadExp } from "./modules/exp.js";
 import { loadValue } from "./modules/value.js";
 import { initCatch, initCatchButton } from "./modules/catch.js";
 import { initGauntlet, initGauntletButton } from "./modules/gauntlet.js";
-import { loadE4Prep } from "./modules/e4-prep.js";
+import { loadE4Prep } from "./modules/e4-prep/index.js";
 import { loadGameSelector, initGameSelectorEvents, initTheme, initLazyLoading } from "./modules/game-selector.js";
 import { startSaveWatch } from "./modules/save-watch.js";
 import { loadHistory } from "./modules/history.js";
 import { loadTeamBuilder } from "./modules/team-builder.js";
-import { loadMovePlanner } from "./modules/move-planner.js";
+import { loadMovePlanner } from "./modules/move-planner/index.js";
 
 // ── Populate TAB_LOADERS registry ───────────────────────────────────────────
 // Used by state.js resetAndReloadAll() to reload all tabs after game switch.

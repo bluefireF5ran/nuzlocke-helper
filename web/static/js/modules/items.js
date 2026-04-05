@@ -5,7 +5,7 @@
 import { $ } from "./utils.js";
 import { api, showToast } from "./api.js";
 import { state } from "./state.js";
-import { restoreCollapse } from "./ui.js";
+import { restoreCollapse } from "./ui/index.js";
 
 // ── Items Loader ────────────────────────────────────────────────────────────
 

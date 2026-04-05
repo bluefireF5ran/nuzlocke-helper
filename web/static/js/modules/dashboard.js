@@ -6,7 +6,7 @@ import { paths } from "./config.js";
 import { api } from "./api.js";
 import { $, spriteUrl, badgeUrl, typeBadges, speciesNameToSprite } from "./utils.js";
 import { state } from "./state.js";
-import { monCard, showTooltip, hideTooltip } from "./ui.js";
+import { monCard, showTooltip, hideTooltip } from "./ui/index.js";
 
 export async function loadDashboard() {
   const data = await api("/api/dashboard");
