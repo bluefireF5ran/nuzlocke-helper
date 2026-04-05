@@ -1,4 +1,4 @@
-﻿"""Nuzlocke run state persistence.
+﻿"""Nuzlocke run state persistence (moved from run_state.py).
 
 Tracks single-use resources and run progress in .nuzlocke_state.json:
   - Used TMs (single-use in Gen 3)
