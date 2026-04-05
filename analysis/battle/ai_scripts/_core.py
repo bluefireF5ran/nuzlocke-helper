@@ -1,4 +1,4 @@
-"""Battle AI script translation — score-based move selection.
+"""Battle AI script translation — score-based move selection (moved from ai_scripts.py).
 
 Direct translation from pokefirered's battle_ai_scripts.s and
 battle_ai_script_commands.c into Python.  Each function corresponds
