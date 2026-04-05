@@ -1,0 +1,360 @@
+{
+  "boss_name": "Rival - Route 22 Rematch",
+  "boss_index": 16,
+  "level_cap": 53,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "lucky",
+  "team_id": 1,
+  "seed": 11111,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Pidgeot",
+      "level": 47,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Feather Dance",
+        "Wing Attack",
+        "Gust",
+        "Quick Attack"
+      ]
+    },
+    {
+      "name": "Rhyhorn",
+      "level": 45,
+      "types": [
+        "Ground",
+        "Rock"
+      ],
+      "moves": [
+        "Take Down",
+        "Horn Drill",
+        "Rock Blast",
+        "Fury Attack"
+      ]
+    },
+    {
+      "name": "Growlithe",
+      "level": 45,
+      "types": [
+        "Fire"
+      ],
+      "moves": [
+        "Flame Wheel",
+        "Take Down",
+        "Leer",
+        "Agility"
+      ]
+    },
+    {
+      "name": "Gyarados",
+      "level": 45,
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "moves": [
+        "Hydro Pump",
+        "Twister",
+        "Leer",
+        "Rain Dance"
+      ]
+    },
+    {
+      "name": "Alakazam",
+      "level": 47,
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Psychic",
+        "Calm Mind",
+        "Future Sight",
+        "Disable"
+      ]
+    },
+    {
+      "name": "Blastoise",
+      "level": 53,
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Water Gun",
+        "Rain Dance",
+        "Bite",
+        "Rapid Spin"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Charizard",
+      "level": 53,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 18,
+        "Atk": 21,
+        "Def": 20,
+        "Spd": 24,
+        "SpA": 23,
+        "SpD": 22
+      },
+      "evs": {
+        "HP": 71,
+        "Atk": 71,
+        "Def": 71,
+        "Spd": 71,
+        "SpA": 70,
+        "SpD": 70
+      },
+      "moves": [
+        "Overheat",
+        "Wing Attack",
+        "Earthquake",
+        "Toxic"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "01_Charizard.pk3"
+    },
+    {
+      "species": "Snorlax",
+      "level": 53,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 27,
+        "Atk": 26,
+        "Def": 17,
+        "Spd": 28,
+        "SpA": 17,
+        "SpD": 22
+      },
+      "evs": {
+        "HP": 71,
+        "Atk": 71,
+        "Def": 71,
+        "Spd": 71,
+        "SpA": 70,
+        "SpD": 70
+      },
+      "moves": [
+        "Yawn",
+        "Earthquake",
+        "Thunderbolt",
+        "Ice Beam"
+      ],
+      "ability": "Immunity",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "02_Snorlax.pk3"
+    },
+    {
+      "species": "Slowbro",
+      "level": 53,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 28,
+        "Atk": 22,
+        "Def": 16,
+        "Spd": 17,
+        "SpA": 25,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 71,
+        "Atk": 71,
+        "Def": 71,
+        "Spd": 71,
+        "SpA": 70,
+        "SpD": 70
+      },
+      "moves": [
+        "Surf",
+        "Ice Beam",
+        "Flamethrower",
+        "Calm Mind"
+      ],
+      "ability": "Oblivious",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "03_Slowbro.pk3"
+    },
+    {
+      "species": "Lapras",
+      "level": 53,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 26,
+        "Atk": 21,
+        "Def": 16,
+        "Spd": 27,
+        "SpA": 16,
+        "SpD": 21
+      },
+      "evs": {
+        "HP": 71,
+        "Atk": 71,
+        "Def": 71,
+        "Spd": 71,
+        "SpA": 70,
+        "SpD": 70
+      },
+      "moves": [
+        "Ice Beam",
+        "Surf",
+        "Thunderbolt",
+        "Toxic"
+      ],
+      "ability": "Water Absorb",
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "item": null,
+      "filename": "04_Lapras.pk3"
+    },
+    {
+      "species": "Magneton",
+      "level": 53,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 24,
+        "Atk": 16,
+        "Def": 15,
+        "Spd": 22,
+        "SpA": 26,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 71,
+        "Atk": 71,
+        "Def": 71,
+        "Spd": 71,
+        "SpA": 70,
+        "SpD": 70
+      },
+      "moves": [
+        "Thunderbolt",
+        "Thunder Wave",
+        "Reflect",
+        "Toxic"
+      ],
+      "ability": "Magnet Pull",
+      "types": [
+        "Electric",
+        "Steel"
+      ],
+      "item": null,
+      "filename": "05_Magneton.pk3"
+    },
+    {
+      "species": "Starmie",
+      "level": 53,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 27,
+        "Atk": 14,
+        "Def": 17,
+        "Spd": 27,
+        "SpA": 22,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 71,
+        "Atk": 71,
+        "Def": 71,
+        "Spd": 71,
+        "SpA": 70,
+        "SpD": 70
+      },
+      "moves": [
+        "Surf",
+        "Light Screen",
+        "Ice Beam",
+        "Psychic"
+      ],
+      "ability": "Illuminate",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "06_Starmie.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Mankey",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Kakuna",
+    "Route 3": "Jigglypuff",
+    "Mt. Moon": "Paras",
+    "Route 4": "Mankey",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Abra",
+    "Route 25": "Abra",
+    "Route 5": "Pidgey",
+    "Route 6": "Pidgey",
+    "Route 11": "Ekans",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Rattata",
+    "Route 10": "Spearow",
+    "Rock Tunnel": "Machop",
+    "Route 7": "Pidgey",
+    "Route 8": "Growlithe",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Doduo",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Gastly",
+    "Route 12": "Gloom",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Pidgey",
+    "Route 14": "Oddish",
+    "Route 15": "Pidgeotto",
+    "Safari Zone": "Paras",
+    "Route 17": "Raticate",
+    "Route 18": "Raticate",
+    "Route 19": "Tentacool",
+    "Gift: Silph Co. 7F (gift)": "Lapras",
+    "Route 20": "Tentacool",
+    "Seafoam Islands": "Zubat",
+    "Seafoam Islands (static)": "Articuno",
+    "Route 21": "Tangela",
+    "Power Plant": "Magnemite",
+    "Power Plant (static)": "Zapdos",
+    "Pokemon Mansion": "Raticate",
+    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
+    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl",
+    "Kindle Road": "Rapidash",
+    "Treasure Beach": "Psyduck",
+    "Mt. Ember": "Machop",
+    "Cape Brink": "Psyduck",
+    "Bond Bridge": "Gloom",
+    "Berry Forest": "Hypno",
+    "Gift: Mt. Ember Summit (static Lv50)": "Moltres",
+    "Route 23": "Spearow",
+    "Victory Road": "Machop",
+    "Victory Road (static)": "Moltres"
+  }
+}

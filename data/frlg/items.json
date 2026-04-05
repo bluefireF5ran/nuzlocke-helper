@@ -1,0 +1,353 @@
+{
+  "Twisted Spoon": {
+    "effect": "1.1x Psychic moves",
+    "location": [
+      "Wild Abra (5% held, Route 24)",
+      "Wild Kadabra (5% held, Cerulean Cave)"
+    ],
+    "badge_req": 1,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Psychic",
+      "boost_value": 1.1
+    }
+  },
+  "Amulet Coin": {
+    "effect": "2x money from trainer battles",
+    "location": "Route 16 Gate (Professor's Aide, 40 Pokedex)",
+    "badge_req": 3,
+    "hold_effect": {
+      "category": "money",
+      "boost_value": 2.0
+    }
+  },
+  "Black Glasses": {
+    "effect": "1.1x Dark moves",
+    "location": "Rocket Hideout B3F (hidden)",
+    "badge_req": 3,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Dark",
+      "boost_value": 1.1
+    }
+  },
+  "Charcoal": {
+    "effect": "1.1x Fire moves",
+    "location": "Celadon Game Corner Prize (1000 Coins)",
+    "badge_req": 3,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Fire",
+      "boost_value": 1.1
+    }
+  },
+  "Hard Stone": {
+    "effect": "1.1x Rock moves",
+    "location": [
+      "Wild Graveler (5% held, Rock Tunnel)",
+      "Wild Onix (5% held, Rock Tunnel)"
+    ],
+    "badge_req": 3,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Rock",
+      "boost_value": 1.1
+    }
+  },
+  "Leftovers": {
+    "effect": "Recover 1/16 HP each turn",
+    "location": [
+      "Route 12 (hidden, where Snorlax stood)",
+      "Route 16 (hidden, where Snorlax stood)"
+    ],
+    "badge_req": 3,
+    "hma_locations": [
+      "Route 12 (hidden)",
+      "Route 16 (hidden)"
+    ],
+    "hold_effect": {
+      "category": "battle_recovery",
+      "recovery_fraction": 0.0625
+    }
+  },
+  "Miracle Seed": {
+    "effect": "1.1x Grass moves",
+    "location": "Celadon Game Corner Prize (1000 Coins)",
+    "badge_req": 3,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Grass",
+      "boost_value": 1.1
+    }
+  },
+  "Mystic Water": {
+    "effect": "1.1x Water moves",
+    "location": "Celadon Game Corner Prize (1000 Coins)",
+    "badge_req": 3,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Water",
+      "boost_value": 1.1
+    }
+  },
+  "Soothe Bell": {
+    "effect": "Faster friendship gain",
+    "location": "Pokemon Tower (hidden, Mr. Fuji's spot)",
+    "badge_req": 3,
+    "hma_locations": [
+      "Pokémon Tower (hidden)"
+    ],
+    "hold_effect": {
+      "category": "friendship",
+      "boost_value": 2.0
+    }
+  },
+  "Spell Tag": {
+    "effect": "1.1x Ghost moves",
+    "location": [
+      "Wild Haunter (5% held, Pokemon Tower)",
+      "Wild Misdreavus (5% held, Lost Cave)"
+    ],
+    "badge_req": 3,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Ghost",
+      "boost_value": 1.1
+    }
+  },
+  "Thick Club": {
+    "effect": "2x Cubone/Marowak Atk",
+    "location": [
+      "Wild Cubone (5% held, Pokemon Tower)",
+      "Wild Marowak (5% held, Victory Road)"
+    ],
+    "badge_req": 3,
+    "hold_effect": {
+      "category": "species_boost",
+      "stat": "attack",
+      "boost_value": 2.0,
+      "species": [
+        "Cubone",
+        "Marowak"
+      ]
+    }
+  },
+  "Dragon Fang": {
+    "effect": "1.1x Dragon moves",
+    "location": "Wild Dragonair (5% held, Safari Zone)",
+    "badge_req": 4,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Dragon",
+      "boost_value": 1.1
+    }
+  },
+  "Lucky Egg": {
+    "effect": "1.5x EXP gained",
+    "location": "Wild Chansey (5% held, Safari Zone)",
+    "badge_req": 4,
+    "hold_effect": {
+      "category": "exp",
+      "boost_value": 1.5
+    }
+  },
+  "Quick Claw": {
+    "effect": "20% chance to move first",
+    "location": "Safari Zone warden's house (reward)",
+    "badge_req": 4,
+    "hma_locations": [
+      "Safari Zone"
+    ],
+    "hold_effect": {
+      "category": "speed_priority",
+      "proc_chance": 0.2
+    }
+  },
+  "Sharp Beak": {
+    "effect": "1.1x Flying moves",
+    "location": [
+      "Wild Fearow (5% held, Route 17)",
+      "Wild Skarmory (5% held, Sevault Canyon)"
+    ],
+    "badge_req": 4,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Flying",
+      "boost_value": 1.1
+    }
+  },
+  "Silver Powder": {
+    "effect": "1.1x Bug moves",
+    "location": "Wild Venomoth (5% held, Safari Zone)",
+    "badge_req": 4,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Bug",
+      "boost_value": 1.1
+    }
+  },
+  "Never-Melt Ice": {
+    "effect": "1.1x Ice moves",
+    "location": [
+      "Wild Dewgong (5% held, Seafoam Islands)",
+      "Icefall Cave (Sevii Islands)"
+    ],
+    "badge_req": 6,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Ice",
+      "boost_value": 1.1
+    }
+  },
+  "Focus Band": {
+    "effect": "10% chance to survive at 1 HP",
+    "location": "Wild Machoke (5% held, Mt. Ember)",
+    "badge_req": 7,
+    "hold_effect": {
+      "category": "endure",
+      "proc_chance": 0.1
+    }
+  },
+  "Magnet": {
+    "effect": "1.1x Electric moves",
+    "location": "Wild Magneton (5% held, Power Plant)",
+    "badge_req": 7,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Electric",
+      "boost_value": 1.1
+    }
+  },
+  "Black Belt": {
+    "effect": "1.1x Fighting moves",
+    "location": "Wild Machoke (5% held, Victory Road)",
+    "badge_req": 8,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Fighting",
+      "boost_value": 1.1
+    }
+  },
+  "BrightPowder": {
+    "effect": "Opponent's accuracy lowered by 10%",
+    "location": "Trade from RSE / not in FRLG overworld",
+    "badge_req": 8,
+    "notes": "Not obtainable in normal FRLG play",
+    "hold_effect": {
+      "category": "evasion",
+      "accuracy_penalty": 0.1
+    }
+  },
+  "Choice Band": {
+    "effect": "1.5x Atk, locked to one move",
+    "location": "Battle Tower prize / trade from RSE",
+    "badge_req": 8,
+    "notes": "Not easily obtainable in normal FRLG play",
+    "hold_effect": {
+      "category": "stat_boost",
+      "stat": "attack",
+      "boost_value": 1.5,
+      "locked_move": true
+    }
+  },
+  "King's Rock": {
+    "effect": "10% flinch chance on contact moves",
+    "location": "Sevault Canyon (hidden)",
+    "badge_req": 8,
+    "hma_locations": [
+      "Sevault Canyon"
+    ],
+    "hold_effect": {
+      "category": "flinch",
+      "proc_chance": 0.1
+    }
+  },
+  "Macho Brace": {
+    "effect": "2x EVs gained, halves Speed in battle",
+    "location": "Viridian Gym (hidden, after Giovanni)",
+    "badge_req": 8,
+    "hma_locations": [
+      "Viridian City (hidden)"
+    ],
+    "hold_effect": {
+      "category": "training",
+      "ev_multiplier": 2,
+      "speed_penalty": 0.5
+    }
+  },
+  "Metal Coat": {
+    "effect": "1.1x Steel moves",
+    "location": "Memorial Pillar (Sevii Islands)",
+    "badge_req": 8,
+    "hma_locations": [
+      "Memorial Pillar"
+    ],
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Steel",
+      "boost_value": 1.1
+    }
+  },
+  "Poison Barb": {
+    "effect": "1.1x Poison moves",
+    "location": "Wild Arbok (5% held, Route 23)",
+    "badge_req": 8,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Poison",
+      "boost_value": 1.1
+    }
+  },
+  "Scope Lens": {
+    "effect": "Boosts critical-hit ratio by 1 stage",
+    "location": "Rocket Warehouse (Sevii Islands, after passwords)",
+    "badge_req": 8,
+    "hold_effect": {
+      "category": "crit_boost",
+      "crit_stages": 1
+    }
+  },
+  "Shell Bell": {
+    "effect": "Recover 1/8 of damage dealt",
+    "location": "Trainer Tower reward (Sevii Islands)",
+    "badge_req": 8,
+    "hold_effect": {
+      "category": "battle_recovery",
+      "recovery_fraction": 0.125,
+      "source": "damage_dealt"
+    }
+  },
+  "Silk Scarf": {
+    "effect": "1.1x Normal moves",
+    "location": "Lost Cave (Sevii, Selphy reward)",
+    "badge_req": 8,
+    "hma_locations": [
+      "Lost Cave"
+    ],
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Normal",
+      "boost_value": 1.1
+    }
+  },
+  "Soft Sand": {
+    "effect": "1.1x Ground moves",
+    "location": "Wild Sandslash (5% held, Route 23)",
+    "badge_req": 8,
+    "hold_effect": {
+      "category": "type_boost",
+      "boost_type": "Ground",
+      "boost_value": 1.1
+    }
+  },
+  "White Herb": {
+    "effect": "Restores lowered stats once (consumed)",
+    "location": "Trade from RSE / Berry Crush",
+    "badge_req": 8,
+    "notes": "Not easily obtainable in normal FRLG play",
+    "hold_effect": {
+      "category": "stat_restore",
+      "consumed": true
+    }
+  }
+}

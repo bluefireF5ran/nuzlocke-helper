@@ -1,0 +1,124 @@
+{
+  "boss_name": "Rival - Oak's Lab",
+  "boss_index": 0,
+  "level_cap": 5,
+  "starter": "Bulbasaur",
+  "rival_starter": "Charmander",
+  "quality": "above_average",
+  "team_id": 2,
+  "seed": 22222,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Charmander",
+      "level": 5,
+      "types": [
+        "Fire"
+      ],
+      "moves": [
+        "Scratch",
+        "Growl"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Bulbasaur",
+      "level": 5,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 15,
+        "Atk": 19,
+        "Def": 18,
+        "Spd": 25,
+        "SpA": 18,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 7,
+        "Atk": 7,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 6
+      },
+      "moves": [
+        "Growl",
+        "Tackle"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "01_Bulbasaur.pk3"
+    },
+    {
+      "species": "Charmander",
+      "level": 5,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 14,
+        "Atk": 21,
+        "Def": 14,
+        "Spd": 19,
+        "SpA": 19,
+        "SpD": 22
+      },
+      "evs": {
+        "HP": 7,
+        "Atk": 7,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 6
+      },
+      "moves": [
+        "Growl",
+        "Scratch"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "02_Charmander.pk3"
+    },
+    {
+      "species": "Squirtle",
+      "level": 5,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 13,
+        "Atk": 12,
+        "Def": 13,
+        "Spd": 14,
+        "SpA": 20,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 7,
+        "Atk": 7,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 6
+      },
+      "moves": [
+        "Tail Whip",
+        "Tackle"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "03_Squirtle.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Bulbasaur"
+  }
+}

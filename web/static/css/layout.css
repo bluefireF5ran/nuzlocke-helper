@@ -1,0 +1,192 @@
+/* ── Top Bar ─────────────────────────────────────────────────────── */
+.top-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  background: linear-gradient(135deg, #16213e 0%, #1a1a2e 100%);
+  border-bottom: 3px solid var(--accent);
+  padding: 10px 24px;
+  position: sticky; top: 0; z-index: 100;
+}
+.top-bar-left { display: flex; align-items: center; gap: 12px; }
+.logo-sprite { width: 40px; height: 40px; image-rendering: pixelated; }
+.top-bar h1 {
+  font-family: var(--font-pixel);
+  font-size: 16px;
+  color: var(--accent);
+  letter-spacing: 1px;
+}
+.top-bar-right { display: flex; align-items: center; gap: 16px; }
+.trainer-info { color: var(--text-dim); font-size: 13px; }
+.game-select {
+  background: var(--bg-card); color: var(--text); border: 1px solid var(--border);
+  border-radius: 6px; padding: 5px 10px; font-family: var(--font-main);
+  font-size: 12px; cursor: pointer;
+}
+.game-select:focus { outline: 1px solid var(--accent); }
+
+/* Version toggle (FR/LG) */
+.version-toggle {
+  display: inline-flex; gap: 0; border: 1px solid var(--border); border-radius: 6px; overflow: hidden;
+}
+.version-btn {
+  background: var(--bg-card); color: var(--text-dim); border: none;
+  padding: 5px 12px; font-family: var(--font-main); font-size: 12px;
+  font-weight: 600; cursor: pointer; transition: all 0.15s;
+}
+.version-btn:not(:last-child) { border-right: 1px solid var(--border); }
+.version-btn.active {
+  background: var(--accent); color: #fff;
+}
+.version-btn.active[data-version="leafgreen"] {
+  background: var(--safe); color: #fff;
+}
+.version-btn:hover:not(.active) { background: var(--bg-card-alt); }
+
+/* ── Buttons ─────────────────────────────────────────────────────── */
+.btn {
+  padding: 7px 16px; border: none; border-radius: 6px;
+  font-family: var(--font-main); font-size: 13px; font-weight: 600;
+  cursor: pointer; transition: all 0.15s;
+}
+.btn-primary {
+  background: var(--accent); color: #fff;
+}
+.btn-primary:hover { background: #c62f3c; transform: translateY(-1px); }
+.btn-reload {
+  background: var(--bg-card); color: var(--text-dim);
+  border: 1px solid var(--border);
+}
+.btn-reload:hover { color: var(--text); border-color: var(--accent); }
+
+/* ── Tabs ────────────────────────────────────────────────────────── */
+.tab-bar {
+  display: flex; gap: 0;
+  background: var(--bg-card);
+  border-bottom: 2px solid var(--border);
+  padding: 0 20px;
+  overflow-x: auto;
+}
+.tab {
+  padding: 12px 20px; border: none; background: transparent;
+  color: var(--text-dim); font-family: var(--font-main); font-size: 13px;
+  font-weight: 600; cursor: pointer; border-bottom: 3px solid transparent;
+  transition: all 0.15s; white-space: nowrap;
+}
+.tab:hover { color: var(--text); }
+.tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+.tab-content { display: none; padding: 20px 24px; max-width: 1200px; margin: 0 auto; }
+.tab-content.active { display: block; }
+
+/* ── Cards ───────────────────────────────────────────────────────── */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+.card h2 {
+  font-family: var(--font-pixel);
+  font-size: 11px;
+  color: var(--gold);
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+/* ── Badges ──────────────────────────────────────────────────────── */
+.badges-card { overflow: hidden; }
+.badges-row {
+  display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+}
+.badge-slot {
+  width: 52px; height: 52px; border-radius: 50%;
+  background: var(--bg-card-alt);
+  border: 2px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.3s;
+  position: relative;
+}
+.badge-slot.earned {
+  border-color: var(--gold);
+  box-shadow: 0 0 10px rgba(244, 162, 97, 0.3);
+}
+.badge-slot.earned img { filter: none; }
+.badge-slot img {
+  width: 36px; height: 36px; image-rendering: pixelated;
+  filter: grayscale(100%) brightness(0.3);
+}
+.badge-slot.earned img { filter: none; }
+.badge-name {
+  font-size: 8px; color: var(--text-dim); text-align: center;
+  margin-top: 2px; font-family: var(--font-pixel);
+}
+
+/* ── Pokemon Grid ────────────────────────────────────────────────── */
+.mon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+}
+.mon-grid.small { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+
+.mon-card {
+  background: var(--bg-card-alt);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+  text-align: center;
+  transition: all 0.2s;
+  cursor: default;
+  position: relative;
+}
+.mon-card:hover {
+  border-color: var(--accent2);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}
+.mon-card .sprite {
+  width: 64px; height: 64px; image-rendering: pixelated;
+  margin: 0 auto 6px;
+  display: block;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+}
+.mon-grid.small .mon-card .sprite { width: 48px; height: 48px; }
+.mon-card .species {
+  font-weight: 700; font-size: 13px;
+  margin-bottom: 2px;
+}
+.mon-card .level {
+  font-size: 11px; color: var(--text-dim);
+}
+.mon-card .types {
+  display: flex; gap: 4px; justify-content: center; margin-top: 6px;
+}
+.type-badge {
+  font-size: 9px; font-weight: 700; padding: 2px 8px;
+  border-radius: 4px; color: #fff;
+  text-transform: uppercase; letter-spacing: 0.5px;
+}
+.type-Normal   { background: var(--type-normal); }
+.type-Fire     { background: var(--type-fire); }
+.type-Water    { background: var(--type-water); }
+.type-Electric { background: var(--type-electric); color: #333; }
+.type-Grass    { background: var(--type-grass); }
+.type-Ice      { background: var(--type-ice); color: #333; }
+.type-Fighting { background: var(--type-fighting); }
+.type-Poison   { background: var(--type-poison); }
+.type-Ground   { background: var(--type-ground); color: #333; }
+.type-Flying   { background: var(--type-flying); }
+.type-Psychic  { background: var(--type-psychic); }
+.type-Bug      { background: var(--type-bug); }
+.type-Rock     { background: var(--type-rock); }
+.type-Ghost    { background: var(--type-ghost); }
+.type-Dragon   { background: var(--type-dragon); }
+.type-Dark     { background: var(--type-dark); }
+.type-Steel    { background: var(--type-steel); color: #333; }
+.pc-tag {
+  position: absolute; top: 6px; right: 6px;
+  font-size: 8px; background: var(--accent2); color: #fff;
+  padding: 1px 6px; border-radius: 3px; font-weight: 700;
+}

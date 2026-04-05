@@ -1,0 +1,241 @@
+{
+  "boss_name": "Rival - Route 22",
+  "boss_index": 1,
+  "level_cap": 9,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "lucky",
+  "team_id": 1,
+  "seed": 11111,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Pidgey",
+      "level": 9,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Tackle",
+        "Sand Attack"
+      ]
+    },
+    {
+      "name": "Squirtle",
+      "level": 9,
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Tackle",
+        "Tail Whip"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Charmander",
+      "level": 9,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 21,
+        "Atk": 21,
+        "Def": 25,
+        "Spd": 27,
+        "SpA": 24,
+        "SpD": 22
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Ember",
+        "Growl",
+        "Scratch"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "01_Charmander.pk3"
+    },
+    {
+      "species": "Bulbasaur",
+      "level": 9,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 24,
+        "Atk": 15,
+        "Def": 20,
+        "Spd": 22,
+        "SpA": 30,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Leech Seed",
+        "Growl",
+        "Tackle"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "02_Bulbasaur.pk3"
+    },
+    {
+      "species": "Pikachu",
+      "level": 9,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 26,
+        "Atk": 24,
+        "Def": 21,
+        "Spd": 27,
+        "SpA": 21,
+        "SpD": 18
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Thundershock",
+        "Thunder Wave",
+        "Charm",
+        "Tail Whip"
+      ],
+      "ability": "Static",
+      "types": [
+        "Electric"
+      ],
+      "item": null,
+      "filename": "03_Pikachu.pk3"
+    },
+    {
+      "species": "Mankey",
+      "level": 9,
+      "nature": "Lonely",
+      "ivs": {
+        "HP": 23,
+        "Atk": 20,
+        "Def": 25,
+        "Spd": 26,
+        "SpA": 23,
+        "SpD": 24
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Scratch",
+        "Leer",
+        "Low Kick"
+      ],
+      "ability": "Vital Spirit",
+      "types": [
+        "Fighting"
+      ],
+      "item": null,
+      "filename": "04_Mankey.pk3"
+    },
+    {
+      "species": "Rattata",
+      "level": 9,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 23,
+        "Atk": 28,
+        "Def": 16,
+        "Spd": 28,
+        "SpA": 23,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Quick Attack",
+        "Tackle",
+        "Tail Whip"
+      ],
+      "ability": "Run Away",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "05_Rattata.pk3"
+    },
+    {
+      "species": "Spearow",
+      "level": 9,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 22,
+        "Atk": 20,
+        "Def": 18,
+        "Spd": 22,
+        "SpA": 24,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Peck",
+        "Growl",
+        "Leer"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "06_Spearow.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Mankey",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Kakuna"
+  }
+}

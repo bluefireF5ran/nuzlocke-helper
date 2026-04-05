@@ -1,0 +1,298 @@
+"""
+Game Registry: loads and provides access to all game data.
+
+Usage:
+    from core.game_registry import registry
+    registry.load("frlg")
+    bosses = registry.bosses()
+    species = registry.species()
+"""
+import os
+from core.data_loader import load_game_file, load_shared_file, clear_cache
+
+_DEFAULT_DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+
+
+class GameRegistry:
+    """Holds all loaded game data. One active game at a time."""
+
+    def __init__(self, data_dir=None):
+        self._data_dir = data_dir or _DEFAULT_DATA_DIR
+        self._game_id = None
+        self._game_data = {}
+        self._shared_data = {}
+
+    def load(self, game_id):
+        """Load all data for a game. Caches internally."""
+        if self._game_id == game_id:
+            return
+        clear_cache()
+        self._game_id = game_id
+        d = self._data_dir
+
+        # Shared data (cross-game)
+        self._shared_data = {
+            "type_chart": load_shared_file(d, "type_chart.json"),
+            "move_effects": load_shared_file(d, "move_effects.json"),
+            "multi_turn_moves": load_shared_file(d, "multi_turn_moves.json"),
+            "ability_effects": load_shared_file(d, "ability_effects.json"),
+            "nature_stat_mods": load_shared_file(d, "nature_stat_mods.json"),
+            "gen3_type_split": load_shared_file(d, "gen3_type_split.json"),
+        }
+
+        # Game-specific data
+        self._game_data = {
+            "game": load_game_file(d, game_id, "game.json"),
+            "bosses": load_game_file(d, game_id, "bosses.json"),
+            "gauntlets": load_game_file(d, game_id, "gauntlets.json"),
+            "encounters": load_game_file(d, game_id, "encounters.json"),
+            "water_encounters": load_game_file(d, game_id, "water_encounters.json"),
+            "route_progression": load_game_file(d, game_id, "route_progression.json"),
+            "key_item_progression": load_game_file(d, game_id, "key_item_progression.json"),
+            "tms": load_game_file(d, game_id, "tms.json"),
+            "items": load_game_file(d, game_id, "items.json"),
+            "evolution_stones": load_game_file(d, game_id, "evolution_stones.json"),
+            "move_tutors": load_game_file(d, game_id, "move_tutors.json"),
+            "met_locations": load_game_file(d, game_id, "met_locations.json"),
+            "learnsets": load_game_file(d, game_id, "learnsets.json"),
+            "tm_compat": load_game_file(d, game_id, "tm_compat.json"),
+            "species": load_game_file(d, game_id, "species.json"),
+            "moves": load_game_file(d, game_id, "moves.json"),
+            "catch_rates": load_game_file(d, game_id, "catch_rates.json"),
+            "evolutions": load_game_file(d, game_id, "evolutions.json"),
+            "growth_rates": load_game_file(d, game_id, "growth_rates.json"),
+            "starter_families": load_game_file(d, game_id, "starter_families.json"),
+            "rival_fights": load_game_file(d, game_id, "rival_fights.json"),
+            "gifts": load_game_file(d, game_id, "gifts.json"),
+            "encounter_met_ids": load_game_file(d, game_id, "encounter_met_ids.json"),
+            "surf_only_routes": load_game_file(d, game_id, "surf_only_routes.json"),
+            "route_access_requirements": load_game_file(d, game_id, "route_access_requirements.json"),
+            "gym_leaders": load_game_file(d, game_id, "gym_leaders.json"),
+            "shops": load_game_file(d, game_id, "shops.json"),
+            "trainer_map": load_game_file(d, game_id, "trainer_map.json"),
+            "base_exp": load_game_file(d, game_id, "base_exp.json"),
+        }
+
+    @property
+    def game_id(self):
+        return self._game_id
+
+    @property
+    def game_name(self):
+        return self._game_data.get("game", {}).get("name", self._game_id or "Unknown")
+
+    @property
+    def region(self):
+        return self._game_data.get("game", {}).get("region", "")
+
+    @property
+    def generation(self):
+        return self._game_data.get("game", {}).get("generation", 3)
+
+    @property
+    def regional_dex_size(self):
+        return self._game_data.get("game", {}).get("regional_dex_size", 0)
+
+    # ─── Shared data accessors ───────────────────────────────────────────
+
+    def type_chart(self):
+        return self._shared_data["type_chart"]
+
+    def move_effects(self):
+        return self._shared_data["move_effects"]
+
+    def multi_turn_moves(self):
+        data = self._shared_data["multi_turn_moves"]
+        return set(data) if isinstance(data, list) else set()
+
+    def ability_effects(self):
+        return self._shared_data["ability_effects"]
+
+    def nature_stat_mods(self):
+        return self._shared_data["nature_stat_mods"]
+
+    def physical_types(self):
+        data = self._shared_data.get("gen3_type_split", {})
+        return set(data.get("physical", []))
+
+    def special_types(self):
+        data = self._shared_data.get("gen3_type_split", {})
+        return set(data.get("special", []))
+
+    # ─── Game-specific data accessors ────────────────────────────────────
+
+    def bosses(self):
+        return self._game_data["bosses"]
+
+    def gauntlets(self):
+        return self._game_data["gauntlets"]
+
+    def encounters(self):
+        return self._game_data["encounters"]
+
+    def water_encounters(self):
+        return self._game_data["water_encounters"]
+
+    def route_progression(self):
+        return self._game_data["route_progression"]
+
+    def key_item_progression(self):
+        return self._game_data["key_item_progression"]
+
+    def tms(self):
+        return self._game_data["tms"]
+
+    def items(self):
+        return self._game_data["items"]
+
+    def evolution_stones(self):
+        return self._game_data["evolution_stones"]
+
+    def move_tutors(self):
+        return self._game_data["move_tutors"]
+
+    def met_locations(self):
+        return self._game_data["met_locations"]
+
+    def learnsets(self):
+        return self._game_data["learnsets"]
+
+    def tm_compat(self):
+        return self._game_data["tm_compat"]
+
+    def species(self):
+        """Returns dict: {name: {types, base_stats, abilities}}."""
+        return self._game_data["species"]
+
+    def moves(self):
+        """Returns dict: {name: {type, power, accuracy}}."""
+        return self._game_data["moves"]
+
+    def catch_rates(self):
+        return self._game_data["catch_rates"]
+
+    def evolutions(self):
+        """Returns dict: {name: {evolves_to, level}}."""
+        return self._game_data["evolutions"]
+
+    def growth_rates(self):
+        return self._game_data["growth_rates"]
+
+    def base_exp(self):
+        """Returns dict: {species_name: base_exp_yield}."""
+        return self._game_data["base_exp"]
+
+    def starter_families(self):
+        """Returns dict: {starter: [family_members]}."""
+        return self._game_data["starter_families"]
+
+    def rival_fights(self):
+        return self._game_data["rival_fights"]
+
+    def gifts(self):
+        return self._game_data["gifts"]
+
+    def encounter_met_ids(self):
+        return self._game_data["encounter_met_ids"]
+
+    def surf_only_routes(self):
+        data = self._game_data["surf_only_routes"]
+        return set(data) if isinstance(data, list) else set()
+
+    def route_access_requirements(self):
+        return self._game_data["route_access_requirements"]
+
+    def gym_leaders(self):
+        """Returns ordered list of gym leader boss names."""
+        data = self._game_data["gym_leaders"]
+        return data if isinstance(data, list) else []
+
+    def shops(self):
+        """Returns dict: {location: [item_names]}. Empty dict if no shop data."""
+        return self._game_data.get("shops") or {}
+
+    def trainer_map(self):
+        """Returns dict: {location: {count, trainers}}. Empty dict if no data."""
+        return self._game_data.get("trainer_map") or {}
+
+    def e4_sequence(self):
+        """Returns ordered list of E4 boss names for this game."""
+        data = self._game_data.get("game", {}).get("e4_sequence", [])
+        return data if isinstance(data, list) else []
+
+    def water_gates(self):
+        """Returns {method: boss_name} water access gates from game.json."""
+        return self._game_data.get("game", {}).get("water_gates", {})
+
+    def starter_met(self):
+        """Returns {location_id, level} for starter detection."""
+        return self._game_data.get("game", {}).get("starter_met", {})
+
+    def gift_location_ids(self):
+        """Returns set of met location IDs corresponding to town/gift locations."""
+        data = self._game_data.get("game", {}).get("gift_location_ids", [])
+        return set(data) if isinstance(data, list) else set()
+
+    def version_exclusive_config(self):
+        """Returns the version_exclusives config from game.json, or empty dict.
+
+        Schema: {"versions": {"firered": ["fr_only"], ...}, "labels": {"fr_only": "FR", ...}}
+        """
+        return self._game_data.get("game", {}).get("version_exclusives", {})
+
+    def get_version_include_suffixes(self, version):
+        """Get encounter key suffixes to include for the active game version.
+
+        If version is not recognized (or game has no exclusives), includes all suffixes.
+        """
+        ve = self.version_exclusive_config()
+        versions_map = ve.get("versions", {})
+        if not versions_map:
+            return []
+        include = versions_map.get(version, [])
+        if not include:
+            # Unknown version: include all exclusives
+            return [s for v_suffixes in versions_map.values() for s in v_suffixes]
+        return include
+
+    def get_exclusive_labels(self):
+        """Returns {suffix: label} for display (e.g. {"fr_only": "FR", "lg_only": "LG"})."""
+        return self.version_exclusive_config().get("labels", {})
+
+    # ─── Convenience: get species data in legacy tuple format ────────────
+
+    def species_tuple(self, name):
+        """Get species data as (types, base_stats_tuple, abilities) for backward compat."""
+        sp = self._game_data["species"].get(name)
+        if not sp:
+            return None
+        bs = sp["base_stats"]
+        return (sp["types"], (bs["hp"], bs["atk"], bs["def"], bs["spa"], bs["spd"], bs["spe"]), sp["abilities"])
+
+    def move_tuple(self, name):
+        """Get move data as (type, power, accuracy) for backward compat."""
+        clean = name.split(" (")[0].strip()
+        m = self._game_data["moves"].get(clean)
+        if not m:
+            return None
+        return (m["type"], m["power"], m["accuracy"])
+
+    def move_category(self, move_name):
+        """Get the category of a move. Gen 4+ reads from moves.json, Gen 3 uses type split."""
+        clean = move_name.split(" (")[0].strip()
+        m = self._game_data["moves"].get(clean)
+        if m and "category" in m:
+            return m["category"]
+        # Fallback: type-based (Gen 3)
+        if m:
+            mtype = m["type"]
+            if mtype in self.physical_types():
+                return "Physical"
+            elif mtype in self.special_types():
+                return "Special"
+            return "Status"
+        return None
+
+
+# ─── Module-level singleton ──────────────────────────────────────────────────
+registry = GameRegistry()

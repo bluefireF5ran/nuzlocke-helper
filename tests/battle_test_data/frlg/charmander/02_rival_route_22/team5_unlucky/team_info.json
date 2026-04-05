@@ -1,0 +1,241 @@
+{
+  "boss_name": "Rival - Route 22",
+  "boss_index": 1,
+  "level_cap": 9,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "unlucky",
+  "team_id": 5,
+  "seed": 55555,
+  "include_starter": false,
+  "boss_team": [
+    {
+      "name": "Pidgey",
+      "level": 9,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Tackle",
+        "Sand Attack"
+      ]
+    },
+    {
+      "name": "Squirtle",
+      "level": 9,
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Tackle",
+        "Tail Whip"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Metapod",
+      "level": 9,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 8,
+        "Atk": 0,
+        "Def": 5,
+        "Spd": 3,
+        "SpA": 11,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Harden",
+        "Tackle",
+        "String Shot"
+      ],
+      "ability": "Shed Skin",
+      "types": [
+        "Bug"
+      ],
+      "item": null,
+      "filename": "01_Metapod.pk3"
+    },
+    {
+      "species": "Kakuna",
+      "level": 9,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 11,
+        "Atk": 5,
+        "Def": 4,
+        "Spd": 3,
+        "SpA": 12,
+        "SpD": 7
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Harden",
+        "Poison Sting",
+        "String Shot"
+      ],
+      "ability": "Shed Skin",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "02_Kakuna.pk3"
+    },
+    {
+      "species": "Squirtle",
+      "level": 9,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 2,
+        "Atk": 11,
+        "Def": 10,
+        "Spd": 9,
+        "SpA": 2,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Bubble",
+        "Tail Whip",
+        "Tackle"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "03_Squirtle.pk3"
+    },
+    {
+      "species": "Mankey",
+      "level": 9,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 2,
+        "Atk": 11,
+        "Def": 11,
+        "Spd": 3,
+        "SpA": 0,
+        "SpD": 5
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Scratch",
+        "Leer",
+        "Low Kick"
+      ],
+      "ability": "Vital Spirit",
+      "types": [
+        "Fighting"
+      ],
+      "item": null,
+      "filename": "04_Mankey.pk3"
+    },
+    {
+      "species": "Spearow",
+      "level": 9,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 11,
+        "Atk": 3,
+        "Def": 6,
+        "Spd": 9,
+        "SpA": 5,
+        "SpD": 5
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Peck",
+        "Growl",
+        "Leer"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "05_Spearow.pk3"
+    },
+    {
+      "species": "Pidgey",
+      "level": 9,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 8,
+        "Atk": 2,
+        "Def": 7,
+        "Spd": 13,
+        "SpA": 2,
+        "SpD": 7
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Gust",
+        "Tackle",
+        "Sand-attack"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "06_Pidgey.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Spearow",
+    "Route 2": "Weedle",
+    "Viridian Forest": "Kakuna"
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "boss_name": "Misty",
+  "boss_index": 4,
+  "level_cap": 21,
+  "starter": "Squirtle",
+  "rival_starter": "Bulbasaur",
+  "quality": "average",
+  "team_id": 3,
+  "seed": 33333,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Staryu",
+      "level": 18,
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Tackle",
+        "Harden",
+        "Recover",
+        "Water Pulse"
+      ]
+    },
+    {
+      "name": "Starmie",
+      "level": 21,
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "moves": [
+        "Swift",
+        "Recover",
+        "Rapid Spin",
+        "Water Pulse"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Wartortle",
+      "level": 21,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 10,
+        "Atk": 15,
+        "Def": 15,
+        "Spd": 21,
+        "SpA": 14,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Bite",
+        "Secret Power",
+        "Water Gun",
+        "Tail Whip"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "01_Wartortle.pk3"
+    },
+    {
+      "species": "Kadabra",
+      "level": 21,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 13,
+        "Atk": 12,
+        "Def": 8,
+        "Spd": 14,
+        "SpA": 11,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Psybeam",
+        "Thief",
+        "Attract",
+        "Kinesis"
+      ],
+      "ability": "Synchronize",
+      "types": [
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "02_Kadabra.pk3"
+    },
+    {
+      "species": "Fearow",
+      "level": 21,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 21,
+        "Atk": 23,
+        "Def": 12,
+        "Spd": 9,
+        "SpA": 15,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Secret Power",
+        "Peck",
+        "Pursuit",
+        "Leer"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "03_Fearow.pk3"
+    },
+    {
+      "species": "Ekans",
+      "level": 21,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 16,
+        "Atk": 12,
+        "Def": 10,
+        "Spd": 17,
+        "SpA": 9,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Secret Power",
+        "Leer",
+        "Thief",
+        "Poison Sting"
+      ],
+      "ability": "Intimidate",
+      "types": [
+        "Poison"
+      ],
+      "item": null,
+      "filename": "04_Ekans.pk3"
+    },
+    {
+      "species": "Clefairy",
+      "level": 21,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 9,
+        "Atk": 7,
+        "Def": 10,
+        "Spd": 13,
+        "SpA": 17,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Encore",
+        "Secret Power",
+        "Sing",
+        "Magical Leaf"
+      ],
+      "ability": "Cute Charm",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "05_Clefairy.pk3"
+    },
+    {
+      "species": "Ivysaur",
+      "level": 21,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 12,
+        "Atk": 11,
+        "Def": 8,
+        "Spd": 14,
+        "SpA": 26,
+        "SpD": 13
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Razor Leaf",
+        "Leech Seed",
+        "Sleep Powder",
+        "Poisonpowder"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "06_Ivysaur.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Squirtle",
+    "Route 1": "Rattata",
+    "Route 22": "Mankey",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Pikachu",
+    "Route 3": "Pidgey",
+    "Mt. Moon": "Paras",
+    "Route 4": "Ekans",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Oddish",
+    "Route 25": "Oddish"
+  }
+}

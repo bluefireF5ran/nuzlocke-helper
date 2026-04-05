@@ -1,0 +1,93 @@
+/* ═══════════════════════════════════════════════════════════════════
+   Nuzlocke Helper — Web Dashboard Styles
+   Theme: Dark FRLG-inspired with GBA accent colors
+   ═══════════════════════════════════════════════════════════════════ */
+
+:root {
+  --bg:          #1a1a2e;
+  --bg-card:     #22223a;
+  --bg-card-alt: #2a2a48;
+  --border:      #3a3a5c;
+  --text:        #e8e8f0;
+  --text-dim:    #9999b3;
+  --surface:     rgba(255,255,255,0.04);
+  --card2:       var(--bg-card-alt);
+  --muted:       var(--text-dim);
+}
+
+/* ── Light Theme ─────────────────────────────────────────────────── */
+[data-theme="light"] {
+  --bg:          #f0f0f5;
+  --bg-card:     #ffffff;
+  --bg-card-alt: #f5f5fa;
+  --border:      #d0d0dd;
+  --text:        #1a1a2e;
+  --text-dim:    #666680;
+  --surface:     rgba(0,0,0,0.04);
+  --card2:       #eaeaf2;
+  --muted:       #666680;
+  --shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+[data-theme="light"] .top-bar {
+  background: linear-gradient(135deg, #e8e8f0 0%, #f0f0f5 100%);
+}
+[data-theme="light"] .badge-slot { background: #e8e8f0; }
+[data-theme="light"] .badge-slot img { filter: grayscale(100%) brightness(1.5); }
+[data-theme="light"] .badge-slot.earned img { filter: none; }
+[data-theme="light"] .mon-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.1); }
+[data-theme="light"] .grave-card { border-color: #c0a0a0; }
+[data-theme="light"] .grave-card::before {
+  background: linear-gradient(to bottom, transparent 60%, rgba(230,57,70,0.05));
+}
+[data-theme="light"] .plan-header:hover { background: #eaeaf2; }
+[data-theme="light"] .tooltip { background: #fff; box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+[data-theme="light"] .speed-bar-wrap { background: #e0e0e8; }
+[data-theme="light"] .exp-bar-wrap { background: #e0e0e8; }
+[data-theme="light"] .team-score-bar-wrap { background: #e0e0e8; }
+[data-theme="light"] .mc-bar { border: 1px solid rgba(0,0,0,0.1); }
+[data-theme="light"] #mc-timeline-canvas { background: #eaeaf2; }
+[data-theme="light"] .e4-stat-bar-bg { background: #e0e0e8; }
+[data-theme="light"] .e4-mc-bar-bg { background: #e0e0e8; }
+[data-theme="light"] .step-hp-bar { background: rgba(0,0,0,0.08); }
+[data-theme="light"] .version-btn { background: #e8e8f0; color: #444; }
+
+/* Theme toggle button */
+.theme-toggle {
+  background: var(--bg-card-alt); color: var(--text-dim);
+  border: 1px solid var(--border); border-radius: 6px;
+  padding: 5px 10px; font-size: 16px; cursor: pointer;
+  transition: all 0.2s; line-height: 1;
+}
+.theme-toggle:hover { border-color: var(--gold); color: var(--gold); }
+
+:root {
+  --accent:      #e63946;       /* Pokeball red */
+  --accent2:     #457b9d;       /* Water blue */
+  --accent3:     #2a9d8f;       /* Teal / safe */
+  --gold:        #f4a261;
+  --danger:      #e63946;
+  --safe:        #2a9d8f;
+  --risky:       #f4a261;
+  --crit:        #e9c46a;
+  --type-normal:   #a8a878; --type-fire:     #f08030; --type-water:    #6890f0;
+  --type-electric: #f8d030; --type-grass:    #78c850; --type-ice:      #98d8d8;
+  --type-fighting: #c03028; --type-poison:   #a040a0; --type-ground:   #e0c068;
+  --type-flying:   #a890f0; --type-psychic:  #f85888; --type-bug:      #a8b820;
+  --type-rock:     #b8a038; --type-ghost:    #705898; --type-dragon:   #7038f8;
+  --type-dark:     #705848; --type-steel:    #b8b8d0;
+  --font-pixel: 'Press Start 2P', monospace;
+  --font-main:  'Inter', -apple-system, sans-serif;
+  --radius: 10px;
+  --shadow: 0 2px 12px rgba(0,0,0,0.35);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-main);
+  font-size: 14px;
+  line-height: 1.5;
+  min-height: 100vh;
+}

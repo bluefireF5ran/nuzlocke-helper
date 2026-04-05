@@ -1,0 +1,27 @@
+{
+  "id": "frlg",
+  "name": "Pokemon FireRed / LeafGreen",
+  "generation": 3,
+  "save_format": "gen3",
+  "region": "Kanto",
+  "regional_dex_size": 151,
+  "e4_sequence": ["Lorelei", "Bruno", "Agatha", "Lance", "Champion"],
+  "water_gates": {
+    "old_rod": "Misty",
+    "good_rod": "Erika",
+    "super_rod": "Erika",
+    "surf": "Sabrina"
+  },
+  "starter_met": {"location_id": 88, "level": 5},
+  "gift_location_ids": [88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98],
+  "version_exclusives": {
+    "versions": {
+      "firered":  ["fr_only"],
+      "leafgreen": ["lg_only"]
+    },
+    "labels": {
+      "fr_only": "FR",
+      "lg_only": "LG"
+    }
+  }
+}

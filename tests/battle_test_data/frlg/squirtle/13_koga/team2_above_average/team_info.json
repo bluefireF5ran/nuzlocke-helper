@@ -1,0 +1,314 @@
+{
+  "boss_name": "Koga",
+  "boss_index": 12,
+  "level_cap": 43,
+  "starter": "Squirtle",
+  "rival_starter": "Bulbasaur",
+  "quality": "above_average",
+  "team_id": 2,
+  "seed": 22222,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Koffing",
+      "level": 37,
+      "types": [
+        "Poison"
+      ],
+      "moves": [
+        "Self Destruct",
+        "Sludge",
+        "Smokescreen",
+        "Toxic"
+      ]
+    },
+    {
+      "name": "Muk",
+      "level": 39,
+      "types": [
+        "Poison"
+      ],
+      "moves": [
+        "Minimize",
+        "Sludge",
+        "Acid Armor",
+        "Toxic"
+      ]
+    },
+    {
+      "name": "Koffing",
+      "level": 37,
+      "types": [
+        "Poison"
+      ],
+      "moves": [
+        "Self Destruct",
+        "Sludge",
+        "Smokescreen",
+        "Toxic"
+      ]
+    },
+    {
+      "name": "Weezing",
+      "level": 43,
+      "types": [
+        "Poison"
+      ],
+      "moves": [
+        "Tackle",
+        "Sludge",
+        "Smokescreen",
+        "Toxic"
+      ]
+    }
+  ],
+  "trainer_items": [
+    "Hyper Potion"
+  ],
+  "party": [
+    {
+      "species": "Blastoise",
+      "level": 43,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 13,
+        "Atk": 12,
+        "Def": 15,
+        "Spd": 26,
+        "SpA": 17,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Surf",
+        "Ice Beam",
+        "Frustration",
+        "Dig"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "01_Blastoise.pk3"
+    },
+    {
+      "species": "Poliwrath",
+      "level": 43,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 22,
+        "Atk": 23,
+        "Def": 16,
+        "Spd": 24,
+        "SpA": 19,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Psychic",
+        "Surf",
+        "Brick Break",
+        "Bulk Up"
+      ],
+      "ability": "Water Absorb",
+      "types": [
+        "Water",
+        "Fighting"
+      ],
+      "item": null,
+      "filename": "02_Poliwrath.pk3"
+    },
+    {
+      "species": "Gengar",
+      "level": 43,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 24,
+        "Atk": 11,
+        "Def": 20,
+        "Spd": 24,
+        "SpA": 19,
+        "SpD": 14
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Psychic",
+        "Thunderbolt",
+        "Hypnosis",
+        "Shadow Ball"
+      ],
+      "ability": "Levitate",
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "03_Gengar.pk3"
+    },
+    {
+      "species": "Nidoqueen",
+      "level": 43,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 20,
+        "Atk": 19,
+        "Def": 14,
+        "Spd": 14,
+        "SpA": 17,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Dig",
+        "Frustration",
+        "Thunderbolt",
+        "Surf"
+      ],
+      "ability": "Poison Point",
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "item": null,
+      "filename": "04_Nidoqueen.pk3"
+    },
+    {
+      "species": "Venomoth",
+      "level": 43,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 18,
+        "Atk": 13,
+        "Def": 22,
+        "Spd": 19,
+        "SpA": 17,
+        "SpD": 13
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Psychic",
+        "Sleep Powder",
+        "Frustration",
+        "Stun Spore"
+      ],
+      "ability": "Shield Dust",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "05_Venomoth.pk3"
+    },
+    {
+      "species": "Mr. Mime",
+      "level": 43,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 19,
+        "Atk": 14,
+        "Def": 19,
+        "Spd": 23,
+        "SpA": 21,
+        "SpD": 14
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Psychic",
+        "Thunderbolt",
+        "Encore",
+        "Reflect"
+      ],
+      "ability": "Soundproof",
+      "types": [
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "06_Mr_Mime.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Squirtle",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Caterpie",
+    "Viridian Forest": "Caterpie",
+    "Route 3": "Spearow",
+    "Mt. Moon": "Geodude",
+    "Route 4": "Spearow",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Oddish",
+    "Route 25": "Weedle",
+    "Route 5": "Pidgey",
+    "Route 6": "Meowth",
+    "Route 11": "Ekans",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Rattata",
+    "Route 10": "Spearow",
+    "Rock Tunnel": "Geodude",
+    "Route 7": "Meowth",
+    "Route 8": "Growlithe",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Rattata",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Gastly",
+    "Route 12": "Oddish",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Venonat",
+    "Route 14": "Gloom",
+    "Route 15": "Pidgeotto",
+    "Safari Zone": "Venonat",
+    "Route 17": "Doduo",
+    "Route 18": "Rattata",
+    "Route 19": "Tentacool",
+    "Gift: Silph Co. 7F (gift)": "Lapras"
+  }
+}

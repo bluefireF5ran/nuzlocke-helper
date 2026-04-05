@@ -1,0 +1,317 @@
+{
+  "boss_name": "Giovanni - Silph Co.",
+  "boss_index": 11,
+  "level_cap": 41,
+  "starter": "Bulbasaur",
+  "rival_starter": "Charmander",
+  "quality": "unlucky",
+  "team_id": 5,
+  "seed": 55555,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Nidorino",
+      "level": 37,
+      "types": [
+        "Poison"
+      ],
+      "moves": [
+        "Horn Attack",
+        "Poison Sting",
+        "Helping Hand",
+        "Fury Attack"
+      ]
+    },
+    {
+      "name": "Rhyhorn",
+      "level": 37,
+      "types": [
+        "Ground",
+        "Rock"
+      ],
+      "moves": [
+        "Fury Attack",
+        "Scary Face",
+        "Rock Blast",
+        "Tail Whip"
+      ]
+    },
+    {
+      "name": "Kangaskhan",
+      "level": 35,
+      "types": [
+        "Normal"
+      ],
+      "moves": [
+        "Fake Out",
+        "Rage",
+        "Mega Punch",
+        "Tail Whip"
+      ]
+    },
+    {
+      "name": "Nidoqueen",
+      "level": 41,
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "moves": [
+        "Double Kick",
+        "Tail Whip",
+        "Body Slam",
+        "Poison Sting"
+      ]
+    }
+  ],
+  "trainer_items": [
+    "Hyper Potion",
+    "Hyper Potion"
+  ],
+  "party": [
+    {
+      "species": "Venusaur",
+      "level": 41,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 9,
+        "Atk": 0,
+        "Def": 10,
+        "Spd": 3,
+        "SpA": 8,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Giga Drain",
+        "Leech Seed",
+        "Frustration",
+        "Sleep Powder"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "01_Venusaur.pk3"
+    },
+    {
+      "species": "Pikachu",
+      "level": 41,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 2,
+        "Atk": 2,
+        "Def": 7,
+        "Spd": 11,
+        "SpA": 11,
+        "SpD": 2
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Brick Break",
+        "Thunderbolt",
+        "Iron Tail",
+        "Thunder Wave"
+      ],
+      "ability": "Static",
+      "types": [
+        "Electric"
+      ],
+      "item": null,
+      "filename": "02_Pikachu.pk3"
+    },
+    {
+      "species": "Beedrill",
+      "level": 41,
+      "nature": "Brave",
+      "ivs": {
+        "HP": 3,
+        "Atk": 9,
+        "Def": 11,
+        "Spd": 6,
+        "SpA": 3,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Brick Break",
+        "Frustration",
+        "Double Team",
+        "Giga Drain"
+      ],
+      "ability": "Swarm",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "03_Beedrill.pk3"
+    },
+    {
+      "species": "Vulpix",
+      "level": 41,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 12,
+        "Atk": 2,
+        "Def": 11,
+        "Spd": 9,
+        "SpA": 8,
+        "SpD": 9
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Flamethrower",
+        "Iron Tail",
+        "Frustration",
+        "Dig"
+      ],
+      "ability": "Flash Fire",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "04_Vulpix.pk3"
+    },
+    {
+      "species": "Farfetch'd",
+      "level": 41,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 8,
+        "Atk": 3,
+        "Def": 7,
+        "Spd": 6,
+        "SpA": 3,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Frustration",
+        "Iron Tail",
+        "Swords Dance",
+        "Peck"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "05_Farfetchd.pk3"
+    },
+    {
+      "species": "Butterfree",
+      "level": 41,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 7,
+        "Atk": 8,
+        "Def": 5,
+        "Spd": 12,
+        "SpA": 9,
+        "SpD": 4
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Psychic",
+        "Giga Drain",
+        "Sleep Powder",
+        "Frustration"
+      ],
+      "ability": "Compoundeyes",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "06_Butterfree.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Bulbasaur",
+    "Route 1": "Rattata",
+    "Route 22": "Spearow",
+    "Route 2": "Weedle",
+    "Viridian Forest": "Kakuna",
+    "Route 3": "Pidgey",
+    "Mt. Moon": "Zubat",
+    "Route 4": "Rattata",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Metapod",
+    "Route 25": "Weedle",
+    "Route 5": "Meowth",
+    "Route 6": "Pidgey",
+    "Route 11": "Spearow",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Ekans",
+    "Route 10": "Voltorb",
+    "Rock Tunnel": "Zubat",
+    "Route 7": "Pidgey",
+    "Route 8": "Growlithe",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Raticate",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Gastly",
+    "Route 12": "Oddish",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Pidgey",
+    "Route 14": "Pidgey",
+    "Route 15": "Pidgey",
+    "Safari Zone": "Exeggcute",
+    "Route 17": "Fearow",
+    "Route 18": "Rattata",
+    "Route 19": "Tentacool",
+    "Gift: Silph Co. 7F (gift)": "Lapras"
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "boss_name": "Giovanni - Silph Co.",
+  "boss_index": 11,
+  "level_cap": 41,
+  "starter": "Squirtle",
+  "rival_starter": "Bulbasaur",
+  "quality": "above_average",
+  "team_id": 2,
+  "seed": 22222,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Nidorino",
+      "level": 37,
+      "types": [
+        "Poison"
+      ],
+      "moves": [
+        "Horn Attack",
+        "Poison Sting",
+        "Helping Hand",
+        "Fury Attack"
+      ]
+    },
+    {
+      "name": "Rhyhorn",
+      "level": 37,
+      "types": [
+        "Ground",
+        "Rock"
+      ],
+      "moves": [
+        "Fury Attack",
+        "Scary Face",
+        "Rock Blast",
+        "Tail Whip"
+      ]
+    },
+    {
+      "name": "Kangaskhan",
+      "level": 35,
+      "types": [
+        "Normal"
+      ],
+      "moves": [
+        "Fake Out",
+        "Rage",
+        "Mega Punch",
+        "Tail Whip"
+      ]
+    },
+    {
+      "name": "Nidoqueen",
+      "level": 41,
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "moves": [
+        "Double Kick",
+        "Tail Whip",
+        "Body Slam",
+        "Poison Sting"
+      ]
+    }
+  ],
+  "trainer_items": [
+    "Hyper Potion",
+    "Hyper Potion"
+  ],
+  "party": [
+    {
+      "species": "Blastoise",
+      "level": 41,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 18,
+        "Atk": 17,
+        "Def": 19,
+        "Spd": 20,
+        "SpA": 18,
+        "SpD": 13
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Surf",
+        "Ice Beam",
+        "Brick Break",
+        "Iron Tail"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "01_Blastoise.pk3"
+    },
+    {
+      "species": "Slowbro",
+      "level": 41,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 19,
+        "Atk": 20,
+        "Def": 15,
+        "Spd": 26,
+        "SpA": 24,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Surf",
+        "Psychic",
+        "Ice Beam",
+        "Brick Break"
+      ],
+      "ability": "Oblivious",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "02_Slowbro.pk3"
+    },
+    {
+      "species": "Sandslash",
+      "level": 41,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 13,
+        "Atk": 22,
+        "Def": 22,
+        "Spd": 24,
+        "SpA": 20,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Brick Break",
+        "Dig",
+        "Iron Tail",
+        "Frustration"
+      ],
+      "ability": "Sand Veil",
+      "types": [
+        "Ground"
+      ],
+      "item": null,
+      "filename": "03_Sandslash.pk3"
+    },
+    {
+      "species": "Poliwrath",
+      "level": 41,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 15,
+        "Atk": 30,
+        "Def": 22,
+        "Spd": 17,
+        "SpA": 21,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Surf",
+        "Brick Break",
+        "Ice Beam",
+        "Bulk Up"
+      ],
+      "ability": "Water Absorb",
+      "types": [
+        "Water",
+        "Fighting"
+      ],
+      "item": null,
+      "filename": "04_Poliwrath.pk3"
+    },
+    {
+      "species": "Alakazam",
+      "level": 41,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 14,
+        "Atk": 13,
+        "Def": 17,
+        "Spd": 26,
+        "SpA": 28,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Psychic",
+        "Light Screen",
+        "Reflect",
+        "Double Team"
+      ],
+      "ability": "Synchronize",
+      "types": [
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "05_Alakazam.pk3"
+    },
+    {
+      "species": "Onix",
+      "level": 41,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 24,
+        "SpA": 10,
+        "SpD": 14
+      },
+      "evs": {
+        "HP": 55,
+        "Atk": 55,
+        "Def": 55,
+        "Spd": 55,
+        "SpA": 54,
+        "SpD": 54
+      },
+      "moves": [
+        "Dig",
+        "Iron Tail",
+        "Frustration",
+        "Screech"
+      ],
+      "ability": "Rock Head",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "item": null,
+      "filename": "06_Onix.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Squirtle",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Caterpie",
+    "Viridian Forest": "Caterpie",
+    "Route 3": "Spearow",
+    "Mt. Moon": "Geodude",
+    "Route 4": "Spearow",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Oddish",
+    "Route 25": "Weedle",
+    "Route 5": "Pidgey",
+    "Route 6": "Meowth",
+    "Route 11": "Ekans",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Rattata",
+    "Route 10": "Spearow",
+    "Rock Tunnel": "Geodude",
+    "Route 7": "Meowth",
+    "Route 8": "Growlithe",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Rattata",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Gastly",
+    "Route 12": "Oddish",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Venonat",
+    "Route 14": "Gloom",
+    "Route 15": "Pidgeotto",
+    "Safari Zone": "Venonat",
+    "Route 17": "Doduo",
+    "Route 18": "Rattata",
+    "Route 19": "Tentacool",
+    "Gift: Silph Co. 7F (gift)": "Lapras"
+  }
+}

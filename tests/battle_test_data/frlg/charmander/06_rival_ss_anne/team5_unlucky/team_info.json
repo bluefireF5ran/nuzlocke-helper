@@ -1,0 +1,288 @@
+{
+  "boss_name": "Rival - S.S. Anne",
+  "boss_index": 5,
+  "level_cap": 24,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "unlucky",
+  "team_id": 5,
+  "seed": 55555,
+  "include_starter": false,
+  "boss_team": [
+    {
+      "name": "Pidgeotto",
+      "level": 19,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Tackle",
+        "Gust",
+        "Sand Attack",
+        "Quick Attack"
+      ]
+    },
+    {
+      "name": "Raticate",
+      "level": 16,
+      "types": [
+        "Normal"
+      ],
+      "moves": [
+        "Tackle",
+        "Tail Whip",
+        "Quick Attack",
+        "Hyper Fang"
+      ]
+    },
+    {
+      "name": "Kadabra",
+      "level": 18,
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Teleport",
+        "Confusion",
+        "Kinesis",
+        "Disable"
+      ]
+    },
+    {
+      "name": "Wartortle",
+      "level": 20,
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Bite",
+        "Bubble",
+        "Water Gun",
+        "Withdraw"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Parasect",
+      "level": 24,
+      "nature": "Lonely",
+      "ivs": {
+        "HP": 5,
+        "Atk": 5,
+        "Def": 6,
+        "Spd": 8,
+        "SpA": 7,
+        "SpD": 4
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Secret Power",
+        "Stun Spore",
+        "Poisonpowder",
+        "Leech Life"
+      ],
+      "ability": "Effect Spore",
+      "types": [
+        "Bug",
+        "Grass"
+      ],
+      "item": null,
+      "filename": "01_Parasect.pk3"
+    },
+    {
+      "species": "Butterfree",
+      "level": 24,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 9,
+        "Atk": 5,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 15,
+        "SpD": 6
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Confusion",
+        "Sleep Powder",
+        "Stun Spore",
+        "Poisonpowder"
+      ],
+      "ability": "Compoundeyes",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "02_Butterfree.pk3"
+    },
+    {
+      "species": "Beedrill",
+      "level": 24,
+      "nature": "Lonely",
+      "ivs": {
+        "HP": 6,
+        "Atk": 12,
+        "Def": 8,
+        "Spd": 5,
+        "SpA": 2,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Brick Break",
+        "Secret Power",
+        "Twineedle",
+        "Focus Energy"
+      ],
+      "ability": "Swarm",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "03_Beedrill.pk3"
+    },
+    {
+      "species": "Meowth",
+      "level": 24,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 2,
+        "Atk": 5,
+        "Def": 9,
+        "Spd": 8,
+        "SpA": 12,
+        "SpD": 7
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Secret Power",
+        "Bite",
+        "Water Pulse",
+        "Growl"
+      ],
+      "ability": "Pickup",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "04_Meowth.pk3"
+    },
+    {
+      "species": "Diglett",
+      "level": 24,
+      "nature": "Lonely",
+      "ivs": {
+        "HP": 2,
+        "Atk": 14,
+        "Def": 5,
+        "Spd": 5,
+        "SpA": 2,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Secret Power",
+        "Dig",
+        "Rock Tomb",
+        "Growl"
+      ],
+      "ability": "Sand Veil",
+      "types": [
+        "Ground"
+      ],
+      "item": null,
+      "filename": "05_Diglett.pk3"
+    },
+    {
+      "species": "Weepinbell",
+      "level": 24,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 10,
+        "Atk": 9,
+        "Def": 9,
+        "Spd": 6,
+        "SpA": 2,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Sleep Powder",
+        "Vine Whip",
+        "Secret Power",
+        "Acid"
+      ],
+      "ability": "Chlorophyll",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "06_Weepinbell.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Spearow",
+    "Route 2": "Weedle",
+    "Viridian Forest": "Kakuna",
+    "Route 3": "Pidgey",
+    "Mt. Moon": "Zubat",
+    "Route 4": "Spearow",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Metapod",
+    "Route 25": "Kakuna",
+    "Route 5": "Pidgey",
+    "Route 6": "Meowth",
+    "Route 11": "Spearow",
+    "Diglett's Cave": "Diglett"
+  }
+}

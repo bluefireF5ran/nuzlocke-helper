@@ -1,0 +1,258 @@
+{
+  "boss_name": "Misty",
+  "boss_index": 4,
+  "level_cap": 21,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "lucky",
+  "team_id": 1,
+  "seed": 11111,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Staryu",
+      "level": 18,
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Tackle",
+        "Harden",
+        "Recover",
+        "Water Pulse"
+      ]
+    },
+    {
+      "name": "Starmie",
+      "level": 21,
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "moves": [
+        "Swift",
+        "Recover",
+        "Rapid Spin",
+        "Water Pulse"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Charmeleon",
+      "level": 21,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 18,
+        "Atk": 22,
+        "Def": 18,
+        "Spd": 19,
+        "SpA": 30,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Ember",
+        "Secret Power",
+        "Growl",
+        "Metal Claw"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "01_Charmeleon.pk3"
+    },
+    {
+      "species": "Weepinbell",
+      "level": 21,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 24,
+        "Atk": 22,
+        "Def": 20,
+        "Spd": 29,
+        "SpA": 16,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Vine Whip",
+        "Sleep Powder",
+        "Secret Power",
+        "Stun Spore"
+      ],
+      "ability": "Chlorophyll",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "02_Weepinbell.pk3"
+    },
+    {
+      "species": "Ivysaur",
+      "level": 21,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 17,
+        "Atk": 25,
+        "Def": 17,
+        "Spd": 19,
+        "SpA": 20,
+        "SpD": 18
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Razor Leaf",
+        "Leech Seed",
+        "Sleep Powder",
+        "Poisonpowder"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "03_Ivysaur.pk3"
+    },
+    {
+      "species": "Clefable",
+      "level": 21,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 20,
+        "Atk": 22,
+        "Def": 15,
+        "Spd": 17,
+        "SpA": 15,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Secret Power",
+        "Encore",
+        "Charm",
+        "Sing"
+      ],
+      "ability": "Cute Charm",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "04_Clefable.pk3"
+    },
+    {
+      "species": "Gyarados",
+      "level": 21,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 20,
+        "Atk": 28,
+        "Def": 23,
+        "Spd": 23,
+        "SpA": 24,
+        "SpD": 25
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Thrash",
+        "Bite",
+        "Attract",
+        "Secret Power"
+      ],
+      "ability": "Intimidate",
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "05_Gyarados.pk3"
+    },
+    {
+      "species": "Gloom",
+      "level": 21,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 19,
+        "Atk": 14,
+        "Def": 25,
+        "Spd": 27,
+        "SpA": 25,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Sleep Powder",
+        "Stun Spore",
+        "Absorb",
+        "Poisonpowder"
+      ],
+      "ability": "Chlorophyll",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "06_Gloom.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Mankey",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Kakuna",
+    "Route 3": "Jigglypuff",
+    "Mt. Moon": "Paras",
+    "Route 4": "Mankey",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Abra",
+    "Route 25": "Abra"
+  }
+}

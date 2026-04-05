@@ -1,0 +1,241 @@
+{
+  "boss_name": "Rival - Route 22",
+  "boss_index": 1,
+  "level_cap": 9,
+  "starter": "Bulbasaur",
+  "rival_starter": "Charmander",
+  "quality": "above_average",
+  "team_id": 2,
+  "seed": 22222,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Pidgey",
+      "level": 9,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Tackle",
+        "Sand Attack"
+      ]
+    },
+    {
+      "name": "Charmander",
+      "level": 9,
+      "types": [
+        "Fire"
+      ],
+      "moves": [
+        "Scratch",
+        "Growl"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Bulbasaur",
+      "level": 9,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 15,
+        "Atk": 19,
+        "Def": 16,
+        "Spd": 25,
+        "SpA": 24,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Leech Seed",
+        "Growl",
+        "Tackle"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "01_Bulbasaur.pk3"
+    },
+    {
+      "species": "Charmander",
+      "level": 9,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 15,
+        "Atk": 22,
+        "Def": 22,
+        "Spd": 20,
+        "SpA": 14,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Ember",
+        "Growl",
+        "Scratch"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "02_Charmander.pk3"
+    },
+    {
+      "species": "Pikachu",
+      "level": 9,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 22,
+        "Atk": 19,
+        "Def": 13,
+        "Spd": 18,
+        "SpA": 15,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Thundershock",
+        "Thunder Wave",
+        "Charm",
+        "Tail Whip"
+      ],
+      "ability": "Static",
+      "types": [
+        "Electric"
+      ],
+      "item": null,
+      "filename": "03_Pikachu.pk3"
+    },
+    {
+      "species": "Spearow",
+      "level": 9,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 19,
+        "Atk": 28,
+        "Def": 17,
+        "Spd": 26,
+        "SpA": 10,
+        "SpD": 18
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Peck",
+        "Growl",
+        "Leer"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "04_Spearow.pk3"
+    },
+    {
+      "species": "Mankey",
+      "level": 9,
+      "nature": "Brave",
+      "ivs": {
+        "HP": 17,
+        "Atk": 17,
+        "Def": 13,
+        "Spd": 19,
+        "SpA": 11,
+        "SpD": 21
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Scratch",
+        "Leer",
+        "Low Kick"
+      ],
+      "ability": "Vital Spirit",
+      "types": [
+        "Fighting"
+      ],
+      "item": null,
+      "filename": "05_Mankey.pk3"
+    },
+    {
+      "species": "Rattata",
+      "level": 9,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 19,
+        "Atk": 25,
+        "Def": 21,
+        "Spd": 25,
+        "SpA": 18,
+        "SpD": 13
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Quick Attack",
+        "Tackle",
+        "Tail Whip"
+      ],
+      "ability": "Run Away",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "06_Rattata.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Bulbasaur",
+    "Route 1": "Rattata",
+    "Route 22": "Mankey",
+    "Route 2": "Rattata",
+    "Viridian Forest": "Pikachu"
+  }
+}

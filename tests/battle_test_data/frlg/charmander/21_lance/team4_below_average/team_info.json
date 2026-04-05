@@ -1,0 +1,351 @@
+{
+  "boss_name": "Lance",
+  "boss_index": 20,
+  "level_cap": 60,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "below_average",
+  "team_id": 4,
+  "seed": 44444,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Gyarados",
+      "level": 56,
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "moves": [
+        "Hyper Beam",
+        "Dragon Rage",
+        "Twister",
+        "Bite"
+      ]
+    },
+    {
+      "name": "Dragonair",
+      "level": 54,
+      "types": [
+        "Dragon"
+      ],
+      "moves": [
+        "Hyper Beam",
+        "Safeguard",
+        "Dragon Rage",
+        "Outrage"
+      ]
+    },
+    {
+      "name": "Dragonair",
+      "level": 54,
+      "types": [
+        "Dragon"
+      ],
+      "moves": [
+        "Hyper Beam",
+        "Safeguard",
+        "Thunder Wave",
+        "Outrage"
+      ]
+    },
+    {
+      "name": "Aerodactyl",
+      "level": 58,
+      "types": [
+        "Rock",
+        "Flying"
+      ],
+      "moves": [
+        "Hyper Beam",
+        "Ancient Power",
+        "Wing Attack",
+        "Scary Face"
+      ]
+    },
+    {
+      "name": "Dragonite",
+      "level": 60,
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "moves": [
+        "Hyper Beam",
+        "Safeguard",
+        "Outrage",
+        "Wing Attack"
+      ]
+    }
+  ],
+  "trainer_items": [
+    "Full Restore",
+    "Full Restore"
+  ],
+  "party": [
+    {
+      "species": "Charizard",
+      "level": 60,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 9,
+        "Atk": 7,
+        "Def": 15,
+        "Spd": 9,
+        "SpA": 19,
+        "SpD": 5
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Dragon Claw",
+        "Overheat",
+        "Iron Tail",
+        "Toxic"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "01_Charizard.pk3"
+    },
+    {
+      "species": "Tentacruel",
+      "level": 60,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 15,
+        "Atk": 5,
+        "Def": 16,
+        "Spd": 18,
+        "SpA": 7,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Toxic",
+        "Surf",
+        "Sludge Bomb",
+        "Frustration"
+      ],
+      "ability": "Clear Body",
+      "types": [
+        "Water",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "02_Tentacruel.pk3"
+    },
+    {
+      "species": "Weepinbell",
+      "level": 60,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 17,
+        "Atk": 12,
+        "Def": 16,
+        "Spd": 10,
+        "SpA": 5,
+        "SpD": 6
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Sludge Bomb",
+        "Frustration",
+        "Giga Drain",
+        "Toxic"
+      ],
+      "ability": "Chlorophyll",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "03_Weepinbell.pk3"
+    },
+    {
+      "species": "Onix",
+      "level": 60,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 17,
+        "Atk": 7,
+        "Def": 14,
+        "Spd": 14,
+        "SpA": 4,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Rock Throw",
+        "Earthquake",
+        "Double-edge",
+        "Toxic"
+      ],
+      "ability": "Rock Head",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "item": null,
+      "filename": "04_Onix.pk3"
+    },
+    {
+      "species": "Machamp",
+      "level": 60,
+      "nature": "Brave",
+      "ivs": {
+        "HP": 6,
+        "Atk": 6,
+        "Def": 16,
+        "Spd": 15,
+        "SpA": 2,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Cross Chop",
+        "Frustration",
+        "Earthquake",
+        "Bulk Up"
+      ],
+      "ability": "Guts",
+      "types": [
+        "Fighting"
+      ],
+      "item": null,
+      "filename": "05_Machamp.pk3"
+    },
+    {
+      "species": "Vileplume",
+      "level": 60,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 16,
+        "Atk": 8,
+        "Def": 8,
+        "Spd": 9,
+        "SpA": 9,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Petal Dance",
+        "Sludge Bomb",
+        "Sleep Powder",
+        "Toxic"
+      ],
+      "ability": "Chlorophyll",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "06_Vileplume.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Kakuna",
+    "Route 3": "Spearow",
+    "Mt. Moon": "Zubat",
+    "Route 4": "Spearow",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Kakuna",
+    "Route 25": "Kakuna",
+    "Route 5": "Meowth",
+    "Route 6": "Oddish",
+    "Route 11": "Spearow",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Rattata",
+    "Route 10": "Ekans",
+    "Rock Tunnel": "Zubat",
+    "Route 7": "Meowth",
+    "Route 8": "Meowth",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Rattata",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Gastly",
+    "Route 12": "Oddish",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Pidgey",
+    "Route 14": "Oddish",
+    "Route 15": "Pidgey",
+    "Safari Zone": "Nidoran F",
+    "Route 17": "Doduo",
+    "Route 18": "Doduo",
+    "Route 19": "Tentacool",
+    "Gift: Silph Co. 7F (gift)": "Lapras",
+    "Route 20": "Tentacool",
+    "Seafoam Islands": "Zubat",
+    "Seafoam Islands (static)": "Articuno",
+    "Route 21": "Tangela",
+    "Power Plant": "Magnemite",
+    "Power Plant (static)": "Zapdos",
+    "Pokemon Mansion": "Rattata",
+    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
+    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl",
+    "Kindle Road": "Meowth",
+    "Treasure Beach": "Spearow",
+    "Mt. Ember": "Geodude",
+    "Cape Brink": "Gloom",
+    "Bond Bridge": "Pidgey",
+    "Berry Forest": "Exeggcute",
+    "Gift: Mt. Ember Summit (static Lv50)": "Moltres",
+    "Route 23": "Spearow",
+    "Victory Road": "Zubat",
+    "Victory Road (static)": "Moltres"
+  }
+}

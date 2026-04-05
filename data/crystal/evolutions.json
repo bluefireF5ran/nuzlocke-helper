@@ -1,0 +1,535 @@
+{
+  "Bulbasaur": {
+    "evolves_to": "Ivysaur",
+    "level": 16
+  },
+  "Ivysaur": {
+    "evolves_to": "Venusaur",
+    "level": 32
+  },
+  "Charmander": {
+    "evolves_to": "Charmeleon",
+    "level": 16
+  },
+  "Charmeleon": {
+    "evolves_to": "Charizard",
+    "level": 36
+  },
+  "Squirtle": {
+    "evolves_to": "Wartortle",
+    "level": 16
+  },
+  "Wartortle": {
+    "evolves_to": "Blastoise",
+    "level": 36
+  },
+  "Caterpie": {
+    "evolves_to": "Metapod",
+    "level": 7
+  },
+  "Metapod": {
+    "evolves_to": "Butterfree",
+    "level": 10
+  },
+  "Weedle": {
+    "evolves_to": "Kakuna",
+    "level": 7
+  },
+  "Kakuna": {
+    "evolves_to": "Beedrill",
+    "level": 10
+  },
+  "Pidgey": {
+    "evolves_to": "Pidgeotto",
+    "level": 18
+  },
+  "Pidgeotto": {
+    "evolves_to": "Pidgeot",
+    "level": 36
+  },
+  "Rattata": {
+    "evolves_to": "Raticate",
+    "level": 20
+  },
+  "Spearow": {
+    "evolves_to": "Fearow",
+    "level": 20
+  },
+  "Ekans": {
+    "evolves_to": "Arbok",
+    "level": 22
+  },
+  "Pikachu": {
+    "evolves_to": "Raichu",
+    "method": "useItem",
+    "item": "Thunderstone"
+  },
+  "Sandshrew": {
+    "evolves_to": "Sandslash",
+    "level": 22
+  },
+  "Nidoran♀": {
+    "evolves_to": "Nidorina",
+    "level": 16
+  },
+  "Nidorina": {
+    "evolves_to": "Nidoqueen",
+    "method": "useItem",
+    "item": "Moon Stone"
+  },
+  "Nidoran♂": {
+    "evolves_to": "Nidorino",
+    "level": 16
+  },
+  "Nidorino": {
+    "evolves_to": "Nidoking",
+    "method": "useItem",
+    "item": "Moon Stone"
+  },
+  "Clefairy": {
+    "evolves_to": "Clefable",
+    "method": "useItem",
+    "item": "Moon Stone"
+  },
+  "Vulpix": {
+    "evolves_to": "Ninetales",
+    "method": "useItem",
+    "item": "Fire Stone"
+  },
+  "Jigglypuff": {
+    "evolves_to": "Wigglytuff",
+    "method": "useItem",
+    "item": "Moon Stone"
+  },
+  "Zubat": {
+    "evolves_to": "Golbat",
+    "level": 22
+  },
+  "Golbat": {
+    "evolves_to": "Crobat",
+    "method": "levelFriendship",
+    "condition": "Happiness"
+  },
+  "Oddish": {
+    "evolves_to": "Gloom",
+    "level": 21
+  },
+  "Gloom": [
+    {
+      "evolves_to": "Vileplume",
+      "method": "useItem",
+      "item": "Leaf Stone"
+    },
+    {
+      "evolves_to": "Bellossom",
+      "method": "useItem",
+      "item": "Sun Stone"
+    }
+  ],
+  "Paras": {
+    "evolves_to": "Parasect",
+    "level": 24
+  },
+  "Venonat": {
+    "evolves_to": "Venomoth",
+    "level": 31
+  },
+  "Diglett": {
+    "evolves_to": "Dugtrio",
+    "level": 26
+  },
+  "Meowth": {
+    "evolves_to": "Persian",
+    "level": 28
+  },
+  "Psyduck": {
+    "evolves_to": "Golduck",
+    "level": 33
+  },
+  "Mankey": {
+    "evolves_to": "Primeape",
+    "level": 28
+  },
+  "Growlithe": {
+    "evolves_to": "Arcanine",
+    "method": "useItem",
+    "item": "Fire Stone"
+  },
+  "Poliwag": {
+    "evolves_to": "Poliwhirl",
+    "level": 25
+  },
+  "Poliwhirl": [
+    {
+      "evolves_to": "Poliwrath",
+      "method": "useItem",
+      "item": "Water Stone"
+    },
+    {
+      "evolves_to": "Politoed",
+      "method": "trade",
+      "item": "Kings Rock"
+    }
+  ],
+  "Abra": {
+    "evolves_to": "Kadabra",
+    "level": 16
+  },
+  "Kadabra": {
+    "evolves_to": "Alakazam",
+    "method": "trade"
+  },
+  "Machop": {
+    "evolves_to": "Machoke",
+    "level": 28
+  },
+  "Machoke": {
+    "evolves_to": "Machamp",
+    "method": "trade"
+  },
+  "Bellsprout": {
+    "evolves_to": "Weepinbell",
+    "level": 21
+  },
+  "Weepinbell": {
+    "evolves_to": "Victreebel",
+    "method": "useItem",
+    "item": "Leaf Stone"
+  },
+  "Tentacool": {
+    "evolves_to": "Tentacruel",
+    "level": 30
+  },
+  "Geodude": {
+    "evolves_to": "Graveler",
+    "level": 25
+  },
+  "Graveler": {
+    "evolves_to": "Golem",
+    "method": "trade"
+  },
+  "Ponyta": {
+    "evolves_to": "Rapidash",
+    "level": 40
+  },
+  "Slowpoke": [
+    {
+      "evolves_to": "Slowbro",
+      "level": 37
+    },
+    {
+      "evolves_to": "Slowking",
+      "method": "trade",
+      "item": "Kings Rock"
+    }
+  ],
+  "Magnemite": {
+    "evolves_to": "Magneton",
+    "level": 30
+  },
+  "Doduo": {
+    "evolves_to": "Dodrio",
+    "level": 31
+  },
+  "Seel": {
+    "evolves_to": "Dewgong",
+    "level": 34
+  },
+  "Grimer": {
+    "evolves_to": "Muk",
+    "level": 38
+  },
+  "Shellder": {
+    "evolves_to": "Cloyster",
+    "method": "useItem",
+    "item": "Water Stone"
+  },
+  "Gastly": {
+    "evolves_to": "Haunter",
+    "level": 25
+  },
+  "Haunter": {
+    "evolves_to": "Gengar",
+    "method": "trade"
+  },
+  "Onix": {
+    "evolves_to": "Steelix",
+    "method": "trade",
+    "item": "Metal Coat"
+  },
+  "Drowzee": {
+    "evolves_to": "Hypno",
+    "level": 26
+  },
+  "Krabby": {
+    "evolves_to": "Kingler",
+    "level": 28
+  },
+  "Voltorb": {
+    "evolves_to": "Electrode",
+    "level": 30
+  },
+  "Exeggcute": {
+    "evolves_to": "Exeggutor",
+    "method": "useItem",
+    "item": "Leaf Stone"
+  },
+  "Cubone": {
+    "evolves_to": "Marowak",
+    "level": 28
+  },
+  "Koffing": {
+    "evolves_to": "Weezing",
+    "level": 35
+  },
+  "Rhyhorn": {
+    "evolves_to": "Rhydon",
+    "level": 42
+  },
+  "Chansey": {
+    "evolves_to": "Blissey",
+    "method": "levelFriendship",
+    "condition": "Happiness"
+  },
+  "Horsea": {
+    "evolves_to": "Seadra",
+    "level": 32
+  },
+  "Seadra": {
+    "evolves_to": "Kingdra",
+    "method": "trade",
+    "item": "Dragon Scale"
+  },
+  "Goldeen": {
+    "evolves_to": "Seaking",
+    "level": 33
+  },
+  "Staryu": {
+    "evolves_to": "Starmie",
+    "method": "useItem",
+    "item": "Water Stone"
+  },
+  "Scyther": {
+    "evolves_to": "Scizor",
+    "method": "trade",
+    "item": "Metal Coat"
+  },
+  "Magikarp": {
+    "evolves_to": "Gyarados",
+    "level": 20
+  },
+  "Eevee": [
+    {
+      "evolves_to": "Jolteon",
+      "method": "useItem",
+      "item": "Thunderstone"
+    },
+    {
+      "evolves_to": "Vaporeon",
+      "method": "useItem",
+      "item": "Water Stone"
+    },
+    {
+      "evolves_to": "Flareon",
+      "method": "useItem",
+      "item": "Fire Stone"
+    },
+    {
+      "evolves_to": "Espeon",
+      "method": "levelFriendship",
+      "condition": "Happiness (Morning/Day)"
+    },
+    {
+      "evolves_to": "Umbreon",
+      "method": "levelFriendship",
+      "condition": "Happiness (Night)"
+    }
+  ],
+  "Porygon": {
+    "evolves_to": "Porygon2",
+    "method": "trade",
+    "item": "Up Grade"
+  },
+  "Omanyte": {
+    "evolves_to": "Omastar",
+    "level": 40
+  },
+  "Kabuto": {
+    "evolves_to": "Kabutops",
+    "level": 40
+  },
+  "Dratini": {
+    "evolves_to": "Dragonair",
+    "level": 30
+  },
+  "Dragonair": {
+    "evolves_to": "Dragonite",
+    "level": 55
+  },
+  "Chikorita": {
+    "evolves_to": "Bayleef",
+    "level": 16
+  },
+  "Bayleef": {
+    "evolves_to": "Meganium",
+    "level": 32
+  },
+  "Cyndaquil": {
+    "evolves_to": "Quilava",
+    "level": 14
+  },
+  "Quilava": {
+    "evolves_to": "Typhlosion",
+    "level": 36
+  },
+  "Totodile": {
+    "evolves_to": "Croconaw",
+    "level": 18
+  },
+  "Croconaw": {
+    "evolves_to": "Feraligatr",
+    "level": 30
+  },
+  "Sentret": {
+    "evolves_to": "Furret",
+    "level": 15
+  },
+  "Hoothoot": {
+    "evolves_to": "Noctowl",
+    "level": 20
+  },
+  "Ledyba": {
+    "evolves_to": "Ledian",
+    "level": 18
+  },
+  "Spinarak": {
+    "evolves_to": "Ariados",
+    "level": 22
+  },
+  "Chinchou": {
+    "evolves_to": "Lanturn",
+    "level": 27
+  },
+  "Pichu": {
+    "evolves_to": "Pikachu",
+    "method": "levelFriendship",
+    "condition": "Happiness"
+  },
+  "Cleffa": {
+    "evolves_to": "Clefairy",
+    "method": "levelFriendship",
+    "condition": "Happiness"
+  },
+  "Igglybuff": {
+    "evolves_to": "Jigglypuff",
+    "method": "levelFriendship",
+    "condition": "Happiness"
+  },
+  "Togepi": {
+    "evolves_to": "Togetic",
+    "method": "levelFriendship",
+    "condition": "Happiness"
+  },
+  "Natu": {
+    "evolves_to": "Xatu",
+    "level": 25
+  },
+  "Mareep": {
+    "evolves_to": "Flaaffy",
+    "level": 15
+  },
+  "Flaaffy": {
+    "evolves_to": "Ampharos",
+    "level": 30
+  },
+  "Marill": {
+    "evolves_to": "Azumarill",
+    "level": 18
+  },
+  "Hoppip": {
+    "evolves_to": "Skiploom",
+    "level": 18
+  },
+  "Skiploom": {
+    "evolves_to": "Jumpluff",
+    "level": 27
+  },
+  "Sunkern": {
+    "evolves_to": "Sunflora",
+    "method": "useItem",
+    "item": "Sun Stone"
+  },
+  "Wooper": {
+    "evolves_to": "Quagsire",
+    "level": 20
+  },
+  "Pineco": {
+    "evolves_to": "Forretress",
+    "level": 31
+  },
+  "Snubbull": {
+    "evolves_to": "Granbull",
+    "level": 23
+  },
+  "Teddiursa": {
+    "evolves_to": "Ursaring",
+    "level": 30
+  },
+  "Slugma": {
+    "evolves_to": "Magcargo",
+    "level": 38
+  },
+  "Swinub": {
+    "evolves_to": "Piloswine",
+    "level": 33
+  },
+  "Remoraid": {
+    "evolves_to": "Octillery",
+    "level": 25
+  },
+  "Houndour": {
+    "evolves_to": "Houndoom",
+    "level": 24
+  },
+  "Phanpy": {
+    "evolves_to": "Donphan",
+    "level": 25
+  },
+  "Tyrogue": [
+    {
+      "evolves_to": "Hitmonchan",
+      "level": 20,
+      "condition": "Atk < Def"
+    },
+    {
+      "evolves_to": "Hitmonlee",
+      "level": 20,
+      "condition": "Atk > Def"
+    },
+    {
+      "evolves_to": "Hitmontop",
+      "level": 20,
+      "condition": "Atk = Def"
+    }
+  ],
+  "Smoochum": {
+    "evolves_to": "Jynx",
+    "level": 30
+  },
+  "Elekid": {
+    "evolves_to": "Electabuzz",
+    "level": 30
+  },
+  "Magby": {
+    "evolves_to": "Magmar",
+    "level": 30
+  },
+  "Larvitar": {
+    "evolves_to": "Pupitar",
+    "level": 30
+  },
+  "Pupitar": {
+    "evolves_to": "Tyranitar",
+    "level": 55
+  }
+}

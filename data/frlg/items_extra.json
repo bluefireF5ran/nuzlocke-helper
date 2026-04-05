@@ -1,0 +1,108 @@
+{
+  "_comment": "Manual item data overlay: overworld pickups, shop items, NPC gifts, and items NOT obtainable from wild Pokemon. Merged into items.json by generate_items_from_decompile.py.",
+
+  "Charcoal": {
+    "effect": "1.1x Fire moves",
+    "location": "Celadon Game Corner Prize (1000 Coins)",
+    "badge_req": 3
+  },
+  "Mystic Water": {
+    "effect": "1.1x Water moves",
+    "location": "Celadon Game Corner Prize (1000 Coins)",
+    "badge_req": 3
+  },
+  "Miracle Seed": {
+    "effect": "1.1x Grass moves",
+    "location": "Celadon Game Corner Prize (1000 Coins)",
+    "badge_req": 3
+  },
+  "Black Glasses": {
+    "effect": "1.1x Dark moves",
+    "location": "Rocket Hideout B3F (hidden)",
+    "badge_req": 3
+  },
+  "Black Belt": {
+    "effect": "1.1x Fighting moves",
+    "location": "Wild Machoke (5% held, Victory Road)",
+    "badge_req": 8
+  },
+  "Silk Scarf": {
+    "effect": "1.1x Normal moves",
+    "location": "Lost Cave (Sevii, Selphy reward)",
+    "badge_req": 8
+  },
+  "Leftovers": {
+    "effect": "Recover 1/16 HP each turn",
+    "location": ["Route 12 (hidden, where Snorlax stood)", "Route 16 (hidden, where Snorlax stood)"],
+    "badge_req": 3
+  },
+  "Quick Claw": {
+    "effect": "20% chance to move first",
+    "location": "Safari Zone warden's house (reward)",
+    "badge_req": 4
+  },
+  "Scope Lens": {
+    "effect": "Boosts critical-hit ratio by 1 stage",
+    "location": "Rocket Warehouse (Sevii Islands, after passwords)",
+    "badge_req": 8
+  },
+  "Shell Bell": {
+    "effect": "Recover 1/8 of damage dealt",
+    "location": "Trainer Tower reward (Sevii Islands)",
+    "badge_req": 8
+  },
+  "Choice Band": {
+    "effect": "1.5x Atk, locked to one move",
+    "location": "Battle Tower prize / trade from RSE",
+    "badge_req": 8,
+    "notes": "Not easily obtainable in normal FRLG play"
+  },
+  "BrightPowder": {
+    "effect": "Opponent's accuracy lowered by 10%",
+    "location": "Trade from RSE / not in FRLG overworld",
+    "badge_req": 8,
+    "notes": "Not obtainable in normal FRLG play"
+  },
+  "King's Rock": {
+    "effect": "10% flinch chance on contact moves",
+    "location": "Sevault Canyon (hidden)",
+    "badge_req": 8
+  },
+  "White Herb": {
+    "effect": "Restores lowered stats once (consumed)",
+    "location": "Trade from RSE / Berry Crush",
+    "badge_req": 8,
+    "notes": "Not easily obtainable in normal FRLG play"
+  },
+  "Macho Brace": {
+    "effect": "2x EVs gained, halves Speed in battle",
+    "location": "Viridian Gym (hidden, after Giovanni)",
+    "badge_req": 8
+  },
+  "Amulet Coin": {
+    "effect": "2x money from trainer battles",
+    "location": "Route 16 Gate (Professor's Aide, 40 Pokedex)",
+    "badge_req": 3
+  },
+  "Soothe Bell": {
+    "effect": "Faster friendship gain",
+    "location": "Pokemon Tower (hidden, Mr. Fuji's spot)",
+    "badge_req": 3
+  },
+  "Metal Coat": {
+    "effect": "1.1x Steel moves",
+    "location": "Memorial Pillar (Sevii Islands)",
+    "badge_req": 8
+  },
+  "Never-Melt Ice": {
+    "effect": "1.1x Ice moves",
+    "location": "Icefall Cave (Sevii Islands)",
+    "badge_req": 8
+  },
+  "Light Ball": {
+    "effect": "2x Pikachu SpA",
+    "location": "Not available in FRLG (Pikachu holds no items in wild)",
+    "badge_req": 99,
+    "notes": "Despite Gen 2/RSE, FRLG Pikachu has itemCommon=NONE itemRare=NONE in decompile"
+  }
+}

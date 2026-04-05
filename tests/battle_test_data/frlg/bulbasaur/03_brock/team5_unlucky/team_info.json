@@ -1,0 +1,247 @@
+{
+  "boss_name": "Brock",
+  "boss_index": 2,
+  "level_cap": 14,
+  "starter": "Bulbasaur",
+  "rival_starter": "Charmander",
+  "quality": "unlucky",
+  "team_id": 5,
+  "seed": 55555,
+  "include_starter": false,
+  "boss_team": [
+    {
+      "name": "Geodude",
+      "level": 12,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "moves": [
+        "Tackle",
+        "Defense Curl"
+      ]
+    },
+    {
+      "name": "Onix",
+      "level": 14,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "moves": [
+        "Tackle",
+        "Bind",
+        "Rock Tomb"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Beedrill",
+      "level": 14,
+      "nature": "Brave",
+      "ivs": {
+        "HP": 7,
+        "Atk": 8,
+        "Def": 12,
+        "Spd": 7,
+        "SpA": 10,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Poison Sting",
+        "Fury Attack"
+      ],
+      "ability": "Swarm",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "01_Beedrill.pk3"
+    },
+    {
+      "species": "Charmander",
+      "level": 14,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 8,
+        "Atk": 10,
+        "Def": 12,
+        "Spd": 13,
+        "SpA": 2,
+        "SpD": 9
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Metal Claw",
+        "Ember",
+        "Growl",
+        "Scratch"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "02_Charmander.pk3"
+    },
+    {
+      "species": "Pidgey",
+      "level": 14,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 7,
+        "Atk": 8,
+        "Def": 4,
+        "Spd": 11,
+        "SpA": 7,
+        "SpD": 3
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Gust",
+        "Quick Attack",
+        "Tackle",
+        "Sand-attack"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "03_Pidgey.pk3"
+    },
+    {
+      "species": "Squirtle",
+      "level": 14,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 2,
+        "Atk": 2,
+        "Def": 7,
+        "Spd": 3,
+        "SpA": 7,
+        "SpD": 3
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Water Gun",
+        "Bubble",
+        "Tail Whip",
+        "Tackle"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "04_Squirtle.pk3"
+    },
+    {
+      "species": "Spearow",
+      "level": 14,
+      "nature": "Brave",
+      "ivs": {
+        "HP": 9,
+        "Atk": 9,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 4
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Peck",
+        "Growl",
+        "Leer",
+        "Fury Attack"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "05_Spearow.pk3"
+    },
+    {
+      "species": "Rattata",
+      "level": 14,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 2,
+        "Atk": 5,
+        "Def": 12,
+        "Spd": 8,
+        "SpA": 6,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Hyper Fang",
+        "Quick Attack",
+        "Tackle",
+        "Tail Whip"
+      ],
+      "ability": "Run Away",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "06_Rattata.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Bulbasaur",
+    "Route 1": "Rattata",
+    "Route 22": "Spearow",
+    "Route 2": "Weedle",
+    "Viridian Forest": "Kakuna"
+  }
+}

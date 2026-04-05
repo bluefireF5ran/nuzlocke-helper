@@ -1,0 +1,314 @@
+{
+  "boss_name": "Koga",
+  "boss_index": 12,
+  "level_cap": 43,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "average",
+  "team_id": 3,
+  "seed": 33333,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Koffing",
+      "level": 37,
+      "types": [
+        "Poison"
+      ],
+      "moves": [
+        "Self Destruct",
+        "Sludge",
+        "Smokescreen",
+        "Toxic"
+      ]
+    },
+    {
+      "name": "Muk",
+      "level": 39,
+      "types": [
+        "Poison"
+      ],
+      "moves": [
+        "Minimize",
+        "Sludge",
+        "Acid Armor",
+        "Toxic"
+      ]
+    },
+    {
+      "name": "Koffing",
+      "level": 37,
+      "types": [
+        "Poison"
+      ],
+      "moves": [
+        "Self Destruct",
+        "Sludge",
+        "Smokescreen",
+        "Toxic"
+      ]
+    },
+    {
+      "name": "Weezing",
+      "level": 43,
+      "types": [
+        "Poison"
+      ],
+      "moves": [
+        "Tackle",
+        "Sludge",
+        "Smokescreen",
+        "Toxic"
+      ]
+    }
+  ],
+  "trainer_items": [
+    "Hyper Potion"
+  ],
+  "party": [
+    {
+      "species": "Charizard",
+      "level": 43,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 14,
+        "Atk": 11,
+        "Def": 20,
+        "Spd": 21,
+        "SpA": 16,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Flamethrower",
+        "Frustration",
+        "Wing Attack",
+        "Dig"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "01_Charizard.pk3"
+    },
+    {
+      "species": "Golbat",
+      "level": 43,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 21,
+        "Atk": 15,
+        "Def": 8,
+        "Spd": 14,
+        "SpA": 18,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Frustration",
+        "Wing Attack",
+        "Shadow Ball",
+        "Screech"
+      ],
+      "ability": "Inner Focus",
+      "types": [
+        "Poison",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "02_Golbat.pk3"
+    },
+    {
+      "species": "Dodrio",
+      "level": 43,
+      "nature": "Lonely",
+      "ivs": {
+        "HP": 22,
+        "Atk": 17,
+        "Def": 17,
+        "Spd": 23,
+        "SpA": 12,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Frustration",
+        "Drill Peck",
+        "Steel Wing",
+        "Double Team"
+      ],
+      "ability": "Run Away",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "03_Dodrio.pk3"
+    },
+    {
+      "species": "Nidorina",
+      "level": 43,
+      "nature": "Docile",
+      "ivs": {
+        "HP": 11,
+        "Atk": 8,
+        "Def": 8,
+        "Spd": 20,
+        "SpA": 15,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Frustration",
+        "Dig",
+        "Thunderbolt",
+        "Ice Beam"
+      ],
+      "ability": "Poison Point",
+      "types": [
+        "Poison"
+      ],
+      "item": null,
+      "filename": "04_Nidorina.pk3"
+    },
+    {
+      "species": "Dragonair",
+      "level": 43,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 13,
+        "Atk": 17,
+        "Def": 13,
+        "Spd": 22,
+        "SpA": 20,
+        "SpD": 9
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Frustration",
+        "Thunder Wave",
+        "Thunderbolt",
+        "Surf"
+      ],
+      "ability": "Shed Skin",
+      "types": [
+        "Dragon"
+      ],
+      "item": null,
+      "filename": "05_Dragonair.pk3"
+    },
+    {
+      "species": "Haunter",
+      "level": 43,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 17,
+        "Atk": 16,
+        "Def": 8,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Psychic",
+        "Thunderbolt",
+        "Hypnosis",
+        "Giga Drain"
+      ],
+      "ability": "Levitate",
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "06_Haunter.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Mankey",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Pikachu",
+    "Route 3": "Pidgey",
+    "Mt. Moon": "Paras",
+    "Route 4": "Ekans",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Oddish",
+    "Route 25": "Oddish",
+    "Route 5": "Meowth",
+    "Route 6": "Meowth",
+    "Route 11": "Spearow",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Rattata",
+    "Route 10": "Voltorb",
+    "Rock Tunnel": "Onix",
+    "Route 7": "Meowth",
+    "Route 8": "Meowth",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Spearow",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Gastly",
+    "Route 12": "Pidgey",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Gloom",
+    "Route 14": "Ditto",
+    "Route 15": "Oddish",
+    "Safari Zone": "Paras",
+    "Route 17": "Spearow",
+    "Route 18": "Doduo",
+    "Route 19": "Tentacool",
+    "Gift: Silph Co. 7F (gift)": "Lapras"
+  }
+}

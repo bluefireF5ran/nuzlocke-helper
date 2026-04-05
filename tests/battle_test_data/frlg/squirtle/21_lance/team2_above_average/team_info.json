@@ -1,0 +1,349 @@
+{
+  "boss_name": "Lance",
+  "boss_index": 20,
+  "level_cap": 60,
+  "starter": "Squirtle",
+  "rival_starter": "Bulbasaur",
+  "quality": "above_average",
+  "team_id": 2,
+  "seed": 22222,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Gyarados",
+      "level": 56,
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "moves": [
+        "Hyper Beam",
+        "Dragon Rage",
+        "Twister",
+        "Bite"
+      ]
+    },
+    {
+      "name": "Dragonair",
+      "level": 54,
+      "types": [
+        "Dragon"
+      ],
+      "moves": [
+        "Hyper Beam",
+        "Safeguard",
+        "Dragon Rage",
+        "Outrage"
+      ]
+    },
+    {
+      "name": "Dragonair",
+      "level": 54,
+      "types": [
+        "Dragon"
+      ],
+      "moves": [
+        "Hyper Beam",
+        "Safeguard",
+        "Thunder Wave",
+        "Outrage"
+      ]
+    },
+    {
+      "name": "Aerodactyl",
+      "level": 58,
+      "types": [
+        "Rock",
+        "Flying"
+      ],
+      "moves": [
+        "Hyper Beam",
+        "Ancient Power",
+        "Wing Attack",
+        "Scary Face"
+      ]
+    },
+    {
+      "name": "Dragonite",
+      "level": 60,
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "moves": [
+        "Hyper Beam",
+        "Safeguard",
+        "Outrage",
+        "Wing Attack"
+      ]
+    }
+  ],
+  "trainer_items": [
+    "Full Restore",
+    "Full Restore"
+  ],
+  "party": [
+    {
+      "species": "Blastoise",
+      "level": 60,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 19,
+        "Atk": 12,
+        "Def": 22,
+        "Spd": 23,
+        "SpA": 19,
+        "SpD": 22
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Toxic",
+        "Surf",
+        "Iron Tail",
+        "Frustration"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "01_Blastoise.pk3"
+    },
+    {
+      "species": "Snorlax",
+      "level": 60,
+      "nature": "Lonely",
+      "ivs": {
+        "HP": 18,
+        "Atk": 30,
+        "Def": 18,
+        "Spd": 15,
+        "SpA": 18,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Yawn",
+        "Frustration",
+        "Thunderbolt",
+        "Earthquake"
+      ],
+      "ability": "Immunity",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "02_Snorlax.pk3"
+    },
+    {
+      "species": "Articuno",
+      "level": 60,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 16,
+        "Atk": 13,
+        "Def": 13,
+        "Spd": 26,
+        "SpA": 22,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Ice Beam",
+        "Frustration",
+        "Water Pulse",
+        "Reflect"
+      ],
+      "ability": "Pressure",
+      "types": [
+        "Ice",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "03_Articuno.pk3"
+    },
+    {
+      "species": "Nidoking",
+      "level": 60,
+      "nature": "Docile",
+      "ivs": {
+        "HP": 20,
+        "Atk": 21,
+        "Def": 16,
+        "Spd": 16,
+        "SpA": 17,
+        "SpD": 21
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Ice Beam",
+        "Thunderbolt",
+        "Earthquake",
+        "Surf"
+      ],
+      "ability": "Poison Point",
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "item": null,
+      "filename": "04_Nidoking.pk3"
+    },
+    {
+      "species": "Zapdos",
+      "level": 60,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 19,
+        "Atk": 11,
+        "Def": 19,
+        "Spd": 18,
+        "SpA": 27,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Thunderbolt",
+        "Thunder Wave",
+        "Drill Peck",
+        "Light Screen"
+      ],
+      "ability": "Pressure",
+      "types": [
+        "Electric",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "05_Zapdos.pk3"
+    },
+    {
+      "species": "Clefable",
+      "level": 60,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 24,
+        "Atk": 19,
+        "Def": 18,
+        "Spd": 23,
+        "SpA": 17,
+        "SpD": 21
+      },
+      "evs": {
+        "HP": 80,
+        "Atk": 80,
+        "Def": 80,
+        "Spd": 80,
+        "SpA": 80,
+        "SpD": 80
+      },
+      "moves": [
+        "Ice Beam",
+        "Thunderbolt",
+        "Frustration",
+        "Flamethrower"
+      ],
+      "ability": "Cute Charm",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "06_Clefable.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Squirtle",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Caterpie",
+    "Viridian Forest": "Caterpie",
+    "Route 3": "Spearow",
+    "Mt. Moon": "Geodude",
+    "Route 4": "Spearow",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Oddish",
+    "Route 25": "Weedle",
+    "Route 5": "Pidgey",
+    "Route 6": "Meowth",
+    "Route 11": "Ekans",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Rattata",
+    "Route 10": "Spearow",
+    "Rock Tunnel": "Geodude",
+    "Route 7": "Meowth",
+    "Route 8": "Growlithe",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Rattata",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Gastly",
+    "Route 12": "Oddish",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Venonat",
+    "Route 14": "Gloom",
+    "Route 15": "Pidgeotto",
+    "Safari Zone": "Venonat",
+    "Route 17": "Doduo",
+    "Route 18": "Rattata",
+    "Route 19": "Tentacool",
+    "Gift: Silph Co. 7F (gift)": "Lapras",
+    "Route 20": "Tentacool",
+    "Seafoam Islands": "Golduck",
+    "Seafoam Islands (static)": "Articuno",
+    "Route 21": "Tangela",
+    "Power Plant": "Voltorb",
+    "Power Plant (static)": "Zapdos",
+    "Pokemon Mansion": "Koffing",
+    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
+    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl",
+    "Kindle Road": "Rapidash",
+    "Treasure Beach": "Tangela",
+    "Mt. Ember": "Machop",
+    "Cape Brink": "Persian",
+    "Bond Bridge": "Pidgeotto",
+    "Berry Forest": "Psyduck",
+    "Gift: Mt. Ember Summit (static Lv50)": "Moltres",
+    "Route 23": "Mankey",
+    "Victory Road": "Machoke",
+    "Victory Road (static)": "Moltres"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "boss_name": "Brock",
+  "boss_index": 2,
+  "level_cap": 14,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "below_average",
+  "team_id": 4,
+  "seed": 44444,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Geodude",
+      "level": 12,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "moves": [
+        "Tackle",
+        "Defense Curl"
+      ]
+    },
+    {
+      "name": "Onix",
+      "level": 14,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "moves": [
+        "Tackle",
+        "Bind",
+        "Rock Tomb"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Charmander",
+      "level": 14,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 5,
+        "Atk": 15,
+        "Def": 8,
+        "Spd": 8,
+        "SpA": 10,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Metal Claw",
+        "Ember",
+        "Growl",
+        "Scratch"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "01_Charmander.pk3"
+    },
+    {
+      "species": "Pidgey",
+      "level": 14,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 17,
+        "Atk": 12,
+        "Def": 15,
+        "Spd": 17,
+        "SpA": 13,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Gust",
+        "Quick Attack",
+        "Tackle",
+        "Sand-attack"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "02_Pidgey.pk3"
+    },
+    {
+      "species": "Butterfree",
+      "level": 14,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 13,
+        "Atk": 2,
+        "Def": 14,
+        "Spd": 14,
+        "SpA": 18,
+        "SpD": 9
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Stun Spore",
+        "Poisonpowder",
+        "Confusion",
+        "Tackle"
+      ],
+      "ability": "Compoundeyes",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "03_Butterfree.pk3"
+    },
+    {
+      "species": "Spearow",
+      "level": 14,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 12,
+        "Atk": 9,
+        "Def": 4,
+        "Spd": 8,
+        "SpA": 11,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Peck",
+        "Growl",
+        "Leer",
+        "Fury Attack"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "04_Spearow.pk3"
+    },
+    {
+      "species": "Rattata",
+      "level": 14,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 10,
+        "Atk": 8,
+        "Def": 4,
+        "Spd": 13,
+        "SpA": 16,
+        "SpD": 5
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Hyper Fang",
+        "Quick Attack",
+        "Tackle",
+        "Tail Whip"
+      ],
+      "ability": "Run Away",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "05_Rattata.pk3"
+    },
+    {
+      "species": "Beedrill",
+      "level": 14,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 13,
+        "Atk": 16,
+        "Def": 5,
+        "Spd": 9,
+        "SpA": 10,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Poison Sting",
+        "Fury Attack"
+      ],
+      "ability": "Swarm",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "06_Beedrill.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Kakuna"
+  }
+}

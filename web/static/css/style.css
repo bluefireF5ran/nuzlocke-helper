@@ -1,0 +1,29 @@
+/* ═══════════════════════════════════════════════════════════════════
+   Nuzlocke Helper — CSS Entry Point
+   All styles are split into modular files loaded in dependency order.
+   DO NOT add styles here — add them to the appropriate module file.
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* 1. Variables, reset, light theme */
+@import url('base.css');
+
+/* 2. Layout: top bar, tabs, cards, grid */
+@import url('layout.css');
+
+/* 3. Reusable components: buttons, modals, toasts, tooltips */
+@import url('components.css');
+
+/* 4. Boss analysis features */
+@import url('boss.css');
+
+/* 5. Route tracker, filters, deep encounters */
+@import url('tracker.css');
+
+/* 6. Coverage, EXP, value, grinding */
+@import url('coverage.css');
+
+/* 7. Battle: MC simulation, E4 prep, replay, team builder */
+@import url('battle.css');
+
+/* 8. Themes, responsive breakpoints, mobile */
+@import url('themes.css');

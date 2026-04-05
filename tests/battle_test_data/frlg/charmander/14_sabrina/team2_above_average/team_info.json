@@ -1,0 +1,326 @@
+{
+  "boss_name": "Sabrina",
+  "boss_index": 13,
+  "level_cap": 43,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "above_average",
+  "team_id": 2,
+  "seed": 22222,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Kadabra",
+      "level": 38,
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Psybeam",
+        "Reflect",
+        "Future Sight",
+        "Calm Mind"
+      ]
+    },
+    {
+      "name": "Mr. Mime",
+      "level": 37,
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Barrier",
+        "Psybeam",
+        "Baton Pass",
+        "Calm Mind"
+      ]
+    },
+    {
+      "name": "Venomoth",
+      "level": 38,
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "moves": [
+        "Psybeam",
+        "Gust",
+        "Leech Life",
+        "Supersonic"
+      ]
+    },
+    {
+      "name": "Alakazam",
+      "level": 43,
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Psychic",
+        "Recover",
+        "Future Sight",
+        "Calm Mind"
+      ]
+    }
+  ],
+  "trainer_items": [
+    "Hyper Potion",
+    "Hyper Potion"
+  ],
+  "party": [
+    {
+      "species": "Charizard",
+      "level": 43,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 14,
+        "Atk": 18,
+        "Def": 17,
+        "Spd": 16,
+        "SpA": 27,
+        "SpD": 21
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Flamethrower",
+        "Wing Attack",
+        "Toxic",
+        "Frustration"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "01_Charizard.pk3"
+    },
+    {
+      "species": "Snorlax",
+      "level": 43,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 14,
+        "Atk": 25,
+        "Def": 20,
+        "Spd": 20,
+        "SpA": 18,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Shadow Ball",
+        "Frustration",
+        "Yawn",
+        "Flamethrower"
+      ],
+      "ability": "Immunity",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "02_Snorlax.pk3"
+    },
+    {
+      "species": "Magneton",
+      "level": 43,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 23,
+        "Atk": 13,
+        "Def": 12,
+        "Spd": 19,
+        "SpA": 17,
+        "SpD": 14
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Thunderbolt",
+        "Thunder Wave",
+        "Reflect",
+        "Toxic"
+      ],
+      "ability": "Magnet Pull",
+      "types": [
+        "Electric",
+        "Steel"
+      ],
+      "item": null,
+      "filename": "03_Magneton.pk3"
+    },
+    {
+      "species": "Slowbro",
+      "level": 43,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 14,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 18,
+        "SpA": 24,
+        "SpD": 21
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Psychic",
+        "Shadow Ball",
+        "Surf",
+        "Flamethrower"
+      ],
+      "ability": "Oblivious",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "04_Slowbro.pk3"
+    },
+    {
+      "species": "Jynx",
+      "level": 43,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 14,
+        "Atk": 18,
+        "Def": 15,
+        "Spd": 23,
+        "SpA": 29,
+        "SpD": 22
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Psychic",
+        "Ice Beam",
+        "Thief",
+        "Shadow Ball"
+      ],
+      "ability": "Oblivious",
+      "types": [
+        "Ice",
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "05_Jynx.pk3"
+    },
+    {
+      "species": "Golem",
+      "level": 43,
+      "nature": "Brave",
+      "ivs": {
+        "HP": 21,
+        "Atk": 27,
+        "Def": 15,
+        "Spd": 24,
+        "SpA": 16,
+        "SpD": 14
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "moves": [
+        "Earthquake",
+        "Rock Throw",
+        "Frustration",
+        "Toxic"
+      ],
+      "ability": "Rock Head",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "item": null,
+      "filename": "06_Golem.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Caterpie",
+    "Viridian Forest": "Caterpie",
+    "Route 3": "Spearow",
+    "Mt. Moon": "Geodude",
+    "Route 4": "Spearow",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Metapod",
+    "Route 25": "Weedle",
+    "Route 5": "Oddish",
+    "Route 6": "Pidgey",
+    "Route 11": "Ekans",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Ekans",
+    "Route 10": "Spearow",
+    "Rock Tunnel": "Zubat",
+    "Route 7": "Pidgey",
+    "Route 8": "Meowth",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Rattata",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Haunter",
+    "Route 12": "Venonat",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Gloom",
+    "Route 14": "Gloom",
+    "Route 15": "Oddish",
+    "Safari Zone": "Paras",
+    "Route 17": "Spearow",
+    "Route 18": "Raticate",
+    "Route 19": "Tentacool",
+    "Gift: Silph Co. 7F (gift)": "Lapras",
+    "Route 20": "Tentacool",
+    "Seafoam Islands": "Psyduck",
+    "Seafoam Islands (static)": "Articuno",
+    "Route 21": "Tangela",
+    "Power Plant": "Magnemite",
+    "Power Plant (static)": "Zapdos",
+    "Pokemon Mansion": "Rattata",
+    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
+    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl"
+  }
+}

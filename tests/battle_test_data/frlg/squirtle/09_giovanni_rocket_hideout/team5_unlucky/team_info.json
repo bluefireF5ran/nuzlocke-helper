@@ -1,0 +1,292 @@
+{
+  "boss_name": "Giovanni - Rocket Hideout",
+  "boss_index": 8,
+  "level_cap": 29,
+  "starter": "Squirtle",
+  "rival_starter": "Bulbasaur",
+  "quality": "unlucky",
+  "team_id": 5,
+  "seed": 55555,
+  "include_starter": false,
+  "boss_team": [
+    {
+      "name": "Onix",
+      "level": 25,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "moves": [
+        "Rock Throw",
+        "Bind",
+        "Rage",
+        "Harden"
+      ]
+    },
+    {
+      "name": "Rhyhorn",
+      "level": 24,
+      "types": [
+        "Ground",
+        "Rock"
+      ],
+      "moves": [
+        "Stomp",
+        "Fury Attack",
+        "Scary Face",
+        "Tail Whip"
+      ]
+    },
+    {
+      "name": "Kangaskhan",
+      "level": 29,
+      "types": [
+        "Normal"
+      ],
+      "moves": [
+        "Fake Out",
+        "Mega Punch",
+        "Bite",
+        "Tail Whip"
+      ]
+    }
+  ],
+  "trainer_items": [
+    "Super Potion",
+    "Super Potion"
+  ],
+  "party": [
+    {
+      "species": "Doduo",
+      "level": 29,
+      "nature": "Brave",
+      "ivs": {
+        "HP": 4,
+        "Atk": 13,
+        "Def": 2,
+        "Spd": 8,
+        "SpA": 9,
+        "SpD": 7
+      },
+      "evs": {
+        "HP": 39,
+        "Atk": 39,
+        "Def": 39,
+        "Spd": 39,
+        "SpA": 38,
+        "SpD": 38
+      },
+      "moves": [
+        "Return",
+        "Peck",
+        "Growl",
+        "Attract"
+      ],
+      "ability": "Run Away",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "01_Doduo.pk3"
+    },
+    {
+      "species": "Voltorb",
+      "level": 29,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 11,
+        "Atk": 0,
+        "Def": 10,
+        "Spd": 13,
+        "SpA": 8,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 39,
+        "Atk": 39,
+        "Def": 39,
+        "Spd": 39,
+        "SpA": 38,
+        "SpD": 38
+      },
+      "moves": [
+        "Thunderbolt",
+        "Light Screen",
+        "Return",
+        "Thief"
+      ],
+      "ability": "Soundproof",
+      "types": [
+        "Electric"
+      ],
+      "item": null,
+      "filename": "02_Voltorb.pk3"
+    },
+    {
+      "species": "Vulpix",
+      "level": 29,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 11,
+        "Atk": 4,
+        "Def": 4,
+        "Spd": 4,
+        "SpA": 15,
+        "SpD": 9
+      },
+      "evs": {
+        "HP": 39,
+        "Atk": 39,
+        "Def": 39,
+        "Spd": 39,
+        "SpA": 38,
+        "SpD": 38
+      },
+      "moves": [
+        "Flamethrower",
+        "Iron Tail",
+        "Return",
+        "Dig"
+      ],
+      "ability": "Flash Fire",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "03_Vulpix.pk3"
+    },
+    {
+      "species": "Beedrill",
+      "level": 29,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 11,
+        "Atk": 15,
+        "Def": 4,
+        "Spd": 13,
+        "SpA": 1,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 39,
+        "Atk": 39,
+        "Def": 39,
+        "Spd": 39,
+        "SpA": 38,
+        "SpD": 38
+      },
+      "moves": [
+        "Brick Break",
+        "Return",
+        "Twineedle",
+        "Focus Energy"
+      ],
+      "ability": "Swarm",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "04_Beedrill.pk3"
+    },
+    {
+      "species": "Pikachu",
+      "level": 29,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 8,
+        "Atk": 8,
+        "Def": 12,
+        "Spd": 8,
+        "SpA": 3,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 39,
+        "Atk": 39,
+        "Def": 39,
+        "Spd": 39,
+        "SpA": 38,
+        "SpD": 38
+      },
+      "moves": [
+        "Brick Break",
+        "Iron Tail",
+        "Thunderbolt",
+        "Return"
+      ],
+      "ability": "Static",
+      "types": [
+        "Electric"
+      ],
+      "item": null,
+      "filename": "05_Pikachu.pk3"
+    },
+    {
+      "species": "Pidgeotto",
+      "level": 29,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 10,
+        "Atk": 14,
+        "Def": 12,
+        "Spd": 6,
+        "SpA": 11,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 39,
+        "Atk": 39,
+        "Def": 39,
+        "Spd": 39,
+        "SpA": 38,
+        "SpD": 38
+      },
+      "moves": [
+        "Return",
+        "Wing Attack",
+        "Sand-attack",
+        "Attract"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "06_Pidgeotto.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Squirtle",
+    "Route 1": "Rattata",
+    "Route 22": "Spearow",
+    "Route 2": "Weedle",
+    "Viridian Forest": "Kakuna",
+    "Route 3": "Nidoran M",
+    "Mt. Moon": "Zubat",
+    "Route 4": "Mankey",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Caterpie",
+    "Route 25": "Weedle",
+    "Route 5": "Pidgey",
+    "Route 6": "Meowth",
+    "Route 11": "Spearow",
+    "Diglett's Cave": "Dugtrio",
+    "Route 9": "Ekans",
+    "Route 10": "Voltorb",
+    "Rock Tunnel": "Zubat",
+    "Route 7": "Pidgey",
+    "Route 8": "Growlithe",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Raticate",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon"
+  }
+}

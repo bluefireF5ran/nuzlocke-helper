@@ -1,0 +1,434 @@
+/* ═══════════════════════════════════════════════════════════════════
+   Responsive — Tablet (≤768px)
+   ═══════════════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  /* Top bar */
+  .top-bar {
+    flex-wrap: wrap; gap: 8px; padding: 8px 12px;
+  }
+  .top-bar-right {
+    flex-wrap: wrap; gap: 8px; width: 100%;
+  }
+  .top-bar h1 { font-size: 12px; }
+
+  /* Tabs */
+  .tab-bar { padding: 0 8px; }
+  .tab { padding: 10px 14px; font-size: 12px; }
+  .tab-content { padding: 12px 10px; }
+
+  /* Cards */
+  .card { padding: 14px 12px; }
+
+  /* Verdict: stack vertically */
+  .verdict-matchup {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .verdict-center { flex-direction: row; gap: 10px; }
+  .verdict-boss-side { align-items: flex-start; text-align: left; }
+  .verdict-boss-info { align-items: flex-start; }
+  .verdict-boss-side .verdict-team-row { justify-content: flex-start; }
+
+  /* Mon grids */
+  .mon-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; }
+  .mon-grid.small { grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); }
+  .mon-card .sprite { width: 56px; height: 56px; }
+
+  /* Tracker */
+  .tracker-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+  .suggestion-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .deep-enc-body { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+
+  /* Speed tiers */
+  .speed-row { grid-template-columns: 28px 80px 1fr 40px; font-size: 12px; }
+
+  /* E4 Team */
+  .e4-team-grid { grid-template-columns: 1fr; }
+  .e4-card-header { gap: 10px; }
+  .e4-sprite { width: 64px; height: 64px; }
+  .e4-species { font-size: 16px; }
+
+  /* E4 Fight header */
+  .e4-fight-header { flex-wrap: wrap; gap: 8px; }
+  .e4-fight-title { flex-wrap: wrap; }
+  .e4-boss-team { flex-wrap: wrap; }
+
+  /* E4 MC panel */
+  .e4-mc-panel { flex-direction: column; align-items: stretch; gap: 10px; }
+
+  /* Coverage */
+  .coverage-grid { grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); }
+
+  /* Prep range */
+  .prep-range-row { gap: 6px; }
+  .prep-select { min-width: 120px; font-size: 12px; }
+
+  /* Graveyard */
+  .graveyard-container { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+
+  /* Catch form */
+  .catch-form { flex-direction: column; align-items: stretch; }
+  .input-text { width: 100%; }
+  .input-number { width: 100%; }
+
+  /* Gauntlet form */
+  .gauntlet-form { flex-direction: column; align-items: stretch; }
+  .gauntlet-form select { min-width: auto; width: 100%; }
+
+  /* Item rows */
+  .item-collect-btn { position: static; transform: none; margin-top: 8px; display: inline-block; }
+
+  /* Plan steps */
+  .step-row { flex-wrap: wrap; gap: 6px; }
+  .step-hp { min-width: auto; flex-direction: row; align-items: center; gap: 6px; }
+  .step-hp-bar { width: 40px; }
+
+  /* MC grid */
+  .mc-grid { grid-template-columns: 1fr; }
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   Responsive — Phone (≤480px)
+   ═══════════════════════════════════════════════════════════════════ */
+@media (max-width: 480px) {
+  /* Top bar */
+  .top-bar { padding: 6px 8px; }
+  .top-bar-left { gap: 8px; }
+  .logo-sprite { width: 32px; height: 32px; }
+  .top-bar h1 { font-size: 10px; letter-spacing: 0; }
+  .trainer-info { font-size: 11px; }
+  .top-bar-right { gap: 6px; }
+
+  /* Tabs: compact, scrollable */
+  .tab { padding: 8px 10px; font-size: 11px; }
+  .tab-content { padding: 8px 6px; }
+
+  /* Cards */
+  .card { padding: 10px 8px; margin-bottom: 10px; border-radius: 8px; }
+  .card h2 { font-size: 9px; margin-bottom: 10px; letter-spacing: 1px; }
+
+  /* Badges */
+  .badges-row { gap: 6px; }
+  .badge-slot { width: 40px; height: 40px; }
+  .badge-slot img { width: 28px; height: 28px; }
+  .badge-name { font-size: 6px; }
+
+  /* Mon grids */
+  .mon-grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; }
+  .mon-grid.small { grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); }
+  .mon-card { padding: 8px; }
+  .mon-card .sprite { width: 48px; height: 48px; }
+  .mon-grid.small .mon-card .sprite { width: 36px; height: 36px; }
+  .mon-card .species { font-size: 11px; }
+  .mon-card .level { font-size: 10px; }
+  .type-badge { font-size: 8px; padding: 1px 5px; }
+
+  /* Verdict */
+  .verdict-text { font-size: 10px; padding: 3px 8px; }
+  .verdict-sprite { width: 32px; height: 32px; }
+  .verdict-mon-name { font-size: 9px; max-width: 48px; }
+  .verdict-vs { font-size: 14px; }
+
+  /* Speed tiers: hide sprite, compact */
+  .speed-row { grid-template-columns: 70px 1fr 36px; gap: 4px; }
+  .speed-sprite { display: none; }
+  .speed-val { font-size: 11px; }
+
+  /* Tracker */
+  .tracker-grid { grid-template-columns: 1fr; }
+  .tracker-card-header { padding: 6px 8px; }
+  .tracker-card-body { padding: 6px 8px; }
+  .tracker-card-actions { flex-wrap: wrap; }
+  .tracker-card-actions .claim-input { width: 100%; }
+  .suggestion-grid { grid-template-columns: 1fr; }
+  .deep-enc-body { grid-template-columns: 1fr; }
+
+  /* Heatmap */
+  .heatmap-sprite { width: 24px; height: 24px; }
+  .heatmap-label { font-size: 10px; }
+
+  /* Plan steps */
+  .plan-header { padding: 10px 10px; }
+  .plan-steps { padding: 8px 10px; }
+  .step-sprite { width: 28px; height: 28px; }
+  .step-action { font-size: 11px; }
+  .step-detail { font-size: 10px; }
+  .step-arrow { font-size: 14px; }
+
+  /* Tier list */
+  .tier-label { width: 28px; min-height: 36px; font-size: 14px; }
+  .tier-sprite { width: 32px; height: 32px; }
+  .tier-species { font-size: 9px; max-width: 48px; }
+
+  /* E4 Team */
+  .e4-sprite { width: 56px; height: 56px; }
+  .e4-species { font-size: 14px; }
+  .e4-subtitle { font-size: 11px; }
+  .e4-item { font-size: 12px; }
+  .e4-move-row { font-size: 11px; }
+
+  /* MC gauge */
+  .mc-gauge-svg { width: 110px; }
+  .mc-gauge-value { font-size: 15px; }
+  .mc-stats-row { gap: 12px; }
+
+  /* EXP */
+  .exp-row { padding: 8px 10px; gap: 8px; }
+  .exp-sprite { width: 32px; height: 32px; }
+  .exp-species { font-size: 12px; }
+
+  /* Value */
+  .value-row { padding: 8px 10px; gap: 8px; }
+  .value-sprite { width: 32px; height: 32px; }
+
+  /* Coverage */
+  .coverage-grid { grid-template-columns: repeat(auto-fill, minmax(75px, 1fr)); gap: 4px; }
+  .cov-cell { padding: 6px 4px; }
+  .cov-cell .cov-type { font-size: 7px; }
+  .cov-cell .cov-detail { font-size: 9px; }
+
+  /* Items */
+  .item-header { flex-direction: column; gap: 2px; }
+  .item-detail { flex-direction: column; gap: 4px; }
+
+  /* Graveyard */
+  .graveyard-container { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+  .grave-card .sprite { width: 48px; height: 48px; }
+
+  /* Gauntlet */
+  .gauntlet-overview-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+
+  /* Catch */
+  .catch-info-grid { grid-template-columns: 1fr; }
+  .catch-prob-table { font-size: 11px; }
+  .catch-prob-table th, .catch-prob-table td { padding: 4px 6px; }
+
+  /* Collapsible sections */
+  .collapsible-header { font-size: 10px; }
+
+  /* Deep encounter analysis */
+  .deep-pick-header { flex-direction: column; gap: 6px; }
+  .deep-pick-scores { flex-direction: row; gap: 8px; }
+
+  /* Modal */
+  .modal { width: 95vw; padding: 16px; }
+
+  /* Buttons */
+  .btn { padding: 6px 12px; font-size: 12px; }
+  .btn-reload { font-size: 11px; padding: 5px 10px; }
+
+  /* Shop search */
+  #shop-search { width: 100%; }
+}
+
+/* ── Responsive: Phase 4 ────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .tracker-filter-bar { flex-direction: column; align-items: stretch; }
+  .filter-select, .filter-input { width: 100%; min-width: 0; }
+  .shopping-row { flex-wrap: wrap; }
+}
+
+/* ── Responsive: Phase 5 ────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .run-summary-grid { grid-template-columns: repeat(2, 1fr); }
+  .death-stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .boss-compare-name { min-width: 80px; font-size: 12px; }
+}
+
+/* ── Responsive: Phase 6 ────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .grinding-row { flex-wrap: wrap; }
+  .grinding-route-name { min-width: 0; }
+}
+
+/* ── Game Theme Color Variants (7.4) ────────────────────────────── */
+[data-game="frlg"] {
+  --accent: #c0392b;
+  --accent-rgb: 192,57,43;
+}
+[data-game="emerald"] {
+  --accent: #27ae60;
+  --accent-rgb: 39,174,96;
+}
+[data-game="crystal"] {
+  --accent: #2980b9;
+  --accent-rgb: 41,128,185;
+}
+[data-game="platinum"] {
+  --accent: #8e9aaf;
+  --accent-rgb: 142,154,175;
+}
+[data-game="hgss"] {
+  --accent: #d4a017;
+  --accent-rgb: 212,160,23;
+}
+[data-game="rs"] {
+  --accent: #e67e22;
+  --accent-rgb: 230,126,34;
+}
+
+/* ── 3.5 Per-Game Theme Accents ──────────────────────────────────── */
+body.game-frlg { --game-accent: #e63946; --game-accent-rgb: 230,57,70; }
+body.game-emerald { --game-accent: #2a9d8f; --game-accent-rgb: 42,157,143; }
+body.game-crystal { --game-accent: #457b9d; --game-accent-rgb: 69,123,157; }
+body.game-rs { --game-accent: #e63946; --game-accent-rgb: 230,57,70; }
+body.game-dp { --game-accent: #7038f8; --game-accent-rgb: 112,56,248; }
+body.game-platinum { --game-accent: #b8b8d0; --game-accent-rgb: 184,184,208; }
+body.game-hgss { --game-accent: #c03028; --game-accent-rgb: 192,48,40; }
+body.game-bw { --game-accent: #444; --game-accent-rgb: 68,68,68; }
+body.game-b2w2 { --game-accent: #7038f8; --game-accent-rgb: 112,56,248; }
+
+/* Apply game accent to key elements */
+body[class*="game-"] .verdict-text.deathless { text-shadow: 0 0 20px rgba(var(--game-accent-rgb), 0.3); }
+body[class*="game-"] .boss-controls .btn-primary {
+  background: var(--game-accent, var(--accent));
+}
+
+/* ── 8.6 Mobile-First Redesign ────────────────────────────────── */
+@media (max-width: 768px) {
+  /* Bottom tab bar for mobile */
+  .tab-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: auto;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    z-index: 100;
+    padding: 0;
+    gap: 0;
+    border-top: 1px solid var(--border);
+    border-bottom: none;
+    background: var(--bg-card);
+  }
+  .tab-bar::-webkit-scrollbar {
+    display: none;
+  }
+  .tab-bar .tab {
+    flex: 0 0 auto;
+    padding: 8px 12px;
+    font-size: 11px;
+    white-space: nowrap;
+    border-bottom: none;
+    border-top: 2px solid transparent;
+  }
+  .tab-bar .tab.active {
+    border-top-color: var(--accent);
+    border-bottom: none;
+  }
+
+  /* Main content needs bottom padding for fixed tab bar */
+  main, .main-content, body {
+    padding-bottom: 60px;
+  }
+
+  /* Top bar responsive */
+  .top-bar {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 6px 10px;
+  }
+  .top-bar-right {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .top-bar h1 {
+    font-size: 14px;
+  }
+  .trainer-info {
+    display: none;
+  }
+
+  /* Cards stack full width */
+  .card {
+    padding: 10px;
+    margin-bottom: 8px;
+  }
+
+  /* Verdict grid stacks */
+  .verdict-matchup {
+    grid-template-columns: 1fr;
+  }
+  .verdict-center {
+    padding: 8px 0;
+  }
+
+  /* MC grid stacks */
+  .mc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Tracker filter bar wraps */
+  .tracker-filter-bar {
+    flex-wrap: wrap;
+  }
+  .filter-select, .filter-input {
+    flex: 1 1 100px;
+    min-width: 80px;
+  }
+
+  /* Team builder responsive */
+  .team-builder-party {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .team-builder-pc-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Replay field stacks */
+  .replay-field {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .replay-vs {
+    text-align: center;
+  }
+
+  /* History timeline compact */
+  .history-entry-party {
+    gap: 2px;
+  }
+  .history-entry-mon {
+    font-size: 11px;
+    padding: 1px 4px;
+  }
+
+  /* Modal full screen on mobile */
+  .modal {
+    width: 95vw;
+    max-height: 90vh;
+    padding: 16px;
+  }
+
+  /* Touch-friendly buttons */
+  .btn {
+    min-height: 36px;
+    min-width: 36px;
+  }
+
+  /* Collapsible cards default collapsed on mobile */
+  .collapsible-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  .collapsible-header.open + .collapsible-body,
+  .collapsible-body.open {
+    max-height: 2000px;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-builder-party {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .team-builder-pc-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .tab-bar .tab {
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+}

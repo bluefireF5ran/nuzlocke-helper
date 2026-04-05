@@ -1,0 +1,126 @@
+NUZLOCKE AI KNOWLEDGE BASE: THE MASTER GUIDE
+
+================================================================================
+PART 1: UNIVERSAL CORE RULES & EVALUATION HEURISTICS
+================================================================================
+
+1. CORE HARDCORE NUZLOCKE RULESET
+* Encounter Rule: Only catch the first Pokémon encountered on every route.
+* Permadeath Rule: If a Pokémon faints, it is considered dead and permanently boxed.
+* Battle Style: Set mode only (no free switches when the opponent's Pokémon faints).
+* Item Restriction: No items from the bag can be used in battle (held items are allowed).
+* Level Cap: Pokémon cannot exceed the level of the next Gym Leader's ace Pokémon.
+* Dupes Clause: The player can skip an encounter if they have already caught that Pokémon or its evolutionary line, allowing for strategic encounter manipulation.
+
+2. UNIVERSAL AI EVALUATION HEURISTICS
+* High Viability Traits: Fast setup sweepers, reliable status spreaders (100% accurate sleep like Spore/Yawn), role compression (can tank and dish out damage), and abilities that bypass RNG (Battle Armor, No Guard).
+* Low Viability Traits: High dependency on late-game trade evolutions (which are often inaccessible), terrible level-up movepools that require highly contested TMs, and hyper-niche usage with massive opportunity costs.
+* Opportunity Cost: A Pokémon is evaluated not just on its own stats, but on what the player loses by catching it. E.g., catching a bad Pokémon in an area that shares a spawn pool with an S-Tier Pokémon drastically lowers the bad Pokémon's value.
+
+
+================================================================================
+PART 2: GAME-SPECIFIC REGIONAL METAS
+================================================================================
+
+3. GENERATION 3: POKEMON EMERALD META
+* Late-Game Dominance: The late game is saturated with Water and Ice-type special attackers. Physical Rock/Ground walls lose almost all viability.
+* Bulky Water Requirements: A good "Bulky Water" type must resist Water and Ice moves (e.g., Walrein, Tentacruel).
+* Electric Utility: Electric-types gain massive value in the late game against Winona, Juan, and Wallace.
+* Tate & Liza Solution: Deterministically solvable by combining Dark-type Pokémon (immunity to Psychic) with Water/Grass types.
+* Speed Boost Bug: The Gen 3 AI assumes Hail is already active if the player's active Pokémon has the Speed Boost ability, causing enemies to skip Hail setup.
+* Mid-Turn Switch AI: When the player kills an opponent's Pokémon, the AI selects its next Pokémon based on which has the most effective move and the least effective typing against the player's active Pokémon.
+
+4. GENERATION 4: HEARTGOLD / SOULSILVER META
+* Encounter Routing is King: Because Johto has a small pool of available Pokémon per route, exploiting the Dupes Clause and Repel Manipulation is mandatory for optimal play.
+* The Repel Trick: Using a Repel with a specific leveled lead Pokémon forces encounters with higher-level Pokémon. E.g., Using a level 16 lead with a Repel on Route 38/39 guarantees a Magnemite (if Rattata is duped out) assuming no Meowth/Snubbull spawns.
+* Time of Day Mechanics: Encounter tables change based on Morning/Day/Night. Catching Zubat or Hoothoot at night is crucial for duping them out of later cave/grass routes.
+* Item Restrictions: Choice Specs are available, but Choice Band is missing/unavailable before the Elite 4. Evolution stones are extremely tedious to acquire (locked behind Pokeathlon minigames), lowering the viability of stone evolutions.
+* Headbutt Trees: Using Headbutt on trees in Azalea Town (after duping other encounters) guarantees Heracross, the best non-legendary physical attacker in the game.
+* Normal & Steel Dominance: Normal types are incredible in the early/mid-game (cheesing Morty's Ghost types). Steel types (Steelix, Scizor, Magneton) are mandatory for pivoting in the late game.
+* Grass & Fighting Types: Generally considered weak in this region due to poor matchups, with Heracross being the major exception.
+
+5. HGSS MAJOR THREAT PROFILES
+* Bugsy (Scyther): Extremely dangerous early threat. Requires Geodude or a fast status inflicter (Butterfree with Sleep Powder).
+* Whitney (Miltank): Fast, bulky, and self-healing. Countered by Geodude (resists Rollout), early Fighting types, or debuffers (Growl, Smokescreen, Screech).
+* Morty (Gengar): Can be entirely cheesed by Normal-type Pokémon with non-Normal moves (e.g., Noctowl, Raticate) due to Ghost immunities.
+* Chuck (Poliwrath/Primeape): Spam uses Double Team. Requires 100% accurate moves (Aerial Ace) or bulky walls (Slowbro, Parasect).
+* Claire (Kingdra): Has no weaknesses except Dragon. Requires Perish Song stall, Leech Seed stall (Exeggutor), or extreme special walls (Dewgong, Lanturn).
+* Kimono Girls: A back-to-back gauntlet of all 5 Eeveelutions. Requires a versatile team that can pivot without healing between battles.
+* Elite 4 (Karen & Lance): Karen's Houndoom is a massive threat requiring a dedicated counter. Lance uses three Dragonites; requires fast Ice Beam users (Starmie, Mamoswine, Tentacruel) or a bulky Steel type to bait non-Dragon moves.
+* Blue (Kanto Gym Leader): Employs a highly competitive, balanced team. Exploitable by using a Choice Specs Fire-type to one-shot Exeggutor and bait predictable switch-ins.
+* Red (Final Boss): Functionally a free fight because his highest-level Pokémon rely on recharge moves (Blast Burn, Frenzy Plant, etc.), giving the player free turns to heal or set up.
+
+6. GENERATION 1 REMAKES: FIRERED / LEAFGREEN META
+* The Elite Four Filter: The entire FRLG tier list is warped around the Elite 4 and Champion. If a Pokémon does not have a specific role in these final five fights, its overall viability drops massively.
+* The Starter Trap: Charmander/Charizard is an active detriment (F-Tier). It struggles against Brock, offers nothing for the Elite 4, and gives the Champion their strongest possible team (Exeggutor and Arcanine). Bulbasaur/Venusaur is the optimal choice (S-Tier) due to Leech Seed/Sleep Powder.
+* Physical/Special Split Absence: Because these are Gen 3 engine games, all Water, Fire, Grass, Electric, Psychic, Ice, Dragon, and Dark moves are Special. All Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost, and Steel moves are Physical. This ruins Pokémon like Gyarados and Kingler, whose massive Attack stats cannot be used with their Water-type STAB.
+* The Secret Power Exploit: The Secret Power TM (70 Base Power, Physical) is infinitely purchasable in Celadon City. This salvages the mid-game for physical attackers with bad learnsets (Pidgeotto, Flareon, Pinsir).
+* In-Game Trade Encounters: Trading NPCs for Pokémon is highly optimal. The traded Mr. Mime (for an Abra bought at the Game Corner) is guaranteed to have a Timid nature (+Speed, -Attack), permanently outspeeding Agatha's Gengars and making it an S-Tier carry.
+* Fire Type Uselessness: Fire types are generally terrible in Kanto. They have very few favorable gym matchups and offer zero utility against the Elite 4.
+
+7. FRLG MAJOR THREAT PROFILES
+* Lorelei: Ice/Water specialist. Her Lapras is a massive run-killer. Requires a strong Electric type (Zapdos, Magneton, Jolteon) or a dedicated counter like Snorlax or Hitmonlee.
+* Bruno: Fighting/Rock specialist. Hitmonlee and Machamp are severe threats. Easily countered by fast Psychic types (Mr. Mime, Starmie, Jynx) or bulky setup sweepers (Scyther).
+* Agatha: Ghost/Poison specialist. Relies heavily on fast Gengars spamming sleep and status. Speed is the most important metric here; you must outspeed her Gengars with a Psychic or Ground type.
+* Lance: Dragon specialist. Carries Aerodactyl, Gyarados, and three Dragonites. Requires Bulky Water types equipped with Ice Beam (Lapras, Dewgong, Vaporeon, Tentacruel) and an Electric type for Gyarados/Aerodactyl.
+* Champion (Rival): Balanced team. Exeggutor, Arcanine, and Alakazam are the biggest hurdles. Requires precise pivoting, pivoting tools (Encore, Screens), and dedicated counters like Snorlax for Alakazam.
+
+
+================================================================================
+PART 3: MOVE EVALUATION & BATTLE LOGIC
+================================================================================
+
+8. NON-DAMAGING MOVES & UTILITY META
+* The Consistency Rule: In a Nuzlocke, consistency is valued above all else. Moves that rely on low accuracy (e.g., Hypnosis, Sing) or RNG (e.g., Confusion, accuracy drops) are considered unviable unless the run is already guaranteed to wipe.
+* Tempo: Using a non-damaging move is an inherent loss of tempo (giving the opponent a free action). A good utility move must definitively regain that tempo on subsequent turns.
+* Defense Boosts vs. Offense Boosts: Purely defensive setup moves (Iron Defense, Amnesia) are generally poor because Critical Hits bypass stat boosts, instantly ending runs. They are only viable on Pokémon with Battle Armor/Shell Armor. Offensive boosts (Swords Dance, Nasty Plot) are highly valued because they mathematically eliminate threats before they can attack.
+
+9. TOP-TIER SETUP & ENABLING MOVES
+* The "Big Three" Setup Sweepers: Dragon Dance, Shell Smash, and Quiver Dance. Quiver Dance is considered the best move in the game due to adding Special Defense bulk.
+* Substitute: Completely breaks AI logic. The AI will frequently target a Substitute with status moves, wasting its turn. It also acts as a shield against unpredictable Critical Hits.
+* Encore: If the player's Pokémon is faster, Encore locks the AI into repeating its last move. Locking an enemy into a non-damaging move guarantees 3+ free turns of setup or safe pivoting.
+* Taunt: Shuts down enemy setup, status spreading, and stalling. Essential for maintaining offensive momentum.
+
+10. STATUS & PASSIVE DAMAGE HEURISTICS
+* 100% Accurate Sleep: Spore and Yawn are top-tier. Spore guarantees immediate safe turns. Yawn forces the AI to either fall asleep or switch.
+* Passive Damage (Toxic / Leech Seed): Toxic enables the entire "Stall" archetype. Leech Seed is universally broken, allowing for massive HP regeneration and safe pivoting.
+* Will-O-Wisp: The burn status halves the opponent's physical Attack. Excellent for crippling physical boss monsters.
+
+11. PIVOTING & SPEED CONTROL
+* Parting Shot: S-Tier pivot move. Drops the opponent's Attack and Special Attack while switching the user out.
+* Negative Priority Teleport (Gen 8+): Forces the user to move last, absorbing the enemy's attack and allowing a frail teammate to enter safely.
+* Redirection (Follow Me / Rage Powder): Exclusively for Double Battles. Forces the AI to waste its turn attacking a bulky support unit while the player's primary attacker sets up.
+
+12. HEALING & SURVIVABILITY 
+* Reliable Recovery: Moves like Recover, Soft-Boiled, and Slack Off are mandatory for bulky Pokémon in Hardcore Nuzlockes.
+* Roost: S-Tier recovery. Temporarily drops the user's Flying typing, fundamentally altering AI targeting calculations mid-turn to dodge Super Effective moves.
+* Protect: The ultimate Swiss Army knife for scouting unknown AI movesets, stalling out weather/field effects, and gaining free Leftovers recovery.
+
+13. HAZARDS & WEATHER
+* Weather Dominance: Rain Dance is the most reliable manual weather to build around because Water types are guaranteed in every run.
+* Entry Hazards: Stealth Rock and Spikes are crucial for breaking enemy Focus Sashes, negating Sturdy, and pushing enemy Pokémon into OHKO ranges.
+
+14. DAMAGING MOVES EVALUATION HEURISTICS
+* Consistency Over Power: Moves with <100% accuracy (e.g., Dynamic Punch, Blizzard) are actively penalized unless combined with accuracy-bypassing abilities (e.g., No Guard).
+* Opportunity Cost & Context: A move's value is heavily tied to *when* it is learned and *who* learns it. 
+* Set Damage Discrepancy: Night Shade is evaluated highly because defensive Ghost-types rely on it consistently. Seismic Toss is evaluated poorly because Fighting-types naturally gain high Attack stats and out-scale it.
+* Vulnerable Charge Turns: Two-turn moves that leave the user on the field to take damage (Skull Bash, Sky Attack) are F-Tier. 
+
+15. S-TIER OFFENSIVE MOVES (GAME BREAKERS)
+* Pre-Damaged Nukes (Flail / Reversal): Dropping a Pokémon's HP to 1 before the fight makes these guaranteed 200 BP moves capable of sweeping bosses.
+* Pre-Status Nukes (Facade): Becomes a 140 BP move when the user is pre-poisoned or pre-burned (ignores the physical Attack drop from Burn).
+* Free Tempo (Fake Out): 40 BP, +3 Priority, 100% Flinch on the user's first turn. Completely neutralizes one enemy in Double Battles.
+* Damage-Pivoting (U-turn, Volt Switch, Flip Turn): Forces the AI to take damage while the player dictates the matchup and safely brings in sweepers.
+
+16. A-TIER OFFENSIVE MOVES (CONSISTENT STAPLES)
+* The Ultimate Splashables (Earthquake, Ice Beam): 100% accurate, excellent offensive typings, and incredibly wide distribution.
+* Max Friendship (Return / Frustration): Scales up to 102 BP with 100% accuracy. Provides reliable, massive damage early-to-mid game.
+* Guaranteed Speed Control (Bulldoze, Low Sweep, Flame Charge, Trailblaze): Applying guaranteed speed manipulation ensures the player dictates the turn order.
+* Acceptable Drawbacks: 120 BP moves with 100% accuracy that lower the user's stats (Close Combat) or cause recoil (Brave Bird, Wood Hammer) mathematically secure OHKOs.
+* Early Game Flinch (Bite): Heavily valued in the early game to hit Ghost types and occasionally steal free turns.
+
+17. B-TIER & C-TIER MOVES (SITUATIONAL / HIGH RISK)
+* Weak Moves with Elite Effects: Ice Shard (Priority), Icy Wind / Struggle Bug (Stat drops), Nuzzle (100% Paralysis).
+* The "Emergency Button" Moves: Explosion and Self-Destruct. Guarantee massive damage on an unbeatable threat and provide a 100% safe switch.
+* Lock-In Moves (Outrage, Petal Dance): Dangerous. Locking the player into an attack surrenders control of the battle to the AI.
+* Recharge Moves (Hyper Beam, Giga Impact): Massive opportunity cost. Giving the opponent a free turn is a run-ending risk unless it guarantees the final KO.

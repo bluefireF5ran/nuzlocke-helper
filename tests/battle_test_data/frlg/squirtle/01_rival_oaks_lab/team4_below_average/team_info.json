@@ -1,0 +1,94 @@
+{
+  "boss_name": "Rival - Oak's Lab",
+  "boss_index": 0,
+  "level_cap": 5,
+  "starter": "Squirtle",
+  "rival_starter": "Bulbasaur",
+  "quality": "below_average",
+  "team_id": 4,
+  "seed": 44444,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Bulbasaur",
+      "level": 5,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "moves": [
+        "Tackle",
+        "Growl"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Squirtle",
+      "level": 5,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 9,
+        "Atk": 13,
+        "Def": 13,
+        "Spd": 8,
+        "SpA": 7,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 7,
+        "Atk": 7,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 6
+      },
+      "moves": [
+        "Tail Whip",
+        "Tackle"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "01_Squirtle.pk3"
+    },
+    {
+      "species": "Bulbasaur",
+      "level": 5,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 14,
+        "Atk": 10,
+        "Def": 6,
+        "Spd": 17,
+        "SpA": 9,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 7,
+        "Atk": 7,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 6
+      },
+      "moves": [
+        "Growl",
+        "Tackle"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "02_Bulbasaur.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Squirtle"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "boss_name": "Rival - Oak's Lab",
+  "boss_index": 0,
+  "level_cap": 5,
+  "starter": "Squirtle",
+  "rival_starter": "Bulbasaur",
+  "quality": "average",
+  "team_id": 3,
+  "seed": 33333,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Bulbasaur",
+      "level": 5,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "moves": [
+        "Tackle",
+        "Growl"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Squirtle",
+      "level": 5,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 14,
+        "Atk": 13,
+        "Def": 12,
+        "Spd": 20,
+        "SpA": 16,
+        "SpD": 9
+      },
+      "evs": {
+        "HP": 7,
+        "Atk": 7,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 6
+      },
+      "moves": [
+        "Tail Whip",
+        "Tackle"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "01_Squirtle.pk3"
+    },
+    {
+      "species": "Bulbasaur",
+      "level": 5,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 10,
+        "Atk": 9,
+        "Def": 14,
+        "Spd": 15,
+        "SpA": 12,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 7,
+        "Atk": 7,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 6
+      },
+      "moves": [
+        "Growl",
+        "Tackle"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "02_Bulbasaur.pk3"
+    },
+    {
+      "species": "Charmander",
+      "level": 5,
+      "nature": "Docile",
+      "ivs": {
+        "HP": 11,
+        "Atk": 12,
+        "Def": 18,
+        "Spd": 21,
+        "SpA": 12,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 7,
+        "Atk": 7,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 6
+      },
+      "moves": [
+        "Growl",
+        "Scratch"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "03_Charmander.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Squirtle"
+  }
+}

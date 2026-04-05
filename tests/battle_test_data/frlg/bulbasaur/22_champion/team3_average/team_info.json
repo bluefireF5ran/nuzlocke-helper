@@ -1,0 +1,364 @@
+{
+  "boss_name": "Champion",
+  "boss_index": 21,
+  "level_cap": 63,
+  "starter": "Bulbasaur",
+  "rival_starter": "Charmander",
+  "quality": "average",
+  "team_id": 3,
+  "seed": 33333,
+  "include_starter": false,
+  "boss_team": [
+    {
+      "name": "Pidgeot",
+      "level": 59,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Aerial Ace",
+        "Feather Dance",
+        "Sand Attack",
+        "Whirlwind"
+      ]
+    },
+    {
+      "name": "Alakazam",
+      "level": 57,
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Psychic",
+        "Future Sight",
+        "Recover",
+        "Reflect"
+      ]
+    },
+    {
+      "name": "Rhydon",
+      "level": 59,
+      "types": [
+        "Ground",
+        "Rock"
+      ],
+      "moves": [
+        "Take Down",
+        "Earthquake",
+        "Rock Tomb",
+        "Scary Face"
+      ]
+    },
+    {
+      "name": "Exeggutor",
+      "level": 59,
+      "types": [
+        "Grass",
+        "Psychic"
+      ],
+      "moves": [
+        "Giga Drain",
+        "Egg Bomb",
+        "Sleep Powder",
+        "Light Screen"
+      ]
+    },
+    {
+      "name": "Gyarados",
+      "level": 61,
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "moves": [
+        "Hydro Pump",
+        "Dragon Rage",
+        "Bite",
+        "Thrash"
+      ]
+    },
+    {
+      "name": "Charizard",
+      "level": 63,
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "moves": [
+        "Fire Blast",
+        "Aerial Ace",
+        "Slash",
+        "Fire Spin"
+      ]
+    }
+  ],
+  "trainer_items": [
+    "Full Restore",
+    "Full Restore",
+    "Full Restore",
+    "Full Restore"
+  ],
+  "party": [
+    {
+      "species": "Electabuzz",
+      "level": 63,
+      "nature": "Docile",
+      "ivs": {
+        "HP": 14,
+        "Atk": 15,
+        "Def": 12,
+        "Spd": 14,
+        "SpA": 13,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 84,
+        "Atk": 84,
+        "Def": 84,
+        "Spd": 84,
+        "SpA": 84,
+        "SpD": 84
+      },
+      "moves": [
+        "Thunderbolt",
+        "Psychic",
+        "Brick Break",
+        "Light Screen"
+      ],
+      "ability": "Static",
+      "types": [
+        "Electric"
+      ],
+      "item": null,
+      "filename": "01_Electabuzz.pk3"
+    },
+    {
+      "species": "Nidorino",
+      "level": 63,
+      "nature": "Brave",
+      "ivs": {
+        "HP": 10,
+        "Atk": 25,
+        "Def": 12,
+        "Spd": 17,
+        "SpA": 18,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 84,
+        "Atk": 84,
+        "Def": 84,
+        "Spd": 84,
+        "SpA": 84,
+        "SpD": 84
+      },
+      "moves": [
+        "Thunderbolt",
+        "Ice Beam",
+        "Sludge Bomb",
+        "Toxic"
+      ],
+      "ability": "Poison Point",
+      "types": [
+        "Poison"
+      ],
+      "item": null,
+      "filename": "02_Nidorino.pk3"
+    },
+    {
+      "species": "Persian",
+      "level": 63,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 11,
+        "Atk": 12,
+        "Def": 10,
+        "Spd": 9,
+        "SpA": 19,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 84,
+        "Atk": 84,
+        "Def": 84,
+        "Spd": 84,
+        "SpA": 84,
+        "SpD": 84
+      },
+      "moves": [
+        "Thunderbolt",
+        "Shadow Ball",
+        "Toxic",
+        "Bite"
+      ],
+      "ability": "Limber",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "03_Persian.pk3"
+    },
+    {
+      "species": "Sandslash",
+      "level": 63,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 9,
+        "Atk": 15,
+        "Def": 11,
+        "Spd": 15,
+        "SpA": 20,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 84,
+        "Atk": 84,
+        "Def": 84,
+        "Spd": 84,
+        "SpA": 84,
+        "SpD": 84
+      },
+      "moves": [
+        "Earthquake",
+        "Toxic",
+        "Brick Break",
+        "Iron Tail"
+      ],
+      "ability": "Sand Veil",
+      "types": [
+        "Ground"
+      ],
+      "item": null,
+      "filename": "04_Sandslash.pk3"
+    },
+    {
+      "species": "Omastar",
+      "level": 63,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 20,
+        "Atk": 14,
+        "Def": 11,
+        "Spd": 10,
+        "SpA": 18,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 84,
+        "Atk": 84,
+        "Def": 84,
+        "Spd": 84,
+        "SpA": 84,
+        "SpD": 84
+      },
+      "moves": [
+        "Surf",
+        "Ice Beam",
+        "Ancientpower",
+        "Toxic"
+      ],
+      "ability": "Swift Swim",
+      "types": [
+        "Rock",
+        "Water"
+      ],
+      "item": null,
+      "filename": "05_Omastar.pk3"
+    },
+    {
+      "species": "Ninetales",
+      "level": 63,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 21,
+        "Atk": 18,
+        "Def": 11,
+        "Spd": 18,
+        "SpA": 15,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 84,
+        "Atk": 84,
+        "Def": 84,
+        "Spd": 84,
+        "SpA": 84,
+        "SpD": 84
+      },
+      "moves": [
+        "Overheat",
+        "Iron Tail",
+        "Frustration",
+        "Toxic"
+      ],
+      "ability": "Flash Fire",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "06_Ninetales.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Bulbasaur",
+    "Route 1": "Rattata",
+    "Route 22": "Mankey",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Pikachu",
+    "Route 3": "Jigglypuff",
+    "Mt. Moon": "Geodude",
+    "Route 4": "Ekans",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Caterpie",
+    "Route 25": "Kakuna",
+    "Route 5": "Meowth",
+    "Route 6": "Meowth",
+    "Route 11": "Ekans",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Rattata",
+    "Route 10": "Voltorb",
+    "Rock Tunnel": "Machop",
+    "Route 7": "Oddish",
+    "Route 8": "Ekans",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Doduo",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Gastly",
+    "Route 12": "Pidgey",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Pidgey",
+    "Route 14": "Ditto",
+    "Route 15": "Pidgeotto",
+    "Safari Zone": "Doduo",
+    "Route 17": "Raticate",
+    "Route 18": "Fearow",
+    "Route 19": "Tentacool",
+    "Gift: Silph Co. 7F (gift)": "Lapras",
+    "Route 20": "Tentacool",
+    "Seafoam Islands": "Zubat",
+    "Seafoam Islands (static)": "Articuno",
+    "Route 21": "Tangela",
+    "Power Plant": "Magnemite",
+    "Power Plant (static)": "Zapdos",
+    "Pokemon Mansion": "Koffing",
+    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
+    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl",
+    "Kindle Road": "Rapidash",
+    "Treasure Beach": "Persian",
+    "Mt. Ember": "Geodude",
+    "Cape Brink": "Golduck",
+    "Bond Bridge": "Oddish",
+    "Berry Forest": "Pidgeotto",
+    "Gift: Mt. Ember Summit (static Lv50)": "Moltres",
+    "Route 23": "Fearow",
+    "Victory Road": "Onix",
+    "Victory Road (static)": "Moltres"
+  }
+}

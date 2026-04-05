@@ -1,0 +1,256 @@
+{
+  "boss_name": "Misty",
+  "boss_index": 4,
+  "level_cap": 21,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "average",
+  "team_id": 3,
+  "seed": 33333,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Staryu",
+      "level": 18,
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Tackle",
+        "Harden",
+        "Recover",
+        "Water Pulse"
+      ]
+    },
+    {
+      "name": "Starmie",
+      "level": 21,
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "moves": [
+        "Swift",
+        "Recover",
+        "Rapid Spin",
+        "Water Pulse"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Charmeleon",
+      "level": 21,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 16,
+        "Atk": 20,
+        "Def": 15,
+        "Spd": 21,
+        "SpA": 23,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Ember",
+        "Secret Power",
+        "Growl",
+        "Metal Claw"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "01_Charmeleon.pk3"
+    },
+    {
+      "species": "Wigglytuff",
+      "level": 21,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 13,
+        "Atk": 14,
+        "Def": 8,
+        "Spd": 14,
+        "SpA": 8,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Secret Power",
+        "Charm",
+        "Sing",
+        "Attract"
+      ],
+      "ability": "Cute Charm",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "02_Wigglytuff.pk3"
+    },
+    {
+      "species": "Alakazam",
+      "level": 21,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 21,
+        "Atk": 19,
+        "Def": 17,
+        "Spd": 17,
+        "SpA": 23,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Psybeam",
+        "Thief",
+        "Attract",
+        "Kinesis"
+      ],
+      "ability": "Synchronize",
+      "types": [
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "03_Alakazam.pk3"
+    },
+    {
+      "species": "Jigglypuff",
+      "level": 21,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 18,
+        "Atk": 15,
+        "Def": 9,
+        "Spd": 16,
+        "SpA": 18,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Secret Power",
+        "Charm",
+        "Sing",
+        "Attract"
+      ],
+      "ability": "Cute Charm",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "04_Jigglypuff.pk3"
+    },
+    {
+      "species": "Paras",
+      "level": 21,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 17,
+        "Atk": 17,
+        "Def": 16,
+        "Spd": 21,
+        "SpA": 15,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Secret Power",
+        "Stun Spore",
+        "Poisonpowder",
+        "Leech Life"
+      ],
+      "ability": "Effect Spore",
+      "types": [
+        "Bug",
+        "Grass"
+      ],
+      "item": null,
+      "filename": "05_Paras.pk3"
+    },
+    {
+      "species": "Ivysaur",
+      "level": 21,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 11,
+        "Atk": 10,
+        "Def": 11,
+        "Spd": 22,
+        "SpA": 25,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "moves": [
+        "Razor Leaf",
+        "Leech Seed",
+        "Sleep Powder",
+        "Poisonpowder"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "06_Ivysaur.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Mankey",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Pikachu",
+    "Route 3": "Pidgey",
+    "Mt. Moon": "Paras",
+    "Route 4": "Ekans",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Oddish",
+    "Route 25": "Oddish"
+  }
+}

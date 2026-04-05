@@ -1,0 +1,212 @@
+{
+  "level_cap": 5,
+  "species_count": 3,
+  "rankings": [
+    {
+      "species": "Charmander",
+      "evolved": "Charmander",
+      "score": 22.7,
+      "best_moveset": [
+        "Growl",
+        "Scratch"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Charmander_Lv5": {
+          "best_move": "Scratch",
+          "score": 18.0
+        },
+        "Squirtle_Lv5": {
+          "best_move": "Scratch",
+          "score": 4.7
+        },
+        "Bulbasaur_Lv5": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Starter",
+      "tier": "S"
+    },
+    {
+      "species": "Squirtle",
+      "evolved": "Squirtle",
+      "score": 22.3,
+      "best_moveset": [
+        "Tail Whip",
+        "Tackle"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Charmander_Lv5": {
+          "best_move": "Tackle",
+          "score": 18.0
+        },
+        "Squirtle_Lv5": {
+          "best_move": "Tackle",
+          "score": 4.3
+        },
+        "Bulbasaur_Lv5": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Starter",
+      "tier": "B"
+    },
+    {
+      "species": "Bulbasaur",
+      "evolved": "Bulbasaur",
+      "score": 18.0,
+      "best_moveset": [
+        "Growl",
+        "Tackle"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Charmander_Lv5": {
+          "best_move": "Tackle",
+          "score": 18.0
+        },
+        "Squirtle_Lv5": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bulbasaur_Lv5": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Starter",
+      "tier": "C"
+    }
+  ],
+  "team_cores": [
+    {
+      "species": [
+        "Squirtle",
+        "Bulbasaur"
+      ],
+      "evolved": [
+        "Squirtle",
+        "Bulbasaur"
+      ],
+      "core_score": 30.3,
+      "combined_coverage": 22.3,
+      "switch_safety": 8,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Charmander",
+        "Bulbasaur"
+      ],
+      "evolved": [
+        "Charmander",
+        "Bulbasaur"
+      ],
+      "core_score": 28.7,
+      "combined_coverage": 22.7,
+      "switch_safety": 6,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Charmander",
+        "Squirtle"
+      ],
+      "evolved": [
+        "Charmander",
+        "Squirtle"
+      ],
+      "core_score": 26.7,
+      "combined_coverage": 22.7,
+      "switch_safety": 4,
+      "shared_weaknesses": []
+    }
+  ],
+  "future_values": {
+    "Squirtle": {
+      "total": 71.5,
+      "bosses": {
+        "Rival - Route 22": 1.5,
+        "Brock": 7.5,
+        "Rival - Cerulean City": 1.5,
+        "Misty": 0.0,
+        "Rival - S.S. Anne": 1.5,
+        "Lt. Surge": -7.0,
+        "Rival - Pokemon Tower": 3.5,
+        "Giovanni - Rocket Hideout": 6.0,
+        "Erika": -12.0,
+        "Rival - Silph Co.": 3.5,
+        "Giovanni - Silph Co.": 7.5,
+        "Koga": 0.0,
+        "Sabrina": 0.0,
+        "Blaine": 18.0,
+        "Giovanni - Viridian Gym": 16.5,
+        "Rival - Route 22 Rematch": 6.5,
+        "Lorelei": 5.0,
+        "Bruno": 6.0,
+        "Agatha": 0.0,
+        "Lance": -0.5,
+        "Champion": 6.5
+      }
+    },
+    "Bulbasaur": {
+      "total": 5.5,
+      "bosses": {
+        "Rival - Route 22": 1.5,
+        "Brock": 7.5,
+        "Rival - Cerulean City": 0.5,
+        "Misty": 7.0,
+        "Rival - S.S. Anne": 0.5,
+        "Lt. Surge": 3.5,
+        "Rival - Pokemon Tower": -2.5,
+        "Giovanni - Rocket Hideout": 6.0,
+        "Erika": 7.0,
+        "Rival - Silph Co.": -8.5,
+        "Giovanni - Silph Co.": 2.0,
+        "Koga": -4.5,
+        "Sabrina": -8.0,
+        "Blaine": -9.0,
+        "Giovanni - Viridian Gym": 10.5,
+        "Rival - Route 22 Rematch": -5.5,
+        "Lorelei": 3.0,
+        "Bruno": 9.5,
+        "Agatha": -7.5,
+        "Lance": -6.0,
+        "Champion": -1.5
+      }
+    },
+    "Charmander": {
+      "total": -48.0,
+      "bosses": {
+        "Rival - Route 22": 1.5,
+        "Brock": -12.5,
+        "Rival - Cerulean City": 1.5,
+        "Misty": -7.5,
+        "Rival - S.S. Anne": 1.5,
+        "Lt. Surge": 0.0,
+        "Rival - Pokemon Tower": 3.5,
+        "Giovanni - Rocket Hideout": -10.0,
+        "Erika": 16.0,
+        "Rival - Silph Co.": 3.5,
+        "Giovanni - Silph Co.": -8.0,
+        "Koga": 0.0,
+        "Sabrina": 4.0,
+        "Blaine": 0.0,
+        "Giovanni - Viridian Gym": -18.5,
+        "Rival - Route 22 Rematch": -1.5,
+        "Lorelei": -0.5,
+        "Bruno": -10.0,
+        "Agatha": 0.0,
+        "Lance": -9.5,
+        "Champion": -1.5
+      }
+    }
+  },
+  "boss_name": "Rival - Oak's Lab"
+}

@@ -1,0 +1,347 @@
+{
+  "boss_name": "Giovanni - Viridian Gym",
+  "boss_index": 15,
+  "level_cap": 50,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "above_average",
+  "team_id": 2,
+  "seed": 22222,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Rhyhorn",
+      "level": 45,
+      "types": [
+        "Ground",
+        "Rock"
+      ],
+      "moves": [
+        "Take Down",
+        "Rock Blast",
+        "Scary Face",
+        "Earthquake"
+      ]
+    },
+    {
+      "name": "Dugtrio",
+      "level": 42,
+      "types": [
+        "Ground"
+      ],
+      "moves": [
+        "Slash",
+        "Sand Tomb",
+        "Mud Slap",
+        "Earthquake"
+      ]
+    },
+    {
+      "name": "Nidoqueen",
+      "level": 44,
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "moves": [
+        "Body Slam",
+        "Double Kick",
+        "Poison Sting",
+        "Earthquake"
+      ]
+    },
+    {
+      "name": "Nidoking",
+      "level": 45,
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "moves": [
+        "Thrash",
+        "Double Kick",
+        "Poison Sting",
+        "Earthquake"
+      ]
+    },
+    {
+      "name": "Rhyhorn",
+      "level": 50,
+      "types": [
+        "Ground",
+        "Rock"
+      ],
+      "moves": [
+        "Take Down",
+        "Rock Blast",
+        "Scary Face",
+        "Earthquake"
+      ]
+    }
+  ],
+  "trainer_items": [
+    "Hyper Potion"
+  ],
+  "party": [
+    {
+      "species": "Charizard",
+      "level": 50,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 19,
+        "Atk": 15,
+        "Def": 21,
+        "Spd": 18,
+        "SpA": 25,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 67,
+        "Atk": 67,
+        "Def": 67,
+        "Spd": 67,
+        "SpA": 66,
+        "SpD": 66
+      },
+      "moves": [
+        "Flamethrower",
+        "Fire Blast",
+        "Brick Break",
+        "Iron Tail"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "01_Charizard.pk3"
+    },
+    {
+      "species": "Starmie",
+      "level": 50,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 24,
+        "Atk": 13,
+        "Def": 17,
+        "Spd": 23,
+        "SpA": 23,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 67,
+        "Atk": 67,
+        "Def": 67,
+        "Spd": 67,
+        "SpA": 66,
+        "SpD": 66
+      },
+      "moves": [
+        "Surf",
+        "Ice Beam",
+        "Psychic",
+        "Thunderbolt"
+      ],
+      "ability": "Illuminate",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "02_Starmie.pk3"
+    },
+    {
+      "species": "Slowbro",
+      "level": 50,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 13,
+        "Atk": 18,
+        "Def": 12,
+        "Spd": 14,
+        "SpA": 21,
+        "SpD": 14
+      },
+      "evs": {
+        "HP": 67,
+        "Atk": 67,
+        "Def": 67,
+        "Spd": 67,
+        "SpA": 66,
+        "SpD": 66
+      },
+      "moves": [
+        "Surf",
+        "Ice Beam",
+        "Psychic",
+        "Brick Break"
+      ],
+      "ability": "Oblivious",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "03_Slowbro.pk3"
+    },
+    {
+      "species": "Exeggutor",
+      "level": 50,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 13,
+        "Atk": 22,
+        "Def": 21,
+        "Spd": 20,
+        "SpA": 19,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 67,
+        "Atk": 67,
+        "Def": 67,
+        "Spd": 67,
+        "SpA": 66,
+        "SpD": 66
+      },
+      "moves": [
+        "Solarbeam",
+        "Psychic",
+        "Light Screen",
+        "Leech Seed"
+      ],
+      "ability": "Chlorophyll",
+      "types": [
+        "Grass",
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "04_Exeggutor.pk3"
+    },
+    {
+      "species": "Blastoise",
+      "level": 50,
+      "nature": "Docile",
+      "ivs": {
+        "HP": 21,
+        "Atk": 20,
+        "Def": 13,
+        "Spd": 25,
+        "SpA": 17,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 67,
+        "Atk": 67,
+        "Def": 67,
+        "Spd": 67,
+        "SpA": 66,
+        "SpD": 66
+      },
+      "moves": [
+        "Surf",
+        "Ice Beam",
+        "Brick Break",
+        "Iron Tail"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "05_Blastoise.pk3"
+    },
+    {
+      "species": "Tangela",
+      "level": 50,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 13,
+        "Atk": 10,
+        "Def": 17,
+        "Spd": 21,
+        "SpA": 19,
+        "SpD": 22
+      },
+      "evs": {
+        "HP": 67,
+        "Atk": 67,
+        "Def": 67,
+        "Spd": 67,
+        "SpA": 66,
+        "SpD": 66
+      },
+      "moves": [
+        "Giga Drain",
+        "Sleep Powder",
+        "Toxic",
+        "Stun Spore"
+      ],
+      "ability": "Chlorophyll",
+      "types": [
+        "Grass"
+      ],
+      "item": null,
+      "filename": "06_Tangela.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Caterpie",
+    "Viridian Forest": "Caterpie",
+    "Route 3": "Spearow",
+    "Mt. Moon": "Geodude",
+    "Route 4": "Spearow",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Metapod",
+    "Route 25": "Weedle",
+    "Route 5": "Oddish",
+    "Route 6": "Pidgey",
+    "Route 11": "Ekans",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Ekans",
+    "Route 10": "Spearow",
+    "Rock Tunnel": "Zubat",
+    "Route 7": "Pidgey",
+    "Route 8": "Meowth",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Rattata",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Haunter",
+    "Route 12": "Venonat",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Gloom",
+    "Route 14": "Gloom",
+    "Route 15": "Oddish",
+    "Safari Zone": "Paras",
+    "Route 17": "Spearow",
+    "Route 18": "Raticate",
+    "Route 19": "Tentacool",
+    "Gift: Silph Co. 7F (gift)": "Lapras",
+    "Route 20": "Tentacool",
+    "Seafoam Islands": "Psyduck",
+    "Seafoam Islands (static)": "Articuno",
+    "Route 21": "Tangela",
+    "Power Plant": "Magnemite",
+    "Power Plant (static)": "Zapdos",
+    "Pokemon Mansion": "Rattata",
+    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
+    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl",
+    "Kindle Road": "Rapidash",
+    "Treasure Beach": "Spearow",
+    "Mt. Ember": "Slugma",
+    "Cape Brink": "Golduck",
+    "Bond Bridge": "Persian",
+    "Berry Forest": "Pidgey",
+    "Gift: Mt. Ember Summit (static Lv50)": "Moltres"
+  }
+}

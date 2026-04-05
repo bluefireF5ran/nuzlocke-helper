@@ -1,0 +1,241 @@
+{
+  "boss_name": "Rival - Route 22",
+  "boss_index": 1,
+  "level_cap": 9,
+  "starter": "Squirtle",
+  "rival_starter": "Bulbasaur",
+  "quality": "above_average",
+  "team_id": 2,
+  "seed": 22222,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Pidgey",
+      "level": 9,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Tackle",
+        "Sand Attack"
+      ]
+    },
+    {
+      "name": "Bulbasaur",
+      "level": 9,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "moves": [
+        "Tackle",
+        "Growl"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Squirtle",
+      "level": 9,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 15,
+        "Atk": 21,
+        "Def": 16,
+        "Spd": 25,
+        "SpA": 20,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Bubble",
+        "Tail Whip",
+        "Tackle"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "01_Squirtle.pk3"
+    },
+    {
+      "species": "Pikachu",
+      "level": 9,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 15,
+        "Atk": 22,
+        "Def": 22,
+        "Spd": 20,
+        "SpA": 14,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Thundershock",
+        "Thunder Wave",
+        "Charm",
+        "Tail Whip"
+      ],
+      "ability": "Static",
+      "types": [
+        "Electric"
+      ],
+      "item": null,
+      "filename": "02_Pikachu.pk3"
+    },
+    {
+      "species": "Bulbasaur",
+      "level": 9,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 22,
+        "Atk": 21,
+        "Def": 19,
+        "Spd": 15,
+        "SpA": 20,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Leech Seed",
+        "Growl",
+        "Tackle"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "03_Bulbasaur.pk3"
+    },
+    {
+      "species": "Rattata",
+      "level": 9,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 14,
+        "Atk": 22,
+        "Def": 17,
+        "Spd": 26,
+        "SpA": 10,
+        "SpD": 18
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Quick Attack",
+        "Tackle",
+        "Tail Whip"
+      ],
+      "ability": "Run Away",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "04_Rattata.pk3"
+    },
+    {
+      "species": "Charmander",
+      "level": 9,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 17,
+        "Atk": 13,
+        "Def": 13,
+        "Spd": 19,
+        "SpA": 13,
+        "SpD": 21
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Ember",
+        "Growl",
+        "Scratch"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "05_Charmander.pk3"
+    },
+    {
+      "species": "Mankey",
+      "level": 9,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 19,
+        "Atk": 25,
+        "Def": 21,
+        "Spd": 25,
+        "SpA": 18,
+        "SpD": 13
+      },
+      "evs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 12,
+        "SpD": 12
+      },
+      "moves": [
+        "Scratch",
+        "Leer",
+        "Low Kick"
+      ],
+      "ability": "Vital Spirit",
+      "types": [
+        "Fighting"
+      ],
+      "item": null,
+      "filename": "06_Mankey.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Squirtle",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Caterpie",
+    "Viridian Forest": "Caterpie"
+  }
+}

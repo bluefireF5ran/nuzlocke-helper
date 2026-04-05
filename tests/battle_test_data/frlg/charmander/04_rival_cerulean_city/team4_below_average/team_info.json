@@ -1,0 +1,277 @@
+{
+  "boss_name": "Rival - Cerulean City",
+  "boss_index": 3,
+  "level_cap": 18,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "below_average",
+  "team_id": 4,
+  "seed": 44444,
+  "include_starter": false,
+  "boss_team": [
+    {
+      "name": "Pidgeotto",
+      "level": 17,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Tackle",
+        "Sand Attack",
+        "Gust",
+        "Quick Attack"
+      ]
+    },
+    {
+      "name": "Abra",
+      "level": 15,
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Teleport"
+      ]
+    },
+    {
+      "name": "Rattata",
+      "level": 15,
+      "types": [
+        "Normal"
+      ],
+      "moves": [
+        "Tackle",
+        "Tail Whip",
+        "Quick Attack"
+      ]
+    },
+    {
+      "name": "Squirtle",
+      "level": 18,
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Tackle",
+        "Tail Whip",
+        "Withdraw",
+        "Water Gun"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Paras",
+      "level": 18,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 11,
+        "Atk": 8,
+        "Def": 8,
+        "Spd": 8,
+        "SpA": 3,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 24,
+        "Atk": 24,
+        "Def": 24,
+        "Spd": 24,
+        "SpA": 24,
+        "SpD": 24
+      },
+      "moves": [
+        "Secret Power",
+        "Stun Spore",
+        "Poisonpowder",
+        "Attract"
+      ],
+      "ability": "Effect Spore",
+      "types": [
+        "Bug",
+        "Grass"
+      ],
+      "item": null,
+      "filename": "01_Paras.pk3"
+    },
+    {
+      "species": "Pidgeotto",
+      "level": 18,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 7,
+        "Atk": 9,
+        "Def": 12,
+        "Spd": 13,
+        "SpA": 14,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 24,
+        "Atk": 24,
+        "Def": 24,
+        "Spd": 24,
+        "SpA": 24,
+        "SpD": 24
+      },
+      "moves": [
+        "Secret Power",
+        "Gust",
+        "Thief",
+        "Sand-attack"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "02_Pidgeotto.pk3"
+    },
+    {
+      "species": "Butterfree",
+      "level": 18,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 4,
+        "Atk": 6,
+        "Def": 15,
+        "Spd": 6,
+        "SpA": 9,
+        "SpD": 7
+      },
+      "evs": {
+        "HP": 24,
+        "Atk": 24,
+        "Def": 24,
+        "Spd": 24,
+        "SpA": 24,
+        "SpD": 24
+      },
+      "moves": [
+        "Confusion",
+        "Sleep Powder",
+        "Stun Spore",
+        "Poisonpowder"
+      ],
+      "ability": "Compoundeyes",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "03_Butterfree.pk3"
+    },
+    {
+      "species": "Jigglypuff",
+      "level": 18,
+      "nature": "Docile",
+      "ivs": {
+        "HP": 15,
+        "Atk": 4,
+        "Def": 12,
+        "Spd": 12,
+        "SpA": 7,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 24,
+        "Atk": 24,
+        "Def": 24,
+        "Spd": 24,
+        "SpA": 24,
+        "SpD": 24
+      },
+      "moves": [
+        "Secret Power",
+        "Charm",
+        "Sing",
+        "Attract"
+      ],
+      "ability": "Cute Charm",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "04_Jigglypuff.pk3"
+    },
+    {
+      "species": "Nidorino",
+      "level": 18,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 12,
+        "Atk": 12,
+        "Def": 5,
+        "Spd": 12,
+        "SpA": 16,
+        "SpD": 14
+      },
+      "evs": {
+        "HP": 24,
+        "Atk": 24,
+        "Def": 24,
+        "Spd": 24,
+        "SpA": 24,
+        "SpD": 24
+      },
+      "moves": [
+        "Secret Power",
+        "Peck",
+        "Double Kick",
+        "Leer"
+      ],
+      "ability": "Poison Point",
+      "types": [
+        "Poison"
+      ],
+      "item": null,
+      "filename": "05_Nidorino.pk3"
+    },
+    {
+      "species": "Pikachu",
+      "level": 18,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 8,
+        "Atk": 13,
+        "Def": 12,
+        "Spd": 15,
+        "SpA": 5,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 24,
+        "Atk": 24,
+        "Def": 24,
+        "Spd": 24,
+        "SpA": 24,
+        "SpD": 24
+      },
+      "moves": [
+        "Thundershock",
+        "Thunder Wave",
+        "Secret Power",
+        "Charm"
+      ],
+      "ability": "Static",
+      "types": [
+        "Electric"
+      ],
+      "item": null,
+      "filename": "06_Pikachu.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Kakuna",
+    "Route 3": "Spearow",
+    "Mt. Moon": "Zubat",
+    "Route 4": "Spearow",
+    "Gift: Mt. Moon Center ($500)": "Magikarp"
+  }
+}

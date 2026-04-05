@@ -1,0 +1,124 @@
+{
+  "boss_name": "Rival - Oak's Lab",
+  "boss_index": 0,
+  "level_cap": 5,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "lucky",
+  "team_id": 1,
+  "seed": 11111,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Squirtle",
+      "level": 5,
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Tackle",
+        "Tail Whip"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Charmander",
+      "level": 5,
+      "nature": "Hardy",
+      "ivs": {
+        "HP": 21,
+        "Atk": 20,
+        "Def": 25,
+        "Spd": 23,
+        "SpA": 16,
+        "SpD": 23
+      },
+      "evs": {
+        "HP": 7,
+        "Atk": 7,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 6
+      },
+      "moves": [
+        "Growl",
+        "Scratch"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "01_Charmander.pk3"
+    },
+    {
+      "species": "Squirtle",
+      "level": 5,
+      "nature": "Docile",
+      "ivs": {
+        "HP": 18,
+        "Atk": 25,
+        "Def": 20,
+        "Spd": 22,
+        "SpA": 20,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 7,
+        "Atk": 7,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 6
+      },
+      "moves": [
+        "Tail Whip",
+        "Tackle"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "02_Squirtle.pk3"
+    },
+    {
+      "species": "Bulbasaur",
+      "level": 5,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 26,
+        "Atk": 22,
+        "Def": 19,
+        "Spd": 26,
+        "SpA": 24,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 7,
+        "Atk": 7,
+        "Def": 7,
+        "Spd": 7,
+        "SpA": 6,
+        "SpD": 6
+      },
+      "moves": [
+        "Growl",
+        "Tackle"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "03_Bulbasaur.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander"
+  }
+}

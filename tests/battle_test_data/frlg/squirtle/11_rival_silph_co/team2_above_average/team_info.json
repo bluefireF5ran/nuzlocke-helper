@@ -1,0 +1,324 @@
+{
+  "boss_name": "Rival - Silph Co.",
+  "boss_index": 10,
+  "level_cap": 40,
+  "starter": "Squirtle",
+  "rival_starter": "Bulbasaur",
+  "quality": "above_average",
+  "team_id": 2,
+  "seed": 22222,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Pidgeot",
+      "level": 37,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Feather Dance",
+        "Quick Attack",
+        "Whirlwind",
+        "Wing Attack"
+      ]
+    },
+    {
+      "name": "Exeggcute",
+      "level": 35,
+      "types": [
+        "Grass",
+        "Psychic"
+      ],
+      "moves": [
+        "Confusion",
+        "Leech Seed",
+        "Poison Powder",
+        "Stun Spore"
+      ]
+    },
+    {
+      "name": "Growlithe",
+      "level": 35,
+      "types": [
+        "Fire"
+      ],
+      "moves": [
+        "Flame Wheel",
+        "Leer",
+        "Odor Sleuth",
+        "Take Down"
+      ]
+    },
+    {
+      "name": "Alakazam",
+      "level": 35,
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Calm Mind",
+        "Future Sight",
+        "Recover",
+        "Reflect"
+      ]
+    },
+    {
+      "name": "Venusaur",
+      "level": 40,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "moves": [
+        "Poison Powder",
+        "Razor Leaf",
+        "Sleep Powder",
+        "Sweet Scent"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Blastoise",
+      "level": 40,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 20,
+        "Atk": 17,
+        "Def": 20,
+        "Spd": 23,
+        "SpA": 12,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Surf",
+        "Ice Beam",
+        "Bite",
+        "Frustration"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "01_Blastoise.pk3"
+    },
+    {
+      "species": "Jolteon",
+      "level": 40,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 18,
+        "Atk": 17,
+        "Def": 18,
+        "Spd": 21,
+        "SpA": 16,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Thunderbolt",
+        "Bite",
+        "Shadow Ball",
+        "Frustration"
+      ],
+      "ability": "Volt Absorb",
+      "types": [
+        "Electric"
+      ],
+      "item": null,
+      "filename": "02_Jolteon.pk3"
+    },
+    {
+      "species": "Snorlax",
+      "level": 40,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 13,
+        "Atk": 20,
+        "Def": 19,
+        "Spd": 20,
+        "SpA": 12,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Shadow Ball",
+        "Thunderbolt",
+        "Ice Beam",
+        "Frustration"
+      ],
+      "ability": "Immunity",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "03_Snorlax.pk3"
+    },
+    {
+      "species": "Golem",
+      "level": 40,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 16,
+        "Atk": 28,
+        "Def": 16,
+        "Spd": 23,
+        "SpA": 13,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Earthquake",
+        "Rock Throw",
+        "Flamethrower",
+        "Frustration"
+      ],
+      "ability": "Rock Head",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "item": null,
+      "filename": "04_Golem.pk3"
+    },
+    {
+      "species": "Mr. Mime",
+      "level": 40,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 13,
+        "Atk": 14,
+        "Def": 17,
+        "Spd": 15,
+        "SpA": 24,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Thunderbolt",
+        "Psychic",
+        "Thief",
+        "Encore"
+      ],
+      "ability": "Soundproof",
+      "types": [
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "05_Mr_Mime.pk3"
+    },
+    {
+      "species": "Electrode",
+      "level": 40,
+      "nature": "Timid",
+      "ivs": {
+        "HP": 17,
+        "Atk": 12,
+        "Def": 18,
+        "Spd": 17,
+        "SpA": 29,
+        "SpD": 18
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Thunderbolt",
+        "Thief",
+        "Light Screen",
+        "Rollout"
+      ],
+      "ability": "Soundproof",
+      "types": [
+        "Electric"
+      ],
+      "item": null,
+      "filename": "06_Electrode.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Squirtle",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Caterpie",
+    "Viridian Forest": "Caterpie",
+    "Route 3": "Spearow",
+    "Mt. Moon": "Geodude",
+    "Route 4": "Spearow",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Oddish",
+    "Route 25": "Weedle",
+    "Route 5": "Pidgey",
+    "Route 6": "Meowth",
+    "Route 11": "Ekans",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Rattata",
+    "Route 10": "Spearow",
+    "Rock Tunnel": "Geodude",
+    "Route 7": "Meowth",
+    "Route 8": "Growlithe",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Rattata",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Gastly",
+    "Route 12": "Oddish",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Venonat",
+    "Route 14": "Gloom",
+    "Route 15": "Pidgeotto",
+    "Safari Zone": "Venonat",
+    "Route 17": "Doduo",
+    "Route 18": "Rattata",
+    "Route 19": "Tentacool"
+  }
+}

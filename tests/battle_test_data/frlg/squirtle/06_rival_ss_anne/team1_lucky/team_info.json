@@ -1,0 +1,286 @@
+{
+  "boss_name": "Rival - S.S. Anne",
+  "boss_index": 5,
+  "level_cap": 24,
+  "starter": "Squirtle",
+  "rival_starter": "Bulbasaur",
+  "quality": "lucky",
+  "team_id": 1,
+  "seed": 11111,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Pidgeotto",
+      "level": 19,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Tackle",
+        "Gust",
+        "Sand Attack",
+        "Quick Attack"
+      ]
+    },
+    {
+      "name": "Raticate",
+      "level": 16,
+      "types": [
+        "Normal"
+      ],
+      "moves": [
+        "Tackle",
+        "Tail Whip",
+        "Quick Attack",
+        "Hyper Fang"
+      ]
+    },
+    {
+      "name": "Kadabra",
+      "level": 18,
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Teleport",
+        "Confusion",
+        "Kinesis",
+        "Disable"
+      ]
+    },
+    {
+      "name": "Ivysaur",
+      "level": 20,
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "moves": [
+        "Vine Whip",
+        "Leech Seed",
+        "Poison Powder",
+        "Sleep Powder"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Wartortle",
+      "level": 24,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 27,
+        "Atk": 19,
+        "Def": 16,
+        "Spd": 21,
+        "SpA": 25,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Water Pulse",
+        "Brick Break",
+        "Tail Whip",
+        "Secret Power"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "01_Wartortle.pk3"
+    },
+    {
+      "species": "Gyarados",
+      "level": 24,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 20,
+        "Atk": 20,
+        "Def": 22,
+        "Spd": 28,
+        "SpA": 24,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Thrash",
+        "Water Pulse",
+        "Bite",
+        "Attract"
+      ],
+      "ability": "Intimidate",
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "02_Gyarados.pk3"
+    },
+    {
+      "species": "Clefable",
+      "level": 24,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 28,
+        "Atk": 20,
+        "Def": 17,
+        "Spd": 22,
+        "SpA": 22,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Brick Break",
+        "Secret Power",
+        "Encore",
+        "Water Pulse"
+      ],
+      "ability": "Cute Charm",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "03_Clefable.pk3"
+    },
+    {
+      "species": "Wigglytuff",
+      "level": 24,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 28,
+        "Atk": 24,
+        "Def": 25,
+        "Spd": 28,
+        "SpA": 16,
+        "SpD": 22
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Brick Break",
+        "Secret Power",
+        "Water Pulse",
+        "Reflect"
+      ],
+      "ability": "Cute Charm",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "04_Wigglytuff.pk3"
+    },
+    {
+      "species": "Sandslash",
+      "level": 24,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 19,
+        "Atk": 28,
+        "Def": 20,
+        "Spd": 30,
+        "SpA": 18,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Brick Break",
+        "Slash",
+        "Dig",
+        "Rock Tomb"
+      ],
+      "ability": "Sand Veil",
+      "types": [
+        "Ground"
+      ],
+      "item": null,
+      "filename": "05_Sandslash.pk3"
+    },
+    {
+      "species": "Alakazam",
+      "level": 24,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 20,
+        "Atk": 20,
+        "Def": 25,
+        "Spd": 27,
+        "SpA": 31,
+        "SpD": 24
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "moves": [
+        "Psybeam",
+        "Reflect",
+        "Thief",
+        "Attract"
+      ],
+      "ability": "Synchronize",
+      "types": [
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "06_Alakazam.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Squirtle",
+    "Route 1": "Rattata",
+    "Route 22": "Mankey",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Kakuna",
+    "Route 3": "Jigglypuff",
+    "Mt. Moon": "Paras",
+    "Route 4": "Mankey",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Abra",
+    "Route 25": "Abra",
+    "Route 5": "Pidgey",
+    "Route 6": "Pidgey",
+    "Route 11": "Ekans",
+    "Diglett's Cave": "Diglett"
+  }
+}

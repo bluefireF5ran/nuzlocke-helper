@@ -1,0 +1,246 @@
+{
+  "boss_name": "Brock",
+  "boss_index": 2,
+  "level_cap": 14,
+  "starter": "Bulbasaur",
+  "rival_starter": "Charmander",
+  "quality": "average",
+  "team_id": 3,
+  "seed": 33333,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Geodude",
+      "level": 12,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "moves": [
+        "Tackle",
+        "Defense Curl"
+      ]
+    },
+    {
+      "name": "Onix",
+      "level": 14,
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "moves": [
+        "Tackle",
+        "Bind",
+        "Rock Tomb"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Bulbasaur",
+      "level": 14,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 22,
+        "Atk": 12,
+        "Def": 16,
+        "Spd": 16,
+        "SpA": 20,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Vine Whip",
+        "Leech Seed",
+        "Growl",
+        "Tackle"
+      ],
+      "ability": "Overgrow",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "01_Bulbasaur.pk3"
+    },
+    {
+      "species": "Rattata",
+      "level": 14,
+      "nature": "Brave",
+      "ivs": {
+        "HP": 18,
+        "Atk": 13,
+        "Def": 17,
+        "Spd": 14,
+        "SpA": 15,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Hyper Fang",
+        "Quick Attack",
+        "Tackle",
+        "Tail Whip"
+      ],
+      "ability": "Run Away",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "02_Rattata.pk3"
+    },
+    {
+      "species": "Mankey",
+      "level": 14,
+      "nature": "Brave",
+      "ivs": {
+        "HP": 19,
+        "Atk": 26,
+        "Def": 17,
+        "Spd": 23,
+        "SpA": 20,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Karate Chop",
+        "Scratch",
+        "Leer",
+        "Low Kick"
+      ],
+      "ability": "Vital Spirit",
+      "types": [
+        "Fighting"
+      ],
+      "item": null,
+      "filename": "03_Mankey.pk3"
+    },
+    {
+      "species": "Squirtle",
+      "level": 14,
+      "nature": "Docile",
+      "ivs": {
+        "HP": 15,
+        "Atk": 17,
+        "Def": 9,
+        "Spd": 9,
+        "SpA": 20,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Water Gun",
+        "Bubble",
+        "Tail Whip",
+        "Tackle"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "04_Squirtle.pk3"
+    },
+    {
+      "species": "Beedrill",
+      "level": 14,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 13,
+        "Atk": 13,
+        "Def": 19,
+        "Spd": 9,
+        "SpA": 15,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Poison Sting",
+        "Fury Attack"
+      ],
+      "ability": "Swarm",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "item": null,
+      "filename": "05_Beedrill.pk3"
+    },
+    {
+      "species": "Charmander",
+      "level": 14,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 20,
+        "Atk": 11,
+        "Def": 18,
+        "Spd": 10,
+        "SpA": 20,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "moves": [
+        "Metal Claw",
+        "Ember",
+        "Growl",
+        "Scratch"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "06_Charmander.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Bulbasaur",
+    "Route 1": "Rattata",
+    "Route 22": "Mankey",
+    "Route 2": "Pidgey",
+    "Viridian Forest": "Pikachu"
+  }
+}

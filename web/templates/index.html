@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuzlocke Helper</title>
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/layout.css">
+  <link rel="stylesheet" href="/static/css/components.css">
+  <link rel="stylesheet" href="/static/css/boss.css">
+  <link rel="stylesheet" href="/static/css/tracker.css">
+  <link rel="stylesheet" href="/static/css/coverage.css">
+  <link rel="stylesheet" href="/static/css/battle.css">
+  <link rel="stylesheet" href="/static/css/themes.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <div class="top-bar-left">
+      <img id="logo-sprite" src="/sprites/pokemon/firered-leafgreen/normal/charizard.png" alt="" class="logo-sprite">
+      <h1 id="app-title">Nuzlocke Helper</h1>
+    </div>
+    <div class="top-bar-right">
+      <select id="game-select" class="game-select" title="Switch game"></select>
+      <button class="theme-toggle" id="theme-toggle" title="Toggle light/dark theme">🌙</button>
+      <div id="version-toggle" class="version-toggle" style="display:none">
+        <button class="version-btn" data-version="firered">FR</button>
+        <button class="version-btn" data-version="leafgreen">LG</button>
+      </div>
+      <span id="trainer-info" class="trainer-info"></span>
+      <button id="btn-reload" class="btn btn-reload" title="Reload save">&#x21bb; Reload</button>
+      <button id="btn-export" class="btn btn-reload" title="Export run report as HTML">&#x1f4c4; Export</button>
+      <span id="save-watch-indicator" class="save-watch-indicator" style="display:none" title="Auto-reload: watching for save changes">
+        <span class="save-watch-dot"></span> Live
+      </span>
+      <!-- Slide-out panel triggers -->
+      <button class="btn btn-icon" id="btn-graveyard-panel" title="Graveyard (G)">☠️</button>
+      <button class="btn btn-icon" id="btn-history-panel" title="Run History (H)">📊</button>
+    </div>
+  </header>
+
+  <!-- Navigation — 5 primary tabs -->
+  <nav class="tab-bar">
+    <button class="tab active" data-tab="dashboard">Dashboard</button>
+    <button class="tab" data-tab="battle">Battle</button>
+    <button class="tab" data-tab="routes">Routes</button>
+    <button class="tab" data-tab="team">Team</button>
+    <button class="tab" data-tab="resources">Resources</button>
+  </nav>
+
+  <!-- ══════════════ Dashboard Tab ══════════════ -->
+  <section id="tab-dashboard" class="tab-content active">
+    <!-- Badges -->
+    <div class="card badges-card">
+      <h2>Badges</h2>
+      <div id="badges-row" class="badges-row"></div>
+    </div>
+
+    <!-- Party -->
+    <div class="card">
+      <h2>Party</h2>
+      <div id="party-grid" class="mon-grid"></div>
+    </div>
+
+    <!-- Level Cap Progress Bar -->
+    <div id="level-cap-card" class="card level-cap-card" style="display:none">
+      <h2>Level Cap</h2>
+      <div id="level-cap-bar-container" class="level-cap-bar-container"></div>
+    </div>
+
+    <!-- Next Boss -->
+    <div class="card boss-preview-card">
+      <h2 id="boss-header">Next Boss</h2>
+      <div id="boss-team-row" class="mon-grid"></div>
+      <button id="btn-analyze" class="btn btn-primary">Analyze Battle</button>
+    </div>
+
+    <!-- Run Summary -->
+    <div id="run-summary-card" class="card run-summary-card" style="display:none">
+      <h2>Run Summary</h2>
+      <div id="run-summary-grid" class="run-summary-grid"></div>
+    </div>
+
+    <!-- PC Box (collapsible) -->
+    <div class="card collapsible-card collapsed" id="pc-box-card">
+      <h2 class="collapsible-header" onclick="this.parentElement.classList.toggle('collapsed')">
+        PC Box <span class="collapse-icon">▾</span>
+      </h2>
+      <div class="collapsible-body">
+        <div id="pc-grid" class="mon-grid small"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ Battle Tab ══════════════ -->
+  <section id="tab-battle" class="tab-content">
+    <div class="boss-controls card">
+      <label for="boss-select">Select Boss:</label>
+      <select id="boss-select"></select>
+      <button id="btn-run-analysis" class="btn btn-primary">Analyze</button>
+      <span id="analysis-loading" class="loading" style="display:none">Computing matchups...</span>
+    </div>
+
+    <!-- Boss Difficulty Comparison -->
+    <div id="boss-compare-card" class="card" style="display:none">
+      <h2>Boss Difficulty Comparison</h2>
+      <div id="boss-compare-list" class="boss-compare-list"></div>
+    </div>
+
+    <!-- ══ Core Results (always shown after analysis) ══ -->
+
+    <!-- Verdict: teams at a glance + fight status -->
+    <div id="verdict-card" class="card verdict-card" style="display:none">
+      <div class="verdict-matchup">
+        <!-- Player team (left) -->
+        <div class="verdict-side verdict-player-side">
+          <h3 class="verdict-side-label">Recommended Roster</h3>
+          <div id="verdict-player-team" class="verdict-team-row"></div>
+        </div>
+        <!-- VS divider + fight status -->
+        <div class="verdict-center">
+          <span id="verdict-text" class="verdict-text"></span>
+          <span class="verdict-vs">VS</span>
+        </div>
+        <!-- Boss team (right) -->
+        <div class="verdict-side verdict-boss-side">
+          <div class="verdict-boss-info">
+            <h3 id="verdict-boss-name" class="verdict-side-label"></h3>
+            <span id="verdict-cap" class="verdict-cap"></span>
+          </div>
+          <div id="verdict-boss-team" class="verdict-team-row"></div>
+        </div>
+      </div>
+      <div id="key-factors-row" class="key-factors-row"></div>
+      <div id="threats-row" class="threats-row"></div>
+    </div>
+
+    <!-- Roster (recommended matchups) -->
+    <div id="roster-section" style="display:none">
+      <h2 class="section-title">Recommended Roster</h2>
+      <div id="roster-grid" class="mon-grid"></div>
+    </div>
+
+    <!-- Battle Plans -->
+    <div id="plans-section" style="display:none">
+      <h2 class="section-title">Battle Plans</h2>
+      <div id="plans-container" class="plans-container"></div>
+    </div>
+
+    <!-- Resource Trade-offs (auto-shown when plans have deaths) -->
+    <div id="tradeoff-section" class="card" style="display:none">
+      <h2>Resource Trade-offs</h2>
+      <div id="tradeoff-cards"></div>
+    </div>
+
+    <!-- ══ Advanced Analysis (collapsible) ══ -->
+    <div class="advanced-analysis-toggle" id="advanced-toggle" style="display:none">
+      <button class="btn btn-advanced-toggle" id="btn-toggle-advanced" onclick="toggleAdvancedAnalysis()">
+        <span class="advanced-toggle-icon">▸</span> Advanced Analysis
+      </button>
+    </div>
+
+    <div class="advanced-analysis-sections" id="advanced-sections" style="display:none">
+      <!-- Monte Carlo Simulation -->
+      <div id="mc-section" class="card" style="display:none">
+        <h2 class="section-title">Combat Simulation <span class="mc-trials"></span></h2>
+        <div class="mc-grid">
+          <div class="mc-gauge-panel">
+            <div class="mc-gauge">
+              <svg viewBox="0 0 120 70" class="mc-gauge-svg">
+                <path d="M10 60 A50 50 0 0 1 110 60" fill="none" stroke="var(--border)" stroke-width="8" stroke-linecap="round"/>
+                <path id="mc-gauge-fill" d="M10 60 A50 50 0 0 1 110 60" fill="none" stroke="var(--safe)" stroke-width="8" stroke-linecap="round" stroke-dasharray="0 157"/>
+              </svg>
+              <div class="mc-gauge-value" id="mc-win-pct">—</div>
+              <div class="mc-gauge-label">Win Rate</div>
+            </div>
+            <div class="mc-stats-row">
+              <div class="mc-stat">
+                <span class="mc-stat-val" id="mc-deaths">—</span>
+                <span class="mc-stat-label">Avg Deaths</span>
+              </div>
+              <div class="mc-stat">
+                <span class="mc-stat-val" id="mc-turns">—</span>
+                <span class="mc-stat-label">Avg Turns</span>
+              </div>
+            </div>
+          </div>
+          <div class="mc-detail-panel">
+            <div class="mc-death-dist">
+              <h3>Death Distribution</h3>
+              <div id="mc-death-bars" class="mc-bar-chart"></div>
+            </div>
+            <div class="mc-moves">
+              <h3>Boss Move Usage</h3>
+              <div id="mc-move-freq" class="mc-move-list"></div>
+            </div>
+          </div>
+        </div>
+        <div class="mc-timeline-wrap">
+          <h3>HP Timeline <span class="mc-timeline-legend">
+            <span class="legend-dot player"></span> Player
+            <span class="legend-dot boss"></span> Boss
+          </span></h3>
+          <canvas id="mc-timeline-canvas" width="700" height="200"></canvas>
+        </div>
+      </div>
+
+      <!-- TM Recommendations (with Resource Economics) -->
+      <div id="tm-section" class="card" style="display:none">
+        <h2>TM Recommendations</h2>
+        <div id="tm-recs"></div>
+      </div>
+
+      <!-- Speed Tiers -->
+      <div id="speed-section" class="card" style="display:none">
+        <h2 class="section-title">Speed Tiers</h2>
+        <div id="speed-grid" class="speed-grid"></div>
+      </div>
+
+      <!-- Coverage Warnings -->
+      <div id="cov-section" class="card" style="display:none">
+        <h2>Coverage Warnings</h2>
+        <ul id="cov-warnings"></ul>
+      </div>
+
+      <!-- Matchup Heatmap -->
+      <div id="heatmap-section" class="card" style="display:none">
+        <h2>Type Matchup Heatmap</h2>
+        <div id="heatmap-grid" class="heatmap-grid"></div>
+      </div>
+
+      <!-- Pre-computed Tier List -->
+      <div id="tier-section" class="card" style="display:none">
+        <h2 class="section-title">
+          Boss Tier List
+          <small id="tier-subtitle">(pre-computed, 0IV/0EV worst case)</small>
+          <button id="tier-toggle-btn" class="tier-toggle-btn" title="Toggle party-aware tiers">Your Tiers</button>
+        </h2>
+        <div id="tier-grid" class="tier-grid"></div>
+      </div>
+
+      <!-- Counter-Pick Suggestions -->
+      <div id="counter-pick-section" class="card" style="display:none">
+        <h2 class="section-title">Top Counter-Picks <small>(obtainable species not on your team)</small></h2>
+        <div id="counter-pick-grid" class="counter-pick-grid"></div>
+      </div>
+
+      <!-- Boss Team Synergy -->
+      <div id="synergy-section" class="card" style="display:none">
+        <h2 class="section-title">Boss Team Synergy</h2>
+        <div id="synergy-content" class="synergy-content"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ Routes Tab ══════════════ -->
+  <section id="tab-routes" class="tab-content">
+    <!-- Priority Catches (promoted to top) -->
+    <div id="route-suggest" class="card" style="display:none">
+      <h2 id="route-suggest-title">Priority Catches</h2>
+      <div id="route-suggest-list"></div>
+    </div>
+
+    <!-- Deep Encounter Analysis (bridge-backed) -->
+    <div id="deep-encounters" class="card" style="display:none">
+      <h2 id="deep-encounters-title">Encounter Analysis</h2>
+      <div id="deep-encounters-loading" class="loading-indicator" style="display:none">
+        <span class="loading-spinner"></span>
+        <span id="deep-encounters-progress">Computing deep encounter analysis...</span>
+      </div>
+      <div id="deep-encounters-gaps"></div>
+      <div id="deep-encounters-sections"></div>
+    </div>
+
+    <!-- Best Encounters per badge stage (fast fallback) -->
+    <div id="best-encounters" class="card" style="display:none">
+      <h2 id="best-encounters-title">Best Encounters</h2>
+      <div id="best-encounters-sections"></div>
+    </div>
+
+    <!-- Full tracker -->
+    <div class="card">
+      <h2>Encounter Tracker</h2>
+      <div id="tracker-filter-bar" class="tracker-filter-bar">
+        <select id="tracker-status-filter" class="form-select filter-select">
+          <option value="all">All Status</option>
+          <option value="open">Open</option>
+          <option value="caught">Caught</option>
+          <option value="claimed">Claimed</option>
+          <option value="duped">Duped</option>
+          <option value="skipped">Skipped</option>
+        </select>
+        <select id="tracker-boss-filter" class="form-select filter-select">
+          <option value="all">All Bosses</option>
+        </select>
+        <input type="text" id="tracker-search" class="form-input filter-input" placeholder="Search route or species…">
+        <span id="tracker-filter-count" class="tracker-filter-count"></span>
+      </div>
+      <div id="tracker-list" class="tracker-list"></div>
+    </div>
+
+    <!-- Progression Chain -->
+    <div class="card" id="progression-card" style="display:none">
+      <h2 class="collapsible-header" onclick="this.parentElement.classList.toggle('collapsed')">
+        Progression Chain <span class="collapse-icon">▾</span>
+      </h2>
+      <div class="collapsible-body">
+        <p class="text-dim">HM unlock order and route access</p>
+        <div id="progression-chain"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ Team Tab ══════════════ -->
+  <section id="tab-team" class="tab-content">
+    <!-- Sub-navigation for Team sections -->
+    <div class="sub-toggle">
+      <button class="sub-tab active" data-sub="team-composition">Composition</button>
+      <button class="sub-tab" data-sub="team-coverage">Coverage</button>
+      <button class="sub-tab" data-sub="team-exp">EXP & Value</button>
+      <button class="sub-tab" data-sub="team-e4prep">E4 Prep</button>
+      <button class="sub-tab" data-sub="team-planner">Move Planner</button>
+    </div>
+
+    <!-- ── Composition Sub-tab ── -->
+    <div id="sub-team-composition" class="sub-content active">
+      <div class="card">
+        <h2>Team Builder</h2>
+        <p class="text-dim" style="margin-bottom:12px">Experiment with team compositions. Drag to reorder, click to swap.</p>
+        <div id="team-builder-party" class="team-builder-party"></div>
+        <div id="team-builder-pc" class="team-builder-pc" style="display:none">
+          <h3 style="margin:12px 0 8px">PC Box</h3>
+          <div id="team-builder-pc-grid" class="team-builder-pc-grid"></div>
+        </div>
+      </div>
+      <div class="card" id="team-builder-coverage" style="display:none">
+        <h2>Team Coverage</h2>
+        <div id="team-builder-cov-grid" class="cov-grid"></div>
+      </div>
+      <div class="card" id="team-builder-warnings" style="display:none">
+        <h2>Coverage Warnings</h2>
+        <div id="team-builder-warn-list"></div>
+      </div>
+    </div>
+
+    <!-- ── Coverage Sub-tab ── -->
+    <div id="sub-team-coverage" class="sub-content">
+      <div class="card">
+        <h2>Defensive Coverage</h2>
+        <p class="text-dim" id="cov-party-summary"></p>
+        <div id="cov-defensive" class="coverage-grid"></div>
+      </div>
+      <div class="card" id="cov-double-weak-card" style="display:none">
+        <h2>Double Weaknesses</h2>
+        <div id="cov-double-weaknesses"></div>
+      </div>
+      <div class="card">
+        <h2>Offensive Coverage</h2>
+        <div id="cov-offensive" class="coverage-grid"></div>
+      </div>
+      <div class="card" id="cov-mon-card">
+        <h2>Per-Pokémon Contribution</h2>
+        <p class="text-dim" style="font-size:11px;margin-bottom:8px">Toggle "Evolved?" to preview coverage changes</p>
+        <div id="cov-per-mon"></div>
+      </div>
+    </div>
+
+    <!-- ── EXP & Value Sub-tab ── -->
+    <div id="sub-team-exp" class="sub-content">
+      <div class="card">
+        <h2 id="exp-header">EXP Advisor</h2>
+        <div id="exp-list" class="exp-list"></div>
+      </div>
+      <div id="grinding-card" class="card" style="display:none">
+        <h2>🔥 Best Grinding Spots</h2>
+        <div id="grinding-list" class="grinding-list"></div>
+      </div>
+      <div class="card">
+        <h2 id="value-header">Future Value</h2>
+        <div id="value-list" class="value-list"></div>
+      </div>
+      <div class="card" id="sack-card" style="display:none">
+        <h2>Sack Recommendation</h2>
+        <div id="sack-rec"></div>
+      </div>
+    </div>
+
+    <!-- ── E4 Prep Sub-tab ── -->
+    <div id="sub-team-e4prep" class="sub-content">
+      <!-- Boss Range Selector -->
+      <div class="card prep-range-card">
+        <div class="prep-range-row">
+          <label class="prep-label">From</label>
+          <select id="prep-from" class="prep-select"></select>
+          <label class="prep-label">Through</label>
+          <select id="prep-through" class="prep-select"></select>
+          <button id="prep-run" class="btn btn-primary">Optimize</button>
+          <button id="prep-e4" class="btn btn-secondary" title="E4 + Champion only">E4 Only</button>
+        </div>
+      </div>
+
+      <div id="e4-loading" class="loading-indicator" style="display:none">
+        <div class="loading-spinner"></div>
+        <span id="e4-progress">Analyzing matchups...</span>
+        <div id="prep-bar" class="prep-progress-bar" style="display:none">
+          <div id="prep-bar-fill" class="prep-progress-fill"></div>
+        </div>
+      </div>
+
+      <!-- Team Showcase -->
+      <div id="e4-team-section" style="display:none">
+        <div class="card">
+          <div class="e4-team-header">
+            <h2>Optimal E4 Team</h2>
+            <button id="e4-copy-paste" class="paste-btn" title="Copy PokePaste">📋 Copy PokePaste</button>
+          </div>
+          <div id="e4-summary" class="e4-summary"></div>
+          <div id="e4-team-grid" class="e4-team-grid"></div>
+        </div>
+      </div>
+
+      <!-- Fight Plans -->
+      <div id="e4-fights-section" style="display:none">
+        <h2 class="section-title">Fight-by-Fight Plans</h2>
+        <div id="e4-fights-container"></div>
+      </div>
+
+      <!-- Preparation Checklist -->
+      <div id="e4-checklist-section" style="display:none">
+        <div class="card">
+          <h2>Preparation Checklist</h2>
+          <div id="e4-checklist"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Move Planner Sub-tab ── -->
+    <div id="sub-team-planner" class="sub-content">
+      <div class="card">
+        <h2>What-If Move Planner</h2>
+        <p class="text-dim" style="margin-bottom:12px">Preview how teaching a move changes your boss matchups before committing a TM or tutor.</p>
+        <div id="move-planner-content"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ Resources Tab ══════════════ -->
+  <section id="tab-resources" class="tab-content">
+    <!-- Item Recommendations -->
+    <div class="card">
+      <h2 id="items-title">Item Recommendations</h2>
+      <div id="items-progress" class="items-progress" style="display:none">
+        <div class="items-progress-bar">
+          <div id="items-progress-fill" class="items-progress-fill"></div>
+        </div>
+        <span id="items-progress-text" class="items-progress-text"></span>
+      </div>
+      <div id="items-held" class="items-section"></div>
+    </div>
+
+    <!-- Evolution Stones -->
+    <div class="card">
+      <h2>Evolution Stones</h2>
+      <div id="items-stones" class="items-section"></div>
+    </div>
+
+    <!-- Shopping List -->
+    <div id="shopping-list-card" class="card" style="display:none">
+      <h2 class="collapsible-header" data-collapse-id="shopping-list" onclick="toggleCollapse('shopping-list', this.parentElement)">
+        🛒 Shopping List <span class="collapse-icon">▾</span>
+      </h2>
+      <div class="collapsible-body">
+        <div id="shopping-list-content"></div>
+      </div>
+    </div>
+
+    <!-- Gauntlet Planner -->
+    <div class="card collapsible-card collapsed" id="gauntlet-wrapper">
+      <h2 class="collapsible-header" onclick="this.parentElement.classList.toggle('collapsed')">
+        Gauntlet Planner <span class="collapse-icon">▾</span>
+      </h2>
+      <div class="collapsible-body">
+        <div class="gauntlet-form" style="margin-bottom:12px">
+          <select id="gauntlet-select"><option value="">Select a section...</option></select>
+          <button id="btn-gauntlet" class="btn btn-primary">Analyze</button>
+          <span id="gauntlet-loading" class="loading" style="display:none">Analyzing...</span>
+        </div>
+        <div id="gauntlet-results" style="display:none">
+          <div class="card" style="margin-top:12px">
+            <h2 id="gauntlet-header">Section Overview</h2>
+            <div id="gauntlet-overview"></div>
+          </div>
+          <div class="card">
+            <h2>Threats</h2>
+            <div id="gauntlet-threats"></div>
+          </div>
+          <div class="card">
+            <h2>Team Fitness</h2>
+            <div id="gauntlet-team"></div>
+          </div>
+          <div class="card" id="gauntlet-pc-card" style="display:none">
+            <h2>PC Swap Options</h2>
+            <p class="text-dim">Boxed Pokémon that could help in this section</p>
+            <div id="gauntlet-pc"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Catch Calculator -->
+    <div class="card collapsible-card collapsed" id="catch-wrapper">
+      <h2 class="collapsible-header" onclick="this.parentElement.classList.toggle('collapsed')">
+        Catch Calculator <span class="collapse-icon">▾</span>
+      </h2>
+      <div class="collapsible-body">
+        <div class="catch-form" style="margin-bottom:12px">
+          <input id="catch-species" type="text" placeholder="Species name..." class="input-text" list="species-list" autocomplete="off">
+          <datalist id="species-list"></datalist>
+          <input id="catch-level" type="number" placeholder="Level" min="1" max="100" class="input-number">
+          <input id="catch-turns" type="number" placeholder="Turns (Timer Ball)" min="0" max="99" class="input-number" title="Turns elapsed for Timer Ball calculation (0-99)">
+          <button id="btn-catch" class="btn btn-primary">Calculate</button>
+          <span id="catch-loading" class="loading" style="display:none">Calculating...</span>
+        </div>
+        <div id="catch-results" style="display:none">
+          <div class="card" style="margin-top:12px">
+            <h2 id="catch-target-header">Target</h2>
+            <div id="catch-info"></div>
+          </div>
+          <div class="card">
+            <h2>Weaken Options</h2>
+            <div id="catch-weaken"></div>
+          </div>
+          <div class="card">
+            <h2>Status Options</h2>
+            <div id="catch-status"></div>
+          </div>
+          <div class="card">
+            <h2>Catch Probabilities</h2>
+            <div id="catch-table"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shop Inventories -->
+    <div class="card" id="shops-card" style="display:none">
+      <h2 class="collapsible-header" data-collapse-id="shops" onclick="toggleCollapse('shops', this.parentElement)">
+        Shop Inventories <span class="collapse-icon">▾</span>
+      </h2>
+      <div class="collapsible-body">
+        <input type="text" id="shop-search" class="form-input" placeholder="Search items or locations..." style="margin-bottom:8px">
+        <div id="shops-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ Slide-out: Graveyard ══════════════ -->
+  <div id="graveyard-panel" class="slide-panel">
+    <div class="slide-panel-header">
+      <h2>☠ Graveyard</h2>
+      <button class="btn btn-icon slide-panel-close" onclick="closePanel('graveyard-panel')">&times;</button>
+    </div>
+    <div class="slide-panel-body">
+      <div id="death-stats-card" class="card death-stats-card" style="display:none">
+        <h2>Death Statistics</h2>
+        <div id="death-stats-grid" class="death-stats-grid"></div>
+        <div id="death-prevention" class="death-prevention" style="display:none"></div>
+      </div>
+      <div class="card">
+        <div class="graveyard-header">
+          <h2>Graveyard</h2>
+          <button id="btn-record-death" class="btn btn-primary" style="font-size:12px">☠ Record Death</button>
+        </div>
+        <div id="graveyard-container" class="graveyard-container"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ Slide-out: History ══════════════ -->
+  <div id="history-panel" class="slide-panel slide-panel-right">
+    <div class="slide-panel-header">
+      <h2>📊 Run History</h2>
+      <button class="btn btn-icon slide-panel-close" onclick="closePanel('history-panel')">&times;</button>
+    </div>
+    <div class="slide-panel-body">
+      <div class="card">
+        <h2>Run Timeline</h2>
+        <div id="history-timeline" class="history-timeline"></div>
+        <div id="history-empty" class="empty-state" style="display:none">
+          <div class="empty-icon">📊</div>
+          <div class="empty-title">No History Yet</div>
+          <div class="empty-desc">Team snapshots are recorded each time you reload your save file.</div>
+        </div>
+      </div>
+      <div class="card" id="history-stats-card" style="display:none">
+        <h2>Run Statistics</h2>
+        <div id="history-stats-grid" class="death-stats-grid"></div>
+      </div>
+      <div class="card" id="history-events-card" style="display:none">
+        <h2>Key Events</h2>
+        <div id="history-events-list" class="history-events-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel backdrop overlay -->
+  <div id="panel-backdrop" class="panel-backdrop" onclick="closeAllPanels()"></div>
+
+  <!-- Death Recording Modal -->
+  <div id="death-modal" class="modal-overlay">
+    <div class="modal">
+      <h2>☠ Record Death</h2>
+      <div class="modal-field">
+        <label for="death-species">Pokémon</label>
+        <select id="death-species"></select>
+      </div>
+      <div class="modal-field">
+        <label for="death-cause">Cause of Death</label>
+        <input id="death-cause" type="text" placeholder="e.g. Misty's Starmie Water Pulse crit">
+      </div>
+      <div class="modal-actions">
+        <button id="btn-death-cancel" class="btn" style="background:var(--bg-card-alt);color:var(--text-dim)">Cancel</button>
+        <button id="btn-death-confirm" class="btn btn-primary">Confirm Death</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Keyboard Shortcuts Help Modal -->
+  <div id="shortcuts-modal" class="modal-overlay">
+    <div class="modal modal-sm">
+      <h2>⌨ Keyboard Shortcuts</h2>
+      <div class="shortcuts-list">
+        <div class="shortcut-row"><kbd>1</kbd>–<kbd>5</kbd> <span>Switch to tab N</span></div>
+        <div class="shortcut-row"><kbd>R</kbd> <span>Reload save file</span></div>
+        <div class="shortcut-row"><kbd>B</kbd> <span>Jump to Battle tab</span></div>
+        <div class="shortcut-row"><kbd>G</kbd> <span>Open Graveyard panel</span></div>
+        <div class="shortcut-row"><kbd>H</kbd> <span>Open History panel</span></div>
+        <div class="shortcut-row"><kbd>A</kbd> <span>Toggle Advanced Analysis</span></div>
+        <div class="shortcut-row"><kbd>Esc</kbd> <span>Close modal / panel / help</span></div>
+        <div class="shortcut-row"><kbd>?</kbd> <span>Show this help</span></div>
+      </div>
+      <div class="modal-actions">
+        <button id="btn-shortcuts-close" class="btn btn-primary">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Tooltip -->
+  <div id="tooltip" class="tooltip"></div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

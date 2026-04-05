@@ -1,0 +1,312 @@
+{
+  "boss_name": "Rival - Pokemon Tower",
+  "boss_index": 7,
+  "level_cap": 25,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "above_average",
+  "team_id": 2,
+  "seed": 22222,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Pidgeotto",
+      "level": 25,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Gust",
+        "Quick Attack",
+        "Sand Attack",
+        "Whirlwind"
+      ]
+    },
+    {
+      "name": "Kadabra",
+      "level": 20,
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Confusion",
+        "Disable",
+        "Kinesis",
+        "Teleport"
+      ]
+    },
+    {
+      "name": "Growlithe",
+      "level": 23,
+      "types": [
+        "Fire"
+      ],
+      "moves": [
+        "Ember",
+        "Leer",
+        "Odor Sleuth",
+        "Roar"
+      ]
+    },
+    {
+      "name": "Gyarados",
+      "level": 23,
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "moves": [
+        "Bite",
+        "Thrash"
+      ]
+    },
+    {
+      "name": "Wartortle",
+      "level": 25,
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Bite",
+        "Bubble",
+        "Water Gun",
+        "Withdraw"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Charmeleon",
+      "level": 25,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 17,
+        "Atk": 19,
+        "Def": 13,
+        "Spd": 21,
+        "SpA": 17,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 34,
+        "Atk": 34,
+        "Def": 33,
+        "Spd": 33,
+        "SpA": 33,
+        "SpD": 33
+      },
+      "moves": [
+        "Flamethrower",
+        "Frustration",
+        "Brick Break",
+        "Dig"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "01_Charmeleon.pk3"
+    },
+    {
+      "species": "Golem",
+      "level": 25,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 19,
+        "Atk": 28,
+        "Def": 21,
+        "Spd": 16,
+        "SpA": 10,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 34,
+        "Atk": 34,
+        "Def": 33,
+        "Spd": 33,
+        "SpA": 33,
+        "SpD": 33
+      },
+      "moves": [
+        "Rock Throw",
+        "Flamethrower",
+        "Dig",
+        "Return"
+      ],
+      "ability": "Rock Head",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "item": null,
+      "filename": "02_Golem.pk3"
+    },
+    {
+      "species": "Vaporeon",
+      "level": 25,
+      "nature": "Mild",
+      "ivs": {
+        "HP": 23,
+        "Atk": 15,
+        "Def": 20,
+        "Spd": 17,
+        "SpA": 23,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 34,
+        "Atk": 34,
+        "Def": 33,
+        "Spd": 33,
+        "SpA": 33,
+        "SpD": 33
+      },
+      "moves": [
+        "Ice Beam",
+        "Water Pulse",
+        "Shadow Ball",
+        "Growl"
+      ],
+      "ability": "Water Absorb",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "03_Vaporeon.pk3"
+    },
+    {
+      "species": "Nidoking",
+      "level": 25,
+      "nature": "Docile",
+      "ivs": {
+        "HP": 19,
+        "Atk": 20,
+        "Def": 17,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 13
+      },
+      "evs": {
+        "HP": 34,
+        "Atk": 34,
+        "Def": 33,
+        "Spd": 33,
+        "SpA": 33,
+        "SpD": 33
+      },
+      "moves": [
+        "Thunderbolt",
+        "Ice Beam",
+        "Flamethrower",
+        "Shadow Ball"
+      ],
+      "ability": "Poison Point",
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "item": null,
+      "filename": "04_Nidoking.pk3"
+    },
+    {
+      "species": "Wartortle",
+      "level": 25,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 17,
+        "Atk": 21,
+        "Def": 18,
+        "Spd": 15,
+        "SpA": 21,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 34,
+        "Atk": 34,
+        "Def": 33,
+        "Spd": 33,
+        "SpA": 33,
+        "SpD": 33
+      },
+      "moves": [
+        "Ice Beam",
+        "Water Pulse",
+        "Bite",
+        "Return"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "05_Wartortle.pk3"
+    },
+    {
+      "species": "Arcanine",
+      "level": 25,
+      "nature": "Hasty",
+      "ivs": {
+        "HP": 16,
+        "Atk": 19,
+        "Def": 20,
+        "Spd": 17,
+        "SpA": 13,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 34,
+        "Atk": 34,
+        "Def": 33,
+        "Spd": 33,
+        "SpA": 33,
+        "SpD": 33
+      },
+      "moves": [
+        "Flamethrower",
+        "Leer",
+        "Return",
+        "Dig"
+      ],
+      "ability": "Intimidate",
+      "types": [
+        "Fire"
+      ],
+      "item": null,
+      "filename": "06_Arcanine.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Caterpie",
+    "Viridian Forest": "Caterpie",
+    "Route 3": "Spearow",
+    "Mt. Moon": "Geodude",
+    "Route 4": "Spearow",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Metapod",
+    "Route 25": "Weedle",
+    "Route 5": "Oddish",
+    "Route 6": "Pidgey",
+    "Route 11": "Ekans",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Ekans",
+    "Route 10": "Spearow",
+    "Rock Tunnel": "Zubat",
+    "Route 7": "Pidgey",
+    "Route 8": "Meowth",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Rattata",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon"
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "boss_name": "Rival - Silph Co.",
+  "boss_index": 10,
+  "level_cap": 40,
+  "starter": "Charmander",
+  "rival_starter": "Squirtle",
+  "quality": "above_average",
+  "team_id": 2,
+  "seed": 22222,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Pidgeot",
+      "level": 37,
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Feather Dance",
+        "Quick Attack",
+        "Whirlwind",
+        "Wing Attack"
+      ]
+    },
+    {
+      "name": "Growlithe",
+      "level": 35,
+      "types": [
+        "Fire"
+      ],
+      "moves": [
+        "Flame Wheel",
+        "Leer",
+        "Odor Sleuth",
+        "Take Down"
+      ]
+    },
+    {
+      "name": "Gyarados",
+      "level": 38,
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "moves": [
+        "Bite",
+        "Dragon Rage",
+        "Leer",
+        "Twister"
+      ]
+    },
+    {
+      "name": "Alakazam",
+      "level": 35,
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Calm Mind",
+        "Future Sight",
+        "Recover",
+        "Reflect"
+      ]
+    },
+    {
+      "name": "Blastoise",
+      "level": 40,
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Bite",
+        "Bubble",
+        "Water Gun",
+        "Withdraw"
+      ]
+    }
+  ],
+  "trainer_items": [],
+  "party": [
+    {
+      "species": "Charizard",
+      "level": 40,
+      "nature": "Modest",
+      "ivs": {
+        "HP": 13,
+        "Atk": 16,
+        "Def": 17,
+        "Spd": 20,
+        "SpA": 23,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Flamethrower",
+        "Wing Attack",
+        "Frustration",
+        "Brick Break"
+      ],
+      "ability": "Blaze",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "01_Charizard.pk3"
+    },
+    {
+      "species": "Snorlax",
+      "level": 40,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 24,
+        "Atk": 24,
+        "Def": 14,
+        "Spd": 19,
+        "SpA": 17,
+        "SpD": 18
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Shadow Ball",
+        "Thunderbolt",
+        "Ice Beam",
+        "Frustration"
+      ],
+      "ability": "Immunity",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "02_Snorlax.pk3"
+    },
+    {
+      "species": "Vaporeon",
+      "level": 40,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 13,
+        "Atk": 14,
+        "Def": 13,
+        "Spd": 14,
+        "SpA": 20,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Surf",
+        "Ice Beam",
+        "Bite",
+        "Shadow Ball"
+      ],
+      "ability": "Water Absorb",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "03_Vaporeon.pk3"
+    },
+    {
+      "species": "Slowbro",
+      "level": 40,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 15,
+        "Atk": 13,
+        "Def": 21,
+        "Spd": 25,
+        "SpA": 16,
+        "SpD": 15
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Surf",
+        "Ice Beam",
+        "Flamethrower",
+        "Yawn"
+      ],
+      "ability": "Oblivious",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "item": null,
+      "filename": "04_Slowbro.pk3"
+    },
+    {
+      "species": "Kangaskhan",
+      "level": 40,
+      "nature": "Lonely",
+      "ivs": {
+        "HP": 22,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 17,
+        "SpA": 10,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Shadow Ball",
+        "Thunderbolt",
+        "Frustration",
+        "Rock Tomb"
+      ],
+      "ability": "Early Bird",
+      "types": [
+        "Normal"
+      ],
+      "item": null,
+      "filename": "05_Kangaskhan.pk3"
+    },
+    {
+      "species": "Golem",
+      "level": 40,
+      "nature": "Lonely",
+      "ivs": {
+        "HP": 14,
+        "Atk": 24,
+        "Def": 15,
+        "Spd": 26,
+        "SpA": 22,
+        "SpD": 14
+      },
+      "evs": {
+        "HP": 54,
+        "Atk": 54,
+        "Def": 53,
+        "Spd": 53,
+        "SpA": 53,
+        "SpD": 53
+      },
+      "moves": [
+        "Earthquake",
+        "Rock Throw",
+        "Flamethrower",
+        "Frustration"
+      ],
+      "ability": "Rock Head",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "item": null,
+      "filename": "06_Golem.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Charmander",
+    "Route 1": "Rattata",
+    "Route 22": "Rattata",
+    "Route 2": "Caterpie",
+    "Viridian Forest": "Caterpie",
+    "Route 3": "Spearow",
+    "Mt. Moon": "Geodude",
+    "Route 4": "Spearow",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Metapod",
+    "Route 25": "Weedle",
+    "Route 5": "Oddish",
+    "Route 6": "Pidgey",
+    "Route 11": "Ekans",
+    "Diglett's Cave": "Diglett",
+    "Route 9": "Ekans",
+    "Route 10": "Spearow",
+    "Rock Tunnel": "Zubat",
+    "Route 7": "Pidgey",
+    "Route 8": "Meowth",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Rattata",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Haunter",
+    "Route 12": "Venonat",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Gloom",
+    "Route 14": "Gloom",
+    "Route 15": "Oddish",
+    "Safari Zone": "Paras",
+    "Route 17": "Spearow",
+    "Route 18": "Raticate",
+    "Route 19": "Tentacool"
+  }
+}

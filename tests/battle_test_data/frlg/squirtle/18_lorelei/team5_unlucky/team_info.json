@@ -1,0 +1,351 @@
+{
+  "boss_name": "Lorelei",
+  "boss_index": 17,
+  "level_cap": 54,
+  "starter": "Squirtle",
+  "rival_starter": "Bulbasaur",
+  "quality": "unlucky",
+  "team_id": 5,
+  "seed": 55555,
+  "include_starter": true,
+  "boss_team": [
+    {
+      "name": "Dewgong",
+      "level": 52,
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "moves": [
+        "Ice Beam",
+        "Surf",
+        "Hail",
+        "Safeguard"
+      ]
+    },
+    {
+      "name": "Cloyster",
+      "level": 51,
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "moves": [
+        "Spikes",
+        "Protect",
+        "Hail",
+        "Dive"
+      ]
+    },
+    {
+      "name": "Slowbro",
+      "level": 52,
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "moves": [
+        "Ice Beam",
+        "Surf",
+        "Amnesia",
+        "Yawn"
+      ]
+    },
+    {
+      "name": "Jynx",
+      "level": 54,
+      "types": [
+        "Ice",
+        "Psychic"
+      ],
+      "moves": [
+        "Ice Punch",
+        "Double Slap",
+        "Lovely Kiss",
+        "Attract"
+      ]
+    },
+    {
+      "name": "Lapras",
+      "level": 54,
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "moves": [
+        "Confuse Ray",
+        "Ice Beam",
+        "Surf",
+        "Body Slam"
+      ]
+    }
+  ],
+  "trainer_items": [
+    "Full Restore",
+    "Full Restore"
+  ],
+  "party": [
+    {
+      "species": "Blastoise",
+      "level": 54,
+      "nature": "Naive",
+      "ivs": {
+        "HP": 13,
+        "Atk": 5,
+        "Def": 6,
+        "Spd": 2,
+        "SpA": 7,
+        "SpD": 9
+      },
+      "evs": {
+        "HP": 72,
+        "Atk": 72,
+        "Def": 72,
+        "Spd": 72,
+        "SpA": 72,
+        "SpD": 72
+      },
+      "moves": [
+        "Brick Break",
+        "Surf",
+        "Toxic",
+        "Iron Tail"
+      ],
+      "ability": "Torrent",
+      "types": [
+        "Water"
+      ],
+      "item": null,
+      "filename": "01_Blastoise.pk3"
+    },
+    {
+      "species": "Onix",
+      "level": 54,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 3,
+        "Atk": 6,
+        "Def": 3,
+        "Spd": 11,
+        "SpA": 10,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 72,
+        "Atk": 72,
+        "Def": 72,
+        "Spd": 72,
+        "SpA": 72,
+        "SpD": 72
+      },
+      "moves": [
+        "Rock Throw",
+        "Earthquake",
+        "Iron Tail",
+        "Toxic"
+      ],
+      "ability": "Rock Head",
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "item": null,
+      "filename": "02_Onix.pk3"
+    },
+    {
+      "species": "Sandslash",
+      "level": 54,
+      "nature": "Adamant",
+      "ivs": {
+        "HP": 7,
+        "Atk": 4,
+        "Def": 12,
+        "Spd": 8,
+        "SpA": 12,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 72,
+        "Atk": 72,
+        "Def": 72,
+        "Spd": 72,
+        "SpA": 72,
+        "SpD": 72
+      },
+      "moves": [
+        "Brick Break",
+        "Earthquake",
+        "Iron Tail",
+        "Toxic"
+      ],
+      "ability": "Sand Veil",
+      "types": [
+        "Ground"
+      ],
+      "item": null,
+      "filename": "03_Sandslash.pk3"
+    },
+    {
+      "species": "Magcargo",
+      "level": 54,
+      "nature": "Quiet",
+      "ivs": {
+        "HP": 9,
+        "Atk": 7,
+        "Def": 8,
+        "Spd": 9,
+        "SpA": 11,
+        "SpD": 3
+      },
+      "evs": {
+        "HP": 72,
+        "Atk": 72,
+        "Def": 72,
+        "Spd": 72,
+        "SpA": 72,
+        "SpD": 72
+      },
+      "moves": [
+        "Overheat",
+        "Rock Slide",
+        "Yawn",
+        "Light Screen"
+      ],
+      "ability": "Magma Armor",
+      "types": [
+        "Fire",
+        "Rock"
+      ],
+      "item": null,
+      "filename": "04_Magcargo.pk3"
+    },
+    {
+      "species": "Fearow",
+      "level": 54,
+      "nature": "Jolly",
+      "ivs": {
+        "HP": 11,
+        "Atk": 7,
+        "Def": 10,
+        "Spd": 12,
+        "SpA": 9,
+        "SpD": 7
+      },
+      "evs": {
+        "HP": 72,
+        "Atk": 72,
+        "Def": 72,
+        "Spd": 72,
+        "SpA": 72,
+        "SpD": 72
+      },
+      "moves": [
+        "Frustration",
+        "Drill Peck",
+        "Steel Wing",
+        "Toxic"
+      ],
+      "ability": "Keen Eye",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "item": null,
+      "filename": "05_Fearow.pk3"
+    },
+    {
+      "species": "Pikachu",
+      "level": 54,
+      "nature": "Serious",
+      "ivs": {
+        "HP": 9,
+        "Atk": 3,
+        "Def": 12,
+        "Spd": 9,
+        "SpA": 3,
+        "SpD": 5
+      },
+      "evs": {
+        "HP": 72,
+        "Atk": 72,
+        "Def": 72,
+        "Spd": 72,
+        "SpA": 72,
+        "SpD": 72
+      },
+      "moves": [
+        "Thunderbolt",
+        "Thunder",
+        "Brick Break",
+        "Thunder Wave"
+      ],
+      "ability": "Static",
+      "types": [
+        "Electric"
+      ],
+      "item": null,
+      "filename": "06_Pikachu.pk3"
+    }
+  ],
+  "encounters_claimed": {
+    "Starter": "Squirtle",
+    "Route 1": "Rattata",
+    "Route 22": "Spearow",
+    "Route 2": "Weedle",
+    "Viridian Forest": "Kakuna",
+    "Route 3": "Nidoran M",
+    "Mt. Moon": "Zubat",
+    "Route 4": "Mankey",
+    "Gift: Mt. Moon Center ($500)": "Magikarp",
+    "Route 24": "Caterpie",
+    "Route 25": "Weedle",
+    "Route 5": "Pidgey",
+    "Route 6": "Meowth",
+    "Route 11": "Spearow",
+    "Diglett's Cave": "Dugtrio",
+    "Route 9": "Ekans",
+    "Route 10": "Voltorb",
+    "Rock Tunnel": "Zubat",
+    "Route 7": "Pidgey",
+    "Route 8": "Growlithe",
+    "Celadon Mansion": "Eevee",
+    "Route 16": "Raticate",
+    "Route 16 (static)": "Snorlax",
+    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
+    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
+    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
+    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
+    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
+    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
+    "Pokemon Tower": "Gastly",
+    "Route 12": "Oddish",
+    "Route 12 (static)": "Snorlax",
+    "Route 13": "Pidgey",
+    "Route 14": "Pidgey",
+    "Route 15": "Pidgey",
+    "Safari Zone": "Exeggcute",
+    "Route 17": "Fearow",
+    "Route 18": "Rattata",
+    "Route 19": "Tentacool",
+    "Gift: Silph Co. 7F (gift)": "Lapras",
+    "Route 20": "Tentacool",
+    "Seafoam Islands": "Zubat",
+    "Seafoam Islands (static)": "Articuno",
+    "Route 21": "Tangela",
+    "Power Plant": "Pikachu",
+    "Power Plant (static)": "Zapdos",
+    "Pokemon Mansion": "Rattata",
+    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
+    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl",
+    "Kindle Road": "Persian",
+    "Treasure Beach": "Spearow",
+    "Mt. Ember": "Machop",
+    "Cape Brink": "Meowth",
+    "Bond Bridge": "Pidgeotto",
+    "Berry Forest": "Exeggcute",
+    "Gift: Mt. Ember Summit (static Lv50)": "Moltres",
+    "Route 23": "Ekans",
+    "Victory Road": "Zubat",
+    "Victory Road (static)": "Moltres"
+  }
+}
