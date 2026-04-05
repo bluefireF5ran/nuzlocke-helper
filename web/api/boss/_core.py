@@ -1,4 +1,4 @@
-"""Boss analysis routes — fight analysis, tier lists, boss listing."""
+"""Boss analysis routes — fight analysis, tier lists, boss listing (moved from boss.py)."""
 
 from flask import Blueprint, jsonify, request
 
