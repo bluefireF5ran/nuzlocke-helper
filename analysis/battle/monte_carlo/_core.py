@@ -1,4 +1,4 @@
-"""Monte Carlo battle simulator for Nuzlocke analysis.
+"""Monte Carlo battle simulator for Nuzlocke analysis (moved from monte_carlo.py).
 
 Runs N probabilistic battles using:
   - AI-predicted boss move selection (from ai_scripts.py)
