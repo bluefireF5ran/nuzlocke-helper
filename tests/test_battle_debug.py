@@ -6,6 +6,12 @@ from core.save_parser import read_save
 import json, os
 
 _R = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
+if not os.path.exists(os.path.join(_R, 'Emulator', 'ROMs', 'Pokemon - FireRed Version (USA).sav')):
+    import pytest
+    pytest.skip(
+        "needs a local game save, which is not distributable",
+        allow_module_level=True,
+    )
 state = read_save(os.path.join(_R, 'Emulator', 'ROMs', 'Pokemon - FireRed Version (USA).sav'))
 party = state["party"]
 pc = state.get("pc", [])
