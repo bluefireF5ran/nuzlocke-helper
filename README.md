@@ -2,14 +2,12 @@
 
 A planning assistant for hardcore Nuzlocke runs: it reads your actual save file, works out which
 encounters are still available to you, and tells you whether your current team can survive the
-next boss — with the damage maths done properly rather than guessed.
+next boss, with the damage maths done properly rather than guessed.
 
-Python core, **147 modules**, **490 curated data files** across nine Pokémon games, Flask
-dashboard and a CLI.
+Python core with curated encounter and trainer data for nine Pokémon games, a Flask dashboard
+and a CLI.
 
-```
-37 passed, 7 skipped in 1.07s
-```
+**[Design](#the-design-decision-worth-explaining) · [What it does](#what-it-does) · [Run it](#setup) · [Layout](#layout) · [Limitations](#limitations)**
 
 ---
 
@@ -42,7 +40,7 @@ bug would have been mine. So this project **bridges out to both instead**:
      └─ web/routes.py (Flask + vanilla JS)  ·  cli/repl.py
 ```
 
-Three runtimes — Python, C#, Node — each doing the part it is best at. The cost is process
+Three runtimes (Python, C#, Node), each doing the part it is best at. The cost is process
 boundaries and serialisation on every call, which is why there is a **pure-Python Gen 3 parser as
 a fallback**: if the C# bridge is unavailable, the older games still work rather than the whole
 tool failing.
@@ -54,10 +52,10 @@ deciding what happens when the bridge is down is the actual engineering.
 
 ## What it does
 
-- **Reads your real save** — party, box, badges, items, met locations, current position.
+- **Reads your real save**: party, box, badges, items, met locations, current position.
 - **Tracks encounters** under Nuzlocke rules: one per route, dupes clause, which routes you still
   have available and what you can legally catch there.
-- **Plans boss fights** — runs the full matchup through the Smogon calculator and reports what
+- **Plans boss fights**: runs the full matchup through the Smogon calculator and reports what
   survives, what two-shots you, and which of your team members actually contribute.
 - **Optimises the team** against what is coming, not against a generic tier list.
 - **Nine games**: Ruby/Sapphire, Emerald, FireRed/LeafGreen, Diamond/Pearl, Platinum,
@@ -99,20 +97,20 @@ pip install -r requirements.txt
 npm install          # for the Smogon damage-calc bridge
 ```
 
-Point `config.py` at your own save file. The repository ships **no ROMs and no save files** — you
+Point `config.py` at your own save file. The repository ships **no ROMs and no save files**; you
 supply your own, from your own cartridge or your own legally obtained copy. Seven of the tests
 depend on a local save and skip automatically when one is not present, which is why the suite
-above reports skips rather than failures.
+reports skips rather than failures.
 
 ---
 
 ## Limitations
 
 - **Data is curated per game and is not uniformly complete.** Coverage is deepest for the games
-  actually played against — Crystal and FireRed/LeafGreen have the most thorough encounter and
+  actually played against. Crystal and FireRed/LeafGreen have the most thorough encounter and
   boss data; the later generations are thinner.
 - **Damage numbers are only as good as the bridge call.** Edge cases the Smogon calculator models
-  through UI state — specific field conditions, some ability interactions — may not be passed
+  through UI state (specific field conditions, some ability interactions) may not be passed
   correctly from this side.
 - **The Gen 3 fallback parser is narrower than PKHeX.** It reads what this tool needs, not
   everything a save contains.
@@ -121,4 +119,4 @@ above reports skips rather than failures.
 
 ---
 
-**Francisco Merchán Cordero** — [pacomerchanc@gmail.com](mailto:pacomerchanc@gmail.com)
+**Francisco Merchán Cordero**: [pacomerchanc@gmail.com](mailto:pacomerchanc@gmail.com)
