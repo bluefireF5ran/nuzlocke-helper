@@ -49,6 +49,10 @@ def detect_game_version():
         return "firered"
     if "leafgreen" in path or "leaf green" in path:
         return "leafgreen"
+    if "heartgold" in path or "heart gold" in path:
+        return "heartgold"
+    if "soulsilver" in path or "soul silver" in path:
+        return "soulsilver"
     if "ruby" in path:
         return "ruby"
     if "sapphire" in path:

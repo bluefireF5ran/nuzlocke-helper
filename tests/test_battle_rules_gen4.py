@@ -171,3 +171,21 @@ def test_every_boss_move_of_gen4_can_be_used(load_game):
             state = battle(bench=[mon(boss=True)])
             use(state, name, damage=10)
             state.process_end_of_turn()
+
+
+# ── Game data ────────────────────────────────────────────────────────────
+
+@pytest.mark.parametrize("game", ["platinum", "hgss"])
+def test_encounter_rates_add_up_and_every_species_exists(load_game, game):
+    load_game(game)
+    from core.game_data import ENCOUNTERS, SPECIES_DATA, WATER_ENCOUNTERS
+    for book in (ENCOUNTERS, WATER_ENCOUNTERS):
+        for place, entry in book.items():
+            for key, value in entry.items():
+                if key.endswith("_rates"):
+                    only = {s for k, v in entry.items() if k.startswith("ss_only") for s in v}
+                    total = sum(rate for s, rate in value.items() if s not in only)
+                    assert total == pytest.approx(100, abs=1), (place, key)
+                elif isinstance(value, list) and key != "rates_vary":
+                    assert set(value) <= set(SPECIES_DATA), (place, key)
+    assert {r for _, routes in registry.route_progression() for r in routes} - set(ENCOUNTERS) <= {"Pokémon League", "Indigo Plateau"}

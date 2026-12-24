@@ -252,6 +252,9 @@ Maps route/location name to available wild Pokemon.
 | `static` | string[] | Optional. Static encounter or gift Pokemon at this location |
 | `fr_only` | string[] | Optional. FireRed-exclusive encounters |
 | `lg_only` | string[] | Optional. LeafGreen-exclusive encounters |
+| `hg_only`, `ss_only` | string[] | Optional. HeartGold / SoulSilver-exclusive encounters |
+| `headbutt`, `honey`, `bug_contest` | string[] | Optional. Trees and the Bug-Catching Contest |
+| `swarm`, `radar`, `dual_slot`, `radio` | string[] | Optional. Gen 4: species that need that extra; not part of the normal pool |
 | `levels` | string | Optional. Level range string (informational) |
 | `notes` | string | Optional. Strategy notes |
 
