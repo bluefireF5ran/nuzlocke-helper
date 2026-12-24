@@ -55,3 +55,11 @@ else:
     print()
     print(format_analysis(result))
     print("\nâœ… TEST PASSED")
+
+
+def test_gen2_identity_survives_the_old_swapped_dvs():
+    from core.run_state import mon_identity
+    now = {"ivs": {"HP": 2, "Atk": 20, "Def": 8, "SpA": 14, "SpD": 14, "Spd": 24}, "otid": 7, "met_level": 5}
+    old = {**now, "ivs": {"HP": 4, "Atk": 20, "Def": 8, "SpA": 24, "SpD": 24, "Spd": 14}}
+    assert mon_identity(now) == mon_identity(old)
+    assert mon_identity(now) != mon_identity({**now, "ivs": {**now["ivs"], "Atk": 22}})

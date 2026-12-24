@@ -185,6 +185,8 @@ def mon_identity(mon):
 
     Gen 3+ mons have a PID. Gen 2 has none, so DVs plus the original trainer
     and catch data are used; none of those change by levelling or evolving.
+    Older records have the Speed and Special DVs swapped, so their order is
+    ignored, and so is the HP DV, which is made out of the other four.
     """
     pid = mon.get("pid") or mon.get("pv")
     if pid:
@@ -192,7 +194,7 @@ def mon_identity(mon):
     ivs = mon.get("ivs")
     if not ivs:
         return None
-    return ("dv", tuple(ivs.get(k, 0) for k in ("HP", "Atk", "Def", "SpA", "SpD", "Spd")),
+    return ("dv", ivs.get("Atk", 0), ivs.get("Def", 0), *sorted((ivs.get("SpA", 0), ivs.get("Spd", 0))),
             mon.get("otid") or 0, mon.get("met_location") or 0, mon.get("met_level") or 0)
 
 
