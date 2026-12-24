@@ -1,9 +1,12 @@
 """Node bridge caller and Smogon payload builders."""
 
+import atexit
 import json
 import hashlib
+import queue
 import shutil
 import subprocess
+import threading
 from pathlib import Path
 from typing import Dict, Tuple
 
@@ -19,6 +22,64 @@ _NODE_BIN = shutil.which("node") or "node"
 # ─── In-memory cache for bridge calls ────────────────────────────────────────
 _bridge_cache: Dict[str, Tuple[dict, float]] = {}
 _CACHE_MAX_SIZE = 500
+
+
+class _BridgeServer:
+    """Keeps one Node process alive; starting it costs far more than a batch."""
+
+    def __init__(self):
+        self._lock = threading.Lock()
+        self._proc = None
+        self._lines = None
+
+    def _start(self):
+        self._proc = subprocess.Popen(
+            [_NODE_BIN, BRIDGE_SCRIPT, "--serve"],
+            stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+            stderr=subprocess.DEVNULL, text=True, encoding="utf-8",
+        )
+        self._lines = queue.Queue()
+        threading.Thread(target=self._read, args=(self._proc, self._lines),
+                         daemon=True).start()
+
+    @staticmethod
+    def _read(proc, lines):
+        for line in proc.stdout:
+            lines.put(line)
+        lines.put(None)  # process ended
+
+    def request(self, payload: str, timeout: float = 30) -> str:
+        with self._lock:
+            for attempt in (1, 2):
+                if self._proc is None or self._proc.poll() is not None:
+                    self._start()
+                try:
+                    self._proc.stdin.write(payload + "\n")
+                    self._proc.stdin.flush()
+                    line = self._lines.get(timeout=timeout)
+                except queue.Empty:
+                    self._stop()  # a late reply must not answer the next call
+                    raise RuntimeError(f"Smogon bridge timed out after {timeout}s") from None
+                except OSError:
+                    line = None
+                if line is not None:
+                    return line
+                self._stop()
+            raise RuntimeError("Smogon bridge stopped unexpectedly")
+
+    def _stop(self):
+        proc, self._proc = self._proc, None
+        if proc and proc.poll() is None:
+            proc.kill()
+            proc.wait()
+
+    def close(self):
+        with self._lock:
+            self._stop()
+
+
+_server = _BridgeServer()
+atexit.register(_server.close)
 
 
 def _cache_key(input_data: dict) -> str:
@@ -48,18 +109,7 @@ def call_smogon_bridge(input_data: dict) -> dict:
     if key in _bridge_cache:
         return _bridge_cache[key]
 
-    json_str = json.dumps(input_data)
-    result = subprocess.run(
-        [_NODE_BIN, BRIDGE_SCRIPT],
-        input=json_str,
-        capture_output=True,
-        text=True,
-        timeout=30,
-    )
-    if result.returncode != 0:
-        raise RuntimeError(f"Smogon bridge error: {result.stderr}")
-
-    parsed = json.loads(result.stdout)
+    parsed = json.loads(_server.request(json.dumps(input_data)))
 
     # Evict if cache is full
     if len(_bridge_cache) >= _CACHE_MAX_SIZE:

@@ -113,6 +113,7 @@ export async function loadBossList() {
   if (!state.currentBoss && firstUndefeated) {
     sel.value = firstUndefeated;
   }
+  document.dispatchEvent(new CustomEvent("boss-selected"));
 }
 
 // ── Run Boss Analysis ────────────────────────────────────────────────────────

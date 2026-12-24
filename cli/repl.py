@@ -245,7 +245,7 @@ def main():
             print(f"  Starter: {player_starter}")
 
         max_level = max((m["level"] for m in state["party"] if not m.get("is_egg")), default=0)
-        boss_name, boss_data = get_next_boss(max_level)
+        boss_name, boss_data = get_next_boss(max_level, state.get("badges", 0), run_state.get("defeated_trainers", ()))
         if boss_name:
             print(f"  Next boss: {boss_name} (Cap: {boss_data['level_cap']})")
 
@@ -271,7 +271,7 @@ def main():
                     print(f"  [Auto] {u['tm_key']} {u['move']} used on {u['pokemon']}")
                 prev_bag_tms = new_bag_tms
                 max_level = max((m["level"] for m in state["party"] if not m.get("is_egg")), default=0)
-                boss_name, boss_data = get_next_boss(max_level)
+                boss_name, boss_data = get_next_boss(max_level, state.get("badges", 0), run_state.get("defeated_trainers", ()))
                 player_starter = detect_player_starter(state)
                 print(f"  Party: {len(state['party'])} | Max Lv: {max_level}")
                 if boss_name:
@@ -300,7 +300,7 @@ def main():
                     print(f"  [Auto] {u['tm_key']} {u['move']} used on {u['pokemon']}")
                 prev_bag_tms = new_bag_tms
                 max_level = max((m["level"] for m in state["party"] if not m.get("is_egg")), default=0)
-                boss_name, boss_data = get_next_boss(max_level)
+                boss_name, boss_data = get_next_boss(max_level, state.get("badges", 0), run_state.get("defeated_trainers", ()))
                 player_starter = detect_player_starter(state)
                 save_state(run_state, sav_path)
                 print(f"  Reloaded. Party: {len(state['party'])} | Next: {boss_name}")
@@ -505,7 +505,7 @@ def main():
                         prev_bag_tms = list(state.get("bag", {}).get("TM/HM", []))
                         player_starter = detect_player_starter(state)
                         max_level = max((m["level"] for m in state["party"] if not m.get("is_egg")), default=0)
-                        boss_name, boss_data = get_next_boss(max_level)
+                        boss_name, boss_data = get_next_boss(max_level, state.get("badges", 0), run_state.get("defeated_trainers", ()))
                         print(f"  Save: {sav_path}")
                         print(f"  Trainer: {state['trainer']} | Party: {len(state['party'])}")
                         if boss_name:

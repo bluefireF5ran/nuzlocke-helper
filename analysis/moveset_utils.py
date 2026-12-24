@@ -208,6 +208,11 @@ ALL_TYPES = [
 # ── helpers ──────────────────────────────────────────────────────────────────
 
 
+def _hit_chance(accuracy):
+    """0..1 hit chance. Moves that never miss are stored with accuracy 0."""
+    return min(accuracy, 100) / 100.0 if accuracy and accuracy > 0 else 1.0
+
+
 def stat_match_factor(species, move_type, move_name=None):
     """Multiplier [0.5, 1.0] based on how well the move's category matches the mon's stats."""
     sp = SPECIES_DATA.get(species)
@@ -328,7 +333,7 @@ def optimize_moveset(species, current_moves, level_cap, boss_list,
             continue
         s = pwr * (1.5 if mtype in stab else 1.0)
         s *= stat_match_factor(species, mtype, mv)
-        s *= (min(acc, 100) / 100.0) ** 1.5
+        s *= _hit_chance(acc) ** 1.5
         s *= _two_turn_penalty(mv)
         if mv in RECOIL_MOVES:
             s *= 0.7
@@ -433,7 +438,7 @@ def generate_moveset_candidates(species, current_moves, level_cap, boss_list,
             continue
         s = pwr * (1.5 if mtype in stab else 1.0)
         s *= stat_match_factor(species, mtype, mv)
-        s *= (min(acc, 100) / 100.0) ** 1.5
+        s *= _hit_chance(acc) ** 1.5
         s *= _two_turn_penalty(mv)
         if mv in RECOIL_MOVES:
             s *= 0.7

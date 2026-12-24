@@ -32,6 +32,7 @@ from analysis.moveset_utils import (
     UNUSABLE_MOVES as _UNUSABLE_MOVES,
     RECOIL_MOVES as _RECOIL_MOVES,
     ALL_TYPES as _ALL_TYPES,
+    _hit_chance,
     stat_match_factor as _stat_match_factor,
     evo_chain as _evo_chain,
     boss_weakness_map as _boss_weakness_map,
@@ -523,7 +524,7 @@ def _upgrade_inferior_moves(team, renewable, single, tutors, level_cap):
             if not md or md[1] == 0:
                 continue
             mtype, mpwr, macc = md
-            eff_macc = min(macc, 100)
+            eff_macc = _hit_chance(macc) * 100
 
             best_replacement = None
             best_pwr = mpwr
@@ -540,15 +541,15 @@ def _upgrade_inferior_moves(team, renewable, single, tutors, level_cap):
                     continue
                 if cand in _UNUSABLE_MOVES:
                     continue
-                eff_cacc = min(cacc, 100)
+                eff_cacc = _hit_chance(cacc) * 100
                 if cpwr >= mpwr and eff_cacc >= eff_macc and (cpwr > mpwr or eff_cacc > eff_macc):
                     if cand in shared_moves and cand in shared_used:
                         if shared_used[cand] != sp:
                             continue
-                    if cpwr > best_pwr or (cpwr == best_pwr and cacc > best_acc):
+                    if cpwr > best_pwr or (cpwr == best_pwr and eff_cacc > best_acc):
                         best_replacement = cand
                         best_pwr = cpwr
-                        best_acc = cacc
+                        best_acc = eff_cacc
 
             if best_replacement:
                 if mv in shared_used and shared_used[mv] == sp:
@@ -568,7 +569,7 @@ def _upgrade_inferior_moves(team, renewable, single, tutors, level_cap):
             if not md or md[1] == 0:
                 continue
             mtype, mpwr, macc = md
-            eff_macc = min(macc, 100)
+            eff_macc = _hit_chance(macc) * 100
             # Is another move in the set strictly better and same type?
             dominated = False
             for j, other in enumerate(moves):

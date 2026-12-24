@@ -24,6 +24,7 @@ DEFAULT_STATE = {
     "boss_notes": {},           # {boss_name: free-text notes}
     "_undo_stack": [],          # [{action, data}] — last 50 muting actions
     "team_history": [],         # [{timestamp, badges, party: [{species, level}]}]
+                                # the latest one also has "pc": the box baseline
 }
 
 _UNDO_MAX = 50
@@ -179,62 +180,96 @@ def detect_tm_usage(old_bag_tms, new_bag_tms, new_party):
 
 # ── Change Detection ─────────────────────────────────────────────────────────
 
+def mon_identity(mon):
+    """Key that identifies one individual Pokemon across saves, or None.
+
+    Gen 3+ mons have a PID. Gen 2 has none, so DVs plus the original trainer
+    and catch data are used; none of those change by levelling or evolving.
+    """
+    pid = mon.get("pid") or mon.get("pv")
+    if pid:
+        return ("pid", pid)
+    ivs = mon.get("ivs")
+    if not ivs:
+        return None
+    return ("dv", tuple(ivs.get(k, 0) for k in ("HP", "Atk", "Def", "SpA", "SpD", "Spd")),
+            mon.get("otid") or 0, mon.get("met_location") or 0, mon.get("met_level") or 0)
+
+
+def _is_recorded(mon, graveyard, used):
+    """True if *mon* already has its own graveyard entry (each counts once)."""
+    key = mon_identity(mon)
+    for i, entry in enumerate(graveyard):
+        if i in used:
+            continue
+        entry_key = mon_identity(entry)
+        if entry_key:
+            same = entry_key == key
+        else:  # Entry from before identities were stored
+            same = (entry.get("species") == mon.get("species")
+                    and entry.get("level") in (None, mon.get("level")))
+        if same:
+            used.add(i)
+            return True
+    return False
+
+
 def detect_changes(old_state, new_state, run_state):
     """Compare two save snapshots and detect potential deaths and new encounters.
 
-    Uses PID (personality value) for unique identification in Gen 3+.
-    Returns suggestions — never auto-records anything.
+    Mons are matched individually with mon_identity(). Returns suggestions —
+    never auto-records anything.
 
     Args:
-        old_state: previous save state dict (has 'party' and 'pc' lists)
-        new_state: current save state dict
+        old_state: previous save state dict, or a team_history snapshot
+        new_state: full current save state (party, pc, player_otid, trainer)
         run_state: current run state dict (for checking existing graveyard)
 
+    If *old_state* has no "pc" key (snapshots from older versions) the old box
+    is unknown, so nothing can be called a new encounter and none is reported.
+
     Returns dict with:
-        - potential_deaths: list of {species, level, met_location, met_level}
-        - potential_encounters: list of {species, level, met_location}
+        - potential_deaths: list of {species, level, pid, met_location, met_level}
+        - potential_encounters: list of {species, level, met_location,
+          met_location_name}
     """
-    def pid_map(state):
-        """Map PID -> mon dict for all pokemon in party + PC."""
+    def by_identity(state):
         result = {}
-        for mon in state.get("party", []) + state.get("pc", []):
-            pid = mon.get("pid") or mon.get("pv")
-            if pid and not mon.get("is_egg"):
-                result[pid] = mon
+        for mon in (state.get("party") or []) + (state.get("pc") or []):
+            key = mon_identity(mon)
+            if key and not mon.get("is_egg"):
+                result[key] = mon
         return result
 
-    old_map = pid_map(old_state)
-    new_map = pid_map(new_state)
+    old_map = by_identity(old_state)
+    new_map = by_identity(new_state)
+    empty = {"potential_deaths": [], "potential_encounters": []}
+    if not new_map:
+        return empty  # Unreadable or empty save: not a wipe
 
-    old_pids = set(old_map.keys())
-    new_pids = set(new_map.keys())
-    missing_pids = old_pids - new_pids
-    added_pids = new_pids - old_pids
-
-    # Filter out already-recorded deaths
-    graveyard_species = {g["species"] for g in run_state.get("graveyard", [])}
-
+    graveyard, used = run_state.get("graveyard", []), set()
     potential_deaths = []
-    for pid in missing_pids:
-        mon = old_map[pid]
-        species = mon.get("species", "?")
-        if species in graveyard_species:
+    for key, mon in old_map.items():
+        if key in new_map or _is_recorded(mon, graveyard, used):
             continue
         potential_deaths.append({
-            "species": species,
+            "species": mon.get("species", "?"),
             "level": mon.get("level", 0),
+            "pid": mon.get("pid") or None,
             "met_location": mon.get("met_location", ""),
             "met_level": mon.get("met_level", 0),
         })
+
+    if "pc" not in old_state:
+        return {**empty, "potential_deaths": potential_deaths}
 
     # New encounters: only suggest if OT matches the player (not traded)
     player_otid = new_state.get("player_otid") or new_state.get("tid", 0)
     player_name = new_state.get("trainer", "")
 
     potential_encounters = []
-    for pid in added_pids:
-        mon = new_map[pid]
-        if mon.get("is_egg"):
+    for key, mon in new_map.items():
+        if key in old_map:
             continue
         ot_id = mon.get("otid") or mon.get("ot_id") or mon.get("player_otid", 0)
         ot_name = mon.get("ot") or mon.get("ot_name", "")
@@ -242,12 +277,14 @@ def detect_changes(old_state, new_state, run_state):
         if ot_id != player_otid and ot_name != player_name:
             continue
         met_loc = mon.get("met_location", "")
-        if not met_loc:
+        met_name = mon.get("met_location_name", "")
+        if not met_loc and not met_name:
             continue
         potential_encounters.append({
             "species": mon.get("species", "?"),
             "level": mon.get("level", 0),
             "met_location": met_loc,
+            "met_location_name": met_name,
         })
 
     return {
@@ -289,9 +326,19 @@ def claim_encounter(run_state, route, species, sav_path):
 # â”€â”€â”€ Graveyard â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 def record_death(run_state, species, level=None, cause=None, sav_path=None,
-                 types=None, met_location=None, met_level=None):
-    """Record a Pokemon death."""
+                 types=None, met_location=None, met_level=None, mon=None):
+    """Record a Pokemon death.
+
+    *mon*, if given, is the save's Pokemon. Its identity and build are stored
+    so it stays distinguishable from others of its species, and can still be
+    analysed once it is gone from the save.
+    """
     entry = {"species": species}
+    for key in ("pid", "otid", "met_location_name", "nature", "ability", "item",
+                "moves", "ivs", "evs"):
+        value = (mon or {}).get(key)
+        if value:
+            entry[key] = copy.deepcopy(value)
     if level is not None:
         entry["level"] = level
     if cause is not None:
@@ -434,13 +481,31 @@ def format_run_state(run_state):
 _TEAM_HISTORY_MAX = 200
 
 
-def snapshot_team(run_state, party, badges=0, sav_path=None):
+def _snapshot_mon(mon):
+    """Compact copy of a mon for the team history."""
+    entry = {
+        "species": mon.get("species", "?"),
+        "level": mon.get("level", 0),
+        "pid": mon.get("pid") or mon.get("pv"),
+        "ot": mon.get("ot") or mon.get("ot_name", ""),
+        "otid": mon.get("otid") or mon.get("ot_id") or mon.get("player_otid"),
+        "met_location": mon.get("met_location"),
+        "met_level": mon.get("met_level"),
+    }
+    if not entry["pid"] and mon.get("ivs"):
+        entry["ivs"] = dict(mon["ivs"])  # Gen 2 identity
+    return entry
+
+
+def snapshot_team(run_state, party, badges=0, sav_path=None, pc=None):
     """Record a team composition snapshot.
 
     Args:
         party: list of party mon dicts (needs species + level at minimum)
         badges: current badge count
         sav_path: save file path for persistence
+        pc: boxed mons. Stored only in the latest snapshot, as the baseline
+            detect_changes() needs; older snapshots drop theirs to save space.
     """
     from datetime import datetime, timezone
 
@@ -448,28 +513,26 @@ def snapshot_team(run_state, party, badges=0, sav_path=None):
     snapshot = {
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "badges": badges,
-        "party": [
-            {
-                "species": m.get("species", "?"),
-                "level": m.get("level", 0),
-                "pid": m.get("pid") or m.get("pv"),
-                "ot": m.get("ot") or m.get("ot_name", ""),
-                "otid": m.get("otid") or m.get("ot_id") or m.get("player_otid"),
-            }
-            for m in party
-            if not m.get("is_egg")
-        ],
+        "party": [_snapshot_mon(m) for m in party if not m.get("is_egg")],
     }
+    if pc is not None:
+        snapshot["pc"] = [_snapshot_mon(m) for m in pc if not m.get("is_egg")]
 
-    # Deduplicate: skip if identical species+level to last snapshot
     if history:
         last = history[-1]
-        last_party = last.get("party", [])
-        # Compare only species+level for dedup (PID fields may differ)
-        last_ids = [(m.get("species"), m.get("level")) for m in last_party]
+        last_ids = [(m.get("species"), m.get("level")) for m in last.get("party", [])]
         snap_ids = [(m.get("species"), m.get("level")) for m in snapshot["party"]]
         if last_ids == snap_ids and last.get("badges") == badges:
-            return  # No change
+            # Same team for the timeline, but the individuals or the box may
+            # have changed: refresh the baseline without adding an entry
+            fresh = {k: snapshot[k] for k in ("party", "pc") if k in snapshot}
+            if all(last.get(k) == v for k, v in fresh.items()):
+                return
+            last.update(fresh)
+            if sav_path:
+                save_state(run_state, sav_path)
+            return
+        last.pop("pc", None)
 
     history.append(snapshot)
     # Cap history size

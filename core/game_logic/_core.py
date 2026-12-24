@@ -272,11 +272,20 @@ def get_next_rival_fight(party_max_level, rival_starter):
     return None, None
 
 
-def get_next_boss(party_max_level):
-    """Get the next boss based on highest party level."""
-    caps = {name: data["level_cap"] for name, data in BOSSES.items()}
-    for boss_name, cap in caps.items():
-        if party_max_level <= cap:
+def get_next_boss(party_max_level, badges=0, defeated=()):
+    """Get the next boss the player still has to beat.
+
+    Bosses up to the last gym leader implied by *badges* are behind the player,
+    whatever their levels say. Bosses marked as defeated are skipped too.
+    """
+    order = list(BOSSES)
+    start = 0
+    if badges and GYM_LEADERS:
+        leader = GYM_LEADERS[min(badges, len(GYM_LEADERS)) - 1]
+        if leader in BOSSES:
+            start = order.index(leader) + 1
+    for boss_name in order[start:]:
+        if boss_name not in defeated and party_max_level <= BOSSES[boss_name]["level_cap"]:
             return boss_name, BOSSES[boss_name]
     return None, None
 

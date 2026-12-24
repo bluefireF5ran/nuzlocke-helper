@@ -322,6 +322,7 @@ export function initSubTabs() {
       const sub = btn.dataset.sub;
       $(`#sub-${sub}`).classList.add("active");
       if (sub === "team-coverage" && !state.isLoaded("coverage")) TAB_LOADERS.coverage?.();
+      if (sub === "team-evolution" && !state.isLoaded("evolution")) TAB_LOADERS.evolution?.();
       if (sub === "team-exp" && !state.isLoaded("expvalue")) { TAB_LOADERS.expvalue?.(); TAB_LOADERS.value?.(); }
       if (sub === "team-e4prep" && !state.isLoaded("e4prep")) TAB_LOADERS.e4prep?.();
       if (sub === "team-planner" && !state.isLoaded("moveplanner")) TAB_LOADERS.moveplanner?.();

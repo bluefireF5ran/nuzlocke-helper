@@ -11,6 +11,8 @@
   <link rel="stylesheet" href="/static/css/tracker.css">
   <link rel="stylesheet" href="/static/css/coverage.css">
   <link rel="stylesheet" href="/static/css/battle.css">
+  <link rel="stylesheet" href="/static/css/prep.css">
+  <link rel="stylesheet" href="/static/css/recovery.css">
   <link rel="stylesheet" href="/static/css/themes.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -101,6 +103,26 @@
       <select id="boss-select"></select>
       <button id="btn-run-analysis" class="btn btn-primary">Analyze</button>
       <span id="analysis-loading" class="loading" style="display:none">Computing matchups...</span>
+    </div>
+
+    <!-- Pre-boss checklist -->
+    <div id="prep-card" class="card" style="display:none">
+      <h2>Before the Fight</h2>
+      <div id="prep-content"></div>
+    </div>
+
+    <!-- Switch-in table -->
+    <div id="switch-card" class="card collapsible-card collapsed" style="display:none">
+      <h2 class="collapsible-header" onclick="this.parentElement.classList.toggle('collapsed')">
+        Who to Send In <span class="collapse-icon">▾</span>
+      </h2>
+      <div class="collapsible-body">
+        <div class="prep-toggles">
+          <label><input type="checkbox" id="switch-current"> Current levels (not the cap)</label>
+          <label><input type="checkbox" id="switch-pc"> Include PC</label>
+        </div>
+        <div id="switch-content"></div>
+      </div>
     </div>
 
     <!-- Boss Difficulty Comparison -->
@@ -325,6 +347,7 @@
     <div class="sub-toggle">
       <button class="sub-tab active" data-sub="team-composition">Composition</button>
       <button class="sub-tab" data-sub="team-coverage">Coverage</button>
+      <button class="sub-tab" data-sub="team-evolution">Evolution</button>
       <button class="sub-tab" data-sub="team-exp">EXP & Value</button>
       <button class="sub-tab" data-sub="team-e4prep">E4 Prep</button>
       <button class="sub-tab" data-sub="team-planner">Move Planner</button>
@@ -440,6 +463,11 @@
           <div id="e4-checklist"></div>
         </div>
       </div>
+    </div>
+
+    <!-- ── Evolution Sub-tab ── -->
+    <div id="sub-team-evolution" class="sub-content">
+      <div id="evolution-container"></div>
     </div>
 
     <!-- ── Move Planner Sub-tab ── -->
@@ -580,6 +608,11 @@
           <button id="btn-record-death" class="btn btn-primary" style="font-size:12px">☠ Record Death</button>
         </div>
         <div id="graveyard-container" class="graveyard-container"></div>
+      </div>
+      <div class="card" id="recovery-card">
+        <h2>Death Recovery</h2>
+        <select id="recovery-select" aria-label="Pokemon to analyse"></select>
+        <div id="recovery-result"></div>
       </div>
     </div>
   </div>

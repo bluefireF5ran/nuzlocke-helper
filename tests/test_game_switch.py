@@ -49,3 +49,20 @@ def test_early_gens_split_by_type_even_with_category_in_data(load_game):
     from core.mechanics import get_move_category
     assert registry.move_category("Bite") == "Special"
     assert get_move_category("Bite") == "Special"
+
+
+@pytest.mark.parametrize("game", GAMES)
+def test_no_move_has_negative_accuracy(load_game, game):
+    load_game(game)
+    from core.pokemon_data import MOVE_DATA
+    assert not [m for m, (_, _, acc) in MOVE_DATA.items() if (acc or 0) < 0]
+
+
+def test_sure_hit_moves_are_worth_picking(load_game):
+    load_game("frlg")
+    from analysis.moveset_utils import optimize_moveset
+    from core.game_logic import BOSSES
+    picked = optimize_moveset("Pidgeot", ["Aerial Ace", "Growl", "Leer", "Sand Attack"],
+                              50, [BOSSES["Erika"]], {}, {}, set(),
+                              excluded={"Wing Attack", "Fly", "Sky Attack"})
+    assert "Aerial Ace" in picked

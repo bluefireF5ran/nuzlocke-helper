@@ -117,7 +117,8 @@ def load_state_full():
     max_level = max(
         (m["level"] for m in state["party"] if not m.get("is_egg")), default=0
     )
-    boss_name, boss_data = get_next_boss(max_level)
+    boss_name, boss_data = get_next_boss(
+        max_level, state.get("badges", 0), run_state.get("defeated_trainers", ()))
     player_starter = detect_player_starter(state)
     return state, run_state, max_level, boss_name, boss_data, player_starter
 
@@ -131,6 +132,7 @@ def enrich_mon(mon, is_pc=False):
     return {
         "species": sp,
         "level": mon.get("level", 0),
+        "pid": mon.get("pid"),
         "nature": mon.get("nature", ""),
         "ability": mon.get("ability", ""),
         "moves": mon.get("moves", []),

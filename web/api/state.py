@@ -100,16 +100,16 @@ def api_reload():
     suggestions = {}
     history = run_state.get("team_history", [])
     if history and history[-1].get("party"):
-        # Reconstruct old state from last snapshot's PID data
-        old_state = {"party": history[-1].get("party", []), "pc": []}
-        new_state = {"party": state.get("party", []), "pc": state.get("pc", [])}
         try:
-            suggestions = detect_changes(old_state, new_state, run_state)
+            suggestions = detect_changes(history[-1], state, run_state)
         except Exception:
             pass  # Non-critical: detection is best-effort
 
     # Snapshot team composition for history tracking
-    snapshot_team(run_state, state["party"], badges=badges, sav_path=sav_path)
+    # (an unreadable save must not replace the last good baseline)
+    if state["party"]:
+        snapshot_team(run_state, state["party"], badges=badges, sav_path=sav_path,
+                      pc=state.get("pc", []))
 
     return jsonify({
         "ok": True,
@@ -143,11 +143,8 @@ def api_auto_detect():
         })
 
     # Compare current save against last snapshot
-    old_state = {"party": history[-1].get("party", []), "pc": []}
-    new_state = {"party": state.get("party", []), "pc": state.get("pc", [])}
-
     try:
-        suggestions = detect_changes(old_state, new_state, run_state)
+        suggestions = detect_changes(history[-1], state, run_state)
     except Exception as e:
         return api_error(f"Detection failed: {e}", 500)
 
@@ -163,12 +160,17 @@ def api_death():
         return api_error("Missing species")
     cause = body.get("cause", "")
     level = body.get("level")
+    pid = body.get("pid")
 
     sav_path = get_sav_path()
     state, run_state, *_ = load_state_full()
 
     all_mons = state["party"] + state.get("pc", [])
-    found = next((m for m in all_mons if m["species"] == species), None)
+    # Tell mons of the same species apart: by PID if given, else by level
+    same = [m for m in all_mons if m["species"] == species]
+    found = (next((m for m in same if pid and m.get("pid") == pid), None)
+             or next((m for m in same if m.get("level") == level), None)
+             or (same[0] if same else None))
     types = found.get("types", []) if found else []
     if not types:
         sp_data = SPECIES_DATA.get(species)
@@ -184,6 +186,7 @@ def api_death():
         types=types,
         met_location=met_loc,
         met_level=met_lvl,
+        mon=found,
     )
 
     graveyard = run_state.get("graveyard", [])

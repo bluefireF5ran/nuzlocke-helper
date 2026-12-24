@@ -28,6 +28,9 @@ from web.api.tracker import bp as tracker_bp
 from web.api.analysis import bp as analysis_bp
 from web.api.items import bp as items_bp
 from web.api.state import bp as state_bp
+from web.api.prep import bp as prep_bp
+from web.api.recovery import bp as recovery_bp
+from web.api.evolution import bp as evolution_bp
 
 app.register_blueprint(dashboard_bp)
 app.register_blueprint(boss_bp)
@@ -35,6 +38,9 @@ app.register_blueprint(tracker_bp)
 app.register_blueprint(analysis_bp)
 app.register_blueprint(items_bp)
 app.register_blueprint(state_bp)
+app.register_blueprint(prep_bp)
+app.register_blueprint(recovery_bp)
+app.register_blueprint(evolution_bp)
 
 
 # -- Global Error Handlers ----------------------------------------------------

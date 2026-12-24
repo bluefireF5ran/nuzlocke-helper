@@ -26,6 +26,8 @@ import { loadGameSelector, initGameSelectorEvents, initTheme, initLazyLoading } 
 import { startSaveWatch } from "./modules/save-watch.js";
 import { loadHistory } from "./modules/history.js";
 import { loadTeamBuilder } from "./modules/team-builder.js";
+import { loadEvolution } from "./modules/evolution.js";
+import { initPrep } from "./modules/prep.js";
 import { loadMovePlanner } from "./modules/move-planner/index.js";
 
 // ── Populate TAB_LOADERS registry ───────────────────────────────────────────
@@ -45,11 +47,12 @@ Object.assign(TAB_LOADERS, {
   e4prep: loadE4Prep,
   teambuilder: loadTeamBuilder,
   moveplanner: loadMovePlanner,
+  evolution: loadEvolution,
   resources: loadResourcesTab,
   items: loadItems,
   gauntlet: initGauntlet,
   catch: initCatch,
-  graveyard: loadGraveyard,
+  graveyard: () => loadGraveyard(),
   history: loadHistory,
 });
 
@@ -68,6 +71,7 @@ initTabClickHandlers();
 initPanelButtons();
 initSubTabs();
 initBossButtons();
+initPrep();
 initDeathModal();
 initCatchButton();
 initGauntletButton();

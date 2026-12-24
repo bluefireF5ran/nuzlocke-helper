@@ -24,7 +24,7 @@ async function safeApi(path, opts) {
 
 // ── Toast Notification System ────────────────────────────────────────────────
 
-function showToast(message, type = "info") {
+function showToast(message, type = "info", sticky = false) {
   const container = document.getElementById("toast-container");
   if (!container) return;
   const toast = document.createElement("div");
@@ -32,8 +32,8 @@ function showToast(message, type = "info") {
   toast.textContent = message;
   toast.addEventListener("click", () => dismissToast(toast));
   container.append(toast);
-  // Auto-dismiss after 3 seconds
-  setTimeout(() => dismissToast(toast), 3000);
+  // Auto-dismiss after 3 seconds; sticky ones wait for a click
+  if (!sticky) setTimeout(() => dismissToast(toast), 3000);
 }
 
 function dismissToast(toast) {

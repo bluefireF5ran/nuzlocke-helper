@@ -492,15 +492,18 @@
   "Tyrogue": [
     {
       "evolves_to": "Hitmonlee",
-      "level": 20
+      "level": 20,
+      "method": "atk_gt_def"
     },
     {
       "evolves_to": "Hitmonchan",
-      "level": 20
+      "level": 20,
+      "method": "def_gt_atk"
     },
     {
       "evolves_to": "Hitmontop",
-      "level": 20
+      "level": 20,
+      "method": "atk_eq_def"
     }
   ],
   "Smoochum": {
@@ -558,11 +561,13 @@
   "Wurmple": [
     {
       "evolves_to": "Silcoon",
-      "level": 7
+      "level": 7,
+      "method": "personality_high"
     },
     {
       "evolves_to": "Cascoon",
-      "level": 7
+      "level": 7,
+      "method": "personality_low"
     }
   ],
   "Silcoon": {
@@ -626,11 +631,13 @@
   "Nincada": [
     {
       "evolves_to": "Ninjask",
-      "level": 20
+      "level": 20,
+      "method": "method_13"
     },
     {
       "evolves_to": "Shedinja",
-      "level": 20
+      "level": 20,
+      "method": "method_14"
     }
   ],
   "Whismur": {
@@ -728,8 +735,8 @@
   },
   "Feebas": {
     "evolves_to": "Milotic",
-    "method": "trade",
-    "item": "Prism Scale"
+    "method": "beauty",
+    "threshold": 170
   },
   "Shuppet": {
     "evolves_to": "Banette",

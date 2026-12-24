@@ -89,7 +89,8 @@ def build_context(state=None, run_state=None) -> AnalysisContext:
             default=0,
         )
         from core.game_data import get_next_boss, detect_player_starter
-        boss_name, boss_data = get_next_boss(max_level)
+        boss_name, boss_data = get_next_boss(
+            max_level, state.get("badges", 0), run_state.get("defeated_trainers", ()))
         player_starter = detect_player_starter(state)
 
     party = [m for m in state.get("party", []) if not m.get("is_egg")]

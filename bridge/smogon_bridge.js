@@ -199,6 +199,7 @@ function calcSingle(attacker, defender, moveName, field) {
     guaranteed_ohko: min >= defHP,
     self_ko: SELF_KO_IDS.has(moveId(moveName)),
     two_turn: TWO_TURN_IDS.has(moveId(moveName)),
+    variable: moveName in VARIABLE_BP_OVERRIDES,  // damage range is only an average
   };
 }
 
@@ -397,21 +398,23 @@ function processBatch(input) {
 
 // ─── Main: Read stdin, process, write stdout ──────────────────────────────
 
-let inputData = '';
-process.stdin.setEncoding('utf8');
-process.stdin.on('data', chunk => { inputData += chunk; });
-process.stdin.on('end', () => {
+function handle(text) {
   try {
-    const input = JSON.parse(inputData);
+    const input = JSON.parse(text);
     setGeneration(input.generation);
-    let output;
-    if (input.mode === 'batch') {
-      output = processBatch(input);
-    } else {
-      output = processSingle(input);
-    }
-    process.stdout.write(JSON.stringify(output));
+    return input.mode === 'batch' ? processBatch(input) : processSingle(input);
   } catch (e) {
-    process.stdout.write(JSON.stringify({ error: e.message, stack: e.stack }));
+    return { error: e.message, stack: e.stack };
   }
-});
+}
+
+if (process.argv.includes('--serve')) {
+  // One JSON request per line in, one JSON response per line out.
+  require('readline').createInterface({ input: process.stdin })
+    .on('line', line => process.stdout.write(JSON.stringify(handle(line)) + '\n'));
+} else {
+  let inputData = '';
+  process.stdin.setEncoding('utf8');
+  process.stdin.on('data', chunk => { inputData += chunk; });
+  process.stdin.on('end', () => process.stdout.write(JSON.stringify(handle(inputData))));
+}

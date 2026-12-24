@@ -9,6 +9,14 @@ import { paths } from "./config.js";
 export function $(sel) { return document.querySelector(sel); }
 export function $$(sel) { return document.querySelectorAll(sel); }
 
+// ── Escaping ─────────────────────────────────────────────────────────────────
+// Species, nicknames and notes come from the save or the user.
+
+export function esc(value) {
+  return String(value ?? "").replace(/[&<>"']/g, c => (
+    { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
 // ── Sprite / Badge URLs ──────────────────────────────────────────────────────
 
 export function spriteUrl(filename) {
