@@ -173,7 +173,8 @@ class GenMechanics:
                   is_hp: bool = False, nature_mod: float = 1.0) -> int:
         """Calculate a stat value using the correct formula for this gen.
 
-        For Gen 2: `iv` is a DV (0-15), `ev` is stat experience (0-65535).
+        For Gen 2: `iv` is a DV on the IV scale (DV * 2, 0-31), `ev` is stat
+        experience (0-65535).
         For Gen 3+: `iv` is 0-31, `ev` is 0-255.
         """
         if base == 1:  # Shedinja
@@ -181,7 +182,8 @@ class GenMechanics:
 
         if self.generation <= 2:
             # Gen 2 stat formula (DVs + stat experience)
-            stat_exp_bonus = int(math.ceil(math.sqrt(max(0, ev)))) // 4
+            iv //= 2
+            stat_exp_bonus = min(255, math.ceil(math.sqrt(max(0, ev)))) // 4
             if is_hp:
                 return ((base + iv) * 2 + stat_exp_bonus) * level // 100 + level + 10
             return int((((base + iv) * 2 + stat_exp_bonus) * level // 100 + 5))

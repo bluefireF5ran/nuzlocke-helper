@@ -9,54 +9,12 @@ Key differences from Gen 3:
 - Gen 2 character encoding (different from ASCII)
 - PokeList2 format for party/box pokemon
 - BCD-encoded money
-- Internal species IDs (not National Dex numbers)
+- Species IDs are National Dex numbers
 """
 import struct
 import json
 from pathlib import Path
 from core.save.base import SaveParser
-
-
-# ─── Gen 2 Internal Species Index → National Dex Number ──────────────────────
-# From pokecrystal/data/pokemon/species_order.asm
-_GEN2_SPECIES_TABLE = [
-    0,   # 0x00: padding
-    152, 153, 154, 155, 156, 157, 158, 159, 160, 161,  # Chikorita..Cyndaquil line + Sentret
-    162, 163, 164, 165, 166, 167, 168, 169, 170, 171,  # Furret..Bellossom
-    172, 173, 174, 175, 176, 177, 178, 179, 180, 181,  # Pichu..Ampharos
-    182, 183, 184, 185, 186, 187, 188, 189, 190, 191,  # Bellossom..Sunkern
-    192, 193, 194, 195, 196, 197, 198, 199, 200, 201,  # Sunflora..Unown
-    202, 203, 204, 205, 206, 207, 208, 209, 210, 211,  # Wobbuffet..Scizor
-    212, 213, 214, 215, 216, 217, 218, 219, 220, 221,  # Heracross..Piloswine
-    222, 223, 224, 225, 226, 227, 228, 229, 230, 231,  # Corsola..Smoochum
-    232, 233, 234, 235, 236, 237, 238, 239, 240, 241,  # Donphan..Miltank
-    242, 243, 244, 245, 246, 247, 248, 249, 250, 251,  # Blissey..Celebi
-    # Gen 1 species follow (National Dex 1-151)
-    1,   2,   3,   4,   5,   6,   7,   8,   9,   10,  # Bulbasaur..Caterpie
-    11,  12,  13,  14,  15,  16,  17,  18,  19,  20,  # Metapod..Raticate
-    21,  22,  23,  24,  25,  26,  27,  28,  29,  30,  # Spearow..Nidorina
-    31,  32,  33,  34,  35,  36,  37,  38,  39,  40,  # Nidoqueen..Wigglytuff
-    41,  42,  43,  44,  45,  46,  47,  48,  49,  50,  # Zubat..Diglett
-    51,  52,  53,  54,  55,  56,  57,  58,  59,  60,  # Dugtrio..Poliwag
-    61,  62,  63,  64,  65,  66,  67,  68,  69,  70,  # Poliwhirl..Weepinbell
-    71,  72,  73,  74,  75,  76,  77,  78,  79,  80,  # Victreebel..Slowbro
-    81,  82,  83,  84,  85,  86,  87,  88,  89,  90,  # Magnemite..Shellder
-    91,  92,  93,  94,  95,  96,  97,  98,  99,  100, # Cloyster..Voltorb
-    101, 102, 103, 104, 105, 106, 107, 108, 109, 110, # Electrode..Weezing
-    111, 112, 113, 114, 115, 116, 117, 118, 119, 120, # Rhyhorn..Seaking
-    121, 122, 123, 124, 125, 126, 127, 128, 129, 130, # Starmie..Gyarados
-    131, 132, 133, 134, 135, 136, 137, 138, 139, 140, # Lapras..Kabuto
-    141, 142, 143, 144, 145, 146, 147, 148, 149, 150, # Kabutops..Mewtwo
-    151,  # Mew
-    # Egg
-    253,  # Egg (internal index 0xFD)
-]
-
-# Reverse: National Dex → Internal index
-_NDEX_TO_INTERNAL = {}
-for _i, _ndex in enumerate(_GEN2_SPECIES_TABLE):
-    if _ndex not in _NDEX_TO_INTERNAL:
-        _NDEX_TO_INTERNAL[_ndex] = _i
 
 
 # ─── Gen 2 Character Map (International) ────────────────────────────────────
@@ -103,26 +61,6 @@ def _decode_str(data, max_len=11):
 
 
 # ─── Species name lookup ─────────────────────────────────────────────────────
-_species_names = None
-
-
-def _load_species_names():
-    """Load Crystal species data for name lookups."""
-    global _species_names
-    if _species_names is not None:
-        return _species_names
-    species_path = Path(__file__).resolve().parent.parent.parent / "data" / "crystal" / "species.json"
-    if species_path.exists():
-        with open(species_path) as f:
-            data = json.load(f)
-        _species_names = {}
-        for name in data:
-            _species_names[name.lower()] = name
-    else:
-        _species_names = {}
-    return _species_names
-
-
 # Build National Dex → species name mapping
 _ndex_to_name = None
 
@@ -142,30 +80,13 @@ def _get_ndex_to_name():
     return _ndex_to_name
 
 
-def _internal_to_species_name(internal_id):
-    """Convert Gen 2 internal species index to species name.
-
-    Uses the internal→National Dex table, then maps to name.
-    """
-    if internal_id == 0 or internal_id == 0xFF:
+def _species_id_to_name(species_id):
+    """Species name of a Gen 2 species ID, which is its National Dex number."""
+    if species_id in (0, 0xFF):
         return ""
-    if internal_id == 0xFD:  # Egg marker
+    if species_id == 0xFD:  # Egg marker
         return "Egg"
-
-    # Try to convert via National Dex
-    ndex_map = _get_ndex_to_name()
-    if internal_id < len(_GEN2_SPECIES_TABLE):
-        ndex = _GEN2_SPECIES_TABLE[internal_id]
-        name = ndex_map.get(ndex)
-        if name:
-            return name
-
-    # Fallback: load species names and try to match by index
-    names = _load_species_names()
-    # Gen 2 species index 1-100 = Johto dex, 101-251 = Kanto dex
-    # Our species.json has 251 entries alphabetically
-    # Last resort: return unknown
-    return f"Species_{internal_id}"
+    return _get_ndex_to_name().get(species_id, f"Species_{species_id}")
 
 
 # ─── Move ID → Name ─────────────────────────────────────────────────────────
@@ -202,73 +123,52 @@ def _move_id_to_name(move_id):
 
 
 # ─── Item ID → Name ─────────────────────────────────────────────────────────
-# Gen 2 Crystal item table from pokecrystal/constants/item_constants.asm
-# Index = item ID (0 = no item). Covers all standard items through TM/HM range.
+# From pokecrystal/constants/item_constants.asm (0 = no item). TMs start at 0xBF
+# and HMs at 0xF3; 0xC3 and 0xDC are unused gaps inside the TM range.
 _GEN2_ITEMS = {
-    0x01: "Master Ball", 0x02: "Ultra Ball", 0x03: "Bright Powder",
-    0x04: "Great Ball", 0x05: "Poké Ball",
-    0x06: "Town Map", 0x07: "Bicycle", 0x08: "Moon Stone",
-    0x09: "Antidote", 0x0A: "Burn Heal", 0x0B: "Ice Heal",
-    0x0C: "Awakening", 0x0D: "Parlyz Heal", 0x0E: "Full Restore",
-    0x0F: "Max Potion", 0x10: "Hyper Potion", 0x11: "Super Potion",
-    0x12: "Full Heal", 0x13: "Revive", 0x14: "Max Revive",
-    0x15: "Fresh Water", 0x16: "Soda Pop", 0x17: "Lemonade",
-    0x18: "X Attack", 0x19: "X Defend", 0x1A: "X Speed",
-    0x1B: "X Special", 0x1C: "Coin Case", 0x1D: "Itemfinder",
-    0x1E: "Old Rod", 0x1F: "Good Rod", 0x20: "Silver Leaf",
-    0x21: "Super Rod", 0x22: "PP Up", 0x23: "Ether",
-    0x24: "Max Ether", 0x25: "Elixer", 0x26: "Red Scale",
-    0x27: "SecretPotion", 0x28: "S.S. Ticket", 0x29: "Mystery Egg",
-    0x2A: "Clear Bell", 0x2B: "Silver Wing", 0x2C: "Moomoo Milk",
-    0x2D: "Quick Claw", 0x2E: "PsnCureBerry", 0x2F: "Gold Leaf",
-    0x30: "Soft Sand", 0x31: "Sharp Beak", 0x32: "PrzCureBerry",
-    0x33: "Burnt Berry", 0x34: "Ice Berry", 0x35: "Poison Barb",
-    0x36: "King's Rock", 0x37: "Bitter Berry", 0x38: "Mint Berry",
-    0x39: "Red Apricorn", 0x3A: "TinyMushroom", 0x3B: "Big Mushroom",
-    0x3C: "SilverPowder", 0x3D: "Blu Apricorn", 0x3E: "Amulet Coin",
-    0x3F: "Ylw Apricorn", 0x40: "Grn Apricorn", 0x41: "Cleanse Tag",
-    0x42: "Mystic Water", 0x43: "TwistedSpoon", 0x44: "Wht Apricorn",
-    0x45: "Black Belt", 0x46: "Blk Apricorn", 0x47: "Pnk Apricorn",
-    0x48: "BlackGlasses", 0x49: "SlowpokeTail", 0x4A: "Pink Bow",
-    0x4B: "Stick", 0x4C: "Smoke Ball", 0x4D: "NeverMeltIce",
-    0x4E: "Magnet", 0x4F: "MiracleBerry", 0x50: "Pearl",
-    0x51: "Big Pearl", 0x52: "Everstone", 0x53: "Spell Tag",
-    0x54: "Rage Candy Bar", 0x55: "GS Ball", 0x56: "Blue Card",
-    0x57: "Miracle Seed", 0x58: "Thick Club", 0x59: "Focus Band",
-    0x5A: "Berry", 0x5B: "Gold Berry",
-    0x5C: "Energypowder", 0x5D: "Energy Root", 0x5E: "Heal Powder",
-    0x5F: "Revival Herb", 0x60: "Hard Stone", 0x61: "Lucky Egg",
-    0x62: "Card Key", 0x63: "Machine Part", 0x64: "Egg Ticket",
-    0x65: "Lost Item", 0x66: "Stardust", 0x67: "Star Piece",
-    0x68: "Basement Key", 0x69: "Pass", 0x6A: "Charcoal",
-    0x6B: "Berry Juice", 0x6C: "Scope Lens", 0x6D: "Metal Coat",
-    0x6E: "Dragon Fang", 0x6F: "Dragon Scale", 0x70: "Up-Grade",
-    0x71: "TM01", 0x72: "TM02", 0x73: "TM03", 0x74: "TM04",
-    0x75: "TM05", 0x76: "TM06", 0x77: "TM07", 0x78: "TM08",
-    0x79: "TM09", 0x7A: "TM10", 0x7B: "TM11", 0x7C: "TM12",
-    0x7D: "TM13", 0x7E: "TM14", 0x7F: "TM15", 0x80: "TM16",
-    0x81: "TM17", 0x82: "TM18", 0x83: "TM19", 0x84: "TM20",
-    0x85: "TM21", 0x86: "TM22", 0x87: "TM23", 0x88: "TM24",
-    0x89: "TM25", 0x8A: "TM26", 0x8B: "TM27", 0x8C: "TM28",
-    0x8D: "TM29", 0x8E: "TM30", 0x8F: "TM31", 0x90: "TM32",
-    0x91: "TM33", 0x92: "TM34", 0x93: "TM35", 0x94: "TM36",
-    0x95: "TM37", 0x96: "TM38", 0x97: "TM39", 0x98: "TM40",
-    0x99: "TM41", 0x9A: "TM42", 0x9B: "TM43", 0x9C: "TM44",
-    0x9D: "TM45", 0x9E: "TM46", 0x9F: "TM47", 0xA0: "TM48",
-    0xA1: "TM49", 0xA2: "TM50",
-    0xA3: "HM01", 0xA4: "HM02", 0xA5: "HM03", 0xA6: "HM04",
-    0xA7: "HM05", 0xA8: "HM06", 0xA9: "HM07",
-    # Key items (Crystal-specific)
-    0xAA: "Squirt Bottle", 0xAB: "Secret Potion",  # duplicate ID space in some refs
-    0xAC: "Red Scale", 0xAD: "Card Key",
-    0xB4: "Basement Key", 0xB5: "S.S. Ticket",
-    0xC3: "Clear Bell", 0xC4: "Silver Wing",
-    0xCA: "Rainbow Wing", 0xCB: "Mystery Egg",
-    # Balls (Crystal extended)
-    0xBE: "Level Ball", 0xBF: "Lure Ball", 0xC0: "Moon Ball",
-    0xC1: "Friend Ball", 0xC2: "Fast Ball", 0xC5: "Heavy Ball",
-    0xC6: "Love Ball", 0xC7: "Park Ball",
+    0x01: "Master Ball", 0x02: "Ultra Ball", 0x03: "Bright Powder", 0x04: "Great Ball",
+    0x05: "Poké Ball", 0x06: "Town Map", 0x07: "Bicycle", 0x08: "Moon Stone", 0x09: "Antidote",
+    0x0A: "Burn Heal", 0x0B: "Ice Heal", 0x0C: "Awakening", 0x0D: "Parlyz Heal",
+    0x0E: "Full Restore", 0x0F: "Max Potion", 0x10: "Hyper Potion", 0x11: "Super Potion",
+    0x12: "Potion", 0x13: "Escape Rope", 0x14: "Repel", 0x15: "Max Elixer", 0x16: "Fire Stone",
+    0x17: "Thunder Stone", 0x18: "Water Stone", 0x1A: "HP Up", 0x1B: "Protein", 0x1C: "Iron",
+    0x1D: "Carbos", 0x1E: "Lucky Punch", 0x1F: "Calcium", 0x20: "Rare Candy", 0x21: "X Accuracy",
+    0x22: "Leaf Stone", 0x23: "Metal Powder", 0x24: "Nugget", 0x25: "Poké Doll", 0x26: "Full Heal",
+    0x27: "Revive", 0x28: "Max Revive", 0x29: "Guard Spec.", 0x2A: "Super Repel", 0x2B: "Max Repel",
+    0x2C: "Dire Hit", 0x2E: "Fresh Water", 0x2F: "Soda Pop", 0x30: "Lemonade", 0x31: "X Attack",
+    0x33: "X Defend", 0x34: "X Speed", 0x35: "X Special", 0x36: "Coin Case", 0x37: "Itemfinder",
+    0x38: "Poké Flute", 0x39: "Exp. Share", 0x3A: "Old Rod", 0x3B: "Good Rod", 0x3C: "Silver Leaf",
+    0x3D: "Super Rod", 0x3E: "PP Up", 0x3F: "Ether", 0x40: "Max Ether", 0x41: "Elixer",
+    0x42: "Red Scale", 0x43: "Secret Potion", 0x44: "S.S. Ticket", 0x45: "Mystery Egg",
+    0x46: "Clear Bell", 0x47: "Silver Wing", 0x48: "Moomoo Milk", 0x49: "Quick Claw",
+    0x4A: "PsnCureBerry", 0x4B: "Gold Leaf", 0x4C: "Soft Sand", 0x4D: "Sharp Beak",
+    0x4E: "PrzCureBerry", 0x4F: "Burnt Berry", 0x50: "Ice Berry", 0x51: "Poison Barb",
+    0x52: "King's Rock", 0x53: "Bitter Berry", 0x54: "Mint Berry", 0x55: "Red Apricorn",
+    0x56: "TinyMushroom", 0x57: "Big Mushroom", 0x58: "SilverPowder", 0x59: "Blu Apricorn",
+    0x5B: "Amulet Coin", 0x5C: "Ylw Apricorn", 0x5D: "Grn Apricorn", 0x5E: "Cleanse Tag",
+    0x5F: "Mystic Water", 0x60: "TwistedSpoon", 0x61: "Wht Apricorn", 0x62: "Black Belt",
+    0x63: "Blk Apricorn", 0x65: "Pnk Apricorn", 0x66: "BlackGlasses", 0x67: "SlowpokeTail",
+    0x68: "Pink Bow", 0x69: "Stick", 0x6A: "Smoke Ball", 0x6B: "NeverMeltIce", 0x6C: "Magnet",
+    0x6D: "MiracleBerry", 0x6E: "Pearl", 0x6F: "Big Pearl", 0x70: "Everstone", 0x71: "Spell Tag",
+    0x72: "Rage Candy Bar", 0x73: "GS Ball", 0x74: "Blue Card", 0x75: "Miracle Seed",
+    0x76: "Thick Club", 0x77: "Focus Band", 0x79: "Energypowder", 0x7A: "Energy Root",
+    0x7B: "Heal Powder", 0x7C: "Revival Herb", 0x7D: "Hard Stone", 0x7E: "Lucky Egg",
+    0x7F: "Card Key", 0x80: "Machine Part", 0x81: "Egg Ticket", 0x82: "Lost Item", 0x83: "Stardust",
+    0x84: "Star Piece", 0x85: "Basement Key", 0x86: "Pass", 0x8A: "Charcoal", 0x8B: "Berry Juice",
+    0x8C: "Scope Lens", 0x8F: "Metal Coat", 0x90: "Dragon Fang", 0x92: "Leftovers",
+    0x96: "Mysteryberry", 0x97: "Dragon Scale", 0x98: "Berserk Gene", 0x9C: "Sacred Ash",
+    0x9D: "Heavy Ball", 0x9E: "Flower Mail", 0x9F: "Level Ball", 0xA0: "Lure Ball",
+    0xA1: "Fast Ball", 0xA3: "Light Ball", 0xA4: "Friend Ball", 0xA5: "Moon Ball",
+    0xA6: "Love Ball", 0xA7: "Normal Box", 0xA8: "Gorgeous Box", 0xA9: "Sun Stone",
+    0xAA: "Polkadot Bow", 0xAC: "Up-Grade", 0xAD: "Berry", 0xAE: "Gold Berry",
+    0xAF: "Squirt Bottle", 0xB1: "Park Ball", 0xB2: "Rainbow Wing", 0xB4: "Brick Piece",
+    0xB5: "Surf Mail", 0xB6: "Light Blue Mail", 0xB7: "Portrait Mail", 0xB8: "Lovely Mail",
+    0xB9: "Eon Mail", 0xBA: "Morph Mail", 0xBB: "Blue Sky Mail", 0xBC: "Music Mail",
+    0xBD: "Mirage Mail",
 }
+_TM_IDS = [i for i in range(0xBF, 0xF3) if i not in (0xC3, 0xDC)]
+_GEN2_ITEMS.update({item: f"TM{n:02d}" for n, item in enumerate(_TM_IDS, 1)})
+_GEN2_ITEMS.update({0xF2 + n: f"HM{n:02d}" for n in range(1, 8)})
 
 
 def _item_id_to_name(item_id):
@@ -322,57 +222,7 @@ class CrystalOffsets:
     BOX_REGION2_START = 0x6000
 
 
-# ─── Stat calculation (Gen 2) ───────────────────────────────────────────────
-def _calc_hp(base, dv, ev, level):
-    """Gen 2 HP stat: floor((base+dv+floor(ev/8)+50)*level/50)+10"""
-    return int((base + dv + (ev >> 2) + 50) * level / 50) + 10
-
-
-def _calc_stat(base, dv, ev, level):
-    """Gen 2 non-HP stat: floor((base+dv+floor(ev/8))*level/50)+5"""
-    return int((base + dv + (ev >> 2)) * level / 50) + 5
-
-
-def _calc_stats_from_base(base_stats, dvs, stat_exp, level):
-    """Calculate all stats from base stats, DVs, stat EXP, and level.
-
-    base_stats: dict with hp, atk, def, spa, spd, spe
-    dvs: 16-bit value encoding Atk/Def/SpA/SpD
-    stat_exp: tuple of (hp_exp, atk_exp, def_exp, spd_exp, spc_exp) - 16-bit each
-    level: int
-
-    Returns dict with HP, max_hp, attack, defense, sp_attack, sp_defense, speed
-    """
-    # Extract DVs from 16-bit word
-    dv_atk = (dvs >> 12) & 0xF
-    dv_def = (dvs >> 8) & 0xF
-    dv_spa = (dvs >> 4) & 0xF
-    dv_spd = (dvs >> 0) & 0xF
-
-    # HP DV derived from other DVs
-    dv_hp = ((dv_atk & 1) << 3) | ((dv_def & 1) << 2) | ((dv_spa & 1) << 1) | (dv_spd & 1)
-
-    # Stat EXPs (16-bit each, max 65535)
-    hp_exp, atk_exp, def_exp, spd_exp, spc_exp = stat_exp
-
-    hp = _calc_hp(base_stats["hp"], dv_hp, hp_exp, level)
-    attack = _calc_stat(base_stats["atk"], dv_atk, atk_exp, level)
-    defense = _calc_stat(base_stats["def"], dv_def, def_exp, level)
-    # In Gen 2, SpA and SpD share the same base stat for calculation
-    # but use the actual base stat from data. SpA uses SPC base+DV+EXP,
-    # SpD uses SPC base+DV+EXP (same calculation in Gen 1/2)
-    sp_attack = _calc_stat(base_stats["spa"], dv_spa, spc_exp, level)
-    sp_defense = _calc_stat(base_stats["spd"], dv_spd, spc_exp, level)  # Same EXP
-    speed = _calc_stat(base_stats["spe"], dv_spd, spd_exp, level)
-
-    return {
-        "hp": hp, "max_hp": hp,
-        "attack": attack, "defense": defense,
-        "sp_attack": sp_attack, "sp_defense": sp_defense,
-        "speed": speed,
-    }
-
-
+# ─── Level from EXP ─────────────────────────────────────────────────────────
 def _exp_to_level(exp, growth_rate):
     """Convert EXP total to level using growth rate.
 
@@ -435,17 +285,17 @@ def _get_growth_rate(species_name):
 
 # ─── PK2 Pokemon Structure ──────────────────────────────────────────────────
 # Stored (box) pokemon: 32 bytes
-#  +0:  u8 species (internal index, 0 = empty)
+#  +0:  u8 species (National Dex number, 0 = empty)
 #  +1:  u8 held_item
 #  +2:  u8[4] moves
 #  +6:  u16 ot_id (big-endian)
 #  +8:  u8[3] exp (3 bytes, big-endian 24-bit)
 #  +11: u16[5] stat_exp (hp, atk, def, spd, spc)
-#  +21: u16 dvs
+#  +21: u16 dvs (4 bits each: atk, def, speed, special)
 #  +23: u8[4] pp (with PP Ups in upper 2 bits)
 #  +27: u8 happiness
 #  +28: u8 pokerus
-#  +29: u16 caught_data (time+gender / level+location)
+#  +29: u8 caught time (2 bits) + level (6), u8 OT gender (1) + location (7)
 #  +31: u8 level (box only?)
 
 # Party pokemon: stored (32 bytes) + 16 extra:
@@ -491,7 +341,7 @@ def _parse_pokemon_stored(data, offset=0):
     level = data[offset + 31] if offset + 31 < len(data) else 0
 
     # Convert species ID
-    species_name = _internal_to_species_name(species_id)
+    species_name = _species_id_to_name(species_id)
 
     # Convert moves
     moves = [_move_id_to_name(m) for m in moves_raw if m != 0]
@@ -672,19 +522,11 @@ def _parse_bag_pocket(data, offset, max_items, pocket_type="normal"):
     items = []
 
     if pocket_type == "tmhm":
-        # TMHM: positional format — each byte is the count for that slot.
-        # Slot 0 = TM01 (ID 0x71), ..., Slot 49 = TM50 (ID 0xA2)
-        # Slot 50 = HM01 (ID 0xA3), ..., Slot 56 = HM07 (ID 0xA9)
+        # One count per machine: TM01-TM50, then HM01-HM07
         for i in range(max_items):
-            count = data[offset + i]
-            if count == 0:
-                continue
-            if i < 50:
-                item_id = 0x71 + i   # TM01–TM50
-            else:
-                item_id = 0xA3 + (i - 50)  # HM01–HM07
-            name = _item_id_to_name(item_id)
-            items.append((name, count))
+            if data[offset + i]:
+                name = f"TM{i + 1:02d}" if i < 50 else f"HM{i - 49:02d}"
+                items.append((name, data[offset + i]))
         return items
 
     # Read the count byte (first byte at offset)
@@ -852,35 +694,29 @@ def _normalize_pokemon(mon):
     dvs = mon.get("dvs", 0)
     dv_atk = (dvs >> 12) & 0xF
     dv_def = (dvs >> 8) & 0xF
-    dv_spa = (dvs >> 4) & 0xF
-    dv_spd = dvs & 0xF
-    dv_hp = ((dv_atk & 1) << 3) | ((dv_def & 1) << 2) | ((dv_spa & 1) << 1) | (dv_spd & 1)
+    dv_spe = (dvs >> 4) & 0xF
+    dv_spc = dvs & 0xF  # one DV for both special stats
+    dv_hp = (dv_atk & 1) << 3 | (dv_def & 1) << 2 | (dv_spe & 1) << 1 | dv_spc & 1
 
-    # Convert DVs (0-15) to IVs (0-31) for compatibility with Gen 3+ code
-    # Gen 2 DV * 2 maps to Gen 3 IV range, but odd values lose 1 point
+    # DVs (0-15) on the IV scale (0-31) the rest of the app uses
     mon["ivs"] = {
         "HP": dv_hp * 2,
         "Atk": dv_atk * 2,
         "Def": dv_def * 2,
-        "SpA": dv_spa * 2,
-        "SpD": dv_spd * 2,
-        "Spd": dv_spd * 2,
-    }
-    mon["dvs_raw"] = {
-        "hp": dv_hp, "atk": dv_atk, "def": dv_def,
-        "spa": dv_spa, "spd": dv_spd,
+        "SpA": dv_spc * 2,
+        "SpD": dv_spc * 2,
+        "Spd": dv_spe * 2,
     }
 
-    # Convert stat EXP to EV-equivalent (Gen 2 stat EXP max 65535 = Gen 3 EV max 252 effectively)
-    stat_exp = mon.get("stat_exp", (0, 0, 0, 0, 0))
-    mon["evs"] = {
-        "HP": min(stat_exp[0] >> 2, 252) if len(stat_exp) > 0 else 0,
-        "Atk": min(stat_exp[1] >> 2, 252) if len(stat_exp) > 1 else 0,
-        "Def": min(stat_exp[2] >> 2, 252) if len(stat_exp) > 2 else 0,
-        "SpA": min(stat_exp[4] >> 2, 252) if len(stat_exp) > 4 else 0,
-        "SpD": min(stat_exp[4] >> 2, 252) if len(stat_exp) > 4 else 0,
-        "Spd": min(stat_exp[3] >> 2, 252) if len(stat_exp) > 3 else 0,
-    }
+    # Stat experience as it is (0-65535); GEN.calc_stat turns it into points
+    hp_exp, atk_exp, def_exp, spe_exp, spc_exp = mon.get("stat_exp") or (0,) * 5
+    mon["evs"] = {"HP": hp_exp, "Atk": atk_exp, "Def": def_exp,
+                  "SpA": spc_exp, "SpD": spc_exp, "Spd": spe_exp}
+
+    # Only Crystal stores where and at which level a Pokemon was caught
+    caught = mon.get("caught_data", 0)
+    mon["met_level"] = (caught >> 8) & 0x3F
+    mon["met_location"] = caught & 0x7F
 
     # Gen 2 has no natures
     mon["nature"] = "Hardy"

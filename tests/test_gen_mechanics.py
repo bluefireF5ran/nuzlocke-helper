@@ -30,16 +30,16 @@ def test_gen2():
 
     # Stat calc (Gen 2 DV-based)
     # Typhlosion base HP=78, DV=15, stat_exp=65535, level=50
-    hp = g.calc_stat(78, 15, 65535, 50, is_hp=True)
-    # (78 + 15) * 2 + ceil(sqrt(65535))//4 = 186+64 = 250
-    # 250 * 50 // 100 + 50 + 10 = 125 + 60 = 185
-    assert hp == 185, f"Expected 185, got {hp}"
+    hp = g.calc_stat(78, 30, 65535, 50, is_hp=True)
+    # (78 + 15) * 2 + ceil(sqrt(65535))//4 = 186+63 = 249
+    # 249 * 50 // 100 + 50 + 10 = 124 + 60 = 184
+    assert hp == 184, f"Expected 184, got {hp}"
 
     # Atk: base=84, DV=15, stat_exp=65535, level=50
-    atk = g.calc_stat(84, 15, 65535, 50, is_hp=False)
-    # (84+15)*2 + 64 = 198+64 = 262
-    # 262 * 50 // 100 + 5 = 131 + 5 = 136
-    assert atk == 136, f"Expected 136, got {atk}"
+    atk = g.calc_stat(84, 30, 65535, 50, is_hp=False)
+    # (84+15)*2 + 63 = 198+63 = 261
+    # 261 * 50 // 100 + 5 = 130 + 5 = 135
+    assert atk == 135, f"Expected 135, got {atk}"
 
     # Move category: type-based
     assert g.get_move_category("Normal") == "Physical"
