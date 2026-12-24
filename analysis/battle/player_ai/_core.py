@@ -540,7 +540,7 @@ def _pick_status_move(
 
 
 def _is_player_faster(state: BattleState) -> bool:
-    return state.speed_of(state.player) > state.speed_of(state.boss)
+    return state.speed_rank(state.player) > state.speed_rank(state.boss)
 
 
 # ── Setup move selection ─────────────────────────────────────────────────────

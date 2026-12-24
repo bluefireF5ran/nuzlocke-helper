@@ -2,12 +2,11 @@
 
 from __future__ import annotations
 
-import math
 import random
 
 from analysis.battle.ai_scripts import choose_with_target, next_mon, pick_item, wants_to_switch
 from analysis.battle.battle_state.doubles import DoublesState
-from analysis.battle.battle_state.types import item_id
+from analysis.battle.battle_state.types import held
 from analysis.battle.monte_carlo._core import (
     _RECHARGE, _apply_mid_battle_levelup, _Battle, _use_trainer_item,
 )
@@ -102,6 +101,7 @@ class _DoubleBattle(_Battle):
                 _use_trainer_item(state, choice)
 
         moves.sort(key=self._turn_key)
+        state.pending = {id(user): move for user, _, move, _ in moves}
         while moves:
             user, _, move, target = moves.pop(0)
             state.queue = moves
@@ -113,8 +113,9 @@ class _DoubleBattle(_Battle):
 
     def _turn_key(self, action):
         user, _, move, _ = action
-        quick = item_id(user.item) == "quickclaw" and random.random() < 0.2
-        return -move.get("priority", 0), -(math.inf if quick else self.state.speed_of(user)), random.random()
+        quick = held(user) == "quickclaw" and random.random() < 0.2
+        tier, speed = (1, 0) if quick else self.state.speed_rank(user)
+        return -move.get("priority", 0), -tier, -speed, random.random()
 
     def _now_in_place_of(self, target):
         """Moves follow the place on the field, not the mon that was there."""
@@ -135,6 +136,11 @@ class _DoubleBattle(_Battle):
             leaving = state.passing
             state.focus(leaving, state.opponent(leaving))
             self._swap(leaving, self._choose_next(leaving))
+        if state.retreating:
+            leaving, state.retreating = state.retreating, None
+            entering = self._choose_next(leaving) if leaving.alive else None
+            if entering:
+                self._swap(leaving, entering)
         if state.dragged:
             dragged, state.dragged = state.dragged, None
             others = state.others(dragged)

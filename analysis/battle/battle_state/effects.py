@@ -9,7 +9,7 @@ from __future__ import annotations
 import random
 
 from analysis.battle.battle_state.types import (
-    CURING_ITEMS, STAT_NAMES, FighterState, Status, Weather, item_id,
+    CURING_ITEMS, STAT_NAMES, FighterState, Status, Weather, held,
 )
 from analysis.battle.battle_state.moves import can_be_copied, known_moves
 from core.gen_mechanics import GEN
@@ -39,7 +39,7 @@ def try_inflict_status(state, target: FighterState, status: Status, by_self: boo
     if status == Status.SLEEP and target.ability != "Soundproof" and any(
             f.uproar_turns for f in state.on_field()):
         return False
-    if status == Status.FREEZE and state.active_weather == Weather.SUN:
+    if state.active_weather == Weather.SUN and (status == Status.FREEZE or ability == "Leaf Guard"):
         return False
 
     target.status = status
@@ -77,7 +77,7 @@ def cure_status(fighter: FighterState):
 
 
 def cure_with_item(fighter: FighterState):
-    cures = CURING_ITEMS.get(item_id(fighter.item), ())
+    cures = CURING_ITEMS.get(held(fighter), ())
     if fighter.status.name in cures or (fighter.confusion_turns and "CONFUSION" in cures):
         if fighter.status.name in cures:
             cure_status(fighter)
@@ -132,6 +132,8 @@ def _is_stopped(state, fighter: FighterState, move: dict) -> bool:
         fighter.recharging = False
         return True
     if fighter.flinch:
+        if fighter.ability == "Steadfast":
+            state.apply_stat_change(fighter, "spe", 1, source=fighter)
         return True
     if not gen2 and _is_barred(fighter, move):
         return True
@@ -184,15 +186,21 @@ def _screen(name, turns=5):
     def apply(state, user, target, dealt):
         side = state.side_of(user)
         if not getattr(side, name):
-            setattr(side, name, turns)
+            long = name in ("reflect_turns", "light_screen_turns") and held(user) == "lightclay"
+            setattr(side, name, 8 if long else turns)
     return apply
 
 
 def _weather(weather):
     def apply(state, user, target, dealt):
         if state.weather != weather:
-            state.weather, state.weather_turns = weather, GEN.weather_move_duration
+            long = WEATHER_ROCKS.get(held(user)) == weather
+            state.weather, state.weather_turns = weather, 8 if long else GEN.weather_move_duration
     return apply
+
+
+WEATHER_ROCKS = {"heatrock": Weather.SUN, "damprock": Weather.RAIN, "smoothrock": Weather.SANDSTORM,
+                 "icyrock": Weather.HAIL}
 
 
 def _sun_heal(state, user):
@@ -206,7 +214,7 @@ def _sun_heal(state, user):
 
 def _recoil(divisor):
     def apply(state, user, target, dealt):
-        if dealt and not (GEN.has_abilities and user.ability == "Rock Head"):
+        if dealt and not (GEN.has_abilities and user.ability in ("Rock Head", "Magic Guard")):
             user.hp = max(0, user.hp - max(1, dealt // divisor))
     return apply
 
@@ -292,7 +300,8 @@ def _spikes(state, user, target, dealt):
 
 
 def _rapid_spin(state, user, target, dealt):
-    state.side_of(user).spikes = 0
+    side = state.side_of(user)
+    side.spikes = side.toxic_spikes = side.stealth_rock = 0
     user.seeded = False
     user.trap_turns = 0
 
@@ -300,7 +309,7 @@ def _rapid_spin(state, user, target, dealt):
 def _trap(state, user, target, dealt):
     if not target.trap_turns and not target.substitute_hp:
         target.held_by = user
-        target.trap_turns = random.randint(3, 6)
+        target.trap_turns = 6 if held(user) == "gripclaw" else random.randint(3, 6)
 
 
 def _attract(state, user, target, dealt):
@@ -328,13 +337,13 @@ def _encore(state, user, target, dealt):
     move = target.last_move
     if move and not target.encored_move and target.pp_left(move) > 0 and move["effect"] not in (
             "EFFECT_ENCORE", "EFFECT_MIRROR_MOVE", "EFFECT_MIMIC", "EFFECT_SKETCH", "EFFECT_TRANSFORM"):
-        target.encored_move, target.encore_turns = move, random.randint(3, 6)
+        target.encored_move, target.encore_turns = move, random.randint(3, 7 if GEN.generation >= 4 else 6)
 
 
 def _disable(state, user, target, dealt):
     move = target.last_move
     if move and not target.disabled_move and target.pp_left(move) > 0:
-        turns = (2, 8) if GEN.generation <= 2 else (2, 5)
+        turns = (2, 8) if GEN.generation <= 2 else (2, 5) if GEN.generation == 3 else (3, 6)
         target.disabled_move, target.disable_turns = move["name"], random.randint(*turns)
 
 
@@ -421,13 +430,37 @@ def _trick(state, user, target, dealt):
 
 
 def _stockpile(state, user, target, dealt):
-    user.stockpile = min(3, user.stockpile + 1)
+    if user.stockpile < 3:
+        user.stockpile += 1
+        _stockpile_defenses(state, user, 1)
+
+
+def _stockpile_defenses(state, user, amount):
+    """Since Gen 4, Stockpile also hardens the user until it lets go of it."""
+    if GEN.generation >= 4:
+        for stat in ("def", "spd"):
+            state.apply_stat_change(user, stat, amount, source=user)
 
 
 def _swallow(state, user, target, dealt):
     if user.stockpile:
         user.hp = min(user.max_hp, user.hp + user.max_hp // 2 ** (3 - user.stockpile))
-        user.stockpile = 0
+        release_stockpile(state, user)
+
+
+def release_stockpile(state, user):
+    _stockpile_defenses(state, user, -user.stockpile)
+    user.stockpile = 0
+
+
+def _charge(state, user, target, dealt):
+    user.charged = 2
+    if GEN.generation >= 4:
+        state.apply_stat_change(user, "spd", 1, source=user)
+
+
+def _taunt(state, user, target, dealt):
+    target.taunt_turns = 2 if GEN.generation <= 3 else random.randint(3, 5)
 
 
 def _roar(state, user, target, dealt):
@@ -596,10 +629,10 @@ EFFECTS = {
     "EFFECT_CURSE": _curse, "EFFECT_BELLY_DRUM": _belly_drum, "EFFECT_HAZE": _haze,
     "EFFECT_PSYCH_UP": _psych_up, "EFFECT_FOCUS_ENERGY": _set("user", focus_energy=True),
     "EFFECT_FORESIGHT": _set("target", foresight=True), "EFFECT_LOCK_ON": _set("target", lock_on=2),
-    "EFFECT_INGRAIN": _set("user", rooted=True), "EFFECT_CHARGE": _set("user", charged=2),
+    "EFFECT_INGRAIN": _set("user", rooted=True), "EFFECT_CHARGE": _charge,
     "EFFECT_MUD_SPORT": _set("user", mud_sport=True), "EFFECT_WATER_SPORT": _set("user", water_sport=True),
     "EFFECT_DESTINY_BOND": _set("user", destiny_bond=True), "EFFECT_TORMENT": _set("target", tormented=True),
-    "EFFECT_TAUNT": _set("target", taunt_turns=2), "EFFECT_MEAN_LOOK": _mean_look,
+    "EFFECT_TAUNT": _taunt, "EFFECT_MEAN_LOOK": _mean_look,
     "EFFECT_RAGE": _rage, "EFFECT_BATON_PASS": _baton_pass,
     "EFFECT_TRAP": _trap,
     "EFFECT_ENCORE": _encore, "EFFECT_DISABLE": _disable, "EFFECT_SPITE": _spite,
@@ -639,6 +672,8 @@ def _minimize(state, user, target, dealt):
 EFFECTS["EFFECT_DEFENSE_CURL"] = _defense_curl
 EFFECTS["EFFECT_MINIMIZE"] = _minimize
 
+from analysis.battle.battle_state import gen4  # noqa: E402  (adds its moves to EFFECTS)
+
 # Effects on the user or the field: no accuracy roll, Protect does not stop them
 SELF_EFFECTS = frozenset(
     [f"EFFECT_{s}_UP{n}" for s in LONG_NAMES for n in ("", "_2")]
@@ -647,12 +682,12 @@ SELF_EFFECTS = frozenset(
         "MUD_SPORT WATER_SPORT DESTINY_BOND PERISH_SONG SPIKES REFLECT LIGHT_SCREEN SAFEGUARD MIST RAIN_DANCE "
         "SUNNY_DAY SANDSTORM HAIL PROTECT ENDURE RESTORE_HP SOFTBOILED MOONLIGHT MORNING_SUN SYNTHESIS REST "
         "WISH SUBSTITUTE HEAL_BELL REFRESH STOCKPILE SWALLOW DEFENSE_CURL MINIMIZE SPLASH TELEPORT BATON_PASS "
-        "CONVERSION CONVERSION_2 CAMOUFLAGE RECYCLE GRUDGE SNATCH IMPRISON MAGIC_COAT FOLLOW_ME HELPING_HAND").split()])
+        "CONVERSION CONVERSION_2 CAMOUFLAGE RECYCLE GRUDGE SNATCH IMPRISON MAGIC_COAT FOLLOW_ME HELPING_HAND").split()]) | gen4.SELF
 
 # Secondary effects that change the user: Shield Dust does not stop them
 _ON_USER = frozenset("EFFECT_" + e for e in (
     "ATTACK_UP_HIT DEFENSE_UP_HIT ALL_STATS_UP_HIT OVERHEAT SUPERPOWER ABSORB DREAM_EATER RECOIL "
-    "DOUBLE_EDGE RAPID_SPIN RAGE THIEF").split())
+    "DOUBLE_EDGE RAPID_SPIN RAGE THIEF").split()) | gen4.ON_USER
 
 
 def apply_move_effects(state, attacker: FighterState, defender: FighterState, move: dict,
@@ -662,7 +697,7 @@ def apply_move_effects(state, attacker: FighterState, defender: FighterState, mo
     handler = EFFECTS.get(effect)
     if handler is None:
         return
-    chance = move.get("secondary_chance", 0)
+    chance = 0 if effect in gen4.OWN_CHANCE else move.get("secondary_chance", 0)
     on_user = effect in _ON_USER or effect in SELF_EFFECTS
     if move.get("power") and not on_user:
         if not defender.alive or defender.substitute_hp:

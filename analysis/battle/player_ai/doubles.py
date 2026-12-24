@@ -47,7 +47,7 @@ def choose_action(state, user, planned: dict):
             return -chance * (min(1, usual / target.hp) * 1.5 + 3 * (high >= target.hp)), {}
         value = min(1, usual / left[target]) * weight[target]
         if low >= left[target]:
-            first = move["priority"] > 0 or state.speed_of(user) > state.speed_of(target)
+            first = move["priority"] > 0 or state.speed_rank(user) > state.speed_rank(target)
             value += weight[target] * (1.3 if first else 1)
         elif move["effect"] == "EFFECT_FAKE_OUT" and high:
             value += 0.6

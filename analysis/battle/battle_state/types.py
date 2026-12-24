@@ -89,6 +89,11 @@ _VOLATILE = {
     "transformed": False, "grudge": False, "imprisoning": False, "uproar_turns": 0,
     "snatching": False, "bouncing": False,     # Snatch and Magic Coat, this turn
     "follow_me": False, "helped": False,       # this turn, in double battles
+    # Gen 4
+    "ability_suppressed": False, "aqua_ring": False, "miracle_eye": False, "power_trick": False,
+    "embargo_turns": 0, "heal_block_turns": 0, "magnet_rise_turns": 0,
+    "roosting": None,           # its types, while Roost takes Flying away
+    "moves_used": frozenset(),  # since it came in, for Last Resort
     "first_turn": True,         # has not had a turn since it came in
     "turns_out": 0,             # turns it has tried to move
     "just_arrived": False,      # came in this turn instead of moving
@@ -123,6 +128,7 @@ class FighterState:
 
     def __post_init__(self):
         self.innate = (self.ability, list(self.types))
+        self.first_item = self.item   # the one the calculator counted
         self.own = None               # stats and PP put aside by Transform
         self.reset_volatile()
 
@@ -157,6 +163,13 @@ class FighterState:
         self.uproar_turns = self.rampage_turns = self.chain = self.bide_turns = 0
 
 
+def held(fighter: FighterState) -> str:
+    """Id of the item that works for it: none with Klutz or under Embargo."""
+    if not fighter.item or fighter.embargo_turns or fighter.ability == "Klutz" and GEN.has_abilities:
+        return ""
+    return item_id(fighter.item)
+
+
 @dataclass
 class FieldSide:
     """Conditions on one side of the field, in turns left."""
@@ -165,6 +178,11 @@ class FieldSide:
     safeguard_turns: int = 0
     mist_turns: int = 0
     spikes: int = 0
+    toxic_spikes: int = 0
+    stealth_rock: int = 0
+    tailwind_turns: int = 0
+    lucky_chant_turns: int = 0
+    healing_wish: bool = False
     wish: tuple[int, int] = (0, 0)            # turns left, HP
     future_sight: tuple[int, int] = (0, 0)    # turns left, damage
 

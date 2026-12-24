@@ -297,6 +297,15 @@ def _move_name(move):
 class Scripts:
     """The AI scripts of one game, ready to run."""
 
+    ops, turn_class = OPS, Turn
+    effect_key = "effect"            # what the scripts call the effect of a move
+    ends = ("end", "flee")
+    doubles_entry = "AI_DoubleBattle"
+    # Instructions that only depend on the move
+    fixed = {"goto": lambda move: True, "if_effect": lambda move, effect: move["effect"] == effect,
+             "if_not_effect": lambda move, effect: move["effect"] != effect,
+             "if_move": lambda move, name: move["name"] == name}
+
     def __init__(self, game, data):
         self.game, self.data = game, data
         self.code, self.labels, self.entries = data["code"], data["labels"], data["entries"]
@@ -327,7 +336,7 @@ class Scripts:
 
     def _path(self, start, move):
         """The script from *start* as linked steps [function, args, next, jump]."""
-        key = (start, move["effect"], move["name"])
+        key = (start, move[self.effect_key], move["name"])
         if key not in self._paths:
             steps, built = {}, []
             first = self._resolve(self.labels[start], move)
@@ -337,9 +346,9 @@ class Scripts:
                 if at is None or at in steps:
                     continue
                 op, *args = self.code[at]
-                jump = self._resolve(self.labels[args.pop()], move) if op.startswith("if_") else None
+                jump = self._resolve(self.labels[args.pop()], move) if op.lower().startswith("if") else None
                 after = self._resolve(at + 1, move)
-                steps[at] = [OPS[op], args, after, jump]
+                steps[at] = [self.ops[op], args, after, jump]
                 built.append(steps[at])
                 pending += [after, jump]
             for step in built:
@@ -351,22 +360,19 @@ class Scripts:
         """Skip what only depends on the move. None at the end of the script."""
         while True:
             op, *args = self.code[at]
-            if op in ("end", "flee"):
+            if op in self.ends:
                 return None
-            taken = {"goto": lambda: True,
-                     "if_effect": lambda: move["effect"] == args[0],
-                     "if_not_effect": lambda: move["effect"] != args[0],
-                     "if_move": lambda: move["name"] == args[0]}.get(op)
+            taken = self.fixed.get(op)
             if taken is None:
                 return at
-            at = self.labels[args[-1]] if taken() else at + 1
+            at = self.labels[args[-1]] if taken(move, *args[:-1]) else at + 1
 
     def scores(self, flags, moves, state, usable):
         """Points of each move against the current target."""
-        turn = Turn(state, moves, self)
+        turn = self.turn_class(state, moves, self)
         scores = [START_SCORE if ok else 0 for ok in usable]
         for bit, entry in enumerate(self.entries):
-            on = state.doubles if entry == "AI_DoubleBattle" else flags >> bit & 1
+            on = state.doubles if entry == self.doubles_entry else flags >> bit & 1
             if not on or entry not in self.labels:
                 continue
             for slot, move in enumerate(moves):
@@ -410,7 +416,10 @@ def _load():
     scripts = _scripts.get(id(data))
     if scripts is None or scripts.data is not data:
         _scripts.clear()
-        scripts = _scripts[id(data)] = Scripts(registry.game_id, data)
+        kind = Scripts
+        if "fling" in data:  # Platinum's
+            from analysis.battle.ai_scripts.gen4 import Scripts as kind
+        scripts = _scripts[id(data)] = kind(registry.game_id, data)
     return scripts
 
 

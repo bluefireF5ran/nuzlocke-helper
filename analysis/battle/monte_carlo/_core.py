@@ -282,6 +282,11 @@ class _Battle:
         if state.passing:
             mon = next_mon(state) if state.passing.is_boss else self._next_player()
             self._send_out(mon, mid_turn=True)
+        if state.retreating:
+            leaving, state.retreating = state.retreating, None
+            mon = next_mon(state) if leaving.is_boss else self._next_player()
+            if leaving.alive and mon:
+                self._send_out(mon, mid_turn=True)
         if state.dragged:
             others, state.dragged = state.others(state.dragged), None
             if others:
@@ -333,6 +338,7 @@ class _Battle:
 
         fighting = True
         order = state.turn_order(*actions.values()) if all(actions.values()) else ["player", "boss"]
+        state.pending = {id(getattr(state, who)): move for who, move in actions.items() if move}
         for who in order:
             if not actions[who]:
                 continue

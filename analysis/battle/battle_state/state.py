@@ -9,9 +9,10 @@ from dataclasses import dataclass, field
 
 from analysis.battle.battle_state import effects
 from analysis.battle.battle_state import field as field_effects
+from analysis.battle.battle_state import gen4
 from analysis.battle.battle_state import moves as move_data
 from analysis.battle.battle_state.types import (
-    HITS_FLYING, HITS_UNDERGROUND, HITS_UNDERWATER, FieldSide, FighterState, Status, Weather, item_id,
+    HITS_FLYING, HITS_UNDERGROUND, HITS_UNDERWATER, FieldSide, FighterState, Status, Weather, held,
 )
 from core.gen_mechanics import GEN
 
@@ -25,13 +26,14 @@ FIXED_DAMAGE = frozenset({"EFFECT_LEVEL_DAMAGE", "EFFECT_SONICBOOM", "EFFECT_DRA
 PINCH = {"Overgrow": "Grass", "Blaze": "Fire", "Torrent": "Water", "Swarm": "Bug"}
 ABSORBING = {"Volt Absorb": "Electric", "Water Absorb": "Water"}
 SOUND_MOVES = frozenset({"Growl", "Roar", "Sing", "Supersonic", "Screech", "Snore", "Uproar", "Metal Sound",
-                         "Grass Whistle", "Hyper Voice", "Heal Bell", "Perish Song"})
+                         "Grass Whistle", "Hyper Voice", "Heal Bell", "Perish Song", "Bug Buzz", "Chatter"})
 # Crystal's enemies fail these a quarter of the time even when they would hit
 _GEN2_UNRELIABLE = frozenset({"EFFECT_SLEEP", "EFFECT_POISON", "EFFECT_TOXIC", "EFFECT_PARALYZE"}
                              | {f"EFFECT_{s}_DOWN{n}" for s in effects.LONG_NAMES for n in ("", "_2")})
 # What Baton Pass hands over
 _PASSED = ("stages", "confusion_turns", "focus_energy", "seeded", "cursed", "perish_count", "substitute_hp",
-           "rooted", "lock_on", "trapped")
+           "rooted", "lock_on", "trapped", "aqua_ring", "magnet_rise_turns", "embargo_turns",
+           "heal_block_turns")
 _WEATHER_BOOST = {(Weather.RAIN, "Water"): 1.5, (Weather.RAIN, "Fire"): 0.5,
                   (Weather.SUN, "Fire"): 1.5, (Weather.SUN, "Water"): 0.5}
 
@@ -51,6 +53,11 @@ class BattleState:
     acted_first: FighterState | None = None   # who has already moved this turn
     dragged: FighterState | None = None       # hit by Roar or Whirlwind
     passing: FighterState | None = None       # used Baton Pass
+    trick_room_turns: int = 0
+    gravity_turns: int = 0
+    pending: dict = field(default_factory=dict)   # id of each mon still to move -> its move
+    last_used: str = ""                           # last move used by anybody, for Copycat
+    retreating: FighterState | None = None    # hit with U-turn
     fleeing: FighterState | None = None       # being switched out, for Pursuit
     # moves of a mon against an opponent; by default, the ones it holds
     find_moves: Callable = lambda fighter, foe: fighter.moves
@@ -123,6 +130,8 @@ class BattleState:
             return False
         if fighter.tormented and fighter.last_move and fighter.last_move["name"] == name:
             return False
+        if gen4.is_barred(self, fighter, move):
+            return False
         return (fighter.pp_left(move) > 0 and name != fighter.disabled_move
                 and not (fighter.taunt_turns and not move["power"]))
 
@@ -130,7 +139,7 @@ class BattleState:
         """The move of a mon that cannot use any other."""
         foe = self.opponent(fighter)
         low, high = GEN.calc_damage(fighter.level, 50, self.stat(fighter, "atk"), self.stat(foe, "def"))
-        return {"name": "Struggle", "effect": "EFFECT_RECOIL", "ai_effect": "EFFECT_RECOIL_HIT", "power": 50,
+        return {"name": "Struggle", "effect": "EFFECT_RECOIL" if GEN.generation <= 3 else "EFFECT_STRUGGLE", "ai_effect": "EFFECT_RECOIL_HIT", "power": 50,
                 "type": "", "category": "Physical", "damage_min": low, "damage_max": high, "pp": 1,
                 "accuracy": 0, "priority": 0, "secondary_chance": 0, "hits": 1, "contact": True,
                 "target": "SELECTED", "flags": ()}
@@ -169,6 +178,8 @@ class BattleState:
         if not passed:
             fighter.trapped = False
         field_effects.apply_spikes(self, fighter)
+        if GEN.generation >= 4 and fighter.alive:
+            gen4.hazards(self, fighter, field_effects._hurt)
 
     def _leaving(self, fighter: FighterState) -> FighterState:
         """The mon whose place *fighter* takes."""
@@ -181,7 +192,7 @@ class BattleState:
             self.player = fighter
 
     def entry_abilities(self, *fighters: FighterState):
-        for fighter in sorted(fighters, key=self.speed_of, reverse=True):
+        for fighter in sorted(fighters, key=self.speed_rank, reverse=True):
             field_effects.entry_ability(self, fighter)
 
     # -- Stats --------------------------------------------------------------
@@ -203,7 +214,7 @@ class BattleState:
             return 0
         old = fighter.stages[stat]
         new = fighter.stages[stat] = max(-6, min(6, old + amount))
-        if new < old and item_id(fighter.item) == "whiteherb":
+        if new < old and held(fighter) == "whiteherb":
             fighter.stages = {s: max(0, n) for s, n in fighter.stages.items()}
             effects.use_up_item(fighter)
         return new - old
@@ -227,11 +238,19 @@ class BattleState:
             speed *= 2
         if fighter.stages["spe"]:
             speed = int(speed * GEN.stat_stage_mult(fighter.stages["spe"]))
-        if fighter.item and item_id(fighter.item) == "machobrace" and GEN.has_abilities:
+        if fighter.item and held(fighter) == "machobrace" and GEN.has_abilities:
             speed //= 2
         if fighter.status == Status.PARALYSIS:
             speed //= GEN.paralysis_speed_divisor
-        return speed
+        return speed if GEN.generation <= 3 else int(speed * gen4.speed_factor(self, fighter))
+
+    def speed_rank(self, fighter: FighterState) -> tuple[int, int]:
+        """What decides who moves first between moves of the same priority: the highest."""
+        speed = self.speed_of(fighter)
+        if GEN.generation <= 3:
+            return 0, speed
+        slow = -2 if held(fighter) in ("laggingtail", "fullincense") else -(fighter.ability == "Stall")
+        return slow, -speed if slow or self.trick_room_turns else speed
 
     _effective_speed = speed_of
 
@@ -251,6 +270,9 @@ class BattleState:
         physical = move["category"] == "Physical"
         up = attacker.stages["atk" if physical else "spa"]
         down = defender.stages["def" if physical else "spd"]
+        if GEN.generation >= 4:
+            up = 0 if defender.ability == "Unaware" else 2 * up if attacker.ability == "Simple" else up
+            down = 0 if attacker.ability == "Unaware" else 2 * down if defender.ability == "Simple" else down
         side = self.side_of(defender)
         screen = side.reflect_turns if physical else side.light_screen_turns
         if is_crit:
@@ -264,7 +286,7 @@ class BattleState:
         if up or down:
             damage *= GEN.stat_stage_mult(up) / GEN.stat_stage_mult(down)
         if is_crit:
-            damage *= GEN.crit_damage_mult
+            damage *= 3 if attacker.ability == "Sniper" and GEN.has_abilities else GEN.crit_damage_mult
         if screen:
             damage *= self._screen_factor(defender)
 
@@ -290,6 +312,8 @@ class BattleState:
                 damage *= (2 if attacker.charged else 1) * (0.5 if attacker.mud_sport or defender.mud_sport else 1)
             elif move_type == "Fire" and (attacker.water_sport or defender.water_sport):
                 damage *= 0.5
+        if GEN.generation >= 4:
+            damage *= gen4.damage_factor(self, attacker, defender, move, physical)
         if self.doubles:
             damage *= self._spread_factor(defender, move) * (1.5 if attacker.helped else 1)
         return max(1, int(damage * attacker.damage_mult))
@@ -335,7 +359,7 @@ class BattleState:
             factor = max(1, attacker.rage)
         if defender.semi_invulnerable and name not in ("Thunder", "Sky Uppercut"):
             factor *= 2
-        return factor
+        return factor if GEN.generation <= 3 else factor * gen4.power_factor(self, attacker, defender, move)
 
     def calc_damage(self, attacker: FighterState, defender: FighterState,
                     move: dict, is_crit: bool = False) -> int:
@@ -375,10 +399,13 @@ class BattleState:
             defender.substitute_hp -= taken
             return taken
         if damage >= defender.hp:
-            held = item_id(defender.item)
+            item = held(defender)
             survives = defender.endure
-            if held == "focusband" and random.random() < (0.12 if GEN.generation <= 2 else 0.1):
+            if item == "focusband" and random.random() < (0.12 if GEN.generation <= 2 else 0.1):
                 survives = defender.item_known = True
+            elif item == "focussash" and defender.hp == defender.max_hp and not survives:
+                survives = defender.item_known = True
+                effects.use_up_item(defender)
             if survives:
                 damage = defender.hp - 1
         taken = min(damage, defender.hp)
@@ -392,23 +419,28 @@ class BattleState:
             return 0.0
         if GEN.has_abilities and defender.ability in ("Battle Armor", "Shell Armor"):
             return 0.0
-        gen2, held = GEN.generation <= 2, item_id(attacker.item)
-        stage = 2 * ((held == "luckypunch" and attacker.species == "Chansey")
-                     or (held == "stick" and attacker.species.startswith("Farfetch")))
+        if self.side_of(defender).lucky_chant_turns:
+            return 0.0
+        gen2, item = GEN.generation <= 2, held(attacker)
+        stage = 2 * ((item == "luckypunch" and attacker.species == "Chansey")
+                     or (item == "stick" and attacker.species.startswith("Farfetch")))
         if not (gen2 and stage):
             stage += (1 if gen2 else 2) * attacker.focus_energy
             stage += (2 if gen2 else 1) * (move.get("effect") in HIGH_CRIT)
-            stage += held == "scopelens"
+            stage += item in ("scopelens", "razorclaw")
+        stage += attacker.ability == "Super Luck" and GEN.has_abilities
         return GEN.crit_rate(stage)
 
     def check_crit(self, attacker: FighterState, move: dict, defender: FighterState) -> bool:
         return random.random() < self.crit_chance(attacker, defender, move)
 
     @staticmethod
-    def roll_hits(move: dict) -> int:
+    def roll_hits(move: dict, skilled: bool = False) -> int:
         """How many times a multi-hit move hits."""
         effect = move.get("effect", "")
         if effect == "EFFECT_MULTI_HIT":
+            if skilled:
+                return 5
             return random.choice((2, 2, 2, 3, 3, 3, 4, 5))
         if effect == "EFFECT_TRIPLE_KICK":
             return 3 if GEN.has_abilities else random.randint(1, 3)
@@ -423,7 +455,7 @@ class BattleState:
 
     def hit_chance(self, attacker: FighterState, defender: FighterState, move: dict) -> float:
         """Chance of passing the accuracy check, 0 to 1."""
-        if defender.lock_on:
+        if defender.lock_on or GEN.has_abilities and "No Guard" in (attacker.ability, defender.ability):
             return 1.0
         if not self._reaches(defender, move):
             return 0.0
@@ -434,9 +466,15 @@ class BattleState:
                 return 1.0
             if weather == Weather.SUN:
                 accuracy = 50
+        if weather == Weather.HAIL and move.get("name") == "Blizzard" and GEN.generation >= 4:
+            return 1.0
         if not accuracy:
             return 1.0
         up, down = attacker.stages["accuracy"], defender.stages["evasion"]
+        if GEN.generation >= 4:
+            up = 0 if defender.ability == "Unaware" else 2 * up if attacker.ability == "Simple" else up
+            down = 0 if attacker.ability == "Unaware" else 2 * down if defender.ability == "Simple" else down
+            down = min(0, down) if defender.miracle_eye else down
         if defender.foresight:
             down = 0 if abilities else min(0, down)
         if abilities:
@@ -447,10 +485,12 @@ class BattleState:
                 chance *= 0.8
             if defender.ability == "Sand Veil" and weather == Weather.SANDSTORM:
                 chance *= 0.8
-            chance *= {"brightpowder": 0.9, "laxincense": 0.95}.get(item_id(defender.item), 1)
+            chance *= {"brightpowder": 0.9, "laxincense": 0.95 if GEN.generation <= 3 else 0.9}.get(held(defender), 1)
+            if GEN.generation >= 4:
+                chance *= gen4.accuracy_factor(self, attacker, defender)
         else:
             chance = accuracy * GEN.acc_eva_mult(up) * GEN.acc_eva_mult(-down)
-            if item_id(defender.item) == "brightpowder":
+            if held(defender) == "brightpowder":
                 chance -= 100 * 20 / 256
         return min(1.0, math.floor(chance) / 100)
 
@@ -462,6 +502,7 @@ class BattleState:
     def take_turn(self, attacker: FighterState, move: dict) -> bool:
         """*attacker* uses *move*. False if it could not act."""
         defender = self.opponent(attacker)
+        self.pending.pop(id(attacker), None)
         attacker.destiny_bond = attacker.grudge = False
         attacker.first_turn, first_turn = False, attacker.first_turn
         attacker.turns_out += 1
@@ -477,7 +518,8 @@ class BattleState:
             cost = 2 if GEN.has_abilities and defender.ability == "Pressure" else 1
             attacker.pp[name] = max(0, attacker.pp_left(move) - cost)
         attacker.used_moves[name] = move
-        if item_id(attacker.item) == "choiceband" and not attacker.choice_move:
+        attacker.moves_used |= {name}
+        if held(attacker) in ("choiceband", "choicescarf", "choicespecs") and not attacker.choice_move:
             attacker.choice_move = name
         if effect != "EFFECT_FURY_CUTTER" and effect != "EFFECT_ROLLOUT":
             attacker.chain = 0
@@ -490,6 +532,7 @@ class BattleState:
         elif not self._starts_charge(attacker, called or move, released):
             self._use(attacker, defender, called or move, first_turn)
         attacker.last_move = move
+        self.last_used = (called or move).get("name", "")
         return True
 
     def _use(self, attacker: FighterState, defender: FighterState, move: dict, first_turn: bool):
@@ -515,6 +558,11 @@ class BattleState:
             return False
         if effect == "EFFECT_SOLAR_BEAM" and self.active_weather == Weather.SUN:
             return False
+        if held(attacker) == "powerherb":
+            effects.use_up_item(attacker)
+            if effect == "EFFECT_SKULL_BASH":
+                self.apply_stat_change(attacker, "def", 1, source=attacker)
+            return False
         attacker.charging_move = move
         attacker.semi_invulnerable = effect == "EFFECT_SEMI_INVULNERABLE"
         if effect == "EFFECT_SKULL_BASH":
@@ -532,7 +580,8 @@ class BattleState:
                 or effect == "EFFECT_EXPLOSION" and GEN.has_abilities
                 and "Damp" in (attacker.ability, defender.ability)
                 or GEN.has_abilities and defender.ability == "Soundproof" and move.get("name") in SOUND_MOVES
-                and effect not in effects.SELF_EFFECTS)
+                and effect not in effects.SELF_EFFECTS
+                or GEN.generation >= 4 and gen4.fails(self, attacker, defender, move))
 
     def _blocked_by_ability(self, defender: FighterState, move: dict) -> bool:
         """Abilities that take the move, and what they get out of it."""
@@ -543,12 +592,31 @@ class BattleState:
             defender.hp = min(defender.max_hp, defender.hp + max(1, defender.max_hp // 4))
         elif ability == "Flash Fire" and move_type == "Fire" and defender.status != Status.FREEZE:
             defender.flash_fire = True
+        elif ability == "Dry Skin" and move_type == "Water" and move.get("power"):
+            defender.hp = min(defender.max_hp, defender.hp + max(1, defender.max_hp // 4))
+        elif ability == "Motor Drive" and move_type == "Electric":
+            self.apply_stat_change(defender, "spe", 1, source=defender)
+        elif move_type == "Ground" and move.get("power") and GEN.generation >= 4:
+            if gen4.grounded(self, defender) or "Flying" in defender.types:
+                return False
         elif not (ability == "Levitate" and move_type == "Ground" and move.get("power")):
             return False
         defender.ability_known = True
         return True
 
     def _carry_out(self, attacker: FighterState, defender: FighterState, move: dict, first_turn: bool):
+        """One move against one mon."""
+        hidden = attacker.ability == "Mold Breaker" and defender.ability in gen4.MOLD_BROKEN and defender.ability
+        if hidden:
+            defender.ability = ""
+        self._perform(attacker, defender, move, first_turn)
+        if hidden and not defender.ability and not defender.ability_suppressed:
+            defender.ability = hidden
+        if GEN.generation >= 4:
+            for fighter in (defender, attacker):
+                gen4.eat_when_hurt(self, fighter)
+
+    def _perform(self, attacker: FighterState, defender: FighterState, move: dict, first_turn: bool):
         effect = move.get("effect", "")
         if effect in effects.SELF_EFFECTS or (effect == "EFFECT_CURSE" and "Ghost" not in attacker.types):
             effects.apply_move_effects(self, attacker, defender, move, 0)
@@ -562,7 +630,8 @@ class BattleState:
             self._bide(attacker, defender, move)
             return
         defender_blocks = defender.protect and effect not in (
-            "EFFECT_FORESIGHT", "EFFECT_FUTURE_SIGHT", "EFFECT_TRANSFORM", "EFFECT_ROLE_PLAY")
+            "EFFECT_FORESIGHT", "EFFECT_FUTURE_SIGHT", "EFFECT_TRANSFORM", "EFFECT_ROLE_PLAY",
+            "EFFECT_REMOVE_PROTECT") and move.get("name") != "Shadow Force"
         if defender_blocks or not self._lands(attacker, defender, move):
             if effect == "EFFECT_RECOIL_IF_MISS" and move.get("damage_max"):
                 crash = self.calc_damage(attacker, defender, move) // (2 if GEN.has_abilities else 8)
@@ -620,7 +689,7 @@ class BattleState:
             effects.apply_move_effects(self, attacker, defender, move, 0)
         total = 0
         beat_up = self._beat_up(attacker, defender, move) if effect == "EFFECT_BEAT_UP" else None
-        for i in range(self.roll_hits(move) if beat_up is None else len(beat_up)):
+        for i in range(self.roll_hits(move, attacker.ability == "Skill Link") if beat_up is None else len(beat_up)):
             crit = self.check_crit(attacker, move, defender)
             damage = beat_up[i] * (1 + crit) if beat_up else self.calc_damage(attacker, defender, move, crit)
             if not damage:
@@ -632,6 +701,8 @@ class BattleState:
             total += taken
             if not had_substitute:
                 self._on_damage(attacker, defender, move, taken)
+                if GEN.generation >= 4:
+                    gen4.after_hit(self, attacker, defender, move, crit)
             if not defender.alive:
                 break
         if total and move_type == "Fire" and defender.status == Status.FREEZE:
@@ -643,7 +714,9 @@ class BattleState:
         if not defender.alive and defender.grudge:
             attacker.pp[move["name"]] = 0
         self._after_hitting(attacker, move)
-        if total and attacker.alive and defender.alive and item_id(attacker.item) == "kingsrock" \
+        if GEN.has_abilities:
+            gen4.after_move(attacker, total)
+        if total and attacker.alive and defender.alive and held(attacker) == "kingsrock" \
                 and effect == "EFFECT_HIT" and random.random() < (0.12 if GEN.generation <= 2 else 0.1):
             defender.flinch = True
 
@@ -670,15 +743,17 @@ class BattleState:
 
     def _contact(self, attacker: FighterState, defender: FighterState):
         ability = defender.ability
+        new = GEN.generation >= 4
         if ability == "Rough Skin":
-            attacker.hp = max(0, attacker.hp - max(1, attacker.max_hp // 16))
-        elif ability == "Effect Spore" and random.random() < 0.1:
+            if attacker.ability != "Magic Guard":
+                attacker.hp = max(0, attacker.hp - max(1, attacker.max_hp // (8 if new else 16)))
+        elif ability == "Effect Spore" and random.random() < (0.3 if new else 0.1):
             effects.try_inflict_status(self, attacker,
                                        random.choice((Status.SLEEP, Status.POISON, Status.PARALYSIS)))
-        elif ability in ("Static", "Flame Body", "Poison Point") and random.random() < 1 / 3:
+        elif ability in ("Static", "Flame Body", "Poison Point") and random.random() < (0.3 if new else 1 / 3):
             effects.try_inflict_status(self, attacker, {
                 "Static": Status.PARALYSIS, "Flame Body": Status.BURN}.get(ability, Status.POISON))
-        elif ability == "Cute Charm" and random.random() < 1 / 3:
+        elif ability == "Cute Charm" and random.random() < (0.3 if new else 1 / 3):
             effects.EFFECTS["EFFECT_ATTRACT"](self, defender, attacker, 0)
 
     def _after_hitting(self, attacker: FighterState, move: dict):
@@ -690,12 +765,12 @@ class BattleState:
             attacker.rampage_turns = random.randint(*GEN.rampage_turns)
         elif effect == "EFFECT_UPROAR" and not attacker.uproar_turns:
             attacker.locked_move = move
-            attacker.uproar_turns = random.randint(2, 5)
+            attacker.uproar_turns = random.randint(2, 5) if GEN.generation <= 3 else random.randint(3, 6)
             for fighter in self.on_field():
                 if fighter.status == Status.SLEEP and fighter.ability != "Soundproof":
                     effects.cure_status(fighter)
         elif effect == "EFFECT_SPIT_UP":
-            attacker.stockpile = 0
+            effects.release_stockpile(self, attacker)
         elif effect == "EFFECT_FURY_CUTTER":
             attacker.chain += 1
         elif effect == "EFFECT_ROLLOUT":
@@ -712,7 +787,7 @@ class BattleState:
         gap = p_move.get("priority", 0) - b_move.get("priority", 0)
         if not gap:
             claw = 60 / 256 if GEN.generation <= 2 else 0.2
-            speeds = [math.inf if item_id(f.item) == "quickclaw" and random.random() < claw else self.speed_of(f)
+            speeds = [(1, 0) if held(f) == "quickclaw" and random.random() < claw else self.speed_rank(f)
                       for f in (self.player, self.boss)]
             gap = (speeds[0] > speeds[1]) - (speeds[0] < speeds[1]) or random.choice((1, -1))
         return ["player", "boss"] if gap > 0 else ["boss", "player"]
@@ -728,3 +803,4 @@ class BattleState:
             fighter.first_turn = fighter.first_turn and fighter.just_arrived
             fighter.just_arrived = False
         self.acted_first = self.fleeing = None
+        self.pending = {}

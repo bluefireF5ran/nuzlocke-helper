@@ -128,6 +128,8 @@ class DoublesState(BattleState):
         target = chosen if chosen in foes else next(iter(foes), None)
         if kind == "SELECTED" and move["type"] == "Electric" and target and target.ability != "Lightning Rod":
             target = next((f for f in foes if f.ability == "Lightning Rod"), target)
+        if kind == "SELECTED" and move["type"] == "Water" and target:
+            target = next((f for f in foes if f.ability == "Storm Drain"), target)
         return [target] if target else []
 
     def _use(self, attacker, defender, move, first_turn):

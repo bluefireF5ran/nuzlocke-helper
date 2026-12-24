@@ -9,14 +9,17 @@ from __future__ import annotations
 
 import random
 
+from analysis.battle.battle_state import gen4
 from analysis.battle.battle_state.effects import (
     confuse, cure_status, cure_with_item, try_inflict_status, use_up_item,
 )
-from analysis.battle.battle_state.types import HEALING_ITEMS, FighterState, Status, Weather, item_id
+from analysis.battle.battle_state.types import HEALING_ITEMS, FighterState, Status, Weather, held
 from core.gen_mechanics import GEN
 
 
 def _hurt(fighter: FighterState, divisor: int, times: int = 1):
+    if fighter.ability == "Magic Guard":
+        return
     fighter.hp = max(0, fighter.hp - max(1, fighter.max_hp // divisor) * times)
 
 
@@ -32,7 +35,7 @@ def _weather_damage(state, fighter: FighterState):
         if not {"Rock", "Ground", "Steel"} & set(fighter.types) and not (
                 GEN.has_abilities and fighter.ability == "Sand Veil"):
             _hurt(fighter, 8 if GEN.generation <= 2 else 16)
-    elif weather == Weather.HAIL and "Ice" not in fighter.types:
+    elif weather == Weather.HAIL and "Ice" not in fighter.types and fighter.ability not in ("Snow Cloak", "Ice Body"):
         _hurt(fighter, 16)
 
 
@@ -53,12 +56,15 @@ def residual_damage(state, fighter: FighterState):
 
     if not gen2:
         leech_seed()
-    if fighter.alive:
+    if fighter.alive and fighter.ability == "Poison Heal" and fighter.status in (Status.POISON, Status.TOXIC):
+        fighter.toxic_counter = min(15, fighter.toxic_counter + 1)
+        _heal(fighter, 8)
+    elif fighter.alive:
         if fighter.status == Status.TOXIC:
             fighter.toxic_counter = min(15, fighter.toxic_counter + 1)
             _hurt(fighter, 16, fighter.toxic_counter)
         elif fighter.status in (Status.POISON, Status.BURN):
-            _hurt(fighter, 8)
+            _hurt(fighter, 16 if fighter.status == Status.BURN and fighter.ability == "Heatproof" else 8)
     if gen2:
         leech_seed()
     if fighter.nightmare and fighter.alive:
@@ -73,11 +79,11 @@ def residual_damage(state, fighter: FighterState):
 def _held_items(fighter: FighterState):
     if not fighter.alive:
         return
-    held = item_id(fighter.item)
-    if held == "leftovers":
+    item = held(fighter)
+    if item == "leftovers":
         _heal(fighter, 16)
-    elif held in HEALING_ITEMS and fighter.hp <= fighter.max_hp // 2:
-        fighter.hp = min(fighter.max_hp, fighter.hp + HEALING_ITEMS[held])
+    elif item in HEALING_ITEMS and GEN.generation <= 3 and fighter.hp <= fighter.max_hp // 2:
+        fighter.hp = min(fighter.max_hp, fighter.hp + HEALING_ITEMS[item])
         use_up_item(fighter)
     cure_with_item(fighter)
 
@@ -108,7 +114,7 @@ def _timers(state, fighter: FighterState):
         fighter.encore_turns -= 1
         if not fighter.encore_turns or fighter.pp_left(fighter.encored_move) <= 0:
             fighter.encored_move, fighter.encore_turns = None, 0
-    for timer in ("lock_on", "charged", "taunt_turns"):
+    for timer in ("lock_on", "charged", "taunt_turns", *gen4.FIGHTER_TIMERS):
         if getattr(fighter, timer):
             setattr(fighter, timer, getattr(fighter, timer) - 1)
     if fighter.yawn_turns:
@@ -151,7 +157,7 @@ def _weather_turn(state, order):
 
 
 def end_of_turn(state):
-    order = sorted(state.on_field(), key=state.speed_of, reverse=True)
+    order = sorted(state.on_field(), key=state.speed_rank, reverse=True)
     if GEN.generation <= 2:
         _end_of_turn_gen2(state, order)
     else:
@@ -160,6 +166,8 @@ def end_of_turn(state):
         fighter.protect = fighter.endure = fighter.flinch = False
         fighter.snatching = fighter.bouncing = fighter.follow_me = fighter.helped = False
         fighter.physical_taken = fighter.special_taken = 0
+        if fighter.roosting:
+            fighter.types, fighter.roosting = fighter.roosting, None
 
 
 def _end_of_turn_gen2(state, order):
@@ -192,6 +200,8 @@ def _end_of_turn_gen3(state, order):
             continue
         if fighter.rooted:
             _heal(fighter, 16)
+        if GEN.generation >= 4:
+            gen4.end_of_turn(state, fighter, _hurt, _heal)
         if fighter.ability == "Rain Dish" and state.active_weather == Weather.RAIN:
             _heal(fighter, 16)
         elif fighter.ability == "Shed Skin" and fighter.status != Status.NONE and random.random() < 1 / 3:
@@ -206,23 +216,28 @@ def _end_of_turn_gen3(state, order):
         if fighter.alive:
             _timers(state, fighter)
             cure_with_item(fighter)
+        if GEN.generation >= 4:
+            gen4.orbs(state, fighter)
+            gen4.eat_when_hurt(state, fighter)
     for fighter in order:
         _future_sight(state, fighter)
     for fighter in order:
         _perish_song(fighter)
+    if GEN.generation >= 4:
+        gen4.timers(state)
 
 
 # ---------------------------------------------------------------------------
 #  Coming in
 # ---------------------------------------------------------------------------
 
-ENTRY_WEATHER = {"Drizzle": Weather.RAIN, "Drought": Weather.SUN, "Sand Stream": Weather.SANDSTORM}
+ENTRY_WEATHER = {"Drizzle": Weather.RAIN, "Drought": Weather.SUN, "Sand Stream": Weather.SANDSTORM,
+                 "Snow Warning": Weather.HAIL}
 
 
 def apply_spikes(state, fighter: FighterState):
     layers = state.side_of(fighter).spikes
-    if layers and "Flying" not in fighter.types and not (
-            GEN.has_abilities and fighter.ability == "Levitate"):
+    if layers and gen4.grounded(state, fighter):
         _hurt(fighter, GEN.spikes_divisors.get(layers, 8))
 
 

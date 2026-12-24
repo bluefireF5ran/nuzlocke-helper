@@ -71,6 +71,8 @@ function buildPokemon(data) {
     nature: data.nature || undefined,
     item: itemName(data.item),
     ability: data.ability || undefined,
+    // Only Rivalry looks at it, and does nothing when it is not known
+    gender: data.gender || 'N',
     curHP: data.current_hp,
   };
   if (data.ivs) {

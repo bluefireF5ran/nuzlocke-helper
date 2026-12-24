@@ -1,7 +1,8 @@
 """Extracts the enemy AI and the battle move data from the pret decompilations.
 
-Writes data/<game>/battle_ai.json (Gen 3: the AI scripts as instructions;
-Crystal: the move lists its AI consults) and data/crystal/battle_moves.json.
+Writes data/<game>/battle_ai.json (Gen 3 and 4: the AI scripts as instructions;
+Crystal: the move lists its AI consults) and battle_moves.json for Crystal and
+Platinum. HeartGold/SoulSilver has the same scripts and moves as Platinum.
 
 Usage: python scripts/build_ai_data.py PRET_DIR [game ...]
 """
@@ -138,6 +139,94 @@ def crystal_moves(root):
     return {"moves": out}
 
 
+# Gen 4 effects that work like a Gen 3 one but for what the AI thinks of them
+SAME_IN_GEN4 = {
+    "BLIZZARD": "FREEZE_HIT", "DOUBLE_DAMAGE_DIVE": "HIT", "WHIRLPOOL": "TRAP", "DIG": "SEMI_INVULNERABLE",
+    "DIVE": "SEMI_INVULNERABLE", "BOUNCE": "SEMI_INVULNERABLE", "SHADOW_FORCE": "SEMI_INVULNERABLE",
+}
+GEN4_TARGETS = {"SINGLE_TARGET": "SELECTED", "SINGLE_TARGET_ME_FIRST": "SELECTED", "SINGLE_TARGET_SPECIAL": "DEPENDS",
+                "ADJACENT_OPPONENTS": "BOTH", "ALL_ADJACENT": "FOES_AND_ALLY", "RANDOM_OPPONENT": "RANDOM",
+                "OPPONENT_SIDE": "OPPONENTS_FIELD"}
+EFFECTIVENESS = {"IMMUNE": 0, "QUARTER_DAMAGE": 10, "HALF_DAMAGE": 20, "BASE_DAMAGE": 40, "DOUBLE_DAMAGE": 80,
+                 "QUADRUPLE_DAMAGE": 160}
+
+
+def gen4_effects(src):
+    """{Gen 4 effect: name in the app}: the first 214 have the numbers of Gen 3."""
+    known = json.loads((DATA / "move_effects.json").read_text(encoding="utf-8"))["effect_ids"]
+    by_number = {n: name for name, n in known.items()}
+    return {e: by_number.get(i, "EFFECT_" + e[14:]) for i, e in enumerate(src.listing("move_battle_effects"))}
+
+
+def gen4(root):
+    """Platinum's scripts, in the format of Gen 3's."""
+    src, app = load(root, "platinum"), names("platinum")
+    effects, items = gen4_effects(src), src.items()
+
+    def value(token):
+        token = NUMBERS.get(token, token)
+        if isinstance(token, int) or re.fullmatch(r"[+-]?\d+", token):
+            return int(token)
+        if token.startswith("BATTLE_EFFECT_"):
+            return effects[token]
+        if token.startswith("TYPE_MULTI_"):
+            return EFFECTIVENESS[token[11:]]
+        if token.startswith("ITEM_"):
+            return norm(token[5:])
+        for prefix in PREFIXES:
+            if token.startswith(prefix) and prefix + norm(token[len(prefix):]) in app:
+                return app[prefix + norm(token[len(prefix):])]
+        return token
+
+    entries, code, labels, tables, label = [], [], {}, {}, ""
+    for line in (src.dir / "src/battle/trainer_ai/script.s").read_text(encoding="utf-8").splitlines():
+        line = re.sub(r"//.*", "", line).strip()
+        if not line or line[0] in "#.":
+            continue
+        if line.endswith(":"):
+            label = line[:-1]
+            labels[label] = len(code)
+            continue
+        op, _, rest = line.partition(" ")
+        args = [a.strip() for a in rest.split(",") if a.strip()]
+        if op == "LabelDistance":
+            entries.append(args[0])
+        elif op == "TableEntry":
+            if args[0] != "TABLE_END":
+                tables.setdefault(label, []).append(value(args[0]))
+        else:
+            code.append([op, *map(value, args)])
+    chart = re.search(r"sTypeMatchupMultipliers\[\]\[3\] = \{(.*?)\n\};",
+                      (src.dir / "src/battle/battle_lib.c").read_text(encoding="utf-8"), re.S)[1]
+    mult = {"NOT_VERY_EFF": 5, "SUPER_EFF": 20, "IMMUNE": 0}
+    rows = [[a.title(), d.title(), mult[m]] for a, d, m in
+            re.findall(r"TYPE_(\w+), TYPE_(\w+), TYPE_MULTI_(\w+)", chart) if m in mult]
+    # Natural Gift, Fling and the hold effects depend on the item
+    return {"entries": entries, "code": code, "labels": {k: v for k, v in labels.items() if k not in tables},
+            "tables": tables,
+            "type_chart": rows,
+            "hold_effects": {k: i["hold"] for k, i in items.items() if i["hold"] and i["hold"] != "HOLD_EFFECT_NONE"},
+            "fling": {k: i["fling"] for k, i in items.items() if i["fling"]},
+            "natural_gift": {k: [i["gift"], i["gift_power"]] for k, i in items.items() if i["gift_power"]}}
+
+
+def gen4_moves(root):
+    src, app = load(root, "platinum"), names("platinum")
+    effects, out = gen4_effects(src), {}
+    for key, move in src.moves().items():
+        if "MOVE_" + key not in app:
+            continue
+        effect = effects[move["effect"]]
+        out[app["MOVE_" + key]] = {
+            "effect": "EFFECT_" + SAME_IN_GEN4.get(effect[7:], effect[7:]), "ai_effect": effect,
+            "power": move["power"], "type": "Mystery" if move["type"] == "mystery" else app["TYPE_" + move["type"]],
+            "accuracy": move["accuracy"], "pp": move["pp"], "secondary_chance": move["chance"],
+            "priority": move["priority"], "contact": "MAKES_CONTACT" in move["flags"],
+            "target": GEN4_TARGETS.get(move["range"], move["range"]),
+            "flags": [f for f in ("SNATCH", "MAGIC_COAT") if f"CAN_{f}" in move["flags"]]}
+    return {"moves": out}
+
+
 def add_flags(root):
     """Add to move_effects.json whom each Gen 3 move targets, and the flags the simulator uses."""
     text = load(root, "emerald").text("battle_moves.h")
@@ -155,7 +244,10 @@ def add_flags(root):
 def main():
     root, *games = sys.argv[1:]
     for game in games or ("frlg", "emerald", "crystal"):
-        write(game, "battle_ai", crystal(root) if game == "crystal" else gen3(root, game))
+        write(game, "battle_ai", crystal(root) if game == "crystal" else gen4(root) if game == "platinum"
+              else gen3(root, game))
+        if game == "platinum":
+            write(game, "battle_moves", gen4_moves(root))
         if game == "crystal":
             write(game, "battle_moves", crystal_moves(root))
         if game == "emerald":

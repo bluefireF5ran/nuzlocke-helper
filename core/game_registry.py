@@ -74,10 +74,10 @@ class GameRegistry:
             "trainer_map": load_game_file(d, game_id, "trainer_map.json"),
             "base_exp": load_game_file(d, game_id, "base_exp.json"),
             "berry_locations": load_game_file(d, game_id, "berry_locations.json"),
-            # Later generations have no data of their own: they use Emerald's
-            "battle_ai": load_game_file(d, game_id, "battle_ai.json")
+            # HeartGold/SoulSilver's are the same as Platinum's; Gen 5 has none of its own
+            "battle_ai": load_game_file(d, game_id if self.generation <= 3 else "platinum", "battle_ai.json")
             or load_game_file(d, "emerald", "battle_ai.json"),
-            "battle_moves": (load_game_file(d, game_id, "battle_moves.json")
+            "battle_moves": (load_game_file(d, game_id if self.generation <= 3 else "platinum", "battle_moves.json")
                              or load_game_file(d, "", "move_effects.json"))["moves"],
         }
 
@@ -94,7 +94,7 @@ class GameRegistry:
         game["moves"] = canonical_keys(game["moves"])
         game["battle_moves"] = canonical_keys(game["battle_moves"])
         if self.generation >= 4:
-            # The effects are Gen 3's: take the rest, and the newer moves, from the game
+            # The effects are Platinum's: take the rest, and the newer moves, from the game
             effects = game["battle_moves"]
             for name, move in game["moves"].items():
                 known = effects.get(name, {"effect": "EFFECT_HIT", "secondary_chance": 0, "priority": 0})

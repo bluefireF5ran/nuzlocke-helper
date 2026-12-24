@@ -9,7 +9,7 @@ from __future__ import annotations
 import random
 from functools import lru_cache
 
-from analysis.battle.battle_state.types import FighterState, Weather, item_id
+from analysis.battle.battle_state.types import FighterState, Weather, held
 from core.game_registry import registry
 from core.gen_mechanics import GEN
 from core.mechanics import get_effectiveness
@@ -17,13 +17,23 @@ from core.mechanics import get_effectiveness
 FIXED = {"EFFECT_SONICBOOM": 20, "EFFECT_DRAGON_RAGE": 40}
 # Average power of the moves whose table entry says 1
 USUAL_POWER = {"EFFECT_RETURN": 102, "EFFECT_FRUSTRATION": 1, "EFFECT_LOW_KICK": 60, "EFFECT_HIDDEN_POWER": 40,
-               "EFFECT_FLAIL": 80, "EFFECT_ERUPTION": 150, "EFFECT_MAGNITUDE": 71, "EFFECT_PRESENT": 52}
+               "EFFECT_FLAIL": 80, "EFFECT_ERUPTION": 150, "EFFECT_MAGNITUDE": 71, "EFFECT_PRESENT": 52,
+               "EFFECT_POWER_BASED_ON_LOW_SPEED": 26, "EFFECT_NATURAL_GIFT": 60, "EFFECT_FLING": 50,
+               "EFFECT_INCREASE_POWER_WITH_MORE_HP": 121, "EFFECT_INCREASE_POWER_WITH_MORE_STAT_UP": 60,
+               "EFFECT_HIGHER_POWER_WHEN_LOW_PP": 80}
+RESIST_BERRIES = {
+    "occaberry": "Fire", "passhoberry": "Water", "wacanberry": "Electric", "rindoberry": "Grass", "yacheberry": "Ice",
+    "chopleberry": "Fighting", "kebiaberry": "Poison", "shucaberry": "Ground", "cobaberry": "Flying",
+    "payapaberry": "Psychic", "tangaberry": "Bug", "chartiberry": "Rock", "kasibberry": "Ghost",
+    "habanberry": "Dragon", "colburberry": "Dark", "babiriberry": "Steel"}
 WEATHER_BALL = {Weather.RAIN: "Water", Weather.SUN: "Fire", Weather.SANDSTORM: "Rock", Weather.HAIL: "Ice"}
 
 _UNCOPYABLE = frozenset({"Metronome", "Struggle", "Sketch", "Mimic"})
 _NOT_CALLED = _UNCOPYABLE | {"Counter", "Mirror Coat", "Protect", "Detect", "Endure", "Destiny Bond",
                              "Sleep Talk", "Thief"}
 _NOT_CALLED_GEN3 = _NOT_CALLED | {"Follow Me", "Snatch", "Helping Hand", "Covet", "Trick", "Focus Punch"}
+# In Gen 4 nothing calls these either
+_NOT_CALLED_GEN4 = frozenset({"Me First", "Copycat", "Switcheroo", "Feint", "Chatter"})
 _CALLERS = frozenset({"Sleep Talk", "Assist", "Mirror Move", "Metronome"})
 TWO_TURNS = frozenset({"EFFECT_SKULL_BASH", "EFFECT_RAZOR_WIND", "EFFECT_SKY_ATTACK", "EFFECT_SOLAR_BEAM",
                        "EFFECT_SEMI_INVULNERABLE", "EFFECT_BIDE"})
@@ -72,13 +82,37 @@ def with_damage(state, move: dict, user: FighterState, target: FighterState) -> 
                 power /= 2
             if target.ability == "Wonder Guard" and rate <= 1:
                 return {**move, "immune": True}
-        if physical and item_id(user.item) == "choiceband":
+        if physical and held(user) == "choiceband":
             attack = attack * 3 // 2
+        if GEN.generation >= 4:
+            power = int(power * _gen4_factor(user, target, move, power, physical, rate))
         if effect == "EFFECT_EXPLOSION":
             defense = max(1, defense // 2)
         low, high = GEN.calc_damage(user.level, power, attack, defense, stab=move["type"] in user.types,
                                     effectiveness=rate)
     return {**move, "damage_min": low, "damage_max": high}
+
+
+def _gen4_factor(user, target, move, power, physical, rate) -> float:
+    """Items and abilities of Gen 4 that change the power of a move."""
+    item, factor = held(user), 1.0
+    if item == "lifeorb":
+        factor = 1.3
+    elif item == "choicespecs" and not physical:
+        factor = 1.5
+    elif item == "expertbelt" and rate > 1:
+        factor = 1.2
+    if user.ability == "Technician" and power <= 60:
+        factor *= 1.5
+    elif user.ability == "Adaptability" and move["type"] in user.types:
+        factor *= 4 / 3
+    elif user.ability == "Tinted Lens" and rate < 1:
+        factor *= 2
+    if target.ability in ("Filter", "Solid Rock") and rate > 1:
+        factor *= 0.75
+    elif move["type"] == "Fire" and target.ability in ("Heatproof", "Dry Skin"):
+        factor *= 0.5 if target.ability == "Heatproof" else 1.25
+    return factor
 
 
 def make_move(state, name: str, user: FighterState, target: FighterState) -> dict:
@@ -95,6 +129,8 @@ def known_moves(state, fighter: FighterState) -> list[str]:
 
 def _metronome(state, user, target):
     banned = _NOT_CALLED_GEN3 if GEN.has_abilities else _NOT_CALLED | set(known_moves(state, user))
+    if GEN.generation >= 4:
+        banned = banned | _NOT_CALLED_GEN4
     return random.choice([m for m in registry.battle_moves() if m not in banned])
 
 
@@ -107,7 +143,7 @@ def _mirror_move(state, user, target):
 
 
 def _assist(state, user, target):
-    banned = _NOT_CALLED_GEN3 | _CALLERS
+    banned = _NOT_CALLED_GEN3 | _CALLERS | _NOT_CALLED_GEN4
     # Fainted mons lend their moves too
     options = [name for mon in state.party_of(user) if mon is not user
                for name in known_moves(state, mon) if name not in banned]
@@ -133,7 +169,21 @@ def _nature_power(state, user, target):
     return "Swift" if GEN.generation <= 3 else "Tri Attack"
 
 
-CALLS = {"EFFECT_METRONOME": _metronome, "EFFECT_MIRROR_MOVE": _mirror_move, "EFFECT_ASSIST": _assist,
+def _copycat(state, user, target):
+    name = state.last_used
+    return name if name and name not in _NOT_CALLED_GEN3 | _NOT_CALLED_GEN4 | _CALLERS else None
+
+
+def _me_first(state, user, target):
+    """The attack the target is about to use, if it has not moved yet."""
+    coming = state.pending.get(id(target))
+    if not coming or not coming.get("power") or coming["name"] in _NOT_CALLED_GEN3 | _NOT_CALLED_GEN4:
+        return None
+    return coming["name"]
+
+
+CALLS = {"EFFECT_USE_LAST_USED_MOVE": _copycat, "EFFECT_USE_MOVE_FIRST": _me_first,
+         "EFFECT_METRONOME": _metronome, "EFFECT_MIRROR_MOVE": _mirror_move, "EFFECT_ASSIST": _assist,
          "EFFECT_SLEEP_TALK": _sleep_talk, "EFFECT_NATURE_POWER": _nature_power}
 
 
@@ -146,6 +196,8 @@ def called_move(state, move: dict, user: FighterState, target: FighterState) -> 
             if not name:
                 return None
             move = make_move(state, name, user, target)
+            if effect == "EFFECT_USE_MOVE_FIRST":
+                return {**move, "damage_min": move["damage_min"] * 3 // 2, "damage_max": move["damage_max"] * 3 // 2}
         elif effect == "EFFECT_WEATHER_BALL" and state.active_weather in WEATHER_BALL:
             kind = WEATHER_BALL[state.active_weather]
             turned = {**move, "type": kind, "power": 100,

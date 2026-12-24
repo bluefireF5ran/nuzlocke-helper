@@ -1,8 +1,8 @@
 """Enemy trainer decisions, as the games take them.
 
-FireRed/LeafGreen and Emerald run AI scripts (gen3.py), Crystal scores moves in
-layers (crystal.py). When to switch, whom to send out and when to use an item
-is in the trainer_* modules. Games of later generations use Emerald's rules.
+FireRed/LeafGreen and Emerald run AI scripts (gen3.py), as Platinum and
+HeartGold/SoulSilver do (gen4.py), and Crystal scores moves in layers (crystal.py). When to switch, whom to send out and when to use an item
+is in the trainer_* modules. Gen 5 uses Platinum's rules.
 """
 
 from __future__ import annotations
@@ -10,7 +10,7 @@ from __future__ import annotations
 import random
 
 from core.gen_mechanics import GEN
-from analysis.battle.ai_scripts import crystal, gen3, trainer_crystal, trainer_gen3
+from analysis.battle.ai_scripts import crystal, gen3, trainer_crystal, trainer_gen3, trainer_gen4
 from analysis.battle.ai_scripts.gen3 import choose_with_target
 from analysis.battle.ai_scripts._core import move_category, type_effectiveness
 
@@ -19,7 +19,9 @@ __all__ = ["predict_move", "wants_to_switch", "next_mon", "pick_item",
 
 
 def _trainer():
-    return trainer_crystal if GEN.generation <= 2 else trainer_gen3
+    if GEN.generation <= 2:
+        return trainer_crystal
+    return trainer_gen3 if GEN.generation == 3 else trainer_gen4
 
 
 def predict_move(ai, moves: list[dict], state) -> list[tuple[dict, float]]:
