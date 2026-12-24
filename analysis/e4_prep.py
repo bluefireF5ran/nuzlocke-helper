@@ -7,6 +7,7 @@ per-boss battle plans.  All six are projected to Champion's level cap.
 
 from __future__ import annotations
 
+import logging
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
@@ -43,6 +44,8 @@ from analysis.moveset_utils import (
     moveset_score as _moveset_score,
     generate_moveset_candidates as _generate_moveset_candidates,
 )
+
+_log = logging.getLogger(__name__)
 
 # — helpers ———————————————————————————————————————————————————————————————————
 
@@ -356,7 +359,7 @@ def _get_hp_from_matchups(matchups, species, boss_team, is_player=True,
 def _run_e4_monte_carlo(smogon_party, boss_team, matchups, boss_data,
                         plans, n_trials=1000):
     """Run MC simulation for a single E4 boss fight."""
-    ai_flags = boss_data.get("ai_flags", 7)
+    ai_flags = boss_data.get("ai_layers") or boss_data.get("ai_flags", 7)
     trainer_items = boss_data.get("trainer_items", [])
 
     player_mons = []
@@ -408,6 +411,7 @@ def _run_e4_monte_carlo(smogon_party, boss_team, matchups, boss_data,
         )
         return results.to_dict()
     except Exception:
+        _log.exception("The simulation of the fight failed")
         return None
 
 

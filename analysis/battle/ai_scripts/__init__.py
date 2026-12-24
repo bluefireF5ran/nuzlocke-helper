@@ -1,60 +1,59 @@
-"""Battle AI script translation — score-based move selection."""
+"""Enemy trainer decisions, as the games take them.
 
-from analysis.battle.ai_scripts._core import AI_FLAG_CHECK_BAD_MOVE
-from analysis.battle.ai_scripts._core import AI_FLAG_CHECK_VIABILITY
-from analysis.battle.ai_scripts._core import AI_FLAG_DOUBLE_BATTLE
-from analysis.battle.ai_scripts._core import AI_FLAG_HP_AWARE
-from analysis.battle.ai_scripts._core import AI_FLAG_PREFER_BATON_PASS
-from analysis.battle.ai_scripts._core import AI_FLAG_PREFER_STRONGEST
-from analysis.battle.ai_scripts._core import AI_FLAG_RISKY
-from analysis.battle.ai_scripts._core import AI_FLAG_SETUP_FIRST_TURN
-from analysis.battle.ai_scripts._core import AI_FLAG_TRY_TO_FAINT
-from analysis.battle.ai_scripts._core import AI_SCRIPTS
-from analysis.battle.ai_scripts._core import DISCOURAGED_EFFECTS
-from analysis.battle.ai_scripts._core import PHYSICAL_TYPES
-from analysis.battle.ai_scripts._core import RISKY_EFFECTS
-from analysis.battle.ai_scripts._core import SETUP_EFFECTS
-from analysis.battle.ai_scripts._core import SOUND_MOVES
-from analysis.battle.ai_scripts._core import SPECIAL_TYPES
-from analysis.battle.ai_scripts._core import ai_check_bad_move
-from analysis.battle.ai_scripts._core import ai_check_viability
-from analysis.battle.ai_scripts._core import ai_hp_aware
-from analysis.battle.ai_scripts._core import ai_prefer_baton_pass
-from analysis.battle.ai_scripts._core import ai_prefer_strongest
-from analysis.battle.ai_scripts._core import ai_risky
-from analysis.battle.ai_scripts._core import ai_setup_first_turn
-from analysis.battle.ai_scripts._core import ai_try_to_faint
-from analysis.battle.ai_scripts._core import move_category
-from analysis.battle.ai_scripts._core import predict_move
-from analysis.battle.ai_scripts._core import type_effectiveness
+FireRed/LeafGreen and Emerald run AI scripts (gen3.py), Crystal scores moves in
+layers (crystal.py). When to switch, whom to send out and when to use an item
+is in the trainer_* modules. Games of later generations use Emerald's rules.
+"""
+
+from __future__ import annotations
+
+import random
+
+from core.gen_mechanics import GEN
+from analysis.battle.ai_scripts import crystal, gen3, trainer_crystal, trainer_gen3
+from analysis.battle.ai_scripts._core import move_category, type_effectiveness
+
+__all__ = ["predict_move", "wants_to_switch", "next_mon", "pick_item",
+           "sample", "move_category", "type_effectiveness"]
 
 
-__all__ = [
-    "AI_FLAG_CHECK_BAD_MOVE",
-    "AI_FLAG_CHECK_VIABILITY",
-    "AI_FLAG_DOUBLE_BATTLE",
-    "AI_FLAG_HP_AWARE",
-    "AI_FLAG_PREFER_BATON_PASS",
-    "AI_FLAG_PREFER_STRONGEST",
-    "AI_FLAG_RISKY",
-    "AI_FLAG_SETUP_FIRST_TURN",
-    "AI_FLAG_TRY_TO_FAINT",
-    "AI_SCRIPTS",
-    "DISCOURAGED_EFFECTS",
-    "PHYSICAL_TYPES",
-    "RISKY_EFFECTS",
-    "SETUP_EFFECTS",
-    "SOUND_MOVES",
-    "SPECIAL_TYPES",
-    "ai_check_bad_move",
-    "ai_check_viability",
-    "ai_hp_aware",
-    "ai_prefer_baton_pass",
-    "ai_prefer_strongest",
-    "ai_risky",
-    "ai_setup_first_turn",
-    "ai_try_to_faint",
-    "move_category",
-    "predict_move",
-    "type_effectiveness",
-]
+def _trainer():
+    return trainer_crystal if GEN.generation <= 2 else trainer_gen3
+
+
+def predict_move(ai, moves: list[dict], state) -> list[tuple[dict, float]]:
+    """The moves the AI would use now, with their odds.
+
+    *ai* is the trainer's flag bitmap in Gen 3 and its layers in Crystal. The
+    AI rolls dice of its own, so two calls in the same turn can differ.
+    """
+    usable = [state.can_choose(state.boss, m) for m in moves]
+    if GEN.generation <= 2:
+        slots = crystal.choose(ai, moves, state, usable)
+    else:
+        slots = gen3.choose(ai, moves, state, usable)
+    odds = [slots.count(i) / len(slots) for i in range(len(moves))]
+    return [(m, p) for m, p in zip(moves, odds) if p]
+
+
+def wants_to_switch(state):
+    """The mon the enemy trainer brings in instead of moving, or None."""
+    return _trainer().wants_to_switch(state)
+
+
+def next_mon(state):
+    """The mon the enemy trainer sends out after losing one, or None."""
+    others = state.others(state.boss)
+    return _trainer().next_mon(state, others) if others else None
+
+
+def pick_item(state, items: list) -> int | None:
+    """Position in *items* of the one the trainer uses this turn, if any.
+
+    *items* keeps an empty slot for each item already used.
+    """
+    return _trainer().pick_item(state, items) if any(items) else None
+
+
+def sample(options: list[tuple[dict, float]]) -> dict:
+    return random.choices([m for m, _ in options], [p for _, p in options])[0]

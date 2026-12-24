@@ -1,50 +1,37 @@
-"""Enums, dataclasses, and constants for battle state tracking.
-
-Defines the core data types used across all battle state modules:
-Status/Weather enums, FighterState/FieldSide dataclasses, move
-category constants, and item effect lookup tables.
-"""
+"""Enums, dataclasses and constants for battle state tracking."""
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 from enum import Enum, auto
+from functools import lru_cache
 
+from core.gen_mechanics import GEN
 
-# ---------------------------------------------------------------------------
-#  Two-turn move categories
-# ---------------------------------------------------------------------------
-
-# Semi-invulnerable: charge turn makes user untargetable by most moves
-SEMI_INVULN_MOVES = frozenset({"Dig", "Fly", "Dive", "Bounce"})
-
-# Recharge: attack fires turn 1, user can't act turn 2
-RECHARGE_MOVES = frozenset({"Hyper Beam", "Blast Burn", "Frenzy Plant", "Hydro Cannon"})
-
-# Charging: charge turn 1, attack fires turn 2
-CHARGING_MOVES = frozenset({"Solar Beam", "Sky Attack", "Skull Bash", "Razor Wind"})
-
-# Rampage: locks user for 2-3 turns, then confuses them
-RAMPAGE_MOVES = frozenset({"Thrash", "Outrage", "Petal Dance"})
-
-# Multi-hit effect constants and their hit counts
-# Keyed by effect name → (fixed_hits or None for random, min, max)
-MULTI_HIT_EFFECTS: dict[str, tuple[int | None, int, int]] = {
-    "EFFECT_MULTI_HIT": (None, 2, 5),   # 2-5 hits (equal probability in Gen 3)
-    "EFFECT_DOUBLE_HIT": (2, 2, 2),     # Always 2 hits
-    "EFFECT_TRIPLE_KICK": (3, 3, 3),    # 3 hits, each escalating in base power
-    "EFFECT_TWINEEDLE": (2, 2, 2),      # 2 hits (Bug-type, Gen 2)
-}
-
-# Moves that hit through semi-invulnerable states
-HITS_FLYING = frozenset({"Thunder", "Twister", "Gust", "Sky Uppercut"})
-HITS_UNDERGROUND = frozenset({"Earthquake", "Magnitude"})
+# Moves that hit through semi-invulnerable states (and for double damage)
+HITS_FLYING = frozenset({"Thunder", "Twister", "Gust", "Sky Uppercut", "Whirlwind"})
+HITS_UNDERGROUND = frozenset({"Earthquake", "Magnitude", "Fissure"})
 HITS_UNDERWATER = frozenset({"Surf", "Whirlpool"})
 
+# Held items by what they do; ids are lower case letters and digits
+HEALING_ITEMS = {"berry": 10, "goldberry": 30, "berryjuice": 20, "oranberry": 10, "sitrusberry": 30}
+# item id -> statuses it cures ("CONFUSION" for confusion)
+CURING_ITEMS = {
+    "przcureberry": {"PARALYSIS"}, "cheriberry": {"PARALYSIS"},
+    "mintberry": {"SLEEP"}, "chestoberry": {"SLEEP"},
+    "psncureberry": {"POISON", "TOXIC"}, "pechaberry": {"POISON", "TOXIC"},
+    "iceberry": {"BURN"}, "rawstberry": {"BURN"},
+    "burntberry": {"FREEZE"}, "aspearberry": {"FREEZE"},
+    "bitterberry": {"CONFUSION"}, "persimberry": {"CONFUSION"},
+}
+CURING_ITEMS["miracleberry"] = CURING_ITEMS["lumberry"] = set().union(*CURING_ITEMS.values())
 
-# ---------------------------------------------------------------------------
-#  Enums
-# ---------------------------------------------------------------------------
+
+@lru_cache(maxsize=None)
+def item_id(name) -> str:
+    return re.sub(r"[^a-z0-9]", "", (name or "").lower())
+
 
 class Status(Enum):
     NONE = auto()
@@ -64,11 +51,44 @@ class Weather(Enum):
     HAIL = auto()
 
 
-# ---------------------------------------------------------------------------
-#  Per-side fighter state
-# ---------------------------------------------------------------------------
+STAT_NAMES = ("atk", "def", "spa", "spd", "spe", "accuracy", "evasion")
 
-@dataclass
+# Everything a mon loses when it leaves the field, with its starting value
+_VOLATILE = {
+    "confusion_turns": 0, "focus_energy": False, "infatuated": False, "flinch": False,
+    "seeded": False, "cursed": False, "nightmare": False, "foresight": False,
+    "trapped": False,           # Mean Look and the like
+    "trap_turns": 0,            # Wrap, Bind, Fire Spin...
+    "protect": False, "endure": False, "protect_uses": 0,
+    "perish_count": -1,         # -1 = not active
+    "yawn_turns": 0,
+    "encored_move": None, "encore_turns": 0,
+    "disabled_move": "", "disable_turns": 0,
+    "taunt_turns": 0, "tormented": False,
+    "rooted": False, "destiny_bond": False, "lock_on": 0, "charged": 0,
+    "flash_fire": False, "minimized": False, "defense_curl": False,
+    "mud_sport": False, "water_sport": False,
+    "substitute_hp": 0, "stockpile": 0,
+    "rage": 0,                  # 1 once used, plus one per hit taken
+    "bide_turns": 0, "bide_damage": 0,
+    "chain": 0,                 # Rollout and Fury Cutter hits in a row
+    "choice_move": None,        # locked by a Choice Band
+    "loafing": False,           # Truant: will not act next turn
+    "recharging": False,
+    "charging_move": None,      # move being charged
+    "semi_invulnerable": False,
+    "rampage_turns": 0,
+    "locked_move": None,        # Thrash, Rollout...
+    "physical_taken": 0, "special_taken": 0,   # this turn, for Counter and Mirror Coat
+    "last_move": None,          # last move used since it came in
+    "last_landed": None,        # last move that hit it
+    "first_turn": True,         # has not had a turn since it came in
+    "turns_out": 0,             # turns it has tried to move
+    "just_arrived": False,      # came in this turn instead of moving
+}
+
+
+@dataclass(eq=False)  # two mons with the same values are still two mons
 class FighterState:
     species: str = ""
     types: list[str] = field(default_factory=list)
@@ -77,48 +97,24 @@ class FighterState:
     level: int = 50
     ability: str = ""
     item: str = ""
+    gender: str = ""              # "M", "F", "N" or "" when unknown
+    stats: dict[str, int] = field(default_factory=dict)  # real atk, def, spa, spd, spe
     status: Status = Status.NONE
-    sleep_turns: int = 0          # turns remaining (Gen 3: 1-3 random)
-    toxic_counter: int = 0        # escalating N in N/16
-    confusion_turns: int = 0      # turns remaining (Gen 3: 2-5 random)
-    focus_energy: bool = False       # +2 crit stages
-    infatuated: bool = False         # 50% chance to skip turn
-    # Stat stages: atk, def, spa, spd, spe, accuracy, evasion
-    stages: dict[str, int] = field(default_factory=lambda: {
-        "atk": 0, "def": 0, "spa": 0, "spd": 0, "spe": 0,
-        "accuracy": 0, "evasion": 0,
-    })
-    # Volatile flags
-    flinch: bool = False
-    seeded: bool = False
-    cursed: bool = False
-    trapped: bool = False         # Mean Look / Wrap / Bind
-    trap_turns: int = 0           # Wrap/Bind/Fire Spin duration (2-5 turns)
-    protect: bool = False         # Protect/Detect active this turn
-    perish_count: int = -1        # -1 = not active
-    yawned: bool = False
-    encore_turns: int = 0
-    taunt_turns: int = 0
+    sleep_turns: int = 0          # turns left; it acts on the turn this reaches 0
+    toxic_counter: int = 0        # last N in N/16
+    index: int = 0                # position in its party
+    is_boss: bool = False
+    moves: list[dict] = field(default_factory=list)      # against the current opponent
+    pp: dict[str, int] = field(default_factory=dict)     # by move name, once used
+    used_moves: dict[str, dict] = field(default_factory=dict)  # what the opponent has seen
+    item_used: bool = False
+    ability_known: bool = False
+    item_known: bool = False
+    damage_mult: float = 1.0      # outgoing damage after a mid-battle level-up
 
-    # Move tracking
-    last_move: str = ""
-    moves: list[dict] = field(default_factory=list)
-    pp: dict[str, int] = field(default_factory=dict)
-
-    # Two-turn move tracking
-    charging_move: dict | None = None          # Move dict being charged
-    semi_invulnerable: bool = False             # Dig/Fly/Dive dodge phase
-
-    # Rampage move tracking (Thrash/Outrage/Petal Dance)
-    rampage_turns: int = 0                      # turns remaining in rampage lock
-    rampage_move: dict | None = None            # the locked move dict
-
-    # Counter/Mirror Coat tracking
-    last_physical_damage_taken: int = 0
-    last_special_damage_taken: int = 0
-
-    # Mid-battle level-up tracking
-    damage_mult: float = 1.0       # Multiplier applied to outgoing damage (level-up)
+    def __post_init__(self):
+        self.innate = (self.ability, list(self.types))
+        self.reset_volatile()
 
     @property
     def alive(self) -> bool:
@@ -128,46 +124,37 @@ class FighterState:
     def hp_fraction(self) -> float:
         return self.hp / self.max_hp if self.max_hp > 0 else 0.0
 
+    def pp_left(self, move: dict) -> int:
+        name = move["name"]
+        return self.pp[name] if name in self.pp else move["pp"]
+
     def reset_volatile(self):
-        """Clear volatile effects on switch-out."""
-        self.confusion_turns = 0
-        self.focus_energy = False
-        self.infatuated = False
-        self.flinch = False
-        self.seeded = False
-        self.cursed = False
-        self.trapped = False
-        self.trap_turns = 0
-        self.protect = False
-        self.perish_count = -1
-        self.yawned = False
-        self.encore_turns = 0
-        self.taunt_turns = 0
-        self.charging_move = None
+        """Clear everything that ends when the mon leaves the field."""
+        self.__dict__.update(_VOLATILE)
+        self.ability, self.types = self.innate[0], list(self.innate[1])
+        self.stages = dict.fromkeys(STAT_NAMES, 0)
+        if self.status == Status.TOXIC:
+            self.toxic_counter = 0
+            if GEN.generation <= 2:
+                self.status = Status.POISON
+
+    def interrupt(self):
+        """The mon could not act: whatever it was in the middle of ends."""
+        self.charging_move = self.locked_move = None
         self.semi_invulnerable = False
-        self.rampage_turns = 0
-        self.rampage_move = None
-        self.stages = {k: 0 for k in self.stages}
+        self.rampage_turns = self.chain = self.bide_turns = 0
 
-    def reset_on_switch_in(self):
-        """Reset volatile effects when switching in."""
-        self.reset_volatile()
-        self.flinch = False
-
-
-# ---------------------------------------------------------------------------
-#  Screen / field state
-# ---------------------------------------------------------------------------
 
 @dataclass
 class FieldSide:
-    """Per-side field conditions (screens, hazards)."""
+    """Conditions on one side of the field, in turns left."""
     reflect_turns: int = 0
     light_screen_turns: int = 0
-    spikes: int = 0               # Gen 3: 1-3 layers
-    stealth_rock: bool = False    # Gen 4+: type-based switch-in damage
-    toxic_spikes: int = 0         # Gen 4+: 1-2 layers
     safeguard_turns: int = 0
+    mist_turns: int = 0
+    spikes: int = 0
+    wish: tuple[int, int] = (0, 0)            # turns left, HP
+    future_sight: tuple[int, int] = (0, 0)    # turns left, damage
 
     @property
     def has_reflect(self) -> bool:
@@ -176,28 +163,3 @@ class FieldSide:
     @property
     def has_light_screen(self) -> bool:
         return self.light_screen_turns > 0
-
-
-# ---------------------------------------------------------------------------
-#  Item effect lookup tables
-# ---------------------------------------------------------------------------
-
-# Type booster items: item_name → (boost_type, multiplier)
-TYPE_BOOST_ITEMS: dict[str, tuple[str, float]] = {
-    "Charcoal": ("Fire", 1.1), "Mystic Water": ("Water", 1.1),
-    "Miracle Seed": ("Grass", 1.1), "Magnet": ("Electric", 1.1),
-    "Twisted Spoon": ("Psychic", 1.1), "Never-Melt Ice": ("Ice", 1.1),
-    "Black Belt": ("Fighting", 1.1), "Poison Barb": ("Poison", 1.1),
-    "Soft Sand": ("Ground", 1.1), "Sharp Beak": ("Flying", 1.1),
-    "Hard Stone": ("Rock", 1.1), "Spell Tag": ("Ghost", 1.1),
-    "Dragon Fang": ("Dragon", 1.1), "Black Glasses": ("Dark", 1.1),
-    "Metal Coat": ("Steel", 1.1), "Silver Powder": ("Bug", 1.1),
-    "Silk Scarf": ("Normal", 1.1), "Pink Bow": ("Normal", 1.1),
-    "Polkadot Bow": ("Normal", 1.1),
-}
-
-# Species-specific stat boosters: item → (species_list, category_match, multiplier)
-SPECIES_BOOST_ITEMS: dict[str, tuple[list[str], str, float]] = {
-    "Thick Club": (["Cubone", "Marowak"], "Physical", 2.0),
-    "Light Ball": (["Pikachu"], "Special", 2.0),
-}

@@ -9,24 +9,18 @@ def test_gen2():
     assert not g.has_natures
     assert g.physical_special_split == "type"
 
-    # Sleep: 1-7 turns in Gen 2
-    assert g.sleep_turns == (1, 7)
+    # Sleep: loses 1-6 turns in Gen 2
+    assert g.sleep_turns == (1, 6)
     assert g.sleep_resets_on_switch is True
 
     # Spikes: 1 layer only
     assert g.spikes_max_layers == 1
     assert g.spikes_divisors == {1: 8}
 
-    # Crit: speed-based
-    # Base speed 100 => 100/512 ≈ 0.195
-    rate = g.crit_rate(base_speed=100, high_crit=False)
-    assert abs(rate - 100 / 512) < 0.001
-    # High crit: 100/64 ≈ 1.5625 capped at 255/256
-    rate_hi = g.crit_rate(base_speed=100, high_crit=True)
-    assert abs(rate_hi - 255 / 256) < 0.001
-    # Low speed, high crit: 30/64 ≈ 0.46875
-    rate_lo = g.crit_rate(base_speed=30, high_crit=True)
-    assert abs(rate_lo - 30 / 64) < 0.001
+    # Crit: by stage, as in Gen 3 (high-crit moves give two)
+    assert g.crit_rate() == 17 / 256
+    assert g.crit_rate(2) == 1 / 4
+    assert g.crit_rate(9) == 1 / 2
 
     # Stat calc (Gen 2 DV-based)
     # Typhlosion base HP=78, DV=15, stat_exp=65535, level=50
@@ -64,8 +58,8 @@ def test_gen3():
     assert g.has_natures
     assert g.physical_special_split == "type"
 
-    # Sleep: 1-3 turns
-    assert g.sleep_turns == (1, 3)
+    # Sleep: loses 1-4 turns
+    assert g.sleep_turns == (1, 4)
     assert g.sleep_resets_on_switch is False
 
     # Spikes: 3 layers
@@ -73,8 +67,8 @@ def test_gen3():
     assert g.spikes_divisors == {1: 8, 2: 6, 3: 4}
 
     # Crit: flat rates
-    assert g.crit_rate(high_crit=False) == 1 / 16
-    assert g.crit_rate(high_crit=True) == 1 / 8
+    assert g.crit_rate() == 1 / 16
+    assert g.crit_rate(1) == 1 / 8
     assert g.crit_damage_mult == 2.0
 
     # Stat calc (Gen 3+ formula)

@@ -74,6 +74,11 @@ class GameRegistry:
             "trainer_map": load_game_file(d, game_id, "trainer_map.json"),
             "base_exp": load_game_file(d, game_id, "base_exp.json"),
             "berry_locations": load_game_file(d, game_id, "berry_locations.json"),
+            # Later generations have no data of their own: they use Emerald's
+            "battle_ai": load_game_file(d, game_id, "battle_ai.json")
+            or load_game_file(d, "emerald", "battle_ai.json"),
+            "battle_moves": (load_game_file(d, game_id, "battle_moves.json")
+                             or load_game_file(d, "", "move_effects.json"))["moves"],
         }
 
         self._game_data = canonical_species_in(self._game_data)
@@ -87,6 +92,14 @@ class GameRegistry:
         if isinstance(shared["multi_turn_moves"], list):
             shared["multi_turn_moves"] = [canonical_move(m) for m in shared["multi_turn_moves"]]
         game["moves"] = canonical_keys(game["moves"])
+        game["battle_moves"] = canonical_keys(game["battle_moves"])
+        if self.generation >= 4:
+            # The effects are Gen 3's: take the rest, and the newer moves, from the game
+            effects = game["battle_moves"]
+            for name, move in game["moves"].items():
+                known = effects.get(name, {"effect": "EFFECT_HIT", "secondary_chance": 0, "priority": 0})
+                own = {k: move[k] for k in ("type", "accuracy", "pp", "priority") if move.get(k) is not None}
+                effects[name] = {**known, **own, "power": move.get("power") or known.get("power", 0)}
         for table in ("bosses", "gauntlets", "rival_fights", "tms", "move_tutors"):
             game[table] = canonical_moves_in(game[table])
         game["learnsets"] = {
@@ -141,6 +154,14 @@ class GameRegistry:
 
     def move_effects(self):
         return self._shared_data["move_effects"]
+
+    def battle_moves(self):
+        """{move: effect, power, accuracy, secondary_chance...} in this game."""
+        return self._game_data["battle_moves"]
+
+    def battle_ai(self):
+        """The AI scripts (Gen 3) or move lists (Crystal) of the enemy trainers."""
+        return self._game_data["battle_ai"]
 
     def multi_turn_moves(self):
         data = self._shared_data["multi_turn_moves"]

@@ -4,31 +4,15 @@ Core combat math: AI simulation, damage prediction, and readiness checks.
 All functions operate on Smogon bridge matchup dicts.
 """
 
-import json
 import math
-import os
 
 from core.boss_team import boss_key as make_boss_key
 from core.game_data import (
     MOVE_EFFECTS, MULTI_TURN_MOVES,
     get_move_info, get_move_category, stat_stage_mult,
 )
+from core.game_registry import registry
 from core.gen_mechanics import GEN
-
-
-# ── Move effects DB (lazy-loaded from data/move_effects.json) ────────────────
-_MOVE_EFFECTS_DB: dict = {}
-
-
-def _ensure_effects_db():
-    global _MOVE_EFFECTS_DB
-    if _MOVE_EFFECTS_DB:
-        return
-    path = os.path.join(os.path.dirname(__file__), "..", "..", "..", "data", "move_effects.json")
-    path = os.path.normpath(path)
-    if os.path.exists(path):
-        with open(path) as f:
-            _MOVE_EFFECTS_DB.update(json.load(f).get("moves", {}))
 
 
 def _move_secondary_stat_drop(move_name: str):
@@ -37,8 +21,7 @@ def _move_secondary_stat_drop(move_name: str):
     Returns None if the move has no stat-lowering secondary.
     stat is one of: 'def', 'spd', 'atk', 'spa', 'spe'.
     """
-    _ensure_effects_db()
-    entry = _MOVE_EFFECTS_DB.get(move_name)
+    entry = registry.battle_moves().get(move_name)
     if not entry:
         return None
     effect = entry.get("effect", "")

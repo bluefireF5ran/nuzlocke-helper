@@ -3,9 +3,7 @@
 Extracted from the original monolithic planner.py for modularity.
 """
 
-import json
 import math
-from pathlib import Path
 
 from analysis.battle.matchup import (
     get_matchup, is_immune_to_boss, has_leech_seed,
@@ -14,6 +12,7 @@ from analysis.battle.matchup import (
 )
 from core.boss_team import boss_key as make_boss_key
 from core.game_data import MOVE_EFFECTS
+from core.game_registry import registry
 from core.gen_mechanics import GEN
 from core.pokemon_data import SPECIES_DATA
 from core.mechanics import exp_for_level
@@ -390,32 +389,12 @@ def confusion_damage_discount(confuse_chance, turns_to_ko):
 
 # ── Confusion secondary lookup ────────────────────────────────────────────
 
-_CONFUSE_MOVE_CACHE = None
 
 
 def get_move_confuse_chance(move_name):
-    """Get confusion secondary chance for a damage move (0.0-1.0).
-
-    Loads from data/move_effects.json which has secondary effect data
-    for damage moves (not in the shared MOVE_EFFECTS dict).
-    Returns 0.0 if the move has no confusion secondary.
-    """
-    global _CONFUSE_MOVE_CACHE
-    if _CONFUSE_MOVE_CACHE is None:
-        try:
-            data_path = Path(__file__).resolve().parent.parent.parent.parent / "data" / "move_effects.json"
-            with open(data_path) as f:
-                data = json.load(f)
-            moves = data.get("moves", {})
-            _CONFUSE_MOVE_CACHE = {}
-            for name, mdata in moves.items():
-                effect = mdata.get("effect", "")
-                if "CONFUSE" in effect.upper():
-                    chance = mdata.get("secondary_chance", 0)
-                    _CONFUSE_MOVE_CACHE[name] = chance / 100.0
-        except Exception:
-            _CONFUSE_MOVE_CACHE = {}
-    return _CONFUSE_MOVE_CACHE.get(move_name, 0.0)
+    """Chance (0.0-1.0) that a damaging move also confuses."""
+    move = registry.battle_moves().get(move_name, {})
+    return move.get("secondary_chance", 0) / 100 if "CONFUSE" in move.get("effect", "") else 0.0
 
 
 def debuff_damage_discount(debuff_move, boss_matchup):

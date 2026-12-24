@@ -1,7 +1,7 @@
-"""Status effect processors and move effect application.
+"""What moves do besides damage, and what can stop a mon from using them.
 
-Handles status infliction, end-of-turn status damage, pre-move checks
-(paralysis, sleep, confusion, freeze, flinch), and secondary move effects.
+Follows the move scripts of pokefirered/pokeemerald and pokecrystal. Effects
+with no entry in EFFECTS (Metronome, Transform, Sketch...) do nothing.
 """
 
 from __future__ import annotations
@@ -9,545 +9,559 @@ from __future__ import annotations
 import random
 
 from analysis.battle.battle_state.types import (
-    HITS_FLYING,
-    HITS_UNDERGROUND,
-    HITS_UNDERWATER,
-    FieldSide,
-    FighterState,
-    Status,
-    Weather,
+    CURING_ITEMS, STAT_NAMES, FighterState, Status, Weather, item_id,
 )
+from core.gen_mechanics import GEN
+
+LONG_NAMES = {"ATTACK": "atk", "DEFENSE": "def", "SPEED": "spe", "SPECIAL_ATTACK": "spa",
+              "SPECIAL_DEFENSE": "spd", "ACCURACY": "accuracy", "EVASION": "evasion"}
 
 
 # ---------------------------------------------------------------------------
-#  Status infliction
+#  Status
 # ---------------------------------------------------------------------------
 
-# Berry cures: status → berry name
-_STATUS_CURE_BERRIES = {
-    Status.SLEEP: "Chesto Berry",
-    Status.PARALYSIS: "Cheri Berry",
-    Status.BURN: "Rawst Berry",
-    Status.POISON: "Pecha Berry",
-    Status.TOXIC: "Pecha Berry",
-    Status.FREEZE: "Aspear Berry",
-}
-
-
-def try_inflict_status(state, target: FighterState, status: Status,
-                       source_ability: str = "") -> bool:
-    """Attempt to inflict a primary status.  Returns True if successful."""
-    from core.gen_mechanics import GEN
-
-    if target.status != Status.NONE:
+def try_inflict_status(state, target: FighterState, status: Status, by_self: bool = False) -> bool:
+    """Give *target* a primary status. True if it is left with it."""
+    if target.status != Status.NONE or not target.alive:
         return False
-
-    # Type immunities
-    if status == Status.POISON or status == Status.TOXIC:
-        if "Poison" in target.types or "Steel" in target.types:
-            return False
-        if GEN.has_abilities and target.ability == "Immunity":
-            return False
-    if status == Status.BURN:
-        if "Fire" in target.types:
-            return False
-        if GEN.has_abilities and target.ability == "Water Veil":
-            return False
-    if status == Status.PARALYSIS:
-        if GEN.has_abilities and target.ability == "Limber":
-            return False
-    if status == Status.FREEZE:
-        if "Ice" in target.types:
-            return False
-        if GEN.has_abilities and target.ability == "Magma Armor":
-            return False
-    if status == Status.SLEEP:
-        if GEN.has_abilities and (target.ability == "Insomnia" or target.ability == "Vital Spirit"):
-            return False
-
-    # Safeguard blocks
-    target_side = state.boss_side if target is state.boss else state.player_side
-    if target_side.safeguard_turns > 0:
+    if not by_self and (target.substitute_hp or state.side_of(target).safeguard_turns):
+        return False
+    ability = target.ability if GEN.has_abilities else ""
+    if GEN.immune_to_status(status.name.lower(), target.types, ability):
+        target.ability_known |= ability in ("Immunity", "Water Veil", "Limber", "Magma Armor",
+                                            "Insomnia", "Vital Spirit")
+        return False
+    if status == Status.FREEZE and state.active_weather == Weather.SUN:
         return False
 
     target.status = status
     if status == Status.SLEEP:
-        target.sleep_turns = random.randint(*GEN.sleep_turns)
-    if status == Status.TOXIC:
-        target.toxic_counter = 1
-
-    # Berry cures: Lum cures any status, type-specific berries cure one
-    if target.item == "Lum Berry":
-        target.status = Status.NONE
-        target.sleep_turns = 0
-        target.toxic_counter = 0
-        target.item = ""
+        target.sleep_turns = 1 + (GEN.rest_sleep_turns if by_self else random.randint(*GEN.sleep_turns))
+        target.interrupt()
+    target.toxic_counter = 0
+    cure_with_item(target)
+    if target.status == Status.NONE:
         return False
-    cure_berry = _STATUS_CURE_BERRIES.get(status)
-    if cure_berry and target.item == cure_berry:
-        target.status = Status.NONE
-        target.sleep_turns = 0
-        target.toxic_counter = 0
-        target.item = ""
-        return False
-
+    if ability == "Synchronize" and not by_self and status not in (Status.SLEEP, Status.FREEZE):
+        # The bad poison is passed on as normal poison
+        try_inflict_status(state, state.opponent(target),
+                           Status.POISON if status == Status.TOXIC else status, by_self=True)
     return True
 
 
+def confuse(state, target: FighterState, by_self: bool = False) -> bool:
+    if target.confusion_turns or not target.alive:
+        return False
+    if not by_self and (target.substitute_hp or state.side_of(target).safeguard_turns):
+        return False
+    if GEN.has_abilities and target.ability == "Own Tempo":
+        target.ability_known = True
+        return False
+    target.confusion_turns = random.randint(*GEN.confusion_turns)
+    cure_with_item(target)
+    return target.confusion_turns > 0
+
+
+def cure_status(fighter: FighterState):
+    fighter.status = Status.NONE
+    fighter.sleep_turns = fighter.toxic_counter = 0
+    fighter.nightmare = False
+
+
+def cure_with_item(fighter: FighterState):
+    cures = CURING_ITEMS.get(item_id(fighter.item), ())
+    if fighter.status.name in cures or (fighter.confusion_turns and "CONFUSION" in cures):
+        if fighter.status.name in cures:
+            cure_status(fighter)
+        if "CONFUSION" in cures:
+            fighter.confusion_turns = 0
+        use_up_item(fighter)
+
+
+def use_up_item(fighter: FighterState):
+    fighter.item = ""
+    fighter.item_used = True
+
+
 # ---------------------------------------------------------------------------
-#  Per-turn status damage
+#  Before moving
 # ---------------------------------------------------------------------------
 
-def apply_end_of_turn_status(state, fighter: FighterState) -> int:
-    """Apply end-of-turn status damage. Returns damage dealt."""
-    from core.gen_mechanics import GEN
-
-    if not fighter.alive:
-        return 0
-    dmg = 0
-    if fighter.status == Status.BURN:
-        dmg = max(1, fighter.max_hp // GEN.burn_hp_divisor)
-        if GEN.has_abilities and fighter.ability == "Heatproof":
-            dmg = max(1, dmg // 2)
-        fighter.hp = max(0, fighter.hp - dmg)
-    elif fighter.status == Status.POISON:
-        if GEN.has_abilities and fighter.ability == "Poison Heal":
-            heal = max(1, fighter.max_hp // 8)
-            fighter.hp = min(fighter.max_hp, fighter.hp + heal)
-            return 0
-        dmg = max(1, fighter.max_hp // GEN.poison_hp_divisor)
-        fighter.hp = max(0, fighter.hp - dmg)
-    elif fighter.status == Status.TOXIC:
-        if GEN.has_abilities and fighter.ability == "Poison Heal":
-            heal = max(1, fighter.max_hp // 8)
-            fighter.hp = min(fighter.max_hp, fighter.hp + heal)
-            return 0
-        dmg = max(1, (fighter.max_hp * fighter.toxic_counter) // GEN.toxic_divisor)
-        fighter.hp = max(0, fighter.hp - dmg)
-        fighter.toxic_counter = min(GEN.toxic_max_counter, fighter.toxic_counter + 1)
-    return dmg
+def check_can_move(state, fighter: FighterState, move: dict | None = None) -> bool:
+    """Whether the fighter gets to use its move this turn."""
+    if _is_stopped(state, fighter, move or {}):
+        fighter.interrupt()
+        fighter.rage = 0
+        return False
+    return True
 
 
-# ---------------------------------------------------------------------------
-#  Pre-move checks  (paralysis, sleep, confusion, freeze, flinch)
-# ---------------------------------------------------------------------------
+def _is_stopped(state, fighter: FighterState, move: dict) -> bool:
+    gen2 = GEN.generation <= 2
+    effect, name = move.get("effect", ""), move.get("name", "")
+    if gen2 and fighter.recharging:
+        fighter.recharging = False
+        return True
 
-def check_can_move(state, fighter: FighterState) -> bool:
-    """Check if the fighter can act this turn.  Returns True if can move."""
-    from core.gen_mechanics import GEN
-
-    # Flinch
-    if fighter.flinch:
-        fighter.flinch = False
-        if not GEN.has_abilities or fighter.ability != "Inner Focus":
-            return False
-
-    # Freeze
-    if fighter.status == Status.FREEZE:
-        if random.random() < GEN.freeze_thaw_chance:
-            fighter.status = Status.NONE
-        else:
-            return False
-
-    # Sleep
     if fighter.status == Status.SLEEP:
-        fighter.sleep_turns -= 1
+        fighter.sleep_turns -= 2 if fighter.ability == "Early Bird" and GEN.has_abilities else 1
         if fighter.sleep_turns <= 0:
-            fighter.status = Status.NONE
+            cure_status(fighter)
+        elif effect not in ("EFFECT_SNORE", "EFFECT_SLEEP_TALK"):
             return True
-        return False
 
-    # Paralysis
-    if fighter.status == Status.PARALYSIS:
-        if random.random() < GEN.paralysis_skip_chance:
-            return False
+    if fighter.status == Status.FREEZE and effect != "EFFECT_THAW_HIT":
+        if gen2 or random.random() >= GEN.freeze_thaw_chance:  # Gen 2 thaws at the end of the turn
+            return True
+        cure_status(fighter)
 
-    # Infatuation
-    if fighter.infatuated:
-        if random.random() < 0.5:
-            return False
+    if fighter.loafing:
+        fighter.ability_known = True
+        return True
 
-    # Confusion
-    if fighter.confusion_turns > 0:
+    if fighter.recharging:
+        fighter.recharging = False
+        return True
+    if fighter.flinch:
+        return True
+    if not gen2 and _is_barred(fighter, move):
+        return True
+
+    if fighter.confusion_turns:
         fighter.confusion_turns -= 1
-        if random.random() < 0.5:
-            self_dmg = _confusion_damage(state, fighter)
-            fighter.hp = max(0, fighter.hp - self_dmg)
-            return False
+        if fighter.confusion_turns and random.random() < 0.5:
+            fighter.hp = max(0, fighter.hp - state.confusion_damage(fighter))
+            return True
 
-    return True
+    paralysed = fighter.status == Status.PARALYSIS and random.random() < GEN.paralysis_skip_chance
+    smitten = fighter.infatuated and random.random() < 0.5
+    return paralysed or smitten or (gen2 and bool(name) and name == fighter.disabled_move)
 
 
-def _confusion_damage(state, fighter: FighterState) -> int:
-    """Calculate confusion self-hit damage (40 BP physical, no type)."""
-    level = fighter.level
-    atk = state.effective_stat(fighter, "atk", _estimate_base_stat(fighter, "atk"))
-    defense = state.effective_stat(fighter, "def", _estimate_base_stat(fighter, "def"))
-    dmg = ((2 * level / 5 + 2) * 40 * atk / defense) / 50 + 2
-    dmg = int(dmg * random.uniform(0.85, 1.0))
-    return max(1, dmg)
+def _is_barred(fighter: FighterState, move: dict) -> bool:
+    return bool(move) and (move.get("name") == fighter.disabled_move
+                           or (fighter.taunt_turns > 0 and not move.get("power")))
 
 
 # ---------------------------------------------------------------------------
-#  Confusion berry cure
+#  Effects of moves
 # ---------------------------------------------------------------------------
 
-_CONFUSE_CURE_ITEMS = {"Persim Berry", "Lum Berry"}
+def _status(status):
+    return lambda state, user, target, dealt: try_inflict_status(state, target, status)
 
 
-def _try_cure_confusion_berry(fighter: FighterState):
-    """Check if the fighter's held item cures confusion, and consume it if so."""
-    if fighter.item in _CONFUSE_CURE_ITEMS and fighter.confusion_turns > 0:
-        fighter.confusion_turns = 0
-        fighter.item = ""
+def _stats(who, *changes):
+    def apply(state, user, target, dealt):
+        fighter = user if who == "user" else target
+        for stat, amount in changes:
+            state.apply_stat_change(fighter, stat, amount, source=user)
+    return apply
 
 
-# ---------------------------------------------------------------------------
-#  Move effect application
-# ---------------------------------------------------------------------------
+def _heal(amount):
+    def apply(state, user, target, dealt):
+        user.hp = min(user.max_hp, user.hp + max(1, int(amount(state, user))))
+    return apply
 
-def apply_move_effects(state, attacker: FighterState,
-                       defender: FighterState, move: dict,
+
+def _set(who, **values):
+    def apply(state, user, target, dealt):
+        (user if who == "user" else target).__dict__.update(values)
+    return apply
+
+
+def _screen(name, turns=5):
+    def apply(state, user, target, dealt):
+        side = state.side_of(user)
+        if not getattr(side, name):
+            setattr(side, name, turns)
+    return apply
+
+
+def _weather(weather):
+    def apply(state, user, target, dealt):
+        if state.weather != weather:
+            state.weather, state.weather_turns = weather, GEN.weather_move_duration
+    return apply
+
+
+def _sun_heal(state, user):
+    weather = state.active_weather
+    if weather == Weather.NONE:
+        return user.max_hp // 2
+    if GEN.generation <= 2:
+        return user.max_hp if weather == Weather.SUN else user.max_hp // 4
+    return user.max_hp * 2 // 3 if weather == Weather.SUN else user.max_hp // 4
+
+
+def _recoil(divisor):
+    def apply(state, user, target, dealt):
+        if dealt and not (GEN.has_abilities and user.ability == "Rock Head"):
+            user.hp = max(0, user.hp - max(1, dealt // divisor))
+    return apply
+
+
+def _absorb(state, user, target, dealt):
+    amount = max(1, dealt // 2)
+    if GEN.has_abilities and target.ability == "Liquid Ooze":
+        target.ability_known = True
+        user.hp = max(0, user.hp - amount)
+    else:
+        user.hp = min(user.max_hp, user.hp + amount)
+
+
+def _flinch(state, user, target, dealt):
+    if not target.substitute_hp and not (GEN.has_abilities and target.ability == "Inner Focus"):
+        target.flinch = True
+
+
+def _confuse(state, user, target, dealt):
+    confuse(state, target)
+
+
+def _tri_attack(state, user, target, dealt):
+    try_inflict_status(state, target, random.choice((Status.BURN, Status.FREEZE, Status.PARALYSIS)))
+
+
+def _thaw(state, user, target, dealt):
+    try_inflict_status(state, target, Status.BURN)
+
+
+def _swagger(state, user, target, dealt):
+    if not target.substitute_hp:
+        state.apply_stat_change(target, "atk", 2)
+        confuse(state, target)
+
+
+def _flatter(state, user, target, dealt):
+    if not target.substitute_hp:
+        state.apply_stat_change(target, "spa", 1)
+        confuse(state, target)
+
+
+def _curse(state, user, target, dealt):
+    if "Ghost" in user.types:
+        if not target.cursed and not target.substitute_hp:
+            user.hp = max(0, user.hp - max(1, user.max_hp // 2))
+            target.cursed = True
+    else:
+        for stat, amount in (("spe", -1), ("atk", 1), ("def", 1)):
+            state.apply_stat_change(user, stat, amount, source=user)
+
+
+def _belly_drum(state, user, target, dealt):
+    if user.hp > user.max_hp // 2 and user.stages["atk"] < 6:
+        user.hp -= max(1, user.max_hp // 2)
+        user.stages["atk"] = 6
+
+
+def _rest(state, user, target, dealt):
+    awake = not (GEN.has_abilities and user.ability in ("Insomnia", "Vital Spirit"))
+    if user.hp < user.max_hp and awake:
+        cure_status(user)
+        user.hp = user.max_hp
+        try_inflict_status(state, user, Status.SLEEP, by_self=True)
+
+
+def _substitute(state, user, target, dealt):
+    cost = max(1, user.max_hp // 4)
+    if user.hp > cost and not user.substitute_hp:
+        user.hp -= cost
+        user.substitute_hp = cost
+        user.trap_turns = 0
+
+
+def _leech_seed(state, user, target, dealt):
+    if "Grass" not in target.types and not target.substitute_hp:
+        target.seeded = True
+
+
+def _spikes(state, user, target, dealt):
+    side = state.side_of(target)
+    side.spikes = min(GEN.spikes_max_layers, side.spikes + 1)
+
+
+def _rapid_spin(state, user, target, dealt):
+    state.side_of(user).spikes = 0
+    user.seeded = False
+    user.trap_turns = 0
+
+
+def _trap(state, user, target, dealt):
+    if not target.trap_turns and not target.substitute_hp:
+        target.trap_turns = random.randint(3, 6)
+
+
+def _attract(state, user, target, dealt):
+    known = user.gender and target.gender
+    if known and (user.gender == target.gender or "N" in (user.gender, target.gender)):
+        return
+    if not (GEN.has_abilities and target.ability == "Oblivious"):
+        target.infatuated = True
+
+
+def _haze(state, user, target, dealt):
+    for fighter in (user, target):
+        fighter.stages = dict.fromkeys(STAT_NAMES, 0)
+
+
+def _psych_up(state, user, target, dealt):
+    user.stages = dict(target.stages)
+
+
+def _encore(state, user, target, dealt):
+    move = target.last_move
+    if move and not target.encored_move and target.pp_left(move) > 0 and move["effect"] not in (
+            "EFFECT_ENCORE", "EFFECT_MIRROR_MOVE", "EFFECT_MIMIC", "EFFECT_SKETCH", "EFFECT_TRANSFORM"):
+        target.encored_move, target.encore_turns = move, random.randint(3, 6)
+
+
+def _disable(state, user, target, dealt):
+    move = target.last_move
+    if move and not target.disabled_move and target.pp_left(move) > 0:
+        turns = (2, 8) if GEN.generation <= 2 else (2, 5)
+        target.disabled_move, target.disable_turns = move["name"], random.randint(*turns)
+
+
+def _spite(state, user, target, dealt):
+    move = target.last_move
+    if move:
+        target.pp[move["name"]] = max(0, target.pp_left(move) - random.randint(2, 5))
+
+
+def _perish_song(state, user, target, dealt):
+    for fighter in (user, target):
+        if fighter.perish_count < 0 and not (GEN.has_abilities and fighter.ability == "Soundproof"):
+            fighter.perish_count = 4  # goes down at the end of this turn too
+
+
+def _protect(kind):
+    def apply(state, user, target, dealt):
+        # Fails for whoever moves last; each success halves the next chance
+        last = user.last_move or {}
+        if last.get("effect") not in ("EFFECT_PROTECT", "EFFECT_ENDURE"):
+            user.protect_uses = 0
+        moves_last = state.acted_first is not None and state.acted_first is not user
+        if not moves_last and random.random() < 0.5 ** min(user.protect_uses, 3 if GEN.has_abilities else 8):
+            setattr(user, kind, True)
+            user.protect_uses += 1
+        else:
+            user.protect_uses = 0
+    return apply
+
+
+def _yawn(state, user, target, dealt):
+    if target.status == Status.NONE and not target.yawn_turns and not target.substitute_hp \
+            and not state.side_of(target).safeguard_turns \
+            and target.ability not in ("Insomnia", "Vital Spirit"):
+        target.yawn_turns = 2
+
+
+def _wish(state, user, target, dealt):
+    side = state.side_of(user)
+    if not side.wish[0]:
+        side.wish = (2, max(1, user.max_hp // 2))
+
+
+def _memento(state, user, target, dealt):
+    user.hp = 0
+    if not target.substitute_hp:
+        for stat in ("atk", "spa"):
+            state.apply_stat_change(target, stat, -2, source=user)
+
+
+def _pain_split(state, user, target, dealt):
+    if not target.substitute_hp:
+        half = (user.hp + target.hp) // 2
+        user.hp, target.hp = max(1, min(half, user.max_hp)), max(1, min(half, target.max_hp))
+
+
+def _heal_bell(state, user, target, dealt):
+    for mon in state.party_of(user):
+        cure_status(mon)
+
+
+def _refresh(state, user, target, dealt):
+    if user.status in (Status.POISON, Status.TOXIC, Status.BURN, Status.PARALYSIS):
+        cure_status(user)
+
+
+def _nightmare(state, user, target, dealt):
+    if target.status == Status.SLEEP and not target.substitute_hp:
+        target.nightmare = True
+
+
+def _knock_off(state, user, target, dealt):
+    if target.ability != "Sticky Hold":
+        target.item = ""
+
+
+def _thief(state, user, target, dealt):
+    if target.item and not user.item and target.ability != "Sticky Hold":
+        user.item, target.item = target.item, ""
+
+
+def _trick(state, user, target, dealt):
+    if (user.item or target.item) and target.ability != "Sticky Hold" and not target.substitute_hp:
+        user.item, target.item = target.item, user.item
+
+
+def _stockpile(state, user, target, dealt):
+    user.stockpile = min(3, user.stockpile + 1)
+
+
+def _swallow(state, user, target, dealt):
+    if user.stockpile:
+        user.hp = min(user.max_hp, user.hp + user.max_hp // 2 ** (3 - user.stockpile))
+        user.stockpile = 0
+
+
+def _roar(state, user, target, dealt):
+    """Drags out another mon. The simulator does the change, as it knows the matchups."""
+    if GEN.has_abilities and target.ability == "Suction Cups" or target.rooted:
+        return
+    state.dragged = target
+
+
+def _rage(state, user, target, dealt):
+    user.rage = user.rage or 1
+
+
+def _baton_pass(state, user, target, dealt):
+    if state.others(user):
+        state.passing = user  # the simulator chooses who comes in
+
+
+def _smelling_salt(state, user, target, dealt):
+    if target.status == Status.PARALYSIS:
+        cure_status(target)
+
+
+def _brick_break(state, user, target, dealt):
+    side = state.side_of(target)
+    side.reflect_turns = side.light_screen_turns = 0
+
+
+EFFECTS = {
+    "EFFECT_PARALYZE_HIT": _status(Status.PARALYSIS), "EFFECT_THUNDER": _status(Status.PARALYSIS),
+    "EFFECT_POISON_HIT": _status(Status.POISON), "EFFECT_POISON_TAIL": _status(Status.POISON),
+    "EFFECT_TWINEEDLE": _status(Status.POISON), "EFFECT_POISON_FANG": _status(Status.TOXIC),
+    "EFFECT_BURN_HIT": _status(Status.BURN), "EFFECT_BLAZE_KICK": _status(Status.BURN),
+    "EFFECT_FREEZE_HIT": _status(Status.FREEZE), "EFFECT_THAW_HIT": _thaw,
+    "EFFECT_TRI_ATTACK": _tri_attack, "EFFECT_CONFUSE_HIT": _confuse,
+    "EFFECT_SLEEP": _status(Status.SLEEP), "EFFECT_POISON": _status(Status.POISON),
+    "EFFECT_TOXIC": _status(Status.TOXIC), "EFFECT_PARALYZE": _status(Status.PARALYSIS),
+    "EFFECT_WILL_O_WISP": _status(Status.BURN), "EFFECT_YAWN": _yawn,
+    "EFFECT_CONFUSE": _confuse, "EFFECT_TEETER_DANCE": _confuse,
+    "EFFECT_SWAGGER": _swagger, "EFFECT_FLATTER": _flatter, "EFFECT_ATTRACT": _attract,
+    "EFFECT_NIGHTMARE": _nightmare, "EFFECT_LEECH_SEED": _leech_seed,
+    "EFFECT_FLINCH_HIT": _flinch, "EFFECT_TWISTER": _flinch, "EFFECT_SNORE": _flinch,
+    "EFFECT_FAKE_OUT": _flinch, "EFFECT_FLINCH_MINIMIZE_HIT": _flinch, "EFFECT_SKY_ATTACK": _flinch,
+    "EFFECT_ABSORB": _absorb, "EFFECT_DREAM_EATER": _absorb,
+    "EFFECT_RECOIL": _recoil(4), "EFFECT_DOUBLE_EDGE": _recoil(3),
+    "EFFECT_ATTACK_UP_HIT": _stats("user", ("atk", 1)), "EFFECT_DEFENSE_UP_HIT": _stats("user", ("def", 1)),
+    "EFFECT_ALL_STATS_UP_HIT": _stats("user", *((s, 1) for s in ("atk", "def", "spe", "spa", "spd"))),
+    "EFFECT_OVERHEAT": _stats("user", ("spa", -2)),
+    "EFFECT_SUPERPOWER": _stats("user", ("atk", -1), ("def", -1)),
+    "EFFECT_CALM_MIND": _stats("user", ("spa", 1), ("spd", 1)),
+    "EFFECT_DRAGON_DANCE": _stats("user", ("atk", 1), ("spe", 1)),
+    "EFFECT_BULK_UP": _stats("user", ("atk", 1), ("def", 1)),
+    "EFFECT_COSMIC_POWER": _stats("user", ("def", 1), ("spd", 1)),
+    "EFFECT_TICKLE": _stats("target", ("atk", -1), ("def", -1)),
+    "EFFECT_CURSE": _curse, "EFFECT_BELLY_DRUM": _belly_drum, "EFFECT_HAZE": _haze,
+    "EFFECT_PSYCH_UP": _psych_up, "EFFECT_FOCUS_ENERGY": _set("user", focus_energy=True),
+    "EFFECT_FORESIGHT": _set("target", foresight=True), "EFFECT_LOCK_ON": _set("target", lock_on=2),
+    "EFFECT_INGRAIN": _set("user", rooted=True), "EFFECT_CHARGE": _set("user", charged=2),
+    "EFFECT_MUD_SPORT": _set("user", mud_sport=True), "EFFECT_WATER_SPORT": _set("user", water_sport=True),
+    "EFFECT_DESTINY_BOND": _set("user", destiny_bond=True), "EFFECT_TORMENT": _set("target", tormented=True),
+    "EFFECT_TAUNT": _set("target", taunt_turns=2), "EFFECT_MEAN_LOOK": _set("target", trapped=True),
+    "EFFECT_RAGE": _rage, "EFFECT_BATON_PASS": _baton_pass,
+    "EFFECT_TRAP": _trap,
+    "EFFECT_ENCORE": _encore, "EFFECT_DISABLE": _disable, "EFFECT_SPITE": _spite,
+    "EFFECT_PERISH_SONG": _perish_song, "EFFECT_SPIKES": _spikes, "EFFECT_RAPID_SPIN": _rapid_spin,
+    "EFFECT_REFLECT": _screen("reflect_turns"), "EFFECT_LIGHT_SCREEN": _screen("light_screen_turns"),
+    "EFFECT_SAFEGUARD": _screen("safeguard_turns"), "EFFECT_MIST": _screen("mist_turns"),
+    "EFFECT_RAIN_DANCE": _weather(Weather.RAIN), "EFFECT_SUNNY_DAY": _weather(Weather.SUN),
+    "EFFECT_SANDSTORM": _weather(Weather.SANDSTORM), "EFFECT_HAIL": _weather(Weather.HAIL),
+    "EFFECT_PROTECT": _protect("protect"), "EFFECT_ENDURE": _protect("endure"),
+    "EFFECT_RESTORE_HP": _heal(lambda state, user: user.max_hp // 2),
+    "EFFECT_SOFTBOILED": _heal(lambda state, user: user.max_hp // 2),
+    "EFFECT_MOONLIGHT": _heal(_sun_heal), "EFFECT_MORNING_SUN": _heal(_sun_heal),
+    "EFFECT_SYNTHESIS": _heal(_sun_heal), "EFFECT_REST": _rest, "EFFECT_WISH": _wish,
+    "EFFECT_SUBSTITUTE": _substitute, "EFFECT_ROAR": _roar, "EFFECT_MEMENTO": _memento,
+    "EFFECT_PAIN_SPLIT": _pain_split, "EFFECT_HEAL_BELL": _heal_bell, "EFFECT_REFRESH": _refresh,
+    "EFFECT_KNOCK_OFF": _knock_off, "EFFECT_THIEF": _thief, "EFFECT_TRICK": _trick,
+    "EFFECT_STOCKPILE": _stockpile, "EFFECT_SWALLOW": _swallow,
+    "EFFECT_SMELLINGSALT": _smelling_salt, "EFFECT_BRICK_BREAK": _brick_break,
+}
+for _long, _short in LONG_NAMES.items():
+    for _suffix, _n in (("", 1), ("_2", 2)):
+        EFFECTS[f"EFFECT_{_long}_UP{_suffix}"] = _stats("user", (_short, _n))
+        EFFECTS[f"EFFECT_{_long}_DOWN{_suffix}"] = _stats("target", (_short, -_n))
+    EFFECTS[f"EFFECT_{_long}_DOWN_HIT"] = _stats("target", (_short, -1))
+
+
+def _defense_curl(state, user, target, dealt):
+    state.apply_stat_change(user, "def", 1, source=user)
+    user.defense_curl = True
+
+
+def _minimize(state, user, target, dealt):
+    state.apply_stat_change(user, "evasion", 1, source=user)
+    user.minimized = True
+
+
+EFFECTS["EFFECT_DEFENSE_CURL"] = _defense_curl
+EFFECTS["EFFECT_MINIMIZE"] = _minimize
+
+# Effects on the user or the field: no accuracy roll, Protect does not stop them
+SELF_EFFECTS = frozenset(
+    [f"EFFECT_{s}_UP{n}" for s in LONG_NAMES for n in ("", "_2")]
+    + ["EFFECT_" + e for e in (
+        "CALM_MIND DRAGON_DANCE BULK_UP COSMIC_POWER BELLY_DRUM HAZE PSYCH_UP FOCUS_ENERGY INGRAIN CHARGE "
+        "MUD_SPORT WATER_SPORT DESTINY_BOND PERISH_SONG SPIKES REFLECT LIGHT_SCREEN SAFEGUARD MIST RAIN_DANCE "
+        "SUNNY_DAY SANDSTORM HAIL PROTECT ENDURE RESTORE_HP SOFTBOILED MOONLIGHT MORNING_SUN SYNTHESIS REST "
+        "WISH SUBSTITUTE HEAL_BELL REFRESH STOCKPILE SWALLOW DEFENSE_CURL MINIMIZE SPLASH TELEPORT BATON_PASS "
+        "CONVERSION CAMOUFLAGE RECYCLE GRUDGE SNATCH IMPRISON MAGIC_COAT FOLLOW_ME HELPING_HAND").split()])
+
+# Secondary effects that change the user: Shield Dust does not stop them
+_ON_USER = frozenset("EFFECT_" + e for e in (
+    "ATTACK_UP_HIT DEFENSE_UP_HIT ALL_STATS_UP_HIT OVERHEAT SUPERPOWER ABSORB DREAM_EATER RECOIL "
+    "DOUBLE_EDGE RAPID_SPIN RAGE THIEF").split())
+
+
+def apply_move_effects(state, attacker: FighterState, defender: FighterState, move: dict,
                        damage_dealt: int):
-    """Apply secondary effects of a move after damage."""
-    from core.gen_mechanics import GEN
-
+    """Everything a move does after its damage. Fainted mons are left alone."""
     effect = move.get("effect", "")
+    handler = EFFECTS.get(effect)
+    if handler is None:
+        return
     chance = move.get("secondary_chance", 0)
-
-    # Determine if secondary effect procs
-    if chance > 0 and chance < 100:
-        if random.randint(1, 100) > chance:
+    on_user = effect in _ON_USER or effect in SELF_EFFECTS
+    if move.get("power") and not on_user:
+        if not defender.alive or defender.substitute_hp:
             return
-        if GEN.has_abilities and defender.ability == "Shield Dust":
+        if chance and GEN.has_abilities and defender.ability == "Shield Dust":
             return
-
-    # ---- Status-inflicting attacks ----
-    status_effects = {
-        "EFFECT_PARALYZE_HIT": Status.PARALYSIS,
-        "EFFECT_POISON_HIT": Status.POISON,
-        "EFFECT_BURN_HIT": Status.BURN,
-        "EFFECT_FREEZE_HIT": Status.FREEZE,
-        "EFFECT_TRI_ATTACK": None,
-        "EFFECT_BLAZE_KICK": Status.BURN,
-        "EFFECT_POISON_TAIL": Status.POISON,
-    }
-    if effect in status_effects:
-        if effect == "EFFECT_TRI_ATTACK":
-            choice = random.choice([Status.BURN, Status.FREEZE, Status.PARALYSIS])
-            state.try_inflict_status(defender, choice)
-        else:
-            state.try_inflict_status(defender, status_effects[effect])
-
-    # ---- Pure status moves ----
-    if effect == "EFFECT_SLEEP":
-        state.try_inflict_status(defender, Status.SLEEP)
-    elif effect == "EFFECT_POISON":
-        state.try_inflict_status(defender, Status.POISON)
-    elif effect == "EFFECT_TOXIC":
-        state.try_inflict_status(defender, Status.TOXIC)
-    elif effect == "EFFECT_PARALYZE":
-        state.try_inflict_status(defender, Status.PARALYSIS)
-    elif effect == "EFFECT_WILL_O_WISP":
-        state.try_inflict_status(defender, Status.BURN)
-    elif effect == "EFFECT_YAWN":
-        defender.yawned = True
-
-    # ---- Stat lowering hits ----
-    if effect == "EFFECT_SPEED_DOWN_HIT":
-        state.apply_stat_change(defender, "spe", -1)
-    elif effect == "EFFECT_ATTACK_DOWN_HIT":
-        state.apply_stat_change(defender, "atk", -1)
-    elif effect == "EFFECT_DEFENSE_DOWN_HIT":
-        state.apply_stat_change(defender, "def", -1)
-    elif effect == "EFFECT_SPECIAL_ATTACK_DOWN_HIT":
-        state.apply_stat_change(defender, "spa", -1)
-    elif effect == "EFFECT_SPECIAL_DEFENSE_DOWN_HIT":
-        state.apply_stat_change(defender, "spd", -1)
-    elif effect == "EFFECT_SPECIAL_DEFENSE_DOWN_HIT_2":
-        state.apply_stat_change(defender, "spd", -2)
-    elif effect == "EFFECT_ACCURACY_DOWN_HIT":
-        state.apply_stat_change(defender, "accuracy", -1)
-    elif effect == "EFFECT_EVASION_DOWN_HIT":
-        state.apply_stat_change(defender, "evasion", -1)
-
-    # ---- Self-boosting attacks ----
-    if effect in ("EFFECT_ATTACK_UP_HIT",):
-        state.apply_stat_change(attacker, "atk", 1)
-    elif effect == "EFFECT_DEFENSE_UP_HIT":
-        state.apply_stat_change(attacker, "def", 1)
-    elif effect == "EFFECT_ALL_STATS_UP_HIT":
-        for s in ("atk", "def", "spa", "spd", "spe"):
-            state.apply_stat_change(attacker, s, 1)
-
-    # ---- Flinch ----
-    flinch_effects = {
-        "EFFECT_FLINCH_HIT", "EFFECT_TWISTER",
-        "EFFECT_SNORE", "EFFECT_FAKE_OUT",
-        "EFFECT_FLINCH_MINIMIZE_HIT",
-    }
-    if effect in flinch_effects:
-        defender.flinch = True
-
-    # ---- Poison Fang: toxic (bad poison) ----
-    if effect == "EFFECT_POISON_FANG":
-        state.try_inflict_status(defender, Status.TOXIC)
-
-    # ---- Absorb / drain ----
-    if effect in ("EFFECT_ABSORB",):
-        heal = max(1, damage_dealt // 2)
-        attacker.hp = min(attacker.max_hp, attacker.hp + heal)
-
-    # ---- Recoil ----
-    if effect in ("EFFECT_RECOIL",):
-        recoil = max(1, damage_dealt // 4)
-        attacker.hp = max(0, attacker.hp - recoil)
-    elif effect in ("EFFECT_DOUBLE_EDGE",):
-        recoil = max(1, damage_dealt // 3)
-        attacker.hp = max(0, attacker.hp - recoil)
-
-    # ---- Rampage end: apply confusion ----
-    if attacker.rampage_turns > 0:
-        attacker.rampage_turns -= 1
-        if attacker.rampage_turns <= 0:
-            attacker.confusion_turns = random.randint(*GEN.confusion_turns)
-            attacker.rampage_move = None
-
-    # ---- Reflect / Light Screen / Safeguard ----
-    attacker_side = (state.player_side if attacker is state.player
-                     else state.boss_side)
-    if effect == "EFFECT_REFLECT":
-        attacker_side.reflect_turns = GEN.screen_duration
-    elif effect == "EFFECT_LIGHT_SCREEN":
-        attacker_side.light_screen_turns = GEN.screen_duration
-    elif effect == "EFFECT_SAFEGUARD":
-        attacker_side.safeguard_turns = GEN.screen_duration
-
-    # ---- Stat boosting moves ----
-    boost_map = {
-        "EFFECT_ATTACK_UP": ("atk", 1),
-        "EFFECT_DEFENSE_UP": ("def", 1),
-        "EFFECT_SPEED_UP": ("spe", 1),
-        "EFFECT_SPECIAL_ATTACK_UP": ("spa", 1),
-        "EFFECT_SPECIAL_DEFENSE_UP": ("spd", 1),
-        "EFFECT_ACCURACY_UP": ("accuracy", 1),
-        "EFFECT_EVASION_UP": ("evasion", 1),
-        "EFFECT_ATTACK_UP_2": ("atk", 2),
-        "EFFECT_DEFENSE_UP_2": ("def", 2),
-        "EFFECT_SPEED_UP_2": ("spe", 2),
-        "EFFECT_SPECIAL_ATTACK_UP_2": ("spa", 2),
-        "EFFECT_SPECIAL_DEFENSE_UP_2": ("spd", 2),
-        "EFFECT_EVASION_UP_2": ("evasion", 2),
-        "EFFECT_MINIMIZE": ("evasion", 1),
-    }
-    if effect in boost_map:
-        stat, amount = boost_map[effect]
-        state.apply_stat_change(attacker, stat, amount)
-
-    # ---- Stat-lowering pure moves ----
-    lower_map = {
-        "EFFECT_ATTACK_DOWN": ("atk", -1),
-        "EFFECT_DEFENSE_DOWN": ("def", -1),
-        "EFFECT_SPEED_DOWN": ("spe", -1),
-        "EFFECT_SPECIAL_ATTACK_DOWN": ("spa", -1),
-        "EFFECT_SPECIAL_DEFENSE_DOWN": ("spd", -1),
-        "EFFECT_ACCURACY_DOWN": ("accuracy", -1),
-        "EFFECT_EVASION_DOWN": ("evasion", -1),
-        "EFFECT_ATTACK_DOWN_2": ("atk", -2),
-        "EFFECT_DEFENSE_DOWN_2": ("def", -2),
-        "EFFECT_SPEED_DOWN_2": ("spe", -2),
-        "EFFECT_SPECIAL_ATTACK_DOWN_2": ("spa", -2),
-        "EFFECT_SPECIAL_DEFENSE_DOWN_2": ("spd", -2),
-    }
-    if effect in lower_map:
-        stat, amount = lower_map[effect]
-        state.apply_stat_change(defender, stat, amount)
-
-    # ---- Multi-stat moves ----
-    if effect == "EFFECT_CALM_MIND":
-        state.apply_stat_change(attacker, "spa", 1)
-        state.apply_stat_change(attacker, "spd", 1)
-    elif effect == "EFFECT_DRAGON_DANCE":
-        state.apply_stat_change(attacker, "atk", 1)
-        state.apply_stat_change(attacker, "spe", 1)
-    elif effect == "EFFECT_BULK_UP":
-        state.apply_stat_change(attacker, "atk", 1)
-        state.apply_stat_change(attacker, "def", 1)
-    elif effect == "EFFECT_COSMIC_POWER":
-        state.apply_stat_change(attacker, "def", 1)
-        state.apply_stat_change(attacker, "spd", 1)
-    elif effect == "EFFECT_CURSE":
-        if "Ghost" in attacker.types:
-            attacker.hp = max(0, attacker.hp - attacker.max_hp // 2)
-            defender.cursed = True
-        else:
-            state.apply_stat_change(attacker, "atk", 1)
-            state.apply_stat_change(attacker, "def", 1)
-            state.apply_stat_change(attacker, "spe", -1)
-
-    # ---- Leech Seed ----
-    if effect == "EFFECT_LEECH_SEED":
-        if "Grass" not in defender.types:
-            defender.seeded = True
-
-    # ---- Confuse ----
-    if effect == "EFFECT_CONFUSE":
-        if defender.confusion_turns <= 0:
-            if not GEN.has_abilities or defender.ability != "Own Tempo":
-                defender.confusion_turns = random.randint(*GEN.confusion_turns)
-                _try_cure_confusion_berry(defender)
-    if effect == "EFFECT_SWAGGER":
-        state.apply_stat_change(defender, "atk", 2)
-        if defender.confusion_turns <= 0:
-            if not GEN.has_abilities or defender.ability != "Own Tempo":
-                defender.confusion_turns = random.randint(*GEN.confusion_turns)
-                _try_cure_confusion_berry(defender)
-    if effect == "EFFECT_FLATTER":
-        state.apply_stat_change(defender, "spa", 1)
-        if defender.confusion_turns <= 0:
-            if not GEN.has_abilities or defender.ability != "Own Tempo":
-                defender.confusion_turns = random.randint(*GEN.confusion_turns)
-                _try_cure_confusion_berry(defender)
-
-    # ---- Spikes ----
-    if effect == "EFFECT_SPIKES":
-        defender_side = (state.player_side if defender is state.player
-                         else state.boss_side)
-        defender_side.spikes = min(GEN.spikes_max_layers, defender_side.spikes + 1)
-
-    # ---- Stealth Rock (Gen 4+) ----
-    if effect == "EFFECT_STEALTH_ROCK" and GEN.generation >= 4:
-        defender_side = (state.player_side if defender is state.player
-                         else state.boss_side)
-        defender_side.stealth_rock = True
-
-    # ---- Toxic Spikes (Gen 4+) ----
-    if effect == "EFFECT_TOXIC_SPIKES" and GEN.generation >= 4:
-        defender_side = (state.player_side if defender is state.player
-                         else state.boss_side)
-        defender_side.toxic_spikes = min(2, defender_side.toxic_spikes + 1)
-
-    # ---- Rapid Spin ----
-    if effect == "EFFECT_RAPID_SPIN":
-        attacker_side = (state.player_side if attacker is state.player
-                         else state.boss_side)
-        attacker_side.spikes = 0
-        attacker_side.stealth_rock = False
-        attacker_side.toxic_spikes = 0
-        attacker.seeded = False
-        attacker.trapped = False
-        attacker.trap_turns = 0
-
-    # ---- Weather ----
-    if effect == "EFFECT_RAIN_DANCE":
-        state.weather = Weather.RAIN
-        state.weather_turns = GEN.weather_move_duration
-    elif effect == "EFFECT_SUNNY_DAY":
-        state.weather = Weather.SUN
-        state.weather_turns = GEN.weather_move_duration
-    elif effect == "EFFECT_SANDSTORM":
-        state.weather = Weather.SANDSTORM
-        state.weather_turns = GEN.weather_move_duration
-    elif effect == "EFFECT_HAIL":
-        state.weather = Weather.HAIL
-        state.weather_turns = GEN.weather_move_duration
-
-    # ---- Protect ----
-    if effect == "EFFECT_PROTECT":
-        attacker.protect = True
-
-    # ---- Focus Energy ----
-    if effect == "EFFECT_FOCUS_ENERGY":
-        attacker.focus_energy = True
-
-    # ---- Attract / Infatuation ----
-    if effect == "EFFECT_ATTRACT":
-        if not defender.infatuated:
-            if not GEN.has_abilities or defender.ability != "Oblivious":
-                defender.infatuated = True
-
-    # ---- Phazing (Roar / Whirlwind) ----
-    if effect == "EFFECT_ROAR":
-        defender.reset_volatile()
-        chip = max(1, defender.max_hp // 8)
-        defender.hp = max(0, defender.hp - chip)
-
-    # ---- Mean Look / Spider Web / Trap ----
-    if effect == "EFFECT_MEAN_LOOK":
-        defender.trapped = True
-    elif effect == "EFFECT_TRAP":
-        defender.trapped = True
-        defender.trap_turns = random.randint(2, 5)
-
-    # ---- Taunt ----
-    if effect == "EFFECT_TAUNT":
-        defender.taunt_turns = 2
-
-    # ---- Encore ----
-    if effect == "EFFECT_ENCORE":
-        defender.encore_turns = random.randint(2, 6)
-
-    # ---- Healing (self-targeting) ----
-    heal_moves = {
-        "EFFECT_SOFTBOILED", "EFFECT_RECOVER", "EFFECT_REST",
-        "EFFECT_MOONLIGHT", "EFFECT_MORNING_SUN", "EFFECT_SYNTHESIS",
-    }
-    if effect in heal_moves:
-        if effect == "EFFECT_REST":
-            attacker.hp = attacker.max_hp
-            attacker.status = Status.SLEEP
-            attacker.sleep_turns = GEN.rest_sleep_turns
-        else:
-            heal = attacker.max_hp // 2
-            if effect in ("EFFECT_MOONLIGHT", "EFFECT_MORNING_SUN",
-                          "EFFECT_SYNTHESIS"):
-                if state.weather == Weather.SUN:
-                    heal = (attacker.max_hp * 2) // 3
-                elif state.weather != Weather.NONE:
-                    heal = attacker.max_hp // 4
-            attacker.hp = min(attacker.max_hp, attacker.hp + heal)
+    if chance:
+        if GEN.has_abilities and attacker.ability == "Serene Grace":
+            chance *= 2
+        if random.random() * 100 >= chance:
+            return
+    handler(state, attacker, defender, damage_dealt)
 
 
 # ---------------------------------------------------------------------------
-#  Helper: estimate base stat (shared with state.py)
+#  Stats from the species, for mons that come without their real ones
 # ---------------------------------------------------------------------------
 
-# Stat estimation cache: species -> {stat_name: base_value}
-_BASE_STATS_CACHE: dict[str, dict[str, int]] = {}
-
-# Stat name → index in SPECIES_DATA tuple
 _STAT_INDEX = {"hp": 0, "atk": 1, "def": 2, "spa": 3, "spd": 4, "spe": 5}
 
 
-def _estimate_base_stat(fighter: FighterState, stat: str) -> int:
-    """Look up a base stat for *fighter.species*."""
-    # 1. Explicit cache
-    cache = _BASE_STATS_CACHE.get(fighter.species)
-    if cache and stat in cache:
-        return cache[stat]
-
-    # 2. Auto-lookup from SPECIES_DATA
-    idx = _STAT_INDEX.get(stat)
-    if idx is not None:
-        try:
-            from core.pokemon_data import SPECIES_DATA
-            sp = SPECIES_DATA.get(fighter.species)
-            if sp and len(sp) > 1 and len(sp[1]) > idx:
-                return sp[1][idx]
-        except ImportError:
-            pass
-
-    # 3. Fallback
-    import warnings
-    warnings.warn(
-        f"[battle_state] No base stat for {fighter.species}.{stat} — "
-        f"using rough estimate. Call load_base_stats() at startup.",
-        stacklevel=2,
-    )
-    return int(fighter.level * 2.2) + 10
-
-
-def load_base_stats(species_data: dict[str, dict]):
-    """Load base stats cache from species data for better stat estimates."""
-    _BASE_STATS_CACHE.clear()
-    _BASE_STATS_CACHE.update(species_data)
+def stats_from_species(species: str, level: int) -> dict[str, int]:
+    from core.pokemon_data import SPECIES_DATA
+    base = SPECIES_DATA[species][1] if species in SPECIES_DATA else [80] * 6
+    return {s: GEN.calc_stat(base[i], 15, 0, level) for s, i in _STAT_INDEX.items() if s != "hp"}

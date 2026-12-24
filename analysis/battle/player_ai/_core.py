@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from analysis.battle.battle_state import BattleState, FighterState, Status, Weather
+from analysis.battle.battle_state.state import CHARGE_EFFECTS
 from analysis.battle.ai_scripts import type_effectiveness, move_category
 
 # ── Effect constants for classification ──────────────────────────────────────
@@ -92,8 +93,6 @@ PRIORITY_EFFECTS = frozenset([
 # Type immunities for status
 _POISON_IMMUNE = frozenset(["Poison", "Steel"])
 _BURN_IMMUNE = frozenset(["Fire"])
-_PARA_IMMUNE = frozenset(["Electric"])  # Gen 3+ (actually Gen 6+, Gen 3 has no immunity)
-_SLEEP_IMMUNE = frozenset()  # No type immunity to sleep
 
 
 # ── Helpers ──────────────────────────────────────────────────────────────────
@@ -166,7 +165,7 @@ def _status_blocked(effect: str, defender: FighterState) -> bool:
     """Check if status infliction is blocked by type immunity."""
     dtypes = set(defender.types)
     if effect in SLEEP_EFFECTS:
-        return bool(dtypes & _SLEEP_IMMUNE)
+        return defender.ability in ("Insomnia", "Vital Spirit")
     if effect in PARALYSIS_EFFECTS:
         # Gen 3 has no Electric immunity to paralysis, but check Limber
         return defender.ability == "Limber"
@@ -217,42 +216,33 @@ def _screen_already_active(effect: str, side: 'FieldSide') -> bool:
     return False
 
 
-# ── Weather-aware damage estimation ──────────────────────────────────────────
+# ── Damage as things stand ───────────────────────────────────────────────────
 
-def _weather_damage_range(move: dict, weather: Weather) -> tuple[int, int]:
-    """Get weather-adjusted effective damage range for move scoring.
+# Moves that cost the mon itself: only when nothing else is left
+_LAST_RESORT = frozenset(["EFFECT_EXPLOSION", "EFFECT_MEMENTO", "EFFECT_DESTINY_BOND", "EFFECT_PERISH_SONG"])
+# Two turns for one hit
+_SLOW = CHARGE_EFFECTS | {"EFFECT_RECHARGE", "EFFECT_SEMI_INVULNERABLE"}
 
-    Bridge pre-calculated damage doesn't include in-battle weather changes.
-    This adjusts Fire/Water damage for rain/sun, and penalises Solar Beam
-    outside sun (2-turn commitment halves effective DPS).
+
+def _current_damage(state: BattleState, move: dict) -> tuple[int, int]:
+    """Damage range of a player move now: stat stages, weather, screens, burn...
+
+    The calculator's ranges count none of that. Moves that would fail do 0.
     """
-    dmin = move.get("damage_min", 0)
-    dmax = move.get("damage_max", 0)
-    move_type = move.get("type", "")
-
-    # Rain: Water 1.5x, Fire 0.5x
-    if weather == Weather.RAIN:
-        if move_type == "Water":
-            dmin = int(dmin * 1.5)
-            dmax = int(dmax * 1.5)
-        elif move_type == "Fire":
-            dmin = dmin // 2
-            dmax = dmax // 2
-    # Sun: Fire 1.5x, Water 0.5x
-    elif weather == Weather.SUN:
-        if move_type == "Fire":
-            dmin = int(dmin * 1.5)
-            dmax = int(dmax * 1.5)
-        elif move_type == "Water":
-            dmin = dmin // 2
-            dmax = dmax // 2
-
-    # Solar Beam takes 2 turns outside sun → halve effective DPS
-    if move.get("name", "") == "Solar Beam" and weather != Weather.SUN:
-        dmin = dmin // 2
-        dmax = dmax // 2
-
-    return (max(0, dmin), max(0, dmax))
+    user, target, effect = state.player, state.boss, move["effect"]
+    if (effect == "EFFECT_DREAM_EATER" and target.status != Status.SLEEP
+            or effect == "EFFECT_SNORE" and user.status != Status.SLEEP
+            or effect == "EFFECT_FAKE_OUT" and not user.first_turn
+            or effect == "EFFECT_FOCUS_PUNCH"):
+        return 0, 0
+    if effect == "EFFECT_SUPER_FANG" and not move["immune"]:
+        return (max(1, target.hp // 2),) * 2
+    factor = state.power_factor(user, target, move, roll=False)
+    low, high = (state.modified_damage(user, target, move, d * factor)
+                 for d in (move["damage_min"], move["damage_max"]))
+    if effect in _SLOW and not (effect == "EFFECT_SOLAR_BEAM" and state.active_weather == Weather.SUN):
+        low, high = low // 2, high // 2
+    return low, high
 
 
 # ── Main move selection ──────────────────────────────────────────────────────
@@ -261,20 +251,14 @@ def select_player_move(
     state: BattleState,
     player_moves: list[dict],
     boss_moves: list[dict],
-    matchups: dict | None = None,
-    player_mons: list[dict] | None = None,
-    player_hp_map: dict | None = None,
 ) -> dict | None:
     """Select the best player move for the current situation.
 
     Parameters
     ----------
     state : BattleState with current player/boss fighters loaded
-    player_moves : all available player moves (from _build_all_player_moves)
-    boss_moves : boss moves for AI context (from _build_boss_moves)
-    matchups : full bridge matchup dict (for switch evaluation)
-    player_mons : full player team (for switch evaluation)
-    player_hp_map : current HP of each player mon by index
+    player_moves : all available player moves (usable ones)
+    boss_moves : boss moves for AI context
 
     Returns
     -------
@@ -283,34 +267,16 @@ def select_player_move(
     if not player_moves:
         return None
 
-    # Encore: force last used move if active
-    if state.player.encore_turns > 0 and state.player.last_move:
-        encored = [m for m in player_moves
-                   if m["name"] == state.player.last_move]
-        if encored:
-            return encored[0]
+    player_moves = [m for m in player_moves if m["effect"] not in _LAST_RESORT] or player_moves
 
-    # Taunt: filter out status moves (power == 0)
-    if state.player.taunt_turns > 0:
-        player_moves = [m for m in player_moves if m.get("power", 0) > 0]
-        if not player_moves:
-            return None
-
-    dmg_moves = [m for m in player_moves if m.get("damage_max", 0) > 0]
+    dmg_moves = []
+    for m in player_moves:
+        low, high = _current_damage(state, m)
+        if high > 0:
+            dmg_moves.append({**m, "damage_min": low, "damage_max": high})
     status_moves = [m for m in player_moves if m.get("effect", "") in PURE_STATUS_EFFECTS]
     setup_moves = [m for m in player_moves if m.get("effect", "") in ALL_SETUP]
     screen_moves = [m for m in player_moves if m.get("effect", "") in SCREEN_EFFECTS]
-
-    # Weather-adjusted damage moves for accurate scoring
-    weather = state.weather
-    if weather != Weather.NONE:
-        dmg_moves = [
-            {**m, "damage_min": _weather_damage_range(m, weather)[0],
-                    "damage_max": _weather_damage_range(m, weather)[1]}
-            for m in dmg_moves
-        ]
-        # Filter out moves that became useless (e.g. Fire in heavy rain)
-        dmg_moves = [m for m in dmg_moves if m.get("damage_max", 0) > 0]
 
     boss_hp = state.boss.hp
     player_hp = state.player.hp
@@ -523,7 +489,7 @@ def _pick_status_move(
         if score > 0:
             acc = m.get("accuracy", 100) or 100
             # Compound Eyes boosts accuracy
-            if player.ability == "Compound Eyes":
+            if player.ability in ("Compoundeyes", "Compound Eyes"):
                 acc = min(100, int(acc * 1.3))
             score = score * acc / 100
 
@@ -564,16 +530,7 @@ def _pick_status_move(
 
 
 def _is_player_faster(state: BattleState) -> bool:
-    """Quick speed comparison using stat stages."""
-    # This is approximate — real speed calc needs base stats
-    # But stat stages give us a reasonable estimate
-    p_stage = state.player.stages.get("spe", 0)
-    b_stage = state.boss.stages.get("spe", 0)
-    if state.boss.status == Status.PARALYSIS:
-        b_stage -= 4  # Paralysis ~ quartering speed
-    if state.player.status == Status.PARALYSIS:
-        p_stage -= 4
-    return p_stage >= b_stage  # Approximate: higher stage = faster
+    return state.speed_of(state.player) > state.speed_of(state.boss)
 
 
 # ── Setup move selection ─────────────────────────────────────────────────────

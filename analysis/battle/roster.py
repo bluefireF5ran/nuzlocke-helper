@@ -4,6 +4,8 @@ Top-level entry point: analyze_boss_fight() coordinates Smogon bridge calls,
 roster picking, plan search, threat analysis, and Monte Carlo simulation.
 """
 
+import logging
+
 from analysis.types import BossFightResult
 from bridge.smogon_bridge_client import (
     build_smogon_party, build_smogon_boss_team, call_smogon_bridge,
@@ -15,6 +17,8 @@ from analysis.battle.simulator import BattleSimulator
 from core.boss_team import boss_key as make_boss_key, mon_key
 from core.gen_mechanics import GEN
 from core.pokemon_data import SPECIES_DATA
+
+_log = logging.getLogger(__name__)
 
 
 def _filter_pc_by_tier(pc_projected: list, boss_name: str) -> list:
@@ -152,7 +156,7 @@ def _extract_plan_order(plan):
 def _run_monte_carlo(roster_party, smogon_boss, matchups, boss_data, plans,
                      doubles=False):
     """Run Monte Carlo simulation for the top plans."""
-    ai_flags = boss_data.get("ai_flags", 7)
+    ai_flags = boss_data.get("ai_layers") or boss_data.get("ai_flags", 7)
     trainer_items = boss_data.get("trainer_items", [])
 
     # Extract HP from matchup data for each mon
@@ -200,7 +204,7 @@ def _run_monte_carlo(roster_party, smogon_boss, matchups, boss_data, plans,
             if best_result is None:
                 best_result = mc.to_dict()
         except Exception:
-            pass
+            _log.exception("The simulation of plan %s failed", plan.get("name"))
 
     return best_result
 

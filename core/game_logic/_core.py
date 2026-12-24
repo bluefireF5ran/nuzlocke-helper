@@ -193,8 +193,6 @@ def reload_game(game_id):
     from core import pokemon_data, trainers
     pokemon_data.refresh()
     _refresh_dict(trainers.GAUNTLETS, registry.gauntlets())
-    from analysis.battle.battle_state import effects
-    effects._BASE_STATS_CACHE.clear()
 
     # Boss matchup cache
     _new_cache = _load_boss_matchup_cache(game_id)

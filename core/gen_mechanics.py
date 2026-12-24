@@ -7,7 +7,7 @@ reloads, keyed off registry.generation.
 Usage:
     from core.gen_mechanics import GEN
     turns = random.randint(*GEN.sleep_turns)
-    rate  = GEN.crit_rate(high_crit=True)
+    rate  = GEN.crit_rate(stage=1)
 """
 
 from __future__ import annotations
@@ -44,14 +44,14 @@ class GenMechanics:
 
     @property
     def sleep_turns(self) -> tuple[int, int]:
-        """(min, max) inclusive random sleep turns."""
+        """(min, max) inclusive turns lost to sleep; it acts on the next one."""
         if self.generation <= 2:
-            return (1, 7)
-        return (1, 3)
+            return (1, 6)
+        return (1, 4) if self.generation <= 4 else (1, 3)
 
     @property
     def rest_sleep_turns(self) -> int:
-        """Fixed sleep turns from Rest (wake on turn N+1)."""
+        """Turns lost to Rest; it wakes and acts on the next one."""
         return 2  # Same in Gen 2 and Gen 3
 
     @property
@@ -76,7 +76,7 @@ class GenMechanics:
 
     @property
     def freeze_thaw_chance(self) -> float:
-        return 0.20
+        return 0.10 if self.generation <= 2 else 0.20
 
     @property
     def paralysis_skip_chance(self) -> float:
@@ -124,16 +124,11 @@ class GenMechanics:
             return 1.5
         return 2.0
 
-    def crit_rate(self, base_speed: int = 0, high_crit: bool = False) -> float:
-        """Return probability of a critical hit."""
-        if self.generation <= 2:
-            # Gen 2: base_speed / 512, quadrupled by high crit ratio
-            rate = base_speed / 512.0
-            if high_crit:
-                rate = base_speed / 64.0
-            return min(rate, 255.0 / 256.0)
-        # Gen 3-5: flat rates
-        return 1.0 / 8.0 if high_crit else 1.0 / 16.0
+    def crit_rate(self, stage: int = 0) -> float:
+        """Probability of a critical hit at a critical stage (0 = normal move)."""
+        rates = (17 / 256, 1 / 8, 1 / 4, 85 / 256, 1 / 2) if self.generation <= 2 \
+            else (1 / 16, 1 / 8, 1 / 4, 1 / 3, 1 / 2)
+        return rates[min(max(stage, 0), 4)]
 
     @property
     def crit_ignores_negative_atk(self) -> bool:

@@ -243,6 +243,7 @@ function calcSingle(attacker, defender, moveName, field) {
     guaranteed_ohko: min >= defHP,
     self_ko: SELF_KO_IDS.has(moveId(moveName)),
     two_turn: TWO_TURN_IDS.has(moveId(moveName)),
+    hits: result.move.hits || 1,  // damage_range adds up this many
     variable: moveName in VARIABLE_BP_OVERRIDES,  // damage range is only an average
   };
 }
@@ -430,6 +431,8 @@ function processBatch(input) {
         hp_remaining: [Math.max(0, hpRemainingWorst), Math.max(0, hpRemainingBest)],
         player_hp: playerHP,
         boss_hp: bossHP,
+        player_stats: { ...player.stats },
+        boss_stats: { ...b.mon.stats },
         switch_in_damage: switchInDmg,
         boss_types: b.data.types || [],
       };
