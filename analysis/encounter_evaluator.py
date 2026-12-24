@@ -20,13 +20,20 @@ from core.game_registry import registry
 from core.pokemon_data import SPECIES_DATA, MOVE_DATA, get_effectiveness
 from core.game_logic import (
     TMS, TM_COMPAT, MOVE_TUTORS,
-    ENCOUNTERS, ROUTE_PROGRESSION, EVOLUTION_STONES,
-    get_available_routes, get_available_key_items, get_accessible_encounters,
+    ENCOUNTERS, EVOLUTION_STONES, get_accessible_encounters,
+    get_rival_starter,
 )
 from core.mechanics import project_evolution, calc_stat, get_move_category, calc_damage, project_mon_to_cap
 from bridge.smogon_bridge_client import call_smogon_bridge, build_smogon_boss_team
-from analysis.encounter_tracker import _build_evo_families
+from analysis.encounter_tracker import (
+    _build_boss_badge_groups, _build_evo_families, access_before,
+    calc_species_name, resolve_species,
+)
 from analysis.moveset_utils import optimize_moveset as _mu_optimize_moveset
+
+# Evolution method labels differ between games' data files
+_STONE_METHODS = {"item", "useItem"}
+_FRIENDSHIP_METHODS = {"friendship", "levelFriendship"}
 
 # Gap difficulty thresholds -> weights (wider spread emphasizes hard/dangerous)
 _GAP_WEIGHTS = {
@@ -58,7 +65,7 @@ def _get_special_evolutions(species, level_cap, badge_count):
     list[dict]
         Each dict: {target, method, detail, badge_req}.
     """
-    projected = project_evolution(species, level_cap)
+    projected = project_evolution(resolve_species(species), level_cap)
     evolutions = registry.evolutions()
     evo_data = evolutions.get(projected)
     if not evo_data:
@@ -85,7 +92,7 @@ def _get_special_evolutions(species, level_cap, badge_count):
         if regional_species is not None and target not in regional_species:
             continue
 
-        if method == "item":
+        if method in _STONE_METHODS:
             for stone_name, sdata in EVOLUTION_STONES.items():
                 evolves = sdata.get("evolves", {})
                 if projected in evolves and evolves[projected] == target:
@@ -109,7 +116,7 @@ def _get_special_evolutions(species, level_cap, badge_count):
                 "detail": "Trade",
                 "badge_req": 0,
             })
-        elif method == "friendship":
+        elif method in _FRIENDSHIP_METHODS:
             results.append({
                 "target": target,
                 "method": "friendship",
@@ -215,7 +222,8 @@ def build_hypothetical_mon(species, level_cap, badge_count, target_bosses,
     dict or None
         Smogon-format entry, or None if species unknown.
     """
-    projected = force_species or project_evolution(species, level_cap)
+    known = resolve_species(species)
+    projected = force_species or project_evolution(known, level_cap)
     sp_data = SPECIES_DATA.get(projected)
     if not sp_data:
         return None
@@ -229,7 +237,7 @@ def build_hypothetical_mon(species, level_cap, badge_count, target_bosses,
         return None
 
     return {
-        "species": projected,
+        "species": calc_species_name(projected),
         "original": species,
         "level": level_cap,
         "nature": "Hardy",
@@ -240,7 +248,7 @@ def build_hypothetical_mon(species, level_cap, badge_count, target_bosses,
         "evs": {"HP": 0, "Atk": 0, "Def": 0, "SpA": 0, "SpD": 0, "Spd": 0},
         "moves": moves,
         "types": list(types),
-        "evolved": projected != species,
+        "evolved": projected != known,
     }
 
 
@@ -357,15 +365,8 @@ def compute_team_gaps(party, pc, remaining_bosses, boss_data_map, starter,
     all_mons = [m for m in all_mons if m.get("species") and not m.get("is_egg")]
 
     # Pre-compute starter filtering data once
-    families = registry.starter_families() or {}
-    all_starters = set(families.keys())
-    rival_map = {}
-    for s in families:
-        for s2 in families:
-            if s2 != s:
-                rival_map[s] = s2
-                break
-    rival_starter = rival_map.get(starter, "")
+    all_starters = set(registry.starter_families() or {})
+    rival_starter = get_rival_starter(starter) or ""
 
     for boss_name in remaining_bosses:
         boss_data = boss_data_map.get(boss_name)
@@ -724,8 +725,6 @@ def prefilter_candidates(tracker_data, run_state, remaining_bosses,
         [{species, route, quick_score, is_static, is_exclusive, access_methods}, ...]
         Sorted by -quick_score, capped at max_candidates.
     """
-    from core.game_data import get_available_key_items
-
     family_map = _build_evo_families()
     owned_families = set()
     for sp in owned_species:
@@ -739,15 +738,7 @@ def prefilter_candidates(tracker_data, run_state, remaining_bosses,
 
     claimed = (run_state or {}).get("claimed_encounters", {})
     route_status = tracker_data.get("route_status", {})
-    available_items = get_available_key_items(remaining_bosses[0]) if remaining_bosses else set()
-
-    # Get available routes
-    available_routes = set()
-    for boss, routes in ROUTE_PROGRESSION:
-        for r in routes:
-            available_routes.add(r)
-        if boss == remaining_bosses[0]:
-            break
+    available_routes, available_items = access_before(remaining_bosses[0] if remaining_bosses else None)
 
     # Collect open encounters â€” deduplicate by evo family
     candidates = {}  # family_root -> {best entry}
@@ -784,7 +775,7 @@ def prefilter_candidates(tracker_data, run_state, remaining_bosses,
             seen_families.add(root)
 
             # Quick score: type matching vs gap bosses
-            projected = project_evolution(sp, 100)  # max evo
+            projected = project_evolution(resolve_species(sp), 100)  # max evo
             sp_data = SPECIES_DATA.get(projected)
             if not sp_data:
                 continue
@@ -871,14 +862,9 @@ def evaluate_candidates(candidates, remaining_bosses, boss_data_map,
     near_boss_count = min(3, total_bosses)
     current_badge = team_gaps.get(remaining_bosses[0], {}).get("level_cap", 50) if remaining_bosses else 50
 
-    # Figure out badge count from team gaps data
-    # Use the boss index in ROUTE_PROGRESSION to estimate badge count
-    boss_order = [b for b, _ in ROUTE_PROGRESSION]
-    badge_count = 0
-    for i, bn in enumerate(boss_order):
-        if bn == remaining_bosses[0]:
-            break
-        badge_count = i  # Rough estimate: boss index â‰ˆ badge count
+    # Gym badges held at this point decide which TMs and stones are available
+    badge_count = _build_boss_badge_groups().get(
+        remaining_bosses[0] if remaining_bosses else None, 0)
 
     results = {}
     # Track per-variant scores: sp -> {variant_key: {total, near, per_boss, moveset, proj}}
@@ -1279,13 +1265,8 @@ def compute_deep_encounters(party, pc, boss_name, boss_data_map,
 
     remaining_bosses = boss_order[start_idx:]
 
-    # Estimate badge count from boss position in progression
-    boss_order_prog = [b for b, _ in ROUTE_PROGRESSION]
-    badge_count = 0
-    for i, bn in enumerate(boss_order_prog):
-        if bn == boss_name:
-            badge_count = i
-            break
+    # Gym badges held when facing this boss
+    badge_count = _build_boss_badge_groups().get(boss_name, 0)
 
     # Step 1: Team gap analysis (with solvability)
     if progress_cb:

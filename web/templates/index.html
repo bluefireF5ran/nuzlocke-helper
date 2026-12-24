@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="/static/css/battle.css">
   <link rel="stylesheet" href="/static/css/prep.css">
   <link rel="stylesheet" href="/static/css/recovery.css">
+  <link rel="stylesheet" href="/static/css/route-plan.css">
   <link rel="stylesheet" href="/static/css/themes.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -289,6 +290,13 @@
     <div id="route-suggest" class="card" style="display:none">
       <h2 id="route-suggest-title">Priority Catches</h2>
       <div id="route-suggest-list"></div>
+    </div>
+
+    <!-- Route plan: what to claim now and what to save -->
+    <div class="card" id="route-plan-card">
+      <h2>Route Plan</h2>
+      <select id="route-plan-boss" class="form-select" aria-label="Boss to plan for"></select>
+      <div id="route-plan-result"></div>
     </div>
 
     <!-- Deep Encounter Analysis (bridge-backed) -->
@@ -624,6 +632,23 @@
       <button class="btn btn-icon slide-panel-close" onclick="closePanel('history-panel')">&times;</button>
     </div>
     <div class="slide-panel-body">
+      <div class="card" id="viability-card">
+        <h2>Run Viability</h2>
+        <div id="viability-result"></div>
+      </div>
+      <div class="card" id="past-runs-card">
+        <h2>Past Runs</h2>
+        <div id="past-runs-list"></div>
+        <div class="prep-toggles">
+          <select id="past-runs-outcome" class="form-select" aria-label="Result of the run">
+            <option value="won">Won</option>
+            <option value="lost">Lost</option>
+            <option value="abandoned">Abandoned</option>
+          </select>
+          <input type="text" id="past-runs-note" class="form-input" maxlength="200" placeholder="Note (optional)">
+          <button id="btn-archive-run" class="btn">Archive this run</button>
+        </div>
+      </div>
       <div class="card">
         <h2>Run Timeline</h2>
         <div id="history-timeline" class="history-timeline"></div>

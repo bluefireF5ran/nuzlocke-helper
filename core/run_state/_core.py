@@ -120,13 +120,13 @@ def mark_tm_used(run_state, tm_key, pokemon_name, sav_path):
 
 
 def get_used_tm_moves(run_state):
-    """Return set of move names from used TMs."""
-    moves = set()
-    for tm_key in run_state.get("used_tms", {}):
-        info = TMS.get(tm_key)
-        if info:
-            moves.add(info["move"])
-    return moves
+    """Return the moves of the single-use TMs already spent.
+
+    Run states store "TM24"; some games key their TMs as "TM24 Thunderbolt".
+    """
+    used = {key.split(" ")[0] for key in run_state.get("used_tms") or {}}
+    return {info["move"] for key, info in TMS.items()
+            if key.split(" ")[0] in used and not info.get("renewable")}
 
 
 def detect_tm_usage(old_bag_tms, new_bag_tms, new_party):
@@ -438,8 +438,8 @@ def format_run_state(run_state):
         lines.append("")
         lines.append(f"--- USED TMs ({len(used)}) ---")
         for tm_key, poke in sorted(used.items()):
-            info = TMS.get(tm_key, {})
-            move = info.get("move", "?")
+            code = tm_key.split(" ")[0]
+            move = next((i["move"] for k, i in TMS.items() if k.split(" ")[0] == code), "?")
             lines.append(f"  {tm_key} {move} -> {poke}")
     else:
         lines.append("")

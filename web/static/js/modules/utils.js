@@ -78,6 +78,7 @@ export function speciesNameToSprite(name) {
     "Nidoran F": "nidoran-f",
     "Nidoran M": "nidoran",
   };
+  name = name.split(" → ").pop();  // "Magikarp → Gyarados" shows the evolution
   if (mapping[name]) return mapping[name];
   return name.toLowerCase().replace(/ /g, "-").replace(/\./g, "").replace(/'/g, "");
 }

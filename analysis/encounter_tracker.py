@@ -1,6 +1,67 @@
 """Encounter tracking, route display, and encounter routing optimizer."""
 
+import re
+
 from analysis.types import EncounterTrackerResult
+
+
+# ─── Names and progression shared by the encounter modules ───────────────────
+
+def _name_id(name):
+    """Spelling-independent species id ("Mr. Mime" == "MrMime").
+
+    Nidoran is written "Nidoran F", "Nidoran-F", "Nidoran\\sf" or "Nidoran♀"
+    depending on the data file and the save parser.
+    """
+    text = str(name or "").lower()
+    nidoran = re.fullmatch(r"nidoran\W*s?([♀♂fm])", text)
+    if nidoran:
+        return "nidoranf" if nidoran.group(1) in "♀f" else "nidoranm"
+    return re.sub(r"[^a-z0-9]", "", text)
+
+
+def resolve_species(name):
+    """Name used by the active game's species table (unknown names pass through)."""
+    from core.pokemon_data import SPECIES_DATA
+    if name in SPECIES_DATA:
+        return name
+    wanted = _name_id(name)
+    return next((sp for sp in SPECIES_DATA if _name_id(sp) == wanted), name)
+
+
+def calc_species_name(name):
+    """Name the damage calculator understands."""
+    return {"nidoranf": "Nidoran-F", "nidoranm": "Nidoran-M"}.get(_name_id(name), name)
+
+
+class _FamilyMap(dict):
+    """{species: family root} that also accepts other spellings of a name."""
+
+    def get(self, name, default=None):
+        if name in self:
+            return self[name]
+        resolved = resolve_species(name)
+        if resolved in self:
+            return self[resolved]
+        return resolved if default == name else default
+
+
+def key_item_stages():
+    """{key item: index in ROUTE_PROGRESSION from which it is available}."""
+    from core.game_data import KEY_ITEM_PROGRESSION, ROUTE_PROGRESSION
+    index = {boss: i for i, (boss, _) in enumerate(ROUTE_PROGRESSION)}
+    return {item: index[boss] for item, boss in KEY_ITEM_PROGRESSION.items() if boss in index}
+
+
+def access_before(boss_name):
+    """(routes, key items) reachable before fighting *boss_name*."""
+    from core.game_data import ROUTE_PROGRESSION
+    stages = ROUTE_PROGRESSION
+    index = next((i for i, (b, _) in enumerate(stages) if b == boss_name), None)
+    if index is None:
+        return [], set()
+    routes = [r for _, new in stages[:index + 1] for r in new]
+    return routes, {item for item, at in key_item_stages().items() if at <= index}
 
 
 def build_encounter_tracker(state) -> EncounterTrackerResult:
@@ -74,6 +135,13 @@ def build_encounter_tracker(state) -> EncounterTrackerResult:
                     continue
             if mid in gift_loc_ids:
                 gift_mons.append({**m, "gift_type": "Town", "gift_loc": loc_name})
+
+    # The data lists the starter as an area of its own, without a met id
+    if "Starter" in ENCOUNTERS:
+        route_status["Starter"] = next(
+            (m for m in all_mons if m.get("met_location") == starter_loc
+             and m.get("met_level", 0) == starter_lvl and m.get("otid", 0) == player_otid
+             and any(m["species"] in fam for fam in STARTER_FAMILIES.values())), None)
 
     matched_mids = set()
     for met_ids in ENCOUNTER_MET_IDS.values():
@@ -223,7 +291,7 @@ def _build_evo_families():
             if target:
                 all_species.add(target)
 
-    family_map = {}
+    family_map = _FamilyMap()
     for sp in all_species:
         family_map[sp] = _root(sp)
 
@@ -239,9 +307,7 @@ def suggest_route_order(tracker_data, run_state, boss_name, boss_data,
       [{route, best_pokemon, score, reason, all_available, access_methods}, ...]
     """
     from core.game_data import (
-        ENCOUNTERS, ROUTE_PROGRESSION,
-        get_available_key_items, get_accessible_encounters,
-        SURF_ONLY_ROUTES, ROUTE_ACCESS_REQUIREMENTS,
+        ENCOUNTERS, get_accessible_encounters, ROUTE_ACCESS_REQUIREMENTS,
     )
     from core.pokemon_data import (
         SPECIES_DATA, project_evolution, get_effectiveness,
@@ -281,21 +347,9 @@ def suggest_route_order(tracker_data, run_state, boss_name, boss_data,
     claimed = (run_state or {}).get("claimed_encounters", {})
     route_status = tracker_data["route_status"]
 
-    # Key items available at this point in the game
-    available_items = get_available_key_items(boss_name)
-
-    # Routes available up to current boss
-    available_routes = set()
-    found_boss = False
-    for boss, routes in ROUTE_PROGRESSION:
-        for r in routes:
-            available_routes.add(r)
-        if boss == boss_name:
-            found_boss = True
-            break
-    # If boss not in progression (shouldn't happen), return empty
-    if not found_boss:
-        available_routes = set()
+    # Routes and key items available up to the current boss
+    routes, available_items = access_before(boss_name)
+    available_routes = set(routes)
 
     results = []
     for route in available_routes:
@@ -350,8 +404,9 @@ def suggest_route_order(tracker_data, run_state, boss_name, boss_data,
         for sp in available:
             score = 0
             reasons = []
-            projected = project_evolution(sp, level_cap)
-            sp_info = SPECIES_DATA.get(projected) or SPECIES_DATA.get(sp)
+            known = resolve_species(sp)
+            projected = project_evolution(known, level_cap)
+            sp_info = SPECIES_DATA.get(projected) or SPECIES_DATA.get(known)
             if not sp_info:
                 continue
 
@@ -370,7 +425,7 @@ def suggest_route_order(tracker_data, run_state, boss_name, boss_data,
                 score += 1
                 reasons.append(f"strong ({sp_bst} BST)")
 
-            evo_note = f" \u2192 {projected}" if projected != sp else ""
+            evo_note = f" \u2192 {projected}" if projected != known else ""
             if score > best_score:
                 best_score = score
                 best_sp = f"{sp}{evo_note}"
@@ -397,7 +452,7 @@ def _build_boss_badge_groups():
     For bosses appearing multiple times (rival rematches), keeps the first
     occurrence's badge count.
     """
-    from core.game_data import ROUTE_PROGRESSION, GYM_LEADERS
+    from core.game_data import GYM_LEADERS, ROUTE_PROGRESSION
 
     gym_set = set(GYM_LEADERS)
     groups = {}
@@ -414,7 +469,7 @@ def _score_pokemon(sp, level_cap, boss_team, owned_types, SPECIES_DATA,
                    project_evolution, get_effectiveness):
     """Score a single Pokemon against a boss team. Returns (score, projected, reasons)."""
     from analysis.battle.simulator import BattleSimulator
-    result = BattleSimulator.greedy(sp, boss_team, level_cap=level_cap,
+    result = BattleSimulator.greedy(resolve_species(sp), boss_team, level_cap=level_cap,
                                     owned_types=owned_types)
     return result["score"], result["projected"], result["reasons"]
 
@@ -436,8 +491,7 @@ def compute_best_encounters(tracker_data, run_state, boss_name,
       }
     """
     from core.game_data import (
-        ENCOUNTERS, ROUTE_PROGRESSION, BOSSES,
-        get_available_key_items, get_accessible_encounters,
+        ENCOUNTERS, BOSSES, get_accessible_encounters,
     )
     from core.pokemon_data import (
         SPECIES_DATA, project_evolution, get_effectiveness,
@@ -476,17 +530,8 @@ def compute_best_encounters(tracker_data, run_state, boss_name,
     route_status = tracker_data["route_status"]
 
     # Get all available routes up to current boss
-    available_items = get_available_key_items(boss_name)
-    available_routes = set()
-    found = False
-    for boss, routes in ROUTE_PROGRESSION:
-        for r in routes:
-            available_routes.add(r)
-        if boss == boss_name:
-            found = True
-            break
-    if not found:
-        available_routes = set()
+    routes, available_items = access_before(boss_name)
+    available_routes = set(routes)
 
     # Build pool of open routes with their accessible encounters
     open_routes = {}   # route -> {grass_pool, water_pool, methods, all_available}
@@ -539,7 +584,7 @@ def compute_best_encounters(tracker_data, run_state, boss_name,
                     SPECIES_DATA, project_evolution, get_effectiveness)
                 if sc > best_score:
                     best_score = sc
-                    evo_note = f" \u2192 {projected}" if projected != sp else ""
+                    evo_note = f" \u2192 {projected}" if projected != resolve_species(sp) else ""
                     best_pick = {
                         "pokemon": f"{sp}{evo_note}",
                         "route": route,
@@ -579,7 +624,7 @@ def compute_best_encounters(tracker_data, run_state, boss_name,
         if data["total_score"] <= 0:
             continue
         projected = data["projected"]
-        evo_note = f" \u2192 {projected}" if projected != sp else ""
+        evo_note = f" \u2192 {projected}" if projected != resolve_species(sp) else ""
         pname = f"{sp}{evo_note}"
         if pname in seen_pokemon:
             continue

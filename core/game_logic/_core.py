@@ -9,6 +9,7 @@ import os
 
 from core.game_registry import registry
 from core.move_names import canonical_moves_in
+from core.species_names import canonical_species_in
 from core.gen_mechanics import GEN as _GEN_SINGLETON
 from core.pokemon_data import LEVEL_EVOLUTIONS
 
@@ -89,7 +90,7 @@ def _load_boss_matchup_cache(game_id: str) -> dict:
                 continue
             fpath = os.path.join(cache_dir, fname)
             with open(fpath, "r", encoding="utf-8") as f:
-                boss_data = canonical_moves_in(json.load(f))
+                boss_data = canonical_species_in(canonical_moves_in(json.load(f)))
             boss_name = boss_data.get("boss_name", fname[5:-5].replace("_", " "))
             result["bosses"][boss_name] = boss_data
         if result["bosses"]:

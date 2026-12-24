@@ -10,6 +10,7 @@ Usage:
 import os
 from core.data_loader import load_game_file, load_shared_file, clear_cache
 from core.move_names import canonical_keys, canonical_move, canonical_moves_in
+from core.species_names import canonical_species_in
 
 _DEFAULT_DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
@@ -75,6 +76,7 @@ class GameRegistry:
             "berry_locations": load_game_file(d, game_id, "berry_locations.json"),
         }
 
+        self._game_data = canonical_species_in(self._game_data)
         self._normalize_move_names()
 
     def _normalize_move_names(self):

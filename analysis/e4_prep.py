@@ -17,6 +17,7 @@ from core.game_logic import (
     MOVE_TUTORS, LEARNSETS, HM_MOVES,
 )
 from core.pokemon_data import SPECIES_DATA, MOVE_DATA
+from core.run_state import get_used_tm_moves
 from core.game_registry import registry
 from core.mechanics import get_effectiveness, project_mon_to_cap
 from core.gen_mechanics import GEN
@@ -699,7 +700,7 @@ def compute_boss_prep(party, pc, starter, run_state, boss_names,
                              -e["gauntlet_score"]))
 
     # — TM / tutor pools —
-    used_tms = run_state.get("used_tms", {})
+    used_tm_moves = get_used_tm_moves(run_state)
 
     # Auto-detect consumed single-use TMs from party/PC current moves.
     known_moves: set[str] = set()
@@ -715,7 +716,7 @@ def compute_boss_prep(party, pc, starter, run_state, boss_names,
         mv = ti["move"]
         if ti.get("renewable"):
             renewable[mv] = tk
-        elif tk not in used_tms:
+        elif mv not in used_tm_moves:
             if mv in known_moves:
                 continue
             single[mv] = tk

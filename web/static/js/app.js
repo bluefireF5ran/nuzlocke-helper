@@ -26,6 +26,8 @@ import { loadGameSelector, initGameSelectorEvents, initTheme, initLazyLoading } 
 import { startSaveWatch } from "./modules/save-watch.js";
 import { loadHistory } from "./modules/history.js";
 import { loadTeamBuilder } from "./modules/team-builder.js";
+import { loadRoutePlan } from "./modules/route-plan.js";
+import { loadViability } from "./modules/viability.js";
 import { loadEvolution } from "./modules/evolution.js";
 import { initPrep } from "./modules/prep.js";
 import { loadMovePlanner } from "./modules/move-planner/index.js";
@@ -38,7 +40,7 @@ Object.assign(TAB_LOADERS, {
 
   dashboard: loadDashboard,
   battle: loadBossList,
-  routes: loadTracker,
+  routes: () => { loadRoutePlan(); return loadTracker(); },
   tracker: loadTracker,
   team: loadTeamTab,
   coverage: loadCoverage,
@@ -53,7 +55,7 @@ Object.assign(TAB_LOADERS, {
   gauntlet: initGauntlet,
   catch: initCatch,
   graveyard: () => loadGraveyard(),
-  history: loadHistory,
+  history: () => { loadViability(); return loadHistory(); },
 });
 
 // ── Expose inline onclick handlers to window ────────────────────────────────

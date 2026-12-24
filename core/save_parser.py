@@ -8,6 +8,7 @@ Falls back to the Python parser (Gen 2 or Gen 3) if PKHeX bridge unavailable.
 import logging
 
 from core.move_names import canonical_move
+from core.species_names import canonical_species
 from core.save.gen3 import Gen3SaveParser
 
 log = logging.getLogger(__name__)
@@ -19,9 +20,10 @@ _GEN5_GAMES = ("bw", "b2w2")
 
 
 def read_save(sav_path, game_id=None):
-    """Read a save and give its moves the spelling used by the game data."""
+    """Read a save and give its names the spelling used by the game data."""
     state = _read_raw_save(sav_path, game_id)
     for mon in state.get("party", []) + state.get("pc", []):
+        mon["species"] = canonical_species(mon.get("species"))
         if mon.get("moves"):
             mon["moves"] = [canonical_move(m) for m in mon["moves"]]
     return state

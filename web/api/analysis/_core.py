@@ -7,6 +7,7 @@ import threading
 from flask import Blueprint, Response, jsonify, request
 
 from core.trainers import GAUNTLETS
+from core.run_state import get_used_tm_moves
 from analysis.coverage import analyze_team_coverage
 from analysis.exp_advisor import analyze_exp
 from analysis.pivot_sack import compute_future_value
@@ -383,7 +384,7 @@ def api_learnable_moves():
     # TM moves
     tm_moves = []
     run_state = state.get("_run_state") or {}
-    used_tms = set(run_state.get("used_tms", []))
+    used_tm_moves = get_used_tm_moves(run_state)
     for move_name in tm_compat.get(species, []):
         if move_name in current_set:
             continue
@@ -406,7 +407,7 @@ def api_learnable_moves():
             "tm_key": tm_key,
             "renewable": tm_info.get("renewable", False) if tm_info else True,
             "location": tm_info.get("location", "") if tm_info else "",
-            "used": tm_key in used_tms if tm_key else False,
+            "used": move_name in used_tm_moves,
         }
         tm_moves.append(entry)
 
@@ -594,7 +595,7 @@ def api_what_if_move():
         # Compute future value
         try:
             from analysis.recommender import compute_tm_future_value
-            used_tms = set((run_state or {}).get("used_tms", []))
+            used_tms = get_used_tm_moves(run_state or {})
             badge_count = state.get("badges", 0)
             all_mons = state["party"] + state.get("pc", [])
             fv_data = compute_tm_future_value(boss_name, all_mons, used_tms, badge_count)

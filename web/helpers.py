@@ -89,6 +89,7 @@ def species_to_sprite(species):
         "Nidoran F": "nidoran-f",
         "Nidoran M": "nidoran",
     }
+    species = species.split(" → ")[-1]  # "Magikarp → Gyarados" shows the evolution
     if species in mapping:
         return mapping[species]
     return species.lower().replace(" ", "-").replace(".", "").replace("'", "")
