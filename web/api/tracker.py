@@ -248,6 +248,7 @@ def api_progression():
 @bp.route("/api/best_encounters")
 def api_best_encounters():
     """Deep encounter analysis — bridge-backed evaluation of all open catches."""
+    from analysis.death_recovery import living_state
     from analysis.encounter_evaluator import compute_deep_encounters
 
     ctx = build_context()
@@ -261,9 +262,10 @@ def api_best_encounters():
     owned = [m["species"] for m in all_mons if not m.get("is_egg")]
     starter = player_starter or ""
 
+    alive = living_state(state, run_state)  # the dead still count for the dupes clause
     result = compute_deep_encounters(
-        party=state["party"],
-        pc=state.get("pc", []),
+        party=alive["party"],
+        pc=alive["pc"],
         boss_name=boss_name,
         boss_data_map=BOSSES,
         owned_species=owned,

@@ -4,14 +4,14 @@ from flask import Blueprint, jsonify, request
 
 from analysis.recommender import recommend_items
 from analysis.capture_helper import analyze_capture
-from web.helpers import load_state_full, api_error
+from web.helpers import load_living_state, load_state_full, api_error
 
 bp = Blueprint("items", __name__)
 
 
 @bp.route("/api/items")
 def api_items():
-    state, run_state, *_ = load_state_full()
+    state, run_state, *_ = load_living_state()
     try:
         recs = recommend_items(state, run_state=run_state)
     except Exception:

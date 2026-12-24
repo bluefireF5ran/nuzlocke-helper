@@ -124,6 +124,13 @@ def load_state_full():
     return state, run_state, max_level, boss_name, boss_data, player_starter
 
 
+def load_living_state():
+    """load_state_full() without the mons recorded as dead, for anything that picks a team."""
+    from analysis.death_recovery import living_state
+    state, run_state, *rest = load_state_full()
+    return (living_state(state, run_state), run_state, *rest)
+
+
 def enrich_mon(mon, is_pc=False):
     """Add sprite path and extra display info to a mon dict."""
     sp = mon["species"]

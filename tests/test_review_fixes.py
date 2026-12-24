@@ -142,3 +142,77 @@ def test_static_mons_wait_for_their_unlock(load_game):
     assert not _static_is_open("Anorith", names.index("Roxanne"))
     assert _static_is_open("Anorith", names.index("Winona"))
     assert not _static_is_open("Rayquaza", len(names) - 1)  # unlock not in the data
+
+
+@pytest.fixture
+def fake_prep(monkeypatch):
+    """Replaces the slow team builder; records every call it gets."""
+    import analysis.e4_prep as e4
+    import web.api.analysis._core as api
+    calls = []
+
+    def compute(party, pc, starter, run_state, boss_names, progress_cb=None):
+        calls.append([m["species"] for m in party + pc])
+        return {"team": [], "fights": [{"boss_team": [], "plans": [], "monte_carlo": {"win_rate": 1}}]}
+    monkeypatch.setattr(e4, "compute_boss_prep", compute)
+    api._PREP_CACHE.clear()
+    yield calls
+    api._PREP_CACHE.clear()
+
+
+@pytest.mark.parametrize("url", ["/api/e4_prep", "/api/boss_prep?bosses=Koga",
+                                 "/api/boss_prep_stream?bosses=Koga", "/api/boss_prep_stream?e4_only=1"])
+def test_team_builder_ignores_the_dead(served, make_mon, fake_prep, url):
+    client, serve = served
+    live, dead = make_mon("Rattata", 20, pid=1), make_mon("Starmie", 21, pid=2)
+    serve([live], [dead], grave(dead))
+    assert client.get(url).get_data() and fake_prep == [["Rattata"]]
+
+
+def test_prep_is_only_repeated_when_the_save_changes(served, make_mon, fake_prep):
+    client, serve = served
+    url = "/api/boss_prep?bosses=Koga"
+    serve([make_mon("Rattata", 20, pid=1)])
+    first = client.get(url).get_json()
+    assert client.get(url).get_json() == first and len(fake_prep) == 1
+    client.get("/api/boss_prep?bosses=Erika")
+    assert len(fake_prep) == 2
+    serve([make_mon("Rattata", 21, pid=1)])
+    client.get(url)
+    serve([make_mon("Rattata", 21, pid=1)], run={"used_tms": {"TM26": True}})
+    client.get(url)
+    assert len(fake_prep) == 4
+
+
+def test_older_tools_and_dashboard_know_the_dead(served, make_mon):
+    client, serve = served
+    live = make_mon("Rattata", 20, ["Tackle"], pid=1)
+    dead = make_mon("Starmie", 21, ["Surf"], pid=2)
+    serve([live], [dead], grave(dead))
+    assert "Starmie" not in client.get("/api/value").get_data(as_text=True)
+    assert "Starmie" not in client.get("/api/items").get_data(as_text=True)
+    board = client.get("/api/dashboard").get_json()
+    assert [m["dead"] for m in board["party"] + board["pc"]] == [False, True]
+
+
+def test_spent_tm_is_marked_in_the_move_list(served, make_mon):
+    client, serve = served
+    from core.run_state import get_used_tm_moves
+    run = {"used_tms": {"TM26": {"move": "Earthquake"}}}
+    assert "Earthquake" in get_used_tm_moves(run)
+    serve([make_mon("Nidoking", 40, ["Tackle"])], run=run)
+    from web.api.analysis import _core
+    rule = next(r.rule for r in client.application.url_map.iter_rules() if r.endpoint.endswith("moves_available")
+                or "available" in r.rule or "learnable" in r.rule)
+    moves = client.get(rule + "?species=Nidoking").get_json()["tm"]
+    assert [m["used"] for m in moves if m["move"] == "Earthquake"] == [True]
+
+
+def test_gen2_death_is_recognised_from_the_mon_alone(load_game, make_mon):
+    load_game("crystal")
+    from analysis.death_recovery import living_state
+    mon = make_mon("Zubat", 9, pid=0, met_location=44, met_level=2,
+                   ivs=dict(zip(("HP", "Atk", "Def", "SpA", "SpD", "Spd"), (9, 13, 6, 11, 11, 14))))
+    run = {"graveyard": [], "claimed_encounters": {}}
+    record_death(run, "Zubat", level=9, mon=mon)
+    assert living_state({"party": [], "pc": [mon]}, run)["pc"] == []

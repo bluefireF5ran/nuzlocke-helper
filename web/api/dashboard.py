@@ -7,6 +7,7 @@ from core.game_data import BOSSES
 from core.game_registry import registry
 
 import config
+from analysis.death_recovery import living_state
 from analysis.readiness import compute_readiness
 from core.run_state import get_boss_notes, get_undo_count, get_team_history
 from web.helpers import (
@@ -34,6 +35,11 @@ def api_dashboard():
 
     party = [enrich_mon(m) for m in state["party"] if not m.get("is_egg")]
     pc = [enrich_mon(m, is_pc=True) for m in state.get("pc", []) if not m.get("is_egg")]
+    alive = living_state(state, run_state)
+    alive_ids = {id(m) for m in alive["party"] + alive["pc"]}
+    raw = [m for m in state["party"] + state.get("pc", []) if not m.get("is_egg")]
+    for mon, shown in zip(raw, party + pc):
+        shown["dead"] = id(mon) not in alive_ids
 
     graveyard = run_state.get("graveyard", [])
     for g in graveyard:

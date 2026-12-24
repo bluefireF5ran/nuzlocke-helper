@@ -333,6 +333,9 @@ def record_death(run_state, species, level=None, cause=None, sav_path=None,
     so it stays distinguishable from others of its species, and can still be
     analysed once it is gone from the save.
     """
+    if mon:  # part of the identity in Gen 2
+        met_location = mon.get("met_location") if met_location is None else met_location
+        met_level = mon.get("met_level") if met_level is None else met_level
     entry = {"species": species}
     for key in ("pid", "otid", "met_location_name", "nature", "ability", "item",
                 "moves", "ivs", "evs"):

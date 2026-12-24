@@ -2,7 +2,7 @@
 
 from flask import Blueprint, jsonify, request
 
-from config import ACTIVE_GAME
+from core.game_registry import registry
 from core.game_data import BOSSES, SPECIES_DATA, ENCOUNTERS
 from core.pokemon_data import get_effectiveness
 from core.run_state import get_used_tm_moves
@@ -13,7 +13,7 @@ from analysis.recommender import (
 )
 from analysis.pivot_sack import compute_future_value, analyze_resource_tradeoffs
 from web.helpers import (
-    load_state_full, species_to_sprite, filter_boss_team, api_error,
+    load_living_state, load_state_full, species_to_sprite, filter_boss_team, api_error,
 )
 
 bp = Blueprint("boss", __name__)
@@ -318,7 +318,7 @@ def _gauntlet_analysis():
 @bp.route("/api/boss_analysis")
 def api_boss_analysis():
     """Full boss analysis with plans, matchups, threats."""
-    state, run_state, max_level, boss_name, boss_data, starter = load_state_full()
+    state, run_state, max_level, boss_name, boss_data, starter = load_living_state()
 
     target = request.args.get("boss", boss_name)
 
@@ -563,7 +563,7 @@ def api_boss_analysis():
 
     return jsonify({
         "boss_name": boss_name,
-        "game_id": ACTIVE_GAME,
+        "game_id": registry.game_id,
         "level_cap": boss_data["level_cap"],
         "doubles": boss_data.get("doubles", False),
         "party": party_summary,

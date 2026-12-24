@@ -3,56 +3,48 @@
 import json
 import queue
 import threading
+from collections import OrderedDict
 
 from flask import Blueprint, Response, jsonify, request
 
+import config
+from core.game_registry import registry
+from core.pokemon_data import MOVE_DATA
 from core.trainers import GAUNTLETS
 from core.run_state import get_used_tm_moves
 from analysis.coverage import analyze_team_coverage
 from analysis.exp_advisor import analyze_exp
 from analysis.pivot_sack import compute_future_value
 from analysis.gauntlet import analyze_gauntlet
-from web.helpers import load_state_full, species_to_sprite, api_error
+from web.helpers import load_living_state, species_to_sprite, api_error
 
 bp = Blueprint("analysis", __name__)
 
 
 @bp.route("/api/coverage")
 def api_coverage():
-    state, *_ = load_state_full()
+    state, *_ = load_living_state()
     if not state["party"]:
         return api_error("No party", 404)
     coverage = analyze_team_coverage(state["party"])
     return jsonify(coverage)
 
 
-@bp.route("/api/e4_prep")
-def api_e4_prep():
-    """E4 team builder — optimal team, movesets, items, fight plans."""
-    from analysis.e4_prep import compute_e4_prep
-    from core.pokemon_data import MOVE_DATA as _MD2
+# Finished preps, newest last. The simulation takes up to a minute, so opening
+# the same prep again must not repeat it. Any change in the save misses the cache.
+_PREP_CACHE: OrderedDict[str, str] = OrderedDict()
+_PREP_CACHE_SIZE = 8
+_PREP_LOCK = threading.Lock()
 
-    state, run_state, _, _, _, player_starter = load_state_full()
-    if not state["party"]:
-        return api_error("No party data", 404)
 
-    result = compute_e4_prep(
-        party=state["party"],
-        pc=state.get("pc", []),
-        starter=player_starter or "",
-        run_state=run_state,
-    )
-    if "error" in result:
-        return jsonify(result)
-
+def _enrich_prep(result):
+    """Add sprites and typed moves for the page."""
     for tm in result.get("team", []):
         tm["sprite"] = species_to_sprite(tm["species"]) + ".png"
-        typed = []
-        for mv in tm.get("moves", []):
-            mi = _MD2.get(mv)
-            typed.append({"name": mv, "type": mi[0] if mi else "Normal"})
-        tm["moveset_typed"] = typed
-
+        tm["moveset_typed"] = [
+            {"name": mv, "type": MOVE_DATA[mv][0] if mv in MOVE_DATA else "Normal"}
+            for mv in tm.get("moves", [])
+        ]
     for fight in result.get("fights", []):
         for bm in fight.get("boss_team", []):
             bm["sprite"] = species_to_sprite(bm.get("species", "")) + ".png"
@@ -60,22 +52,62 @@ def api_e4_prep():
             prev_player = plan.get("lead", "")
             for step in plan.get("steps", []):
                 step["player_sprite"] = species_to_sprite(step.get("player", "")) + ".png"
-                boss_str = step.get("boss", "")
-                boss_sp = boss_str.rsplit(" Lv", 1)[0] if " Lv" in boss_str else boss_str
+                boss_sp = step.get("boss", "").rsplit(" Lv", 1)[0]
                 step["boss_sprite"] = species_to_sprite(boss_sp) + ".png"
-                action = step.get("action", "")
-                is_switch = "switch" in action.lower() or "pivot" in action.lower()
-                if is_switch and prev_player != step.get("player", ""):
+                action = step.get("action", "").lower()
+                if ("switch" in action or "pivot" in action) and prev_player != step.get("player", ""):
                     step["prev_player_sprite"] = species_to_sprite(prev_player) + ".png"
                     step["prev_player"] = prev_player
                 prev_player = step.get("player", "")
+    return result
 
-    return jsonify(result)
+
+def _run_prep(state, run_state, starter, boss_names, progress_cb=None):
+    """compute_boss_prep plus page data, remembered for an unchanged save."""
+    from analysis.e4_prep import compute_boss_prep
+
+    party, pc = state["party"], state.get("pc") or []
+    key = json.dumps([registry.game_id, config.get_game_version(), starter or "",
+                      list(boss_names), party, pc, sorted(get_used_tm_moves(run_state))],
+                     sort_keys=True, default=str)
+    with _PREP_LOCK:
+        saved = _PREP_CACHE.get(key)
+        if saved:
+            _PREP_CACHE.move_to_end(key)
+    if saved:
+        return json.loads(saved)
+    result = compute_boss_prep(
+        party=party, pc=pc, starter=starter or "", run_state=run_state,
+        boss_names=boss_names, progress_cb=progress_cb,
+    )
+    if "error" in result:
+        return result
+    _enrich_prep(result)
+    result["boss_names"] = list(boss_names)
+    # A fight without simulation means that something failed: try again next time
+    if all(f.get("monte_carlo") for f in result.get("fights", [])):
+        with _PREP_LOCK:
+            _PREP_CACHE[key] = json.dumps(result)
+            while len(_PREP_CACHE) > _PREP_CACHE_SIZE:
+                _PREP_CACHE.popitem(last=False)
+    return result
+
+
+@bp.route("/api/e4_prep")
+def api_e4_prep():
+    """E4 team builder — optimal team, movesets, items, fight plans."""
+    state, run_state, _, _, _, player_starter = load_living_state()
+    if not state["party"]:
+        return api_error("No party data", 404)
+    boss_names = registry.e4_sequence()
+    if not boss_names:
+        return jsonify({"error": "E4 boss data not found"})
+    return jsonify(_run_prep(state, run_state, player_starter, boss_names))
 
 
 @bp.route("/api/exp")
 def api_exp():
-    state, _, _, _, boss_data, _ = load_state_full()
+    state, _, _, _, boss_data, _ = load_living_state()
     if not boss_data or not state["party"]:
         return api_error("No data", 404)
     cap = boss_data["level_cap"]
@@ -85,7 +117,7 @@ def api_exp():
 
 @bp.route("/api/value")
 def api_value():
-    state, _, _, boss_name, _, _ = load_state_full()
+    state, _, _, boss_name, _, _ = load_living_state()
     if not boss_name:
         return api_error("No boss", 404)
     all_mons = state["party"] + state.get("pc", [])
@@ -115,7 +147,7 @@ def api_gauntlet():
     section_key = request.args.get("section", "")
     if not section_key:
         return api_error("Missing section parameter")
-    state, *_ = load_state_full()
+    state, *_ = load_living_state()
     if not state["party"]:
         return api_error("No party", 404)
     result = analyze_gauntlet(state["party"], section_key, GAUNTLETS,
@@ -145,11 +177,9 @@ def api_boss_prep():
       from   — starting boss name (uses remaining progression)
       count  — max number of bosses (default: all remaining)
     """
-    from analysis.e4_prep import compute_boss_prep
     from core.game_logic import get_remaining_bosses
-    from core.pokemon_data import MOVE_DATA as _MD2
 
-    state, run_state, max_level, current_boss, _, player_starter = load_state_full()
+    state, run_state, max_level, current_boss, _, player_starter = load_living_state()
     if not state["party"]:
         return api_error("No party data", 404)
 
@@ -172,54 +202,15 @@ def api_boss_prep():
     if not boss_names:
         return api_error("No valid bosses found")
 
-    result = compute_boss_prep(
-        party=state["party"],
-        pc=state.get("pc", []),
-        starter=player_starter or "",
-        run_state=run_state,
-        boss_names=boss_names,
-    )
-    if "error" in result:
-        return jsonify(result)
-
-    # Enrich with sprites and typed moves (same as e4_prep)
-    for tm in result.get("team", []):
-        tm["sprite"] = species_to_sprite(tm["species"]) + ".png"
-        typed = []
-        for mv in tm.get("moves", []):
-            mi = _MD2.get(mv)
-            typed.append({"name": mv, "type": mi[0] if mi else "Normal"})
-        tm["moveset_typed"] = typed
-
-    for fight in result.get("fights", []):
-        for bm in fight.get("boss_team", []):
-            bm["sprite"] = species_to_sprite(bm.get("species", "")) + ".png"
-        for plan in fight.get("plans", []):
-            prev_player = plan.get("lead", "")
-            for step in plan.get("steps", []):
-                step["player_sprite"] = species_to_sprite(step.get("player", "")) + ".png"
-                boss_str = step.get("boss", "")
-                boss_sp = boss_str.rsplit(" Lv", 1)[0] if " Lv" in boss_str else boss_str
-                step["boss_sprite"] = species_to_sprite(boss_sp) + ".png"
-                action = step.get("action", "")
-                is_switch = "switch" in action.lower() or "pivot" in action.lower()
-                if is_switch and prev_player != step.get("player", ""):
-                    step["prev_player_sprite"] = species_to_sprite(prev_player) + ".png"
-                    step["prev_player"] = prev_player
-                prev_player = step.get("player", "")
-
-    result["boss_names"] = boss_names
-    return jsonify(result)
+    return jsonify(_run_prep(state, run_state, player_starter, boss_names))
 
 
 @bp.route("/api/boss_prep_stream")
 def api_boss_prep_stream():
     """SSE endpoint — streams progress events then final result for boss_prep."""
-    from analysis.e4_prep import compute_boss_prep
     from core.game_logic import get_remaining_bosses
-    from core.pokemon_data import MOVE_DATA as _MD2
 
-    state, run_state, max_level, current_boss, _, player_starter = load_state_full()
+    state, run_state, max_level, current_boss, _, player_starter = load_living_state()
     if not state["party"]:
         def _err():
             yield f"data: {json.dumps({'type': 'error', 'message': 'No party data'})}\n\n"
@@ -259,14 +250,7 @@ def api_boss_prep_stream():
 
     def run():
         try:
-            result = compute_boss_prep(
-                party=state["party"],
-                pc=state.get("pc", []),
-                starter=player_starter or "",
-                run_state=run_state,
-                boss_names=boss_names,
-                progress_cb=progress_cb,
-            )
+            result = _run_prep(state, run_state, player_starter, boss_names, progress_cb)
             q.put(("result", result))
         except Exception as exc:
             q.put(("error", str(exc)))
@@ -291,31 +275,6 @@ def api_boss_prep_stream():
                 if "error" in result:
                     yield f"data: {json.dumps({'type': 'error', 'message': result['error']})}\n\n"
                     break
-                # Enrich with sprites and typed moves
-                for tm in result.get("team", []):
-                    tm["sprite"] = species_to_sprite(tm["species"]) + ".png"
-                    typed = []
-                    for mv in tm.get("moves", []):
-                        mi = _MD2.get(mv)
-                        typed.append({"name": mv, "type": mi[0] if mi else "Normal"})
-                    tm["moveset_typed"] = typed
-                for fight in result.get("fights", []):
-                    for bm in fight.get("boss_team", []):
-                        bm["sprite"] = species_to_sprite(bm.get("species", "")) + ".png"
-                    for plan in fight.get("plans", []):
-                        prev_player = plan.get("lead", "")
-                        for s in plan.get("steps", []):
-                            s["player_sprite"] = species_to_sprite(s.get("player", "")) + ".png"
-                            boss_str = s.get("boss", "")
-                            boss_sp = boss_str.rsplit(" Lv", 1)[0] if " Lv" in boss_str else boss_str
-                            s["boss_sprite"] = species_to_sprite(boss_sp) + ".png"
-                            action = s.get("action", "")
-                            is_switch = "switch" in action.lower() or "pivot" in action.lower()
-                            if is_switch and prev_player != s.get("player", ""):
-                                s["prev_player_sprite"] = species_to_sprite(prev_player) + ".png"
-                                s["prev_player"] = prev_player
-                            prev_player = s.get("player", "")
-                result["boss_names"] = boss_names
                 yield f"data: {json.dumps({'type': 'done', 'pct': 100, 'result': result})}\n\n"
                 break
 
@@ -359,7 +318,7 @@ def api_learnable_moves():
     move_tutors = registry.move_tutors()
 
     # Find the party mon to get current moves
-    state, *_ = load_state_full()
+    state, run_state, *_ = load_living_state()
     current_moves = []
     for mon in state["party"]:
         if mon["species"] == species and not mon.get("is_egg"):
@@ -383,7 +342,6 @@ def api_learnable_moves():
 
     # TM moves
     tm_moves = []
-    run_state = state.get("_run_state") or {}
     used_tm_moves = get_used_tm_moves(run_state)
     for move_name in tm_compat.get(species, []):
         if move_name in current_set:
@@ -459,7 +417,7 @@ def api_what_if_move():
     from core.game_logic import BOSSES, get_next_boss, get_remaining_bosses
     from core.pokemon_data import MOVE_DATA
 
-    state, run_state, max_level, boss_name, boss_data, player_starter = load_state_full()
+    state, run_state, max_level, boss_name, boss_data, player_starter = load_living_state()
 
     # Find the mon in party
     mon = None

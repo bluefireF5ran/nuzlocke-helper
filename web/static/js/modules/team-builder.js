@@ -27,8 +27,8 @@ export async function loadTeamBuilder() {
   const data = await safeApi("/api/dashboard");
   if (!data) return;
 
-  _tbParty = (data.party || []).map(m => ({ ...m }));
-  _tbPC = (data.pc || []).map(m => ({ ...m }));
+  _tbParty = (data.party || []).filter(m => !m.dead).map(m => ({ ...m }));
+  _tbPC = (data.pc || []).filter(m => !m.dead).map(m => ({ ...m }));
 
   renderTeamBuilderSlots(partyContainer);
   if (_tbPC.length > 0) {

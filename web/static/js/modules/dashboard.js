@@ -100,7 +100,7 @@ export async function loadDashboard() {
   if (data.pc.length === 0) {
     pcGrid.innerHTML = '<div class="empty-msg">No Pokémon in PC</div>';
   } else {
-    data.pc.forEach(m => pcGrid.append(monCard(m, { tag: "PC" })));
+    data.pc.forEach(m => pcGrid.append(monCard(m, { tag: m.dead ? "DEAD" : "PC" })));
   }
 
   // Graveyard (cache for slide-out panel)
@@ -266,7 +266,7 @@ async function renderRunSummary(dashboardData) {
 
   const party = dashboardData.party || [];
   const pc = dashboardData.pc || [];
-  const allMons = [...party, ...pc];
+  const allMons = [...party, ...pc].filter(m => !m.dead);
   const deaths = dashboardData.graveyard || [];
   const badges = dashboardData.badge_count || dashboardData.badges || 0;
 
