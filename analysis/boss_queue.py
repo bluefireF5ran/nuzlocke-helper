@@ -144,7 +144,8 @@ def _best_change(plan, candidates, uses):
     for key in plan.party:
         moves = plan.movesets[key]
         for move, info in candidates[key].items():
-            if move in moves or uses.get(move, 99) <= 0:
+            spent = info["source"] != "levelup" and uses.get(move, 99) <= 0
+            if move in moves or spent:
                 continue
             if len(moves) < 4:
                 options = [(None, moves + [move])]

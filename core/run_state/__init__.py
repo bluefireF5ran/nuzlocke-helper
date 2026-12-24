@@ -9,6 +9,7 @@ from core.run_state._core import get_boss_notes
 from core.run_state._core import get_team_history
 from core.run_state._core import get_undo_count
 from core.run_state._core import get_used_tm_moves
+from core.run_state._core import mon_identity
 from core.run_state._core import load_state
 from core.run_state._core import mark_item_collected
 from core.run_state._core import mark_tm_used
@@ -30,6 +31,7 @@ __all__ = [
     "get_team_history",
     "get_undo_count",
     "get_used_tm_moves",
+    "mon_identity",
     "load_state",
     "mark_item_collected",
     "mark_tm_used",

@@ -619,6 +619,7 @@ def api_bosses():
             "doubles": data.get("doubles", False),
             "team": team,
             "defeated": name in defeated_bosses,
+            "next": name == boss_name,
         })
     # Append E4 Gauntlet if present in the matchup cache
     try:

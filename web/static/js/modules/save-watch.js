@@ -5,6 +5,7 @@
 import { $ } from "./utils.js";
 import { api, showToast } from "./api.js";
 import { resetAndReloadAll } from "./state.js";
+import { showSuggestions } from "./suggestions.js";
 
 let _saveWatchTimer = null;
 let _lastSaveMtime = 0;
@@ -29,16 +30,6 @@ export function startSaveWatch(intervalMs = 5000) {
       _lastSaveMtime = data.mtime;
     } catch (e) { /* silently ignore polling errors */ }
   }, intervalMs);
-}
-
-// The server moves its baseline on every reload, so this is the only moment
-// these changes can be shown.
-function showSuggestions(suggestions = {}) {
-  const names = list => (list || []).map(m => `${m.species} Lv ${m.level}`).join(", ");
-  const gone = names(suggestions.potential_deaths);
-  const caught = names(suggestions.potential_encounters);
-  if (gone) showToast(`☠ No longer in the save: ${gone}. If it died, record it in the Graveyard.`, "warning", true);
-  if (caught) showToast(`New Pokémon: ${caught}. Claim its route in Routes.`, "info", true);
 }
 
 export function stopSaveWatch() {

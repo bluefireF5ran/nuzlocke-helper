@@ -14,7 +14,7 @@ from functools import lru_cache
 from core.game_logic import (
     BOSSES, ENCOUNTERS, ENCOUNTER_MET_IDS, GYM_LEADERS, HELD_ITEMS, HM_MOVES,
     KEY_ITEM_PROGRESSION, LEARNSETS, ROUTE_PROGRESSION, STARTER_FAMILIES, TMS,
-    TM_COMPAT, WATER_ENCOUNTERS, detect_player_starter,
+    TM_COMPAT, WATER_ENCOUNTERS, detect_player_starter, get_next_boss,
     get_accessible_encounters, get_rival_starter,
 )
 from core.game_registry import registry
@@ -278,20 +278,20 @@ def _exact_profile(name, entry, iv):
 
 # ── Run position ─────────────────────────────────────────────────────────────
 
-def _next_boss_index(state):
-    """Index in BOSSES of the next fight, from levels and bounded by badges."""
+def _next_boss_index(state, defeated=()):
+    """Index in BOSSES of the next fight, the same one every other panel uses."""
     names = list(BOSSES)
     top = max((m.get("level", 0) for m in state.get("party", [])
                if not m.get("is_egg")), default=0)
-    by_level = next((i for i, n in enumerate(names)
-                     if top <= BOSSES[n]["level_cap"]), None)
+    badges = state.get("badges", 0) or 0
+    boss_name, _data = get_next_boss(top, badges, defeated)
+    if boss_name:
+        return names.index(boss_name)
+    # Over every cap that is left: first fight not known to be over
     leaders = [names.index(g) for g in GYM_LEADERS if g in names]
-    beaten = min(state.get("badges", 0) or 0, len(leaders))
-    low = min(max(leaders[:beaten], default=-1) + 1, len(names) - 1)
-    if by_level is None:
-        return low
-    high = leaders[beaten] if beaten < len(leaders) else len(names) - 1
-    return min(max(by_level, low), max(high, low))
+    start = max(leaders[:min(badges, len(leaders))], default=-1) + 1
+    return next((i for i in range(start, len(names)) if names[i] not in defeated),
+                len(names) - 1)
 
 
 def _open_stage(boss_index):
@@ -336,6 +336,13 @@ def _split_dead(state, run_state):
             dead.add(id(found))
             by_grave[i] = found
     return mons, dead, by_grave
+
+
+def living_state(state, run_state):
+    """Copy of *state* without the mons recorded as dead (often kept in a box)."""
+    _mons, dead, _graves = _split_dead(state, run_state or {})
+    return {**state, "party": [m for m in state.get("party", []) if id(m) not in dead],
+            "pc": [m for m in state.get("pc") or [] if id(m) not in dead]}
 
 
 def _resolve_dead(mons, dead_ids, by_grave, graveyard, species, level, pid, grave_index):
@@ -677,6 +684,13 @@ def _chances(route, grass, water, allowed):
     return out
 
 
+def _static_is_open(species, boss_index):
+    """True only if the gift list says this static mon is available by then."""
+    names = list(BOSSES)
+    return any(g.get("pokemon") == species and g.get("when") in names
+               and names.index(g["when"]) <= boss_index for g in registry.gifts() or [])
+
+
 def _wild_candidates(state, run_state, boss_index, owned, cap, *args):
     """Best family per open route, honouring dupes, versions and key items."""
     routes, items = _open_stage(boss_index)
@@ -690,6 +704,9 @@ def _wild_candidates(state, run_state, boss_index, owned, cap, *args):
         if route in used:
             continue
         grass, water, _methods = get_accessible_encounters(route, items)
+        locked = {sp for sp in ENCOUNTERS.get(route, {}).get("static", [])
+                  if not _static_is_open(sp, boss_index)}
+        grass = [sp for sp in grass if sp not in locked]
         pool = dict.fromkeys(list(grass) + [sp for sp, _ in water])
         if not pool or set(pool) <= starters:
             continue  # Nothing to catch, or the entry is the starter choice
@@ -907,16 +924,18 @@ def compute_death_recovery(state, run_state, species=None, level=None, pid=None,
     team = [m for m in alive if id(m) in party_ids]
 
     names = list(BOSSES)
+    defeated = set(run_state.get("defeated_trainers") or ()) - {boss_name}
     if boss_name:
         if boss_name not in BOSSES:
             raise RecoveryError(f"Unknown boss: {boss_name}")
         first = names.index(boss_name)
     else:
-        first = _next_boss_index(state)
+        first = _next_boss_index(state, defeated)
     starter = detect_player_starter(
         {"party": mons, "pc": graveyard + (state.get("pc") or [])})
     bosses = []
-    for n in names[first:first + UPCOMING_BOSSES]:
+    upcoming = [n for n in names[first:] if n not in defeated] or names[first:]
+    for n in upcoming[:UPCOMING_BOSSES]:
         foes, data = _boss_mons(BOSSES[n], starter)
         if foes:
             bosses.append({"name": n, "cap": BOSSES[n]["level_cap"], "mons": foes,

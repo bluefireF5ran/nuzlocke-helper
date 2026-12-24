@@ -337,6 +337,8 @@ def record_death(run_state, species, level=None, cause=None, sav_path=None,
     for key in ("pid", "otid", "met_location_name", "nature", "ability", "item",
                 "moves", "ivs", "evs"):
         value = (mon or {}).get(key)
+        if key == "pid" and not value:
+            value = (mon or {}).get("pv")
         if value:
             entry[key] = copy.deepcopy(value)
     if level is not None:

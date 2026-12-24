@@ -23,6 +23,8 @@ def read_save(sav_path, game_id=None):
     """Read a save and give its names the spelling used by the game data."""
     state = _read_raw_save(sav_path, game_id)
     for mon in state.get("party", []) + state.get("pc", []):
+        if mon.get("pv") and not mon.get("pid"):
+            mon["pid"] = mon["pv"]  # the Python Gen 3 parser uses another name
         mon["species"] = canonical_species(mon.get("species"))
         if mon.get("moves"):
             mon["moves"] = [canonical_move(m) for m in mon["moves"]]

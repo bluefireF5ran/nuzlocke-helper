@@ -11,6 +11,7 @@ export const state = {
   currentBoss: null,
   graveyardData: null,
   lastPartyData: [],
+  missingMons: [],  // left the save, not recorded as dead yet
   prepBossList: [],
   deepEncounterAbort: null,
   _partyTiers: null,

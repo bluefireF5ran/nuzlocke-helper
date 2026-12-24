@@ -2,6 +2,7 @@
    Nuzlocke Helper — Encounter Tracker & Route Management
    ═══════════════════════════════════════════════════════════════════ */
 
+import { loadRoutePlan } from "../route-plan.js";
 import { $ } from "../utils.js";
 import { spriteUrl, speciesNameToSprite } from "../utils.js";
 import { api, showToast } from "../api.js";
@@ -619,6 +620,13 @@ async function loadProgression() {
 // ── Route Claiming Actions ──────────────────────────────────────────────────
 // These are attached to window in the entry point for inline onclick handlers.
 
+function refreshAfterClaim() {
+  state.resetTab("tracker");
+  state.resetTab("history");  // viability counts the encounters left
+  loadTracker();
+  loadRoutePlan($("#route-plan-boss")?.value);
+}
+
 export async function claimRoute(route, btn) {
   const input = btn.parentElement.querySelector(".claim-input");
   const species = (input && input.value.trim()) || null;
@@ -630,8 +638,7 @@ export async function claimRoute(route, btn) {
     body: JSON.stringify({ route, species }),
   });
   showToast(`Route claimed: ${species} on ${route}`, "success");
-  state.resetTab("tracker");
-  loadTracker();
+  refreshAfterClaim();
 }
 
 export async function skipRoute(route, btn) {
@@ -642,6 +649,5 @@ export async function skipRoute(route, btn) {
     body: JSON.stringify({ route, species: null }),
   });
   showToast(`Route skipped: ${route}`, "warning");
-  state.resetTab("tracker");
-  loadTracker();
+  refreshAfterClaim();
 }

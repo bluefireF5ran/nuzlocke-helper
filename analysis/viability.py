@@ -8,7 +8,7 @@ never assumed, so the late game reads as a floor and not as a forecast.
 from __future__ import annotations
 
 from analysis.boss_queue import _candidates, machine_sources
-from analysis.death_recovery import _open_stage, _split_dead, _used_routes
+from analysis.death_recovery import _open_stage, _used_routes, living_state
 from analysis.matchup_eval import (
     best_duel, boss_key, build_payload, clean_moves, fetch_matchups, roster_entries,
 )
@@ -230,10 +230,8 @@ def build_viability(state, run_state, next_boss, starter):
     names = remaining_bosses(next_boss, run_state.get("defeated_trainers", ()))
     if not names:
         return None
-    _mons, dead, _graves = _split_dead(state, run_state)
-    party = [m for m in state.get("party", []) if id(m) not in dead]
-    box = [m for m in state.get("pc") or [] if id(m) not in dead]
-    entries = roster_entries(party, box)
+    alive = living_state(state, run_state)
+    entries = roster_entries(alive["party"], alive["pc"])
     badges = state.get("badges", 0)
 
     tables = [_boss_table(entries, n, starter, state.get("bag"), _badges_before(n, badges),

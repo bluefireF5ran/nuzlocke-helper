@@ -11,6 +11,7 @@ from __future__ import annotations
 import re
 
 from analysis.encounter_evaluator import _get_special_evolutions
+from analysis.death_recovery import living_state
 from analysis.encounter_tracker import (
     _build_boss_badge_groups, _build_evo_families, build_encounter_tracker,
     calc_species_name, key_item_stages, resolve_species,
@@ -399,6 +400,10 @@ def _describe(option, pools, now):
 def _used_areas(state, run_state):
     """{area: reason} for areas whose encounter is already spent."""
     used = {}
+    # A dead mon may have been released, but it still spent its area
+    owner = state.get("player_otid", 0)
+    graves = [{"otid": owner, **g} for g in run_state.get("graveyard", []) if g.get("species")]
+    state = {**state, "pc": (state.get("pc") or []) + graves}
     for route, mon in build_encounter_tracker(state)["route_status"].items():
         if mon:
             used[route] = f"caught {mon['species']}"
@@ -653,7 +658,8 @@ def plan_routes(state, run_state, boss_name, starter=None, horizon=HORIZON):
     candidates = {sp for options in open_areas.values() for o in options
                   if o["stage"] < end for sp in o["species"]}
     candidates |= {t["species"] for t in trades if t["stage"] < end}
-    evaluator = _Evaluator(state.get("party", []), state.get("pc", []),
+    alive = living_state(state, run_state)
+    evaluator = _Evaluator(alive["party"], alive["pc"],
                            order[start:start + horizon], starter, badges, now)
     evaluator.prepare(sorted(sp for sp in candidates if resolve_species(sp) in SPECIES_DATA))
     pools = _Pools(evaluator, families, owned, now)

@@ -130,7 +130,10 @@ export function switchTab(target) {
   if (target === "dashboard" && !state.isLoaded("dashboard")) TAB_LOADERS.dashboard?.();
   if (target === "battle"    && !state.isLoaded("battle"))     TAB_LOADERS.battle?.();
   if (target === "routes"    && !state.isLoaded("routes"))     TAB_LOADERS.routes?.();
-  if (target === "team"      && !state.isLoaded("team"))       TAB_LOADERS.team?.();
+  if (target === "team") {
+    if (state.isLoaded("team")) loadSubTab($(".sub-tab.active")?.dataset.sub);
+    else TAB_LOADERS.team?.();
+  }
   if (target === "resources" && !state.isLoaded("resources"))  TAB_LOADERS.resources?.();
 }
 
@@ -139,6 +142,7 @@ export function switchTab(target) {
 export async function loadTeamTab() {
   state.markLoaded("team");
   TAB_LOADERS.teambuilder?.();
+  loadSubTab($(".sub-tab.active")?.dataset.sub);
 }
 
 export async function loadResourcesTab() {
@@ -313,6 +317,18 @@ export function initPanelButtons() {
 
 // ── Sub-toggle (Team tab sub-tabs) ──────────────────────────────────────────
 
+/** Load the data of a Team sub-tab unless it is already up to date. */
+function loadSubTab(sub) {
+  if (sub === "team-coverage" && !state.isLoaded("coverage")) TAB_LOADERS.coverage?.();
+  if (sub === "team-evolution" && !state.isLoaded("evolution")) TAB_LOADERS.evolution?.();
+  if (sub === "team-hm" && !state.isLoaded("hmplanner")) TAB_LOADERS.hmplanner?.();
+  if (sub === "team-exp" && !state.isLoaded("grinding")) TAB_LOADERS.grinding?.();
+  if (sub === "team-exp" && !state.isLoaded("expvalue")) { TAB_LOADERS.expvalue?.(); TAB_LOADERS.value?.(); }
+  if (sub === "team-e4prep" && !state.isLoaded("e4prep")) TAB_LOADERS.e4prep?.();
+  if (sub === "team-planner" && !state.isLoaded("moveplanner")) TAB_LOADERS.moveplanner?.();
+  if (sub === "value" && !state.isLoaded("value")) TAB_LOADERS.value?.();
+}
+
 export function initSubTabs() {
   $$(".sub-tab").forEach(btn => {
     btn.addEventListener("click", () => {
@@ -321,14 +337,7 @@ export function initSubTabs() {
       btn.classList.add("active");
       const sub = btn.dataset.sub;
       $(`#sub-${sub}`).classList.add("active");
-      if (sub === "team-coverage" && !state.isLoaded("coverage")) TAB_LOADERS.coverage?.();
-      if (sub === "team-evolution" && !state.isLoaded("evolution")) TAB_LOADERS.evolution?.();
-      if (sub === "team-hm" && !state.isLoaded("hmplanner")) TAB_LOADERS.hmplanner?.();
-      if (sub === "team-exp" && !state.isLoaded("grinding")) TAB_LOADERS.grinding?.();
-      if (sub === "team-exp" && !state.isLoaded("expvalue")) { TAB_LOADERS.expvalue?.(); TAB_LOADERS.value?.(); }
-      if (sub === "team-e4prep" && !state.isLoaded("e4prep")) TAB_LOADERS.e4prep?.();
-      if (sub === "team-planner" && !state.isLoaded("moveplanner")) TAB_LOADERS.moveplanner?.();
-      if (sub === "value" && !state.isLoaded("value")) TAB_LOADERS.value?.();
+      loadSubTab(sub);
     });
   });
 }

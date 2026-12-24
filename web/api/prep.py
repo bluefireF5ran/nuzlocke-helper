@@ -3,6 +3,7 @@ from flask import Blueprint, jsonify, request
 
 from analysis.boss_queue import build_boss_queue
 from analysis.switch_in import build_switch_table
+from analysis.death_recovery import living_state
 from core.game_logic import BOSSES
 from web.helpers import api_error, load_state_full, species_to_sprite
 
@@ -19,6 +20,7 @@ def _context():
         boss_name, boss_data = wanted, BOSSES[wanted]
     if not boss_data:
         return None, api_error("No upcoming boss. Choose one.", 404)
+    state = living_state(state, run_state)
     if not state["party"]:
         return None, api_error("No party found in the save", 404)
     return (state, run_state, boss_name, boss_data, starter), None

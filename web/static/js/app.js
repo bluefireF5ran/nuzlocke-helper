@@ -8,7 +8,7 @@
 import { state, TAB_LOADERS, resetAndReloadAll } from "./modules/state.js";
 import { switchTab, loadTeamTab, loadResourcesTab,
          initKeyboardShortcuts, initTabClickHandlers, initPanelButtons,
-         initSubTabs, toggleAdvancedAnalysis } from "./modules/ui/index.js";
+         initSubTabs, closePanel, closeAllPanels, toggleAdvancedAnalysis } from "./modules/ui/index.js";
 
 // ── Feature modules ─────────────────────────────────────────────────────────
 import { loadDashboard } from "./modules/dashboard.js";
@@ -69,6 +69,8 @@ window.skipRoute = skipRoute;
 window.toggleCollect = toggleCollect;
 window.runBossAnalysis = runBossAnalysis;
 window.switchTab = switchTab;
+window.closePanel = closePanel;
+window.closeAllPanels = closeAllPanels;
 window.toggleAdvancedAnalysis = toggleAdvancedAnalysis;
 
 // ── Initialize UI event listeners ───────────────────────────────────────────

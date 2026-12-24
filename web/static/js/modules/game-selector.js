@@ -4,7 +4,8 @@
 
 import { $ } from "./utils.js";
 import { api, showToast } from "./api.js";
-import { resetAndReloadAll } from "./state.js";
+import { state, resetAndReloadAll } from "./state.js";
+import { showSuggestions } from "./suggestions.js";
 
 // ── Game Selector ───────────────────────────────────────────────────────────
 
@@ -81,6 +82,7 @@ export function initGameSelectorEvents() {
       });
       // Reset all cached state and apply new game theme
       applyGameTheme(gameId);
+      state.missingMons = [];
       resetAndReloadAll();
     } finally {
       $("#game-select").disabled = false;
@@ -96,7 +98,8 @@ export function initGameSelectorEvents() {
     $("#btn-reload").disabled = true;
     $("#btn-reload").textContent = "⟳ Reloading...";
     try {
-      await fetch("/api/reload", { method: "POST", cache: "no-store" }).then(r => r.json());
+      const reload = await fetch("/api/reload", { method: "POST", cache: "no-store" }).then(r => r.json());
+      showSuggestions(reload.suggestions);
       // Reset all loaded flags
       resetAndReloadAll();
       showToast("Save reloaded successfully", "success");

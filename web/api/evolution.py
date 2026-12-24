@@ -2,6 +2,7 @@
 
 from flask import Blueprint, jsonify, request
 
+from analysis.death_recovery import living_state
 from analysis.evolution_timing import analyze_evolutions
 from core.game_logic import BOSSES
 from web.helpers import api_error, load_state_full, species_to_sprite
@@ -18,6 +19,7 @@ def api_evolution():
         if target not in BOSSES:
             return api_error(f"Unknown boss: {target}", 404)
         boss_name, boss_data = target, BOSSES[target]
+    state = living_state(state, run_state)
     if not state["party"] and not state.get("pc"):
         return api_error("No Pokemon in the save", 404)
 

@@ -10,7 +10,7 @@ from core.game_registry import registry
 from core.run_state import (
     claim_encounter, record_death, mark_item_collected,
     set_boss_note, get_boss_notes, undo_last, get_undo_count,
-    snapshot_team, detect_changes,
+    snapshot_team, detect_changes, mon_identity,
 )
 
 import config
@@ -151,9 +151,25 @@ def api_auto_detect():
     return jsonify({"suggestions": suggestions})
 
 
+def _from_history(run_state, living, species, level, pid):
+    """Last known data of a mon that left the save, or None."""
+    present = {mon_identity(m) for m in living}
+    for snapshot in reversed(run_state.get("team_history", [])):
+        for mon in (snapshot.get("party") or []) + (snapshot.get("pc") or []):
+            if mon.get("species") != species or mon_identity(mon) in present:
+                continue
+            if mon.get("pid") == pid if pid else level in (None, mon.get("level")):
+                return mon
+    return None
+
+
 @bp.route("/api/death", methods=["POST"])
 def api_death():
-    """Record a Pokemon death."""
+    """Record a Pokemon death. Body: {species, level, cause, pid, missing}.
+
+    *missing* means the mon is no longer in the save, so its data is taken from
+    the team history and never from a living mon of the same species.
+    """
     body = request.get_json(force=True)
     species = body.get("species", "").strip()
     if not species:
@@ -166,11 +182,19 @@ def api_death():
     state, run_state, *_ = load_state_full()
 
     all_mons = state["party"] + state.get("pc", [])
-    # Tell mons of the same species apart: by PID if given, else by level
-    same = [m for m in all_mons if m["species"] == species]
-    found = (next((m for m in same if pid and m.get("pid") == pid), None)
-             or next((m for m in same if m.get("level") == level), None)
-             or (same[0] if same else None))
+    found = None
+    if not body.get("missing"):
+        # Tell mons of the same species apart: by PID if given, else by level
+        same = [m for m in all_mons if m["species"] == species]
+        if pid:
+            found = next((m for m in same if m.get("pid") == pid), None)
+        elif same:
+            found = next((m for m in same if m.get("level") == level), same[0])
+    if not found and (pid or body.get("missing")):
+        found = _from_history(run_state, all_mons, species, level, pid)
+        if not found:  # boxed mons only stay in the latest snapshot
+            found = {k: body[k] for k in ("pid", "met_location", "met_level")
+                     if isinstance(body.get(k), int)}
     types = found.get("types", []) if found else []
     if not types:
         sp_data = SPECIES_DATA.get(species)

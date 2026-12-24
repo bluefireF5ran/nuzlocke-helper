@@ -87,7 +87,7 @@ export async function loadBossList() {
   sel.innerHTML = "";
   const regular = bosses.filter(b => !b.is_gauntlet);
   const gauntlet = bosses.filter(b => b.is_gauntlet);
-  let firstUndefeated = null;
+  let lastUndefeated = null;
   regular.forEach(b => {
     const opt = document.createElement("option");
     opt.value = b.name;
@@ -95,7 +95,7 @@ export async function loadBossList() {
     opt.textContent = `${prefix}${b.name} (Cap ${b.level_cap})`;
     if (b.defeated) opt.classList.add("boss-option-defeated");
     if (b.name === state.currentBoss) opt.selected = true;
-    if (!b.defeated && !firstUndefeated) firstUndefeated = b.name;
+    if (!b.defeated) lastUndefeated = b.name;
     sel.append(opt);
   });
   if (gauntlet.length) {
@@ -110,8 +110,10 @@ export async function loadBossList() {
       sel.append(opt);
     });
   }
-  if (!state.currentBoss && firstUndefeated) {
-    sel.value = firstUndefeated;
+  // The dashboard may not have answered yet: the server marks the next boss too
+  if (!state.currentBoss) {
+    const next = regular.find(b => b.next)?.name || lastUndefeated;
+    if (next) sel.value = next;
   }
   document.dispatchEvent(new CustomEvent("boss-selected"));
 }

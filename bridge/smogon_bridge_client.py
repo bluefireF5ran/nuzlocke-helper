@@ -52,7 +52,10 @@ class _BridgeServer:
         with self._lock:
             for attempt in (1, 2):
                 if self._proc is None or self._proc.poll() is not None:
-                    self._start()
+                    try:
+                        self._start()
+                    except OSError as exc:
+                        raise RuntimeError(f"Node.js could not be started: {exc}") from exc
                 try:
                     self._proc.stdin.write(payload + "\n")
                     self._proc.stdin.flush()

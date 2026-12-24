@@ -5,7 +5,7 @@
 import { $ } from "./utils.js";
 import { esc, spriteUrl } from "./utils.js";
 import { api, showToast } from "./api.js";
-import { state } from "./state.js";
+import { state, resetAndReloadAll } from "./state.js";
 import { loadRecovery } from "./recovery.js";
 
 // ── Death Statistics Rendering ──────────────────────────────────────────────
@@ -130,6 +130,15 @@ export function initDeathModal() {
       if (m.pid) opt.dataset.pid = m.pid;
       sel.append(opt);
     });
+    state.missingMons.forEach((m, i) => {
+      const opt = document.createElement("option");
+      opt.value = m.species;
+      opt.textContent = `${m.species} (Lv ${m.level}) — no longer in the save`;
+      opt.dataset.level = m.level;
+      opt.dataset.missing = i;
+      if (m.pid) opt.dataset.pid = m.pid;
+      sel.append(opt);
+    });
     $("#death-cause").value = "";
     $("#death-modal").classList.add("active");
   });
@@ -144,6 +153,7 @@ export function initDeathModal() {
     if (!species) return;
     const level = select.selectedOptions[0]?.dataset.level;
     const pid = select.selectedOptions[0]?.dataset.pid;
+    const missing = select.selectedOptions[0]?.dataset.missing;
     const cause = $("#death-cause").value.trim();
 
     $("#btn-death-confirm").disabled = true;
@@ -151,7 +161,10 @@ export function initDeathModal() {
       method: "POST",
       headers: {"Content-Type": "application/json"},
       body: JSON.stringify({ species, cause, level: level ? parseInt(level) : null,
-                             pid: pid ? parseInt(pid) : null }),
+                             pid: pid ? parseInt(pid) : null,
+                             missing: missing !== undefined,
+                             met_location: state.missingMons[missing]?.met_location,
+                             met_level: state.missingMons[missing]?.met_level }),
     });
     $("#btn-death-confirm").disabled = false;
     if (result.error) {
@@ -161,10 +174,9 @@ export function initDeathModal() {
     $("#death-modal").classList.remove("active");
     showToast(`${species} recorded as deceased`, "warning");
 
-    // Refresh graveyard and dashboard
-    state.graveyardData = null;
-    state.resetTab("graveyard");
-    state.resetTab("dashboard");
+    if (missing !== undefined) state.missingMons.splice(Number(missing), 1);
+    // Every panel leaves dead mons out, so all of them are stale now
+    resetAndReloadAll();
     loadGraveyard(`grave:${result.graveyard.length - 1}`);
   });
 }
