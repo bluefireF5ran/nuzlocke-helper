@@ -12,6 +12,7 @@ from analysis.battle.matchup import (
     combat_damage, can_handle, can_handle_risky, hp_after_fight,
     voluntary_switch_dmg, get_hp, chip_info,
 )
+from core.boss_team import boss_key as make_boss_key
 from core.game_data import MOVE_EFFECTS
 from core.gen_mechanics import GEN
 from core.pokemon_data import SPECIES_DATA
@@ -78,7 +79,7 @@ def can_already_ohko(matchups, species, boss_species, boss_level):
     Uses the bridge-pre-calculated damage ranges from matchup data.
     Returns True if the best damaging move's min damage >= boss HP.
     """
-    boss_key = f"{boss_species}_Lv{boss_level}"
+    boss_key = make_boss_key(boss_species, boss_level)
     m = matchups.get(species, {}).get(boss_key)
     if not m:
         return False
@@ -690,7 +691,7 @@ def ai_next_boss(remaining_bosses, matchups, current_player):
     best_idx = 0
     best_dmg = -1
     for i, boss in enumerate(remaining_bosses):
-        b_key = f"{boss['species']}_Lv{boss['level']}"
+        b_key = make_boss_key(boss["species"], boss["level"])
         m = matchups.get(current_player, {}).get(b_key)
         if m and m.get("worst_incoming"):
             dmg = m["worst_incoming"]["damage_range"][1]

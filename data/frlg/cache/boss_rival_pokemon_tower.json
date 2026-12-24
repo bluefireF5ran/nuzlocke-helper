@@ -5,23 +5,14 @@
     {
       "species": "Clefable",
       "evolved": "Clefable",
-      "score": 283.6,
+      "score": 300.8,
       "best_moveset": [
         "Ice Beam",
         "Thunderbolt",
-        "Flamethrower",
-        "Frustration"
+        "Shadow Ball",
+        "Water Pulse"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Flamethrower",
-            "Return"
-          ],
-          "score": 283.6
-        },
         {
           "moves": [
             "Ice Beam",
@@ -29,49 +20,62 @@
             "Flamethrower",
             "Shadow Ball"
           ],
-          "score": 281.4
+          "score": 293.9
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Shadow Ball",
+            "Psychic"
+          ],
+          "score": 293.9
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Ice Beam",
-          "score": 74.0
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Water Pulse",
+          "score": 58.0
         },
         "Kadabra_Lv20": {
-          "best_move": "Frustration",
-          "score": 52.0
+          "best_move": "Shadow Ball",
+          "score": 48.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "Ice Beam",
+          "score": 33.4
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Water Pulse",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Ice Beam",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Thunderbolt",
+          "score": 67.0
         },
         "Exeggcute_Lv23": {
           "best_move": "Ice Beam",
-          "score": 67.0
+          "score": 63.0
         },
         "Gyarados_Lv22": {
           "best_move": "Thunderbolt",
-          "score": 80.0
+          "score": 76.0
         },
         "Charmeleon_Lv25": {
-          "best_move": "Frustration",
-          "score": 10.6
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Water Pulse",
+          "score": 52.9
         }
       },
       "variants_tested": 6,
@@ -79,85 +83,169 @@
       "tier": "S"
     },
     {
-      "species": "Mr. Mime",
-      "evolved": "Mr. Mime",
-      "score": 270.9,
+      "species": "Magikarp",
+      "evolved": "Gyarados",
+      "score": 298.2,
+      "best_moveset": [
+        "Ice Beam",
+        "Thunderbolt",
+        "Flamethrower",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Flamethrower",
+            "Frustration"
+          ],
+          "score": 298.2
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Flamethrower",
+            "Thrash"
+          ],
+          "score": 291.7
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Ice Beam",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Return",
+          "score": 58.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "Return",
+          "score": 48.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "Return",
+          "score": 28.8
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Ice Beam",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Thunderbolt",
+          "score": 67.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 76.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "Return",
+          "score": 49.8
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 4 Pokemon Center (500) (gift)",
+      "tier": "S"
+    },
+    {
+      "species": "Jolteon",
+      "evolved": "Jolteon",
+      "score": 293.9,
       "best_moveset": [
         "Thunderbolt",
-        "Psychic",
         "Shadow Ball",
-        "Reflect"
+        "Dig",
+        "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunderbolt",
-            "Psychic",
-            "Thief",
-            "Reflect"
+            "Shadow Ball",
+            "Dig",
+            "Return"
           ],
-          "score": 265.6
+          "score": 293.9
         },
         {
           "moves": [
             "Thunderbolt",
-            "Psychic",
             "Shadow Ball",
-            "Light Screen"
+            "Frustration",
+            "Growl"
           ],
-          "score": 244.9
+          "score": 293.9
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Thunderbolt",
-          "score": 74.0
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 58.0
         },
         "Kadabra_Lv20": {
           "best_move": "Shadow Ball",
-          "score": 52.0
+          "score": 48.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "Frustration",
+          "score": 22.2
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Thunderbolt",
+          "score": 67.0
         },
         "Exeggcute_Lv23": {
-          "best_move": "Psychic",
-          "score": 67.0
+          "best_move": "Thunderbolt",
+          "score": 63.0
         },
         "Gyarados_Lv22": {
           "best_move": "Thunderbolt",
-          "score": 77.9
+          "score": 76.0
         },
         "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Thunderbolt",
+          "score": 43.6
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 2 Gate (trade Abra) (gift)",
+      "first_route": "Celadon Mansion (stone)",
       "tier": "S"
     },
     {
       "species": "Golem",
       "evolved": "Golem",
-      "score": 266.6,
+      "score": 279.3,
       "best_moveset": [
         "Rock Throw",
         "Dig",
@@ -172,58 +260,62 @@
             "Flamethrower",
             "Frustration"
           ],
-          "score": 266.6
+          "score": 279.3
         },
         {
           "moves": [
-            "Attract",
+            "Rock Throw",
             "Dig",
             "Flamethrower",
-            "Return"
+            "Secret Power"
           ],
-          "score": 239.1
+          "score": 271.2
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Rock Throw",
-          "score": 74.0
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Rock Throw",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Rock Throw",
+          "score": 58.0
         },
         "Kadabra_Lv20": {
           "best_move": "Return",
-          "score": 52.0
+          "score": 48.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "Return",
+          "score": 9.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Rock Throw",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Flamethrower",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Return",
+          "score": 12.9
         },
         "Exeggcute_Lv23": {
           "best_move": "Flamethrower",
-          "score": 67.0
+          "score": 63.0
         },
         "Gyarados_Lv22": {
           "best_move": "Rock Throw",
-          "score": 73.6
+          "score": 76.0
         },
         "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Rock Throw",
+          "score": 67.0
         }
       },
       "variants_tested": 6,
@@ -231,453 +323,317 @@
       "tier": "S"
     },
     {
-      "species": "Jolteon",
-      "evolved": "Jolteon",
-      "score": 257.7,
+      "species": "Mr. Mime",
+      "evolved": "Mr. Mime",
+      "score": 276.5,
       "best_moveset": [
         "Thunderbolt",
-        "Shadow Ball",
-        "Dig",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Return",
-            "Growl"
-          ],
-          "score": 257.7
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Frustration",
-            "Growl"
-          ],
-          "score": 257.7
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Thunderbolt",
-          "score": 67.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 64.7
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Celadon Mansion (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Vaporeon",
-      "evolved": "Vaporeon",
-      "score": 254.8,
-      "best_moveset": [
-        "Ice Beam",
-        "Water Pulse",
-        "Shadow Ball",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Water Pulse",
-            "Shadow Ball",
-            "Dig"
-          ],
-          "score": 234.2
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Water Pulse",
-            "Shadow Ball",
-            "Return"
-          ],
-          "score": 234.2
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Ice Beam",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 67.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "Ice Beam",
-          "score": 61.8
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Celadon Mansion (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Magikarp",
-      "evolved": "Gyarados",
-      "score": 251.8,
-      "best_moveset": [
-        "Ice Beam",
-        "Thunderbolt",
-        "Flamethrower",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Flamethrower",
-            "Return"
-          ],
-          "score": 251.8
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Water Pulse",
-            "Frustration"
-          ],
-          "score": 251.8
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Ice Beam",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Frustration",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 67.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 58.8
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Moon Center ($500) (gift)",
-      "tier": "S"
-    },
-    {
-      "species": "Arcanine",
-      "evolved": "Arcanine",
-      "score": 251.4,
-      "best_moveset": [
-        "Flamethrower",
-        "Leer",
-        "Dig",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Bite",
-            "Dig",
-            "Frustration"
-          ],
-          "score": 232.0
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Bite",
-            "Dig",
-            "Return"
-          ],
-          "score": 232.0
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Flamethrower",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Frustration",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Flamethrower",
-          "score": 67.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "Frustration",
-          "score": 58.4
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 7 (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Flareon",
-      "evolved": "Flareon",
-      "score": 235.1,
-      "best_moveset": [
-        "Flamethrower",
-        "Shadow Ball",
-        "Growl",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Shadow Ball",
-            "Dig",
-            "Return"
-          ],
-          "score": 221.1
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Shadow Ball",
-            "Dig",
-            "Frustration"
-          ],
-          "score": 221.1
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Flamethrower",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Flamethrower",
-          "score": 67.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "Return",
-          "score": 42.1
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Celadon Mansion (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 231.3,
-      "best_moveset": [
-        "Ice Beam",
-        "Thunderbolt",
-        "Flamethrower",
+        "Psychic",
+        "Light Screen",
         "Shadow Ball"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Thunderbolt",
+            "Psychic",
+            "Thief",
+            "Light Screen"
+          ],
+          "score": 275.8
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Psychic",
+            "Thief",
+            "Shadow Ball"
+          ],
+          "score": 266.4
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Thunderbolt",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Psychic",
+          "score": 58.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "Shadow Ball",
+          "score": 48.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Psychic",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Psychic",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Thunderbolt",
+          "score": 67.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Psychic",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 76.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "Psychic",
+          "score": 13.6
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 2 (house, trade Abra) (gift)",
+      "tier": "S"
+    },
+    {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 264.6,
+      "best_moveset": [
+        "Ice Beam",
+        "Thunderbolt",
+        "Shadow Ball",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
             "Ice Beam",
             "Thunderbolt",
-            "Flamethrower",
-            "Frustration"
+            "Shadow Ball",
+            "Return"
           ],
-          "score": 229.2
+          "score": 264.6
         },
         {
           "moves": [
             "Ice Beam",
             "Thunderbolt",
-            "Flamethrower",
-            "Return"
+            "Shadow Ball",
+            "Water Pulse"
           ],
-          "score": 229.2
+          "score": 258.0
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Ice Beam",
-          "score": 74.0
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Frustration",
+          "score": 58.0
         },
         "Kadabra_Lv20": {
           "best_move": "Shadow Ball",
-          "score": 52.0
+          "score": 48.0
         },
-        "Exeggcute_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 67.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 38.3
-        },
-        "Charmeleon_Lv25": {
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Frustration",
+          "score": 61.0
         },
         "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Ice Beam",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Thunderbolt",
+          "score": 46.4
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 76.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "Frustration",
+          "score": 4.4
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 3 (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Raichu",
+      "evolved": "Raichu",
+      "score": 256.8,
+      "best_moveset": [
+        "Thunderbolt",
+        "Thief",
+        "Frustration",
+        "Thunder Wave"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thief",
+            "Return",
+            "Thunder Wave"
+          ],
+          "score": 256.8
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thief",
+            "Dig",
+            "Frustration"
+          ],
+          "score": 251.0
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Thunderbolt",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 58.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "Frustration",
+          "score": 41.2
         },
         "Ivysaur_Lv25": {
+          "best_move": "Frustration",
+          "score": 2.1
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Thief",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Thunderbolt",
+          "score": 26.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Thief",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 76.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Viridian Forest (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Nidoqueen",
+      "evolved": "Nidoqueen",
+      "score": 250.3,
+      "best_moveset": [
+        "Shadow Ball",
+        "Ice Beam",
+        "Thunderbolt",
+        "Dig"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Ice Beam",
+            "Thunderbolt",
+            "Flamethrower"
+          ],
+          "score": 248.7
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Ice Beam",
+            "Thunderbolt",
+            "Bite"
+          ],
+          "score": 248.7
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Ice Beam",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Dig",
+          "score": 58.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "Shadow Ball",
+          "score": 41.5
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "Ice Beam",
+          "score": 6.8
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Ice Beam",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Thunderbolt",
+          "score": 1.5
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 76.0
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -687,90 +643,94 @@
       "tier": "A"
     },
     {
-      "species": "Alakazam",
-      "evolved": "Alakazam",
-      "score": 225.0,
+      "species": "Ninetales",
+      "evolved": "Ninetales",
+      "score": 244.6,
       "best_moveset": [
-        "Psychic",
-        "Thief",
-        "Reflect",
-        "Shadow Ball"
+        "Flamethrower",
+        "Dig",
+        "Return",
+        "Will-O-Wisp"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Psychic",
-            "Thief",
-            "Light Screen",
-            "Reflect"
+            "Flamethrower",
+            "Dig",
+            "Frustration",
+            "Will-O-Wisp"
           ],
-          "score": 212.8
+          "score": 244.6
         },
         {
           "moves": [
-            "Psybeam",
-            "Thief",
-            "Reflect",
-            "Shadow Ball"
+            "Flamethrower",
+            "Dig",
+            "Will-O-Wisp",
+            "Secret Power"
           ],
-          "score": 209.1
+          "score": 208.7
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
-          "best_move": "Psychic",
-          "score": 74.0
+          "best_move": "Flamethrower",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Return",
+          "score": 58.0
         },
         "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 52.0
+          "best_move": "Return",
+          "score": 15.5
         },
-        "Exeggcute_Lv23": {
-          "best_move": "Thief",
-          "score": 67.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "Psychic",
-          "score": 32.0
-        },
-        "Charmeleon_Lv25": {
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Return",
+          "score": 61.0
         },
         "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Flamethrower",
+          "score": 61.0
         },
-        "Ivysaur_Lv25": {
+        "Wartortle_Lv25": {
+          "best_move": "Return",
+          "score": 43.4
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Flamethrower",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Return",
+          "score": 76.0
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 24 (trade)",
+      "first_route": "Route 7 (stone)",
       "tier": "A"
     },
     {
       "species": "Porygon",
       "evolved": "Porygon",
-      "score": 214.2,
+      "score": 241.9,
       "best_moveset": [
         "Ice Beam",
         "Thunderbolt",
         "Shadow Ball",
-        "Psychic"
+        "Frustration"
       ],
       "alt_movesets": [
         {
@@ -778,58 +738,62 @@
             "Ice Beam",
             "Thunderbolt",
             "Shadow Ball",
-            "Psybeam"
+            "Return"
           ],
-          "score": 214.2
+          "score": 241.9
         },
         {
           "moves": [
             "Ice Beam",
             "Thunderbolt",
             "Shadow Ball",
-            "Frustration"
+            "Thief"
           ],
-          "score": 214.2
+          "score": 234.3
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Ice Beam",
-          "score": 74.0
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Frustration",
+          "score": 58.0
         },
         "Kadabra_Lv20": {
           "best_move": "Shadow Ball",
-          "score": 52.0
+          "score": 41.1
         },
-        "Exeggcute_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 67.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 21.2
-        },
-        "Charmeleon_Lv25": {
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Frustration",
+          "score": 61.0
         },
         "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Ice Beam",
+          "score": 61.0
         },
-        "Ivysaur_Lv25": {
+        "Wartortle_Lv25": {
+          "best_move": "Thunderbolt",
+          "score": 12.2
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 76.0
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -839,73 +803,397 @@
       "tier": "A"
     },
     {
-      "species": "Ninetales",
-      "evolved": "Ninetales",
-      "score": 204.5,
+      "species": "Nidoking",
+      "evolved": "Nidoking",
+      "score": 239.6,
       "best_moveset": [
-        "Flamethrower",
-        "Dig",
-        "Return",
-        "Iron Tail"
+        "Shadow Ball",
+        "Ice Beam",
+        "Thunderbolt",
+        "Water Pulse"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
-            "Dig",
-            "Frustration",
-            "Iron Tail"
+            "Shadow Ball",
+            "Ice Beam",
+            "Thunderbolt",
+            "Dig"
           ],
-          "score": 204.5
+          "score": 234.9
         },
         {
           "moves": [
-            "Flamethrower",
-            "Dig",
-            "Return",
-            "Confuse Ray"
+            "Shadow Ball",
+            "Ice Beam",
+            "Thunderbolt",
+            "Rock Tomb"
           ],
-          "score": 204.5
+          "score": 233.3
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
-          "best_move": "Flamethrower",
-          "score": 74.0
+          "best_move": "Ice Beam",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Water Pulse",
+          "score": 58.0
         },
         "Kadabra_Lv20": {
-          "best_move": "Return",
-          "score": 52.0
+          "best_move": "Shadow Ball",
+          "score": 27.8
         },
-        "Exeggcute_Lv23": {
-          "best_move": "Flamethrower",
-          "score": 67.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "Return",
-          "score": 11.5
-        },
-        "Charmeleon_Lv25": {
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Water Pulse",
+          "score": 61.0
         },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv22": {
+          "best_move": "Ice Beam",
+          "score": 61.0
         },
         "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 76.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 3 (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Geodude",
+      "evolved": "Graveler",
+      "score": 222.7,
+      "best_moveset": [
+        "Rock Throw",
+        "Dig",
+        "Flamethrower",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Rock Throw",
+            "Dig",
+            "Flamethrower",
+            "Frustration"
+          ],
+          "score": 222.7
+        },
+        {
+          "moves": [
+            "Rock Throw",
+            "Dig",
+            "Flamethrower",
+            "Secret Power"
+          ],
+          "score": 216.2
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Rock Throw",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Rock Throw",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Rock Throw",
+          "score": 58.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "Return",
+          "score": 1.3
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Rock Throw",
+          "score": 61.0
+        },
         "Exeggcute_Lv22": {
+          "best_move": "Flamethrower",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Flamethrower",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Rock Throw",
+          "score": 76.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Mt. Moon",
+      "tier": "A"
+    },
+    {
+      "species": "Vaporeon",
+      "evolved": "Vaporeon",
+      "score": 220.7,
+      "best_moveset": [
+        "Ice Beam",
+        "Water Pulse",
+        "Shadow Ball",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Water Pulse",
+            "Shadow Ball",
+            "Dig"
+          ],
+          "score": 209.2
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Water Pulse",
+            "Shadow Ball",
+            "Frustration"
+          ],
+          "score": 209.2
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Ice Beam",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
           "best_move": "",
           "score": 0.0
         },
         "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Water Pulse",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Ice Beam",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Shadow Ball",
+          "score": 67.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Ice Beam",
+          "score": 76.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Celadon Mansion (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Flareon",
+      "evolved": "Flareon",
+      "score": 211.0,
+      "best_moveset": [
+        "Shadow Ball",
+        "Flamethrower",
+        "Growl",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Flamethrower",
+            "Dig",
+            "Return"
+          ],
+          "score": 195.5
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Flamethrower",
+            "Dig",
+            "Frustration"
+          ],
+          "score": 195.5
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Flamethrower",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 70.8
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Flamethrower",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Return",
+          "score": 53.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Flamethrower",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Return",
+          "score": 69.2
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Celadon Mansion (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Arcanine",
+      "evolved": "Arcanine",
+      "score": 208.2,
+      "best_moveset": [
+        "Flamethrower",
+        "Bite",
+        "Aerial Ace",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Flamethrower",
+            "Bite",
+            "Aerial Ace",
+            "Frustration"
+          ],
+          "score": 208.2
+        },
+        {
+          "moves": [
+            "Flamethrower",
+            "Bite",
+            "Aerial Ace",
+            "Secret Power"
+          ],
+          "score": 188.0
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Flamethrower",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 73.6
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Flamethrower",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Return",
+          "score": 39.6
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Flamethrower",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Return",
+          "score": 71.4
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -915,90 +1203,94 @@
       "tier": "A"
     },
     {
-      "species": "Raichu",
-      "evolved": "Raichu",
-      "score": 192.2,
+      "species": "Alakazam",
+      "evolved": "Alakazam",
+      "score": 204.4,
       "best_moveset": [
-        "Thunderbolt",
-        "Dig",
+        "Psychic",
+        "Shock Wave",
         "Thief",
-        "Thunder Wave"
+        "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
-            "Dig",
-            "Return",
-            "Thunder Wave"
+            "Psychic",
+            "Shock Wave",
+            "Shadow Ball",
+            "Light Screen"
           ],
-          "score": 188.2
+          "score": 192.8
         },
         {
           "moves": [
-            "Thunderbolt",
-            "Dig",
-            "Frustration",
-            "Thunder Wave"
+            "Psychic",
+            "Shock Wave",
+            "Thief",
+            "Light Screen"
           ],
-          "score": 188.2
+          "score": 190.6
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Thief",
-          "score": 66.2
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Psychic",
+          "score": 69.0
         },
         "Gyarados_Lv23": {
+          "best_move": "Psychic",
+          "score": 78.0
+        },
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
         },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
+        "Kadabra_Lv20": {
           "best_move": "",
           "score": 0.0
         },
         "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Psychic",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Thief",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Psychic",
+          "score": 26.3
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Thief",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Psychic",
+          "score": 68.8
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Viridian Forest (stone)",
+      "first_route": "Route 24 (trade)",
       "tier": "A"
     },
     {
-      "species": "Nidoqueen",
-      "evolved": "Nidoqueen",
-      "score": 187.2,
+      "species": "Clefairy",
+      "evolved": "Clefairy",
+      "score": 187.0,
       "best_moveset": [
         "Ice Beam",
         "Thunderbolt",
         "Flamethrower",
-        "Shadow Ball"
+        "Encore"
       ],
       "alt_movesets": [
         {
@@ -1006,148 +1298,76 @@
             "Ice Beam",
             "Thunderbolt",
             "Shadow Ball",
-            "Dig"
+            "Water Pulse"
           ],
-          "score": 187.2
+          "score": 166.2
         },
         {
           "moves": [
             "Ice Beam",
             "Thunderbolt",
             "Flamethrower",
-            "Bite"
+            "Water Pulse"
           ],
-          "score": 122.2
+          "score": 165.4
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Ice Beam",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 61.2
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "score": 69.0
         },
         "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
         },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
+        "Kadabra_Lv20": {
           "best_move": "",
           "score": 0.0
         },
         "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 2 Gate (trade Abra) (gift) (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Nidoking",
-      "evolved": "Nidoking",
-      "score": 178.3,
-      "best_moveset": [
-        "Ice Beam",
-        "Thunderbolt",
-        "Flamethrower",
-        "Shadow Ball"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Shadow Ball",
-            "Dig"
-          ],
-          "score": 178.3
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Flamethrower",
-            "Dig"
-          ],
-          "score": 107.1
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Ice Beam",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 52.3
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Thunderbolt",
+          "score": 61.0
         },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv22": {
+          "best_move": "Ice Beam",
+          "score": 61.0
         },
         "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 63.0
         },
-        "Ivysaur_Lv25": {
+        "Gyarados_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 76.0
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 2 Gate (trade Abra) (gift) (stone)",
+      "first_route": "Mt. Moon",
       "tier": "A"
     },
     {
       "species": "Spearow",
       "evolved": "Fearow",
-      "score": 169.8,
+      "score": 179.4,
       "best_moveset": [
-        "Fly",
+        "Aerial Ace",
         "Return",
         "Pursuit",
         "Growl"
@@ -1155,306 +1375,162 @@
       "alt_movesets": [
         {
           "moves": [
-            "Fly",
-            "Return",
-            "Frustration",
-            "Peck"
-          ],
-          "score": 169.8
-        },
-        {
-          "moves": [
-            "Fly",
+            "Aerial Ace",
             "Return",
             "Frustration",
             "Pursuit"
           ],
-          "score": 169.8
+          "score": 167.4
+        },
+        {
+          "moves": [
+            "Aerial Ace",
+            "Return",
+            "Peck",
+            "Pursuit"
+          ],
+          "score": 167.4
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Return",
-          "score": 74.0
+          "score": 69.0
         },
-        "Kadabra_Lv20": {
+        "Gyarados_Lv23": {
           "best_move": "Return",
-          "score": 52.0
+          "score": 79.0
         },
-        "Exeggcute_Lv23": {
-          "best_move": "Return",
-          "score": 43.8
-        },
-        "Gyarados_Lv22": {
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
         },
-        "Charmeleon_Lv25": {
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Return",
+          "score": 61.0
         },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv22": {
+          "best_move": "Return",
+          "score": 61.0
         },
         "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv23": {
+          "best_move": "Return",
+          "score": 63.0
         },
-        "Ivysaur_Lv25": {
+        "Gyarados_Lv22": {
+          "best_move": "Return",
+          "score": 36.2
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 22",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Squirtle",
       "evolved": "Wartortle",
-      "score": 168.9,
+      "score": 168.2,
       "best_moveset": [
         "Ice Beam",
-        "Water Pulse",
         "Bite",
-        "Frustration"
+        "Water Pulse",
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ice Beam",
-            "Water Pulse",
             "Bite",
-            "Return"
+            "Water Pulse",
+            "Frustration"
           ],
-          "score": 168.9
+          "score": 168.2
         },
         {
           "moves": [
             "Ice Beam",
-            "Water Pulse",
             "Bite",
+            "Water Pulse",
             "Dig"
           ],
-          "score": 134.7
+          "score": 159.6
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Ice Beam",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Frustration",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 42.9
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "score": 69.0
         },
         "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 32.9
+        },
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
         },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
+        "Kadabra_Lv20": {
           "best_move": "",
           "score": 0.0
         },
         "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Water Pulse",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Ice Beam",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "Return",
+          "score": 7.4
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Return",
+          "score": 24.1
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 6,
       "first_route": "Starter",
-      "tier": "A"
-    },
-    {
-      "species": "Geodude",
-      "evolved": "Graveler",
-      "score": 161.5,
-      "best_moveset": [
-        "Rock Throw",
-        "Dig",
-        "Flamethrower",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Throw",
-            "Dig",
-            "Flamethrower",
-            "Frustration"
-          ],
-          "score": 161.5
-        },
-        {
-          "moves": [
-            "Attract",
-            "Dig",
-            "Flamethrower",
-            "Return"
-          ],
-          "score": 155.2
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Rock Throw",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Return",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Flamethrower",
-          "score": 35.5
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Moon",
-      "tier": "B"
-    },
-    {
-      "species": "Drowzee",
-      "evolved": "Drowzee",
-      "score": 160.7,
-      "best_moveset": [
-        "Shadow Ball",
-        "Psychic",
-        "Return",
-        "Reflect"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Psychic",
-            "Return",
-            "Thief"
-          ],
-          "score": 68.0
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Psychic",
-            "Frustration",
-            "Thief"
-          ],
-          "score": 68.0
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Psychic",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Shadow Ball",
-          "score": 34.7
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 11",
       "tier": "B"
     },
     {
       "species": "Rattata",
       "evolved": "Raticate",
-      "score": 160.3,
+      "score": 165.5,
       "best_moveset": [
         "Shadow Ball",
         "Ice Beam",
         "Thunderbolt",
-        "Return"
+        "Frustration"
       ],
       "alt_movesets": [
         {
@@ -1462,58 +1538,62 @@
             "Shadow Ball",
             "Ice Beam",
             "Thunderbolt",
-            "Frustration"
+            "Return"
           ],
-          "score": 160.3
+          "score": 165.5
         },
         {
           "moves": [
             "Scary Face",
             "Ice Beam",
             "Thunderbolt",
-            "Return"
+            "Frustration"
           ],
-          "score": 157.6
+          "score": 165.1
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
-          "best_move": "Return",
-          "score": 74.0
+          "best_move": "Frustration",
+          "score": 69.0
         },
-        "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 52.0
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 54.4
         },
-        "Exeggcute_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 34.3
-        },
-        "Gyarados_Lv22": {
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
         },
-        "Charmeleon_Lv25": {
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Frustration",
+          "score": 61.0
         },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv22": {
+          "best_move": "Ice Beam",
+          "score": 61.0
         },
         "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 63.0
         },
-        "Ivysaur_Lv25": {
+        "Gyarados_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 32.5
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -1523,453 +1603,77 @@
       "tier": "B"
     },
     {
-      "species": "Sandshrew",
-      "evolved": "Sandslash",
-      "score": 153.9,
+      "species": "Charmander",
+      "evolved": "Charmeleon",
+      "score": 159.9,
       "best_moveset": [
-        "Dig",
-        "Rock Tomb",
-        "Return",
-        "Brick Break"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Dig",
-            "Rock Tomb",
-            "Frustration",
-            "Brick Break"
-          ],
-          "score": 153.9
-        },
-        {
-          "moves": [
-            "Dig",
-            "Rock Tomb",
-            "Return",
-            "Iron Tail"
-          ],
-          "score": 153.9
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Return",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Return",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Return",
-          "score": 27.9
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 4",
-      "tier": "B"
-    },
-    {
-      "species": "Clefairy",
-      "evolved": "Clefairy",
-      "score": 145.5,
-      "best_moveset": [
-        "Ice Beam",
-        "Thunderbolt",
         "Flamethrower",
-        "Shadow Ball"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Flamethrower",
-            "Frustration"
-          ],
-          "score": 141.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Flamethrower",
-            "Return"
-          ],
-          "score": 141.0
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Ice Beam",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 19.5
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Moon",
-      "tier": "B"
-    },
-    {
-      "species": "Abra",
-      "evolved": "Kadabra",
-      "score": 141.4,
-      "best_moveset": [
-        "Psychic",
-        "Thief",
-        "Reflect",
-        "Shadow Ball"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Thief",
-            "Light Screen",
-            "Reflect"
-          ],
-          "score": 126.0
-        },
-        {
-          "moves": [
-            "Psychic",
-            "Thief",
-            "Light Screen",
-            "Shadow Ball"
-          ],
-          "score": 126.0
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Psychic",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Thief",
-          "score": 15.4
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 24",
-      "tier": "B"
-    },
-    {
-      "species": "Pinsir",
-      "evolved": "Pinsir",
-      "score": 134.3,
-      "best_moveset": [
-        "Rock Tomb",
+        "Growl",
         "Dig",
-        "Return",
-        "Brick Break"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Tomb",
-            "Dig",
-            "Frustration",
-            "Brick Break"
-          ],
-          "score": 134.3
-        },
-        {
-          "moves": [
-            "Rock Tomb",
-            "Dig",
-            "Return",
-            "Frustration"
-          ],
-          "score": 134.3
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Return",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Return",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Return",
-          "score": 8.3
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Celadon Game Corner (5500 coins FR / 2500 coins LG) (gift)",
-      "tier": "B"
-    },
-    {
-      "species": "Zubat",
-      "evolved": "Golbat",
-      "score": 127.7,
-      "best_moveset": [
-        "Wing Attack",
-        "Shadow Ball",
-        "Screech",
         "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Wing Attack",
-            "Shadow Ball",
-            "Bite",
-            "Screech"
-          ],
-          "score": 126.0
-        },
-        {
-          "moves": [
-            "Wing Attack",
-            "Shadow Ball",
-            "Bite",
+            "Flamethrower",
+            "Aerial Ace",
+            "Dig",
             "Frustration"
           ],
-          "score": 116.4
+          "score": 153.3
+        },
+        {
+          "moves": [
+            "Flamethrower",
+            "Aerial Ace",
+            "Dig",
+            "Return"
+          ],
+          "score": 153.3
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
+          "best_move": "Flamethrower",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
           "best_move": "Frustration",
-          "score": 74.0
+          "score": 32.5
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Wing Attack",
-          "score": 1.7
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
           "best_move": "",
           "score": 0.0
         },
         "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Moon",
-      "tier": "B"
-    },
-    {
-      "species": "Charmander",
-      "evolved": "Charmeleon",
-      "score": 126.8,
-      "best_moveset": [
-        "Flamethrower",
-        "Dig",
-        "Frustration",
-        "Brick Break"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Dig",
-            "Return",
-            "Brick Break"
-          ],
-          "score": 126.8
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Dig",
-            "Frustration",
-            "Iron Tail"
-          ],
-          "score": 126.8
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Flamethrower",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Flamethrower",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "Flamethrower",
-          "score": 0.8
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Frustration",
+          "score": 61.0
         },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv22": {
+          "best_move": "Flamethrower",
+          "score": 61.0
         },
         "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv23": {
+          "best_move": "Flamethrower",
+          "score": 63.0
         },
-        "Ivysaur_Lv25": {
+        "Gyarados_Lv22": {
+          "best_move": "Frustration",
+          "score": 27.2
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -1979,73 +1683,77 @@
       "tier": "B"
     },
     {
-      "species": "Ekans",
-      "evolved": "Arbok",
-      "score": 126.0,
+      "species": "Sandshrew",
+      "evolved": "Sandslash",
+      "score": 157.5,
       "best_moveset": [
-        "Bite",
         "Dig",
-        "Return",
-        "Screech"
+        "Rock Tomb",
+        "Aerial Ace",
+        "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Bite",
             "Dig",
-            "Frustration",
-            "Screech"
+            "Rock Tomb",
+            "Aerial Ace",
+            "Return"
           ],
-          "score": 126.0
+          "score": 157.5
         },
         {
           "moves": [
-            "Screech",
             "Dig",
-            "Return",
-            "Iron Tail"
+            "Sand Attack",
+            "Aerial Ace",
+            "Frustration"
           ],
-          "score": 126.0
+          "score": 157.5
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
-          "best_move": "Return",
-          "score": 74.0
+          "best_move": "Frustration",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Frustration",
+          "score": 72.3
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
-          "best_move": "Return",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
           "best_move": "",
           "score": 0.0
         },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Frustration",
+          "score": 61.0
         },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv22": {
+          "best_move": "Frustration",
+          "score": 52.2
         },
         "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv23": {
+          "best_move": "Frustration",
+          "score": 63.0
         },
-        "Ivysaur_Lv25": {
+        "Gyarados_Lv22": {
+          "best_move": "Frustration",
+          "score": 16.9
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -2055,13 +1763,93 @@
       "tier": "B"
     },
     {
+      "species": "Abra",
+      "evolved": "Kadabra",
+      "score": 155.1,
+      "best_moveset": [
+        "Psychic",
+        "Shock Wave",
+        "Thief",
+        "Reflect"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Shock Wave",
+            "Thief",
+            "Light Screen"
+          ],
+          "score": 150.3
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Shock Wave",
+            "Light Screen",
+            "Shadow Ball"
+          ],
+          "score": 150.2
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Psychic",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Psychic",
+          "score": 32.4
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Psychic",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Thief",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Thief",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Psychic",
+          "score": 21.6
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 24",
+      "tier": "B"
+    },
+    {
       "species": "Onix",
       "evolved": "Onix",
-      "score": 126.0,
+      "score": 150.4,
       "best_moveset": [
         "Rock Throw",
         "Dig",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -2069,59 +1857,63 @@
           "moves": [
             "Rock Throw",
             "Dig",
-            "Return",
+            "Frustration",
             "Screech"
           ],
-          "score": 126.0
+          "score": 150.4
         },
         {
           "moves": [
             "Screech",
             "Dig",
-            "Frustration",
+            "Return",
             "Iron Tail"
           ],
-          "score": 126.0
+          "score": 145.0
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Rock Throw",
-          "score": 74.0
+          "score": 69.0
         },
-        "Kadabra_Lv20": {
-          "best_move": "Frustration",
-          "score": 52.0
+        "Gyarados_Lv23": {
+          "best_move": "Rock Throw",
+          "score": 79.0
         },
-        "Exeggcute_Lv23": {
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Rock Throw",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Return",
+          "score": 42.2
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Return",
+          "score": 62.1
         },
         "Gyarados_Lv22": {
           "best_move": "",
           "score": 0.0
         },
         "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -2131,47 +1923,71 @@
       "tier": "B"
     },
     {
-      "species": "Scyther",
-      "evolved": "Scyther",
-      "score": 126.0,
+      "species": "Zubat",
+      "evolved": "Golbat",
+      "score": 150.2,
       "best_moveset": [
-        "Return",
-        "Pursuit",
-        "Leer",
-        "Focus Energy"
+        "Shadow Ball",
+        "Wing Attack",
+        "Screech",
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Frustration",
-            "Pursuit",
-            "Leer"
+            "Shadow Ball",
+            "Wing Attack",
+            "Bite",
+            "Return"
           ],
-          "score": 126.0
+          "score": 125.9
         },
         {
           "moves": [
-            "Return",
-            "Frustration",
-            "Thief",
-            "Leer"
+            "Shadow Ball",
+            "Wing Attack",
+            "Bite",
+            "Frustration"
           ],
-          "score": 126.0
+          "score": 125.9
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Return",
-          "score": 74.0
+          "score": 69.0
         },
-        "Kadabra_Lv20": {
+        "Gyarados_Lv23": {
           "best_move": "Return",
-          "score": 52.0
+          "score": 63.3
         },
-        "Exeggcute_Lv23": {
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Wing Attack",
+          "score": 56.4
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Wing Attack",
+          "score": 63.0
         },
         "Gyarados_Lv22": {
           "best_move": "",
@@ -2180,41 +1996,21 @@
         "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
         }
       },
-      "variants_tested": 5,
-      "first_route": "Celadon Game Corner (5500 coins FR / 2500 coins LG) (gift)",
+      "variants_tested": 6,
+      "first_route": "Mt. Moon",
       "tier": "B"
     },
     {
       "species": "Voltorb",
       "evolved": "Voltorb",
-      "score": 126.0,
+      "score": 150.1,
       "best_moveset": [
         "Thunderbolt",
         "Thief",
         "Light Screen",
-        "Screech"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2224,56 +2020,60 @@
             "Light Screen",
             "Frustration"
           ],
-          "score": 126.0
+          "score": 150.1
         },
         {
           "moves": [
             "Thunderbolt",
             "Thief",
             "Light Screen",
-            "Return"
+            "Secret Power"
           ],
-          "score": 126.0
+          "score": 150.1
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Thunderbolt",
-          "score": 74.0
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 72.3
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 52.0
-        },
-        "Exeggcute_Lv23": {
           "best_move": "",
           "score": 0.0
         },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Thunderbolt",
+          "score": 61.0
         },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv22": {
+          "best_move": "Thief",
+          "score": 41.6
         },
         "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv23": {
+          "best_move": "Thief",
+          "score": 63.0
         },
-        "Ivysaur_Lv25": {
+        "Gyarados_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 5.3
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -2283,123 +2083,231 @@
       "tier": "B"
     },
     {
-      "species": "Farfetch'd",
-      "evolved": "Farfetch'd",
-      "score": 116.4,
+      "species": "Nidoran F",
+      "evolved": "Nidorina",
+      "score": 149.4,
       "best_moveset": [
-        "Fly",
-        "Return",
-        "Thief",
-        "Iron Tail"
+        "Ice Beam",
+        "Thunderbolt",
+        "Bite",
+        "Water Pulse"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Fly",
-            "Return",
-            "Frustration",
-            "Peck"
+            "Ice Beam",
+            "Thunderbolt",
+            "Bite",
+            "Frustration"
           ],
-          "score": 116.4
+          "score": 145.9
         },
         {
           "moves": [
-            "Fly",
-            "Return",
-            "Frustration",
-            "Thief"
+            "Ice Beam",
+            "Thunderbolt",
+            "Bite",
+            "Return"
           ],
-          "score": 116.4
+          "score": 145.9
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
-          "best_move": "Return",
-          "score": 74.0
+          "best_move": "Ice Beam",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 79.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "Water Pulse",
+          "score": 2.0
         },
         "Kadabra_Lv20": {
-          "best_move": "Return",
-          "score": 42.4
-        },
-        "Exeggcute_Lv23": {
           "best_move": "",
           "score": 0.0
         },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Water Pulse",
+          "score": 61.0
         },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv22": {
+          "best_move": "Ice Beam",
+          "score": 28.7
         },
         "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 63.0
         },
-        "Ivysaur_Lv25": {
+        "Gyarados_Lv22": {
+          "best_move": "Thunderbolt",
+          "score": 7.5
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 6,
-      "first_route": "Vermilion City (trade Spearow) (gift)",
+      "first_route": "Route 3",
       "tier": "B"
     },
     {
-      "species": "Pidgey",
-      "evolved": "Pidgeotto",
-      "score": 114.1,
+      "species": "Vulpix",
+      "evolved": "Vulpix",
+      "score": 147.0,
       "best_moveset": [
-        "Wing Attack",
+        "Flamethrower",
+        "Dig",
         "Return",
-        "Thief",
-        "Sand-attack"
+        "Will-O-Wisp"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Wing Attack",
-            "Fly",
-            "Return",
-            "Frustration"
+            "Flamethrower",
+            "Dig",
+            "Frustration",
+            "Will-O-Wisp"
           ],
-          "score": 114.1
+          "score": 147.0
         },
         {
           "moves": [
-            "Wing Attack",
-            "Fly",
-            "Return",
-            "Thief"
+            "Flamethrower",
+            "Dig",
+            "Will-O-Wisp",
+            "Secret Power"
           ],
-          "score": 114.1
+          "score": 144.9
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Flamethrower",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 20.8
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Flamethrower",
+          "score": 61.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Flamethrower",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Return",
+          "score": 10.7
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 7",
+      "tier": "B"
+    },
+    {
+      "species": "Ekans",
+      "evolved": "Arbok",
+      "score": 137.4,
+      "best_moveset": [
+        "Screech",
+        "Dig",
+        "Return",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Bite",
+            "Dig",
+            "Return",
+            "Screech"
+          ],
+          "score": 131.3
+        },
+        {
+          "moves": [
+            "Bite",
+            "Dig",
+            "Frustration",
+            "Screech"
+          ],
+          "score": 131.3
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Return",
-          "score": 74.0
+          "score": 69.0
         },
-        "Kadabra_Lv20": {
+        "Gyarados_Lv23": {
           "best_move": "Return",
-          "score": 40.1
+          "score": 53.1
         },
-        "Exeggcute_Lv23": {
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Return",
+          "score": 29.3
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Return",
+          "score": 61.8
         },
         "Gyarados_Lv22": {
           "best_move": "",
@@ -2408,12 +2316,228 @@
         "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 4",
+      "tier": "B"
+    },
+    {
+      "species": "Growlithe",
+      "evolved": "Growlithe",
+      "score": 134.7,
+      "best_moveset": [
+        "Flamethrower",
+        "Bite",
+        "Aerial Ace",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Flamethrower",
+            "Bite",
+            "Aerial Ace",
+            "Frustration"
+          ],
+          "score": 134.7
         },
-        "Growlithe_Lv23": {
+        {
+          "moves": [
+            "Flamethrower",
+            "Bite",
+            "Aerial Ace",
+            "Secret Power"
+          ],
+          "score": 123.7
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Flamethrower",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 12.8
+        },
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
         },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Flamethrower",
+          "score": 52.5
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Flamethrower",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Return",
+          "score": 7.9
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 7",
+      "tier": "B"
+    },
+    {
+      "species": "Nidoran M",
+      "evolved": "Nidorino",
+      "score": 131.2,
+      "best_moveset": [
+        "Ice Beam",
+        "Thunderbolt",
+        "Water Pulse",
+        "Thief"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Water Pulse",
+            "Dig"
+          ],
+          "score": 131.2
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Water Pulse",
+            "Frustration"
+          ],
+          "score": 131.2
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Ice Beam",
+          "score": 69.0
+        },
         "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 55.6
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Water Pulse",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Ice Beam",
+          "score": 14.3
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 55.6
+        },
+        "Gyarados_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 3",
+      "tier": "B"
+    },
+    {
+      "species": "Pinsir",
+      "evolved": "Pinsir",
+      "score": 130.8,
+      "best_moveset": [
+        "Rock Tomb",
+        "Dig",
+        "Return",
+        "Brick Break"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Rock Tomb",
+            "Dig",
+            "Frustration",
+            "Brick Break"
+          ],
+          "score": 130.8
+        },
+        {
+          "moves": [
+            "Rock Tomb",
+            "Dig",
+            "Return",
+            "Frustration"
+          ],
+          "score": 130.8
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Return",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 50.9
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 60.9
+        },
+        "Exeggcute_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -2421,11 +2545,255 @@
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
+        "Exeggcute_Lv23": {
+          "best_move": "Return",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Return",
+          "score": 10.7
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Celadon Game Corner (5500 coins FR / 2500 coins LG) (gift)",
+      "tier": "B"
+    },
+    {
+      "species": "Drowzee",
+      "evolved": "Drowzee",
+      "score": 130.1,
+      "best_moveset": [
+        "Shadow Ball",
+        "Psychic",
+        "Thief",
+        "Reflect"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Psychic",
+            "Thief",
+            "Light Screen"
+          ],
+          "score": 111.0
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Psychic",
+            "Light Screen",
+            "Frustration"
+          ],
+          "score": 111.0
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Psychic",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Psychic",
+          "score": 20.2
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
           "best_move": "",
           "score": 0.0
         },
         "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Psychic",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Shadow Ball",
+          "score": 27.7
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Shadow Ball",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Psychic",
+          "score": 11.4
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 11",
+      "tier": "B"
+    },
+    {
+      "species": "Scyther",
+      "evolved": "Scyther",
+      "score": 123.1,
+      "best_moveset": [
+        "Aerial Ace",
+        "Return",
+        "Pursuit",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Aerial Ace",
+            "Return",
+            "Frustration",
+            "Pursuit"
+          ],
+          "score": 108.6
+        },
+        {
+          "moves": [
+            "Aerial Ace",
+            "Return",
+            "Frustration",
+            "Thief"
+          ],
+          "score": 108.6
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Return",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 38.3
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Return",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Celadon Game Corner (5500 coins FR / 2500 coins LG) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Pidgey",
+      "evolved": "Pidgeotto",
+      "score": 122.8,
+      "best_moveset": [
+        "Wing Attack",
+        "Return",
+        "Thief",
+        "Sand Attack"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Wing Attack",
+            "Fly",
+            "Return",
+            "Thief"
+          ],
+          "score": 122.8
+        },
+        {
+          "moves": [
+            "Wing Attack",
+            "Fly",
+            "Frustration",
+            "Thief"
+          ],
+          "score": 122.8
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Return",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 24.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Wing Attack",
+          "score": 14.8
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Wing Attack",
+          "score": 61.5
+        },
+        "Gyarados_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -2435,213 +2803,61 @@
       "tier": "C"
     },
     {
-      "species": "Growlithe",
-      "evolved": "Growlithe",
-      "score": 109.8,
-      "best_moveset": [
-        "Flamethrower",
-        "Leer",
-        "Dig",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Bite",
-            "Dig",
-            "Frustration"
-          ],
-          "score": 97.8
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Bite",
-            "Dig",
-            "Return"
-          ],
-          "score": 97.8
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Flamethrower",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Frustration",
-          "score": 35.8
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 7",
-      "tier": "C"
-    },
-    {
-      "species": "Eevee",
-      "evolved": "Eevee",
-      "score": 102.8,
-      "best_moveset": [
-        "Shadow Ball",
-        "Return",
-        "Frustration",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Return",
-            "Growl",
-            "Iron Tail"
-          ],
-          "score": 102.8
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Return",
-            "Dig",
-            "Iron Tail"
-          ],
-          "score": 93.6
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Return",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 28.8
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Celadon Mansion",
-      "tier": "C"
-    },
-    {
-      "species": "Nidoran\\sf",
-      "evolved": "Nidorina",
-      "score": 99.5,
+      "species": "Dratini",
+      "evolved": "Dratini",
+      "score": 120.5,
       "best_moveset": [
         "Ice Beam",
         "Thunderbolt",
-        "Bite",
-        "Frustration"
+        "Flamethrower",
+        "Thunder Wave"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ice Beam",
             "Thunderbolt",
-            "Bite",
-            "Return"
+            "Flamethrower",
+            "Water Pulse"
           ],
-          "score": 99.5
+          "score": 119.9
         },
         {
           "moves": [
             "Ice Beam",
             "Thunderbolt",
-            "Bite",
-            "Water Pulse"
+            "Flamethrower",
+            "Frustration"
           ],
-          "score": 90.6
+          "score": 118.2
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Ice Beam",
-          "score": 74.0
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 30.6
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
-          "best_move": "Frustration",
-          "score": 25.5
-        },
-        "Exeggcute_Lv23": {
           "best_move": "",
           "score": 0.0
         },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Thunderbolt",
+          "score": 61.0
         },
-        "Gyarados_Lv23": {
+        "Exeggcute_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -2649,99 +2865,267 @@
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 2 Gate (trade Abra) (gift)",
-      "tier": "C"
-    },
-    {
-      "species": "Doduo",
-      "evolved": "Doduo",
-      "score": 97.9,
-      "best_moveset": [
-        "Fly",
-        "Return",
-        "Growl",
-        "Pursuit"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Fly",
-            "Return",
-            "Frustration",
-            "Peck"
-          ],
-          "score": 97.9
-        },
-        {
-          "moves": [
-            "Fly",
-            "Return",
-            "Frustration",
-            "Growl"
-          ],
-          "score": 97.9
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Return",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Return",
-          "score": 23.9
-        },
         "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Ice Beam",
+          "score": 63.0
         },
         "Gyarados_Lv22": {
           "best_move": "",
           "score": 0.0
         },
         "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 16",
+      "first_route": "Celadon Game Corner (2800 coins FR / 4600 coins LG) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Farfetch'd",
+      "evolved": "Farfetch'd",
+      "score": 119.6,
+      "best_moveset": [
+        "Aerial Ace",
+        "Return",
+        "Thief",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Aerial Ace",
+            "Return",
+            "Frustration",
+            "Thief"
+          ],
+          "score": 119.6
+        },
+        {
+          "moves": [
+            "Aerial Ace",
+            "Return",
+            "Peck",
+            "Thief"
+          ],
+          "score": 119.6
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Return",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 22.5
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Return",
+          "score": 15.9
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Return",
+          "score": 52.4
+        },
+        "Gyarados_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Vermilion City (trade Spearow) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Victreebel",
+      "evolved": "Victreebel",
+      "score": 116.5,
+      "best_moveset": [
+        "Thief",
+        "Acid",
+        "Return",
+        "Sleep Powder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thief",
+            "Acid",
+            "Frustration",
+            "Sleep Powder"
+          ],
+          "score": 116.5
+        },
+        {
+          "moves": [
+            "Thief",
+            "Acid",
+            "Return",
+            "Stun Spore"
+          ],
+          "score": 96.3
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Return",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 31.5
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Acid",
+          "score": 9.7
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Thief",
+          "score": 40.3
+        },
+        "Gyarados_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 24 (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Vileplume",
+      "evolved": "Vileplume",
+      "score": 110.9,
+      "best_moveset": [
+        "Acid",
+        "Sleep Powder",
+        "Return",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Acid",
+            "Sleep Powder",
+            "Return",
+            "Absorb"
+          ],
+          "score": 110.9
+        },
+        {
+          "moves": [
+            "Acid",
+            "Sleep Powder",
+            "Frustration",
+            "Absorb"
+          ],
+          "score": 110.9
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Return",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 26.6
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Acid",
+          "score": 2.2
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Acid",
+          "score": 35.9
+        },
+        "Gyarados_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 24 (stone)",
       "tier": "C"
     },
     {
       "species": "Bulbasaur",
       "evolved": "Ivysaur",
-      "score": 96.4,
+      "score": 110.0,
       "best_moveset": [
         "Razor Leaf",
         "Leech Seed",
@@ -2756,7 +3140,7 @@
             "Sleep Powder",
             "Frustration"
           ],
-          "score": 96.4
+          "score": 110.0
         },
         {
           "moves": [
@@ -2765,47 +3149,51 @@
             "Vine Whip",
             "Return"
           ],
-          "score": 74.0
+          "score": 69.0
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Return",
-          "score": 74.0
+          "score": 69.0
         },
-        "Kadabra_Lv20": {
+        "Gyarados_Lv23": {
           "best_move": "Return",
-          "score": 22.4
+          "score": 34.3
         },
-        "Exeggcute_Lv23": {
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Return",
+          "score": 7.6
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Return",
+          "score": 20.1
         },
         "Gyarados_Lv22": {
           "best_move": "",
           "score": 0.0
         },
         "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -2817,7 +3205,7 @@
     {
       "species": "Pikachu",
       "evolved": "Pikachu",
-      "score": 96.0,
+      "score": 110.0,
       "best_moveset": [
         "Thunderbolt",
         "Dig",
@@ -2832,7 +3220,7 @@
             "Frustration",
             "Light Screen"
           ],
-          "score": 96.0
+          "score": 110.0
         },
         {
           "moves": [
@@ -2841,35 +3229,35 @@
             "Return",
             "Thunder Wave"
           ],
-          "score": 88.7
+          "score": 105.4
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Thunderbolt",
-          "score": 74.0
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 26.5
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
-          "best_move": "Return",
-          "score": 22.0
-        },
-        "Exeggcute_Lv23": {
           "best_move": "",
           "score": 0.0
         },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Thunderbolt",
+          "score": 61.0
         },
-        "Gyarados_Lv23": {
+        "Exeggcute_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -2877,11 +3265,15 @@
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
+        "Exeggcute_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 35.4
+        },
+        "Gyarados_Lv22": {
           "best_move": "",
           "score": 0.0
         },
-        "Ivysaur_Lv25": {
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -2891,61 +3283,61 @@
       "tier": "C"
     },
     {
-      "species": "Nidoran\\sm",
-      "evolved": "Nidorino",
-      "score": 95.3,
+      "species": "Eevee",
+      "evolved": "Eevee",
+      "score": 108.6,
       "best_moveset": [
-        "Ice Beam",
-        "Thunderbolt",
-        "Water Pulse",
-        "Frustration"
+        "Shadow Ball",
+        "Return",
+        "Dig",
+        "Growl"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Water Pulse",
-            "Return"
+            "Shadow Ball",
+            "Return",
+            "Growl",
+            "Iron Tail"
           ],
-          "score": 95.3
+          "score": 108.6
         },
         {
           "moves": [
-            "Ice Beam",
-            "Thunderbolt",
+            "Shadow Ball",
+            "Return",
             "Dig",
-            "Frustration"
+            "Iron Tail"
           ],
-          "score": 95.3
+          "score": 105.2
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
-          "best_move": "Ice Beam",
-          "score": 74.0
+          "best_move": "Return",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 22.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
-          "best_move": "Frustration",
-          "score": 21.3
-        },
-        "Exeggcute_Lv23": {
           "best_move": "",
           "score": 0.0
         },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Return",
+          "score": 58.6
         },
-        "Gyarados_Lv23": {
+        "Exeggcute_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -2953,303 +3345,79 @@
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
+        "Exeggcute_Lv23": {
+          "best_move": "Shadow Ball",
+          "score": 38.1
+        },
+        "Gyarados_Lv22": {
           "best_move": "",
           "score": 0.0
         },
-        "Ivysaur_Lv25": {
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 2 Gate (trade Abra) (gift)",
-      "tier": "C"
-    },
-    {
-      "species": "Victreebel",
-      "evolved": "Victreebel",
-      "score": 94.2,
-      "best_moveset": [
-        "Acid",
-        "Return",
-        "Thief",
-        "Sleep Powder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Acid",
-            "Frustration",
-            "Thief",
-            "Sleep Powder"
-          ],
-          "score": 94.2
-        },
-        {
-          "moves": [
-            "Acid",
-            "Return",
-            "Sleep Powder",
-            "Vine Whip"
-          ],
-          "score": 94.2
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Return",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Return",
-          "score": 20.2
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 24 (stone)",
-      "tier": "C"
-    },
-    {
-      "species": "Dratini",
-      "evolved": "Dratini",
-      "score": 88.5,
-      "best_moveset": [
-        "Ice Beam",
-        "Thunderbolt",
-        "Flamethrower",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Flamethrower",
-            "Return"
-          ],
-          "score": 88.5
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Flamethrower",
-            "Secret Power"
-          ],
-          "score": 84.2
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Ice Beam",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Frustration",
-          "score": 14.5
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Celadon Game Corner (2800 coins FR / 4600 coins LG) (gift)",
-      "tier": "C"
-    },
-    {
-      "species": "Vileplume",
-      "evolved": "Vileplume",
-      "score": 85.2,
-      "best_moveset": [
-        "Acid",
-        "Sleep Powder",
-        "Return",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Acid",
-            "Sleep Powder",
-            "Return",
-            "Absorb"
-          ],
-          "score": 85.2
-        },
-        {
-          "moves": [
-            "Acid",
-            "Sleep Powder",
-            "Frustration",
-            "Absorb"
-          ],
-          "score": 85.2
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Return",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "Return",
-          "score": 11.2
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 24 (stone)",
+      "first_route": "Celadon Mansion",
       "tier": "C"
     },
     {
       "species": "Jigglypuff",
       "evolved": "Jigglypuff",
-      "score": 79.0,
+      "score": 106.9,
       "best_moveset": [
         "Ice Beam",
         "Thunderbolt",
-        "Flamethrower",
-        "Shadow Ball"
+        "Light Screen",
+        "Flamethrower"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ice Beam",
             "Thunderbolt",
-            "Flamethrower",
+            "Shadow Ball",
             "Frustration"
           ],
-          "score": 78.8
+          "score": 95.0
         },
         {
           "moves": [
             "Ice Beam",
             "Thunderbolt",
-            "Flamethrower",
+            "Shadow Ball",
             "Return"
           ],
-          "score": 78.8
+          "score": 95.0
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Ice Beam",
-          "score": 74.0
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 14.9
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
-          "best_move": "Shadow Ball",
-          "score": 5.0
-        },
-        "Exeggcute_Lv23": {
           "best_move": "",
           "score": 0.0
         },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
+        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         },
         "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Thunderbolt",
+          "score": 35.9
         },
-        "Gyarados_Lv23": {
+        "Exeggcute_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -3257,11 +3425,15 @@
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
+        "Exeggcute_Lv23": {
+          "best_move": "Ice Beam",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
           "best_move": "",
           "score": 0.0
         },
-        "Ivysaur_Lv25": {
+        "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -3271,47 +3443,71 @@
       "tier": "C"
     },
     {
-      "species": "Dugtrio",
-      "evolved": "Dugtrio",
-      "score": 74.3,
+      "species": "Doduo",
+      "evolved": "Doduo",
+      "score": 106.8,
       "best_moveset": [
-        "Dig",
-        "Rock Tomb",
+        "Aerial Ace",
         "Return",
+        "Pursuit",
         "Growl"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Dig",
-            "Rock Tomb",
+            "Aerial Ace",
+            "Return",
             "Frustration",
-            "Growl"
+            "Peck"
           ],
-          "score": 74.3
+          "score": 103.7
         },
         {
           "moves": [
-            "Dig",
-            "Rock Tomb",
+            "Aerial Ace",
             "Return",
-            "Thief"
+            "Frustration",
+            "Pursuit"
           ],
-          "score": 67.2
+          "score": 103.7
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Return",
-          "score": 74.0
+          "score": 69.0
         },
-        "Kadabra_Lv20": {
+        "Gyarados_Lv23": {
           "best_move": "Return",
-          "score": 0.3
+          "score": 28.1
         },
-        "Exeggcute_Lv23": {
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 52.9
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Return",
+          "score": 32.4
         },
         "Gyarados_Lv22": {
           "best_move": "",
@@ -3320,12 +3516,148 @@
         "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 16",
+      "tier": "C"
+    },
+    {
+      "species": "Hitmonchan",
+      "evolved": "Hitmonchan",
+      "score": 104.3,
+      "best_moveset": [
+        "Rock Tomb",
+        "Brick Break",
+        "Return",
+        "Pursuit"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Rock Tomb",
+            "Brick Break",
+            "Return",
+            "Frustration"
+          ],
+          "score": 104.3
         },
-        "Growlithe_Lv23": {
+        {
+          "moves": [
+            "Rock Tomb",
+            "Brick Break",
+            "Frustration",
+            "Pursuit"
+          ],
+          "score": 104.3
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Brick Break",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 16.4
+        },
+        "Growlithe_Lv22": {
           "best_move": "",
           "score": 0.0
         },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Brick Break",
+          "score": 61.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "Return",
+          "score": 7.2
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Return",
+          "score": 21.3
+        },
+        "Gyarados_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Saffron Dojo (pick 1) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Paras",
+      "evolved": "Parasect",
+      "score": 97.6,
+      "best_moveset": [
+        "Aerial Ace",
+        "Leech Life",
+        "Return",
+        "Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Aerial Ace",
+            "Leech Life",
+            "Frustration",
+            "Spore"
+          ],
+          "score": 97.6
+        },
+        {
+          "moves": [
+            "Aerial Ace",
+            "Spore",
+            "Dig",
+            "Return"
+          ],
+          "score": 83.2
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Return",
+          "score": 69.0
+        },
         "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 11.1
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 9.1
+        },
+        "Exeggcute_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -3333,23 +3665,347 @@
           "best_move": "",
           "score": 0.0
         },
-        "Exeggcute_Lv22": {
+        "Exeggcute_Lv23": {
+          "best_move": "Leech Life",
+          "score": 63.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "Return",
+          "score": 2.8
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Mt. Moon",
+      "tier": "C"
+    },
+    {
+      "species": "Hitmonlee",
+      "evolved": "Hitmonlee",
+      "score": 93.1,
+      "best_moveset": [
+        "Rock Tomb",
+        "Brick Break",
+        "Return",
+        "Pursuit"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Rock Tomb",
+            "Brick Break",
+            "Return",
+            "Frustration"
+          ],
+          "score": 93.1
+        },
+        {
+          "moves": [
+            "Rock Tomb",
+            "Brick Break",
+            "Frustration",
+            "Pursuit"
+          ],
+          "score": 93.1
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Brick Break",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 7.3
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
           "best_move": "",
           "score": 0.0
         },
         "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Brick Break",
+          "score": 51.8
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Return",
+          "score": 13.1
+        },
+        "Gyarados_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Saffron Dojo (pick 1) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Dugtrio",
+      "evolved": "Dugtrio",
+      "score": 87.3,
+      "best_moveset": [
+        "Dig",
+        "Growl",
+        "Aerial Ace",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Dig",
+            "Rock Tomb",
+            "Aerial Ace",
+            "Return"
+          ],
+          "score": 83.5
+        },
+        {
+          "moves": [
+            "Dig",
+            "Rock Tomb",
+            "Aerial Ace",
+            "Frustration"
+          ],
+          "score": 83.5
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Return",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 9.7
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 27.7
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Return",
+          "score": 17.4
+        },
+        "Gyarados_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Diglett's Cave",
+      "tier": "C"
+    },
+    {
+      "species": "Meowth",
+      "evolved": "Meowth",
+      "score": 77.6,
+      "best_moveset": [
+        "Shadow Ball",
+        "Thunderbolt",
+        "Growl",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Thunderbolt",
+            "Bite",
+            "Frustration"
+          ],
+          "score": 77.2
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Thunderbolt",
+            "Bite",
+            "Return"
+          ],
+          "score": 77.2
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Thunderbolt",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Thunderbolt",
+          "score": 8.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Frustration",
+          "score": 10.8
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Shadow Ball",
+          "score": 7.0
+        },
+        "Gyarados_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 5",
+      "tier": "C"
+    },
+    {
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 73.8,
+      "best_moveset": [
+        "Thief",
+        "Acid",
+        "Return",
+        "Sleep Powder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thief",
+            "Acid",
+            "Frustration",
+            "Sleep Powder"
+          ],
+          "score": 73.8
+        },
+        {
+          "moves": [
+            "Thief",
+            "Acid",
+            "Return",
+            "Stun Spore"
+          ],
+          "score": 69.0
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeotto_Lv25": {
+          "best_move": "Return",
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "Return",
+          "score": 3.8
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "Return",
+          "score": 5.8
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv23": {
+          "best_move": "Thief",
+          "score": 4.8
+        },
+        "Gyarados_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charmeleon_Lv25": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Diglett's Cave",
+      "first_route": "Route 24",
       "tier": "C"
     },
     {
       "species": "Machop",
       "evolved": "Machop",
-      "score": 74.0,
+      "score": 69.0,
       "best_moveset": [
         "Leer",
         "Brick Break",
@@ -3364,24 +4020,48 @@
             "Flamethrower",
             "Dig"
           ],
-          "score": 51.4
+          "score": 61.8
         },
         {
           "moves": [
             "Rock Tomb",
             "Brick Break",
             "Flamethrower",
-            "Frustration"
+            "Return"
           ],
-          "score": 51.4
+          "score": 61.8
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Brick Break",
-          "score": 74.0
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
@@ -3394,26 +4074,6 @@
           "score": 0.0
         },
         "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -3423,389 +4083,9 @@
       "tier": "C"
     },
     {
-      "species": "Meowth",
-      "evolved": "Meowth",
-      "score": 74.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Shadow Ball",
-        "Return",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Return",
-            "Bite"
-          ],
-          "score": 62.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Frustration",
-            "Bite"
-          ],
-          "score": 62.0
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 74.0
-        },
-        "Kadabra_Lv20": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 5",
-      "tier": "C"
-    },
-    {
-      "species": "Hitmonchan",
-      "evolved": "Hitmonchan",
-      "score": 72.8,
-      "best_moveset": [
-        "Rock Tomb",
-        "Brick Break",
-        "Return",
-        "Attract"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Tomb",
-            "Brick Break",
-            "Return",
-            "Frustration"
-          ],
-          "score": 72.8
-        },
-        {
-          "moves": [
-            "Rock Tomb",
-            "Brick Break",
-            "Frustration",
-            "Attract"
-          ],
-          "score": 72.8
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Brick Break",
-          "score": 72.8
-        },
-        "Kadabra_Lv20": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Saffron Dojo (pick 1) (gift)",
-      "tier": "F"
-    },
-    {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 63.5,
-      "best_moveset": [
-        "Acid",
-        "Return",
-        "Thief",
-        "Stun Spore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Acid",
-            "Return",
-            "Thief",
-            "Sleep Powder"
-          ],
-          "score": 47.6
-        },
-        {
-          "moves": [
-            "Acid",
-            "Frustration",
-            "Thief",
-            "Sleep Powder"
-          ],
-          "score": 47.6
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Return",
-          "score": 63.5
-        },
-        "Kadabra_Lv20": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 24",
-      "tier": "F"
-    },
-    {
-      "species": "Hitmonlee",
-      "evolved": "Hitmonlee",
-      "score": 61.4,
-      "best_moveset": [
-        "Rock Tomb",
-        "Brick Break",
-        "Return",
-        "Attract"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Tomb",
-            "Brick Break",
-            "Return",
-            "Frustration"
-          ],
-          "score": 61.4
-        },
-        {
-          "moves": [
-            "Rock Tomb",
-            "Brick Break",
-            "Frustration",
-            "Attract"
-          ],
-          "score": 61.4
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Brick Break",
-          "score": 61.4
-        },
-        "Kadabra_Lv20": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Saffron Dojo (pick 1) (gift)",
-      "tier": "F"
-    },
-    {
-      "species": "Vulpix",
-      "evolved": "Vulpix",
-      "score": 60.6,
-      "best_moveset": [
-        "Flamethrower",
-        "Dig",
-        "Return",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Dig",
-            "Frustration",
-            "Iron Tail"
-          ],
-          "score": 60.6
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Dig",
-            "Return",
-            "Confuse Ray"
-          ],
-          "score": 60.6
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Flamethrower",
-          "score": 60.6
-        },
-        "Kadabra_Lv20": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 7",
-      "tier": "F"
-    },
-    {
       "species": "Oddish",
       "evolved": "Gloom",
-      "score": 57.8,
+      "score": 69.0,
       "best_moveset": [
         "Acid",
         "Sleep Powder",
@@ -3820,7 +4100,7 @@
             "Frustration",
             "Stun Spore"
           ],
-          "score": 57.8
+          "score": 69.0
         },
         {
           "moves": [
@@ -3829,15 +4109,39 @@
             "Return",
             "Frustration"
           ],
-          "score": 43.3
+          "score": 52.2
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Return",
-          "score": 57.8
+          "score": 69.0
+        },
+        "Gyarados_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
@@ -3850,70 +4154,74 @@
           "score": 0.0
         },
         "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 24",
-      "tier": "F"
+      "tier": "C"
     },
     {
       "species": "Caterpie",
       "evolved": "Butterfree",
-      "score": 53.3,
+      "score": 64.2,
       "best_moveset": [
-        "Psychic",
         "Shadow Ball",
         "Thief",
+        "Psychic",
         "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Psychic",
             "Shadow Ball",
             "Thief",
-            "Poisonpowder"
+            "Psychic",
+            "Aerial Ace"
           ],
-          "score": 50.8
+          "score": 48.1
         },
         {
           "moves": [
-            "Psychic",
             "Shadow Ball",
             "Thief",
+            "Psychic",
             "Sleep Powder"
           ],
-          "score": 39.9
+          "score": 48.1
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Psychic",
-          "score": 53.3
+          "score": 64.2
+        },
+        "Gyarados_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
@@ -3928,68 +4236,72 @@
         "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Route 2",
-      "tier": "F"
+      "tier": "C"
     },
     {
       "species": "Mankey",
       "evolved": "Mankey",
-      "score": 45.3,
+      "score": 56.7,
       "best_moveset": [
         "Leer",
+        "Aerial Ace",
         "Thunderbolt",
-        "Brick Break",
-        "Dig"
+        "Brick Break"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Rock Tomb",
+            "Aerial Ace",
             "Thunderbolt",
-            "Brick Break",
-            "Dig"
+            "Brick Break"
           ],
-          "score": 30.2
+          "score": 37.8
         },
         {
           "moves": [
             "Rock Tomb",
-            "Thunderbolt",
+            "Aerial Ace",
             "Brick Break",
-            "Frustration"
+            "Dig"
           ],
-          "score": 30.2
+          "score": 37.8
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Brick Break",
-          "score": 45.3
+          "score": 56.7
+        },
+        "Gyarados_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
@@ -4002,26 +4314,6 @@
           "score": 0.0
         },
         "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -4033,39 +4325,63 @@
     {
       "species": "Weedle",
       "evolved": "Beedrill",
-      "score": 35.9,
+      "score": 46.4,
       "best_moveset": [
+        "Aerial Ace",
         "Twineedle",
         "Return",
-        "Brick Break",
-        "Thief"
+        "Brick Break"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Aerial Ace",
             "Twineedle",
-            "Return",
             "Frustration",
             "Brick Break"
           ],
-          "score": 35.9
+          "score": 46.4
         },
         {
           "moves": [
+            "Aerial Ace",
             "Twineedle",
-            "Frustration",
-            "Brick Break",
+            "Return",
             "Thief"
           ],
-          "score": 35.9
+          "score": 46.4
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Return",
-          "score": 35.9
+          "score": 46.4
+        },
+        "Gyarados_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
@@ -4078,26 +4394,6 @@
           "score": 0.0
         },
         "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
           "best_move": "",
           "score": 0.0
         }
@@ -4107,117 +4403,65 @@
       "tier": "F"
     },
     {
-      "species": "Paras",
-      "evolved": "Parasect",
-      "score": 35.7,
-      "best_moveset": [
-        "Dig",
-        "Return",
-        "Spore",
-        "Leech Life"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Dig",
-            "Frustration",
-            "Spore",
-            "Leech Life"
-          ],
-          "score": 35.7
-        },
-        {
-          "moves": [
-            "Dig",
-            "Return",
-            "Frustration",
-            "Spore"
-          ],
-          "score": 35.7
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeotto_Lv25": {
-          "best_move": "Return",
-          "score": 35.7
-        },
-        "Kadabra_Lv20": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charmeleon_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Mt. Moon",
-      "tier": "F"
-    },
-    {
       "species": "Diglett",
       "evolved": "Diglett",
-      "score": 33.5,
+      "score": 41.9,
       "best_moveset": [
         "Dig",
-        "Rock Tomb",
-        "Return",
-        "Growl"
+        "Growl",
+        "Aerial Ace",
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Dig",
             "Rock Tomb",
-            "Frustration",
-            "Growl"
+            "Aerial Ace",
+            "Return"
           ],
-          "score": 33.5
+          "score": 27.9
         },
         {
           "moves": [
             "Dig",
             "Rock Tomb",
-            "Return",
-            "Thief"
+            "Aerial Ace",
+            "Frustration"
           ],
-          "score": 22.4
+          "score": 27.9
         }
       ],
       "per_boss_mon": {
         "Pidgeotto_Lv25": {
           "best_move": "Return",
-          "score": 33.5
+          "score": 41.9
+        },
+        "Gyarados_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kadabra_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ivysaur_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Wartortle_Lv25": {
           "best_move": "",
           "score": 0.0
         },
@@ -4232,29 +4476,9 @@
         "Charmeleon_Lv25": {
           "best_move": "",
           "score": 0.0
-        },
-        "Growlithe_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Wartortle_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ivysaur_Lv25": {
-          "best_move": "",
-          "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Diglett's Cave",
       "tier": "F"
     }
@@ -4262,29 +4486,59 @@
   "team_cores": [
     {
       "species": [
-        "Clefable",
-        "Mr. Mime"
+        "Magikarp",
+        "Golem"
       ],
       "evolved": [
-        "Clefable",
-        "Mr. Mime"
+        "Gyarados",
+        "Golem"
       ],
-      "core_score": 287.6,
-      "combined_coverage": 283.6,
-      "switch_safety": 4,
+      "core_score": 689.8,
+      "combined_coverage": 677.8,
+      "switch_safety": 12,
       "shared_weaknesses": []
     },
     {
       "species": [
         "Clefable",
-        "Alakazam"
+        "Golem"
       ],
       "evolved": [
         "Clefable",
-        "Alakazam"
+        "Golem"
       ],
-      "core_score": 287.6,
-      "combined_coverage": 283.6,
+      "core_score": 679.4,
+      "combined_coverage": 682.4,
+      "switch_safety": 0,
+      "shared_weaknesses": [
+        "Fighting"
+      ]
+    },
+    {
+      "species": [
+        "Magikarp",
+        "Geodude"
+      ],
+      "evolved": [
+        "Gyarados",
+        "Graveler"
+      ],
+      "core_score": 672.6,
+      "combined_coverage": 660.6,
+      "switch_safety": 12,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Clefable",
+        "Mr. Mime"
+      ],
+      "evolved": [
+        "Clefable",
+        "Mr. Mime"
+      ],
+      "core_score": 672.3,
+      "combined_coverage": 668.3,
       "switch_safety": 4,
       "shared_weaknesses": []
     },
@@ -4297,112 +4551,82 @@
         "Clefable",
         "Gyarados"
       ],
-      "core_score": 285.6,
-      "combined_coverage": 283.6,
+      "core_score": 670.3,
+      "combined_coverage": 668.3,
       "switch_safety": 2,
       "shared_weaknesses": []
     },
     {
       "species": [
         "Clefable",
-        "Jolteon"
+        "Nidoqueen"
       ],
       "evolved": [
         "Clefable",
-        "Jolteon"
+        "Nidoqueen"
       ],
-      "core_score": 283.6,
-      "combined_coverage": 283.6,
-      "switch_safety": 0,
+      "core_score": 670.3,
+      "combined_coverage": 668.3,
+      "switch_safety": 2,
       "shared_weaknesses": []
     },
     {
       "species": [
         "Clefable",
-        "Vaporeon"
+        "Nidoking"
       ],
       "evolved": [
         "Clefable",
-        "Vaporeon"
+        "Nidoking"
       ],
-      "core_score": 283.6,
-      "combined_coverage": 283.6,
-      "switch_safety": 0,
+      "core_score": 670.3,
+      "combined_coverage": 668.3,
+      "switch_safety": 2,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Clefable",
-        "Arcanine"
-      ],
-      "evolved": [
-        "Clefable",
-        "Arcanine"
-      ],
-      "core_score": 283.6,
-      "combined_coverage": 283.6,
-      "switch_safety": 0,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Clefable",
-        "Flareon"
-      ],
-      "evolved": [
-        "Clefable",
-        "Flareon"
-      ],
-      "core_score": 283.6,
-      "combined_coverage": 283.6,
-      "switch_safety": 0,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Clefable",
-        "Ninetales"
-      ],
-      "evolved": [
-        "Clefable",
-        "Ninetales"
-      ],
-      "core_score": 283.6,
-      "combined_coverage": 283.6,
-      "switch_safety": 0,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Clefable",
+        "Jolteon",
         "Golem"
       ],
       "evolved": [
-        "Clefable",
+        "Jolteon",
         "Golem"
       ],
-      "core_score": 280.6,
-      "combined_coverage": 283.6,
-      "switch_safety": 0,
+      "core_score": 670.2,
+      "combined_coverage": 671.2,
+      "switch_safety": 2,
       "shared_weaknesses": [
-        "Fighting"
+        "Ground"
       ]
     },
     {
       "species": [
-        "Clefable",
-        "Wigglytuff"
+        "Magikarp",
+        "Nidoqueen"
       ],
       "evolved": [
-        "Clefable",
-        "Wigglytuff"
+        "Gyarados",
+        "Nidoqueen"
       ],
-      "core_score": 280.6,
-      "combined_coverage": 283.6,
-      "switch_safety": 0,
-      "shared_weaknesses": [
-        "Fighting"
-      ]
+      "core_score": 668.6,
+      "combined_coverage": 660.6,
+      "switch_safety": 8,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Magikarp",
+        "Nidoking"
+      ],
+      "evolved": [
+        "Gyarados",
+        "Nidoking"
+      ],
+      "core_score": 668.6,
+      "combined_coverage": 660.6,
+      "switch_safety": 8,
+      "shared_weaknesses": []
     }
   ],
   "future_values": {
@@ -4482,7 +4706,45 @@
         "Champion": 18.0
       }
     },
+    "Farfetch'd": {
+      "total": 83.5,
+      "bosses": {
+        "Giovanni - Rocket Hideout": 0.0,
+        "Erika": 16.0,
+        "Rival - Silph Co.": 14.0,
+        "Giovanni - Silph Co.": 4.5,
+        "Koga": 0.0,
+        "Sabrina": 4.0,
+        "Blaine": 0.0,
+        "Giovanni - Viridian Gym": 9.0,
+        "Rival - Route 22 Rematch": 14.0,
+        "Lorelei": -10.0,
+        "Bruno": 10.5,
+        "Agatha": 10.5,
+        "Lance": -3.0,
+        "Champion": 14.0
+      }
+    },
     "Doduo": {
+      "total": 83.5,
+      "bosses": {
+        "Giovanni - Rocket Hideout": 0.0,
+        "Erika": 16.0,
+        "Rival - Silph Co.": 14.0,
+        "Giovanni - Silph Co.": 4.5,
+        "Koga": 0.0,
+        "Sabrina": 4.0,
+        "Blaine": 0.0,
+        "Giovanni - Viridian Gym": 9.0,
+        "Rival - Route 22 Rematch": 14.0,
+        "Lorelei": -10.0,
+        "Bruno": 10.5,
+        "Agatha": 10.5,
+        "Lance": -3.0,
+        "Champion": 14.0
+      }
+    },
+    "Pidgey": {
       "total": 83.5,
       "bosses": {
         "Giovanni - Rocket Hideout": 0.0,
@@ -4520,42 +4782,23 @@
         "Champion": 14.0
       }
     },
-    "Farfetch'd": {
-      "total": 83.5,
+    "Abra": {
+      "total": 74.0,
       "bosses": {
         "Giovanni - Rocket Hideout": 0.0,
-        "Erika": 16.0,
-        "Rival - Silph Co.": 14.0,
-        "Giovanni - Silph Co.": 4.5,
-        "Koga": 0.0,
-        "Sabrina": 4.0,
+        "Erika": 9.0,
+        "Rival - Silph Co.": 4.5,
+        "Giovanni - Silph Co.": 7.5,
+        "Koga": 13.5,
+        "Sabrina": 1.0,
         "Blaine": 0.0,
-        "Giovanni - Viridian Gym": 9.0,
-        "Rival - Route 22 Rematch": 14.0,
-        "Lorelei": -10.0,
-        "Bruno": 10.5,
-        "Agatha": 10.5,
-        "Lance": -3.0,
-        "Champion": 14.0
-      }
-    },
-    "Pidgey": {
-      "total": 83.5,
-      "bosses": {
-        "Giovanni - Rocket Hideout": 0.0,
-        "Erika": 16.0,
-        "Rival - Silph Co.": 14.0,
-        "Giovanni - Silph Co.": 4.5,
-        "Koga": 0.0,
-        "Sabrina": 4.0,
-        "Blaine": 0.0,
-        "Giovanni - Viridian Gym": 9.0,
-        "Rival - Route 22 Rematch": 14.0,
-        "Lorelei": -10.0,
-        "Bruno": 10.5,
-        "Agatha": 10.5,
-        "Lance": -3.0,
-        "Champion": 14.0
+        "Giovanni - Viridian Gym": 6.0,
+        "Rival - Route 22 Rematch": 4.5,
+        "Lorelei": 0.0,
+        "Bruno": 14.0,
+        "Agatha": 9.5,
+        "Lance": 0.0,
+        "Champion": 4.5
       }
     },
     "Drowzee": {
@@ -4596,25 +4839,6 @@
         "Champion": 4.5
       }
     },
-    "Abra": {
-      "total": 74.0,
-      "bosses": {
-        "Giovanni - Rocket Hideout": 0.0,
-        "Erika": 9.0,
-        "Rival - Silph Co.": 4.5,
-        "Giovanni - Silph Co.": 7.5,
-        "Koga": 13.5,
-        "Sabrina": 1.0,
-        "Blaine": 0.0,
-        "Giovanni - Viridian Gym": 6.0,
-        "Rival - Route 22 Rematch": 4.5,
-        "Lorelei": 0.0,
-        "Bruno": 14.0,
-        "Agatha": 9.5,
-        "Lance": 0.0,
-        "Champion": 4.5
-      }
-    },
     "Mr. Mime": {
       "total": 74.0,
       "bosses": {
@@ -4634,7 +4858,7 @@
         "Champion": 4.5
       }
     },
-    "Vaporeon": {
+    "Squirtle": {
       "total": 63.0,
       "bosses": {
         "Giovanni - Rocket Hideout": 6.0,
@@ -4653,7 +4877,7 @@
         "Champion": 6.5
       }
     },
-    "Squirtle": {
+    "Vaporeon": {
       "total": 63.0,
       "bosses": {
         "Giovanni - Rocket Hideout": 6.0,
@@ -4710,7 +4934,7 @@
         "Champion": 2.0
       }
     },
-    "Scyther": {
+    "Metapod": {
       "total": 59.0,
       "bosses": {
         "Giovanni - Rocket Hideout": 2.0,
@@ -4729,7 +4953,7 @@
         "Champion": 2.0
       }
     },
-    "Metapod": {
+    "Scyther": {
       "total": 59.0,
       "bosses": {
         "Giovanni - Rocket Hideout": 2.0,
@@ -4805,7 +5029,7 @@
         "Champion": 10.5
       }
     },
-    "Jolteon": {
+    "Raichu": {
       "total": 22.0,
       "bosses": {
         "Giovanni - Rocket Hideout": -8.0,
@@ -4843,6 +5067,25 @@
         "Champion": 15.0
       }
     },
+    "Jolteon": {
+      "total": 22.0,
+      "bosses": {
+        "Giovanni - Rocket Hideout": -8.0,
+        "Erika": -4.0,
+        "Rival - Silph Co.": 19.0,
+        "Giovanni - Silph Co.": -10.0,
+        "Koga": 0.0,
+        "Sabrina": 0.0,
+        "Blaine": 0.0,
+        "Giovanni - Viridian Gym": -22.0,
+        "Rival - Route 22 Rematch": 15.0,
+        "Lorelei": 13.5,
+        "Bruno": -8.0,
+        "Agatha": 4.0,
+        "Lance": 7.5,
+        "Champion": 15.0
+      }
+    },
     "Pikachu": {
       "total": 22.0,
       "bosses": {
@@ -4862,26 +5105,7 @@
         "Champion": 15.0
       }
     },
-    "Raichu": {
-      "total": 22.0,
-      "bosses": {
-        "Giovanni - Rocket Hideout": -8.0,
-        "Erika": -4.0,
-        "Rival - Silph Co.": 19.0,
-        "Giovanni - Silph Co.": -10.0,
-        "Koga": 0.0,
-        "Sabrina": 0.0,
-        "Blaine": 0.0,
-        "Giovanni - Viridian Gym": -22.0,
-        "Rival - Route 22 Rematch": 15.0,
-        "Lorelei": 13.5,
-        "Bruno": -8.0,
-        "Agatha": 4.0,
-        "Lance": 7.5,
-        "Champion": 15.0
-      }
-    },
-    "Dugtrio": {
+    "Diglett": {
       "total": 20.0,
       "bosses": {
         "Giovanni - Rocket Hideout": 8.0,
@@ -4919,7 +5143,7 @@
         "Champion": -13.5
       }
     },
-    "Diglett": {
+    "Dugtrio": {
       "total": 20.0,
       "bosses": {
         "Giovanni - Rocket Hideout": 8.0,
@@ -4957,7 +5181,7 @@
         "Champion": -1.5
       }
     },
-    "Bulbasaur": {
+    "Bellsprout": {
       "total": -12.5,
       "bosses": {
         "Giovanni - Rocket Hideout": 6.0,

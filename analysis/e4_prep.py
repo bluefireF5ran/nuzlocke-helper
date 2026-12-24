@@ -20,6 +20,7 @@ from core.pokemon_data import SPECIES_DATA, MOVE_DATA
 from core.run_state import get_used_tm_moves
 from core.game_registry import registry
 from core.mechanics import get_effectiveness, project_mon_to_cap
+from core.boss_team import mon_key
 from core.gen_mechanics import GEN
 from bridge.smogon_bridge_client import (
     call_smogon_bridge, build_smogon_boss_team,
@@ -196,7 +197,7 @@ def _select_team(pool, matchups_by_boss, e4_bosses):
             ace_lv = max(b["level"] for b in boss_team)
             aces = {b["species"] for b in boss_team if b["level"] == ace_lv}
             for b in boss_team:
-                key = f"{b['species']}_Lv{b['level']}"
+                key = mon_key(b)
                 m = mx.get(sp, {}).get(key)
                 if not m:
                     continue
@@ -373,7 +374,7 @@ def _run_e4_monte_carlo(smogon_party, boss_team, matchups, boss_data,
 
     boss_mons = []
     for bm in boss_team:
-        bk = f"{bm['species']}_Lv{bm['level']}"
+        bk = mon_key(bm)
         hp = _get_hp_from_matchups(matchups, bm["species"], boss_team,
                                    is_player=False, boss_key=bk)
         boss_mons.append({

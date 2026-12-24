@@ -1,14 +1,14 @@
 {
   "level_cap": 25,
-  "species_count": 63,
+  "species_count": 68,
   "rankings": [
     {
       "species": "Aipom",
       "evolved": "Aipom",
-      "score": 210.0,
+      "score": 225.0,
       "best_moveset": [
         "Frustration",
-        "Thunderbolt",
+        "Mud-Slap",
         "Fire Punch",
         "Ice Punch"
       ],
@@ -17,37 +17,37 @@
           "moves": [
             "Frustration",
             "Return",
-            "Thunderbolt",
+            "Mud-Slap",
             "Fire Punch"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Thunderbolt",
+            "Mud-Slap",
             "Ice Punch"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 43.0
+          "best_move": "Mud-Slap",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Thunderbolt",
+          "best_move": "Mud-Slap",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 65.0
+          "best_move": "Mud-Slap",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Mud-Slap",
+          "score": 57.0
         }
       },
       "variants_tested": 6,
@@ -57,49 +57,49 @@
     {
       "species": "Arcanine",
       "evolved": "Arcanine",
-      "score": 210.0,
+      "score": 225.0,
       "best_moveset": [
         "Bite",
-        "Flamethrower",
-        "Frustration",
-        "Dig"
+        "Fire Blast",
+        "Dig",
+        "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Bite",
-            "Flamethrower",
             "Fire Blast",
-            "Frustration"
+            "Dig",
+            "Return"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
             "Bite",
-            "Flamethrower",
             "Fire Blast",
-            "Return"
+            "Dig",
+            "Headbutt"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Flamethrower",
-          "score": 43.0
+          "best_move": "Fire Blast",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Flamethrower",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Flamethrower",
+          "best_move": "Fire Blast",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Flamethrower",
-          "score": 65.0
+          "best_move": "Fire Blast",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Fire Blast",
+          "score": 57.0
         }
       },
       "variants_tested": 6,
@@ -107,155 +107,207 @@
       "tier": "S"
     },
     {
-      "species": "Cyndaquil",
-      "evolved": "Quilava",
-      "score": 210.0,
+      "species": "Cubone",
+      "evolved": "Cubone",
+      "score": 225.0,
       "best_moveset": [
-        "Flamethrower",
+        "Bone Club",
         "Frustration",
-        "Dig",
-        "Leer"
+        "Fire Blast",
+        "Thunder Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
-            "Fire Blast",
+            "Bone Club",
+            "Bonemerang",
             "Frustration",
-            "Dig"
+            "Fire Blast"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
-            "Flamethrower",
-            "Fire Blast",
+            "Bone Club",
+            "Bonemerang",
             "Return",
-            "Dig"
+            "Fire Blast"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Flamethrower",
-          "score": 43.0
+          "best_move": "Bone Club",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Flamethrower",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Flamethrower",
+          "best_move": "Bone Club",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Flamethrower",
-          "score": 65.0
+          "best_move": "Bone Club",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Bone Club",
+          "score": 57.0
         }
       },
-      "variants_tested": 5,
-      "first_route": "Starter",
+      "variants_tested": 6,
+      "first_route": "Goldenrod Game Corner (800 coins) (gift)",
       "tier": "S"
     },
     {
       "species": "Dunsparce",
       "evolved": "Dunsparce",
-      "score": 210.0,
+      "score": 225.0,
       "best_moveset": [
         "Frustration",
-        "Thunderbolt",
-        "Flamethrower",
-        "Dig"
+        "Dig",
+        "Thunder",
+        "Attract"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
             "Return",
-            "Thunderbolt",
-            "Flamethrower"
+            "Dig",
+            "Thunder"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Thunderbolt",
-            "Dig"
+            "Dig",
+            "Attract"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 43.0
+          "best_move": "Thunder",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Thunderbolt",
+          "best_move": "Thunder",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 65.0
+          "best_move": "Thunder",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Thunder",
+          "score": 57.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Dark Cave",
+      "tier": "S"
+    },
+    {
+      "species": "Eevee",
+      "evolved": "Eevee",
+      "score": 225.0,
+      "best_moveset": [
+        "Frustration",
+        "Mud-Slap",
+        "Growl",
+        "Tail Whip"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Growl"
+          ],
+          "score": 225.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Tail Whip"
+          ],
+          "score": 225.0
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Mud-Slap",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Mud-Slap",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Mud-Slap",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Mud-Slap",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift)",
       "tier": "S"
     },
     {
       "species": "Exeggcute",
       "evolved": "Exeggcute",
-      "score": 210.0,
+      "score": 225.0,
       "best_moveset": [
         "Confusion",
-        "Leech Seed",
         "Reflect",
+        "Leech Seed",
         "Hypnosis"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Confusion",
-            "Leech Seed",
             "Reflect",
+            "Leech Seed",
             "Frustration"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
             "Confusion",
-            "Leech Seed",
             "Reflect",
+            "Leech Seed",
             "Return"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Confusion",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Confusion",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Confusion",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Confusion",
-          "score": 65.0
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Confusion",
+          "score": 57.0
         }
       },
       "variants_tested": 5,
@@ -265,49 +317,49 @@
     {
       "species": "Exeggutor",
       "evolved": "Exeggutor",
-      "score": 210.0,
+      "score": 225.0,
       "best_moveset": [
         "Confusion",
-        "Leech Seed",
         "Reflect",
+        "Leech Seed",
         "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Confusion",
-            "Leech Seed",
             "Reflect",
+            "Leech Seed",
             "Return"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
             "Confusion",
-            "Leech Seed",
+            "Reflect",
             "Frustration",
             "Return"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Confusion",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Confusion",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Confusion",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Confusion",
-          "score": 65.0
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Confusion",
+          "score": 57.0
         }
       },
       "variants_tested": 5,
@@ -317,64 +369,64 @@
     {
       "species": "Flareon",
       "evolved": "Flareon",
-      "score": 210.0,
+      "score": 225.0,
       "best_moveset": [
-        "Flamethrower",
+        "Fire Blast",
         "Frustration",
-        "Growl",
-        "Tail Whip"
+        "Mud-Slap",
+        "Growl"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
             "Fire Blast",
             "Frustration",
-            "Return"
+            "Return",
+            "Mud-Slap"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
-            "Flamethrower",
             "Fire Blast",
             "Frustration",
+            "Return",
             "Growl"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Flamethrower",
-          "score": 43.0
+          "best_move": "Fire Blast",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Flamethrower",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Flamethrower",
+          "best_move": "Fire Blast",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Flamethrower",
-          "score": 65.0
+          "best_move": "Fire Blast",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Fire Blast",
+          "score": 57.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Goldenrod City (Bill's house) (gift) (stone)",
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
       "tier": "S"
     },
     {
       "species": "Geodude",
       "evolved": "Graveler",
-      "score": 210.0,
+      "score": 225.0,
       "best_moveset": [
         "Dig",
         "Frustration",
         "Rock Throw",
-        "Flamethrower"
+        "Fire Blast"
       ],
       "alt_movesets": [
         {
@@ -384,7 +436,7 @@
             "Return",
             "Rock Throw"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
@@ -393,25 +445,25 @@
             "Return",
             "Fire Blast"
           ],
-          "score": 186.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Rock Throw",
-          "score": 43.0
+          "best_move": "Dig",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Rock Throw",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Rock Throw",
+          "best_move": "Dig",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Rock Throw",
-          "score": 65.0
+          "best_move": "Dig",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Dig",
+          "score": 57.0
         }
       },
       "variants_tested": 6,
@@ -421,12 +473,12 @@
     {
       "species": "Golem",
       "evolved": "Golem",
-      "score": 210.0,
+      "score": 225.0,
       "best_moveset": [
         "Dig",
         "Frustration",
         "Rock Throw",
-        "Flamethrower"
+        "Fire Blast"
       ],
       "alt_movesets": [
         {
@@ -436,7 +488,7 @@
             "Return",
             "Rock Throw"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
@@ -445,25 +497,25 @@
             "Return",
             "Fire Blast"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Rock Throw",
-          "score": 43.0
+          "best_move": "Dig",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Rock Throw",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Rock Throw",
+          "best_move": "Dig",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Rock Throw",
-          "score": 65.0
+          "best_move": "Dig",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Dig",
+          "score": 57.0
         }
       },
       "variants_tested": 6,
@@ -473,40 +525,49 @@
     {
       "species": "Hoothoot",
       "evolved": "Noctowl",
-      "score": 210.0,
+      "score": 225.0,
       "best_moveset": [
         "Frustration",
         "Return",
         "Reflect",
-        "Peck"
+        "Mud-Slap"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
             "Return",
-            "Hypnosis",
+            "Reflect",
             "Peck"
           ],
-          "score": 210.0
+          "score": 225.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Hypnosis",
+            "Mud-Slap"
+          ],
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Peck",
-          "score": 43.0
+          "best_move": "Mud-Slap",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Peck",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Peck",
+          "best_move": "Mud-Slap",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Peck",
-          "score": 65.0
+          "best_move": "Mud-Slap",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Mud-Slap",
+          "score": 57.0
         }
       },
       "variants_tested": 5,
@@ -516,49 +577,49 @@
     {
       "species": "Jigglypuff",
       "evolved": "Jigglypuff",
-      "score": 210.0,
+      "score": 225.0,
       "best_moveset": [
         "Frustration",
-        "Thunderbolt",
-        "Flamethrower",
-        "Ice Beam"
+        "Fire Blast",
+        "Ice Punch",
+        "Thunder Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
             "Return",
-            "Thunderbolt",
-            "Flamethrower"
+            "Fire Blast",
+            "Ice Punch"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Thunderbolt",
-            "Ice Beam"
+            "Fire Blast",
+            "Thunder Punch"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 43.0
+          "best_move": "Fire Blast",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Thunderbolt",
+          "best_move": "Fire Blast",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 65.0
+          "best_move": "Fire Blast",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Fire Blast",
+          "score": 57.0
         }
       },
       "variants_tested": 6,
@@ -566,14 +627,298 @@
       "tier": "S"
     },
     {
-      "species": "Magikarp",
-      "evolved": "Gyarados",
-      "score": 210.0,
+      "species": "Nidoqueen",
+      "evolved": "Nidoqueen",
+      "score": 225.0,
+      "best_moveset": [
+        "Frustration",
+        "Fire Blast",
+        "Growl",
+        "Ice Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Fire Blast",
+            "Mud-Slap",
+            "Ice Punch"
+          ],
+          "score": 162.7
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Fire Blast",
+            "Mud-Slap"
+          ],
+          "score": 162.7
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Fire Blast",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Fire Blast",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Fire Blast",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Fire Blast",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Phanpy",
+      "evolved": "Donphan",
+      "score": 225.0,
+      "best_moveset": [
+        "Frustration",
+        "Mud-Slap",
+        "Growl",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Growl"
+          ],
+          "score": 225.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Attract"
+          ],
+          "score": 225.0
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Mud-Slap",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Mud-Slap",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Mud-Slap",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Mud-Slap",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
+      "tier": "S"
+    },
+    {
+      "species": "Pidgey",
+      "evolved": "Pidgeotto",
+      "score": 225.0,
+      "best_moveset": [
+        "Frustration",
+        "Gust",
+        "Mud-Slap",
+        "Sand Attack"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Gust",
+            "Mud-Slap"
+          ],
+          "score": 225.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Gust",
+            "Sand Attack"
+          ],
+          "score": 225.0
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Gust",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Gust",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Gust",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Gust",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29",
+      "tier": "S"
+    },
+    {
+      "species": "Rattata",
+      "evolved": "Raticate",
+      "score": 225.0,
+      "best_moveset": [
+        "Frustration",
+        "Dig",
+        "Scary Face",
+        "Blizzard"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Dig",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Dig",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Dig",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Dig",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Route 29",
+      "tier": "S"
+    },
+    {
+      "species": "Sandshrew",
+      "evolved": "Sandslash",
+      "score": 225.0,
+      "best_moveset": [
+        "Dig",
+        "Frustration",
+        "Sand Attack",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Dig",
+            "Frustration",
+            "Return",
+            "Sand Attack"
+          ],
+          "score": 225.0
+        },
+        {
+          "moves": [
+            "Dig",
+            "Headbutt",
+            "Slash",
+            "Sand Attack"
+          ],
+          "score": 225.0
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Dig",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Dig",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Dig",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Dig",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Union Cave",
+      "tier": "S"
+    },
+    {
+      "species": "Sentret",
+      "evolved": "Furret",
+      "score": 225.0,
+      "best_moveset": [
+        "Frustration",
+        "Dig",
+        "Fire Punch",
+        "Ice Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Attract",
+            "Fire Punch",
+            "Ice Punch"
+          ],
+          "score": 225.0
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Dig",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Dig",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Dig",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Dig",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 2,
+      "first_route": "Route 29",
+      "tier": "S"
+    },
+    {
+      "species": "Snubbull",
+      "evolved": "Granbull",
+      "score": 225.0,
       "best_moveset": [
         "Frustration",
         "Bite",
-        "Thunderbolt",
-        "Flamethrower"
+        "Lick",
+        "Charm"
       ],
       "alt_movesets": [
         {
@@ -581,150 +926,410 @@
             "Frustration",
             "Return",
             "Bite",
-            "Thunderbolt"
+            "Lick"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
             "Frustration",
             "Return",
             "Bite",
-            "Flamethrower"
+            "Charm"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Bite",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Bite",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Bite",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Bite",
-          "score": 65.0
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Bite",
+          "score": 57.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "New Bark Town (old_rod)",
+      "variants_tested": 5,
+      "first_route": "Route 34",
       "tier": "S"
     },
     {
-      "species": "Nidoking",
-      "evolved": "Nidoking",
-      "score": 210.0,
+      "species": "Spearow",
+      "evolved": "Fearow",
+      "score": 225.0,
       "best_moveset": [
         "Frustration",
-        "Thunderbolt",
-        "Ice Beam",
-        "Fire Blast"
+        "Pursuit",
+        "Mud-Slap",
+        "Peck"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Frustration",
             "Return",
-            "Thunderbolt",
-            "Ice Beam",
-            "Fire Blast"
+            "Pursuit",
+            "Mud-Slap"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
             "Frustration",
-            "Thunderbolt",
-            "Flamethrower",
-            "Ice Beam"
+            "Return",
+            "Pursuit",
+            "Peck"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Fire Blast",
-          "score": 43.0
+          "best_move": "Peck",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Fire Blast",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Fire Blast",
+          "best_move": "Peck",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Fire Blast",
-          "score": 65.0
+          "best_move": "Pursuit",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Pursuit",
+          "score": 57.0
         }
       },
       "variants_tested": 6,
-      "first_route": "National Park (stone)",
+      "first_route": "Route 46",
       "tier": "S"
     },
     {
-      "species": "Nidoqueen",
-      "evolved": "Nidoqueen",
-      "score": 210.0,
+      "species": "Stantler",
+      "evolved": "Stantler",
+      "score": 225.0,
       "best_moveset": [
         "Frustration",
-        "Thunderbolt",
-        "Flamethrower",
-        "Ice Beam"
+        "Hypnosis",
+        "Mud-Slap",
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Frustration",
             "Return",
-            "Thunderbolt",
-            "Flamethrower",
-            "Ice Beam"
+            "Hypnosis",
+            "Mud-Slap"
           ],
-          "score": 210.0
+          "score": 225.0
         },
         {
           "moves": [
             "Frustration",
-            "Thunderbolt",
-            "Ice Beam",
-            "Fire Blast"
+            "Return",
+            "Mud-Slap",
+            "Leer"
           ],
-          "score": 210.0
+          "score": 225.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 43.0
+          "best_move": "Mud-Slap",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Thunderbolt",
+          "best_move": "Mud-Slap",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 65.0
+          "best_move": "Mud-Slap",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Mud-Slap",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 37",
+      "tier": "S"
+    },
+    {
+      "species": "Teddiursa",
+      "evolved": "Teddiursa",
+      "score": 225.0,
+      "best_moveset": [
+        "Frustration",
+        "Feint Attack",
+        "Dig",
+        "Lick"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Feint Attack",
+            "Dig"
+          ],
+          "score": 225.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Feint Attack",
+            "Lick"
+          ],
+          "score": 225.0
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Feint Attack",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Feint Attack",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Feint Attack",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Feint Attack",
+          "score": 57.0
         }
       },
       "variants_tested": 6,
-      "first_route": "National Park (stone)",
+      "first_route": "Dark Cave",
+      "tier": "S"
+    },
+    {
+      "species": "Togepi",
+      "evolved": "Togepi",
+      "score": 225.0,
+      "best_moveset": [
+        "Fire Blast",
+        "Encore",
+        "Frustration",
+        "Charm"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Encore",
+            "Frustration",
+            "Return"
+          ],
+          "score": 225.0
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Encore",
+            "Return",
+            "Charm"
+          ],
+          "score": 225.0
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Fire Blast",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Fire Blast",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Fire Blast",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Fire Blast",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Violet City Pokemon Center (Elm's aide, after Falkner) (gift)",
+      "tier": "S"
+    },
+    {
+      "species": "Weezing",
+      "evolved": "Weezing",
+      "score": 225.0,
+      "best_moveset": [
+        "Frustration",
+        "Sludge",
+        "Fire Blast",
+        "Thunder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Sludge",
+            "Fire Blast"
+          ],
+          "score": 225.0
+        },
+        {
+          "moves": [
+            "Return",
+            "Sludge",
+            "Fire Blast",
+            "Thunder"
+          ],
+          "score": 225.0
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Fire Blast",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Fire Blast",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Fire Blast",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Fire Blast",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Burned Tower",
+      "tier": "S"
+    },
+    {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 225.0,
+      "best_moveset": [
+        "Frustration",
+        "Fire Blast",
+        "Ice Punch",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Fire Blast",
+            "Ice Punch"
+          ],
+          "score": 225.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Fire Blast",
+            "Thunder Punch"
+          ],
+          "score": 225.0
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Fire Blast",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Fire Blast",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Fire Blast",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Fire Blast",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Wooper",
+      "evolved": "Quagsire",
+      "score": 225.0,
+      "best_moveset": [
+        "Dig",
+        "Frustration",
+        "Ice Punch",
+        "Water Gun"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Dig",
+            "Frustration",
+            "Return",
+            "Ice Punch"
+          ],
+          "score": 225.0
+        },
+        {
+          "moves": [
+            "Dig",
+            "Frustration",
+            "Return",
+            "Water Gun"
+          ],
+          "score": 225.0
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Dig",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Dig",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Dig",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "Dig",
+          "score": 57.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 32",
       "tier": "S"
     },
     {
       "species": "Onix",
       "evolved": "Onix",
-      "score": 210.0,
+      "score": 168.0,
       "best_moveset": [
         "Dig",
         "Frustration",
@@ -735,326 +1340,156 @@
         {
           "moves": [
             "Dig",
+            "Frustration",
+            "Return",
+            "Screech"
+          ],
+          "score": 168.0
+        },
+        {
+          "moves": [
+            "Dig",
             "Return",
             "Screech",
             "Rock Throw"
           ],
-          "score": 210.0
-        },
-        {
-          "moves": [
-            "Dig",
-            "Frustration",
-            "Return",
-            "Rock Throw"
-          ],
-          "score": 178.9
+          "score": 168.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Rock Throw",
-          "score": 43.0
+          "best_move": "Dig",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Rock Throw",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Rock Throw",
+          "best_move": "Dig",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Rock Throw",
-          "score": 65.0
+          "best_move": "Dig",
+          "score": 69.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Union Cave",
-      "tier": "S"
-    },
-    {
-      "species": "Phanpy",
-      "evolved": "Donphan",
-      "score": 210.0,
-      "best_moveset": [
-        "Frustration",
-        "Growl",
-        "Rollout",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Growl",
-            "Rollout"
-          ],
-          "score": 210.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Hyper Beam",
-            "Growl",
-            "Rollout"
-          ],
-          "score": 210.0
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Rollout",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Rollout",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Rollout",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Rollout",
-          "score": 65.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "S"
-    },
-    {
-      "species": "Pidgey",
-      "evolved": "Pidgeotto",
-      "score": 210.0,
-      "best_moveset": [
-        "Frustration",
-        "Gust",
-        "Return",
-        "Quick Attack"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Gust",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Gust",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Gust",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Gust",
-          "score": 65.0
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "Route 29",
-      "tier": "S"
-    },
-    {
-      "species": "Rattata",
-      "evolved": "Raticate",
-      "score": 210.0,
-      "best_moveset": [
-        "Frustration",
-        "Dig",
-        "Thunderbolt",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Dig",
-            "Thunderbolt"
-          ],
-          "score": 210.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Dig",
-            "Ice Beam"
-          ],
-          "score": 210.0
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Thunderbolt",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 65.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 29",
-      "tier": "S"
-    },
-    {
-      "species": "Sentret",
-      "evolved": "Furret",
-      "score": 210.0,
-      "best_moveset": [
-        "Frustration",
-        "Dig",
-        "Fire Punch",
-        "Ice Punch"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Fire Punch",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Fire Punch",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Fire Punch",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Fire Punch",
-          "score": 65.0
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "Route 29",
-      "tier": "S"
-    },
-    {
-      "species": "Snubbull",
-      "evolved": "Granbull",
-      "score": 210.0,
-      "best_moveset": [
-        "Frustration",
-        "Bite",
-        "Charm",
-        "Lick"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Bite",
-            "Charm"
-          ],
-          "score": 210.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Bite",
-            "Lick"
-          ],
-          "score": 210.0
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Bite",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Bite",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Bite",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Bite",
-          "score": 65.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 34",
-      "tier": "S"
-    },
-    {
-      "species": "Spearow",
-      "evolved": "Fearow",
-      "score": 210.0,
-      "best_moveset": [
-        "Frustration",
-        "Pursuit",
-        "Peck",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Pursuit",
-            "Peck"
-          ],
-          "score": 210.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Pursuit",
-            "Growl"
-          ],
-          "score": 210.0
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Peck",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Peck",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Peck",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Peck",
-          "score": 65.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "S"
+      "first_route": "Violet City (trade Bellsprout) (gift)",
+      "tier": "A"
     },
     {
       "species": "Sudowoodo",
       "evolved": "Sudowoodo",
-      "score": 210.0,
+      "score": 165.9,
+      "best_moveset": [
+        "Dig",
+        "Frustration",
+        "Rock Throw",
+        "Low Kick"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Dig",
+            "Frustration",
+            "Return",
+            "Rock Throw"
+          ],
+          "score": 165.9
+        },
+        {
+          "moves": [
+            "Dig",
+            "Frustration",
+            "Rock Throw",
+            "Attract"
+          ],
+          "score": 165.9
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Rock Throw",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Rock Throw",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Rock Throw",
+          "score": 66.9
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 36 (Squirtbottle from Goldenrod Flower Shop) (gift)",
+      "tier": "A"
+    },
+    {
+      "species": "Cyndaquil",
+      "evolved": "Quilava",
+      "score": 158.8,
+      "best_moveset": [
+        "Fire Blast",
+        "Dig",
+        "Frustration",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Dig",
+            "Frustration",
+            "Return"
+          ],
+          "score": 158.8
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Dig",
+            "Return",
+            "Leer"
+          ],
+          "score": 158.8
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Fire Blast",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Fire Blast",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Fire Blast",
+          "score": 59.8
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "A"
+    },
+    {
+      "species": "Nidoking",
+      "evolved": "Nidoking",
+      "score": 157.0,
       "best_moveset": [
         "Frustration",
-        "Dig",
-        "Rock Throw",
+        "Fire Blast",
+        "Mud-Slap",
         "Ice Punch"
       ],
       "alt_movesets": [
@@ -1062,260 +1497,208 @@
           "moves": [
             "Frustration",
             "Return",
-            "Dig",
-            "Rock Throw"
+            "Fire Blast",
+            "Mud-Slap"
           ],
-          "score": 210.0
+          "score": 157.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Dig",
-            "Rollout"
+            "Fire Blast",
+            "Mud-Slap",
+            "Ice Punch"
           ],
-          "score": 193.1
+          "score": 157.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Rock Throw",
-          "score": 43.0
+          "best_move": "Fire Blast",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Rock Throw",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Rock Throw",
+          "best_move": "Fire Blast",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Rock Throw",
-          "score": 65.0
+          "best_move": "Fire Blast",
+          "score": 58.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 36 (Squirtbottle from Goldenrod Flower Shop) (gift)",
-      "tier": "S"
+      "first_route": "National Park (stone)",
+      "tier": "A"
     },
     {
-      "species": "Teddiursa",
-      "evolved": "Teddiursa",
-      "score": 210.0,
+      "species": "Magikarp",
+      "evolved": "Gyarados",
+      "score": 156.6,
       "best_moveset": [
         "Frustration",
-        "Dig",
-        "Lick",
-        "Fire Punch"
+        "Bite",
+        "Fire Blast",
+        "Attract"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
             "Return",
-            "Dig",
-            "Lick"
+            "Bite",
+            "Fire Blast"
           ],
-          "score": 210.0
+          "score": 156.6
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Dig",
-            "Fire Punch"
+            "Bite",
+            "Attract"
           ],
-          "score": 210.0
+          "score": 156.6
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Fire Punch",
-          "score": 43.0
+          "best_move": "Bite",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Lick",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Lick",
+          "best_move": "Bite",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Lick",
-          "score": 65.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Dark Cave",
-      "tier": "S"
-    },
-    {
-      "species": "Togepi",
-      "evolved": "Togepi",
-      "score": 210.0,
-      "best_moveset": [
-        "Flamethrower",
-        "Encore",
-        "Frustration",
-        "Charm"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Encore",
-            "Frustration"
-          ],
-          "score": 210.0
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Encore",
-            "Return"
-          ],
-          "score": 210.0
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Flamethrower",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Flamethrower",
-          "score": 49.0
+          "best_move": "Bite",
+          "score": 57.6
         },
         "Haunter_Lv23": {
-          "best_move": "Flamethrower",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Flamethrower",
-          "score": 65.0
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Violet City (Elm's Aide, Mystery Egg) (gift)",
-      "tier": "S"
+      "first_route": "New Bark Town (old_rod)",
+      "tier": "A"
     },
     {
-      "species": "Weezing",
-      "evolved": "Weezing",
-      "score": 210.0,
+      "species": "Paras",
+      "evolved": "Parasect",
+      "score": 154.3,
       "best_moveset": [
+        "Dig",
         "Frustration",
-        "Sludge",
-        "Flamethrower",
-        "Thunderbolt"
+        "Spore",
+        "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Dig",
             "Return",
-            "Sludge",
-            "Flamethrower",
-            "Thunderbolt"
+            "Spore",
+            "Stun Spore"
           ],
-          "score": 210.0
+          "score": 154.3
         },
         {
           "moves": [
+            "Dig",
             "Frustration",
-            "Sludge",
-            "Thunderbolt",
-            "Fire Blast"
+            "Return",
+            "Stun Spore"
           ],
-          "score": 210.0
+          "score": 151.3
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Flamethrower",
-          "score": 43.0
+          "best_move": "Dig",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Flamethrower",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Flamethrower",
+          "best_move": "Dig",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Flamethrower",
-          "score": 65.0
+          "best_move": "Dig",
+          "score": 55.3
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Burned Tower",
-      "tier": "S"
+      "variants_tested": 5,
+      "first_route": "Ilex Forest",
+      "tier": "A"
     },
     {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 210.0,
+      "species": "Totodile",
+      "evolved": "Croconaw",
+      "score": 149.8,
       "best_moveset": [
+        "Leer",
+        "Dig",
         "Frustration",
-        "Thunderbolt",
-        "Flamethrower",
-        "Ice Beam"
+        "Ice Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Bite",
+            "Dig",
             "Frustration",
-            "Return",
-            "Thunderbolt",
-            "Flamethrower"
+            "Ice Punch"
           ],
-          "score": 210.0
+          "score": 147.0
         },
         {
           "moves": [
+            "Bite",
+            "Dig",
             "Frustration",
-            "Return",
-            "Thunderbolt",
-            "Ice Beam"
+            "Return"
           ],
-          "score": 210.0
+          "score": 147.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 43.0
+          "best_move": "Dig",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Thunderbolt",
+          "best_move": "Dig",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 65.0
+          "best_move": "Dig",
+          "score": 50.8
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 34 (stone)",
-      "tier": "S"
+      "first_route": "Starter",
+      "tier": "A"
     },
     {
       "species": "Zubat",
       "evolved": "Golbat",
-      "score": 206.1,
+      "score": 148.3,
       "best_moveset": [
         "Bite",
         "Frustration",
         "Screech",
-        "Leech Life"
+        "Confuse Ray"
       ],
       "alt_movesets": [
         {
@@ -1325,205 +1708,101 @@
             "Return",
             "Screech"
           ],
-          "score": 206.1
+          "score": 148.3
         },
         {
           "moves": [
             "Bite",
             "Frustration",
-            "Screech",
-            "Hyper Beam"
+            "Return",
+            "Confuse Ray"
           ],
-          "score": 206.1
+          "score": 148.3
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Bite",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Bite",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Bite",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Bite",
-          "score": 61.1
+          "score": 49.3
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 30",
-      "tier": "S"
-    },
-    {
-      "species": "Wooper",
-      "evolved": "Quagsire",
-      "score": 205.4,
-      "best_moveset": [
-        "Dig",
-        "Frustration",
-        "Ice Beam",
-        "Water Gun"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Dig",
-            "Frustration",
-            "Return",
-            "Ice Beam"
-          ],
-          "score": 205.4
-        },
-        {
-          "moves": [
-            "Dig",
-            "Return",
-            "Ice Beam",
-            "Water Gun"
-          ],
-          "score": 205.4
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Ice Beam",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Ice Beam",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Ice Beam",
-          "score": 60.4
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 32",
-      "tier": "S"
-    },
-    {
-      "species": "Totodile",
-      "evolved": "Croconaw",
-      "score": 203.9,
-      "best_moveset": [
-        "Bite",
-        "Frustration",
-        "Dig",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Bite",
-            "Frustration",
-            "Return",
-            "Dig"
-          ],
-          "score": 203.9
-        },
-        {
-          "moves": [
-            "Bite",
-            "Return",
-            "Dig",
-            "Ice Beam"
-          ],
-          "score": 203.9
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Bite",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Bite",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Bite",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Bite",
-          "score": 58.9
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Starter",
-      "tier": "S"
+      "tier": "A"
     },
     {
       "species": "Alakazam",
       "evolved": "Alakazam",
-      "score": 199.2,
+      "score": 144.8,
       "best_moveset": [
         "Psybeam",
-        "Fire Punch",
         "Ice Punch",
-        "Frustration"
+        "Fire Punch",
+        "Thunder Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psybeam",
-            "Fire Punch",
             "Ice Punch",
-            "Return"
+            "Fire Punch",
+            "Dig"
           ],
-          "score": 199.2
+          "score": 144.8
         },
         {
           "moves": [
             "Psybeam",
-            "Fire Punch",
             "Ice Punch",
+            "Thunder Punch",
             "Dig"
           ],
-          "score": 199.2
+          "score": 144.8
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Psybeam",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Psybeam",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Psybeam",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Psybeam",
-          "score": 54.2
+          "score": 45.8
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 6,
       "first_route": "Route 34 (trade)",
-      "tier": "S"
+      "tier": "B"
     },
     {
       "species": "Caterpie",
       "evolved": "Butterfree",
-      "score": 199.0,
+      "score": 144.5,
       "best_moveset": [
         "Confusion",
         "Sleep Powder",
         "Stun Spore",
-        "Frustration"
+        "Poison Powder"
       ],
       "alt_movesets": [
         {
@@ -1531,51 +1810,103 @@
             "Confusion",
             "Sleep Powder",
             "Stun Spore",
-            "Return"
+            "Frustration"
           ],
-          "score": 199.0
+          "score": 144.5
         },
         {
           "moves": [
             "Confusion",
+            "Sleep Powder",
             "Stun Spore",
-            "Frustration",
             "Return"
           ],
-          "score": 199.0
+          "score": 144.5
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Confusion",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Confusion",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Confusion",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Confusion",
-          "score": 54.0
+          "score": 45.5
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 30",
-      "tier": "S"
+      "tier": "B"
+    },
+    {
+      "species": "Ekans",
+      "evolved": "Arbok",
+      "score": 142.8,
+      "best_moveset": [
+        "Bite",
+        "Dig",
+        "Frustration",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Bite",
+            "Dig",
+            "Frustration",
+            "Return"
+          ],
+          "score": 142.8
+        },
+        {
+          "moves": [
+            "Bite",
+            "Dig",
+            "Return",
+            "Leer"
+          ],
+          "score": 142.8
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Bite",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Bite",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Bite",
+          "score": 43.8
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 32",
+      "tier": "B"
     },
     {
       "species": "Chikorita",
       "evolved": "Bayleef",
-      "score": 196.3,
+      "score": 141.0,
       "best_moveset": [
         "Frustration",
         "Reflect",
         "Razor Leaf",
-        "Growl"
+        "Mud-Slap"
       ],
       "alt_movesets": [
         {
@@ -1583,566 +1914,462 @@
             "Return",
             "Reflect",
             "Razor Leaf",
-            "Growl"
+            "Mud-Slap"
           ],
-          "score": 196.3
+          "score": 141.0
         },
         {
           "moves": [
             "Frustration",
-            "Return",
             "Reflect",
-            "Razor Leaf"
+            "Razor Leaf",
+            "Poison Powder"
           ],
-          "score": 176.4
+          "score": 125.8
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Razor Leaf",
-          "score": 43.0
+          "best_move": "Mud-Slap",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Razor Leaf",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Razor Leaf",
+          "best_move": "Mud-Slap",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Razor Leaf",
-          "score": 51.3
+          "best_move": "Mud-Slap",
+          "score": 42.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Starter",
-      "tier": "S"
+      "tier": "B"
     },
     {
-      "species": "Ekans",
-      "evolved": "Arbok",
-      "score": 196.3,
+      "species": "Growlithe",
+      "evolved": "Growlithe",
+      "score": 139.1,
       "best_moveset": [
         "Bite",
-        "Frustration",
+        "Fire Blast",
         "Dig",
-        "Leer"
+        "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Bite",
-            "Frustration",
-            "Return",
-            "Dig"
+            "Fire Blast",
+            "Dig",
+            "Return"
           ],
-          "score": 196.3
+          "score": 139.1
         },
         {
           "moves": [
             "Bite",
-            "Return",
+            "Fire Blast",
             "Dig",
-            "Leer"
+            "Headbutt"
           ],
-          "score": 196.3
+          "score": 139.1
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Bite",
-          "score": 43.0
+          "best_move": "Fire Blast",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Bite",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Bite",
+          "best_move": "Fire Blast",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Bite",
-          "score": 51.3
+          "best_move": "Fire Blast",
+          "score": 40.1
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 35",
+      "tier": "B"
+    },
+    {
+      "species": "Krabby",
+      "evolved": "Krabby",
+      "score": 137.5,
+      "best_moveset": [
+        "Frustration",
+        "Mud-Slap",
+        "Leer",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Leer"
+          ],
+          "score": 137.5
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Attract"
+          ],
+          "score": 124.7
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Mud-Slap",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Mud-Slap",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Mud-Slap",
+          "score": 38.5
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 32",
-      "tier": "S"
+      "first_route": "Cherrygrove City (old_rod)",
+      "tier": "B"
     },
     {
-      "species": "Nidoran♀",
+      "species": "Nidoran F",
       "evolved": "Nidorina",
-      "score": 196.0,
+      "score": 135.3,
       "best_moveset": [
         "Frustration",
-        "Thunderbolt",
-        "Ice Beam",
+        "Return",
+        "Blizzard",
         "Growl"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Thunderbolt",
-            "Ice Beam",
+            "Frustration",
+            "Blizzard",
+            "Thunder",
             "Growl"
           ],
-          "score": 196.0
+          "score": 135.3
         },
         {
           "moves": [
             "Frustration",
-            "Return",
-            "Thunderbolt",
-            "Ice Beam"
+            "Blizzard",
+            "Thunder",
+            "Mud-Slap"
           ],
-          "score": 178.9
+          "score": 123.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 43.0
+          "best_move": "Blizzard",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Thunderbolt",
+          "best_move": "Blizzard",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 51.0
+          "best_move": "Blizzard",
+          "score": 36.3
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "National Park",
-      "tier": "S"
+      "tier": "B"
     },
     {
-      "species": "Growlithe",
-      "evolved": "Growlithe",
-      "score": 191.7,
+      "species": "Machop",
+      "evolved": "Machop",
+      "score": 134.3,
       "best_moveset": [
-        "Bite",
-        "Flamethrower",
-        "Fire Blast",
-        "Frustration"
+        "Dig",
+        "Frustration",
+        "Return",
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Bite",
-            "Flamethrower",
-            "Fire Blast",
-            "Return"
+            "Dig",
+            "Frustration",
+            "Karate Chop",
+            "Fire Blast"
           ],
-          "score": 191.7
+          "score": 122.5
         },
         {
           "moves": [
-            "Bite",
-            "Flamethrower",
-            "Fire Blast",
-            "Dig"
+            "Dig",
+            "Frustration",
+            "Return",
+            "Karate Chop"
           ],
-          "score": 191.7
+          "score": 122.5
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Fire Blast",
-          "score": 43.0
+          "best_move": "Dig",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Fire Blast",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Fire Blast",
+          "best_move": "Dig",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Fire Blast",
-          "score": 46.7
+          "best_move": "Dig",
+          "score": 35.3
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 35",
-      "tier": "S"
+      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift)",
+      "tier": "B"
     },
     {
       "species": "Koffing",
       "evolved": "Koffing",
-      "score": 187.3,
+      "score": 134.2,
       "best_moveset": [
         "Frustration",
         "Sludge",
-        "Thunderbolt",
-        "Fire Blast"
+        "Fire Blast",
+        "Thunder"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Frustration",
             "Return",
             "Sludge",
-            "Thunderbolt",
             "Fire Blast"
           ],
-          "score": 187.3
+          "score": 134.2
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Sludge",
-            "Flamethrower",
-            "Thunderbolt"
+            "Fire Blast",
+            "Thunder"
           ],
-          "score": 183.6
+          "score": 134.2
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Fire Blast",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Fire Blast",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Fire Blast",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Fire Blast",
-          "score": 42.3
+          "score": 35.2
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 6,
       "first_route": "Burned Tower",
-      "tier": "A"
+      "tier": "B"
+    },
+    {
+      "species": "Spinarak",
+      "evolved": "Ariados",
+      "score": 134.0,
+      "best_moveset": [
+        "Dig",
+        "Frustration",
+        "Scary Face",
+        "Flash"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Dig",
+            "Frustration",
+            "Return",
+            "Scary Face"
+          ],
+          "score": 134.0
+        },
+        {
+          "moves": [
+            "Dig",
+            "Frustration",
+            "Return",
+            "Flash"
+          ],
+          "score": 134.0
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Dig",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Dig",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Dig",
+          "score": 35.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "B"
     },
     {
       "species": "Ledyba",
       "evolved": "Ledian",
-      "score": 181.7,
+      "score": 130.0,
       "best_moveset": [
         "Reflect",
         "Ice Punch",
-        "Frustration",
+        "Thunder Punch",
         "Dig"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Light Screen",
             "Reflect",
             "Ice Punch",
+            "Thunder Punch",
             "Frustration"
           ],
-          "score": 178.7
+          "score": 130.0
         },
         {
           "moves": [
-            "Light Screen",
             "Reflect",
             "Ice Punch",
+            "Thunder Punch",
             "Return"
           ],
-          "score": 178.7
+          "score": 130.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Ice Punch",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Ice Punch",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Ice Punch",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Ice Punch",
-          "score": 36.7
+          "score": 31.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 30",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Slowpoke",
       "evolved": "Slowpoke",
-      "score": 178.5,
+      "score": 129.3,
       "best_moveset": [
         "Confusion",
+        "Dig",
         "Frustration",
-        "Growl",
-        "Flamethrower"
+        "Growl"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Confusion",
-            "Frustration",
             "Dig",
-            "Flamethrower"
+            "Return",
+            "Growl"
           ],
-          "score": 167.4
+          "score": 129.3
         },
         {
           "moves": [
             "Confusion",
+            "Growl",
             "Frustration",
-            "Return",
-            "Dig"
+            "Fire Blast"
           ],
-          "score": 167.4
+          "score": 129.3
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Confusion",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Confusion",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Confusion",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Confusion",
-          "score": 33.5
+          "score": 30.3
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 6,
       "first_route": "Slowpoke Well",
-      "tier": "A"
-    },
-    {
-      "species": "Abra",
-      "evolved": "Kadabra",
-      "score": 177.0,
-      "best_moveset": [
-        "Psybeam",
-        "Fire Punch",
-        "Ice Punch",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psybeam",
-            "Fire Punch",
-            "Ice Punch",
-            "Return"
-          ],
-          "score": 177.0
-        },
-        {
-          "moves": [
-            "Psybeam",
-            "Fire Punch",
-            "Ice Punch",
-            "Dig"
-          ],
-          "score": 177.0
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Psybeam",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Psybeam",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Psybeam",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Psybeam",
-          "score": 32.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "A"
-    },
-    {
-      "species": "Gengar",
-      "evolved": "Gengar",
-      "score": 177.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Fire Punch",
-        "Ice Punch",
-        "Hypnosis"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Fire Punch",
-            "Hypnosis",
-            "Frustration"
-          ],
-          "score": 177.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Fire Punch",
-            "Ice Punch",
-            "Frustration"
-          ],
-          "score": 174.3
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Thunderbolt",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 32.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31 (trade)",
-      "tier": "A"
-    },
-    {
-      "species": "Poliwag",
-      "evolved": "Poliwhirl",
-      "score": 174.7,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Hypnosis",
-        "Water Gun"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Hypnosis"
-          ],
-          "score": 174.7
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Water Gun"
-          ],
-          "score": 173.4
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Ice Beam",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Ice Beam",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Ice Beam",
-          "score": 29.7
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30",
-      "tier": "A"
-    },
-    {
-      "species": "Sandshrew",
-      "evolved": "Sandslash",
-      "score": 174.3,
-      "best_moveset": [
-        "Dig",
-        "Frustration",
-        "Rollout",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Dig",
-            "Frustration",
-            "Return",
-            "Rollout"
-          ],
-          "score": 174.3
-        },
-        {
-          "moves": [
-            "Dig",
-            "Frustration",
-            "Hyper Beam",
-            "Rollout"
-          ],
-          "score": 174.3
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Rollout",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Rollout",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Rollout",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Rollout",
-          "score": 29.3
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Union Cave",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Hoppip",
       "evolved": "Skiploom",
-      "score": 174.0,
+      "score": 125.4,
       "best_moveset": [
         "Frustration",
         "Leech Seed",
@@ -2157,7 +2384,7 @@
             "Leech Seed",
             "Stun Spore"
           ],
-          "score": 174.0
+          "score": 125.4
         },
         {
           "moves": [
@@ -2166,302 +2393,354 @@
             "Leech Seed",
             "Sleep Powder"
           ],
-          "score": 164.5
+          "score": 116.9
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "",
-          "score": 29.0
+          "score": 26.4
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 29",
-      "tier": "A"
+      "tier": "B"
+    },
+    {
+      "species": "Abra",
+      "evolved": "Kadabra",
+      "score": 125.2,
+      "best_moveset": [
+        "Psybeam",
+        "Ice Punch",
+        "Fire Punch",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psybeam",
+            "Ice Punch",
+            "Fire Punch",
+            "Flash"
+          ],
+          "score": 125.2
+        },
+        {
+          "moves": [
+            "Psybeam",
+            "Ice Punch",
+            "Fire Punch",
+            "Attract"
+          ],
+          "score": 125.2
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Psybeam",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Psybeam",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Psybeam",
+          "score": 26.2
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "B"
     },
     {
       "species": "Psyduck",
       "evolved": "Psyduck",
-      "score": 173.4,
+      "score": 123.2,
       "best_moveset": [
         "Confusion",
-        "Ice Beam",
+        "Dig",
         "Frustration",
-        "Screech"
+        "Ice Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Confusion",
-            "Ice Beam",
+            "Dig",
             "Return",
-            "Screech"
+            "Ice Punch"
           ],
-          "score": 173.4
+          "score": 123.2
         },
         {
           "moves": [
             "Confusion",
-            "Ice Beam",
+            "Dig",
             "Frustration",
-            "Dig"
+            "Blizzard"
           ],
-          "score": 173.4
+          "score": 123.2
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Confusion",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Confusion",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Confusion",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Confusion",
-          "score": 28.4
+          "score": 24.2
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
-      "variants_tested": 5,
-      "first_route": "National Park",
-      "tier": "A"
+      "variants_tested": 6,
+      "first_route": "Ilex Forest",
+      "tier": "B"
     },
     {
-      "species": "Nidoran♂",
+      "species": "Nidoran M",
       "evolved": "Nidorino",
-      "score": 171.8,
+      "score": 122.2,
       "best_moveset": [
         "Frustration",
-        "Thunderbolt",
-        "Ice Beam",
+        "Return",
+        "Mud-Slap",
         "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
-            "Return",
-            "Thunderbolt",
-            "Ice Beam"
+            "Mud-Slap",
+            "Blizzard",
+            "Thunder"
           ],
-          "score": 171.8
+          "score": 118.0
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Thunderbolt",
+            "Mud-Slap",
             "Blizzard"
           ],
-          "score": 171.8
+          "score": 118.0
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 43.0
+          "best_move": "Mud-Slap",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Thunderbolt",
+          "best_move": "Mud-Slap",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 26.8
+          "best_move": "Mud-Slap",
+          "score": 23.2
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park",
+      "tier": "B"
+    },
+    {
+      "species": "Gengar",
+      "evolved": "Gengar",
+      "score": 121.2,
+      "best_moveset": [
+        "Ice Punch",
+        "Fire Punch",
+        "Thunder",
+        "Hypnosis"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Fire Punch",
+            "Thunder Punch",
+            "Thunder"
+          ],
+          "score": 119.8
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Fire Punch",
+            "Thunder Punch",
+            "Hypnosis"
+          ],
+          "score": 118.5
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Thunder",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Thunder",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Thunder",
+          "score": 22.2
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "National Park",
-      "tier": "A"
+      "first_route": "Route 31 (trade)",
+      "tier": "B"
+    },
+    {
+      "species": "Poliwag",
+      "evolved": "Poliwhirl",
+      "score": 120.1,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Hypnosis",
+        "Blizzard"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Hypnosis",
+            "Ice Punch",
+            "Mud-Slap"
+          ],
+          "score": 118.1
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Hypnosis",
+            "Ice Punch"
+          ],
+          "score": 118.1
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Blizzard",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Blizzard",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Blizzard",
+          "score": 21.1
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "B"
     },
     {
       "species": "Venonat",
       "evolved": "Venonat",
-      "score": 167.2,
+      "score": 116.9,
       "best_moveset": [
         "Confusion",
         "Frustration",
-        "Leech Life",
-        "Return"
+        "Poison Powder",
+        "Attract"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Confusion",
-            "Tackle",
-            "Leech Life",
-            "Swift"
-          ],
-          "score": 167.2
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Confusion",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Confusion",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Confusion",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Confusion",
-          "score": 22.2
-        }
-      },
-      "variants_tested": 2,
-      "first_route": "Ilex Forest",
-      "tier": "A"
-    },
-    {
-      "species": "Machop",
-      "evolved": "Machop",
-      "score": 163.3,
-      "best_moveset": [
-        "Frustration",
-        "Return",
-        "Dig",
-        "Fire Blast"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Dig",
-            "Karate Chop",
-            "Flamethrower"
-          ],
-          "score": 161.1
-        },
-        {
-          "moves": [
             "Frustration",
             "Return",
-            "Dig",
-            "Flamethrower"
+            "Poison Powder"
           ],
-          "score": 161.1
+          "score": 116.9
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Frustration",
+            "Return",
+            "Attract"
+          ],
+          "score": 116.9
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Fire Blast",
-          "score": 43.0
+          "best_move": "Confusion",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Fire Blast",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Fire Blast",
+          "best_move": "Confusion",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Fire Blast",
-          "score": 18.3
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod Dept Store 5F (trade Drowzee) (gift)",
-      "tier": "A"
-    },
-    {
-      "species": "Gastly",
-      "evolved": "Haunter",
-      "score": 162.6,
-      "best_moveset": [
-        "Thunderbolt",
-        "Hypnosis",
-        "Frustration",
-        "Lick"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Hypnosis",
-            "Frustration"
-          ],
-          "score": 162.6
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Hypnosis",
-            "Return"
-          ],
-          "score": 162.6
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Thunderbolt",
-          "score": 49.0
+          "best_move": "Confusion",
+          "score": 17.9
         },
         "Haunter_Lv23": {
-          "best_move": "Thunderbolt",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Thunderbolt",
-          "score": 17.6
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 31",
-      "tier": "A"
+      "first_route": "Ilex Forest",
+      "tier": "B"
     },
     {
       "species": "Victreebel",
       "evolved": "Victreebel",
-      "score": 161.3,
+      "score": 111.7,
       "best_moveset": [
         "Frustration",
         "Return",
-        "Stun Spore",
+        "Sleep Powder",
         "Vine Whip"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Sleep Powder",
-            "Vine Whip"
-          ],
-          "score": 158.3
-        },
         {
           "moves": [
             "Frustration",
@@ -2469,40 +2748,205 @@
             "Stun Spore",
             "Acid"
           ],
-          "score": 152.8
+          "score": 108.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Stun Spore",
+            "Acid"
+          ],
+          "score": 107.3
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Vine Whip",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Vine Whip",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Vine Whip",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Vine Whip",
-          "score": 16.3
+          "score": 12.7
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 31 (stone)",
-      "tier": "A"
+      "tier": "B"
+    },
+    {
+      "species": "Gastly",
+      "evolved": "Haunter",
+      "score": 111.3,
+      "best_moveset": [
+        "Thunder",
+        "Hypnosis",
+        "Frustration",
+        "Lick"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunder",
+            "Hypnosis",
+            "Return",
+            "Lick"
+          ],
+          "score": 111.3
+        },
+        {
+          "moves": [
+            "Thunder",
+            "Hypnosis",
+            "Frustration",
+            "Return"
+          ],
+          "score": 111.3
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Thunder",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Thunder",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Thunder",
+          "score": 12.3
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 31",
+      "tier": "B"
+    },
+    {
+      "species": "Goldeen",
+      "evolved": "Goldeen",
+      "score": 111.2,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Tail Whip",
+        "Peck"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Tail Whip",
+            "Blizzard",
+            "Peck"
+          ],
+          "score": 108.4
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Tail Whip",
+            "Blizzard"
+          ],
+          "score": 108.4
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Peck",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Peck",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Peck",
+          "score": 12.2
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Dark Cave (old_rod)",
+      "tier": "B"
+    },
+    {
+      "species": "Tentacool",
+      "evolved": "Tentacool",
+      "score": 110.7,
+      "best_moveset": [
+        "Bubble Beam",
+        "Frustration",
+        "Blizzard",
+        "Acid"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Bubble Beam",
+            "Frustration",
+            "Return",
+            "Blizzard"
+          ],
+          "score": 110.7
+        },
+        {
+          "moves": [
+            "Bubble Beam",
+            "Return",
+            "Blizzard",
+            "Acid"
+          ],
+          "score": 110.7
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Bubble Beam",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Bubble Beam",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Bubble Beam",
+          "score": 11.7
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (old_rod)",
+      "tier": "B"
     },
     {
       "species": "Drowzee",
       "evolved": "Drowzee",
-      "score": 158.8,
+      "score": 110.5,
       "best_moveset": [
         "Confusion",
         "Frustration",
         "Hypnosis",
-        "Fire Punch"
+        "Ice Punch"
       ],
       "alt_movesets": [
         {
@@ -2512,185 +2956,100 @@
             "Return",
             "Hypnosis"
           ],
-          "score": 158.8
+          "score": 110.5
         },
         {
           "moves": [
             "Confusion",
             "Frustration",
             "Hypnosis",
-            "Ice Punch"
+            "Fire Punch"
           ],
-          "score": 158.8
+          "score": 110.5
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Confusion",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Confusion",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Confusion",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Confusion",
-          "score": 13.8
+          "score": 11.5
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 34",
-      "tier": "A"
-    },
-    {
-      "species": "Tentacool",
-      "evolved": "Tentacool",
-      "score": 158.6,
-      "best_moveset": [
-        "Bubblebeam",
-        "Ice Beam",
-        "Frustration",
-        "Acid"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Bubblebeam",
-            "Ice Beam",
-            "Frustration",
-            "Return"
-          ],
-          "score": 158.6
-        },
-        {
-          "moves": [
-            "Bubblebeam",
-            "Ice Beam",
-            "Return",
-            "Acid"
-          ],
-          "score": 158.6
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Bubblebeam",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Bubblebeam",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Bubblebeam",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Bubblebeam",
-          "score": 13.6
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 32 (old_rod)",
-      "tier": "A"
-    },
-    {
-      "species": "Goldeen",
-      "evolved": "Goldeen",
-      "score": 157.9,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Tail Whip",
-        "Peck"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Tail Whip"
-          ],
-          "score": 157.9
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Peck"
-          ],
-          "score": 157.9
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Ice Beam",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Ice Beam",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Ice Beam",
-          "score": 12.9
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30 (old_rod)",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Sunflora",
       "evolved": "Sunflora",
-      "score": 157.7,
+      "score": 109.7,
       "best_moveset": [
         "Frustration",
         "Mega Drain",
-        "Return",
-        "Hyper Beam"
+        "Sunny Day",
+        "Flash"
       ],
-      "alt_movesets": [],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mega Drain",
+            "Sunny Day"
+          ],
+          "score": 109.7
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mega Drain",
+            "Flash"
+          ],
+          "score": 109.7
+        }
+      ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Mega Drain",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Mega Drain",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Mega Drain",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Mega Drain",
-          "score": 12.7
+          "score": 10.7
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
-      "variants_tested": 1,
+      "variants_tested": 5,
       "first_route": "National Park (stone)",
-      "tier": "A"
+      "tier": "B"
     },
     {
-      "species": "Krabby",
-      "evolved": "Krabby",
-      "score": 155.4,
+      "species": "Pineco",
+      "evolved": "Pineco",
+      "score": 107.2,
       "best_moveset": [
         "Frustration",
-        "Leer",
-        "Ice Beam",
+        "Attract",
+        "Rollout",
         "Rock Smash"
       ],
       "alt_movesets": [
@@ -2698,166 +3057,105 @@
           "moves": [
             "Frustration",
             "Return",
-            "Leer",
-            "Ice Beam"
+            "Attract",
+            "Rollout"
           ],
-          "score": 155.4
+          "score": 107.2
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Leer",
-            "Blizzard"
-          ],
-          "score": 152.5
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Ice Beam",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Ice Beam",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Ice Beam",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Ice Beam",
-          "score": 10.4
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "New Bark Town (old_rod)",
-      "tier": "A"
-    },
-    {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 153.6,
-      "best_moveset": [
-        "Frustration",
-        "Return",
-        "Stun Spore",
-        "Vine Whip"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Sleep Powder",
-            "Vine Whip"
-          ],
-          "score": 152.1
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Sleep Powder",
-            "Stun Spore",
-            "Acid"
-          ],
-          "score": 148.1
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Vine Whip",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Vine Whip",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Vine Whip",
-          "score": 53.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "Vine Whip",
-          "score": 8.6
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31",
-      "tier": "A"
-    },
-    {
-      "species": "Pineco",
-      "evolved": "Pineco",
-      "score": 153.0,
-      "best_moveset": [
-        "Frustration",
-        "Rollout",
-        "Rock Smash",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Headbutt",
-            "Take Down",
             "Rollout",
             "Rock Smash"
           ],
-          "score": 153.0
-        },
-        {
-          "moves": [
-            "Take Down",
-            "Tackle",
-            "Rollout",
-            "Rock Smash"
-          ],
-          "score": 153.0
+          "score": 107.2
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Rollout",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Rollout",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Rollout",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Rollout",
-          "score": 8.0
+          "score": 8.2
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 29 (headbutt)",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Vileplume",
       "evolved": "Vileplume",
-      "score": 152.0,
+      "score": 105.8,
       "best_moveset": [
         "Frustration",
-        "Sleep Powder",
+        "Return",
         "Stun Spore",
         "Acid"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Frustration",
             "Return",
+            "Sleep Powder",
+            "Acid"
+          ],
+          "score": 103.5
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Acid",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Acid",
+          "score": 53.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "Acid",
+          "score": 6.8
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 104.7,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Sleep Powder",
+        "Vine Whip"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
             "Sleep Powder",
             "Stun Spore",
             "Acid"
           ],
-          "score": 152.0
+          "score": 102.4
         },
         {
           "moves": [
@@ -2866,35 +3164,35 @@
             "Stun Spore",
             "Acid"
           ],
-          "score": 151.2
+          "score": 101.9
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
-          "best_move": "Acid",
-          "score": 43.0
+          "best_move": "Vine Whip",
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Acid",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Acid",
+          "best_move": "Vine Whip",
           "score": 53.0
         },
         "Gengar_Lv25": {
-          "best_move": "Acid",
-          "score": 7.0
+          "best_move": "Vine Whip",
+          "score": 5.7
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Ilex Forest (stone)",
-      "tier": "A"
+      "first_route": "Route 31",
+      "tier": "B"
     },
     {
       "species": "Bellossom",
       "evolved": "Bellossom",
-      "score": 149.0,
+      "score": 104.3,
       "best_moveset": [
         "Frustration",
         "Return",
@@ -2905,439 +3203,404 @@
         {
           "moves": [
             "Frustration",
-            "Sleep Powder",
-            "Stun Spore",
-            "Acid"
-          ],
-          "score": 145.4
-        },
-        {
-          "moves": [
-            "Frustration",
             "Return",
-            "Stun Spore",
+            "Sleep Powder",
             "Acid"
           ],
-          "score": 145.0
+          "score": 99.1
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Absorb",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Absorb",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Absorb",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Absorb",
-          "score": 4.0
+          "score": 5.3
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Ilex Forest (stone)",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Oddish",
       "evolved": "Gloom",
-      "score": 147.2,
+      "score": 100.2,
       "best_moveset": [
         "Frustration",
-        "Sleep Powder",
+        "Return",
         "Stun Spore",
         "Acid"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Sleep Powder",
-            "Stun Spore",
-            "Acid"
-          ],
-          "score": 147.2
-        },
-        {
-          "moves": [
             "Frustration",
             "Return",
-            "Stun Spore",
+            "Sleep Powder",
             "Acid"
           ],
-          "score": 146.6
+          "score": 99.1
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Acid",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
-          "best_move": "Acid",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
           "best_move": "Acid",
           "score": 53.0
         },
         "Gengar_Lv25": {
           "best_move": "Acid",
-          "score": 2.2
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ilex Forest",
-      "tier": "A"
-    },
-    {
-      "species": "Spinarak",
-      "evolved": "Ariados",
-      "score": 102.7,
-      "best_moveset": [
-        "Frustration",
-        "Dig",
-        "Leech Life",
-        "Poison Sting"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Dig",
-            "Leech Life"
-          ],
-          "score": 102.7
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Dig",
-            "Hyper Beam",
-            "Leech Life"
-          ],
-          "score": 102.7
-        }
-      ],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Leech Life",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Leech Life",
-          "score": 49.0
+          "score": 1.2
         },
         "Haunter_Lv23": {
-          "best_move": "Leech Life",
-          "score": 10.7
-        },
-        "Gengar_Lv25": {
           "best_move": "",
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 30",
+      "variants_tested": 5,
+      "first_route": "Ilex Forest",
       "tier": "B"
+    },
+    {
+      "species": "Wobbuffet",
+      "evolved": "Wobbuffet",
+      "score": 84.0,
+      "best_moveset": [
+        "Mirror Coat",
+        "Counter"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Mirror Coat",
+          "score": 46.0
+        },
+        "Haunter_Lv21": {
+          "best_move": "Mirror Coat",
+          "score": 38.0
+        },
+        "Gengar_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Goldenrod Game Corner (1500 coins) (gift)",
+      "tier": "C"
     },
     {
       "species": "Heracross",
       "evolved": "Heracross",
-      "score": 98.3,
+      "score": 57.8,
       "best_moveset": [
         "Frustration",
+        "Return",
         "Leer",
-        "Rock Smash",
         "Fury Cutter"
       ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Leer",
-            "Fury Cutter"
-          ],
-          "score": 98.3
-        },
-        {
-          "moves": [
-            "Return",
-            "Leer",
-            "Rock Smash",
-            "Fury Cutter"
-          ],
-          "score": 98.3
-        }
-      ],
+      "alt_movesets": [],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Fury Cutter",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
           "best_move": "Fury Cutter",
-          "score": 49.0
-        },
-        "Haunter_Lv23": {
-          "best_move": "Fury Cutter",
-          "score": 6.3
+          "score": 11.8
         },
         "Gengar_Lv25": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Haunter_Lv23": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 33 (headbutt)",
-      "tier": "B"
-    },
-    {
-      "species": "Sunkern",
-      "evolved": "Sunkern",
-      "score": 76.1,
-      "best_moveset": [
-        "Frustration",
-        "Mega Drain",
-        "Return",
-        "Cut"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Gastly_Lv21": {
-          "best_move": "Mega Drain",
-          "score": 43.0
-        },
-        "Haunter_Lv21": {
-          "best_move": "Mega Drain",
-          "score": 33.1
-        },
-        "Haunter_Lv23": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gengar_Lv25": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "National Park",
       "tier": "C"
     },
     {
       "species": "Weedle",
       "evolved": "Beedrill",
-      "score": 68.9,
+      "score": 46.8,
       "best_moveset": [
         "Frustration",
         "Twineedle",
-        "Poison Sting",
-        "Return"
+        "Focus Energy",
+        "Attract"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
-            "Hyper Beam",
+            "Return",
             "Twineedle",
-            "Poison Sting"
+            "Focus Energy"
           ],
-          "score": 68.9
+          "score": 46.8
         },
         {
           "moves": [
+            "Frustration",
             "Return",
-            "Hyper Beam",
             "Twineedle",
-            "Poison Sting"
+            "Attract"
           ],
-          "score": 68.9
+          "score": 46.8
         }
       ],
       "per_boss_mon": {
         "Gastly_Lv21": {
           "best_move": "Twineedle",
-          "score": 43.0
+          "score": 46.0
         },
         "Haunter_Lv21": {
           "best_move": "Twineedle",
-          "score": 25.9
+          "score": 0.8
+        },
+        "Gengar_Lv25": {
+          "best_move": "",
+          "score": 0.0
         },
         "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "C"
+    },
+    {
+      "species": "Sunkern",
+      "evolved": "Sunkern",
+      "score": 40.6,
+      "best_moveset": [
+        "Frustration",
+        "Mega Drain",
+        "Sunny Day",
+        "Flash"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mega Drain",
+            "Sunny Day"
+          ],
+          "score": 40.6
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mega Drain",
+            "Flash"
+          ],
+          "score": 40.6
+        }
+      ],
+      "per_boss_mon": {
+        "Gastly_Lv21": {
+          "best_move": "Mega Drain",
+          "score": 40.6
+        },
+        "Haunter_Lv21": {
           "best_move": "",
           "score": 0.0
         },
         "Gengar_Lv25": {
           "best_move": "",
           "score": 0.0
+        },
+        "Haunter_Lv23": {
+          "best_move": "",
+          "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 30",
-      "tier": "C"
+      "variants_tested": 5,
+      "first_route": "National Park",
+      "tier": "F"
     }
   ],
   "team_cores": [
     {
       "species": [
+        "Exeggcute",
+        "Geodude"
+      ],
+      "evolved": [
+        "Exeggcute",
+        "Graveler"
+      ],
+      "core_score": 236.0,
+      "combined_coverage": 225.0,
+      "switch_safety": 14,
+      "shared_weaknesses": [
+        "Ice"
+      ]
+    },
+    {
+      "species": [
+        "Exeggcute",
+        "Golem"
+      ],
+      "evolved": [
+        "Exeggcute",
+        "Golem"
+      ],
+      "core_score": 236.0,
+      "combined_coverage": 225.0,
+      "switch_safety": 14,
+      "shared_weaknesses": [
+        "Ice"
+      ]
+    },
+    {
+      "species": [
+        "Exeggutor",
+        "Geodude"
+      ],
+      "evolved": [
+        "Exeggutor",
+        "Graveler"
+      ],
+      "core_score": 236.0,
+      "combined_coverage": 225.0,
+      "switch_safety": 14,
+      "shared_weaknesses": [
+        "Ice"
+      ]
+    },
+    {
+      "species": [
+        "Exeggutor",
+        "Golem"
+      ],
+      "evolved": [
+        "Exeggutor",
+        "Golem"
+      ],
+      "core_score": 236.0,
+      "combined_coverage": 225.0,
+      "switch_safety": 14,
+      "shared_weaknesses": [
+        "Ice"
+      ]
+    },
+    {
+      "species": [
+        "Arcanine",
+        "Exeggcute"
+      ],
+      "evolved": [
+        "Arcanine",
+        "Exeggcute"
+      ],
+      "core_score": 235.0,
+      "combined_coverage": 225.0,
+      "switch_safety": 10,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Arcanine",
+        "Exeggutor"
+      ],
+      "evolved": [
+        "Arcanine",
+        "Exeggutor"
+      ],
+      "core_score": 235.0,
+      "combined_coverage": 225.0,
+      "switch_safety": 10,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Exeggcute",
+        "Flareon"
+      ],
+      "evolved": [
+        "Exeggcute",
+        "Flareon"
+      ],
+      "core_score": 235.0,
+      "combined_coverage": 225.0,
+      "switch_safety": 10,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Exeggutor",
+        "Flareon"
+      ],
+      "evolved": [
+        "Exeggutor",
+        "Flareon"
+      ],
+      "core_score": 235.0,
+      "combined_coverage": 225.0,
+      "switch_safety": 10,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
         "Geodude",
-        "Magikarp"
+        "Hoothoot"
       ],
       "evolved": [
         "Graveler",
-        "Gyarados"
+        "Noctowl"
       ],
-      "core_score": 222.0,
-      "combined_coverage": 210.0,
-      "switch_safety": 12,
-      "shared_weaknesses": []
+      "core_score": 230.0,
+      "combined_coverage": 225.0,
+      "switch_safety": 8,
+      "shared_weaknesses": [
+        "Ice"
+      ]
     },
     {
       "species": [
         "Golem",
-        "Magikarp"
+        "Hoothoot"
       ],
       "evolved": [
         "Golem",
-        "Gyarados"
+        "Noctowl"
       ],
-      "core_score": 222.0,
-      "combined_coverage": 210.0,
-      "switch_safety": 12,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Exeggcute",
-        "Geodude"
-      ],
-      "evolved": [
-        "Exeggcute",
-        "Graveler"
-      ],
-      "core_score": 221.0,
-      "combined_coverage": 210.0,
-      "switch_safety": 14,
+      "core_score": 230.0,
+      "combined_coverage": 225.0,
+      "switch_safety": 8,
       "shared_weaknesses": [
         "Ice"
       ]
-    },
-    {
-      "species": [
-        "Exeggcute",
-        "Golem"
-      ],
-      "evolved": [
-        "Exeggcute",
-        "Golem"
-      ],
-      "core_score": 221.0,
-      "combined_coverage": 210.0,
-      "switch_safety": 14,
-      "shared_weaknesses": [
-        "Ice"
-      ]
-    },
-    {
-      "species": [
-        "Exeggutor",
-        "Geodude"
-      ],
-      "evolved": [
-        "Exeggutor",
-        "Graveler"
-      ],
-      "core_score": 221.0,
-      "combined_coverage": 210.0,
-      "switch_safety": 14,
-      "shared_weaknesses": [
-        "Ice"
-      ]
-    },
-    {
-      "species": [
-        "Exeggutor",
-        "Golem"
-      ],
-      "evolved": [
-        "Exeggutor",
-        "Golem"
-      ],
-      "core_score": 221.0,
-      "combined_coverage": 210.0,
-      "switch_safety": 14,
-      "shared_weaknesses": [
-        "Ice"
-      ]
-    },
-    {
-      "species": [
-        "Arcanine",
-        "Exeggcute"
-      ],
-      "evolved": [
-        "Arcanine",
-        "Exeggcute"
-      ],
-      "core_score": 220.0,
-      "combined_coverage": 210.0,
-      "switch_safety": 10,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Arcanine",
-        "Exeggutor"
-      ],
-      "evolved": [
-        "Arcanine",
-        "Exeggutor"
-      ],
-      "core_score": 220.0,
-      "combined_coverage": 210.0,
-      "switch_safety": 10,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Cyndaquil",
-        "Exeggcute"
-      ],
-      "evolved": [
-        "Quilava",
-        "Exeggcute"
-      ],
-      "core_score": 220.0,
-      "combined_coverage": 210.0,
-      "switch_safety": 10,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Cyndaquil",
-        "Exeggutor"
-      ],
-      "evolved": [
-        "Quilava",
-        "Exeggutor"
-      ],
-      "core_score": 220.0,
-      "combined_coverage": 210.0,
-      "switch_safety": 10,
-      "shared_weaknesses": []
     }
   ],
   "future_values": {
     "Onix": {
-      "total": 265.0,
+      "total": 274.5,
       "bosses": {
         "Eusine": 13.0,
         "Chuck": -8.0,
@@ -3345,46 +3608,13 @@
         "Executive Petrel - Rocket Hideout": 10.5,
         "Executive Ariana & Grunt": 9.0,
         "Pryce": -9.0,
-        "Silver - Goldenrod tunnel": 13.0,
+        "Silver - Goldenrod tunnel": 14.5,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": 7.5,
         "Executive Ariana": 10.5,
         "Executive Archer": 14.0,
         "Clair": -3.0,
-        "Silver - Victory road": 14.0,
-        "Will": 7.0,
-        "Koga": 17.5,
-        "Bruno": -7.0,
-        "Karen": 13.0,
-        "Lance": 26.0,
-        "Lt. Surge": 31.0,
-        "Sabrina": 0.0,
-        "Erika": -4.5,
-        "Misty": -10.0,
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
-    "Geodude": {
-      "total": 265.0,
-      "bosses": {
-        "Eusine": 13.0,
-        "Chuck": -8.0,
-        "Jasmine": 6.5,
-        "Executive Petrel - Rocket Hideout": 10.5,
-        "Executive Ariana & Grunt": 9.0,
-        "Pryce": -9.0,
-        "Silver - Goldenrod tunnel": 13.0,
-        "Executive Petrel - Goldenrod Radio Tower": 26.0,
-        "Executive Proton": 7.5,
-        "Executive Ariana": 10.5,
-        "Executive Archer": 14.0,
-        "Clair": -3.0,
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -3403,7 +3633,7 @@
       }
     },
     "Golem": {
-      "total": 265.0,
+      "total": 274.5,
       "bosses": {
         "Eusine": 13.0,
         "Chuck": -8.0,
@@ -3411,13 +3641,46 @@
         "Executive Petrel - Rocket Hideout": 10.5,
         "Executive Ariana & Grunt": 9.0,
         "Pryce": -9.0,
-        "Silver - Goldenrod tunnel": 13.0,
+        "Silver - Goldenrod tunnel": 14.5,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": 7.5,
         "Executive Ariana": 10.5,
         "Executive Archer": 14.0,
         "Clair": -3.0,
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
+        "Will": 7.0,
+        "Koga": 17.5,
+        "Bruno": -7.0,
+        "Karen": 13.0,
+        "Lance": 26.0,
+        "Lt. Surge": 31.0,
+        "Sabrina": 0.0,
+        "Erika": -4.5,
+        "Misty": -10.0,
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
+    "Geodude": {
+      "total": 274.5,
+      "bosses": {
+        "Eusine": 13.0,
+        "Chuck": -8.0,
+        "Jasmine": 6.5,
+        "Executive Petrel - Rocket Hideout": 10.5,
+        "Executive Ariana & Grunt": 9.0,
+        "Pryce": -9.0,
+        "Silver - Goldenrod tunnel": 14.5,
+        "Executive Petrel - Goldenrod Radio Tower": 26.0,
+        "Executive Proton": 7.5,
+        "Executive Ariana": 10.5,
+        "Executive Archer": 14.0,
+        "Clair": -3.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -3436,7 +3699,7 @@
       }
     },
     "Wooper": {
-      "total": 238.5,
+      "total": 254.5,
       "bosses": {
         "Eusine": 13.0,
         "Chuck": 0.0,
@@ -3444,13 +3707,13 @@
         "Executive Petrel - Rocket Hideout": 5.0,
         "Executive Ariana & Grunt": 3.0,
         "Pryce": 4.5,
-        "Silver - Goldenrod tunnel": 11.5,
+        "Silver - Goldenrod tunnel": 13.5,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": 1.5,
         "Executive Ariana": 4.5,
         "Executive Archer": 14.0,
         "Clair": 0.0,
-        "Silver - Victory road": 13.5,
+        "Silver - Victory road": 27.5,
         "Will": -3.0,
         "Koga": 8.5,
         "Bruno": 4.0,
@@ -3469,7 +3732,7 @@
       }
     },
     "Magikarp": {
-      "total": 196.0,
+      "total": 196.5,
       "bosses": {
         "Eusine": -3.0,
         "Chuck": 11.5,
@@ -3477,13 +3740,13 @@
         "Executive Petrel - Rocket Hideout": 0.0,
         "Executive Ariana & Grunt": 3.0,
         "Pryce": 11.0,
-        "Silver - Goldenrod tunnel": 8.5,
+        "Silver - Goldenrod tunnel": 11.0,
         "Executive Petrel - Goldenrod Radio Tower": 0.0,
         "Executive Proton": 0.0,
         "Executive Ariana": 4.5,
         "Executive Archer": 10.0,
         "Clair": 1.5,
-        "Silver - Victory road": 11.0,
+        "Silver - Victory road": 9.0,
         "Will": 4.0,
         "Koga": 10.0,
         "Bruno": 22.0,
@@ -3502,7 +3765,7 @@
       }
     },
     "Nidoqueen": {
-      "total": 178.0,
+      "total": 189.5,
       "bosses": {
         "Eusine": 11.0,
         "Chuck": -0.5,
@@ -3510,13 +3773,13 @@
         "Executive Petrel - Rocket Hideout": 4.0,
         "Executive Ariana & Grunt": 5.0,
         "Pryce": -12.0,
-        "Silver - Goldenrod tunnel": 13.5,
+        "Silver - Goldenrod tunnel": 13.0,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": 0.0,
         "Executive Ariana": 7.5,
         "Executive Archer": 11.5,
         "Clair": -3.0,
-        "Silver - Victory road": 12.0,
+        "Silver - Victory road": 24.0,
         "Will": -12.0,
         "Koga": 9.0,
         "Bruno": 6.5,
@@ -3535,7 +3798,7 @@
       }
     },
     "Nidoking": {
-      "total": 178.0,
+      "total": 189.5,
       "bosses": {
         "Eusine": 11.0,
         "Chuck": -0.5,
@@ -3543,13 +3806,13 @@
         "Executive Petrel - Rocket Hideout": 4.0,
         "Executive Ariana & Grunt": 5.0,
         "Pryce": -12.0,
-        "Silver - Goldenrod tunnel": 13.5,
+        "Silver - Goldenrod tunnel": 13.0,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": 0.0,
         "Executive Ariana": 7.5,
         "Executive Archer": 11.5,
         "Clair": -3.0,
-        "Silver - Victory road": 12.0,
+        "Silver - Victory road": 24.0,
         "Will": -12.0,
         "Koga": 9.0,
         "Bruno": 6.5,
@@ -3576,13 +3839,13 @@
         "Executive Petrel - Rocket Hideout": 6.0,
         "Executive Ariana & Grunt": 1.0,
         "Pryce": 9.0,
-        "Silver - Goldenrod tunnel": 4.0,
+        "Silver - Goldenrod tunnel": 6.0,
         "Executive Petrel - Goldenrod Radio Tower": 19.5,
         "Executive Proton": 4.5,
         "Executive Ariana": 3.0,
         "Executive Archer": 8.0,
         "Clair": 1.5,
-        "Silver - Victory road": 7.5,
+        "Silver - Victory road": 5.5,
         "Will": 3.5,
         "Koga": 8.5,
         "Bruno": 21.0,
@@ -3601,7 +3864,7 @@
       }
     },
     "Tentacool": {
-      "total": 126.0,
+      "total": 127.0,
       "bosses": {
         "Eusine": -4.0,
         "Chuck": 4.0,
@@ -3609,13 +3872,13 @@
         "Executive Petrel - Rocket Hideout": 2.0,
         "Executive Ariana & Grunt": 2.0,
         "Pryce": 6.0,
-        "Silver - Goldenrod tunnel": 11.5,
+        "Silver - Goldenrod tunnel": 14.5,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": 1.5,
         "Executive Ariana": 3.0,
         "Executive Archer": 11.0,
         "Clair": 1.5,
-        "Silver - Victory road": 12.0,
+        "Silver - Victory road": 10.0,
         "Will": -6.0,
         "Koga": 8.5,
         "Bruno": 5.5,
@@ -3633,8 +3896,8 @@
         "Red": 1.0
       }
     },
-    "Sandshrew": {
-      "total": 102.5,
+    "Cubone": {
+      "total": 114.0,
       "bosses": {
         "Eusine": 13.0,
         "Chuck": -3.0,
@@ -3642,13 +3905,46 @@
         "Executive Petrel - Rocket Hideout": 3.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": -9.0,
-        "Silver - Goldenrod tunnel": 3.5,
+        "Silver - Goldenrod tunnel": 3.0,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": -1.5,
         "Executive Ariana": 1.5,
         "Executive Archer": 11.5,
         "Clair": -3.0,
-        "Silver - Victory road": 4.0,
+        "Silver - Victory road": 16.0,
+        "Will": -12.0,
+        "Koga": 4.5,
+        "Bruno": 4.0,
+        "Karen": 5.5,
+        "Lance": -14.0,
+        "Lt. Surge": 33.0,
+        "Sabrina": 0.0,
+        "Erika": -13.0,
+        "Misty": -11.0,
+        "Janine": 9.5,
+        "Brock": 18.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": 11.5,
+        "Blue": -4.0,
+        "Red": 4.0
+      }
+    },
+    "Sandshrew": {
+      "total": 114.0,
+      "bosses": {
+        "Eusine": 13.0,
+        "Chuck": -3.0,
+        "Jasmine": 16.5,
+        "Executive Petrel - Rocket Hideout": 3.0,
+        "Executive Ariana & Grunt": 0.0,
+        "Pryce": -9.0,
+        "Silver - Goldenrod tunnel": 3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 26.0,
+        "Executive Proton": -1.5,
+        "Executive Ariana": 1.5,
+        "Executive Archer": 11.5,
+        "Clair": -3.0,
+        "Silver - Victory road": 16.0,
         "Will": -12.0,
         "Koga": 4.5,
         "Bruno": 4.0,
@@ -3667,7 +3963,7 @@
       }
     },
     "Phanpy": {
-      "total": 102.5,
+      "total": 114.0,
       "bosses": {
         "Eusine": 13.0,
         "Chuck": -3.0,
@@ -3675,13 +3971,13 @@
         "Executive Petrel - Rocket Hideout": 3.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": -9.0,
-        "Silver - Goldenrod tunnel": 3.5,
+        "Silver - Goldenrod tunnel": 3.0,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": -1.5,
         "Executive Ariana": 1.5,
         "Executive Archer": 11.5,
         "Clair": -3.0,
-        "Silver - Victory road": 4.0,
+        "Silver - Victory road": 16.0,
         "Will": -12.0,
         "Koga": 4.5,
         "Bruno": 4.0,
@@ -3700,7 +3996,7 @@
       }
     },
     "Gengar": {
-      "total": 85.5,
+      "total": 82.5,
       "bosses": {
         "Eusine": 3.0,
         "Chuck": 7.5,
@@ -3708,13 +4004,13 @@
         "Executive Petrel - Rocket Hideout": 6.5,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": -3.0,
-        "Silver - Goldenrod tunnel": 6.0,
+        "Silver - Goldenrod tunnel": 5.0,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": 1.5,
         "Executive Ariana": 1.5,
         "Executive Archer": -4.0,
         "Clair": 0.0,
-        "Silver - Victory road": 7.0,
+        "Silver - Victory road": 5.0,
         "Will": 6.5,
         "Koga": 6.5,
         "Bruno": 11.5,
@@ -3733,7 +4029,7 @@
       }
     },
     "Gastly": {
-      "total": 85.5,
+      "total": 82.5,
       "bosses": {
         "Eusine": 3.0,
         "Chuck": 7.5,
@@ -3741,13 +4037,13 @@
         "Executive Petrel - Rocket Hideout": 6.5,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": -3.0,
-        "Silver - Goldenrod tunnel": 6.0,
+        "Silver - Goldenrod tunnel": 5.0,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": 1.5,
         "Executive Ariana": 1.5,
         "Executive Archer": -4.0,
         "Clair": 0.0,
-        "Silver - Victory road": 7.0,
+        "Silver - Victory road": 5.0,
         "Will": 6.5,
         "Koga": 6.5,
         "Bruno": 11.5,
@@ -3766,7 +4062,7 @@
       }
     },
     "Sudowoodo": {
-      "total": 84.5,
+      "total": 81.0,
       "bosses": {
         "Eusine": 1.0,
         "Chuck": -10.5,
@@ -3774,13 +4070,13 @@
         "Executive Petrel - Rocket Hideout": 7.5,
         "Executive Ariana & Grunt": 6.0,
         "Pryce": -4.0,
-        "Silver - Goldenrod tunnel": 5.0,
+        "Silver - Goldenrod tunnel": 7.5,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": 7.5,
         "Executive Ariana": 6.0,
         "Executive Archer": 11.0,
         "Clair": -3.0,
-        "Silver - Victory road": 6.0,
+        "Silver - Victory road": 0.0,
         "Will": 9.0,
         "Koga": 14.5,
         "Bruno": -16.5,
@@ -3798,41 +4094,8 @@
         "Red": 3.0
       }
     },
-    "Noctowl": {
-      "total": 71.5,
-      "bosses": {
-        "Eusine": 0.0,
-        "Chuck": 7.5,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": 0.0,
-        "Executive Ariana & Grunt": 4.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 4.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": 0.0,
-        "Executive Ariana": 6.0,
-        "Executive Archer": 0.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 4.0,
-        "Will": 2.0,
-        "Koga": 9.0,
-        "Bruno": 13.5,
-        "Karen": 7.0,
-        "Lance": -3.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 1.0,
-        "Janine": 10.0,
-        "Brock": -6.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": -3.0,
-        "Blue": 6.0,
-        "Red": 1.0
-      }
-    },
     "Spearow": {
-      "total": 71.5,
+      "total": 64.5,
       "bosses": {
         "Eusine": 0.0,
         "Chuck": 7.5,
@@ -3840,79 +4103,13 @@
         "Executive Petrel - Rocket Hideout": 0.0,
         "Executive Ariana & Grunt": 4.0,
         "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 4.0,
+        "Silver - Goldenrod tunnel": 3.0,
         "Executive Petrel - Goldenrod Radio Tower": 0.0,
         "Executive Proton": 0.0,
         "Executive Ariana": 6.0,
         "Executive Archer": 0.0,
         "Clair": 0.0,
-        "Silver - Victory road": 4.0,
-        "Will": 2.0,
-        "Koga": 9.0,
-        "Bruno": 13.5,
-        "Karen": 7.0,
-        "Lance": -3.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 1.0,
-        "Janine": 10.0,
-        "Brock": -6.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": -3.0,
-        "Blue": 6.0,
-        "Red": 1.0
-      }
-    },
-    "Hoothoot": {
-      "total": 71.5,
-      "bosses": {
-        "Eusine": 0.0,
-        "Chuck": 7.5,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": 0.0,
-        "Executive Ariana & Grunt": 4.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 4.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": 0.0,
-        "Executive Ariana": 6.0,
-        "Executive Archer": 0.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 4.0,
-        "Will": 2.0,
-        "Koga": 9.0,
-        "Bruno": 13.5,
-        "Karen": 7.0,
-        "Lance": -3.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 1.0,
-        "Janine": 10.0,
-        "Brock": -6.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": -3.0,
-        "Blue": 6.0,
-        "Red": 1.0
-      }
-    },
-    "Pidgeotto": {
-      "total": 71.5,
-      "bosses": {
-        "Eusine": 0.0,
-        "Chuck": 7.5,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": 0.0,
-        "Executive Ariana & Grunt": 4.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 4.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": 0.0,
-        "Executive Ariana": 6.0,
-        "Executive Archer": 0.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 4.0,
+        "Silver - Victory road": -2.0,
         "Will": 2.0,
         "Koga": 9.0,
         "Bruno": 13.5,
@@ -3931,7 +4128,7 @@
       }
     },
     "Pidgey": {
-      "total": 71.5,
+      "total": 64.5,
       "bosses": {
         "Eusine": 0.0,
         "Chuck": 7.5,
@@ -3939,13 +4136,112 @@
         "Executive Petrel - Rocket Hideout": 0.0,
         "Executive Ariana & Grunt": 4.0,
         "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 4.0,
+        "Silver - Goldenrod tunnel": 3.0,
         "Executive Petrel - Goldenrod Radio Tower": 0.0,
         "Executive Proton": 0.0,
         "Executive Ariana": 6.0,
         "Executive Archer": 0.0,
         "Clair": 0.0,
-        "Silver - Victory road": 4.0,
+        "Silver - Victory road": -2.0,
+        "Will": 2.0,
+        "Koga": 9.0,
+        "Bruno": 13.5,
+        "Karen": 7.0,
+        "Lance": -3.0,
+        "Lt. Surge": -12.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": 1.0,
+        "Janine": 10.0,
+        "Brock": -6.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": -3.0,
+        "Blue": 6.0,
+        "Red": 1.0
+      }
+    },
+    "Noctowl": {
+      "total": 64.5,
+      "bosses": {
+        "Eusine": 0.0,
+        "Chuck": 7.5,
+        "Jasmine": -3.0,
+        "Executive Petrel - Rocket Hideout": 0.0,
+        "Executive Ariana & Grunt": 4.0,
+        "Pryce": -0.5,
+        "Silver - Goldenrod tunnel": 3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": 0.0,
+        "Executive Ariana": 6.0,
+        "Executive Archer": 0.0,
+        "Clair": 0.0,
+        "Silver - Victory road": -2.0,
+        "Will": 2.0,
+        "Koga": 9.0,
+        "Bruno": 13.5,
+        "Karen": 7.0,
+        "Lance": -3.0,
+        "Lt. Surge": -12.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": 1.0,
+        "Janine": 10.0,
+        "Brock": -6.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": -3.0,
+        "Blue": 6.0,
+        "Red": 1.0
+      }
+    },
+    "Pidgeotto": {
+      "total": 64.5,
+      "bosses": {
+        "Eusine": 0.0,
+        "Chuck": 7.5,
+        "Jasmine": -3.0,
+        "Executive Petrel - Rocket Hideout": 0.0,
+        "Executive Ariana & Grunt": 4.0,
+        "Pryce": -0.5,
+        "Silver - Goldenrod tunnel": 3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": 0.0,
+        "Executive Ariana": 6.0,
+        "Executive Archer": 0.0,
+        "Clair": 0.0,
+        "Silver - Victory road": -2.0,
+        "Will": 2.0,
+        "Koga": 9.0,
+        "Bruno": 13.5,
+        "Karen": 7.0,
+        "Lance": -3.0,
+        "Lt. Surge": -12.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": 1.0,
+        "Janine": 10.0,
+        "Brock": -6.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": -3.0,
+        "Blue": 6.0,
+        "Red": 1.0
+      }
+    },
+    "Hoothoot": {
+      "total": 64.5,
+      "bosses": {
+        "Eusine": 0.0,
+        "Chuck": 7.5,
+        "Jasmine": -3.0,
+        "Executive Petrel - Rocket Hideout": 0.0,
+        "Executive Ariana & Grunt": 4.0,
+        "Pryce": -0.5,
+        "Silver - Goldenrod tunnel": 3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": 0.0,
+        "Executive Ariana": 6.0,
+        "Executive Archer": 0.0,
+        "Clair": 0.0,
+        "Silver - Victory road": -2.0,
         "Will": 2.0,
         "Koga": 9.0,
         "Bruno": 13.5,
@@ -3964,7 +4260,7 @@
       }
     },
     "Zubat": {
-      "total": 67.0,
+      "total": 60.0,
       "bosses": {
         "Eusine": -4.0,
         "Chuck": 10.0,
@@ -3972,13 +4268,13 @@
         "Executive Petrel - Rocket Hideout": 2.0,
         "Executive Ariana & Grunt": 6.0,
         "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 3.0,
+        "Silver - Goldenrod tunnel": 2.0,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": 1.5,
         "Executive Ariana": 9.0,
         "Executive Archer": 1.0,
         "Clair": 0.0,
-        "Silver - Victory road": 1.0,
+        "Silver - Victory road": -5.0,
         "Will": -9.0,
         "Koga": 13.5,
         "Bruno": 18.0,
@@ -3997,7 +4293,7 @@
       }
     },
     "Golbat": {
-      "total": 67.0,
+      "total": 60.0,
       "bosses": {
         "Eusine": -4.0,
         "Chuck": 10.0,
@@ -4005,13 +4301,13 @@
         "Executive Petrel - Rocket Hideout": 2.0,
         "Executive Ariana & Grunt": 6.0,
         "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 3.0,
+        "Silver - Goldenrod tunnel": 2.0,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": 1.5,
         "Executive Ariana": 9.0,
         "Executive Archer": 1.0,
         "Clair": 0.0,
-        "Silver - Victory road": 1.0,
+        "Silver - Victory road": -5.0,
         "Will": -9.0,
         "Koga": 13.5,
         "Bruno": 18.0,
@@ -4030,7 +4326,7 @@
       }
     },
     "Alakazam": {
-      "total": 63.0,
+      "total": 59.0,
       "bosses": {
         "Eusine": 1.0,
         "Chuck": 10.0,
@@ -4038,13 +4334,13 @@
         "Executive Petrel - Rocket Hideout": 6.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": 0.0,
-        "Silver - Goldenrod tunnel": -1.0,
+        "Silver - Goldenrod tunnel": -3.0,
         "Executive Petrel - Goldenrod Radio Tower": 19.5,
         "Executive Proton": 4.5,
         "Executive Ariana": 3.0,
         "Executive Archer": -7.0,
         "Clair": 0.0,
-        "Silver - Victory road": -1.0,
+        "Silver - Victory road": -3.0,
         "Will": 0.0,
         "Koga": 6.5,
         "Bruno": 18.0,
@@ -4063,7 +4359,7 @@
       }
     },
     "Abra": {
-      "total": 63.0,
+      "total": 59.0,
       "bosses": {
         "Eusine": 1.0,
         "Chuck": 10.0,
@@ -4071,13 +4367,46 @@
         "Executive Petrel - Rocket Hideout": 6.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": 0.0,
-        "Silver - Goldenrod tunnel": -1.0,
+        "Silver - Goldenrod tunnel": -3.0,
         "Executive Petrel - Goldenrod Radio Tower": 19.5,
         "Executive Proton": 4.5,
         "Executive Ariana": 3.0,
         "Executive Archer": -7.0,
         "Clair": 0.0,
-        "Silver - Victory road": -1.0,
+        "Silver - Victory road": -3.0,
+        "Will": 0.0,
+        "Koga": 6.5,
+        "Bruno": 18.0,
+        "Karen": -10.0,
+        "Lance": 0.0,
+        "Lt. Surge": -1.0,
+        "Sabrina": 0.0,
+        "Erika": 4.5,
+        "Misty": 0.0,
+        "Janine": 11.5,
+        "Brock": 0.0,
+        "Silver - Mt Moon": -1.0,
+        "Blaine": 0.0,
+        "Blue": 0.0,
+        "Red": 3.0
+      }
+    },
+    "Wobbuffet": {
+      "total": 59.0,
+      "bosses": {
+        "Eusine": 1.0,
+        "Chuck": 10.0,
+        "Jasmine": -3.5,
+        "Executive Petrel - Rocket Hideout": 6.0,
+        "Executive Ariana & Grunt": 0.0,
+        "Pryce": 0.0,
+        "Silver - Goldenrod tunnel": -3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 19.5,
+        "Executive Proton": 4.5,
+        "Executive Ariana": 3.0,
+        "Executive Archer": -7.0,
+        "Clair": 0.0,
+        "Silver - Victory road": -3.0,
         "Will": 0.0,
         "Koga": 6.5,
         "Bruno": 18.0,
@@ -4096,7 +4425,7 @@
       }
     },
     "Drowzee": {
-      "total": 63.0,
+      "total": 59.0,
       "bosses": {
         "Eusine": 1.0,
         "Chuck": 10.0,
@@ -4104,13 +4433,13 @@
         "Executive Petrel - Rocket Hideout": 6.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": 0.0,
-        "Silver - Goldenrod tunnel": -1.0,
+        "Silver - Goldenrod tunnel": -3.0,
         "Executive Petrel - Goldenrod Radio Tower": 19.5,
         "Executive Proton": 4.5,
         "Executive Ariana": 3.0,
         "Executive Archer": -7.0,
         "Clair": 0.0,
-        "Silver - Victory road": -1.0,
+        "Silver - Victory road": -3.0,
         "Will": 0.0,
         "Koga": 6.5,
         "Bruno": 18.0,
@@ -4129,7 +4458,7 @@
       }
     },
     "Unown": {
-      "total": 63.0,
+      "total": 59.0,
       "bosses": {
         "Eusine": 1.0,
         "Chuck": 10.0,
@@ -4137,13 +4466,13 @@
         "Executive Petrel - Rocket Hideout": 6.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": 0.0,
-        "Silver - Goldenrod tunnel": -1.0,
+        "Silver - Goldenrod tunnel": -3.0,
         "Executive Petrel - Goldenrod Radio Tower": 19.5,
         "Executive Proton": 4.5,
         "Executive Ariana": 3.0,
         "Executive Archer": -7.0,
         "Clair": 0.0,
-        "Silver - Victory road": -1.0,
+        "Silver - Victory road": -3.0,
         "Will": 0.0,
         "Koga": 6.5,
         "Bruno": 18.0,
@@ -4162,7 +4491,7 @@
       }
     },
     "Heracross": {
-      "total": 50.5,
+      "total": 57.5,
       "bosses": {
         "Eusine": 0.0,
         "Chuck": 2.5,
@@ -4170,13 +4499,13 @@
         "Executive Petrel - Rocket Hideout": 0.5,
         "Executive Ariana & Grunt": -1.5,
         "Pryce": 9.0,
-        "Silver - Goldenrod tunnel": 7.0,
+        "Silver - Goldenrod tunnel": 8.0,
         "Executive Petrel - Goldenrod Radio Tower": -6.5,
         "Executive Proton": -4.5,
         "Executive Ariana": -1.5,
         "Executive Archer": 4.0,
         "Clair": 0.0,
-        "Silver - Victory road": 7.0,
+        "Silver - Victory road": 13.0,
         "Will": -6.0,
         "Koga": -4.5,
         "Bruno": 8.5,
@@ -4195,7 +4524,7 @@
       }
     },
     "Exeggcute": {
-      "total": 45.5,
+      "total": 44.5,
       "bosses": {
         "Eusine": 1.5,
         "Chuck": 11.5,
@@ -4203,7 +4532,7 @@
         "Executive Petrel - Rocket Hideout": 0.0,
         "Executive Ariana & Grunt": -4.5,
         "Pryce": 9.0,
-        "Silver - Goldenrod tunnel": -2.5,
+        "Silver - Goldenrod tunnel": -3.5,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": -1.5,
         "Executive Ariana": -3.0,
@@ -4228,7 +4557,7 @@
       }
     },
     "Exeggutor": {
-      "total": 45.5,
+      "total": 44.5,
       "bosses": {
         "Eusine": 1.5,
         "Chuck": 11.5,
@@ -4236,7 +4565,7 @@
         "Executive Petrel - Rocket Hideout": 0.0,
         "Executive Ariana & Grunt": -4.5,
         "Pryce": 9.0,
-        "Silver - Goldenrod tunnel": -2.5,
+        "Silver - Goldenrod tunnel": -3.5,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": -1.5,
         "Executive Ariana": -3.0,
@@ -4258,72 +4587,6 @@
         "Blaine": -7.0,
         "Blue": 0.0,
         "Red": 4.5
-      }
-    },
-    "Ledyba": {
-      "total": 38.0,
-      "bosses": {
-        "Eusine": 0.0,
-        "Chuck": 10.0,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": -2.0,
-        "Executive Ariana & Grunt": 1.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 0.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": -3.0,
-        "Executive Ariana": 3.0,
-        "Executive Archer": -5.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 2.0,
-        "Will": 3.0,
-        "Koga": 6.0,
-        "Bruno": 19.0,
-        "Karen": 2.0,
-        "Lance": -18.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 10.5,
-        "Erika": 18.0,
-        "Misty": 5.5,
-        "Janine": 8.0,
-        "Brock": -0.5,
-        "Silver - Mt Moon": 2.0,
-        "Blaine": -10.0,
-        "Blue": 2.0,
-        "Red": 0.0
-      }
-    },
-    "Metapod": {
-      "total": 38.0,
-      "bosses": {
-        "Eusine": 0.0,
-        "Chuck": 10.0,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": -2.0,
-        "Executive Ariana & Grunt": 1.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 0.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": -3.0,
-        "Executive Ariana": 3.0,
-        "Executive Archer": -5.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 2.0,
-        "Will": 3.0,
-        "Koga": 6.0,
-        "Bruno": 19.0,
-        "Karen": 2.0,
-        "Lance": -18.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 10.5,
-        "Erika": 18.0,
-        "Misty": 5.5,
-        "Janine": 8.0,
-        "Brock": -0.5,
-        "Silver - Mt Moon": 2.0,
-        "Blaine": -10.0,
-        "Blue": 2.0,
-        "Red": 0.0
       }
     }
   },

@@ -158,30 +158,7 @@ def filter_boss_team(pokemon_list: list, player_starter: str) -> list:
     """Filter conditional rival mons from a boss team based on player starter."""
     if not player_starter:
         return pokemon_list
-    from core.game_logic import STARTER_FAMILIES
-    all_starters = set(STARTER_FAMILIES.keys())
-    if not all_starters:
-        return pokemon_list
-    filtered = []
-    for p in pokemon_list:
-        note = p.get("notes", "")
-        if note:
-            skip = False
-            for s in all_starters:
-                if any(tag in note for tag in [
-                    f"Rival starter: {s}",
-                    f"If player chose {s}",
-                    f"If you picked {s}",
-                    f"Ace if you picked {s}",
-                ]):
-                    from core.game_logic import get_rival_starter
-                    rival = get_rival_starter(player_starter)
-                    if f"Rival starter: {s}" in note:
-                        skip = (s != rival)
-                    else:
-                        skip = (s != player_starter)
-                    break
-            if skip:
-                continue
-        filtered.append(p)
-    return filtered
+    from core.boss_team import applies
+    from core.game_logic import get_rival_starter
+    rival = get_rival_starter(player_starter)
+    return [p for p in pokemon_list if applies(p, player_starter, rival)]

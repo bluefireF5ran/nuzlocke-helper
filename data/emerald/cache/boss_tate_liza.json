@@ -1,35 +1,35 @@
 {
   "level_cap": 42,
-  "species_count": 96,
+  "species_count": 92,
   "rankings": [
     {
       "species": "Cacnea",
       "evolved": "Cacturne",
-      "score": 475.0,
+      "score": 453.4,
       "best_moveset": [
+        "Feint Attack",
         "Needle Arm",
-        "Return",
-        "Leech Seed",
-        "Toxic"
+        "Strength",
+        "Leech Seed"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Feint Attack",
             "Needle Arm",
             "Giga Drain",
-            "Return",
             "Leech Seed"
           ],
-          "score": 454.6
+          "score": 453.4
         },
         {
           "moves": [
+            "Feint Attack",
             "Needle Arm",
             "Giga Drain",
-            "Leech Seed",
-            "Strength"
+            "Toxic"
           ],
-          "score": 454.6
+          "score": 419.9
         }
       ],
       "per_boss_mon": {
@@ -38,8 +38,8 @@
           "score": 112.0
         },
         "Xatu_Lv41": {
-          "best_move": "Return",
-          "score": 117.0
+          "best_move": "Strength",
+          "score": 116.0
         },
         "Lunatone_Lv42": {
           "best_move": "Needle Arm",
@@ -47,7 +47,7 @@
         },
         "Solrock_Lv42": {
           "best_move": "Needle Arm",
-          "score": 123.0
+          "score": 102.4
         }
       },
       "variants_tested": 5,
@@ -57,49 +57,49 @@
     {
       "species": "Shiftry",
       "evolved": "Shiftry",
-      "score": 409.7,
+      "score": 406.3,
       "best_moveset": [
+        "Feint Attack",
         "Shadow Ball",
-        "Giga Drain",
-        "Thief",
+        "Solar Beam",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Shadow Ball",
-            "Giga Drain",
+            "Feint Attack",
             "Toxic",
-            "Return"
+            "Solar Beam",
+            "Strength"
           ],
-          "score": 409.7
+          "score": 406.3
         },
         {
           "moves": [
+            "Feint Attack",
             "Shadow Ball",
             "Giga Drain",
-            "Thief",
-            "Return"
+            "Thief"
           ],
-          "score": 395.2
+          "score": 395.5
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
+          "best_move": "Solar Beam",
           "score": 112.0
         },
         "Xatu_Lv41": {
           "best_move": "Shadow Ball",
-          "score": 117.0
+          "score": 116.0
         },
         "Lunatone_Lv42": {
           "best_move": "Shadow Ball",
           "score": 123.0
         },
         "Solrock_Lv42": {
-          "best_move": "Giga Drain",
-          "score": 57.7
+          "best_move": "Solar Beam",
+          "score": 55.3
         }
       },
       "variants_tested": 6,
@@ -109,31 +109,31 @@
     {
       "species": "Baltoy",
       "evolved": "Claydol",
-      "score": 352.0,
+      "score": 346.4,
       "best_moveset": [
-        "Shadow Ball",
+        "Light Screen",
         "Ice Beam",
         "Psychic",
-        "Light Screen"
+        "Solar Beam"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Light Screen",
+            "Shadow Ball",
             "Ice Beam",
             "Psychic",
-            "Return"
+            "Solar Beam"
           ],
-          "score": 311.6
+          "score": 259.6
         },
         {
           "moves": [
             "Shadow Ball",
             "Ice Beam",
             "Psychic",
-            "Return"
+            "Dig"
           ],
-          "score": 247.3
+          "score": 259.6
         }
       ],
       "per_boss_mon": {
@@ -143,11 +143,11 @@
         },
         "Xatu_Lv41": {
           "best_move": "Ice Beam",
-          "score": 117.0
+          "score": 116.0
         },
         "Lunatone_Lv42": {
-          "best_move": "Shadow Ball",
-          "score": 123.0
+          "best_move": "Solar Beam",
+          "score": 118.4
         },
         "Solrock_Lv42": {
           "best_move": "",
@@ -159,64 +159,12 @@
       "tier": "S"
     },
     {
-      "species": "Chimecho",
-      "evolved": "Chimecho",
-      "score": 295.0,
-      "best_moveset": [
-        "Psychic",
-        "Shadow Ball",
-        "Yawn",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Shadow Ball",
-            "Yawn",
-            "Light Screen"
-          ],
-          "score": 250.6
-        },
-        {
-          "moves": [
-            "Psychic",
-            "Shadow Ball",
-            "Light Screen",
-            "Reflect"
-          ],
-          "score": 192.4
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 117.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "Shadow Ball",
-          "score": 66.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Mt. Pyre",
-      "tier": "S"
-    },
-    {
       "species": "Slakoth",
       "evolved": "Slaking",
-      "score": 294.4,
+      "score": 291.3,
       "best_moveset": [
         "Shadow Ball",
-        "Return",
+        "Strength",
         "Ice Beam",
         "Encore"
       ],
@@ -226,18 +174,18 @@
             "Shadow Ball",
             "Strength",
             "Ice Beam",
-            "Encore"
+            "Feint Attack"
           ],
-          "score": 294.4
+          "score": 226.6
         },
         {
           "moves": [
             "Shadow Ball",
-            "Return",
             "Ice Beam",
-            "Bulk Up"
+            "Feint Attack",
+            "Secret Power"
           ],
-          "score": 234.9
+          "score": 226.6
         }
       ],
       "per_boss_mon": {
@@ -247,11 +195,11 @@
         },
         "Xatu_Lv41": {
           "best_move": "Shadow Ball",
-          "score": 117.0
+          "score": 116.0
         },
         "Lunatone_Lv42": {
           "best_move": "Shadow Ball",
-          "score": 65.4
+          "score": 63.3
         },
         "Solrock_Lv42": {
           "best_move": "",
@@ -265,12 +213,12 @@
     {
       "species": "Solrock",
       "evolved": "Solrock",
-      "score": 275.4,
+      "score": 228.0,
       "best_moveset": [
         "Shadow Ball",
         "Rock Slide",
-        "Return",
-        "Light Screen"
+        "Light Screen",
+        "Reflect"
       ],
       "alt_movesets": [
         {
@@ -280,16 +228,16 @@
             "Light Screen",
             "Psychic"
           ],
-          "score": 275.4
+          "score": 228.0
         },
         {
           "moves": [
             "Shadow Ball",
             "Rock Slide",
-            "Return",
-            "Toxic"
+            "Light Screen",
+            "Solar Beam"
           ],
-          "score": 223.0
+          "score": 228.0
         }
       ],
       "per_boss_mon": {
@@ -299,11 +247,11 @@
         },
         "Xatu_Lv41": {
           "best_move": "Rock Slide",
-          "score": 117.0
+          "score": 116.0
         },
         "Lunatone_Lv42": {
-          "best_move": "Shadow Ball",
-          "score": 46.4
+          "best_move": "",
+          "score": 0.0
         },
         "Solrock_Lv42": {
           "best_move": "",
@@ -315,170 +263,14 @@
       "tier": "S"
     },
     {
-      "species": "Natu",
-      "evolved": "Xatu",
-      "score": 229.0,
-      "best_moveset": [
-        "Shadow Ball",
-        "Psychic",
-        "Giga Drain",
-        "Light Screen"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Psychic",
-            "Giga Drain",
-            "Toxic"
-          ],
-          "score": 190.7
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Psychic",
-            "Giga Drain",
-            "Thief"
-          ],
-          "score": 151.4
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 117.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "S"
-    },
-    {
-      "species": "Chikorita",
-      "evolved": "Meganium",
-      "score": 225.8,
-      "best_moveset": [
-        "Giga Drain",
-        "Return",
-        "Light Screen",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Return",
-            "Light Screen",
-            "Reflect"
-          ],
-          "score": 148.0
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Body Slam",
-            "Light Screen",
-            "Reflect"
-          ],
-          "score": 142.2
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Giga Drain",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "Return",
-          "score": 113.8
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Littleroot Town",
-      "tier": "S"
-    },
-    {
-      "species": "Ludicolo",
-      "evolved": "Ludicolo",
-      "score": 213.9,
-      "best_moveset": [
-        "Surf",
-        "Giga Drain",
-        "Ice Beam",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Giga Drain",
-            "Ice Beam",
-            "Thief"
-          ],
-          "score": 189.6
-        },
-        {
-          "moves": [
-            "Surf",
-            "Giga Drain",
-            "Ice Beam",
-            "Blizzard"
-          ],
-          "score": 189.6
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Surf",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "Ice Beam",
-          "score": 101.9
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 102 (stone)",
-      "tier": "S"
-    },
-    {
       "species": "Mudkip",
       "evolved": "Swampert",
-      "score": 199.9,
+      "score": 215.2,
       "best_moveset": [
         "Surf",
-        "Toxic",
+        "Mud Shot",
         "Ice Beam",
-        "Return"
+        "Toxic"
       ],
       "alt_movesets": [
         {
@@ -486,9 +278,9 @@
             "Surf",
             "Mud Shot",
             "Ice Beam",
-            "Return"
+            "Strength"
           ],
-          "score": 178.1
+          "score": 190.2
         },
         {
           "moves": [
@@ -497,7 +289,7 @@
             "Mud Shot",
             "Ice Beam"
           ],
-          "score": 178.1
+          "score": 190.2
         }
       ],
       "per_boss_mon": {
@@ -507,7 +299,7 @@
         },
         "Xatu_Lv41": {
           "best_move": "Ice Beam",
-          "score": 87.9
+          "score": 103.2
         },
         "Lunatone_Lv42": {
           "best_move": "",
@@ -523,43 +315,43 @@
       "tier": "S"
     },
     {
-      "species": "Ledyba",
-      "evolved": "Ledian",
-      "score": 166.2,
+      "species": "Chimecho",
+      "evolved": "Chimecho",
+      "score": 173.6,
       "best_moveset": [
-        "Giga Drain",
-        "Thief",
-        "Light Screen",
+        "Psychic",
+        "Shadow Ball",
+        "Shock Wave",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
-            "Thief",
-            "Toxic",
-            "Return"
+            "Psychic",
+            "Shadow Ball",
+            "Yawn",
+            "Shock Wave"
           ],
-          "score": 108.6
+          "score": 131.6
         },
         {
           "moves": [
-            "Giga Drain",
-            "Thief",
-            "Light Screen",
+            "Psychic",
+            "Shadow Ball",
+            "Shock Wave",
             "Reflect"
           ],
-          "score": 105.9
+          "score": 106.0
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Giga Drain",
+          "best_move": "Shadow Ball",
           "score": 112.0
         },
         "Xatu_Lv41": {
-          "best_move": "Thief",
-          "score": 54.2
+          "best_move": "Shadow Ball",
+          "score": 61.6
         },
         "Lunatone_Lv42": {
           "best_move": "",
@@ -571,99 +363,47 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Safari Zone",
+      "first_route": "Mt. Pyre",
       "tier": "S"
     },
     {
-      "species": "Totodile",
-      "evolved": "Feraligatr",
-      "score": 164.5,
+      "species": "Treecko",
+      "evolved": "Sceptile",
+      "score": 145.8,
       "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Bite",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Toxic",
-            "Return"
-          ],
-          "score": 164.5
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Bite",
-            "Return"
-          ],
-          "score": 150.9
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Surf",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "Ice Beam",
-          "score": 52.5
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Littleroot Town",
-      "tier": "S"
-    },
-    {
-      "species": "Shuppet",
-      "evolved": "Banette",
-      "score": 163.5,
-      "best_moveset": [
-        "Shadow Ball",
-        "Thunderbolt",
-        "Return",
+        "Leaf Blade",
+        "Pursuit",
+        "Toxic",
         "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Shadow Ball",
-            "Thunderbolt",
-            "Return",
-            "Toxic"
+            "Leaf Blade",
+            "Pursuit",
+            "Toxic",
+            "Strength"
           ],
-          "score": 142.8
+          "score": 145.8
         },
         {
           "moves": [
-            "Shadow Ball",
-            "Thunderbolt",
-            "Thief",
-            "Toxic"
+            "Leaf Blade",
+            "Pursuit",
+            "Toxic",
+            "Secret Power"
           ],
-          "score": 142.8
+          "score": 145.8
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
+          "best_move": "Leaf Blade",
           "score": 112.0
         },
         "Xatu_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 51.5
+          "best_move": "Pursuit",
+          "score": 33.8
         },
         "Lunatone_Lv42": {
           "best_move": "",
@@ -675,99 +415,47 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 121",
-      "tier": "A"
-    },
-    {
-      "species": "Teddiursa",
-      "evolved": "Ursaring",
-      "score": 150.8,
-      "best_moveset": [
-        "Return",
-        "Bulk Up",
-        "Toxic",
-        "Thief"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Hyper Beam",
-            "Bulk Up",
-            "Toxic"
-          ],
-          "score": 150.8
-        },
-        {
-          "moves": [
-            "Return",
-            "Hyper Beam",
-            "Bulk Up",
-            "Thief"
-          ],
-          "score": 144.7
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "Return",
-          "score": 38.8
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "A"
+      "first_route": "Starter",
+      "tier": "S"
     },
     {
       "species": "Skarmory",
       "evolved": "Skarmory",
-      "score": 150.7,
+      "score": 144.4,
       "best_moveset": [
         "Steel Wing",
-        "Return",
-        "Air Cutter",
-        "Toxic"
+        "Aerial Ace",
+        "Toxic",
+        "Secret Power"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Steel Wing",
-            "Return",
+            "Air Cutter",
             "Toxic",
-            "Thief"
+            "Secret Power"
           ],
-          "score": 150.7
+          "score": 144.4
         },
         {
           "moves": [
             "Steel Wing",
-            "Return",
+            "Aerial Ace",
             "Toxic",
-            "Peck"
+            "Facade"
           ],
-          "score": 150.7
+          "score": 144.4
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Return",
+          "best_move": "Steel Wing",
           "score": 112.0
         },
         "Xatu_Lv41": {
-          "best_move": "Return",
-          "score": 38.7
+          "best_move": "Steel Wing",
+          "score": 32.4
         },
         "Lunatone_Lv42": {
           "best_move": "",
@@ -780,46 +468,98 @@
       },
       "variants_tested": 5,
       "first_route": "Route 113",
-      "tier": "A"
+      "tier": "S"
     },
     {
-      "species": "Treecko",
-      "evolved": "Sceptile",
-      "score": 144.8,
+      "species": "Wingull",
+      "evolved": "Pelipper",
+      "score": 136.1,
       "best_moveset": [
-        "Leaf Blade",
-        "Pursuit",
-        "Return",
+        "Surf",
+        "Ice Beam",
+        "Thief",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Toxic",
+            "Shock Wave"
+          ],
+          "score": 136.1
+        },
+        {
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Thief",
+            "Shock Wave"
+          ],
+          "score": 130.3
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Surf",
+          "score": 112.0
+        },
+        "Xatu_Lv41": {
+          "best_move": "Ice Beam",
+          "score": 24.1
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 103",
+      "tier": "S"
+    },
+    {
+      "species": "Shuppet",
+      "evolved": "Banette",
+      "score": 135.5,
+      "best_moveset": [
+        "Shadow Ball",
+        "Feint Attack",
+        "Thunderbolt",
         "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Leaf Blade",
-            "Pursuit",
-            "Toxic",
-            "Return"
+            "Shadow Ball",
+            "Feint Attack",
+            "Thunderbolt",
+            "Toxic"
           ],
-          "score": 138.4
+          "score": 126.0
         },
         {
           "moves": [
-            "Leaf Blade",
-            "Pursuit",
-            "Toxic",
-            "Strength"
+            "Shadow Ball",
+            "Feint Attack",
+            "Thunderbolt",
+            "Will-O-Wisp"
           ],
-          "score": 138.0
+          "score": 124.9
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Leaf Blade",
+          "best_move": "Shadow Ball",
           "score": 112.0
         },
         "Xatu_Lv41": {
-          "best_move": "Return",
-          "score": 32.8
+          "best_move": "Shadow Ball",
+          "score": 23.5
         },
         "Lunatone_Lv42": {
           "best_move": "",
@@ -831,13 +571,65 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "A"
+      "first_route": "Route 121",
+      "tier": "S"
+    },
+    {
+      "species": "Lileep",
+      "evolved": "Cradily",
+      "score": 132.7,
+      "best_moveset": [
+        "Solar Beam",
+        "Astonish",
+        "Sludge Bomb",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Solar Beam",
+            "Toxic",
+            "Sludge Bomb",
+            "Strength"
+          ],
+          "score": 132.7
+        },
+        {
+          "moves": [
+            "Giga Drain",
+            "Astonish",
+            "Sludge Bomb",
+            "Rock Tomb"
+          ],
+          "score": 129.1
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Solar Beam",
+          "score": 112.0
+        },
+        "Xatu_Lv41": {
+          "best_move": "Sludge Bomb",
+          "score": 20.7
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Rustboro City (revive Root Fossil) (gift)",
+      "tier": "S"
     },
     {
       "species": "Duskull",
       "evolved": "Dusclops",
-      "score": 141.6,
+      "score": 131.2,
       "best_moveset": [
         "Shadow Ball",
         "Ice Beam",
@@ -850,18 +642,18 @@
             "Shadow Ball",
             "Ice Beam",
             "Toxic",
-            "Return"
+            "Strength"
           ],
-          "score": 141.6
+          "score": 131.2
         },
         {
           "moves": [
             "Shadow Ball",
             "Ice Beam",
             "Pursuit",
-            "Return"
+            "Strength"
           ],
-          "score": 134.7
+          "score": 126.7
         }
       ],
       "per_boss_mon": {
@@ -871,7 +663,7 @@
         },
         "Xatu_Lv41": {
           "best_move": "Shadow Ball",
-          "score": 29.6
+          "score": 19.2
         },
         "Lunatone_Lv42": {
           "best_move": "",
@@ -887,95 +679,43 @@
       "tier": "A"
     },
     {
-      "species": "Pineco",
-      "evolved": "Forretress",
-      "score": 140.5,
+      "species": "Tropius",
+      "evolved": "Tropius",
+      "score": 127.4,
       "best_moveset": [
-        "Return",
-        "Giga Drain",
-        "Light Screen",
-        "Reflect"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Giga Drain",
-            "Reflect",
-            "Toxic"
-          ],
-          "score": 122.0
-        },
-        {
-          "moves": [
-            "Return",
-            "Giga Drain",
-            "Light Screen",
-            "Toxic"
-          ],
-          "score": 116.2
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "Return",
-          "score": 28.5
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "A"
-    },
-    {
-      "species": "Hoothoot",
-      "evolved": "Noctowl",
-      "score": 130.7,
-      "best_moveset": [
-        "Shadow Ball",
-        "Thief",
-        "Return",
+        "Magical Leaf",
+        "Razor Leaf",
+        "Steel Wing",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Shadow Ball",
-            "Thief",
-            "Psychic",
-            "Toxic"
+            "Magical Leaf",
+            "Razor Leaf",
+            "Steel Wing",
+            "Body Slam"
           ],
-          "score": 130.7
+          "score": 112.1
         },
         {
           "moves": [
-            "Shadow Ball",
-            "Thief",
-            "Return",
-            "Psychic"
+            "Magical Leaf",
+            "Razor Leaf",
+            "Steel Wing",
+            "Strength"
           ],
-          "score": 90.1
+          "score": 112.1
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
+          "best_move": "Razor Leaf",
           "score": 112.0
         },
         "Xatu_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 18.7
+          "best_move": "Steel Wing",
+          "score": 15.4
         },
         "Lunatone_Lv42": {
           "best_move": "",
@@ -987,141 +727,37 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Safari Zone",
-      "tier": "A"
-    },
-    {
-      "species": "Tropius",
-      "evolved": "Tropius",
-      "score": 130.1,
-      "best_moveset": [
-        "Giga Drain",
-        "Steel Wing",
-        "Return",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Steel Wing",
-            "Body Slam",
-            "Toxic"
-          ],
-          "score": 128.4
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Steel Wing",
-            "Strength",
-            "Toxic"
-          ],
-          "score": 127.8
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Giga Drain",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "Return",
-          "score": 18.1
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
       "first_route": "Route 119",
       "tier": "A"
     },
     {
-      "species": "Lileep",
-      "evolved": "Cradily",
-      "score": 126.6,
-      "best_moveset": [
-        "Giga Drain",
-        "Return",
-        "Astonish",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Return",
-            "Sludge Bomb",
-            "Toxic"
-          ],
-          "score": 126.6
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Return",
-            "Astonish",
-            "Rock Tomb"
-          ],
-          "score": 113.1
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Giga Drain",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "Return",
-          "score": 14.6
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Rustboro City",
-      "tier": "A"
-    },
-    {
-      "species": "Wingull",
-      "evolved": "Pelipper",
-      "score": 122.9,
+      "species": "Relicanth",
+      "evolved": "Relicanth",
+      "score": 123.7,
       "best_moveset": [
         "Surf",
         "Ice Beam",
-        "Thief",
-        "Toxic"
+        "Yawn",
+        "Rock Tomb"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
             "Ice Beam",
-            "Blizzard",
-            "Toxic"
+            "Yawn",
+            "Secret Power"
           ],
-          "score": 122.9
+          "score": 121.7
         },
         {
           "moves": [
             "Surf",
             "Ice Beam",
-            "Blizzard",
-            "Thief"
+            "Yawn",
+            "Facade"
           ],
-          "score": 120.2
+          "score": 121.7
         }
       ],
       "per_boss_mon": {
@@ -1130,8 +766,8 @@
           "score": 112.0
         },
         "Xatu_Lv41": {
-          "best_move": "Ice Beam",
-          "score": 10.9
+          "best_move": "Rock Tomb",
+          "score": 11.7
         },
         "Lunatone_Lv42": {
           "best_move": "",
@@ -1143,17 +779,17 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 103",
+      "first_route": "Route 124",
       "tier": "A"
     },
     {
       "species": "Marill",
       "evolved": "Azumarill",
-      "score": 116.9,
+      "score": 123.5,
       "best_moveset": [
         "Surf",
         "Ice Beam",
-        "Return",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
@@ -1164,16 +800,16 @@
             "Blizzard",
             "Toxic"
           ],
-          "score": 116.9
+          "score": 123.5
         },
         {
           "moves": [
             "Surf",
             "Ice Beam",
-            "Strength",
-            "Toxic"
+            "Blizzard",
+            "Strength"
           ],
-          "score": 116.9
+          "score": 117.9
         }
       ],
       "per_boss_mon": {
@@ -1183,7 +819,7 @@
         },
         "Xatu_Lv41": {
           "best_move": "Ice Beam",
-          "score": 4.9
+          "score": 11.5
         },
         "Lunatone_Lv42": {
           "best_move": "",
@@ -1199,43 +835,43 @@
       "tier": "A"
     },
     {
-      "species": "Snubbull",
-      "evolved": "Granbull",
-      "score": 115.3,
+      "species": "Pineco",
+      "evolved": "Forretress",
+      "score": 122.6,
       "best_moveset": [
-        "Shadow Ball",
-        "Return",
-        "Bite",
-        "Bulk Up"
+        "Solar Beam",
+        "Strength",
+        "Light Screen",
+        "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Shadow Ball",
-            "Return",
-            "Bulk Up",
-            "Sludge Bomb"
+            "Giga Drain",
+            "Strength",
+            "Reflect",
+            "Dig"
           ],
-          "score": 115.3
+          "score": 90.5
         },
         {
           "moves": [
-            "Shadow Ball",
+            "Giga Drain",
             "Strength",
-            "Bite",
-            "Bulk Up"
+            "Light Screen",
+            "Dig"
           ],
-          "score": 115.3
+          "score": 87.6
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
+          "best_move": "Solar Beam",
           "score": 112.0
         },
         "Xatu_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 3.3
+          "best_move": "Strength",
+          "score": 10.6
         },
         "Lunatone_Lv42": {
           "best_move": "",
@@ -1251,43 +887,95 @@
       "tier": "A"
     },
     {
-      "species": "Relicanth",
-      "evolved": "Relicanth",
-      "score": 114.7,
+      "species": "Swablu",
+      "evolved": "Altaria",
+      "score": 122.1,
       "best_moveset": [
-        "Surf",
         "Ice Beam",
-        "Yawn",
-        "Rock Tomb"
+        "Solar Beam",
+        "Thief",
+        "Steel Wing"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Surf",
             "Ice Beam",
-            "Return",
-            "Yawn"
+            "Solar Beam",
+            "Thief",
+            "Flamethrower"
           ],
-          "score": 114.2
+          "score": 122.1
         },
         {
           "moves": [
-            "Surf",
             "Ice Beam",
-            "Yawn",
-            "Secret Power"
+            "Solar Beam",
+            "Thief",
+            "Fire Blast"
           ],
-          "score": 114.2
+          "score": 122.1
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Surf",
+          "best_move": "Ice Beam",
           "score": 112.0
         },
         "Xatu_Lv41": {
-          "best_move": "Rock Tomb",
-          "score": 2.7
+          "best_move": "Ice Beam",
+          "score": 10.1
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 114",
+      "tier": "A"
+    },
+    {
+      "species": "Vileplume",
+      "evolved": "Vileplume",
+      "score": 114.6,
+      "best_moveset": [
+        "Petal Dance",
+        "Sludge Bomb",
+        "Sleep Powder",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Petal Dance",
+            "Sludge Bomb",
+            "Sleep Powder",
+            "Toxic"
+          ],
+          "score": 112.5
+        },
+        {
+          "moves": [
+            "Petal Dance",
+            "Sludge Bomb",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 112.0
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Petal Dance",
+          "score": 112.0
+        },
+        "Xatu_Lv41": {
+          "best_move": "Sludge Bomb",
+          "score": 2.6
         },
         "Lunatone_Lv42": {
           "best_move": "",
@@ -1299,7 +987,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 124",
+      "first_route": "Route 110 (stone)",
       "tier": "A"
     },
     {
@@ -1317,8 +1005,8 @@
           "moves": [
             "Shadow Ball",
             "Bite",
-            "Swords Dance",
-            "Return"
+            "Ice Beam",
+            "Toxic"
           ],
           "score": 112.0
         },
@@ -1327,9 +1015,9 @@
             "Shadow Ball",
             "Bite",
             "Ice Beam",
-            "Return"
+            "Thunderbolt"
           ],
-          "score": 91.7
+          "score": 87.6
         }
       ],
       "per_boss_mon": {
@@ -1359,86 +1047,34 @@
       "evolved": "Armaldo",
       "score": 112.0,
       "best_moveset": [
+        "Ancient Power",
         "Metal Claw",
-        "Return",
-        "Toxic",
-        "Rock Tomb"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Metal Claw",
-            "Strength",
-            "Toxic",
-            "Rock Tomb"
-          ],
-          "score": 112.0
-        },
-        {
-          "moves": [
-            "Metal Claw",
-            "Return",
-            "Toxic",
-            "Water Gun"
-          ],
-          "score": 112.0
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Rustboro City",
-      "tier": "A"
-    },
-    {
-      "species": "Doduo",
-      "evolved": "Dodrio",
-      "score": 112.0,
-      "best_moveset": [
-        "Return",
-        "Drill Peck",
-        "Steel Wing",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Tri Attack",
-            "Drill Peck",
-            "Steel Wing",
-            "Toxic"
+            "Ancient Power",
+            "Metal Claw",
+            "Toxic",
+            "Secret Power"
           ],
-          "score": 97.2
+          "score": 107.8
         },
         {
           "moves": [
-            "Return",
-            "Drill Peck",
-            "Steel Wing",
-            "Pursuit"
+            "Ancient Power",
+            "Metal Claw",
+            "Toxic",
+            "Dig"
           ],
-          "score": 79.5
+          "score": 90.1
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Return",
+          "best_move": "Strength",
           "score": 112.0
         },
         "Xatu_Lv41": {
@@ -1455,7 +1091,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Safari Zone",
+      "first_route": "Rustboro City (revive Claw Fossil) (gift)",
       "tier": "A"
     },
     {
@@ -1464,7 +1100,7 @@
       "score": 112.0,
       "best_moveset": [
         "Surf",
-        "Giga Drain",
+        "Solar Beam",
         "Ice Beam",
         "Toxic"
       ],
@@ -1472,20 +1108,20 @@
         {
           "moves": [
             "Surf",
-            "Giga Drain",
+            "Solar Beam",
             "Ice Beam",
             "Thief"
           ],
-          "score": 91.0
+          "score": 102.0
         },
         {
           "moves": [
             "Surf",
             "Giga Drain",
             "Ice Beam",
-            "Blizzard"
+            "Thief"
           ],
-          "score": 91.0
+          "score": 102.0
         }
       ],
       "per_boss_mon": {
@@ -1506,7 +1142,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Route 102",
       "tier": "A"
     },
@@ -1517,27 +1153,27 @@
       "best_moveset": [
         "Toxic",
         "Ice Beam",
-        "Return",
-        "Overheat"
+        "Solar Beam",
+        "Strength"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
             "Ice Beam",
-            "Return",
-            "Overheat"
+            "Solar Beam",
+            "Strength"
           ],
-          "score": 94.7
+          "score": 107.6
         },
         {
           "moves": [
             "Shadow Ball",
             "Ice Beam",
-            "Return",
-            "Flamethrower"
+            "Solar Beam",
+            "Overheat"
           ],
-          "score": 94.7
+          "score": 107.6
         }
       ],
       "per_boss_mon": {
@@ -1569,19 +1205,10 @@
       "best_moveset": [
         "Crunch",
         "Shadow Ball",
-        "Return",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Crunch",
-            "Shadow Ball",
-            "Strength",
-            "Toxic"
-          ],
-          "score": 112.0
-        },
         {
           "moves": [
             "Crunch",
@@ -1590,11 +1217,20 @@
             "Secret Power"
           ],
           "score": 112.0
+        },
+        {
+          "moves": [
+            "Crunch",
+            "Shadow Ball",
+            "Toxic",
+            "Dig"
+          ],
+          "score": 112.0
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
+          "best_move": "Crunch",
           "score": 112.0
         },
         "Xatu_Lv41": {
@@ -1620,28 +1256,28 @@
       "score": 112.0,
       "best_moveset": [
         "Shadow Ball",
-        "Return",
+        "Strength",
         "Surf",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Shadow Ball",
+            "Toxic",
             "Strength",
             "Surf",
-            "Toxic"
+            "Ice Beam"
           ],
           "score": 112.0
         },
         {
           "moves": [
-            "Toxic",
-            "Return",
+            "Shadow Ball",
+            "Strength",
             "Surf",
             "Ice Beam"
           ],
-          "score": 112.0
+          "score": 87.3
         }
       ],
       "per_boss_mon": {
@@ -1667,38 +1303,38 @@
       "tier": "A"
     },
     {
-      "species": "Nincada",
-      "evolved": "Ninjask",
+      "species": "Ninetales",
+      "evolved": "Ninetales",
       "score": 112.0,
       "best_moveset": [
-        "Shadow Ball",
-        "Swords Dance",
-        "Metal Claw",
-        "Return"
+        "Overheat",
+        "Toxic",
+        "Will-O-Wisp",
+        "Secret Power"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Shadow Ball",
-            "Swords Dance",
-            "Metal Claw",
-            "Giga Drain"
+            "Overheat",
+            "Flamethrower",
+            "Will-O-Wisp",
+            "Secret Power"
           ],
           "score": 112.0
         },
         {
           "moves": [
-            "Shadow Ball",
-            "Swords Dance",
-            "Metal Claw",
-            "Leech Life"
+            "Overheat",
+            "Flamethrower",
+            "Will-O-Wisp",
+            "Dig"
           ],
           "score": 112.0
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
+          "best_move": "Overheat",
           "score": 112.0
         },
         "Xatu_Lv41": {
@@ -1715,7 +1351,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 116",
+      "first_route": "Mt. Pyre (stone)",
       "tier": "A"
     },
     {
@@ -1723,34 +1359,34 @@
       "evolved": "Nuzleaf",
       "score": 112.0,
       "best_moveset": [
+        "Feint Attack",
         "Shadow Ball",
-        "Giga Drain",
-        "Thief",
+        "Solar Beam",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Shadow Ball",
-            "Giga Drain",
+            "Feint Attack",
             "Toxic",
-            "Return"
+            "Solar Beam",
+            "Strength"
           ],
           "score": 112.0
         },
         {
           "moves": [
+            "Feint Attack",
             "Shadow Ball",
             "Giga Drain",
-            "Thief",
-            "Return"
+            "Thief"
           ],
-          "score": 77.0
+          "score": 80.0
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
+          "best_move": "Solar Beam",
           "score": 112.0
         },
         "Xatu_Lv41": {
@@ -1771,90 +1407,38 @@
       "tier": "A"
     },
     {
-      "species": "Phanpy",
-      "evolved": "Donphan",
-      "score": 112.0,
-      "best_moveset": [
-        "Return",
-        "Toxic",
-        "Rock Tomb",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Toxic",
-            "Hyper Beam",
-            "Rock Tomb"
-          ],
-          "score": 112.0
-        },
-        {
-          "moves": [
-            "Return",
-            "Toxic",
-            "Hyper Beam",
-            "Rollout"
-          ],
-          "score": 112.0
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "A"
-    },
-    {
       "species": "Pinsir",
       "evolved": "Pinsir",
       "score": 112.0,
       "best_moveset": [
-        "Return",
         "Bulk Up",
-        "Brick Break",
-        "Toxic"
+        "Strength",
+        "Toxic",
+        "Brick Break"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Strength",
+            "Toxic",
+            "Brick Break",
+            "Dig"
+          ],
+          "score": 92.6
+        },
         {
           "moves": [
             "Bulk Up",
             "Strength",
             "Brick Break",
-            "Toxic"
+            "Dig"
           ],
-          "score": 112.0
-        },
-        {
-          "moves": [
-            "Return",
-            "Bulk Up",
-            "Toxic",
-            "Revenge"
-          ],
-          "score": 112.0
+          "score": 78.8
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Return",
+          "best_move": "Strength",
           "score": 112.0
         },
         "Xatu_Lv41": {
@@ -1880,16 +1464,16 @@
       "score": 112.0,
       "best_moveset": [
         "Shadow Ball",
-        "Thief",
-        "Return",
+        "Feint Attack",
+        "Psychic",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
+            "Feint Attack",
             "Thief",
-            "Psychic",
             "Toxic"
           ],
           "score": 112.0
@@ -1897,9 +1481,61 @@
         {
           "moves": [
             "Shadow Ball",
-            "Toxic",
-            "Return",
+            "Feint Attack",
+            "Thief",
             "Psychic"
+          ],
+          "score": 87.3
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Shadow Ball",
+          "score": 112.0
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Granite Cave",
+      "tier": "A"
+    },
+    {
+      "species": "Snubbull",
+      "evolved": "Granbull",
+      "score": 112.0,
+      "best_moveset": [
+        "Shadow Ball",
+        "Strength",
+        "Bite",
+        "Bulk Up"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Strength",
+            "Bulk Up",
+            "Sludge Bomb"
+          ],
+          "score": 112.0
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Strength",
+            "Bite",
+            "Toxic"
           ],
           "score": 112.0
         }
@@ -1922,8 +1558,112 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Granite Cave",
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "A"
+    },
+    {
+      "species": "Teddiursa",
+      "evolved": "Ursaring",
+      "score": 112.0,
+      "best_moveset": [
+        "Strength",
+        "Feint Attack",
+        "Bulk Up",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Strength",
+            "Feint Attack",
+            "Bulk Up",
+            "Dig"
+          ],
+          "score": 112.0
+        },
+        {
+          "moves": [
+            "Secret Power",
+            "Slash",
+            "Feint Attack",
+            "Bulk Up"
+          ],
+          "score": 112.0
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Strength",
+          "score": 112.0
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "A"
+    },
+    {
+      "species": "Torkoal",
+      "evolved": "Torkoal",
+      "score": 112.0,
+      "best_moveset": [
+        "Overheat",
+        "Body Slam",
+        "Sludge Bomb",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Body Slam",
+            "Toxic"
+          ],
+          "score": 112.0
+        },
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Sludge Bomb",
+            "Toxic"
+          ],
+          "score": 112.0
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Overheat",
+          "score": 112.0
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Fiery Path",
       "tier": "A"
     },
     {
@@ -1933,8 +1673,8 @@
       "best_moveset": [
         "Signal Beam",
         "Shadow Ball",
-        "Return",
-        "Light Screen"
+        "Thunderbolt",
+        "Toxic"
       ],
       "alt_movesets": [
         {
@@ -1942,18 +1682,18 @@
             "Signal Beam",
             "Shadow Ball",
             "Thunderbolt",
-            "Light Screen"
+            "Solar Beam"
           ],
-          "score": 112.0
+          "score": 81.7
         },
         {
           "moves": [
             "Signal Beam",
-            "Light Screen",
-            "Return",
-            "Thunderbolt"
+            "Shadow Ball",
+            "Thunderbolt",
+            "Giga Drain"
           ],
-          "score": 112.0
+          "score": 81.7
         }
       ],
       "per_boss_mon": {
@@ -1979,378 +1719,14 @@
       "tier": "A"
     },
     {
-      "species": "Ralts",
-      "evolved": "Gardevoir",
-      "score": 111.5,
-      "best_moveset": [
-        "Thunderbolt",
-        "Psychic",
-        "Shadow Ball",
-        "Reflect"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Psychic",
-            "Thief",
-            "Calm Mind"
-          ],
-          "score": 69.7
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Psychic",
-            "Shadow Ball",
-            "Thief"
-          ],
-          "score": 55.8
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 111.5
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 102",
-      "tier": "B"
-    },
-    {
-      "species": "Heracross",
-      "evolved": "Heracross",
-      "score": 110.8,
-      "best_moveset": [
-        "Brick Break",
-        "Return",
-        "Bulk Up",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Return",
-            "Toxic",
-            "Dig"
-          ],
-          "score": 83.9
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Return",
-            "Bulk Up",
-            "Dig"
-          ],
-          "score": 80.6
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 110.8
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "B"
-    },
-    {
-      "species": "Swablu",
-      "evolved": "Altaria",
-      "score": 110.5,
-      "best_moveset": [
-        "Ice Beam",
-        "Thief",
-        "Steel Wing",
-        "Dragon Dance"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Thief",
-            "Steel Wing",
-            "Flamethrower"
-          ],
-          "score": 110.5
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Thief",
-            "Steel Wing",
-            "Fire Blast"
-          ],
-          "score": 110.5
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Ice Beam",
-          "score": 110.5
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 114",
-      "tier": "B"
-    },
-    {
-      "species": "Machamp",
-      "evolved": "Machamp",
-      "score": 109.3,
-      "best_moveset": [
-        "Cross Chop",
-        "Return",
-        "Bulk Up",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Cross Chop",
-            "Vital Throw",
-            "Return",
-            "Toxic"
-          ],
-          "score": 82.6
-        },
-        {
-          "moves": [
-            "Cross Chop",
-            "Vital Throw",
-            "Return",
-            "Bulk Up"
-          ],
-          "score": 80.2
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 109.3
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Jagged Pass (trade)",
-      "tier": "B"
-    },
-    {
-      "species": "Kecleon",
-      "evolved": "Kecleon",
-      "score": 108.7,
-      "best_moveset": [
-        "Shadow Ball",
-        "Return",
-        "Ice Beam",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Toxic",
-            "Return",
-            "Ice Beam",
-            "Thunderbolt"
-          ],
-          "score": 104.5
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Return",
-            "Ice Beam",
-            "Thunderbolt"
-          ],
-          "score": 73.6
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 108.7
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 118",
-      "tier": "B"
-    },
-    {
-      "species": "Torkoal",
-      "evolved": "Torkoal",
-      "score": 106.2,
-      "best_moveset": [
-        "Overheat",
-        "Return",
-        "Sludge Bomb",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Return",
-            "Toxic"
-          ],
-          "score": 106.2
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Return",
-            "Sludge Bomb"
-          ],
-          "score": 71.5
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Overheat",
-          "score": 106.2
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Fiery Path",
-      "tier": "B"
-    },
-    {
-      "species": "Illumise",
-      "evolved": "Illumise",
-      "score": 106.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Shadow Ball",
-        "Giga Drain",
-        "Encore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Giga Drain",
-            "Toxic"
-          ],
-          "score": 96.6
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Giga Drain",
-            "Light Screen"
-          ],
-          "score": 73.1
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 106.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 117",
-      "tier": "B"
-    },
-    {
       "species": "Castform",
       "evolved": "Castform",
-      "score": 104.6,
+      "score": 110.9,
       "best_moveset": [
         "Toxic",
         "Ice Beam",
         "Thunderbolt",
-        "Return"
+        "Solar Beam"
       ],
       "alt_movesets": [
         {
@@ -2358,9 +1734,9 @@
             "Shadow Ball",
             "Ice Beam",
             "Thunderbolt",
-            "Return"
+            "Solar Beam"
           ],
-          "score": 66.7
+          "score": 73.0
         },
         {
           "moves": [
@@ -2369,13 +1745,13 @@
             "Thunderbolt",
             "Thief"
           ],
-          "score": 66.7
+          "score": 73.0
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Ice Beam",
-          "score": 104.6
+          "score": 110.9
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -2395,128 +1771,24 @@
       "tier": "B"
     },
     {
-      "species": "Vileplume",
-      "evolved": "Vileplume",
-      "score": 102.7,
-      "best_moveset": [
-        "Petal Dance",
-        "Sludge Bomb",
-        "Sleep Powder",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Petal Dance",
-            "Sludge Bomb",
-            "Toxic",
-            "Return"
-          ],
-          "score": 102.7
-        },
-        {
-          "moves": [
-            "Petal Dance",
-            "Sludge Bomb",
-            "Return",
-            "Stun Spore"
-          ],
-          "score": 100.5
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Petal Dance",
-          "score": 102.7
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 110 (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Rhyhorn",
-      "evolved": "Rhydon",
-      "score": 102.2,
-      "best_moveset": [
-        "Return",
-        "Surf",
-        "Dig",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Surf",
-            "Toxic",
-            "Rock Tomb"
-          ],
-          "score": 102.2
-        },
-        {
-          "moves": [
-            "Return",
-            "Dig",
-            "Toxic",
-            "Rock Tomb"
-          ],
-          "score": 102.2
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 102.2
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "B"
-    },
-    {
       "species": "Gulpin",
       "evolved": "Swalot",
-      "score": 99.7,
+      "score": 110.1,
       "best_moveset": [
-        "Shadow Ball",
+        "Encore",
         "Ice Beam",
-        "Giga Drain",
-        "Encore"
+        "Solar Beam",
+        "Sludge Bomb"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
             "Ice Beam",
-            "Encore",
+            "Solar Beam",
             "Sludge Bomb"
           ],
-          "score": 99.7
+          "score": 55.0
         },
         {
           "moves": [
@@ -2525,13 +1797,13 @@
             "Giga Drain",
             "Sludge Bomb"
           ],
-          "score": 49.9
+          "score": 55.0
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Ice Beam",
-          "score": 99.7
+          "score": 110.1
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -2553,12 +1825,12 @@
     {
       "species": "Clamperl",
       "evolved": "Clamperl",
-      "score": 94.8,
+      "score": 105.0,
       "best_moveset": [
         "Surf",
         "Ice Beam",
-        "Return",
-        "Toxic"
+        "Toxic",
+        "Secret Power"
       ],
       "alt_movesets": [
         {
@@ -2568,22 +1840,22 @@
             "Blizzard",
             "Toxic"
           ],
-          "score": 94.8
+          "score": 105.0
         },
         {
           "moves": [
             "Surf",
             "Ice Beam",
             "Blizzard",
-            "Return"
+            "Secret Power"
           ],
-          "score": 69.6
+          "score": 79.8
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Surf",
-          "score": 94.8
+          "score": 105.0
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -2603,39 +1875,39 @@
       "tier": "B"
     },
     {
-      "species": "Golem",
-      "evolved": "Golem",
-      "score": 93.1,
+      "species": "Ralts",
+      "evolved": "Gardevoir",
+      "score": 104.8,
       "best_moveset": [
-        "Earthquake",
-        "Rock Throw",
-        "Return",
-        "Toxic"
+        "Thunderbolt",
+        "Psychic",
+        "Shadow Ball",
+        "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Earthquake",
-            "Return",
-            "Toxic",
-            "Rock Tomb"
+            "Thunderbolt",
+            "Psychic",
+            "Thief",
+            "Calm Mind"
           ],
-          "score": 93.1
+          "score": 78.6
         },
         {
           "moves": [
-            "Earthquake",
-            "Rock Throw",
-            "Strength",
-            "Toxic"
+            "Thunderbolt",
+            "Psychic",
+            "Shadow Ball",
+            "Thief"
           ],
-          "score": 81.9
+          "score": 52.4
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 93.1
+          "best_move": "Shadow Ball",
+          "score": 104.8
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -2651,29 +1923,280 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Granite Cave (trade)",
+      "first_route": "Route 102",
       "tier": "B"
     },
     {
-      "species": "Zigzagoon",
-      "evolved": "Linoone",
-      "score": 91.6,
+      "species": "Kecleon",
+      "evolved": "Kecleon",
+      "score": 102.8,
       "best_moveset": [
-        "Toxic",
-        "Surf",
-        "Return",
-        "Ice Beam"
+        "Shadow Ball",
+        "Ice Beam",
+        "Strength",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
-            "Surf",
-            "Return",
-            "Ice Beam"
+            "Ice Beam",
+            "Strength",
+            "Feint Attack"
           ],
-          "score": 59.3
+          "score": 67.7
         },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Ice Beam",
+            "Feint Attack",
+            "Secret Power"
+          ],
+          "score": 67.7
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Shadow Ball",
+          "score": 102.8
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 118",
+      "tier": "B"
+    },
+    {
+      "species": "Illumise",
+      "evolved": "Illumise",
+      "score": 95.6,
+      "best_moveset": [
+        "Thunderbolt",
+        "Shadow Ball",
+        "Giga Drain",
+        "Encore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Shadow Ball",
+            "Solar Beam",
+            "Encore"
+          ],
+          "score": 93.0
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Shadow Ball",
+            "Giga Drain",
+            "Thief"
+          ],
+          "score": 47.8
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Giga Drain",
+          "score": 95.6
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 117",
+      "tier": "B"
+    },
+    {
+      "species": "Phanpy",
+      "evolved": "Donphan",
+      "score": 95.2,
+      "best_moveset": [
+        "Strength",
+        "Toxic",
+        "Rock Tomb",
+        "Double Team"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Strength",
+            "Toxic",
+            "Hyper Beam",
+            "Rock Tomb"
+          ],
+          "score": 95.2
+        },
+        {
+          "moves": [
+            "Strength",
+            "Toxic",
+            "Rock Tomb",
+            "Take Down"
+          ],
+          "score": 95.2
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Strength",
+          "score": 95.2
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "B"
+    },
+    {
+      "species": "Doduo",
+      "evolved": "Dodrio",
+      "score": 93.8,
+      "best_moveset": [
+        "Tri Attack",
+        "Drill Peck",
+        "Steel Wing",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Drill Peck",
+            "Steel Wing",
+            "Secret Power",
+            "Toxic"
+          ],
+          "score": 93.8
+        },
+        {
+          "moves": [
+            "Drill Peck",
+            "Steel Wing",
+            "Facade",
+            "Toxic"
+          ],
+          "score": 93.8
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Tri Attack",
+          "score": 93.8
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "B"
+    },
+    {
+      "species": "Hoothoot",
+      "evolved": "Noctowl",
+      "score": 92.0,
+      "best_moveset": [
+        "Shadow Ball",
+        "Thief",
+        "Psychic",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Thief",
+            "Psychic",
+            "Reflect"
+          ],
+          "score": 78.7
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Thief",
+            "Psychic",
+            "Steel Wing"
+          ],
+          "score": 49.1
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Shadow Ball",
+          "score": 92.0
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "B"
+    },
+    {
+      "species": "Zigzagoon",
+      "evolved": "Linoone",
+      "score": 90.1,
+      "best_moveset": [
+        "Toxic",
+        "Surf",
+        "Ice Beam",
+        "Strength"
+      ],
+      "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
@@ -2681,13 +2204,22 @@
             "Ice Beam",
             "Strength"
           ],
-          "score": 59.3
+          "score": 57.2
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Surf",
+            "Ice Beam",
+            "Headbutt"
+          ],
+          "score": 57.2
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 91.6
+          "best_move": "Surf",
+          "score": 90.1
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -2704,6 +2236,58 @@
       },
       "variants_tested": 6,
       "first_route": "Route 101",
+      "tier": "B"
+    },
+    {
+      "species": "Heracross",
+      "evolved": "Heracross",
+      "score": 89.2,
+      "best_moveset": [
+        "Brick Break",
+        "Bulk Up",
+        "Strength",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Brick Break",
+            "Strength",
+            "Toxic",
+            "Dig"
+          ],
+          "score": 69.5
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Bulk Up",
+            "Strength",
+            "Dig"
+          ],
+          "score": 59.1
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Strength",
+          "score": 89.2
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
       "tier": "B"
     },
     {
@@ -2731,14 +2315,14 @@
             "Psychic",
             "Thief",
             "Shadow Ball",
-            "Light Screen"
+            "Shock Wave"
           ],
           "score": 44.3
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
+          "best_move": "Thief",
           "score": 88.6
         },
         "Xatu_Lv41": {
@@ -2754,96 +2338,44 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Jagged Pass",
       "tier": "B"
     },
     {
-      "species": "Sandshrew",
-      "evolved": "Sandslash",
-      "score": 87.7,
+      "species": "Machamp",
+      "evolved": "Machamp",
+      "score": 88.5,
       "best_moveset": [
-        "Return",
-        "Dig",
-        "Toxic",
-        "Thief"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Dig",
-            "Toxic",
-            "Rock Tomb"
-          ],
-          "score": 87.7
-        },
-        {
-          "moves": [
-            "Return",
-            "Dig",
-            "Toxic",
-            "Hyper Beam"
-          ],
-          "score": 87.7
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 87.7
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 111",
-      "tier": "C"
-    },
-    {
-      "species": "Wurmple",
-      "evolved": "Beautifly",
-      "score": 87.3,
-      "best_moveset": [
-        "Silver Wind",
-        "Shadow Ball",
-        "Giga Drain",
+        "Cross Chop",
+        "Bulk Up",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Silver Wind",
-            "Shadow Ball",
-            "Giga Drain",
-            "Thief"
+            "Cross Chop",
+            "Vital Throw",
+            "Bulk Up",
+            "Strength"
           ],
-          "score": 58.0
+          "score": 59.3
         },
         {
           "moves": [
-            "Silver Wind",
-            "Shadow Ball",
-            "Giga Drain",
-            "Psychic"
+            "Cross Chop",
+            "Bulk Up",
+            "Strength",
+            "Dig"
           ],
-          "score": 58.0
+          "score": 59.3
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Silver Wind",
-          "score": 87.3
+          "best_move": "Strength",
+          "score": 88.5
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -2859,69 +2391,17 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 101",
-      "tier": "C"
-    },
-    {
-      "species": "Taillow",
-      "evolved": "Swellow",
-      "score": 84.5,
-      "best_moveset": [
-        "Return",
-        "Steel Wing",
-        "Wing Attack",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Steel Wing",
-            "Hyper Beam",
-            "Toxic"
-          ],
-          "score": 84.5
-        },
-        {
-          "moves": [
-            "Return",
-            "Steel Wing",
-            "Toxic",
-            "Thief"
-          ],
-          "score": 84.5
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 84.5
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 104",
-      "tier": "C"
+      "first_route": "Jagged Pass (trade)",
+      "tier": "B"
     },
     {
       "species": "Torchic",
       "evolved": "Blaziken",
-      "score": 81.4,
+      "score": 87.6,
       "best_moveset": [
         "Overheat",
-        "Return",
         "Bulk Up",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
@@ -2929,25 +2409,25 @@
           "moves": [
             "Overheat",
             "Flamethrower",
-            "Return",
+            "Strength",
             "Toxic"
           ],
-          "score": 74.0
+          "score": 79.7
         },
         {
           "moves": [
             "Overheat",
             "Flamethrower",
-            "Return",
-            "Bulk Up"
+            "Bulk Up",
+            "Strength"
           ],
-          "score": 58.9
+          "score": 65.1
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Overheat",
-          "score": 81.4
+          "score": 87.6
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -2964,94 +2444,42 @@
       },
       "variants_tested": 5,
       "first_route": "Starter",
-      "tier": "C"
+      "tier": "B"
     },
     {
-      "species": "Gligar",
-      "evolved": "Gligar",
-      "score": 80.8,
+      "species": "Rhyhorn",
+      "evolved": "Rhydon",
+      "score": 85.0,
       "best_moveset": [
-        "Steel Wing",
-        "Return",
         "Dig",
+        "Surf",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Steel Wing",
-            "Return",
-            "Sludge Bomb",
+            "Dig",
+            "Strength",
+            "Rock Tomb",
             "Toxic"
           ],
-          "score": 80.8
+          "score": 85.0
         },
         {
           "moves": [
-            "Toxic",
-            "Return",
             "Dig",
-            "Sludge Bomb"
+            "Surf",
+            "Rock Tomb",
+            "Toxic"
           ],
-          "score": 80.8
+          "score": 83.3
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 80.8
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Safari Zone",
-      "tier": "C"
-    },
-    {
-      "species": "Cyndaquil",
-      "evolved": "Typhlosion",
-      "score": 78.1,
-      "best_moveset": [
-        "Overheat",
-        "Toxic",
-        "Return",
-        "Dig"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Toxic",
-            "Return"
-          ],
-          "score": 78.1
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Toxic",
-            "Strength"
-          ],
-          "score": 78.1
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Overheat",
-          "score": 78.1
+          "best_move": "Strength",
+          "score": 85.0
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -3067,95 +2495,199 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Littleroot Town",
-      "tier": "C"
+      "first_route": "Safari Zone",
+      "tier": "B"
     },
     {
-      "species": "Stantler",
-      "evolved": "Stantler",
-      "score": 77.0,
+      "species": "Golem",
+      "evolved": "Golem",
+      "score": 77.6,
+      "best_moveset": [
+        "Earthquake",
+        "Rock Throw",
+        "Strength",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Strength",
+            "Rock Tomb",
+            "Toxic"
+          ],
+          "score": 77.6
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Rock Throw",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 72.4
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Strength",
+          "score": 77.6
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Granite Cave (trade)",
+      "tier": "B"
+    },
+    {
+      "species": "Oddish",
+      "evolved": "Gloom",
+      "score": 76.1,
+      "best_moveset": [
+        "Petal Dance",
+        "Sludge Bomb",
+        "Sleep Powder",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Petal Dance",
+            "Sludge Bomb",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 76.1
+        },
+        {
+          "moves": [
+            "Petal Dance",
+            "Sludge Bomb",
+            "Stun Spore",
+            "Secret Power"
+          ],
+          "score": 73.6
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Petal Dance",
+          "score": 76.1
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 110",
+      "tier": "B"
+    },
+    {
+      "species": "Bagon",
+      "evolved": "Shelgon",
+      "score": 75.5,
+      "best_moveset": [
+        "Crunch",
+        "Strength",
+        "Toxic",
+        "Flamethrower"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Crunch",
+            "Strength",
+            "Toxic",
+            "Fire Blast"
+          ],
+          "score": 75.5
+        },
+        {
+          "moves": [
+            "Crunch",
+            "Toxic",
+            "Headbutt",
+            "Flamethrower"
+          ],
+          "score": 75.5
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Crunch",
+          "score": 75.5
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Meteor Falls",
+      "tier": "B"
+    },
+    {
+      "species": "Natu",
+      "evolved": "Xatu",
+      "score": 74.9,
       "best_moveset": [
         "Shadow Ball",
-        "Return",
-        "Thunderbolt",
+        "Psychic",
+        "Solar Beam",
         "Thief"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
-            "Return",
-            "Thunderbolt",
-            "Psychic"
+            "Psychic",
+            "Giga Drain",
+            "Thief"
           ],
-          "score": 77.0
+          "score": 74.9
         },
         {
           "moves": [
             "Shadow Ball",
-            "Thunderbolt",
-            "Secret Power",
-            "Thief"
+            "Psychic",
+            "Solar Beam",
+            "Steel Wing"
           ],
-          "score": 77.0
+          "score": 74.9
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Shadow Ball",
-          "score": 77.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Safari Zone",
-      "tier": "C"
-    },
-    {
-      "species": "Makuhita",
-      "evolved": "Hariyama",
-      "score": 76.9,
-      "best_moveset": [
-        "Vital Throw",
-        "Return",
-        "Surf",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Vital Throw",
-            "Return",
-            "Bulk Up",
-            "Surf"
-          ],
-          "score": 72.8
-        },
-        {
-          "moves": [
-            "Vital Throw",
-            "Strength",
-            "Surf",
-            "Toxic"
-          ],
-          "score": 66.8
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 76.9
+          "score": 74.9
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -3171,43 +2703,43 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Granite Cave",
+      "first_route": "Safari Zone",
       "tier": "C"
     },
     {
       "species": "Spinda",
       "evolved": "Spinda",
-      "score": 75.2,
+      "score": 74.7,
       "best_moveset": [
         "Shadow Ball",
-        "Return",
-        "Thief",
-        "Toxic"
+        "Toxic",
+        "Strength",
+        "Psychic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
+            "Feint Attack",
             "Strength",
-            "Thief",
-            "Toxic"
+            "Psychic"
           ],
-          "score": 75.2
+          "score": 43.6
         },
         {
           "moves": [
             "Shadow Ball",
-            "Return",
-            "Toxic",
-            "Psychic"
+            "Feint Attack",
+            "Strength",
+            "Shock Wave"
           ],
-          "score": 75.2
+          "score": 43.6
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Shadow Ball",
-          "score": 75.2
+          "score": 74.7
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -3227,39 +2759,39 @@
       "tier": "C"
     },
     {
-      "species": "Aipom",
-      "evolved": "Aipom",
-      "score": 73.7,
+      "species": "Sandshrew",
+      "evolved": "Sandslash",
+      "score": 73.3,
       "best_moveset": [
-        "Shadow Ball",
-        "Return",
-        "Thunderbolt",
-        "Toxic"
+        "Dig",
+        "Strength",
+        "Toxic",
+        "Aerial Ace"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Shadow Ball",
-            "Strength",
-            "Thunderbolt",
-            "Toxic"
+            "Dig",
+            "Toxic",
+            "Secret Power",
+            "Aerial Ace"
           ],
-          "score": 73.7
+          "score": 68.1
         },
         {
           "moves": [
-            "Shadow Ball",
-            "Return",
+            "Dig",
             "Toxic",
-            "Thief"
+            "Slash",
+            "Aerial Ace"
           ],
-          "score": 73.7
+          "score": 68.1
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 73.7
+          "best_move": "Strength",
+          "score": 73.3
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -3275,95 +2807,199 @@
         }
       },
       "variants_tested": 5,
+      "first_route": "Route 111",
+      "tier": "C"
+    },
+    {
+      "species": "Chinchou",
+      "evolved": "Lanturn",
+      "score": 72.5,
+      "best_moveset": [
+        "Surf",
+        "Thunderbolt",
+        "Ice Beam",
+        "Thunder Wave"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Hydro Pump",
+            "Thunderbolt",
+            "Ice Beam"
+          ],
+          "score": 72.5
+        },
+        {
+          "moves": [
+            "Surf",
+            "Hydro Pump",
+            "Thunderbolt",
+            "Blizzard"
+          ],
+          "score": 72.5
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Surf",
+          "score": 72.5
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 124",
+      "tier": "C"
+    },
+    {
+      "species": "Alakazam",
+      "evolved": "Alakazam",
+      "score": 72.3,
+      "best_moveset": [
+        "Psychic",
+        "Thief",
+        "Shock Wave",
+        "Reflect"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Thief",
+            "Shadow Ball",
+            "Reflect"
+          ],
+          "score": 72.3
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Thief",
+            "Shock Wave",
+            "Shadow Ball"
+          ],
+          "score": 36.1
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Thief",
+          "score": 72.3
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 116 (trade)",
+      "tier": "C"
+    },
+    {
+      "species": "Stantler",
+      "evolved": "Stantler",
+      "score": 72.2,
+      "best_moveset": [
+        "Shadow Ball",
+        "Thunderbolt",
+        "Solar Beam",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Thunderbolt",
+            "Solar Beam",
+            "Stomp"
+          ],
+          "score": 72.2
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Thunderbolt",
+            "Solar Beam",
+            "Thief"
+          ],
+          "score": 72.2
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Shadow Ball",
+          "score": 72.2
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
       "first_route": "Safari Zone",
       "tier": "C"
     },
     {
-      "species": "Bagon",
-      "evolved": "Shelgon",
-      "score": 71.9,
+      "species": "Numel",
+      "evolved": "Camerupt",
+      "score": 71.3,
       "best_moveset": [
-        "Crunch",
-        "Return",
-        "Toxic",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Crunch",
-            "Return",
-            "Toxic",
-            "Fire Blast"
-          ],
-          "score": 71.9
-        },
-        {
-          "moves": [
-            "Crunch",
-            "Strength",
-            "Toxic",
-            "Flamethrower"
-          ],
-          "score": 70.4
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 71.9
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Meteor Falls",
-      "tier": "C"
-    },
-    {
-      "species": "Oddish",
-      "evolved": "Gloom",
-      "score": 70.2,
-      "best_moveset": [
-        "Petal Dance",
-        "Sludge Bomb",
-        "Sleep Powder",
+        "Earthquake",
+        "Overheat",
+        "Flamethrower",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Petal Dance",
-            "Sludge Bomb",
-            "Toxic",
-            "Return"
+            "Earthquake",
+            "Overheat",
+            "Rock Slide",
+            "Toxic"
           ],
-          "score": 70.2
+          "score": 71.3
         },
         {
           "moves": [
-            "Petal Dance",
-            "Sludge Bomb",
-            "Return",
-            "Stun Spore"
+            "Earthquake",
+            "Overheat",
+            "Toxic",
+            "Strength"
           ],
-          "score": 65.7
+          "score": 71.3
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Petal Dance",
-          "score": 70.2
+          "best_move": "Overheat",
+          "score": 71.3
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -3378,44 +3014,44 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
-      "first_route": "Route 110",
+      "variants_tested": 6,
+      "first_route": "Route 112",
       "tier": "C"
     },
     {
-      "species": "Girafarig",
-      "evolved": "Girafarig",
-      "score": 69.1,
+      "species": "Aipom",
+      "evolved": "Aipom",
+      "score": 71.0,
       "best_moveset": [
         "Shadow Ball",
+        "Strength",
         "Thunderbolt",
-        "Psychic",
-        "Return"
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
-            "Thunderbolt",
-            "Psychic",
-            "Thief"
+            "Strength",
+            "Solar Beam",
+            "Toxic"
           ],
-          "score": 69.1
+          "score": 71.0
         },
         {
           "moves": [
             "Shadow Ball",
+            "Secret Power",
             "Thunderbolt",
-            "Psychic",
-            "Strength"
+            "Toxic"
           ],
-          "score": 69.1
+          "score": 71.0
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Shadow Ball",
-          "score": 69.1
+          "score": 71.0
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -3437,7 +3073,7 @@
     {
       "species": "Zubat",
       "evolved": "Golbat",
-      "score": 69.0,
+      "score": 65.1,
       "best_moveset": [
         "Shadow Ball",
         "Toxic",
@@ -3452,7 +3088,7 @@
             "Sludge Bomb",
             "Giga Drain"
           ],
-          "score": 45.4
+          "score": 41.5
         },
         {
           "moves": [
@@ -3461,13 +3097,13 @@
             "Sludge Bomb",
             "Steel Wing"
           ],
-          "score": 45.4
+          "score": 41.5
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Shadow Ball",
-          "score": 69.0
+          "score": 65.1
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -3487,39 +3123,39 @@
       "tier": "C"
     },
     {
-      "species": "Chinchou",
-      "evolved": "Lanturn",
-      "score": 66.5,
+      "species": "Makuhita",
+      "evolved": "Hariyama",
+      "score": 64.2,
       "best_moveset": [
+        "Vital Throw",
+        "Strength",
         "Surf",
-        "Thunderbolt",
-        "Ice Beam",
-        "Thunder Wave"
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Surf",
-            "Hydro Pump",
-            "Thunderbolt",
-            "Ice Beam"
+            "Vital Throw",
+            "Bulk Up",
+            "Strength",
+            "Surf"
           ],
-          "score": 66.5
+          "score": 52.8
         },
         {
           "moves": [
-            "Surf",
-            "Hydro Pump",
-            "Thunderbolt",
-            "Blizzard"
+            "Vital Throw",
+            "Bulk Up",
+            "Strength",
+            "Dig"
           ],
-          "score": 66.5
+          "score": 52.8
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Surf",
-          "score": 66.5
+          "best_move": "Strength",
+          "score": 64.2
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -3535,43 +3171,43 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 124",
+      "first_route": "Granite Cave",
       "tier": "C"
     },
     {
-      "species": "Numel",
-      "evolved": "Camerupt",
-      "score": 66.0,
+      "species": "Gligar",
+      "evolved": "Gligar",
+      "score": 63.9,
       "best_moveset": [
-        "Earthquake",
-        "Overheat",
-        "Flamethrower",
-        "Toxic"
+        "Steel Wing",
+        "Dig",
+        "Toxic",
+        "Sludge Bomb"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Earthquake",
-            "Overheat",
-            "Toxic",
-            "Return"
+            "Steel Wing",
+            "Dig",
+            "Feint Attack",
+            "Strength"
           ],
-          "score": 66.0
+          "score": 32.0
         },
         {
           "moves": [
-            "Earthquake",
-            "Overheat",
-            "Rock Slide",
-            "Return"
+            "Steel Wing",
+            "Dig",
+            "Sludge Bomb",
+            "Strength"
           ],
-          "score": 47.1
+          "score": 32.0
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Overheat",
-          "score": 66.0
+          "best_move": "Steel Wing",
+          "score": 63.9
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -3587,43 +3223,43 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 112",
+      "first_route": "Safari Zone",
       "tier": "C"
     },
     {
-      "species": "Grimer",
-      "evolved": "Muk",
-      "score": 65.4,
+      "species": "Taillow",
+      "evolved": "Swellow",
+      "score": 63.6,
       "best_moveset": [
-        "Sludge Bomb",
-        "Return",
-        "Thunderbolt",
+        "Steel Wing",
+        "Secret Power",
+        "Wing Attack",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Giga Drain",
+            "Steel Wing",
+            "Secret Power",
+            "Aerial Ace",
             "Toxic"
           ],
-          "score": 65.4
+          "score": 63.6
         },
         {
           "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Thunderbolt",
-            "Giga Drain"
+            "Steel Wing",
+            "Facade",
+            "Wing Attack",
+            "Toxic"
           ],
-          "score": 39.5
+          "score": 63.6
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 65.4
+          "best_move": "Secret Power",
+          "score": 63.6
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -3639,147 +3275,43 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Fiery Path",
+      "first_route": "Route 104",
       "tier": "C"
     },
     {
-      "species": "Alakazam",
-      "evolved": "Alakazam",
-      "score": 63.2,
-      "best_moveset": [
-        "Psychic",
-        "Thief",
-        "Light Screen",
-        "Reflect"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Thief",
-            "Reflect",
-            "Shadow Ball"
-          ],
-          "score": 63.2
-        },
-        {
-          "moves": [
-            "Psychic",
-            "Thief",
-            "Shadow Ball",
-            "Toxic"
-          ],
-          "score": 54.1
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Thief",
-          "score": 63.2
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 116 (trade)",
-      "tier": "C"
-    },
-    {
-      "species": "Machop",
-      "evolved": "Machoke",
-      "score": 62.3,
-      "best_moveset": [
-        "Cross Chop",
-        "Return",
-        "Bulk Up",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Cross Chop",
-            "Vital Throw",
-            "Return",
-            "Toxic"
-          ],
-          "score": 48.1
-        },
-        {
-          "moves": [
-            "Cross Chop",
-            "Vital Throw",
-            "Return",
-            "Bulk Up"
-          ],
-          "score": 42.7
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 62.3
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Jagged Pass",
-      "tier": "C"
-    },
-    {
-      "species": "Koffing",
-      "evolved": "Weezing",
-      "score": 62.1,
+      "species": "Girafarig",
+      "evolved": "Girafarig",
+      "score": 63.1,
       "best_moveset": [
         "Shadow Ball",
         "Thunderbolt",
-        "Sludge Bomb",
-        "Toxic"
+        "Psychic",
+        "Thief"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
             "Thunderbolt",
-            "Sludge Bomb",
-            "Thief"
+            "Psychic",
+            "Strength"
           ],
-          "score": 42.0
+          "score": 63.1
         },
         {
           "moves": [
             "Shadow Ball",
             "Thunderbolt",
-            "Sludge Bomb",
-            "Return"
+            "Psychic",
+            "Secret Power"
           ],
-          "score": 42.0
+          "score": 63.1
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Shadow Ball",
-          "score": 62.1
+          "score": 63.1
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -3795,199 +3327,43 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Fiery Path",
-      "tier": "C"
-    },
-    {
-      "species": "Ninetales",
-      "evolved": "Ninetales",
-      "score": 61.7,
-      "best_moveset": [
-        "Overheat",
-        "Return",
-        "Toxic",
-        "Dig"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Return",
-            "Toxic"
-          ],
-          "score": 61.7
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Toxic",
-            "Secret Power"
-          ],
-          "score": 61.7
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Overheat",
-          "score": 61.7
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Mt. Pyre (stone)",
-      "tier": "C"
-    },
-    {
-      "species": "Aron",
-      "evolved": "Aggron",
-      "score": 59.7,
-      "best_moveset": [
-        "Iron Tail",
-        "Toxic",
-        "Ice Beam",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Iron Tail",
-            "Surf",
-            "Ice Beam",
-            "Return"
-          ],
-          "score": 37.7
-        },
-        {
-          "moves": [
-            "Iron Tail",
-            "Metal Claw",
-            "Surf",
-            "Ice Beam"
-          ],
-          "score": 37.7
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Iron Tail",
-          "score": 59.7
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Granite Cave",
-      "tier": "C"
-    },
-    {
-      "species": "Geodude",
-      "evolved": "Graveler",
-      "score": 59.5,
-      "best_moveset": [
-        "Earthquake",
-        "Rock Throw",
-        "Return",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Return",
-            "Toxic",
-            "Rock Tomb"
-          ],
-          "score": 59.5
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Rock Throw",
-            "Strength",
-            "Toxic"
-          ],
-          "score": 52.9
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 59.5
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Granite Cave",
+      "first_route": "Safari Zone",
       "tier": "C"
     },
     {
       "species": "Trapinch",
       "evolved": "Vibrava",
-      "score": 57.9,
+      "score": 62.5,
       "best_moveset": [
         "Crunch",
         "Steel Wing",
-        "Giga Drain",
+        "Dig",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Crunch",
-            "Steel Wing",
             "Toxic",
-            "Return"
+            "Dig",
+            "Solar Beam"
           ],
-          "score": 57.9
+          "score": 62.5
         },
         {
           "moves": [
             "Crunch",
             "Steel Wing",
-            "Giga Drain",
-            "Return"
+            "Dig",
+            "Solar Beam"
           ],
-          "score": 30.9
+          "score": 35.4
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Crunch",
-          "score": 57.9
+          "score": 62.5
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4007,39 +3383,91 @@
       "tier": "C"
     },
     {
-      "species": "Houndour",
-      "evolved": "Houndoom",
-      "score": 53.8,
+      "species": "Aron",
+      "evolved": "Aggron",
+      "score": 60.8,
       "best_moveset": [
-        "Bite",
-        "Shadow Ball",
-        "Overheat",
+        "Iron Tail",
+        "Surf",
+        "Ice Beam",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Bite",
-            "Toxic",
-            "Overheat",
-            "Return"
+            "Iron Tail",
+            "Surf",
+            "Ice Beam",
+            "Strength"
           ],
-          "score": 53.8
+          "score": 38.8
         },
+        {
+          "moves": [
+            "Iron Tail",
+            "Metal Claw",
+            "Surf",
+            "Ice Beam"
+          ],
+          "score": 38.8
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Surf",
+          "score": 60.8
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Granite Cave",
+      "tier": "C"
+    },
+    {
+      "species": "Houndour",
+      "evolved": "Houndoom",
+      "score": 58.8,
+      "best_moveset": [
+        "Bite",
+        "Toxic",
+        "Overheat",
+        "Solar Beam"
+      ],
+      "alt_movesets": [
         {
           "moves": [
             "Bite",
             "Shadow Ball",
             "Overheat",
-            "Return"
+            "Solar Beam"
           ],
-          "score": 39.0
+          "score": 43.7
+        },
+        {
+          "moves": [
+            "Bite",
+            "Shadow Ball",
+            "Flamethrower",
+            "Solar Beam"
+          ],
+          "score": 43.7
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Bite",
-          "score": 53.8
+          "score": 58.8
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4056,42 +3484,42 @@
       },
       "variants_tested": 6,
       "first_route": "Safari Zone",
-      "tier": "F"
+      "tier": "C"
     },
     {
-      "species": "Seviper",
-      "evolved": "Seviper",
-      "score": 51.9,
+      "species": "Koffing",
+      "evolved": "Weezing",
+      "score": 58.7,
       "best_moveset": [
-        "Crunch",
-        "Toxic",
+        "Shadow Ball",
+        "Thunderbolt",
         "Sludge Bomb",
-        "Flamethrower"
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Crunch",
-            "Giga Drain",
+            "Shadow Ball",
+            "Thunderbolt",
             "Sludge Bomb",
-            "Flamethrower"
+            "Thief"
           ],
-          "score": 35.1
+          "score": 38.7
         },
         {
           "moves": [
-            "Crunch",
-            "Giga Drain",
+            "Shadow Ball",
+            "Thunderbolt",
             "Sludge Bomb",
-            "Return"
+            "Flamethrower"
           ],
-          "score": 35.1
+          "score": 38.7
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Crunch",
-          "score": 51.9
+          "best_move": "Shadow Ball",
+          "score": 58.7
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4106,14 +3534,14 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 114",
-      "tier": "F"
+      "variants_tested": 5,
+      "first_route": "Fiery Path",
+      "tier": "C"
     },
     {
       "species": "Slugma",
       "evolved": "Magcargo",
-      "score": 51.5,
+      "score": 57.7,
       "best_moveset": [
         "Overheat",
         "Yawn",
@@ -4128,22 +3556,22 @@
             "Reflect",
             "Rock Throw"
           ],
-          "score": 51.5
+          "score": 57.7
         },
         {
           "moves": [
             "Overheat",
             "Flamethrower",
-            "Yawn",
+            "Toxic",
             "Rock Throw"
           ],
-          "score": 25.7
+          "score": 42.1
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Overheat",
-          "score": 51.5
+          "score": 57.7
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4160,94 +3588,42 @@
       },
       "variants_tested": 5,
       "first_route": "Route 113",
-      "tier": "F"
+      "tier": "C"
     },
     {
-      "species": "Cascoon",
-      "evolved": "Dustox",
-      "score": 51.0,
+      "species": "Grimer",
+      "evolved": "Muk",
+      "score": 57.4,
       "best_moveset": [
-        "Silver Wind",
-        "Shadow Ball",
-        "Light Screen",
-        "Sludge Bomb"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Silver Wind",
-            "Shadow Ball",
-            "Giga Drain",
-            "Sludge Bomb"
-          ],
-          "score": 35.2
-        },
-        {
-          "moves": [
-            "Silver Wind",
-            "Shadow Ball",
-            "Giga Drain",
-            "Thief"
-          ],
-          "score": 35.2
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Silver Wind",
-          "score": 51.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Petalburg Woods",
-      "tier": "F"
-    },
-    {
-      "species": "Shroomish",
-      "evolved": "Breloom",
-      "score": 47.6,
-      "best_moveset": [
-        "Sky Uppercut",
+        "Sludge Bomb",
+        "Thunderbolt",
         "Giga Drain",
-        "Return",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sky Uppercut",
-            "Giga Drain",
-            "Return",
-            "Leech Seed"
+            "Sludge Bomb",
+            "Thunderbolt",
+            "Strength",
+            "Toxic"
           ],
-          "score": 47.2
+          "score": 54.3
         },
         {
           "moves": [
-            "Sky Uppercut",
+            "Sludge Bomb",
+            "Thunderbolt",
             "Giga Drain",
-            "Return",
-            "Bulk Up"
+            "Strength"
           ],
-          "score": 46.2
+          "score": 31.5
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 47.6
+          "best_move": "Giga Drain",
+          "score": 57.4
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4263,13 +3639,325 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Petalburg Woods",
+      "first_route": "Fiery Path",
+      "tier": "C"
+    },
+    {
+      "species": "Nincada",
+      "evolved": "Ninjask",
+      "score": 56.4,
+      "best_moveset": [
+        "Shadow Ball",
+        "Swords Dance",
+        "Metal Claw",
+        "Aerial Ace"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Swords Dance",
+            "Metal Claw",
+            "Solar Beam"
+          ],
+          "score": 56.4
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Swords Dance",
+            "Metal Claw",
+            "Giga Drain"
+          ],
+          "score": 56.4
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Shadow Ball",
+          "score": 56.4
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 116",
+      "tier": "C"
+    },
+    {
+      "species": "Seviper",
+      "evolved": "Seviper",
+      "score": 56.3,
+      "best_moveset": [
+        "Crunch",
+        "Giga Drain",
+        "Sludge Bomb",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Crunch",
+            "Toxic",
+            "Sludge Bomb",
+            "Flamethrower"
+          ],
+          "score": 56.3
+        },
+        {
+          "moves": [
+            "Crunch",
+            "Giga Drain",
+            "Sludge Bomb",
+            "Flamethrower"
+          ],
+          "score": 39.2
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Crunch",
+          "score": 56.3
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 114",
+      "tier": "C"
+    },
+    {
+      "species": "Machop",
+      "evolved": "Machoke",
+      "score": 51.6,
+      "best_moveset": [
+        "Cross Chop",
+        "Bulk Up",
+        "Strength",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Cross Chop",
+            "Vital Throw",
+            "Bulk Up",
+            "Strength"
+          ],
+          "score": 31.5
+        },
+        {
+          "moves": [
+            "Cross Chop",
+            "Bulk Up",
+            "Strength",
+            "Dig"
+          ],
+          "score": 31.5
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Strength",
+          "score": 51.6
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Jagged Pass",
+      "tier": "C"
+    },
+    {
+      "species": "Vulpix",
+      "evolved": "Vulpix",
+      "score": 50.9,
+      "best_moveset": [
+        "Overheat",
+        "Toxic",
+        "Will-O-Wisp",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Will-O-Wisp",
+            "Secret Power"
+          ],
+          "score": 33.4
+        },
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Will-O-Wisp",
+            "Dig"
+          ],
+          "score": 33.4
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Overheat",
+          "score": 50.9
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Mt. Pyre",
+      "tier": "C"
+    },
+    {
+      "species": "Geodude",
+      "evolved": "Graveler",
+      "score": 50.5,
+      "best_moveset": [
+        "Earthquake",
+        "Rock Throw",
+        "Strength",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Strength",
+            "Rock Tomb",
+            "Toxic"
+          ],
+          "score": 50.5
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Rock Throw",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 47.5
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Strength",
+          "score": 50.5
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Granite Cave",
+      "tier": "F"
+    },
+    {
+      "species": "Sunkern",
+      "evolved": "Sunkern",
+      "score": 50.0,
+      "best_moveset": [
+        "Solar Beam",
+        "Sludge Bomb",
+        "Light Screen",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 29.6
+        },
+        {
+          "moves": [
+            "Solar Beam",
+            "Sludge Bomb",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 27.7
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Solar Beam",
+          "score": 50.0
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
       "tier": "F"
     },
     {
       "species": "Electrike",
       "evolved": "Manectric",
-      "score": 43.5,
+      "score": 47.3,
       "best_moveset": [
         "Thunderbolt",
         "Bite",
@@ -4284,7 +3972,7 @@
             "Thunder",
             "Toxic"
           ],
-          "score": 43.5
+          "score": 47.3
         },
         {
           "moves": [
@@ -4293,13 +3981,13 @@
             "Thunder",
             "Thunder Wave"
           ],
-          "score": 27.2
+          "score": 30.6
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Bite",
-          "score": 43.5
+          "score": 47.3
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4319,39 +4007,195 @@
       "tier": "F"
     },
     {
-      "species": "Skitty",
-      "evolved": "Skitty",
-      "score": 41.9,
+      "species": "Cascoon",
+      "evolved": "Dustox",
+      "score": 46.0,
       "best_moveset": [
+        "Silver Wind",
+        "Light Screen",
+        "Solar Beam",
+        "Sludge Bomb"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Silver Wind",
+            "Shadow Ball",
+            "Solar Beam",
+            "Sludge Bomb"
+          ],
+          "score": 32.6
+        },
+        {
+          "moves": [
+            "Silver Wind",
+            "Shadow Ball",
+            "Giga Drain",
+            "Sludge Bomb"
+          ],
+          "score": 32.6
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Silver Wind",
+          "score": 46.0
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Petalburg Woods",
+      "tier": "F"
+    },
+    {
+      "species": "Wurmple",
+      "evolved": "Beautifly",
+      "score": 45.6,
+      "best_moveset": [
+        "Silver Wind",
         "Shadow Ball",
-        "Ice Beam",
-        "Return",
+        "Solar Beam",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Toxic",
-            "Ice Beam",
-            "Return",
-            "Thunderbolt"
+            "Silver Wind",
+            "Shadow Ball",
+            "Solar Beam",
+            "Thief"
           ],
-          "score": 40.0
+          "score": 29.5
+        },
+        {
+          "moves": [
+            "Silver Wind",
+            "Shadow Ball",
+            "Giga Drain",
+            "Thief"
+          ],
+          "score": 29.5
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Silver Wind",
+          "score": 45.6
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 101",
+      "tier": "F"
+    },
+    {
+      "species": "Mareep",
+      "evolved": "Ampharos",
+      "score": 43.1,
+      "best_moveset": [
+        "Thunderbolt",
+        "Thunder",
+        "Toxic",
+        "Strength"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder Wave",
+            "Light Screen",
+            "Toxic"
+          ],
+          "score": 23.5
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Thunder Wave",
+            "Strength"
+          ],
+          "score": 19.6
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Strength",
+          "score": 43.1
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "F"
+    },
+    {
+      "species": "Skitty",
+      "evolved": "Skitty",
+      "score": 43.0,
+      "best_moveset": [
+        "Shadow Ball",
+        "Ice Beam",
+        "Toxic",
+        "Double-Edge"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Ice Beam",
+            "Feint Attack",
+            "Double-Edge"
+          ],
+          "score": 23.1
         },
         {
           "moves": [
             "Shadow Ball",
             "Ice Beam",
-            "Return",
+            "Feint Attack",
             "Thunderbolt"
           ],
-          "score": 22.3
+          "score": 22.7
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Shadow Ball",
-          "score": 41.9
+          "best_move": "Double-Edge",
+          "score": 43.0
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4371,65 +4215,13 @@
       "tier": "F"
     },
     {
-      "species": "Spinarak",
-      "evolved": "Ariados",
-      "score": 41.8,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Return",
-        "Giga Drain",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Leech Life",
-            "Toxic"
-          ],
-          "score": 41.8
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Giga Drain",
-            "Leech Life"
-          ],
-          "score": 23.7
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 41.8
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "F"
-    },
-    {
       "species": "Abra",
       "evolved": "Kadabra",
-      "score": 36.7,
+      "score": 40.3,
       "best_moveset": [
         "Psychic",
         "Thief",
-        "Light Screen",
+        "Shock Wave",
         "Reflect"
       ],
       "alt_movesets": [
@@ -4437,25 +4229,25 @@
           "moves": [
             "Psychic",
             "Thief",
-            "Reflect",
-            "Shadow Ball"
+            "Shock Wave",
+            "Toxic"
           ],
-          "score": 36.7
+          "score": 34.5
         },
         {
           "moves": [
             "Psychic",
             "Thief",
-            "Toxic",
-            "Shadow Ball"
+            "Shock Wave",
+            "Light Screen"
           ],
-          "score": 32.3
+          "score": 20.1
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Thief",
-          "score": 36.7
+          "score": 40.3
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4475,9 +4267,61 @@
       "tier": "F"
     },
     {
+      "species": "Spinarak",
+      "evolved": "Ariados",
+      "score": 39.8,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Giga Drain",
+        "Toxic",
+        "Leech Life"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Giga Drain",
+            "Toxic",
+            "Thief"
+          ],
+          "score": 39.8
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Solar Beam",
+            "Toxic",
+            "Leech Life"
+          ],
+          "score": 38.9
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Giga Drain",
+          "score": 39.8
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "F"
+    },
+    {
       "species": "Voltorb",
       "evolved": "Electrode",
-      "score": 33.0,
+      "score": 36.0,
       "best_moveset": [
         "Thunderbolt",
         "Thief",
@@ -4492,7 +4336,7 @@
             "Thief",
             "Toxic"
           ],
-          "score": 33.0
+          "score": 36.0
         },
         {
           "moves": [
@@ -4501,13 +4345,13 @@
             "Thief",
             "Light Screen"
           ],
-          "score": 15.5
+          "score": 18.4
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Thief",
-          "score": 33.0
+          "score": 36.0
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4527,91 +4371,39 @@
       "tier": "F"
     },
     {
-      "species": "Mareep",
-      "evolved": "Ampharos",
-      "score": 26.9,
-      "best_moveset": [
-        "Thunderbolt",
-        "Thunder",
-        "Thunder Wave",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Light Screen",
-            "Return"
-          ],
-          "score": 26.9
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder Wave",
-            "Light Screen",
-            "Toxic"
-          ],
-          "score": 23.5
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 26.9
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "F"
-    },
-    {
-      "species": "Sunkern",
-      "evolved": "Sunkern",
-      "score": 26.9,
+      "species": "Ledyba",
+      "evolved": "Ledian",
+      "score": 32.4,
       "best_moveset": [
         "Giga Drain",
-        "Return",
-        "Sludge Bomb",
-        "Toxic"
+        "Thief",
+        "Reflect",
+        "Aerial Ace"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Toxic",
-            "Secret Power"
+            "Solar Beam",
+            "Thief",
+            "Light Screen",
+            "Reflect"
           ],
-          "score": 26.9
+          "score": 31.3
         },
         {
           "moves": [
-            "Giga Drain",
-            "Return",
-            "Sludge Bomb",
-            "Light Screen"
+            "Solar Beam",
+            "Thief",
+            "Reflect",
+            "Aerial Ace"
           ],
-          "score": 23.0
+          "score": 31.3
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Giga Drain",
-          "score": 26.9
+          "score": 32.4
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4631,14 +4423,118 @@
       "tier": "F"
     },
     {
+      "species": "Raichu",
+      "evolved": "Raichu",
+      "score": 30.7,
+      "best_moveset": [
+        "Thunderbolt",
+        "Thunder",
+        "Thief",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thief",
+            "Thunder Wave",
+            "Strength"
+          ],
+          "score": 16.4
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Thief",
+            "Thunder Wave"
+          ],
+          "score": 16.4
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Thief",
+          "score": 30.7
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone (stone)",
+      "tier": "F"
+    },
+    {
+      "species": "Shroomish",
+      "evolved": "Breloom",
+      "score": 29.5,
+      "best_moveset": [
+        "Sky Uppercut",
+        "Giga Drain",
+        "Bulk Up",
+        "Sludge Bomb"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sky Uppercut",
+            "Giga Drain",
+            "Bulk Up",
+            "Strength"
+          ],
+          "score": 29.5
+        },
+        {
+          "moves": [
+            "Sky Uppercut",
+            "Solar Beam",
+            "Bulk Up",
+            "Sludge Bomb"
+          ],
+          "score": 28.3
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Giga Drain",
+          "score": 29.5
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Petalburg Woods",
+      "tier": "F"
+    },
+    {
       "species": "Jigglypuff",
       "evolved": "Jigglypuff",
-      "score": 21.0,
+      "score": 22.9,
       "best_moveset": [
         "Shadow Ball",
         "Ice Beam",
         "Thunderbolt",
-        "Return"
+        "Solar Beam"
       ],
       "alt_movesets": [
         {
@@ -4648,22 +4544,22 @@
             "Thunderbolt",
             "Strength"
           ],
-          "score": 21.0
+          "score": 22.9
         },
         {
           "moves": [
             "Shadow Ball",
             "Ice Beam",
-            "Thunderbolt",
-            "Secret Power"
+            "Solar Beam",
+            "Strength"
           ],
-          "score": 21.0
+          "score": 22.9
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "Ice Beam",
-          "score": 21.0
+          "score": 22.9
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4685,7 +4581,7 @@
     {
       "species": "Magnemite",
       "evolved": "Magneton",
-      "score": 20.9,
+      "score": 21.6,
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
@@ -4698,24 +4594,24 @@
             "Thunderbolt",
             "Thunder",
             "Reflect",
-            "Return"
+            "Toxic"
           ],
-          "score": 18.9
+          "score": 21.6
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
             "Thunder Wave",
-            "Return"
+            "Toxic"
           ],
-          "score": 9.5
+          "score": 10.8
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
           "best_move": "",
-          "score": 20.9
+          "score": 21.6
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4735,143 +4631,20 @@
       "tier": "F"
     },
     {
-      "species": "Vulpix",
-      "evolved": "Vulpix",
-      "score": 19.9,
-      "best_moveset": [
-        "Overheat",
-        "Return",
-        "Toxic",
-        "Dig"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Return",
-            "Toxic"
-          ],
-          "score": 19.9
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Toxic",
-            "Secret Power"
-          ],
-          "score": 19.9
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Overheat",
-          "score": 19.9
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Mt. Pyre",
-      "tier": "F"
-    },
-    {
-      "species": "Raichu",
-      "evolved": "Raichu",
-      "score": 18.8,
-      "best_moveset": [
-        "Thunderbolt",
-        "Thief",
-        "Return",
-        "Thunder Wave"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Thief",
-            "Return"
-          ],
-          "score": 18.8
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Thief",
-            "Strength"
-          ],
-          "score": 15.0
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 18.8
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone (stone)",
-      "tier": "F"
-    },
-    {
       "species": "Minun",
       "evolved": "Minun",
-      "score": 16.8,
+      "score": 13.3,
       "best_moveset": [
         "Thunderbolt",
         "Thunder",
-        "Encore",
-        "Return"
+        "Thunder Wave",
+        "Toxic"
       ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Thunder Wave",
-            "Return"
-          ],
-          "score": 8.4
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Light Screen",
-            "Return"
-          ],
-          "score": 8.4
-        }
-      ],
+      "alt_movesets": [],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 16.8
+          "best_move": "",
+          "score": 13.3
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4893,37 +4666,18 @@
     {
       "species": "Plusle",
       "evolved": "Plusle",
-      "score": 16.6,
+      "score": 10.7,
       "best_moveset": [
         "Thunderbolt",
         "Thunder",
-        "Encore",
-        "Return"
+        "Thunder Wave",
+        "Toxic"
       ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Thunder Wave",
-            "Return"
-          ],
-          "score": 8.3
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Light Screen",
-            "Return"
-          ],
-          "score": 8.3
-        }
-      ],
+      "alt_movesets": [],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 16.6
+          "best_move": "",
+          "score": 10.7
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -4945,37 +4699,37 @@
     {
       "species": "Pikachu",
       "evolved": "Pikachu",
-      "score": 12.5,
+      "score": 4.1,
       "best_moveset": [
         "Thunderbolt",
-        "Thunder",
-        "Return",
-        "Toxic"
+        "Thunder Wave",
+        "Strength",
+        "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunderbolt",
-            "Return",
+            "Thunder",
             "Thunder Wave",
-            "Light Screen"
+            "Strength"
           ],
-          "score": 5.9
+          "score": 4.1
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Return",
-            "Thunder Wave"
+            "Strength",
+            "Light Screen"
           ],
-          "score": 5.9
+          "score": 4.1
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Return",
-          "score": 12.5
+          "best_move": "Strength",
+          "score": 4.1
         },
         "Xatu_Lv41": {
           "best_move": "",
@@ -5005,8 +4759,8 @@
         "Cacturne",
         "Solrock"
       ],
-      "core_score": 488.0,
-      "combined_coverage": 475.0,
+      "core_score": 466.4,
+      "combined_coverage": 453.4,
       "switch_safety": 16,
       "shared_weaknesses": [
         "Bug"
@@ -5015,14 +4769,28 @@
     {
       "species": [
         "Cacnea",
-        "Totodile"
+        "Shuppet"
       ],
       "evolved": [
         "Cacturne",
-        "Feraligatr"
+        "Banette"
       ],
-      "core_score": 483.0,
-      "combined_coverage": 475.0,
+      "core_score": 463.4,
+      "combined_coverage": 453.4,
+      "switch_safety": 10,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Cacnea",
+        "Wingull"
+      ],
+      "evolved": [
+        "Cacturne",
+        "Pelipper"
+      ],
+      "core_score": 461.4,
+      "combined_coverage": 453.4,
       "switch_safety": 8,
       "shared_weaknesses": []
     },
@@ -5035,8 +4803,8 @@
         "Cacturne",
         "Claydol"
       ],
-      "core_score": 481.0,
-      "combined_coverage": 475.0,
+      "core_score": 459.4,
+      "combined_coverage": 453.4,
       "switch_safety": 12,
       "shared_weaknesses": [
         "Bug",
@@ -5052,25 +4820,25 @@
         "Cacturne",
         "Swampert"
       ],
-      "core_score": 481.0,
-      "combined_coverage": 475.0,
+      "core_score": 459.4,
+      "combined_coverage": 453.4,
       "switch_safety": 6,
       "shared_weaknesses": []
     },
     {
       "species": [
         "Cacnea",
-        "Natu"
+        "Skarmory"
       ],
       "evolved": [
         "Cacturne",
-        "Xatu"
+        "Skarmory"
       ],
-      "core_score": 480.0,
-      "combined_coverage": 475.0,
+      "core_score": 458.4,
+      "combined_coverage": 453.4,
       "switch_safety": 8,
       "shared_weaknesses": [
-        "Ice"
+        "Fire"
       ]
     },
     {
@@ -5082,8 +4850,8 @@
         "Cacturne",
         "Chimecho"
       ],
-      "core_score": 478.0,
-      "combined_coverage": 475.0,
+      "core_score": 456.4,
+      "combined_coverage": 453.4,
       "switch_safety": 6,
       "shared_weaknesses": [
         "Bug"
@@ -5098,8 +4866,8 @@
         "Cacturne",
         "Slaking"
       ],
-      "core_score": 472.0,
-      "combined_coverage": 475.0,
+      "core_score": 450.4,
+      "combined_coverage": 453.4,
       "switch_safety": 0,
       "shared_weaknesses": [
         "Fighting"
@@ -5108,50 +4876,32 @@
     {
       "species": [
         "Cacnea",
-        "Ledyba"
+        "Lileep"
       ],
       "evolved": [
         "Cacturne",
-        "Ledian"
+        "Cradily"
       ],
-      "core_score": 472.0,
-      "combined_coverage": 475.0,
-      "switch_safety": 6,
+      "core_score": 444.4,
+      "combined_coverage": 453.4,
+      "switch_safety": 0,
       "shared_weaknesses": [
-        "Fire",
-        "Flying",
+        "Bug",
+        "Fighting",
         "Ice"
       ]
     },
     {
       "species": [
         "Cacnea",
-        "Ludicolo"
+        "Treecko"
       ],
       "evolved": [
         "Cacturne",
-        "Ludicolo"
+        "Sceptile"
       ],
-      "core_score": 466.0,
-      "combined_coverage": 475.0,
-      "switch_safety": 0,
-      "shared_weaknesses": [
-        "Bug",
-        "Flying",
-        "Poison"
-      ]
-    },
-    {
-      "species": [
-        "Cacnea",
-        "Chikorita"
-      ],
-      "evolved": [
-        "Cacturne",
-        "Meganium"
-      ],
-      "core_score": 460.0,
-      "combined_coverage": 475.0,
+      "core_score": 438.4,
+      "combined_coverage": 453.4,
       "switch_safety": 0,
       "shared_weaknesses": [
         "Bug",
@@ -5163,7 +4913,7 @@
     }
   ],
   "future_values": {
-    "Magnemite": {
+    "Magneton": {
       "total": 123.5,
       "bosses": {
         "Maxie & Tabitha": 3.5,
@@ -5179,7 +4929,7 @@
         "Steven": 19.0
       }
     },
-    "Magneton": {
+    "Magnemite": {
       "total": 123.5,
       "bosses": {
         "Maxie & Tabitha": 3.5,
@@ -5259,22 +5009,6 @@
         "Steven": 7.0
       }
     },
-    "Shiftry": {
-      "total": 80.5,
-      "bosses": {
-        "Maxie & Tabitha": -8.5,
-        "Shelly - Seafloor Cavern": 9.0,
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
     "Seedot": {
       "total": 80.5,
       "bosses": {
@@ -5291,7 +5025,7 @@
         "Steven": 7.5
       }
     },
-    "Nuzleaf": {
+    "Shiftry": {
       "total": 80.5,
       "bosses": {
         "Maxie & Tabitha": -8.5,
@@ -5308,6 +5042,22 @@
       }
     },
     "Cacnea": {
+      "total": 80.5,
+      "bosses": {
+        "Maxie & Tabitha": -8.5,
+        "Shelly - Seafloor Cavern": 9.0,
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Nuzleaf": {
       "total": 80.5,
       "bosses": {
         "Maxie & Tabitha": -8.5,
@@ -5385,22 +5135,6 @@
         "Drake": 11.5,
         "Wallace": -9.0,
         "Steven": 10.0
-      }
-    },
-    "Ludicolo": {
-      "total": 56.5,
-      "bosses": {
-        "Maxie & Tabitha": 2.0,
-        "Shelly - Seafloor Cavern": 6.0,
-        "Archie": 2.0,
-        "Juan": 18.5,
-        "Wally - Victory Road": -5.0,
-        "Sidney": 2.0,
-        "Phoebe": 0.0,
-        "Glacia": 14.0,
-        "Drake": -6.5,
-        "Wallace": 14.0,
-        "Steven": 9.5
       }
     },
     "Lombre": {
@@ -5515,22 +5249,6 @@
         "Steven": 2.0
       }
     },
-    "Machop": {
-      "total": 44.5,
-      "bosses": {
-        "Maxie & Tabitha": 2.0,
-        "Shelly - Seafloor Cavern": 12.0,
-        "Archie": 7.0,
-        "Juan": 7.0,
-        "Wally - Victory Road": -2.5,
-        "Sidney": 22.0,
-        "Phoebe": -10.0,
-        "Glacia": 16.5,
-        "Drake": -7.5,
-        "Wallace": -4.0,
-        "Steven": 2.0
-      }
-    },
     "Makuhita": {
       "total": 44.5,
       "bosses": {
@@ -5547,7 +5265,39 @@
         "Steven": 2.0
       }
     },
-    "Minun": {
+    "Machop": {
+      "total": 44.5,
+      "bosses": {
+        "Maxie & Tabitha": 2.0,
+        "Shelly - Seafloor Cavern": 12.0,
+        "Archie": 7.0,
+        "Juan": 7.0,
+        "Wally - Victory Road": -2.5,
+        "Sidney": 22.0,
+        "Phoebe": -10.0,
+        "Glacia": 16.5,
+        "Drake": -7.5,
+        "Wallace": -4.0,
+        "Steven": 2.0
+      }
+    },
+    "Electrike": {
+      "total": 39.0,
+      "bosses": {
+        "Maxie & Tabitha": -2.0,
+        "Shelly - Seafloor Cavern": 4.5,
+        "Archie": 8.5,
+        "Juan": 5.0,
+        "Wally - Victory Road": 1.0,
+        "Sidney": 1.0,
+        "Phoebe": 0.0,
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
+      }
+    },
+    "Plusle": {
       "total": 39.0,
       "bosses": {
         "Maxie & Tabitha": -2.0,
@@ -5579,23 +5329,7 @@
         "Steven": 2.5
       }
     },
-    "Electrike": {
-      "total": 39.0,
-      "bosses": {
-        "Maxie & Tabitha": -2.0,
-        "Shelly - Seafloor Cavern": 4.5,
-        "Archie": 8.5,
-        "Juan": 5.0,
-        "Wally - Victory Road": 1.0,
-        "Sidney": 1.0,
-        "Phoebe": 0.0,
-        "Glacia": 10.5,
-        "Drake": -2.5,
-        "Wallace": 10.5,
-        "Steven": 2.5
-      }
-    },
-    "Voltorb": {
+    "Raichu": {
       "total": 39.0,
       "bosses": {
         "Maxie & Tabitha": -2.0,
@@ -5627,7 +5361,23 @@
         "Steven": 2.5
       }
     },
-    "Raichu": {
+    "Minun": {
+      "total": 39.0,
+      "bosses": {
+        "Maxie & Tabitha": -2.0,
+        "Shelly - Seafloor Cavern": 4.5,
+        "Archie": 8.5,
+        "Juan": 5.0,
+        "Wally - Victory Road": 1.0,
+        "Sidney": 1.0,
+        "Phoebe": 0.0,
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
+      }
+    },
+    "Pikachu": {
       "total": 39.0,
       "bosses": {
         "Maxie & Tabitha": -2.0,

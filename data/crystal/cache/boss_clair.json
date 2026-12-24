@@ -1,13 +1,13 @@
 {
   "level_cap": 40,
-  "species_count": 97,
+  "species_count": 103,
   "rankings": [
     {
       "species": "Jynx",
       "evolved": "Jynx",
-      "score": 386.0,
+      "score": 357.8,
       "best_moveset": [
-        "Ice Beam",
+        "Ice Punch",
         "Psychic",
         "Lovely Kiss",
         "Sing"
@@ -15,31 +15,39 @@
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
+            "Ice Punch",
             "Blizzard",
             "Psychic",
             "Lovely Kiss"
           ],
-          "score": 386.0
+          "score": 356.5
         },
         {
           "moves": [
-            "Ice Beam",
+            "Ice Punch",
             "Blizzard",
-            "Confusion",
-            "Lovely Kiss"
+            "Psychic",
+            "Sing"
           ],
-          "score": 386.0
+          "score": 316.8
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
+          "best_move": "Ice Punch",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Ice Punch",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Ice Punch",
+          "score": 100.0
         },
         "Kingdra_Lv40": {
-          "best_move": "Ice Beam",
-          "score": 110.0
+          "best_move": "Psychic",
+          "score": 57.8
         }
       },
       "variants_tested": 5,
@@ -49,122 +57,104 @@
     {
       "species": "Vaporeon",
       "evolved": "Vaporeon",
-      "score": 386.0,
+      "score": 326.7,
       "best_moveset": [
-        "Ice Beam",
         "Blizzard",
         "Surf",
+        "Icy Wind",
         "Growl"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Surf",
-            "Frustration",
-            "Growl"
-          ],
-          "score": 386.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Frustration",
-            "Bite"
-          ],
-          "score": 359.3
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Ice Beam",
-          "score": 110.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house) (gift) (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Suicune",
-      "evolved": "Suicune",
-      "score": 378.4,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Bite"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
             "Blizzard",
             "Surf",
+            "Growl",
             "Frustration"
           ],
-          "score": 378.4
+          "score": 326.7
         },
         {
           "moves": [
-            "Ice Beam",
             "Blizzard",
             "Surf",
-            "Return"
+            "Bite",
+            "Frustration"
           ],
-          "score": 378.4
+          "score": 326.1
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
         },
         "Kingdra_Lv40": {
-          "best_move": "Ice Beam",
-          "score": 102.4
+          "best_move": "Blizzard",
+          "score": 26.7
         }
       },
       "variants_tested": 6,
-      "first_route": "Tin Tower (after Morty + Clear Bell) (gift)",
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
       "tier": "S"
     },
     {
       "species": "Teddiursa",
       "evolved": "Ursaring",
-      "score": 372.9,
+      "score": 324.8,
       "best_moveset": [
         "Frustration",
         "Ice Punch",
         "Fire Punch",
-        "Leer"
+        "Thunder Punch"
       ],
-      "alt_movesets": [],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Sunny Day",
+            "Fire Punch",
+            "Thunder Punch"
+          ],
+          "score": 324.8
+        }
+      ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
           "best_move": "Frustration",
-          "score": 92.0
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
         },
         "Kingdra_Lv40": {
           "best_move": "Frustration",
-          "score": 96.9
+          "score": 24.8
         }
       },
-      "variants_tested": 1,
+      "variants_tested": 2,
       "first_route": "Dark Cave",
       "tier": "S"
     },
     {
       "species": "Lugia",
       "evolved": "Lugia",
-      "score": 372.1,
+      "score": 321.7,
       "best_moveset": [
-        "Ice Beam",
+        "Blizzard",
         "Aeroblast",
         "Frustration",
         "Surf"
@@ -172,31 +162,39 @@
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
             "Blizzard",
             "Aeroblast",
-            "Frustration"
+            "Return",
+            "Surf"
           ],
-          "score": 372.1
+          "score": 321.7
         },
         {
           "moves": [
-            "Ice Beam",
             "Blizzard",
             "Aeroblast",
-            "Return"
+            "Icy Wind",
+            "Frustration"
           ],
-          "score": 372.1
+          "score": 321.7
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
         },
         "Kingdra_Lv40": {
           "best_move": "Aeroblast",
-          "score": 96.1
+          "score": 21.7
         }
       },
       "variants_tested": 6,
@@ -204,53 +202,9 @@
       "tier": "S"
     },
     {
-      "species": "Exeggutor",
-      "evolved": "Exeggutor",
-      "score": 359.7,
-      "best_moveset": [
-        "Reflect",
-        "Leech Seed",
-        "Frustration",
-        "Sleep Powder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Leech Seed",
-            "Frustration",
-            "Confusion",
-            "Sludge Bomb"
-          ],
-          "score": 281.4
-        },
-        {
-          "moves": [
-            "Leech Seed",
-            "Return",
-            "Confusion",
-            "Sludge Bomb"
-          ],
-          "score": 281.4
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 83.7
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29 (headbutt) (stone)",
-      "tier": "S"
-    },
-    {
       "species": "Seel",
       "evolved": "Dewgong",
-      "score": 359.3,
+      "score": 317.7,
       "best_moveset": [
         "Ice Beam",
         "Surf",
@@ -265,7 +219,7 @@
             "Surf",
             "Frustration"
           ],
-          "score": 351.5
+          "score": 317.7
         },
         {
           "moves": [
@@ -274,17 +228,25 @@
             "Surf",
             "Return"
           ],
-          "score": 351.5
+          "score": 317.7
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
           "best_move": "Ice Beam",
-          "score": 92.0
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Ice Beam",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Ice Beam",
+          "score": 100.0
         },
         "Kingdra_Lv40": {
           "best_move": "Ice Beam",
-          "score": 83.3
+          "score": 17.7
         }
       },
       "variants_tested": 5,
@@ -294,23 +256,14 @@
     {
       "species": "Machamp",
       "evolved": "Machamp",
-      "score": 347.9,
+      "score": 310.9,
       "best_moveset": [
         "Cross Chop",
         "Frustration",
-        "Leer",
-        "Flamethrower"
+        "Ice Punch",
+        "Fire Blast"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Cross Chop",
-            "Frustration",
-            "Ice Punch",
-            "Flamethrower"
-          ],
-          "score": 323.9
-        },
         {
           "moves": [
             "Cross Chop",
@@ -318,448 +271,252 @@
             "Frustration",
             "Ice Punch"
           ],
-          "score": 323.9
+          "score": 310.9
+        },
+        {
+          "moves": [
+            "Cross Chop",
+            "Vital Throw",
+            "Return",
+            "Ice Punch"
+          ],
+          "score": 310.9
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
           "best_move": "Cross Chop",
-          "score": 92.0
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Cross Chop",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Cross Chop",
+          "score": 100.0
         },
         "Kingdra_Lv40": {
           "best_move": "Cross Chop",
-          "score": 71.9
+          "score": 10.9
         }
       },
       "variants_tested": 6,
-      "first_route": "Goldenrod Dept Store 5F (trade Drowzee) (gift) (trade)",
+      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift) (trade)",
       "tier": "S"
     },
     {
-      "species": "Slowpoke",
-      "evolved": "Slowbro",
-      "score": 341.5,
+      "species": "Suicune",
+      "evolved": "Suicune",
+      "score": 307.3,
       "best_moveset": [
-        "Ice Beam",
+        "Blizzard",
         "Surf",
-        "Flamethrower",
-        "Frustration"
+        "Frustration",
+        "Bite"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
             "Blizzard",
             "Surf",
-            "Flamethrower"
+            "Icy Wind",
+            "Frustration"
           ],
-          "score": 341.5
+          "score": 307.3
         },
         {
           "moves": [
-            "Ice Beam",
             "Blizzard",
             "Surf",
-            "Fire Blast"
+            "Icy Wind",
+            "Return"
           ],
-          "score": 341.5
+          "score": 307.3
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
         },
         "Kingdra_Lv40": {
-          "best_move": "Ice Beam",
-          "score": 65.5
+          "best_move": "Frustration",
+          "score": 7.3
         }
       },
       "variants_tested": 6,
-      "first_route": "Slowpoke Well",
+      "first_route": "Tin Tower (after Morty + Clear Bell) (gift)",
       "tier": "S"
-    },
-    {
-      "species": "Poliwrath",
-      "evolved": "Poliwrath",
-      "score": 332.1,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Hypnosis"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Frustration"
-          ],
-          "score": 311.2
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Return"
-          ],
-          "score": 311.2
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 56.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30 (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Victreebel",
-      "evolved": "Victreebel",
-      "score": 332.0,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Sleep Powder",
-        "Razor Leaf"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Sleep Powder"
-          ],
-          "score": 332.0
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Sleep Powder",
-            "Razor Leaf"
-          ],
-          "score": 332.0
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Sludge Bomb",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Sludge Bomb",
-          "score": 56.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31 (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Vileplume",
-      "evolved": "Vileplume",
-      "score": 324.4,
-      "best_moveset": [
-        "Petal Dance",
-        "Sludge Bomb",
-        "Frustration",
-        "Sleep Powder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Petal Dance",
-            "Sludge Bomb",
-            "Return",
-            "Sleep Powder"
-          ],
-          "score": 324.4
-        },
-        {
-          "moves": [
-            "Petal Dance",
-            "Sludge Bomb",
-            "Frustration",
-            "Stun Spore"
-          ],
-          "score": 276.0
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Sludge Bomb",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Sludge Bomb",
-          "score": 48.4
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ilex Forest (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Paras",
-      "evolved": "Parasect",
-      "score": 322.1,
-      "best_moveset": [
-        "Frustration",
-        "Return",
-        "Spore",
-        "Sludge Bomb"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Spore",
-            "Sludge Bomb",
-            "Hyper Beam"
-          ],
-          "score": 322.1
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Spore",
-            "Sludge Bomb",
-            "Stun Spore"
-          ],
-          "score": 260.6
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 46.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ilex Forest",
-      "tier": "A"
-    },
-    {
-      "species": "Totodile",
-      "evolved": "Feraligatr",
-      "score": 317.3,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Frustration"
-          ],
-          "score": 317.3
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Return"
-          ],
-          "score": 317.3
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 41.3
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Starter",
-      "tier": "A"
-    },
-    {
-      "species": "Heracross",
-      "evolved": "Heracross",
-      "score": 315.2,
-      "best_moveset": [
-        "Frustration",
-        "Leer",
-        "Rock Smash",
-        "Fury Cutter"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 39.2
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "Route 33 (headbutt)",
-      "tier": "A"
-    },
-    {
-      "species": "Psyduck",
-      "evolved": "Golduck",
-      "score": 312.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Screech"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Frustration"
-          ],
-          "score": 312.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Return"
-          ],
-          "score": 312.0
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Ice Beam",
-          "score": 36.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "National Park",
-      "tier": "A"
     },
     {
       "species": "Gengar",
       "evolved": "Gengar",
-      "score": 306.7,
+      "score": 305.9,
       "best_moveset": [
         "Ice Punch",
-        "Thunderbolt",
         "Fire Punch",
+        "Thunder",
         "Hypnosis"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ice Punch",
-            "Thunderbolt",
-            "Hypnosis",
-            "Shadow Ball"
+            "Fire Punch",
+            "Thunder Punch",
+            "Hypnosis"
           ],
-          "score": 306.7
+          "score": 305.3
         },
         {
           "moves": [
             "Ice Punch",
-            "Thunderbolt",
             "Fire Punch",
+            "Thunder Punch",
             "Shadow Ball"
           ],
-          "score": 295.7
+          "score": 282.4
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
           "best_move": "Ice Punch",
-          "score": 92.0
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Ice Punch",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Ice Punch",
+          "score": 100.0
         },
         "Kingdra_Lv40": {
-          "best_move": "Thunderbolt",
-          "score": 30.7
+          "best_move": "Thunder",
+          "score": 5.9
         }
       },
       "variants_tested": 5,
       "first_route": "Route 31 (trade)",
-      "tier": "A"
+      "tier": "S"
     },
     {
-      "species": "Drowzee",
-      "evolved": "Hypno",
-      "score": 306.2,
+      "species": "Ho-Oh",
+      "evolved": "Ho-Oh",
+      "score": 303.0,
       "best_moveset": [
-        "Ice Punch",
-        "Psychic",
+        "Fire Blast",
         "Frustration",
-        "Hypnosis"
+        "Shadow Ball",
+        "Fly"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Hypnosis",
-            "Psychic",
+            "Fire Blast",
+            "Sacred Fire",
             "Frustration",
-            "Fire Punch"
+            "Shadow Ball"
           ],
-          "score": 295.6
+          "score": 303.0
         },
         {
           "moves": [
-            "Ice Punch",
-            "Psychic",
-            "Frustration",
-            "Fire Punch"
+            "Fire Blast",
+            "Sacred Fire",
+            "Return",
+            "Shadow Ball"
           ],
-          "score": 295.2
+          "score": 303.0
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "Ice Punch",
-          "score": 92.0
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
         },
         "Kingdra_Lv40": {
-          "best_move": "Psychic",
-          "score": 30.2
+          "best_move": "Frustration",
+          "score": 3.0
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "A"
+      "first_route": "Tin Tower (requires Rainbow Wing after all 3 beasts) (gift)",
+      "tier": "S"
+    },
+    {
+      "species": "Heracross",
+      "evolved": "Heracross",
+      "score": 300.0,
+      "best_moveset": [
+        "Frustration",
+        "Sunny Day",
+        "Leer",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Sunny Day",
+            "Leer"
+          ],
+          "score": 300.0
+        },
+        {
+          "moves": [
+            "Strength",
+            "Take Down",
+            "Sunny Day",
+            "Leer"
+          ],
+          "score": 234.9
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 33 (headbutt)",
+      "tier": "S"
     },
     {
       "species": "Snubbull",
       "evolved": "Granbull",
-      "score": 306.0,
+      "score": 291.4,
       "best_moveset": [
         "Frustration",
         "Ice Punch",
@@ -774,7 +531,7 @@
             "Ice Punch",
             "Sludge Bomb"
           ],
-          "score": 306.0
+          "score": 291.4
         },
         {
           "moves": [
@@ -783,717 +540,73 @@
             "Ice Punch",
             "Shadow Ball"
           ],
-          "score": 306.0
+          "score": 291.4
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
           "best_move": "Frustration",
-          "score": 92.0
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 91.4
         },
         "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 30.0
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 6,
       "first_route": "Route 34",
-      "tier": "A"
+      "tier": "S"
     },
     {
-      "species": "Wooper",
-      "evolved": "Quagsire",
-      "score": 305.7,
-      "best_moveset": [
-        "Tail Whip",
-        "Earthquake",
-        "Surf",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Earthquake",
-            "Surf",
-            "Frustration"
-          ],
-          "score": 295.8
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Earthquake",
-            "Surf",
-            "Return"
-          ],
-          "score": 295.8
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Earthquake",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Earthquake",
-          "score": 29.7
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 32",
-      "tier": "A"
-    },
-    {
-      "species": "Tentacool",
-      "evolved": "Tentacruel",
-      "score": 305.2,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Sludge Bomb",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Sludge Bomb"
-          ],
-          "score": 305.2
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Sludge Bomb",
-            "Return"
-          ],
-          "score": 305.2
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Sludge Bomb",
-          "score": 29.2
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 32 (old_rod)",
-      "tier": "A"
-    },
-    {
-      "species": "Starmie",
-      "evolved": "Starmie",
-      "score": 304.8,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Thunderbolt",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Thunderbolt"
-          ],
-          "score": 304.8
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Frustration"
-          ],
-          "score": 304.8
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Ice Beam",
-          "score": 28.8
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "New Bark Town (good_rod) (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Tauros",
-      "evolved": "Tauros",
-      "score": 304.2,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Iron Tail",
-        "Tail Whip"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Iron Tail"
-          ],
-          "score": 294.8
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Blizzard"
-          ],
-          "score": 294.8
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 28.2
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 38",
-      "tier": "A"
-    },
-    {
-      "species": "Stantler",
-      "evolved": "Stantler",
-      "score": 296.4,
-      "best_moveset": [
-        "Frustration",
-        "Return",
-        "Hypnosis",
-        "Thief"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Hypnosis",
-            "Leer",
-            "Thief"
-          ],
-          "score": 287.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Hypnosis",
-            "Leer"
-          ],
-          "score": 287.0
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 20.4
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 37",
-      "tier": "A"
-    },
-    {
-      "species": "Alakazam",
-      "evolved": "Alakazam",
-      "score": 294.1,
+      "species": "Drowzee",
+      "evolved": "Hypno",
+      "score": 264.0,
       "best_moveset": [
         "Ice Punch",
         "Psychic",
-        "Fire Punch",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Punch",
-            "Psychic",
-            "Fire Punch",
-            "Return"
-          ],
-          "score": 294.1
-        },
-        {
-          "moves": [
-            "Ice Punch",
-            "Psychic",
-            "Fire Punch",
-            "Thief"
-          ],
-          "score": 294.1
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Punch",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Psychic",
-          "score": 18.1
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (trade)",
-      "tier": "A"
-    },
-    {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 289.8,
-      "best_moveset": [
-        "Ice Beam",
         "Frustration",
-        "Thunderbolt",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Thunderbolt"
-          ],
-          "score": 289.8
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Flamethrower"
-          ],
-          "score": 289.8
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 13.8
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Miltank",
-      "evolved": "Miltank",
-      "score": 288.4,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Shadow Ball",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Shadow Ball"
-          ],
-          "score": 288.4
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Blizzard"
-          ],
-          "score": 288.4
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 12.4
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 38",
-      "tier": "A"
-    },
-    {
-      "species": "Swinub",
-      "evolved": "Piloswine",
-      "score": 281.2,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
-        "Rock Smash",
-        "Blizzard"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Return"
-          ],
-          "score": 281.2
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Hyper Beam"
-          ],
-          "score": 281.2
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 5.2
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Ice Path",
-      "tier": "A"
-    },
-    {
-      "species": "Lickitung",
-      "evolved": "Lickitung",
-      "score": 281.1,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
-        "Surf",
-        "Thunderbolt"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Surf"
-          ],
-          "score": 281.1
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Thunderbolt"
-          ],
-          "score": 281.1
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 5.1
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 44",
-      "tier": "A"
-    },
-    {
-      "species": "Tyrogue",
-      "evolved": "Hitmonchan",
-      "score": 277.8,
-      "best_moveset": [
-        "Frustration",
-        "Ice Punch",
-        "Mach Punch",
         "Fire Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Ice Punch",
-            "Mach Punch"
+            "Psychic",
+            "Return",
+            "Fire Punch"
           ],
-          "score": 277.8
+          "score": 264.0
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Ice Punch",
-            "Rock Smash"
+            "Psychic",
+            "Frustration",
+            "Thunder Punch"
           ],
-          "score": 277.8
+          "score": 264.0
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 92.0
+          "best_move": "Ice Punch",
+          "score": 100.0
         },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 1.8
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Mortar (Karate King, requires Surf + Waterfall) (gift)",
-      "tier": "A"
-    },
-    {
-      "species": "Dunsparce",
-      "evolved": "Dunsparce",
-      "score": 277.2,
-      "best_moveset": [
-        "Frustration",
-        "Thunderbolt",
-        "Flamethrower",
-        "Screech"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Thunderbolt",
-            "Screech"
-          ],
-          "score": 277.2
+        "Dragonair #2_Lv37": {
+          "best_move": "Ice Punch",
+          "score": 100.0
         },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Flamethrower",
-            "Screech"
-          ],
-          "score": 277.2
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Frustration",
-          "score": 1.2
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Dark Cave",
-      "tier": "A"
-    },
-    {
-      "species": "Venonat",
-      "evolved": "Venomoth",
-      "score": 277.1,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Sleep Powder",
-        "Frustration",
-        "Psybeam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Sleep Powder",
-            "Return",
-            "Psybeam"
-          ],
-          "score": 277.1
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Sleep Powder",
-            "Frustration",
-            "Stun Spore"
-          ],
-          "score": 224.9
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Sludge Bomb",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "Sludge Bomb",
-          "score": 1.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ilex Forest",
-      "tier": "A"
-    },
-    {
-      "species": "Ekans",
-      "evolved": "Arbok",
-      "score": 276.0,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Screech",
-        "Bite"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Screech"
-          ],
-          "score": 276.0
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Leer"
-          ],
-          "score": 276.0
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Sludge Bomb",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 32",
-      "tier": "A"
-    },
-    {
-      "species": "Chikorita",
-      "evolved": "Meganium",
-      "score": 276.0,
-      "best_moveset": [
-        "Frustration",
-        "Light Screen",
-        "Reflect",
-        "Razor Leaf"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Light Screen",
-            "Razor Leaf"
-          ],
-          "score": 276.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Light Screen",
-            "Iron Tail"
-          ],
-          "score": 276.0
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 92.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "A"
-    },
-    {
-      "species": "Flareon",
-      "evolved": "Flareon",
-      "score": 276.0,
-      "best_moveset": [
-        "Flamethrower",
-        "Frustration",
-        "Growl",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Frustration",
-            "Shadow Ball",
-            "Iron Tail"
-          ],
-          "score": 257.1
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Shadow Ball"
-          ],
-          "score": 257.1
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 92.0
+        "Dragonair #3_Lv37": {
+          "best_move": "Ice Punch",
+          "score": 64.0
         },
         "Kingdra_Lv40": {
           "best_move": "",
@@ -1501,101 +614,13 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house) (gift) (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Machop",
-      "evolved": "Machoke",
-      "score": 267.7,
-      "best_moveset": [
-        "Cross Chop",
-        "Frustration",
-        "Leer",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Cross Chop",
-            "Frustration",
-            "Ice Punch",
-            "Flamethrower"
-          ],
-          "score": 239.8
-        },
-        {
-          "moves": [
-            "Cross Chop",
-            "Vital Throw",
-            "Frustration",
-            "Ice Punch"
-          ],
-          "score": 239.8
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Cross Chop",
-          "score": 83.7
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod Dept Store 5F (trade Drowzee) (gift)",
-      "tier": "A"
-    },
-    {
-      "species": "Rattata",
-      "evolved": "Raticate",
-      "score": 267.2,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Tail Whip",
-        "Thunderbolt"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Ice Beam",
-            "Shadow Ball",
-            "Thunderbolt"
-          ],
-          "score": 239.4
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Shadow Ball"
-          ],
-          "score": 239.4
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 83.2
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 29",
-      "tier": "A"
+      "first_route": "Route 34",
+      "tier": "S"
     },
     {
       "species": "Hoppip",
       "evolved": "Jumpluff",
-      "score": 266.7,
+      "score": 263.0,
       "best_moveset": [
         "Frustration",
         "Leech Seed",
@@ -1610,7 +635,7 @@
             "Leech Seed",
             "Sleep Powder"
           ],
-          "score": 238.5
+          "score": 236.2
         },
         {
           "moves": [
@@ -1619,13 +644,21 @@
             "Leech Seed",
             "Mega Drain"
           ],
-          "score": 211.5
+          "score": 210.3
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
           "best_move": "Frustration",
-          "score": 82.7
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 63.0
         },
         "Kingdra_Lv40": {
           "best_move": "",
@@ -1634,42 +667,50 @@
       },
       "variants_tested": 5,
       "first_route": "Route 29",
-      "tier": "A"
+      "tier": "S"
     },
     {
-      "species": "Koffing",
-      "evolved": "Weezing",
-      "score": 259.8,
+      "species": "Alakazam",
+      "evolved": "Alakazam",
+      "score": 261.0,
       "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Thunderbolt",
-        "Flamethrower"
+        "Ice Punch",
+        "Psychic",
+        "Fire Punch",
+        "Thunder Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Thunderbolt",
-            "Flamethrower"
+            "Ice Punch",
+            "Future Sight",
+            "Fire Punch",
+            "Thunder Punch"
           ],
-          "score": 259.8
+          "score": 261.0
         },
         {
           "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Thunderbolt",
-            "Fire Blast"
+            "Ice Punch",
+            "Psychic",
+            "Fire Punch",
+            "Rain Dance"
           ],
-          "score": 259.8
+          "score": 261.0
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "Sludge Bomb",
-          "score": 75.8
+          "best_move": "Ice Punch",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Ice Punch",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Ice Punch",
+          "score": 61.0
         },
         "Kingdra_Lv40": {
           "best_move": "",
@@ -1677,43 +718,51 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Burned Tower",
+      "first_route": "Route 34 (trade)",
       "tier": "A"
     },
     {
-      "species": "Dratini",
-      "evolved": "Dragonair",
-      "score": 258.4,
+      "species": "Tauros",
+      "evolved": "Tauros",
+      "score": 259.0,
       "best_moveset": [
-        "Ice Beam",
-        "Twister",
         "Frustration",
-        "Thunder Wave"
+        "Blizzard",
+        "Iron Tail",
+        "Scary Face"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Twister",
+            "Frustration",
+            "Return",
             "Blizzard",
-            "Thunder Wave"
+            "Iron Tail"
           ],
-          "score": 258.4
+          "score": 259.0
         },
         {
           "moves": [
-            "Ice Beam",
-            "Twister",
+            "Frustration",
             "Return",
-            "Thunder Wave"
+            "Iron Tail",
+            "Icy Wind"
           ],
-          "score": 258.4
+          "score": 259.0
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 74.4
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 59.0
         },
         "Kingdra_Lv40": {
           "best_move": "",
@@ -1721,306 +770,50 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Dragon's Den (good_rod)",
-      "tier": "A"
-    },
-    {
-      "species": "Nidoqueen",
-      "evolved": "Nidoqueen",
-      "score": 257.7,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
-        "Surf",
-        "Thunderbolt"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Surf"
-          ],
-          "score": 257.7
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Thunderbolt"
-          ],
-          "score": 257.7
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 73.7
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Meowth",
-      "evolved": "Persian",
-      "score": 252.6,
-      "best_moveset": [
-        "Frustration",
-        "Return",
-        "Icy Wind",
-        "Screech"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Screech",
-            "Thunderbolt",
-            "Shadow Ball"
-          ],
-          "score": 252.6
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Icy Wind",
-            "Thunderbolt",
-            "Shadow Ball"
-          ],
-          "score": 218.3
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 68.6
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
       "first_route": "Route 38",
       "tier": "A"
     },
     {
-      "species": "Arcanine",
-      "evolved": "Arcanine",
-      "score": 252.2,
+      "species": "Wooper",
+      "evolved": "Quagsire",
+      "score": 249.1,
       "best_moveset": [
-        "Flamethrower",
-        "Frustration",
-        "Iron Tail",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Frustration",
-            "Iron Tail",
-            "Bite"
-          ],
-          "score": 229.4
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Return"
-          ],
-          "score": 229.4
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 68.2
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 35 (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Bellossom",
-      "evolved": "Bellossom",
-      "score": 249.4,
-      "best_moveset": [
-        "Petal Dance",
-        "Frustration",
-        "Sleep Powder",
-        "Stun Spore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Petal Dance",
-            "Return",
-            "Sleep Powder",
-            "Stun Spore"
-          ],
-          "score": 249.4
-        },
-        {
-          "moves": [
-            "Petal Dance",
-            "Frustration",
-            "Return",
-            "Sleep Powder"
-          ],
-          "score": 247.0
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 65.4
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ilex Forest (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Nidoking",
-      "evolved": "Nidoking",
-      "score": 247.3,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
+        "Earthquake",
+        "Tail Whip",
         "Surf",
-        "Thunderbolt"
+        "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Surf"
-          ],
-          "score": 247.3
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Thunderbolt"
-          ],
-          "score": 247.3
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 63.3
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Goldeen",
-      "evolved": "Seaking",
-      "score": 235.1,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
-        "Surf",
-        "Tail Whip"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Surf"
-          ],
-          "score": 235.1
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Return",
-            "Surf"
-          ],
-          "score": 235.1
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 51.1
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30 (old_rod)",
-      "tier": "B"
-    },
-    {
-      "species": "Marill",
-      "evolved": "Azumarill",
-      "score": 233.1,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
+            "Earthquake",
+            "Ice Punch",
             "Surf",
             "Frustration"
           ],
-          "score": 233.1
+          "score": 232.7
         },
         {
           "moves": [
-            "Ice Beam",
-            "Blizzard",
+            "Earthquake",
+            "Ice Punch",
             "Surf",
             "Return"
           ],
-          "score": 233.1
+          "score": 232.7
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
+          "best_move": "Earthquake",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Earthquake",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Earthquake",
           "score": 49.1
         },
         "Kingdra_Lv40": {
@@ -2029,42 +822,50 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 42",
-      "tier": "B"
+      "first_route": "Route 32",
+      "tier": "A"
     },
     {
-      "species": "Spinarak",
-      "evolved": "Ariados",
-      "score": 230.8,
+      "species": "Stantler",
+      "evolved": "Stantler",
+      "score": 246.8,
       "best_moveset": [
-        "Sludge Bomb",
         "Frustration",
-        "Leech Life",
-        "Dig"
+        "Hypnosis",
+        "Sand Attack",
+        "Rain Dance"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sludge Bomb",
             "Frustration",
             "Return",
-            "Leech Life"
+            "Hypnosis",
+            "Sand Attack"
           ],
-          "score": 230.8
+          "score": 246.8
         },
         {
           "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Dig"
+            "Headbutt",
+            "Take Down",
+            "Hypnosis",
+            "Sand Attack"
           ],
-          "score": 230.8
+          "score": 177.9
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "Sludge Bomb",
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
           "score": 46.8
         },
         "Kingdra_Lv40": {
@@ -2072,102 +873,14 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 30",
-      "tier": "B"
-    },
-    {
-      "species": "Sentret",
-      "evolved": "Furret",
-      "score": 230.6,
-      "best_moveset": [
-        "Frustration",
-        "Ice Punch",
-        "Shadow Ball",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Punch",
-            "Shadow Ball"
-          ],
-          "score": 230.6
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Ice Punch",
-            "Hyper Beam",
-            "Shadow Ball"
-          ],
-          "score": 230.6
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 46.6
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 29",
-      "tier": "B"
-    },
-    {
-      "species": "Exeggcute",
-      "evolved": "Exeggcute",
-      "score": 230.3,
-      "best_moveset": [
-        "Reflect",
-        "Leech Seed",
-        "Sleep Powder",
-        "Confusion"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Reflect",
-            "Leech Seed",
-            "Confusion",
-            "Frustration"
-          ],
-          "score": 204.2
-        },
-        {
-          "moves": [
-            "Reflect",
-            "Leech Seed",
-            "Confusion",
-            "Return"
-          ],
-          "score": 204.2
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Confusion",
-          "score": 46.3
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
       "variants_tested": 5,
-      "first_route": "Route 29 (headbutt)",
-      "tier": "B"
+      "first_route": "Route 37",
+      "tier": "A"
     },
     {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 229.9,
+      "species": "Victreebel",
+      "evolved": "Victreebel",
+      "score": 244.3,
       "best_moveset": [
         "Sludge Bomb",
         "Frustration",
@@ -2182,7 +895,7 @@
             "Return",
             "Sleep Powder"
           ],
-          "score": 229.9
+          "score": 244.3
         },
         {
           "moves": [
@@ -2191,13 +904,21 @@
             "Sleep Powder",
             "Razor Leaf"
           ],
-          "score": 229.9
+          "score": 244.3
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
           "best_move": "Sludge Bomb",
-          "score": 45.9
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 44.3
         },
         "Kingdra_Lv40": {
           "best_move": "",
@@ -2205,101 +926,13 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 31",
-      "tier": "B"
+      "first_route": "Route 31 (stone)",
+      "tier": "A"
     },
     {
-      "species": "Mantine",
-      "evolved": "Mantine",
-      "score": 229.4,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Wing Attack"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Frustration"
-          ],
-          "score": 229.4
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Return"
-          ],
-          "score": 229.4
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 45.4
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 41 (surf)",
-      "tier": "B"
-    },
-    {
-      "species": "Sneasel",
-      "evolved": "Sneasel",
-      "score": 224.9,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
-        "Shadow Ball",
-        "Screech"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Frustration",
-            "Return",
-            "Shadow Ball"
-          ],
-          "score": 224.9
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Frustration",
-            "Blizzard",
-            "Shadow Ball"
-          ],
-          "score": 224.9
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Ice Beam",
-          "score": 40.9
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ice Path",
-      "tier": "B"
-    },
-    {
-      "species": "Oddish",
-      "evolved": "Gloom",
-      "score": 224.3,
+      "species": "Vileplume",
+      "evolved": "Vileplume",
+      "score": 242.0,
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
@@ -2314,7 +947,7 @@
             "Return",
             "Sleep Powder"
           ],
-          "score": 224.3
+          "score": 242.0
         },
         {
           "moves": [
@@ -2323,13 +956,853 @@
             "Frustration",
             "Stun Spore"
           ],
-          "score": 211.3
+          "score": 222.7
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
           "best_move": "Sludge Bomb",
-          "score": 40.3
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 42.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Miltank",
+      "evolved": "Miltank",
+      "score": 239.8,
+      "best_moveset": [
+        "Frustration",
+        "Ice Punch",
+        "Shadow Ball",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Ice Punch",
+            "Shadow Ball"
+          ],
+          "score": 239.8
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Blizzard",
+            "Shadow Ball"
+          ],
+          "score": 239.8
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 39.8
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 38",
+      "tier": "A"
+    },
+    {
+      "species": "Tentacool",
+      "evolved": "Tentacruel",
+      "score": 231.3,
+      "best_moveset": [
+        "Blizzard",
+        "Surf",
+        "Sludge Bomb",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Sludge Bomb",
+            "Return"
+          ],
+          "score": 231.3
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Icy Wind",
+            "Sludge Bomb"
+          ],
+          "score": 231.3
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Blizzard",
+          "score": 31.3
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "New Bark Town (old_rod)",
+      "tier": "A"
+    },
+    {
+      "species": "Slowpoke",
+      "evolved": "Slowbro",
+      "score": 229.5,
+      "best_moveset": [
+        "Ice Punch",
+        "Blizzard",
+        "Surf",
+        "Fire Blast"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Surf",
+            "Frustration"
+          ],
+          "score": 229.5
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Surf",
+            "Return"
+          ],
+          "score": 229.5
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Blizzard",
+          "score": 29.5
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Slowpoke Well",
+      "tier": "A"
+    },
+    {
+      "species": "Chikorita",
+      "evolved": "Meganium",
+      "score": 227.6,
+      "best_moveset": [
+        "Frustration",
+        "Reflect",
+        "Light Screen",
+        "Razor Leaf"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Light Screen",
+            "Razor Leaf"
+          ],
+          "score": 209.4
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Light Screen",
+            "Iron Tail"
+          ],
+          "score": 209.4
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 27.6
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "A"
+    },
+    {
+      "species": "Paras",
+      "evolved": "Parasect",
+      "score": 227.0,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Spore",
+        "Sludge Bomb"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Spore",
+            "Sludge Bomb",
+            "Stun Spore"
+          ],
+          "score": 209.0
+        },
+        {
+          "moves": [
+            "Return",
+            "Spore",
+            "Sludge Bomb",
+            "Stun Spore"
+          ],
+          "score": 209.0
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 27.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest",
+      "tier": "A"
+    },
+    {
+      "species": "Exeggutor",
+      "evolved": "Exeggutor",
+      "score": 225.0,
+      "best_moveset": [
+        "Leech Seed",
+        "Frustration",
+        "Confusion",
+        "Sludge Bomb"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Leech Seed",
+            "Return",
+            "Confusion",
+            "Sludge Bomb"
+          ],
+          "score": 225.0
+        },
+        {
+          "moves": [
+            "Reflect",
+            "Leech Seed",
+            "Frustration",
+            "Confusion"
+          ],
+          "score": 200.0
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 25.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29 (headbutt) (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Bellossom",
+      "evolved": "Bellossom",
+      "score": 217.7,
+      "best_moveset": [
+        "Petal Dance",
+        "Frustration",
+        "Return",
+        "Sleep Powder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Petal Dance",
+            "Frustration",
+            "Sleep Powder",
+            "Stun Spore"
+          ],
+          "score": 211.4
+        },
+        {
+          "moves": [
+            "Petal Dance",
+            "Return",
+            "Sleep Powder",
+            "Stun Spore"
+          ],
+          "score": 211.4
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 17.7
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Tyrogue",
+      "evolved": "Hitmonchan",
+      "score": 216.4,
+      "best_moveset": [
+        "Frustration",
+        "Ice Punch",
+        "Mach Punch",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Ice Punch",
+            "Mach Punch"
+          ],
+          "score": 216.4
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Ice Punch",
+            "Dynamic Punch"
+          ],
+          "score": 216.4
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 16.4
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Mt. Mortar (Karate King, requires Surf + Waterfall) (gift)",
+      "tier": "A"
+    },
+    {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 216.1,
+      "best_moveset": [
+        "Ice Punch",
+        "Blizzard",
+        "Frustration",
+        "Fire Blast"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Return",
+            "Fire Blast"
+          ],
+          "score": 216.1
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Frustration",
+            "Return"
+          ],
+          "score": 216.1
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Blizzard",
+          "score": 16.1
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Venonat",
+      "evolved": "Venomoth",
+      "score": 202.1,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Sleep Powder",
+        "Frustration",
+        "Psybeam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Sleep Powder",
+            "Return",
+            "Psybeam"
+          ],
+          "score": 202.1
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Sleep Powder",
+            "Frustration",
+            "Return"
+          ],
+          "score": 202.1
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 2.1
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest",
+      "tier": "A"
+    },
+    {
+      "species": "Dunsparce",
+      "evolved": "Dunsparce",
+      "score": 201.5,
+      "best_moveset": [
+        "Frustration",
+        "Thunder",
+        "Screech",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Thunder",
+            "Screech"
+          ],
+          "score": 201.5
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Screech",
+            "Iron Tail"
+          ],
+          "score": 201.5
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "Frustration",
+          "score": 1.5
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Dark Cave",
+      "tier": "A"
+    },
+    {
+      "species": "Ekans",
+      "evolved": "Arbok",
+      "score": 200.0,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Frustration",
+        "Screech",
+        "Bite"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Screech"
+          ],
+          "score": 200.0
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Leer"
+          ],
+          "score": 200.0
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 32",
+      "tier": "A"
+    },
+    {
+      "species": "Meowth",
+      "evolved": "Persian",
+      "score": 200.0,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Icy Wind",
+        "Screech"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Screech",
+            "Shadow Ball",
+            "Thunder"
+          ],
+          "score": 200.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Icy Wind",
+            "Shadow Ball",
+            "Thunder"
+          ],
+          "score": 157.5
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 38",
+      "tier": "A"
+    },
+    {
+      "species": "Sneasel",
+      "evolved": "Sneasel",
+      "score": 200.0,
+      "best_moveset": [
+        "Ice Punch",
+        "Frustration",
+        "Shadow Ball",
+        "Screech"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Frustration",
+            "Return",
+            "Shadow Ball"
+          ],
+          "score": 146.6
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Frustration",
+            "Blizzard",
+            "Shadow Ball"
+          ],
+          "score": 146.6
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ice Path",
+      "tier": "A"
+    },
+    {
+      "species": "Flareon",
+      "evolved": "Flareon",
+      "score": 196.3,
+      "best_moveset": [
+        "Fire Blast",
+        "Frustration",
+        "Return",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Growl",
+            "Iron Tail"
+          ],
+          "score": 196.3
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Shadow Ball",
+            "Iron Tail"
+          ],
+          "score": 181.7
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 96.3
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Psyduck",
+      "evolved": "Golduck",
+      "score": 193.9,
+      "best_moveset": [
+        "Ice Punch",
+        "Blizzard",
+        "Surf",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Surf",
+            "Return"
+          ],
+          "score": 193.9
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Surf",
+            "Strength"
+          ],
+          "score": 193.9
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 93.9
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kingdra_Lv40": {
           "best_move": "",
@@ -2341,108 +1814,47 @@
       "tier": "B"
     },
     {
-      "species": "Magnemite",
-      "evolved": "Magneton",
-      "score": 212.8,
+      "species": "Lickitung",
+      "evolved": "Lickitung",
+      "score": 192.5,
       "best_moveset": [
-        "Thunderbolt",
-        "Thunder Wave",
-        "Screech",
-        "Frustration"
+        "Ice Punch",
+        "Blizzard",
+        "Frustration",
+        "Fire Blast"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Thunder Wave",
-            "Frustration"
+            "Ice Punch",
+            "Blizzard",
+            "Return",
+            "Fire Blast"
           ],
-          "score": 212.8
+          "score": 192.5
         },
         {
           "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Thunder Wave",
-            "Return"
+            "Ice Punch",
+            "Blizzard",
+            "Frustration",
+            "Surf"
           ],
-          "score": 212.8
+          "score": 192.5
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 28.8
+          "best_move": "Blizzard",
+          "score": 100.0
         },
-        "Kingdra_Lv40": {
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 92.5
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 38",
-      "tier": "B"
-    },
-    {
-      "species": "Phanpy",
-      "evolved": "Donphan",
-      "score": 201.6,
-      "best_moveset": [
-        "Frustration",
-        "Growl",
-        "Rollout",
-        "Rock Smash"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 17.6
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "Route 46",
-      "tier": "B"
-    },
-    {
-      "species": "Pidgey",
-      "evolved": "Pidgeot",
-      "score": 192.8,
-      "best_moveset": [
-        "Frustration",
-        "Wing Attack",
-        "Thief",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Wing Attack",
-            "Fly"
-          ],
-          "score": 192.8
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Gust",
-            "Thief"
-          ],
-          "score": 192.8
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "Frustration",
-          "score": 8.8
         },
         "Kingdra_Lv40": {
           "best_move": "",
@@ -2450,18 +1862,18 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 29",
+      "first_route": "Route 44",
       "tier": "B"
     },
     {
-      "species": "Weedle",
-      "evolved": "Beedrill",
-      "score": 188.5,
+      "species": "Koffing",
+      "evolved": "Weezing",
+      "score": 190.8,
       "best_moveset": [
         "Sludge Bomb",
         "Frustration",
-        "Twineedle",
-        "Pursuit"
+        "Fire Blast",
+        "Thunder"
       ],
       "alt_movesets": [
         {
@@ -2469,24 +1881,32 @@
             "Sludge Bomb",
             "Frustration",
             "Return",
-            "Twineedle"
+            "Fire Blast"
           ],
-          "score": 188.5
+          "score": 190.8
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Pursuit"
+            "Fire Blast",
+            "Thunder"
           ],
-          "score": 188.5
+          "score": 190.8
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
           "best_move": "Sludge Bomb",
-          "score": 4.5
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 90.8
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kingdra_Lv40": {
           "best_move": "",
@@ -2494,43 +1914,259 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 30",
+      "first_route": "Burned Tower",
       "tier": "B"
     },
     {
-      "species": "Hoothoot",
-      "evolved": "Noctowl",
-      "score": 186.1,
+      "species": "Starmie",
+      "evolved": "Starmie",
+      "score": 186.0,
+      "best_moveset": [
+        "Blizzard",
+        "Surf",
+        "Frustration",
+        "Thunder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Icy Wind",
+            "Frustration"
+          ],
+          "score": 186.0
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Icy Wind",
+            "Return"
+          ],
+          "score": 186.0
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 86.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Cherrygrove City (good_rod) (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Machop",
+      "evolved": "Machoke",
+      "score": 182.4,
+      "best_moveset": [
+        "Cross Chop",
+        "Frustration",
+        "Ice Punch",
+        "Fire Blast"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Cross Chop",
+            "Vital Throw",
+            "Frustration",
+            "Ice Punch"
+          ],
+          "score": 182.4
+        },
+        {
+          "moves": [
+            "Cross Chop",
+            "Vital Throw",
+            "Return",
+            "Ice Punch"
+          ],
+          "score": 182.4
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Cross Chop",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Cross Chop",
+          "score": 82.4
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift)",
+      "tier": "B"
+    },
+    {
+      "species": "Totodile",
+      "evolved": "Feraligatr",
+      "score": 179.7,
+      "best_moveset": [
+        "Ice Punch",
+        "Blizzard",
+        "Surf",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Surf",
+            "Return"
+          ],
+          "score": 179.7
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Surf",
+            "Strength"
+          ],
+          "score": 179.7
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 79.7
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Starter",
+      "tier": "B"
+    },
+    {
+      "species": "Rattata",
+      "evolved": "Raticate",
+      "score": 178.9,
       "best_moveset": [
         "Frustration",
-        "Return",
-        "Hypnosis",
-        "Confusion"
+        "Blizzard",
+        "Shadow Ball",
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
-            "Reflect",
-            "Hypnosis",
-            "Confusion"
+            "Return",
+            "Blizzard",
+            "Shadow Ball"
           ],
-          "score": 171.1
+          "score": 178.9
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Reflect",
-            "Confusion"
+            "Icy Wind",
+            "Shadow Ball"
           ],
-          "score": 171.1
+          "score": 178.9
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
           "best_move": "Frustration",
-          "score": 2.1
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 78.9
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 29",
+      "tier": "B"
+    },
+    {
+      "species": "Poliwrath",
+      "evolved": "Poliwrath",
+      "score": 177.6,
+      "best_moveset": [
+        "Ice Punch",
+        "Blizzard",
+        "Surf",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Surf",
+            "Return"
+          ],
+          "score": 177.6
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Surf",
+            "Body Slam"
+          ],
+          "score": 177.6
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 77.6
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kingdra_Lv40": {
           "best_move": "",
@@ -2538,43 +2174,363 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 29",
+      "first_route": "Route 30 (stone)",
       "tier": "B"
     },
     {
-      "species": "Sunflora",
-      "evolved": "Sunflora",
-      "score": 184.8,
+      "species": "Chinchou",
+      "evolved": "Lanturn",
+      "score": 174.9,
       "best_moveset": [
-        "Frustration",
-        "Mega Drain",
-        "Sludge Bomb",
-        "Return"
+        "Surf",
+        "Thunder",
+        "Thunder Wave",
+        "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Mega Drain",
-            "Sludge Bomb",
-            "Hyper Beam"
+            "Surf",
+            "Thunder",
+            "Thunder Wave",
+            "Return"
           ],
-          "score": 184.8
+          "score": 174.9
         },
         {
           "moves": [
-            "Return",
-            "Mega Drain",
-            "Sludge Bomb",
-            "Hyper Beam"
+            "Surf",
+            "Spark",
+            "Thunder Wave",
+            "Frustration"
           ],
-          "score": 184.8
+          "score": 174.9
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
           "best_move": "Frustration",
-          "score": 0.8
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 74.9
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod)",
+      "tier": "B"
+    },
+    {
+      "species": "Oddish",
+      "evolved": "Gloom",
+      "score": 173.3,
+      "best_moveset": [
+        "Petal Dance",
+        "Sludge Bomb",
+        "Frustration",
+        "Sleep Powder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Petal Dance",
+            "Sludge Bomb",
+            "Return",
+            "Sleep Powder"
+          ],
+          "score": 173.3
+        },
+        {
+          "moves": [
+            "Petal Dance",
+            "Sludge Bomb",
+            "Frustration",
+            "Stun Spore"
+          ],
+          "score": 168.4
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 73.3
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest",
+      "tier": "B"
+    },
+    {
+      "species": "Sentret",
+      "evolved": "Furret",
+      "score": 173.2,
+      "best_moveset": [
+        "Frustration",
+        "Ice Punch",
+        "Shadow Ball",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Ice Punch",
+            "Shadow Ball"
+          ],
+          "score": 173.2
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Sunny Day",
+            "Shadow Ball",
+            "Iron Tail"
+          ],
+          "score": 173.2
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 73.2
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 29",
+      "tier": "B"
+    },
+    {
+      "species": "Spinarak",
+      "evolved": "Ariados",
+      "score": 170.8,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Frustration",
+        "Scary Face",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Scary Face"
+          ],
+          "score": 170.8
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Sunny Day"
+          ],
+          "score": 170.8
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 70.8
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "B"
+    },
+    {
+      "species": "Spearow",
+      "evolved": "Fearow",
+      "score": 166.3,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Drill Peck",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Drill Peck",
+            "Growl",
+            "Sunny Day"
+          ],
+          "score": 144.2
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Drill Peck",
+            "Growl"
+          ],
+          "score": 144.2
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 66.3
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
+      "tier": "B"
+    },
+    {
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 163.5,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Frustration",
+        "Sleep Powder",
+        "Razor Leaf"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Sleep Powder"
+          ],
+          "score": 163.5
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Return",
+            "Sleep Powder",
+            "Razor Leaf"
+          ],
+          "score": 163.5
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 63.5
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 31",
+      "tier": "B"
+    },
+    {
+      "species": "Nidoqueen",
+      "evolved": "Nidoqueen",
+      "score": 160.3,
+      "best_moveset": [
+        "Ice Punch",
+        "Blizzard",
+        "Frustration",
+        "Fire Blast"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Return",
+            "Fire Blast"
+          ],
+          "score": 160.3
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Frustration",
+            "Surf"
+          ],
+          "score": 160.3
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 60.3
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
         },
         "Kingdra_Lv40": {
           "best_move": "",
@@ -2586,9 +2542,269 @@
       "tier": "B"
     },
     {
+      "species": "Pidgey",
+      "evolved": "Pidgeot",
+      "score": 159.9,
+      "best_moveset": [
+        "Frustration",
+        "Wing Attack",
+        "Sand Attack",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Wing Attack",
+            "Sand Attack"
+          ],
+          "score": 159.9
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Wing Attack",
+            "Fly"
+          ],
+          "score": 159.9
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 59.9
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29",
+      "tier": "B"
+    },
+    {
+      "species": "Magikarp",
+      "evolved": "Gyarados",
+      "score": 157.9,
+      "best_moveset": [
+        "Frustration",
+        "Blizzard",
+        "Surf",
+        "Twister"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Blizzard",
+            "Surf"
+          ],
+          "score": 157.9
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Blizzard",
+            "Hydro Pump"
+          ],
+          "score": 157.9
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 57.9
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "New Bark Town (old_rod)",
+      "tier": "B"
+    },
+    {
+      "species": "Zubat",
+      "evolved": "Golbat",
+      "score": 157.8,
+      "best_moveset": [
+        "Frustration",
+        "Wing Attack",
+        "Screech",
+        "Bite"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Wing Attack",
+            "Screech"
+          ],
+          "score": 157.8
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Wing Attack",
+            "Bite"
+          ],
+          "score": 123.6
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 57.8
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "B"
+    },
+    {
+      "species": "Dodrio",
+      "evolved": "Dodrio",
+      "score": 156.8,
+      "best_moveset": [
+        "Frustration",
+        "Drill Peck",
+        "Growl",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Drill Peck",
+            "Growl"
+          ],
+          "score": 156.8
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Drill Peck",
+            "Sunny Day"
+          ],
+          "score": 156.8
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 56.8
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Blackthorn City (trade a female Dragonair) (gift)",
+      "tier": "B"
+    },
+    {
+      "species": "Mantine",
+      "evolved": "Mantine",
+      "score": 156.6,
+      "best_moveset": [
+        "Blizzard",
+        "Surf",
+        "Frustration",
+        "Wing Attack"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Icy Wind",
+            "Frustration"
+          ],
+          "score": 156.6
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Icy Wind",
+            "Return"
+          ],
+          "score": 156.6
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 56.6
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 41 (surf)",
+      "tier": "B"
+    },
+    {
       "species": "Aipom",
       "evolved": "Aipom",
-      "score": 184.0,
+      "score": 156.4,
       "best_moveset": [
         "Frustration",
         "Ice Punch",
@@ -2603,7 +2819,7 @@
             "Ice Punch",
             "Screech"
           ],
-          "score": 184.0
+          "score": 156.4
         },
         {
           "moves": [
@@ -2612,11 +2828,19 @@
             "Shadow Ball",
             "Screech"
           ],
-          "score": 184.0
+          "score": 156.4
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 56.4
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -2630,81 +2854,45 @@
       "tier": "B"
     },
     {
-      "species": "Spearow",
-      "evolved": "Fearow",
-      "score": 184.0,
+      "species": "Ledyba",
+      "evolved": "Ledian",
+      "score": 156.2,
       "best_moveset": [
-        "Frustration",
-        "Drill Peck",
-        "Growl",
-        "Leer"
+        "Ice Punch",
+        "Reflect",
+        "Light Screen",
+        "Thunder Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
-            "Drill Peck",
-            "Leer"
+            "Ice Punch",
+            "Light Screen",
+            "Thunder Punch",
+            "Frustration"
           ],
-          "score": 184.0
+          "score": 131.8
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
-            "Drill Peck",
-            "Growl"
+            "Ice Punch",
+            "Light Screen",
+            "Thunder Punch",
+            "Return"
           ],
-          "score": 170.4
+          "score": 131.8
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Ice Punch",
+          "score": 100.0
         },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "B"
-    },
-    {
-      "species": "Zubat",
-      "evolved": "Golbat",
-      "score": 184.0,
-      "best_moveset": [
-        "Frustration",
-        "Wing Attack",
-        "Screech",
-        "Bite"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Wing Attack",
-            "Screech"
-          ],
-          "score": 184.0
+        "Dragonair #2_Lv37": {
+          "best_move": "Ice Punch",
+          "score": 56.2
         },
-        {
-          "moves": [
-            "Return",
-            "Wing Attack",
-            "Screech",
-            "Bite"
-          ],
-          "score": 184.0
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -2718,37 +2906,357 @@
       "tier": "B"
     },
     {
-      "species": "Magikarp",
-      "evolved": "Gyarados",
-      "score": 184.0,
+      "species": "Jolteon",
+      "evolved": "Jolteon",
+      "score": 154.5,
       "best_moveset": [
-        "Ice Beam",
+        "Thunder",
+        "Bite",
         "Frustration",
-        "Surf",
-        "Leer"
+        "Tail Whip"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
+            "Thunder",
+            "Bite",
             "Frustration",
-            "Surf",
-            "Twister"
+            "Growl"
           ],
-          "score": 176.9
+          "score": 138.7
         },
         {
           "moves": [
-            "Ice Beam",
-            "Frustration",
+            "Thunder",
+            "Bite",
             "Return",
-            "Surf"
+            "Growl"
           ],
-          "score": 176.9
+          "score": 138.7
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 54.5
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Swinub",
+      "evolved": "Piloswine",
+      "score": 154.5,
+      "best_moveset": [
+        "Blizzard",
+        "Frustration",
+        "Rain Dance",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Icy Wind",
+            "Frustration",
+            "Return"
+          ],
+          "score": 154.5
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Frustration",
+            "Return",
+            "Powder Snow"
+          ],
+          "score": 154.5
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 54.5
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ice Path",
+      "tier": "B"
+    },
+    {
+      "species": "Sunflora",
+      "evolved": "Sunflora",
+      "score": 152.8,
+      "best_moveset": [
+        "Frustration",
+        "Mega Drain",
+        "Sludge Bomb",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mega Drain",
+            "Sludge Bomb"
+          ],
+          "score": 152.8
+        },
+        {
+          "moves": [
+            "Return",
+            "Mega Drain",
+            "Sludge Bomb",
+            "Sunny Day"
+          ],
+          "score": 152.8
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 52.8
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "National Park (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Goldeen",
+      "evolved": "Seaking",
+      "score": 152.6,
+      "best_moveset": [
+        "Blizzard",
+        "Frustration",
+        "Surf",
+        "Tail Whip"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Frustration",
+            "Return",
+            "Surf"
+          ],
+          "score": 152.6
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Frustration",
+            "Return",
+            "Waterfall"
+          ],
+          "score": 152.6
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 52.6
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Dark Cave (old_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Weedle",
+      "evolved": "Beedrill",
+      "score": 151.9,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Frustration",
+        "Sunny Day",
+        "Twineedle"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Sunny Day"
+          ],
+          "score": 151.9
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Twineedle"
+          ],
+          "score": 151.9
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Sludge Bomb",
+          "score": 51.9
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "C"
+    },
+    {
+      "species": "Hoothoot",
+      "evolved": "Noctowl",
+      "score": 151.6,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Hypnosis",
+        "Confusion"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Reflect",
+            "Hypnosis",
+            "Confusion"
+          ],
+          "score": 146.8
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Reflect",
+            "Confusion"
+          ],
+          "score": 146.8
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 51.6
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29",
+      "tier": "C"
+    },
+    {
+      "species": "Nidoking",
+      "evolved": "Nidoking",
+      "score": 146.4,
+      "best_moveset": [
+        "Ice Punch",
+        "Blizzard",
+        "Frustration",
+        "Fire Blast"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Return",
+            "Fire Blast"
+          ],
+          "score": 146.4
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Frustration",
+            "Surf"
+          ],
+          "score": 146.4
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 46.4
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -2758,129 +3266,205 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "New Bark Town (old_rod)",
-      "tier": "B"
+      "first_route": "National Park (stone)",
+      "tier": "C"
     },
     {
-      "species": "Jolteon",
-      "evolved": "Jolteon",
-      "score": 184.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Frustration",
-        "Bite",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Frustration",
-            "Growl"
-          ],
-          "score": 184.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Return",
-            "Growl"
-          ],
-          "score": 184.0
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Goldenrod City (Bill's house) (gift) (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Krabby",
-      "evolved": "Kingler",
-      "score": 184.0,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Surf",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Surf"
-          ],
-          "score": 162.3
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Blizzard"
-          ],
-          "score": 162.3
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "New Bark Town (old_rod)",
-      "tier": "B"
-    },
-    {
-      "species": "Ledyba",
-      "evolved": "Ledian",
-      "score": 184.0,
+      "species": "Abra",
+      "evolved": "Kadabra",
+      "score": 144.9,
       "best_moveset": [
         "Ice Punch",
-        "Light Screen",
-        "Reflect",
+        "Psychic",
+        "Fire Punch",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Future Sight",
+            "Fire Punch",
+            "Thunder Punch"
+          ],
+          "score": 144.9
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Psychic",
+            "Fire Punch",
+            "Rain Dance"
+          ],
+          "score": 144.9
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Ice Punch",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Ice Punch",
+          "score": 44.9
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "C"
+    },
+    {
+      "species": "Cloyster",
+      "evolved": "Cloyster",
+      "score": 144.7,
+      "best_moveset": [
+        "Blizzard",
+        "Surf",
+        "Frustration",
+        "Rain Dance"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Aurora Beam",
+            "Surf",
+            "Frustration"
+          ],
+          "score": 144.7
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Aurora Beam",
+            "Surf",
+            "Return"
+          ],
+          "score": 144.7
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 44.7
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod) (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Marill",
+      "evolved": "Azumarill",
+      "score": 142.8,
+      "best_moveset": [
+        "Ice Punch",
+        "Blizzard",
+        "Surf",
         "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ice Punch",
-            "Light Screen",
-            "Reflect",
+            "Blizzard",
+            "Surf",
             "Return"
           ],
-          "score": 184.0
+          "score": 142.8
         },
         {
           "moves": [
             "Ice Punch",
-            "Light Screen",
-            "Frustration",
-            "Return"
+            "Blizzard",
+            "Surf",
+            "Double-Edge"
           ],
-          "score": 155.8
+          "score": 142.8
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 42.8
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 42",
+      "tier": "C"
+    },
+    {
+      "species": "Pineco",
+      "evolved": "Forretress",
+      "score": 134.4,
+      "best_moveset": [
+        "Frustration",
+        "Sunny Day",
+        "Attract",
+        "Rollout"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Sunny Day",
+            "Rollout"
+          ],
+          "score": 134.4
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Attract",
+            "Rollout"
+          ],
+          "score": 134.4
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 34.4
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -2890,41 +3474,361 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 30",
-      "tier": "B"
+      "first_route": "Route 29 (headbutt)",
+      "tier": "C"
     },
     {
-      "species": "Nidoran♀",
-      "evolved": "Nidorina",
-      "score": 183.1,
+      "species": "Voltorb",
+      "evolved": "Electrode",
+      "score": 130.3,
       "best_moveset": [
-        "Ice Beam",
+        "Thunder",
+        "Screech",
         "Frustration",
-        "Thunderbolt",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunder",
+            "Light Screen",
+            "Screech",
+            "Frustration"
+          ],
+          "score": 128.8
+        },
+        {
+          "moves": [
+            "Thunder",
+            "Light Screen",
+            "Screech",
+            "Return"
+          ],
+          "score": 128.8
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 30.3
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Olivine City (trade Krabby) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Farfetch'd",
+      "evolved": "Farfetch'd",
+      "score": 125.6,
+      "best_moveset": [
+        "Frustration",
+        "Swords Dance",
+        "Fly",
         "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Blizzard",
             "Frustration",
-            "Thunderbolt"
+            "Return",
+            "Swords Dance",
+            "Fly"
           ],
-          "score": 183.1
+          "score": 125.6
         },
         {
           "moves": [
-            "Ice Beam",
-            "Blizzard",
+            "Frustration",
             "Return",
-            "Thunderbolt"
+            "Swords Dance",
+            "Iron Tail"
           ],
-          "score": 183.1
+          "score": 125.6
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 25.6
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 43",
+      "tier": "C"
+    },
+    {
+      "species": "Natu",
+      "evolved": "Xatu",
+      "score": 125.3,
+      "best_moveset": [
+        "Future Sight",
+        "Frustration",
+        "Fly",
+        "Confuse Ray"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Future Sight",
+            "Frustration",
+            "Return",
+            "Fly"
+          ],
+          "score": 125.3
+        },
+        {
+          "moves": [
+            "Future Sight",
+            "Frustration",
+            "Return",
+            "Confuse Ray"
+          ],
+          "score": 125.3
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Future Sight",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Future Sight",
+          "score": 25.3
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ruins of Alph Outside",
+      "tier": "C"
+    },
+    {
+      "species": "Arcanine",
+      "evolved": "Arcanine",
+      "score": 124.7,
+      "best_moveset": [
+        "Fire Blast",
+        "Frustration",
+        "Iron Tail",
+        "Bite"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Return",
+            "Iron Tail"
+          ],
+          "score": 124.7
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Return",
+            "Bite"
+          ],
+          "score": 124.7
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 24.7
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 35 (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Horsea",
+      "evolved": "Seadra",
+      "score": 124.6,
+      "best_moveset": [
+        "Blizzard",
+        "Surf",
+        "Twister",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Twister",
+            "Icy Wind"
+          ],
+          "score": 124.6
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Twister",
+            "Return"
+          ],
+          "score": 124.6
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 24.6
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Whirl Islands (good_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Delibird",
+      "evolved": "Delibird",
+      "score": 120.6,
+      "best_moveset": [
+        "Blizzard",
+        "Frustration",
+        "Fly",
+        "Rain Dance"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Icy Wind",
+            "Frustration",
+            "Fly"
+          ],
+          "score": 120.6
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Icy Wind",
+            "Return",
+            "Fly"
+          ],
+          "score": 120.6
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 20.6
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ice Path",
+      "tier": "C"
+    },
+    {
+      "species": "Nidoran F",
+      "evolved": "Nidorina",
+      "score": 120.5,
+      "best_moveset": [
+        "Blizzard",
+        "Frustration",
+        "Thunder",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Frustration",
+            "Return",
+            "Thunder"
+          ],
+          "score": 120.5
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Frustration",
+            "Return",
+            "Iron Tail"
+          ],
+          "score": 120.5
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 20.5
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -2935,40 +3839,100 @@
       },
       "variants_tested": 6,
       "first_route": "National Park",
-      "tier": "B"
+      "tier": "C"
     },
     {
-      "species": "Corsola",
-      "evolved": "Corsola",
-      "score": 181.9,
+      "species": "Krabby",
+      "evolved": "Kingler",
+      "score": 119.2,
       "best_moveset": [
-        "Ice Beam",
-        "Surf",
         "Frustration",
-        "Rollout"
+        "Blizzard",
+        "Surf",
+        "Rain Dance"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Surf",
             "Frustration",
-            "Return"
+            "Return",
+            "Blizzard",
+            "Surf"
           ],
-          "score": 181.9
+          "score": 119.2
         },
         {
           "moves": [
-            "Ice Beam",
-            "Surf",
+            "Frustration",
             "Return",
-            "Rollout"
+            "Blizzard",
+            "Rain Dance"
           ],
-          "score": 181.9
+          "score": 119.2
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 19.2
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (old_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Eevee",
+      "evolved": "Eevee",
+      "score": 117.5,
+      "best_moveset": [
+        "Frustration",
+        "Shadow Ball",
+        "Iron Tail",
+        "Bite"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Shadow Ball",
+            "Iron Tail"
+          ],
+          "score": 117.5
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Shadow Ball",
+            "Bite"
+          ],
+          "score": 117.5
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 17.5
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -2978,13 +3942,585 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "New Bark Town (good_rod)",
-      "tier": "B"
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Exeggcute",
+      "evolved": "Exeggcute",
+      "score": 113.6,
+      "best_moveset": [
+        "Reflect",
+        "Leech Seed",
+        "Confusion",
+        "Sleep Powder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Reflect",
+            "Leech Seed",
+            "Confusion",
+            "Frustration"
+          ],
+          "score": 100.0
+        },
+        {
+          "moves": [
+            "Reflect",
+            "Leech Seed",
+            "Confusion",
+            "Return"
+          ],
+          "score": 100.0
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Confusion",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Confusion",
+          "score": 13.6
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29 (headbutt)",
+      "tier": "C"
+    },
+    {
+      "species": "Nidoran M",
+      "evolved": "Nidorino",
+      "score": 111.4,
+      "best_moveset": [
+        "Blizzard",
+        "Frustration",
+        "Iron Tail",
+        "Thunder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Frustration",
+            "Return",
+            "Iron Tail"
+          ],
+          "score": 111.4
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Frustration",
+            "Return",
+            "Thunder"
+          ],
+          "score": 111.4
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 11.4
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park",
+      "tier": "C"
+    },
+    {
+      "species": "Staryu",
+      "evolved": "Staryu",
+      "score": 102.7,
+      "best_moveset": [
+        "Blizzard",
+        "Surf",
+        "Thunder",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Icy Wind",
+            "Thunder"
+          ],
+          "score": 102.7
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Icy Wind",
+            "Frustration"
+          ],
+          "score": 102.7
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Blizzard",
+          "score": 2.7
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Cherrygrove City (good_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Corsola",
+      "evolved": "Corsola",
+      "score": 100.5,
+      "best_moveset": [
+        "Surf",
+        "Frustration",
+        "Rain Dance",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Frustration",
+            "Return",
+            "Rain Dance"
+          ],
+          "score": 100.5
+        },
+        {
+          "moves": [
+            "Surf",
+            "Frustration",
+            "Return",
+            "Sunny Day"
+          ],
+          "score": 100.5
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "Frustration",
+          "score": 0.5
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (good_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Caterpie",
+      "evolved": "Butterfree",
+      "score": 100.0,
+      "best_moveset": [
+        "Sleep Powder",
+        "Psybeam",
+        "Stun Spore",
+        "Poison Powder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sleep Powder",
+            "Psybeam",
+            "Stun Spore",
+            "Frustration"
+          ],
+          "score": 100.0
+        },
+        {
+          "moves": [
+            "Sleep Powder",
+            "Psybeam",
+            "Stun Spore",
+            "Return"
+          ],
+          "score": 100.0
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Psybeam",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "C"
+    },
+    {
+      "species": "Dratini",
+      "evolved": "Dragonair",
+      "score": 100.0,
+      "best_moveset": [
+        "Twister",
+        "Blizzard",
+        "Frustration",
+        "Thunder Wave"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Twister",
+            "Dragon Rage",
+            "Blizzard",
+            "Thunder Wave"
+          ],
+          "score": 100.0
+        },
+        {
+          "moves": [
+            "Twister",
+            "Blizzard",
+            "Return",
+            "Thunder Wave"
+          ],
+          "score": 100.0
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Dragon's Den (good_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Magnemite",
+      "evolved": "Magneton",
+      "score": 100.0,
+      "best_moveset": [
+        "Thunder",
+        "Thunder Wave",
+        "Screech",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunder",
+            "Thunder Wave",
+            "Screech",
+            "Return"
+          ],
+          "score": 100.0
+        },
+        {
+          "moves": [
+            "Thunder",
+            "Thunder Wave",
+            "Thunder Shock",
+            "Frustration"
+          ],
+          "score": 100.0
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Thunder",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 38",
+      "tier": "C"
+    },
+    {
+      "species": "Togepi",
+      "evolved": "Togepi",
+      "score": 100.0,
+      "best_moveset": [
+        "Fire Blast",
+        "Encore",
+        "Double-Edge",
+        "Charm"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Encore",
+            "Frustration",
+            "Charm"
+          ],
+          "score": 87.2
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Encore",
+            "Frustration",
+            "Return"
+          ],
+          "score": 87.2
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Double-Edge",
+          "score": 100.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Violet City Pokemon Center (Elm's aide, after Falkner) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Poliwag",
+      "evolved": "Poliwhirl",
+      "score": 98.1,
+      "best_moveset": [
+        "Ice Punch",
+        "Blizzard",
+        "Surf",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Surf",
+            "Return"
+          ],
+          "score": 98.1
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Surf",
+            "Body Slam"
+          ],
+          "score": 98.1
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 98.1
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "C"
+    },
+    {
+      "species": "Phanpy",
+      "evolved": "Donphan",
+      "score": 96.6,
+      "best_moveset": [
+        "Frustration",
+        "Growl",
+        "Sunny Day",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Growl",
+            "Sunny Day"
+          ],
+          "score": 96.6
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Growl",
+            "Attract"
+          ],
+          "score": 96.6
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 96.6
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
+      "tier": "C"
+    },
+    {
+      "species": "Cyndaquil",
+      "evolved": "Typhlosion",
+      "score": 86.9,
+      "best_moveset": [
+        "Fire Blast",
+        "Frustration",
+        "Thunder Punch",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Fire Punch",
+            "Frustration",
+            "Thunder Punch"
+          ],
+          "score": 86.9
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Fire Punch",
+            "Return",
+            "Thunder Punch"
+          ],
+          "score": 86.9
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 86.9
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Starter",
+      "tier": "C"
     },
     {
       "species": "Tangela",
       "evolved": "Tangela",
-      "score": 181.8,
+      "score": 78.3,
       "best_moveset": [
         "Sleep Powder",
         "Stun Spore",
@@ -2999,20 +4535,28 @@
             "Mega Drain",
             "Return"
           ],
-          "score": 181.8
+          "score": 78.3
         },
         {
           "moves": [
             "Sleep Powder",
-            "Stun Spore",
+            "Mega Drain",
             "Frustration",
-            "Vine Whip"
+            "Sludge Bomb"
           ],
-          "score": 181.8
+          "score": 58.7
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 78.3
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -3023,526 +4567,17 @@
       },
       "variants_tested": 5,
       "first_route": "Route 44",
-      "tier": "B"
-    },
-    {
-      "species": "Abra",
-      "evolved": "Kadabra",
-      "score": 180.6,
-      "best_moveset": [
-        "Ice Punch",
-        "Psychic",
-        "Fire Punch",
-        "Thief"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Punch",
-            "Future Sight",
-            "Psybeam",
-            "Fire Punch"
-          ],
-          "score": 180.6
-        },
-        {
-          "moves": [
-            "Ice Punch",
-            "Psychic",
-            "Fire Punch",
-            "Frustration"
-          ],
-          "score": 180.6
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "B"
-    },
-    {
-      "species": "Horsea",
-      "evolved": "Seadra",
-      "score": 180.6,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Twister",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Twister"
-          ],
-          "score": 180.6
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Twister",
-            "Waterfall"
-          ],
-          "score": 180.6
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Whirl Islands (good_rod)",
-      "tier": "B"
-    },
-    {
-      "species": "Pineco",
-      "evolved": "Forretress",
-      "score": 179.2,
-      "best_moveset": [
-        "Frustration",
-        "Rollout",
-        "Rock Smash",
-        "Return"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "Route 29 (headbutt)",
-      "tier": "B"
-    },
-    {
-      "species": "Nidoran♂",
-      "evolved": "Nidorino",
-      "score": 169.3,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
-        "Thunderbolt",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Thunderbolt"
-          ],
-          "score": 169.3
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Return",
-            "Thunderbolt"
-          ],
-          "score": 169.3
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park",
-      "tier": "B"
-    },
-    {
-      "species": "Farfetch'd",
-      "evolved": "Farfetch'd",
-      "score": 168.6,
-      "best_moveset": [
-        "Frustration",
-        "Swords Dance",
-        "Iron Tail",
-        "Peck"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Swords Dance",
-            "Iron Tail"
-          ],
-          "score": 168.6
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Swords Dance",
-            "Peck"
-          ],
-          "score": 168.6
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 43",
-      "tier": "B"
-    },
-    {
-      "species": "Cyndaquil",
-      "evolved": "Typhlosion",
-      "score": 159.3,
-      "best_moveset": [
-        "Flamethrower",
-        "Frustration",
-        "Iron Tail",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Return"
-          ],
-          "score": 136.9
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Hyper Beam"
-          ],
-          "score": 136.9
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "B"
-    },
-    {
-      "species": "Eevee",
-      "evolved": "Eevee",
-      "score": 158.3,
-      "best_moveset": [
-        "Frustration",
-        "Shadow Ball",
-        "Iron Tail",
-        "Bite"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Shadow Ball",
-            "Iron Tail"
-          ],
-          "score": 158.3
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Shadow Ball",
-            "Bite"
-          ],
-          "score": 158.3
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house) (gift)",
-      "tier": "B"
-    },
-    {
-      "species": "Delibird",
-      "evolved": "Delibird",
-      "score": 153.9,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
-        "Fly",
-        "Thief"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Fly"
-          ],
-          "score": 153.9
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Return",
-            "Fly"
-          ],
-          "score": 153.9
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Ice Path",
-      "tier": "C"
-    },
-    {
-      "species": "Natu",
-      "evolved": "Xatu",
-      "score": 147.7,
-      "best_moveset": [
-        "Future Sight",
-        "Frustration",
-        "Peck",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Future Sight",
-            "Frustration",
-            "Return",
-            "Peck"
-          ],
-          "score": 147.7
-        },
-        {
-          "moves": [
-            "Future Sight",
-            "Frustration",
-            "Return",
-            "Leer"
-          ],
-          "score": 147.7
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ruins of Alph Outside",
-      "tier": "C"
-    },
-    {
-      "species": "Poliwag",
-      "evolved": "Poliwhirl",
-      "score": 142.8,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Hypnosis"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Frustration"
-          ],
-          "score": 139.5
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Return"
-          ],
-          "score": 139.5
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30",
-      "tier": "C"
-    },
-    {
-      "species": "Staryu",
-      "evolved": "Staryu",
-      "score": 136.8,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Thunderbolt",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Thunderbolt"
-          ],
-          "score": 136.8
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Waterfall",
-            "Thunderbolt"
-          ],
-          "score": 136.8
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "New Bark Town (good_rod)",
-      "tier": "C"
-    },
-    {
-      "species": "Voltorb",
-      "evolved": "Electrode",
-      "score": 129.9,
-      "best_moveset": [
-        "Thunderbolt",
-        "Light Screen",
-        "Screech",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Light Screen",
-            "Frustration"
-          ],
-          "score": 129.9
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Light Screen",
-            "Return"
-          ],
-          "score": 129.9
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Olivine City (trade Krabby) (gift)",
-      "tier": "C"
+      "tier": "F"
     },
     {
       "species": "Sudowoodo",
       "evolved": "Sudowoodo",
-      "score": 115.5,
+      "score": 76.4,
       "best_moveset": [
         "Frustration",
         "Rock Slide",
         "Ice Punch",
-        "Dig"
+        "Low Kick"
       ],
       "alt_movesets": [
         {
@@ -3552,20 +4587,28 @@
             "Rock Slide",
             "Ice Punch"
           ],
-          "score": 115.5
+          "score": 76.4
         },
         {
           "moves": [
             "Frustration",
             "Return",
             "Rock Slide",
-            "Dig"
+            "Low Kick"
           ],
-          "score": 115.5
+          "score": 76.4
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 76.4
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -3576,84 +4619,48 @@
       },
       "variants_tested": 6,
       "first_route": "Route 36 (Squirtbottle from Goldenrod Flower Shop) (gift)",
-      "tier": "C"
+      "tier": "F"
     },
     {
-      "species": "Jigglypuff",
-      "evolved": "Jigglypuff",
-      "score": 109.0,
+      "species": "Yanma",
+      "evolved": "Yanma",
+      "score": 73.2,
       "best_moveset": [
-        "Ice Beam",
         "Frustration",
-        "Thunderbolt",
-        "Flamethrower"
+        "Wing Attack",
+        "Double Team",
+        "Sunny Day"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Blizzard",
             "Frustration",
-            "Return"
+            "Return",
+            "Wing Attack",
+            "Double Team"
           ],
-          "score": 109.0
+          "score": 73.2
         },
         {
           "moves": [
-            "Ice Beam",
-            "Blizzard",
             "Frustration",
-            "Thunderbolt"
+            "Return",
+            "Wing Attack",
+            "Sunny Day"
           ],
-          "score": 109.0
+          "score": 73.2
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 73.2
+        },
+        "Dragonair #2_Lv37": {
           "best_move": "",
           "score": 0.0
         },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "C"
-    },
-    {
-      "species": "Caterpie",
-      "evolved": "Butterfree",
-      "score": 105.7,
-      "best_moveset": [
-        "Sleep Powder",
-        "Stun Spore",
-        "Psybeam",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sleep Powder",
-            "Stun Spore",
-            "Psybeam",
-            "Return"
-          ],
-          "score": 105.7
-        },
-        {
-          "moves": [
-            "Sleep Powder",
-            "Psybeam",
-            "Frustration",
-            "Return"
-          ],
-          "score": 102.9
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -3663,41 +4670,49 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 30",
-      "tier": "C"
+      "first_route": "Route 35",
+      "tier": "F"
     },
     {
       "species": "Gastly",
       "evolved": "Haunter",
-      "score": 101.0,
+      "score": 70.4,
       "best_moveset": [
-        "Thunderbolt",
+        "Thunder",
         "Hypnosis",
         "Shadow Ball",
-        "Frustration"
+        "Confuse Ray"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
             "Thunder",
             "Hypnosis",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Frustration"
           ],
-          "score": 101.0
+          "score": 70.4
         },
         {
           "moves": [
-            "Thunderbolt",
+            "Thunder",
             "Hypnosis",
             "Shadow Ball",
             "Return"
           ],
-          "score": 101.0
+          "score": 70.4
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Shadow Ball",
+          "score": 70.4
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -3708,105 +4723,17 @@
       },
       "variants_tested": 5,
       "first_route": "Route 31",
-      "tier": "C"
-    },
-    {
-      "species": "Togepi",
-      "evolved": "Togepi",
-      "score": 98.4,
-      "best_moveset": [
-        "Flamethrower",
-        "Fire Blast",
-        "Encore",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Encore",
-            "Return"
-          ],
-          "score": 98.4
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Encore",
-            "Frustration",
-            "Return"
-          ],
-          "score": 98.4
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Violet City (Elm's Aide, Mystery Egg) (gift)",
-      "tier": "C"
-    },
-    {
-      "species": "Yanma",
-      "evolved": "Yanma",
-      "score": 94.4,
-      "best_moveset": [
-        "Frustration",
-        "Wing Attack",
-        "Thief",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Wing Attack",
-            "Thief",
-            "Quick Attack",
-            "Snore"
-          ],
-          "score": 87.8
-        },
-        {
-          "moves": [
-            "Wing Attack",
-            "Thief",
-            "Quick Attack",
-            "Swift"
-          ],
-          "score": 87.8
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 35",
-      "tier": "C"
+      "tier": "F"
     },
     {
       "species": "Sandshrew",
       "evolved": "Sandslash",
-      "score": 91.8,
+      "score": 69.5,
       "best_moveset": [
         "Frustration",
         "Iron Tail",
         "Dig",
-        "Rollout"
+        "Sand Attack"
       ],
       "alt_movesets": [
         {
@@ -3816,20 +4743,80 @@
             "Iron Tail",
             "Dig"
           ],
-          "score": 91.8
+          "score": 69.5
         },
         {
           "moves": [
-            "Frustration",
-            "Hyper Beam",
+            "Headbutt",
+            "Slash",
             "Iron Tail",
             "Dig"
           ],
-          "score": 91.8
+          "score": 51.1
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 69.5
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 4,
+      "first_route": "Union Cave",
+      "tier": "F"
+    },
+    {
+      "species": "Cubone",
+      "evolved": "Marowak",
+      "score": 68.6,
+      "best_moveset": [
+        "Blizzard",
+        "Frustration",
+        "Bone Club",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Frustration",
+            "Return",
+            "Bone Club"
+          ],
+          "score": 68.6
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Frustration",
+            "Return",
+            "Bonemerang"
+          ],
+          "score": 68.6
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 68.6
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -3839,18 +4826,70 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Union Cave",
-      "tier": "C"
+      "first_route": "Goldenrod Game Corner (800 coins) (gift)",
+      "tier": "F"
+    },
+    {
+      "species": "Jigglypuff",
+      "evolved": "Jigglypuff",
+      "score": 67.8,
+      "best_moveset": [
+        "Ice Punch",
+        "Blizzard",
+        "Frustration",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Frustration",
+            "Fire Blast"
+          ],
+          "score": 67.8
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Return",
+            "Fire Blast"
+          ],
+          "score": 67.8
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 67.8
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "F"
     },
     {
       "species": "Golem",
       "evolved": "Golem",
-      "score": 89.1,
+      "score": 64.7,
       "best_moveset": [
         "Earthquake",
         "Frustration",
         "Rock Throw",
-        "Flamethrower"
+        "Fire Blast"
       ],
       "alt_movesets": [
         {
@@ -3860,20 +4899,28 @@
             "Return",
             "Rock Throw"
           ],
-          "score": 89.1
+          "score": 64.7
         },
         {
           "moves": [
             "Earthquake",
             "Frustration",
             "Return",
-            "Flamethrower"
+            "Fire Blast"
           ],
-          "score": 89.1
+          "score": 64.7
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Earthquake",
+          "score": 64.7
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -3884,61 +4931,17 @@
       },
       "variants_tested": 6,
       "first_route": "Route 46 (trade)",
-      "tier": "C"
-    },
-    {
-      "species": "Growlithe",
-      "evolved": "Growlithe",
-      "score": 79.3,
-      "best_moveset": [
-        "Flamethrower",
-        "Frustration",
-        "Leer",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Frustration",
-            "Bite",
-            "Iron Tail"
-          ],
-          "score": 52.9
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Return"
-          ],
-          "score": 52.9
-        }
-      ],
-      "per_boss_mon": {
-        "Dragonair_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Kingdra_Lv40": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 35",
-      "tier": "C"
+      "tier": "F"
     },
     {
       "species": "Shuckle",
       "evolved": "Shuckle",
-      "score": 66.0,
+      "score": 48.0,
       "best_moveset": [
         "Frustration",
         "Encore",
         "Sludge Bomb",
-        "Rollout"
+        "Sunny Day"
       ],
       "alt_movesets": [
         {
@@ -3948,20 +4951,28 @@
             "Encore",
             "Sludge Bomb"
           ],
-          "score": 66.0
+          "score": 48.0
         },
         {
           "moves": [
-            "Return",
+            "Frustration",
             "Encore",
             "Sludge Bomb",
-            "Rollout"
+            "Dig"
           ],
-          "score": 66.0
+          "score": 48.0
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 48.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -3975,14 +4986,118 @@
       "tier": "F"
     },
     {
+      "species": "Growlithe",
+      "evolved": "Growlithe",
+      "score": 38.7,
+      "best_moveset": [
+        "Fire Blast",
+        "Frustration",
+        "Bite",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Return",
+            "Bite"
+          ],
+          "score": 38.7
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Return",
+            "Iron Tail"
+          ],
+          "score": 38.7
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 38.7
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 35",
+      "tier": "F"
+    },
+    {
+      "species": "Shellder",
+      "evolved": "Shellder",
+      "score": 37.1,
+      "best_moveset": [
+        "Blizzard",
+        "Frustration",
+        "Surf",
+        "Rain Dance"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Aurora Beam",
+            "Frustration",
+            "Surf"
+          ],
+          "score": 37.1
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Aurora Beam",
+            "Return",
+            "Surf"
+          ],
+          "score": 37.1
+        }
+      ],
+      "per_boss_mon": {
+        "Dragonair_Lv37": {
+          "best_move": "Blizzard",
+          "score": 37.1
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Kingdra_Lv40": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod)",
+      "tier": "F"
+    },
+    {
       "species": "Geodude",
       "evolved": "Graveler",
-      "score": 46.4,
+      "score": 34.3,
       "best_moveset": [
         "Earthquake",
         "Frustration",
         "Rock Throw",
-        "Flamethrower"
+        "Fire Blast"
       ],
       "alt_movesets": [
         {
@@ -3992,20 +5107,28 @@
             "Return",
             "Rock Throw"
           ],
-          "score": 46.4
+          "score": 34.3
         },
         {
           "moves": [
             "Earthquake",
             "Frustration",
             "Return",
-            "Flamethrower"
+            "Fire Blast"
           ],
-          "score": 46.4
+          "score": 34.3
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Earthquake",
+          "score": 34.3
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -4021,12 +5144,12 @@
     {
       "species": "Sunkern",
       "evolved": "Sunkern",
-      "score": 35.2,
+      "score": 20.9,
       "best_moveset": [
         "Frustration",
         "Sludge Bomb",
         "Mega Drain",
-        "Return"
+        "Sunny Day"
       ],
       "alt_movesets": [
         {
@@ -4034,22 +5157,30 @@
             "Frustration",
             "Return",
             "Sludge Bomb",
-            "Absorb"
+            "Mega Drain"
           ],
-          "score": 35.2
+          "score": 20.9
         },
         {
           "moves": [
+            "Frustration",
+            "Return",
             "Sludge Bomb",
-            "Mega Drain",
-            "Cut",
-            "Snore"
+            "Sunny Day"
           ],
-          "score": 30.8
+          "score": 20.9
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 20.9
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -4058,14 +5189,14 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "National Park",
       "tier": "F"
     },
     {
       "species": "Onix",
       "evolved": "Onix",
-      "score": 27.0,
+      "score": 20.2,
       "best_moveset": [
         "Frustration",
         "Screech",
@@ -4080,7 +5211,7 @@
             "Screech",
             "Rock Throw"
           ],
-          "score": 27.0
+          "score": 20.2
         },
         {
           "moves": [
@@ -4089,11 +5220,19 @@
             "Screech",
             "Iron Tail"
           ],
-          "score": 27.0
+          "score": 20.2
         }
       ],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Frustration",
+          "score": 20.2
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -4103,13 +5242,13 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Union Cave",
+      "first_route": "Violet City (trade Bellsprout) (gift)",
       "tier": "F"
     },
     {
       "species": "Wobbuffet",
       "evolved": "Wobbuffet",
-      "score": 15.8,
+      "score": 13.5,
       "best_moveset": [
         "Mirror Coat",
         "Counter"
@@ -4117,6 +5256,14 @@
       "alt_movesets": [],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Mirror Coat",
+          "score": 13.5
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -4126,19 +5273,27 @@
         }
       },
       "variants_tested": 1,
-      "first_route": "Dark Cave Blackthorn",
+      "first_route": "Goldenrod Game Corner (1500 coins) (gift)",
       "tier": "F"
     },
     {
       "species": "Unown",
       "evolved": "Unown",
-      "score": 3.5,
+      "score": 3.0,
       "best_moveset": [
         "Hidden Power"
       ],
       "alt_movesets": [],
       "per_boss_mon": {
         "Dragonair_Lv37": {
+          "best_move": "Hidden Power",
+          "score": 3.0
+        },
+        "Dragonair #2_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonair #3_Lv37": {
           "best_move": "",
           "score": 0.0
         },
@@ -4156,70 +5311,14 @@
     {
       "species": [
         "Jynx",
-        "Poliwrath"
-      ],
-      "evolved": [
-        "Jynx",
-        "Poliwrath"
-      ],
-      "core_score": 214.0,
-      "combined_coverage": 202.0,
-      "switch_safety": 12,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Jynx",
         "Machamp"
       ],
       "evolved": [
         "Jynx",
         "Machamp"
       ],
-      "core_score": 210.0,
-      "combined_coverage": 202.0,
-      "switch_safety": 8,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Vaporeon",
-        "Exeggutor"
-      ],
-      "evolved": [
-        "Vaporeon",
-        "Exeggutor"
-      ],
-      "core_score": 210.0,
-      "combined_coverage": 202.0,
-      "switch_safety": 8,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Vaporeon",
-        "Victreebel"
-      ],
-      "evolved": [
-        "Vaporeon",
-        "Victreebel"
-      ],
-      "core_score": 210.0,
-      "combined_coverage": 202.0,
-      "switch_safety": 8,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Vaporeon",
-        "Vileplume"
-      ],
-      "evolved": [
-        "Vaporeon",
-        "Vileplume"
-      ],
-      "core_score": 210.0,
-      "combined_coverage": 202.0,
+      "core_score": 365.8,
+      "combined_coverage": 357.8,
       "switch_safety": 8,
       "shared_weaknesses": []
     },
@@ -4232,8 +5331,8 @@
         "Jynx",
         "Vaporeon"
       ],
-      "core_score": 206.0,
-      "combined_coverage": 202.0,
+      "core_score": 361.8,
+      "combined_coverage": 357.8,
       "switch_safety": 4,
       "shared_weaknesses": []
     },
@@ -4246,10 +5345,42 @@
         "Jynx",
         "Suicune"
       ],
-      "core_score": 206.0,
-      "combined_coverage": 202.0,
+      "core_score": 361.8,
+      "combined_coverage": 357.8,
       "switch_safety": 4,
       "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Jynx",
+        "Ho-Oh"
+      ],
+      "evolved": [
+        "Jynx",
+        "Ho-Oh"
+      ],
+      "core_score": 360.8,
+      "combined_coverage": 357.8,
+      "switch_safety": 6,
+      "shared_weaknesses": [
+        "Rock"
+      ]
+    },
+    {
+      "species": [
+        "Jynx",
+        "Heracross"
+      ],
+      "evolved": [
+        "Jynx",
+        "Heracross"
+      ],
+      "core_score": 360.8,
+      "combined_coverage": 357.8,
+      "switch_safety": 6,
+      "shared_weaknesses": [
+        "Fire"
+      ]
     },
     {
       "species": [
@@ -4260,49 +5391,82 @@
         "Jynx",
         "Ursaring"
       ],
-      "core_score": 204.0,
-      "combined_coverage": 202.0,
+      "core_score": 359.8,
+      "combined_coverage": 357.8,
       "switch_safety": 2,
       "shared_weaknesses": []
     },
     {
       "species": [
         "Jynx",
-        "Victreebel"
+        "Snubbull"
       ],
       "evolved": [
         "Jynx",
-        "Victreebel"
+        "Granbull"
       ],
-      "core_score": 203.0,
-      "combined_coverage": 202.0,
+      "core_score": 359.8,
+      "combined_coverage": 357.8,
+      "switch_safety": 2,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Jynx",
+        "Gengar"
+      ],
+      "evolved": [
+        "Jynx",
+        "Gengar"
+      ],
+      "core_score": 355.8,
+      "combined_coverage": 357.8,
       "switch_safety": 4,
       "shared_weaknesses": [
-        "Fire"
+        "Dark",
+        "Ghost"
       ]
     },
     {
       "species": [
         "Jynx",
-        "Vileplume"
+        "Seel"
       ],
       "evolved": [
         "Jynx",
-        "Vileplume"
+        "Dewgong"
       ],
-      "core_score": 203.0,
-      "combined_coverage": 202.0,
-      "switch_safety": 4,
+      "core_score": 354.8,
+      "combined_coverage": 357.8,
+      "switch_safety": 0,
       "shared_weaknesses": [
-        "Fire"
+        "Rock"
+      ]
+    },
+    {
+      "species": [
+        "Jynx",
+        "Lugia"
+      ],
+      "evolved": [
+        "Jynx",
+        "Lugia"
+      ],
+      "core_score": 350.8,
+      "combined_coverage": 357.8,
+      "switch_safety": 2,
+      "shared_weaknesses": [
+        "Dark",
+        "Ghost",
+        "Rock"
       ]
     }
   ],
   "future_values": {
     "Magnemite": {
-      "total": 194.5,
+      "total": 196.5,
       "bosses": {
-        "Silver - Victory road": 21.0,
+        "Silver - Victory road": 23.0,
         "Will": 23.5,
         "Koga": 23.5,
         "Bruno": -7.0,
@@ -4320,10 +5484,10 @@
         "Red": 11.0
       }
     },
-    "Graveler": {
-      "total": 175.0,
+    "Golem": {
+      "total": 183.0,
       "bosses": {
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -4342,9 +5506,9 @@
       }
     },
     "Geodude": {
-      "total": 175.0,
+      "total": 183.0,
       "bosses": {
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -4362,10 +5526,10 @@
         "Red": 12.0
       }
     },
-    "Golem": {
-      "total": 175.0,
+    "Graveler": {
+      "total": 183.0,
       "bosses": {
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -4384,9 +5548,9 @@
       }
     },
     "Onix": {
-      "total": 175.0,
+      "total": 183.0,
       "bosses": {
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -4425,73 +5589,10 @@
         "Red": 6.0
       }
     },
-    "Magikarp": {
-      "total": 140.5,
-      "bosses": {
-        "Silver - Victory road": 11.0,
-        "Will": 4.0,
-        "Koga": 10.0,
-        "Bruno": 22.0,
-        "Karen": 9.0,
-        "Lance": 6.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 0.0,
-        "Erika": 15.0,
-        "Misty": 7.5,
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
-    "Gyarados": {
-      "total": 140.5,
-      "bosses": {
-        "Silver - Victory road": 11.0,
-        "Will": 4.0,
-        "Koga": 10.0,
-        "Bruno": 22.0,
-        "Karen": 9.0,
-        "Lance": 6.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 0.0,
-        "Erika": 15.0,
-        "Misty": 7.5,
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
-    "Mantine": {
-      "total": 140.5,
-      "bosses": {
-        "Silver - Victory road": 11.0,
-        "Will": 4.0,
-        "Koga": 10.0,
-        "Bruno": 22.0,
-        "Karen": 9.0,
-        "Lance": 6.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 0.0,
-        "Erika": 15.0,
-        "Misty": 7.5,
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
     "Quagsire": {
-      "total": 135.5,
+      "total": 149.5,
       "bosses": {
-        "Silver - Victory road": 13.5,
+        "Silver - Victory road": 27.5,
         "Will": -3.0,
         "Koga": 8.5,
         "Bruno": 4.0,
@@ -4510,9 +5611,9 @@
       }
     },
     "Wooper": {
-      "total": 135.5,
+      "total": 149.5,
       "bosses": {
-        "Silver - Victory road": 13.5,
+        "Silver - Victory road": 27.5,
         "Will": -3.0,
         "Koga": 8.5,
         "Bruno": 4.0,
@@ -4530,10 +5631,73 @@
         "Red": 12.0
       }
     },
-    "Swinub": {
-      "total": 126.5,
+    "Magikarp": {
+      "total": 138.5,
       "bosses": {
-        "Silver - Victory road": 12.0,
+        "Silver - Victory road": 9.0,
+        "Will": 4.0,
+        "Koga": 10.0,
+        "Bruno": 22.0,
+        "Karen": 9.0,
+        "Lance": 6.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 0.0,
+        "Erika": 15.0,
+        "Misty": 7.5,
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
+      }
+    },
+    "Mantine": {
+      "total": 138.5,
+      "bosses": {
+        "Silver - Victory road": 9.0,
+        "Will": 4.0,
+        "Koga": 10.0,
+        "Bruno": 22.0,
+        "Karen": 9.0,
+        "Lance": 6.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 0.0,
+        "Erika": 15.0,
+        "Misty": 7.5,
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
+      }
+    },
+    "Gyarados": {
+      "total": 138.5,
+      "bosses": {
+        "Silver - Victory road": 9.0,
+        "Will": 4.0,
+        "Koga": 10.0,
+        "Bruno": 22.0,
+        "Karen": 9.0,
+        "Lance": 6.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 0.0,
+        "Erika": 15.0,
+        "Misty": 7.5,
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
+      }
+    },
+    "Swinub": {
+      "total": 134.5,
+      "bosses": {
+        "Silver - Victory road": 20.0,
         "Will": 6.5,
         "Koga": 10.0,
         "Bruno": -6.0,
@@ -4551,10 +5715,31 @@
         "Red": 7.0
       }
     },
-    "Shuckle": {
-      "total": 126.0,
+    "Chinchou": {
+      "total": 125.0,
       "bosses": {
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 15.5,
+        "Will": 12.0,
+        "Koga": 7.0,
+        "Bruno": 1.0,
+        "Karen": 7.0,
+        "Lance": 17.5,
+        "Lt. Surge": 1.0,
+        "Sabrina": 0.0,
+        "Erika": -13.0,
+        "Misty": 14.0,
+        "Janine": 4.0,
+        "Brock": 11.5,
+        "Silver - Mt Moon": 13.5,
+        "Blaine": 14.0,
+        "Blue": 14.0,
+        "Red": 6.0
+      }
+    },
+    "Shuckle": {
+      "total": 120.0,
+      "bosses": {
+        "Silver - Victory road": 8.0,
         "Will": 14.5,
         "Koga": 13.0,
         "Bruno": -6.5,
@@ -4573,9 +5758,9 @@
       }
     },
     "Sneasel": {
-      "total": 119.5,
+      "total": 113.5,
       "bosses": {
-        "Silver - Victory road": 12.5,
+        "Silver - Victory road": 6.5,
         "Will": 34.0,
         "Koga": -4.5,
         "Bruno": -8.0,
@@ -4594,9 +5779,9 @@
       }
     },
     "Corsola": {
-      "total": 117.5,
+      "total": 113.5,
       "bosses": {
-        "Silver - Victory road": 11.0,
+        "Silver - Victory road": 7.0,
         "Will": 12.0,
         "Koga": 16.5,
         "Bruno": -8.0,
@@ -4615,9 +5800,9 @@
       }
     },
     "Nidoqueen": {
-      "total": 101.5,
+      "total": 113.5,
       "bosses": {
-        "Silver - Victory road": 12.0,
+        "Silver - Victory road": 24.0,
         "Will": -12.0,
         "Koga": 9.0,
         "Bruno": 6.5,
@@ -4636,9 +5821,9 @@
       }
     },
     "Nidoking": {
-      "total": 101.5,
+      "total": 113.5,
       "bosses": {
-        "Silver - Victory road": 12.0,
+        "Silver - Victory road": 24.0,
         "Will": -12.0,
         "Koga": 9.0,
         "Bruno": 6.5,
@@ -4657,30 +5842,9 @@
       }
     },
     "Slowbro": {
-      "total": 101.0,
+      "total": 99.0,
       "bosses": {
-        "Silver - Victory road": 7.5,
-        "Will": 3.5,
-        "Koga": 8.5,
-        "Bruno": 21.0,
-        "Karen": 1.0,
-        "Lance": 8.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 3.5,
-        "Erika": -5.5,
-        "Misty": 5.5,
-        "Janine": 11.5,
-        "Brock": 12.5,
-        "Silver - Mt Moon": 7.5,
-        "Blaine": 14.0,
-        "Blue": 8.5,
-        "Red": 4.0
-      }
-    },
-    "Slowpoke": {
-      "total": 101.0,
-      "bosses": {
-        "Silver - Victory road": 7.5,
+        "Silver - Victory road": 5.5,
         "Will": 3.5,
         "Koga": 8.5,
         "Bruno": 21.0,
@@ -4699,9 +5863,9 @@
       }
     },
     "Starmie": {
-      "total": 101.0,
+      "total": 99.0,
       "bosses": {
-        "Silver - Victory road": 7.5,
+        "Silver - Victory road": 5.5,
         "Will": 3.5,
         "Koga": 8.5,
         "Bruno": 21.0,
@@ -4719,31 +5883,73 @@
         "Red": 4.0
       }
     },
-    "Delibird": {
-      "total": 85.0,
+    "Slowpoke": {
+      "total": 99.0,
       "bosses": {
-        "Silver - Victory road": 1.0,
-        "Will": 11.5,
-        "Koga": 11.5,
-        "Bruno": 17.5,
-        "Karen": 4.0,
-        "Lance": 9.5,
-        "Lt. Surge": -14.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 3.0,
-        "Janine": 13.0,
-        "Brock": 8.0,
-        "Silver - Mt Moon": 1.0,
-        "Blaine": -10.0,
-        "Blue": 10.0,
-        "Red": -1.0
+        "Silver - Victory road": 5.5,
+        "Will": 3.5,
+        "Koga": 8.5,
+        "Bruno": 21.0,
+        "Karen": 1.0,
+        "Lance": 8.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 3.5,
+        "Erika": -5.5,
+        "Misty": 5.5,
+        "Janine": 11.5,
+        "Brock": 12.5,
+        "Silver - Mt Moon": 7.5,
+        "Blaine": 14.0,
+        "Blue": 8.5,
+        "Red": 4.0
+      }
+    },
+    "Tentacruel": {
+      "total": 78.0,
+      "bosses": {
+        "Silver - Victory road": 10.0,
+        "Will": -6.0,
+        "Koga": 8.5,
+        "Bruno": 5.5,
+        "Karen": 8.0,
+        "Lance": 8.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": -7.0,
+        "Erika": 12.0,
+        "Misty": 0.5,
+        "Janine": 8.0,
+        "Brock": 5.5,
+        "Silver - Mt Moon": 12.0,
+        "Blaine": 14.0,
+        "Blue": 8.0,
+        "Red": 1.0
+      }
+    },
+    "Tentacool": {
+      "total": 78.0,
+      "bosses": {
+        "Silver - Victory road": 10.0,
+        "Will": -6.0,
+        "Koga": 8.5,
+        "Bruno": 5.5,
+        "Karen": 8.0,
+        "Lance": 8.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": -7.0,
+        "Erika": 12.0,
+        "Misty": 0.5,
+        "Janine": 8.0,
+        "Brock": 5.5,
+        "Silver - Mt Moon": 12.0,
+        "Blaine": 14.0,
+        "Blue": 8.0,
+        "Red": 1.0
       }
     },
     "Lugia": {
-      "total": 83.5,
+      "total": 77.5,
       "bosses": {
-        "Silver - Victory road": 4.0,
+        "Silver - Victory road": -2.0,
         "Will": 7.5,
         "Koga": 13.5,
         "Bruno": 19.0,
@@ -4762,9 +5968,9 @@
       }
     },
     "Natu": {
-      "total": 83.5,
+      "total": 77.5,
       "bosses": {
-        "Silver - Victory road": 4.0,
+        "Silver - Victory road": -2.0,
         "Will": 7.5,
         "Koga": 13.5,
         "Bruno": 19.0,
@@ -4782,52 +5988,52 @@
         "Red": 2.0
       }
     },
-    "Tentacool": {
-      "total": 80.0,
+    "Delibird": {
+      "total": 75.0,
       "bosses": {
-        "Silver - Victory road": 12.0,
-        "Will": -6.0,
-        "Koga": 8.5,
-        "Bruno": 5.5,
-        "Karen": 8.0,
-        "Lance": 8.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": -7.0,
-        "Erika": 12.0,
-        "Misty": 0.5,
-        "Janine": 8.0,
-        "Brock": 5.5,
-        "Silver - Mt Moon": 12.0,
-        "Blaine": 14.0,
-        "Blue": 8.0,
-        "Red": 1.0
+        "Silver - Victory road": -9.0,
+        "Will": 11.5,
+        "Koga": 11.5,
+        "Bruno": 17.5,
+        "Karen": 4.0,
+        "Lance": 9.5,
+        "Lt. Surge": -14.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": 3.0,
+        "Janine": 13.0,
+        "Brock": 8.0,
+        "Silver - Mt Moon": 1.0,
+        "Blaine": -10.0,
+        "Blue": 10.0,
+        "Red": -1.0
       }
     },
-    "Tentacruel": {
-      "total": 80.0,
+    "Ho-Oh": {
+      "total": 72.5,
       "bosses": {
-        "Silver - Victory road": 12.0,
-        "Will": -6.0,
-        "Koga": 8.5,
-        "Bruno": 5.5,
-        "Karen": 8.0,
-        "Lance": 8.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": -7.0,
-        "Erika": 12.0,
-        "Misty": 0.5,
-        "Janine": 8.0,
-        "Brock": 5.5,
-        "Silver - Mt Moon": 12.0,
-        "Blaine": 14.0,
-        "Blue": 8.0,
-        "Red": 1.0
+        "Silver - Victory road": 13.5,
+        "Will": 5.0,
+        "Koga": 13.0,
+        "Bruno": 18.0,
+        "Karen": 5.5,
+        "Lance": -4.0,
+        "Lt. Surge": -7.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": -6.0,
+        "Janine": 10.0,
+        "Brock": -10.0,
+        "Silver - Mt Moon": 9.5,
+        "Blaine": 0.5,
+        "Blue": 4.5,
+        "Red": 0.0
       }
     },
     "Jynx": {
-      "total": 70.5,
+      "total": 64.5,
       "bosses": {
-        "Silver - Victory road": 1.5,
+        "Silver - Victory road": -4.5,
         "Will": 15.0,
         "Koga": 4.5,
         "Bruno": 14.5,
@@ -4845,31 +6051,10 @@
         "Red": 2.0
       }
     },
-    "Seel": {
-      "total": 67.5,
-      "bosses": {
-        "Silver - Victory road": 8.0,
-        "Will": 9.5,
-        "Koga": 4.5,
-        "Bruno": -8.0,
-        "Karen": 8.5,
-        "Lance": 15.5,
-        "Lt. Surge": -11.0,
-        "Sabrina": 0.0,
-        "Erika": 5.0,
-        "Misty": 2.0,
-        "Janine": 3.0,
-        "Brock": 1.5,
-        "Silver - Mt Moon": 8.0,
-        "Blaine": 8.5,
-        "Blue": 11.5,
-        "Red": 1.0
-      }
-    },
     "Gengar": {
-      "total": 66.5,
+      "total": 64.5,
       "bosses": {
-        "Silver - Victory road": 7.0,
+        "Silver - Victory road": 5.0,
         "Will": 6.5,
         "Koga": 6.5,
         "Bruno": 11.5,
@@ -4888,9 +6073,9 @@
       }
     },
     "Gastly": {
-      "total": 66.5,
+      "total": 64.5,
       "bosses": {
-        "Silver - Victory road": 7.0,
+        "Silver - Victory road": 5.0,
         "Will": 6.5,
         "Koga": 6.5,
         "Bruno": 11.5,
@@ -4906,27 +6091,6 @@
         "Blaine": 0.0,
         "Blue": 5.0,
         "Red": 6.0
-      }
-    },
-    "Sudowoodo": {
-      "total": 65.0,
-      "bosses": {
-        "Silver - Victory road": 6.0,
-        "Will": 9.0,
-        "Koga": 14.5,
-        "Bruno": -16.5,
-        "Karen": 10.0,
-        "Lance": 25.0,
-        "Lt. Surge": -3.0,
-        "Sabrina": 0.0,
-        "Erika": -4.5,
-        "Misty": -9.0,
-        "Janine": 17.0,
-        "Brock": -14.5,
-        "Silver - Mt Moon": 6.0,
-        "Blaine": 14.0,
-        "Blue": 8.0,
-        "Red": 3.0
       }
     }
   },

@@ -1,18 +1,27 @@
 {
   "level_cap": 48,
-  "species_count": 105,
+  "species_count": 107,
   "rankings": [
     {
       "species": "Drowzee",
       "evolved": "Hypno",
-      "score": 225.0,
+      "score": 354.0,
       "best_moveset": [
         "Shadow Ball",
         "Psychic",
         "Frustration",
-        "Fire Punch"
+        "Hypnosis"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Psychic",
+            "Frustration",
+            "Fire Punch"
+          ],
+          "score": 345.9
+        },
         {
           "moves": [
             "Shadow Ball",
@@ -20,219 +29,95 @@
             "Frustration",
             "Ice Punch"
           ],
-          "score": 225.0
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Psychic",
-            "Return",
-            "Fire Punch"
-          ],
-          "score": 225.0
+          "score": 345.9
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Shadow Ball",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 104.0
         },
         "Alakazam_Lv48": {
           "best_move": "Shadow Ball",
-          "score": 110.0
+          "score": 123.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Route 34",
       "tier": "S"
     },
     {
-      "species": "Exeggutor",
-      "evolved": "Exeggutor",
-      "score": 225.0,
-      "best_moveset": [
-        "Thief",
-        "Reflect",
-        "Leech Seed",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thief",
-            "Leech Seed",
-            "Frustration",
-            "Confusion"
-          ],
-          "score": 225.0
-        },
-        {
-          "moves": [
-            "Thief",
-            "Leech Seed",
-            "Return",
-            "Confusion"
-          ],
-          "score": 225.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 110.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29 (headbutt) (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Flareon",
-      "evolved": "Flareon",
-      "score": 225.0,
+      "species": "Ho-Oh",
+      "evolved": "Ho-Oh",
+      "score": 354.0,
       "best_moveset": [
         "Shadow Ball",
-        "Bite",
         "Flamethrower",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Bite",
-            "Flamethrower",
-            "Return"
-          ],
-          "score": 225.0
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Bite",
-            "Fire Blast",
-            "Frustration"
-          ],
-          "score": 225.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Shadow Ball",
-          "score": 110.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house) (gift) (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Magikarp",
-      "evolved": "Gyarados",
-      "score": 225.0,
-      "best_moveset": [
         "Frustration",
-        "Leer",
-        "Surf",
-        "Thunderbolt"
+        "Earthquake"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Bite",
-            "Surf",
-            "Thunderbolt"
-          ],
-          "score": 205.1
-        },
-        {
-          "moves": [
-            "Frustration",
+            "Shadow Ball",
+            "Flamethrower",
             "Return",
-            "Bite",
-            "Surf"
+            "Earthquake"
           ],
-          "score": 205.1
+          "score": 354.0
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Fire Blast",
+            "Frustration",
+            "Earthquake"
+          ],
+          "score": 354.0
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
+          "best_move": "Shadow Ball",
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 104.0
         },
         "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 110.0
+          "best_move": "Shadow Ball",
+          "score": 123.0
         }
       },
       "variants_tested": 6,
-      "first_route": "New Bark Town (old_rod)",
-      "tier": "S"
-    },
-    {
-      "species": "Jynx",
-      "evolved": "Jynx",
-      "score": 225.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Psychic",
-        "Thief",
-        "Shadow Ball"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Psychic",
-            "Blizzard",
-            "Thief"
-          ],
-          "score": 225.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Psychic",
-            "Thief",
-            "Lovely Kiss"
-          ],
-          "score": 225.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Ice Beam",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Ice Beam",
-          "score": 110.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Ice Path",
+      "first_route": "Tin Tower (requires Rainbow Wing after all 3 beasts) (gift)",
       "tier": "S"
     },
     {
       "species": "Lugia",
       "evolved": "Lugia",
-      "score": 225.0,
+      "score": 354.0,
       "best_moveset": [
         "Shadow Ball",
         "Aeroblast",
         "Frustration",
-        "Surf"
+        "Ice Beam"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Aeroblast",
+            "Return",
+            "Ice Beam"
+          ],
+          "score": 354.0
+        },
         {
           "moves": [
             "Shadow Ball",
@@ -240,26 +125,21 @@
             "Frustration",
             "Thunderbolt"
           ],
-          "score": 225.0
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Aeroblast",
-            "Frustration",
-            "Ice Beam"
-          ],
-          "score": 225.0
+          "score": 354.0
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Shadow Ball",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 104.0
         },
         "Alakazam_Lv48": {
           "best_move": "Shadow Ball",
-          "score": 110.0
+          "score": 123.0
         }
       },
       "variants_tested": 6,
@@ -267,53 +147,57 @@
       "tier": "S"
     },
     {
-      "species": "Paras",
-      "evolved": "Parasect",
-      "score": 225.0,
+      "species": "Sneasel",
+      "evolved": "Sneasel",
+      "score": 354.0,
       "best_moveset": [
+        "Shadow Ball",
         "Frustration",
-        "Spore",
-        "Sludge Bomb",
-        "Leech Life"
+        "Feint Attack",
+        "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Shadow Ball",
             "Frustration",
             "Return",
-            "Spore",
-            "Sludge Bomb"
+            "Feint Attack"
           ],
-          "score": 225.0
+          "score": 354.0
         },
         {
           "moves": [
+            "Shadow Ball",
             "Return",
-            "Spore",
-            "Sludge Bomb",
-            "Leech Life"
+            "Feint Attack",
+            "Screech"
           ],
-          "score": 225.0
+          "score": 354.0
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
+          "best_move": "Shadow Ball",
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 104.0
         },
         "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 110.0
+          "best_move": "Shadow Ball",
+          "score": 123.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Ilex Forest",
+      "first_route": "Ice Path",
       "tier": "S"
     },
     {
       "species": "Slowpoke",
       "evolved": "Slowbro",
-      "score": 225.0,
+      "score": 269.7,
       "best_moveset": [
         "Surf",
         "Shadow Ball",
@@ -328,7 +212,7 @@
             "Psychic",
             "Ice Beam"
           ],
-          "score": 225.0
+          "score": 269.7
         },
         {
           "moves": [
@@ -337,17 +221,21 @@
             "Psychic",
             "Fire Blast"
           ],
-          "score": 225.0
+          "score": 269.7
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Shadow Ball",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 104.0
         },
         "Alakazam_Lv48": {
           "best_move": "Shadow Ball",
-          "score": 110.0
+          "score": 38.7
         }
       },
       "variants_tested": 6,
@@ -355,43 +243,47 @@
       "tier": "S"
     },
     {
-      "species": "Sneasel",
-      "evolved": "Sneasel",
-      "score": 225.0,
+      "species": "Jynx",
+      "evolved": "Jynx",
+      "score": 267.8,
       "best_moveset": [
-        "Shadow Ball",
-        "Frustration",
-        "Screech",
-        "Iron Tail"
+        "Ice Beam",
+        "Psychic",
+        "Thief",
+        "Lovely Kiss"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Ice Beam",
+            "Psychic",
             "Shadow Ball",
-            "Frustration",
-            "Return",
-            "Screech"
+            "Lovely Kiss"
           ],
-          "score": 225.0
+          "score": 267.8
         },
         {
           "moves": [
-            "Shadow Ball",
-            "Frustration",
-            "Return",
-            "Iron Tail"
+            "Ice Beam",
+            "Psychic",
+            "Thief",
+            "Shadow Ball"
           ],
-          "score": 225.0
+          "score": 202.6
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 115.0
+          "best_move": "Ice Beam",
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Ice Beam",
+          "score": 104.0
         },
         "Alakazam_Lv48": {
-          "best_move": "Shadow Ball",
-          "score": 110.0
+          "best_move": "Ice Beam",
+          "score": 36.8
         }
       },
       "variants_tested": 5,
@@ -401,130 +293,199 @@
     {
       "species": "Starmie",
       "evolved": "Starmie",
-      "score": 225.0,
+      "score": 248.2,
       "best_moveset": [
         "Surf",
-        "Thunderbolt",
         "Ice Beam",
+        "Thunderbolt",
         "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Thunderbolt",
+            "Ice Beam",
             "Light Screen",
             "Frustration"
           ],
-          "score": 225.0
+          "score": 248.2
         },
         {
           "moves": [
             "Surf",
-            "Thunderbolt",
+            "Ice Beam",
             "Light Screen",
             "Return"
           ],
-          "score": 225.0
+          "score": 248.2
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Surf",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Surf",
+          "score": 104.0
         },
         "Alakazam_Lv48": {
           "best_move": "Surf",
-          "score": 110.0
+          "score": 17.2
         }
       },
       "variants_tested": 5,
-      "first_route": "New Bark Town (good_rod) (stone)",
+      "first_route": "Cherrygrove City (good_rod) (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Flareon",
+      "evolved": "Flareon",
+      "score": 243.9,
+      "best_moveset": [
+        "Shadow Ball",
+        "Bite",
+        "Flamethrower",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Bite",
+            "Flamethrower",
+            "Return"
+          ],
+          "score": 243.9
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Bite",
+            "Fire Blast",
+            "Frustration"
+          ],
+          "score": 243.9
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 104.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "Shadow Ball",
+          "score": 12.9
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Exeggutor",
+      "evolved": "Exeggutor",
+      "score": 231.0,
+      "best_moveset": [
+        "Thief",
+        "Solar Beam",
+        "Leech Seed",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thief",
+            "Solar Beam",
+            "Leech Seed",
+            "Return"
+          ],
+          "score": 231.0
+        },
+        {
+          "moves": [
+            "Thief",
+            "Solar Beam",
+            "Reflect",
+            "Leech Seed"
+          ],
+          "score": 184.6
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Frustration",
+          "score": 104.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29 (headbutt) (stone)",
       "tier": "S"
     },
     {
       "species": "Teddiursa",
       "evolved": "Ursaring",
-      "score": 225.0,
+      "score": 188.9,
       "best_moveset": [
         "Frustration",
         "Earthquake",
-        "Thief",
+        "Feint Attack",
         "Lick"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
+            "Return",
             "Earthquake",
-            "Thief",
-            "Leer"
+            "Feint Attack"
           ],
-          "score": 225.0
+          "score": 188.9
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Earthquake",
+            "Feint Attack",
+            "Sunny Day"
+          ],
+          "score": 188.9
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Frustration",
+          "score": 61.9
         },
         "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 110.0
+          "best_move": "",
+          "score": 0.0
         }
       },
-      "variants_tested": 2,
+      "variants_tested": 5,
       "first_route": "Dark Cave",
-      "tier": "S"
-    },
-    {
-      "species": "Vaporeon",
-      "evolved": "Vaporeon",
-      "score": 205.0,
-      "best_moveset": [
-        "Bite",
-        "Surf",
-        "Shadow Ball",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Bite",
-            "Waterfall",
-            "Shadow Ball",
-            "Ice Beam"
-          ],
-          "score": 205.0
-        },
-        {
-          "moves": [
-            "Bite",
-            "Surf",
-            "Shadow Ball",
-            "Blizzard"
-          ],
-          "score": 205.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Shadow Ball",
-          "score": 90.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house) (gift) (stone)",
       "tier": "S"
     },
     {
       "species": "Magnemite",
       "evolved": "Magneton",
-      "score": 195.5,
+      "score": 171.6,
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
@@ -539,7 +500,7 @@
             "Thunder Wave",
             "Frustration"
           ],
-          "score": 195.5
+          "score": 171.6
         },
         {
           "moves": [
@@ -548,17 +509,21 @@
             "Thunder Wave",
             "Return"
           ],
-          "score": 195.5
+          "score": 171.6
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Thunderbolt",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Thunderbolt",
+          "score": 44.6
         },
         "Alakazam_Lv48": {
-          "best_move": "Thunderbolt",
-          "score": 80.5
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
@@ -566,53 +531,105 @@
       "tier": "S"
     },
     {
-      "species": "Chikorita",
-      "evolved": "Meganium",
-      "score": 187.0,
+      "species": "Vaporeon",
+      "evolved": "Vaporeon",
+      "score": 169.1,
       "best_moveset": [
-        "Frustration",
-        "Earthquake",
-        "Light Screen",
-        "Razor Leaf"
+        "Bite",
+        "Surf",
+        "Shadow Ball",
+        "Ice Beam"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Earthquake",
-            "Light Screen",
-            "Razor Leaf"
+            "Bite",
+            "Surf",
+            "Shadow Ball",
+            "Blizzard"
           ],
-          "score": 187.0
+          "score": 169.1
+        },
+        {
+          "moves": [
+            "Bite",
+            "Surf",
+            "Shadow Ball",
+            "Frustration"
+          ],
+          "score": 169.1
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Surf",
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 42.1
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Magikarp",
+      "evolved": "Gyarados",
+      "score": 162.9,
+      "best_moveset": [
+        "Frustration",
+        "Bite",
+        "Surf",
+        "Flamethrower"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Bite",
+            "Surf"
+          ],
+          "score": 162.9
         },
         {
           "moves": [
             "Frustration",
-            "Earthquake",
-            "Light Screen",
-            "Reflect"
+            "Return",
+            "Bite",
+            "Hydro Pump"
           ],
-          "score": 125.3
+          "score": 162.9
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Frustration",
+          "score": 35.9
         },
         "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 72.0
+          "best_move": "",
+          "score": 0.0
         }
       },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "A"
+      "variants_tested": 6,
+      "first_route": "New Bark Town (old_rod)",
+      "tier": "S"
     },
     {
       "species": "Snubbull",
       "evolved": "Granbull",
-      "score": 186.6,
+      "score": 146.1,
       "best_moveset": [
         "Shadow Ball",
         "Frustration",
@@ -627,7 +644,7 @@
             "Return",
             "Sludge Bomb"
           ],
-          "score": 186.6
+          "score": 146.1
         },
         {
           "moves": [
@@ -636,17 +653,21 @@
             "Return",
             "Bite"
           ],
-          "score": 186.6
+          "score": 146.1
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Shadow Ball",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 19.1
         },
         "Alakazam_Lv48": {
-          "best_move": "Shadow Ball",
-          "score": 71.6
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 6,
@@ -654,99 +675,59 @@
       "tier": "A"
     },
     {
-      "species": "Alakazam",
-      "evolved": "Alakazam",
-      "score": 179.8,
+      "species": "Chikorita",
+      "evolved": "Meganium",
+      "score": 145.3,
       "best_moveset": [
-        "Psychic",
-        "Thief",
-        "Reflect",
-        "Shadow Ball"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Thief",
-            "Fire Punch",
-            "Shadow Ball"
-          ],
-          "score": 179.8
-        },
-        {
-          "moves": [
-            "Psychic",
-            "Thief",
-            "Reflect",
-            "Fire Punch"
-          ],
-          "score": 144.5
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Shadow Ball",
-          "score": 64.8
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 34 (trade)",
-      "tier": "A"
-    },
-    {
-      "species": "Rhyhorn",
-      "evolved": "Rhydon",
-      "score": 178.1,
-      "best_moveset": [
-        "Earthquake",
         "Frustration",
-        "Iron Tail",
-        "Tail Whip"
+        "Earthquake",
+        "Solar Beam",
+        "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Earthquake",
-            "Frustration",
             "Return",
-            "Iron Tail"
+            "Earthquake",
+            "Solar Beam",
+            "Light Screen"
           ],
-          "score": 157.1
+          "score": 145.3
         },
         {
           "moves": [
-            "Earthquake",
             "Frustration",
-            "Hyper Beam",
-            "Iron Tail"
+            "Earthquake",
+            "Solar Beam",
+            "Reflect"
           ],
-          "score": 157.1
+          "score": 94.7
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Earthquake",
-          "score": 115.0
+          "best_move": "Frustration",
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Frustration",
+          "score": 18.3
         },
         "Alakazam_Lv48": {
-          "best_move": "Earthquake",
-          "score": 63.1
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Victory Road",
+      "first_route": "Starter",
       "tier": "A"
     },
     {
       "species": "Suicune",
       "evolved": "Suicune",
-      "score": 177.5,
+      "score": 140.1,
       "best_moveset": [
-        "Leer",
+        "Bite",
         "Surf",
         "Ice Beam",
         "Frustration"
@@ -757,28 +738,32 @@
             "Bite",
             "Surf",
             "Ice Beam",
-            "Frustration"
+            "Return"
           ],
-          "score": 156.7
+          "score": 140.1
         },
         {
           "moves": [
             "Bite",
             "Surf",
-            "Ice Beam",
-            "Return"
+            "Frustration",
+            "Blizzard"
           ],
-          "score": 156.7
+          "score": 140.1
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Surf",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Surf",
+          "score": 13.1
         },
         "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 62.5
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 6,
@@ -786,58 +771,14 @@
       "tier": "A"
     },
     {
-      "species": "Tauros",
-      "evolved": "Tauros",
-      "score": 174.0,
-      "best_moveset": [
-        "Frustration",
-        "Earthquake",
-        "Iron Tail",
-        "Tail Whip"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Earthquake",
-            "Iron Tail",
-            "Pursuit"
-          ],
-          "score": 154.3
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Earthquake",
-            "Iron Tail"
-          ],
-          "score": 154.3
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 59.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 38",
-      "tier": "A"
-    },
-    {
       "species": "Phanpy",
       "evolved": "Donphan",
-      "score": 173.1,
+      "score": 133.9,
       "best_moveset": [
         "Earthquake",
         "Frustration",
         "Growl",
-        "Rollout"
+        "Sunny Day"
       ],
       "alt_movesets": [
         {
@@ -847,26 +788,30 @@
             "Return",
             "Growl"
           ],
-          "score": 173.1
+          "score": 133.9
         },
         {
           "moves": [
             "Earthquake",
             "Frustration",
-            "Hyper Beam",
-            "Growl"
+            "Return",
+            "Sunny Day"
           ],
-          "score": 173.1
+          "score": 133.9
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Earthquake",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Earthquake",
+          "score": 6.9
         },
         "Alakazam_Lv48": {
-          "best_move": "Earthquake",
-          "score": 58.1
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
@@ -874,1090 +819,153 @@
       "tier": "A"
     },
     {
-      "species": "Skarmory",
-      "evolved": "Skarmory",
-      "score": 171.0,
+      "species": "Paras",
+      "evolved": "Parasect",
+      "score": 130.7,
       "best_moveset": [
         "Frustration",
-        "Peck",
-        "Thief",
-        "Leer"
+        "Spore",
+        "Sludge Bomb",
+        "Leech Life"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
             "Return",
-            "Peck",
-            "Leer"
+            "Spore",
+            "Sludge Bomb"
           ],
-          "score": 171.0
+          "score": 130.7
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Fly",
-            "Leer"
+            "Spore",
+            "Sludge Bomb",
+            "Leech Life"
           ],
-          "score": 171.0
+          "score": 130.7
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Frustration",
+          "score": 3.7
         },
         "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 56.0
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 45",
+      "first_route": "Ilex Forest",
       "tier": "A"
     },
     {
       "species": "Hoppip",
       "evolved": "Jumpluff",
-      "score": 161.0,
+      "score": 127.4,
       "best_moveset": [
         "Frustration",
+        "Solar Beam",
         "Leech Seed",
-        "Sleep Powder",
-        "Stun Spore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Leech Seed",
-            "Sleep Powder"
-          ],
-          "score": 138.7
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Leech Seed",
-            "Mega Drain"
-          ],
-          "score": 115.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 46.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29",
-      "tier": "A"
-    },
-    {
-      "species": "Pineco",
-      "evolved": "Forretress",
-      "score": 160.4,
-      "best_moveset": [
-        "Frustration",
-        "Rollout",
-        "Rock Smash",
-        "Return"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 45.4
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "Route 29 (headbutt)",
-      "tier": "A"
-    },
-    {
-      "species": "Golem",
-      "evolved": "Golem",
-      "score": 159.3,
-      "best_moveset": [
-        "Earthquake",
-        "Frustration",
-        "Rock Throw",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Frustration",
-            "Return",
-            "Rock Throw"
-          ],
-          "score": 159.3
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Frustration",
-            "Return",
-            "Flamethrower"
-          ],
-          "score": 159.3
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Earthquake",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Earthquake",
-          "score": 44.3
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 46 (trade)",
-      "tier": "A"
-    },
-    {
-      "species": "Natu",
-      "evolved": "Xatu",
-      "score": 157.5,
-      "best_moveset": [
-        "Future Sight",
-        "Thief",
-        "Frustration",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Future Sight",
-            "Thief",
-            "Return",
-            "Leer"
-          ],
-          "score": 157.5
-        },
-        {
-          "moves": [
-            "Future Sight",
-            "Leer",
-            "Frustration",
-            "Peck"
-          ],
-          "score": 157.5
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 42.5
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Ruins of Alph Outside",
-      "tier": "A"
-    },
-    {
-      "species": "Stantler",
-      "evolved": "Stantler",
-      "score": 154.8,
-      "best_moveset": [
-        "Frustration",
-        "Earthquake",
-        "Thief",
-        "Hypnosis"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Earthquake",
-            "Hypnosis"
-          ],
-          "score": 154.8
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Thief",
-            "Hypnosis"
-          ],
-          "score": 154.8
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 39.8
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 37",
-      "tier": "A"
-    },
-    {
-      "species": "Swinub",
-      "evolved": "Piloswine",
-      "score": 153.6,
-      "best_moveset": [
-        "Earthquake",
-        "Frustration",
-        "Ice Beam",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Frustration",
-            "Return",
-            "Ice Beam"
-          ],
-          "score": 153.6
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Frustration",
-            "Return",
-            "Blizzard"
-          ],
-          "score": 153.6
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Earthquake",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Earthquake",
-          "score": 38.6
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Ice Path",
-      "tier": "A"
-    },
-    {
-      "species": "Wooper",
-      "evolved": "Quagsire",
-      "score": 150.0,
-      "best_moveset": [
-        "Earthquake",
-        "Surf",
-        "Frustration",
-        "Tail Whip"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Surf",
-            "Frustration",
-            "Sludge Bomb"
-          ],
-          "score": 138.3
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Surf",
-            "Return",
-            "Sludge Bomb"
-          ],
-          "score": 138.3
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Earthquake",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Earthquake",
-          "score": 35.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 32",
-      "tier": "A"
-    },
-    {
-      "species": "Arcanine",
-      "evolved": "Arcanine",
-      "score": 149.5,
-      "best_moveset": [
-        "Leer",
-        "Flamethrower",
-        "Frustration",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Bite",
-            "Flamethrower",
-            "Frustration",
-            "Iron Tail"
-          ],
-          "score": 138.0
-        },
-        {
-          "moves": [
-            "Bite",
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration"
-          ],
-          "score": 138.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 34.5
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 35 (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Miltank",
-      "evolved": "Miltank",
-      "score": 148.7,
-      "best_moveset": [
-        "Shadow Ball",
-        "Frustration",
-        "Earthquake",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Frustration",
-            "Return",
-            "Earthquake"
-          ],
-          "score": 148.7
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Frustration",
-            "Return",
-            "Iron Tail"
-          ],
-          "score": 148.7
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Shadow Ball",
-          "score": 33.7
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 38",
-      "tier": "A"
-    },
-    {
-      "species": "Totodile",
-      "evolved": "Feraligatr",
-      "score": 143.8,
-      "best_moveset": [
-        "Screech",
-        "Surf",
-        "Frustration",
-        "Earthquake"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Bite",
-            "Surf",
-            "Frustration",
-            "Earthquake"
-          ],
-          "score": 129.4
-        },
-        {
-          "moves": [
-            "Bite",
-            "Surf",
-            "Return",
-            "Earthquake"
-          ],
-          "score": 129.4
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 28.8
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Starter",
-      "tier": "A"
-    },
-    {
-      "species": "Bellossom",
-      "evolved": "Bellossom",
-      "score": 141.2,
-      "best_moveset": [
-        "Petal Dance",
-        "Frustration",
-        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Petal Dance",
             "Frustration",
-            "Sleep Powder",
-            "Acid"
+            "Return",
+            "Solar Beam",
+            "Leech Seed"
           ],
-          "score": 141.2
+          "score": 101.0
         },
         {
           "moves": [
-            "Petal Dance",
             "Frustration",
-            "Sleep Powder",
+            "Return",
+            "Solar Beam",
             "Stun Spore"
           ],
-          "score": 122.2
+          "score": 71.6
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "Frustration",
+          "score": 0.4
         },
         "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 26.2
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Ilex Forest (stone)",
+      "first_route": "Route 29",
       "tier": "A"
-    },
-    {
-      "species": "Hoothoot",
-      "evolved": "Noctowl",
-      "score": 137.1,
-      "best_moveset": [
-        "Frustration",
-        "Return",
-        "Thief",
-        "Hypnosis"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Thief",
-            "Reflect",
-            "Hypnosis"
-          ],
-          "score": 125.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Thief",
-            "Reflect"
-          ],
-          "score": 125.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 22.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29",
-      "tier": "B"
-    },
-    {
-      "species": "Jolteon",
-      "evolved": "Jolteon",
-      "score": 131.4,
-      "best_moveset": [
-        "Bite",
-        "Thunderbolt",
-        "Shadow Ball",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Bite",
-            "Thunderbolt",
-            "Shadow Ball",
-            "Thunder"
-          ],
-          "score": 131.4
-        },
-        {
-          "moves": [
-            "Bite",
-            "Thunderbolt",
-            "Shadow Ball",
-            "Return"
-          ],
-          "score": 131.4
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Shadow Ball",
-          "score": 16.4
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house) (gift) (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Mantine",
-      "evolved": "Mantine",
-      "score": 129.3,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Frustration",
-        "Wing Attack"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Return",
-            "Wing Attack"
-          ],
-          "score": 129.3
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Blizzard",
-            "Frustration"
-          ],
-          "score": 129.3
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Surf",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Surf",
-          "score": 14.3
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 41 (surf)",
-      "tier": "B"
-    },
-    {
-      "species": "Cyndaquil",
-      "evolved": "Typhlosion",
-      "score": 128.2,
-      "best_moveset": [
-        "Flamethrower",
-        "Fire Blast",
-        "Frustration",
-        "Earthquake"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Return",
-            "Earthquake"
-          ],
-          "score": 128.2
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Earthquake",
-            "Strength"
-          ],
-          "score": 128.2
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Fire Blast",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Fire Blast",
-          "score": 13.2
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Starter",
-      "tier": "B"
-    },
-    {
-      "species": "Pidgey",
-      "evolved": "Pidgeot",
-      "score": 127.5,
-      "best_moveset": [
-        "Frustration",
-        "Wing Attack",
-        "Thief",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Thief",
-            "Gust"
-          ],
-          "score": 127.5
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Thief",
-            "Fly"
-          ],
-          "score": 127.5
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 12.5
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 29",
-      "tier": "B"
-    },
-    {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 126.0,
-      "best_moveset": [
-        "Shadow Ball",
-        "Frustration",
-        "Thunderbolt",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Frustration",
-            "Return",
-            "Thunderbolt"
-          ],
-          "score": 126.0
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Frustration",
-            "Return",
-            "Flamethrower"
-          ],
-          "score": 126.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Shadow Ball",
-          "score": 11.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Doduo",
-      "evolved": "Dodrio",
-      "score": 125.7,
-      "best_moveset": [
-        "Frustration",
-        "Drill Peck",
-        "Pursuit",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Drill Peck",
-            "Pursuit"
-          ],
-          "score": 125.7
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Drill Peck",
-            "Thief"
-          ],
-          "score": 125.7
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 10.7
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 27",
-      "tier": "B"
     },
     {
       "species": "Dunsparce",
       "evolved": "Dunsparce",
-      "score": 125.2,
+      "score": 127.0,
       "best_moveset": [
         "Frustration",
         "Screech",
-        "Thunderbolt",
-        "Flamethrower"
+        "Flamethrower",
+        "Thunderbolt"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
             "Pursuit",
-            "Thunderbolt",
-            "Flamethrower"
+            "Flamethrower",
+            "Thunderbolt"
           ],
-          "score": 120.1
+          "score": 94.4
         },
         {
           "moves": [
             "Frustration",
             "Return",
             "Pursuit",
-            "Thunderbolt"
+            "Flamethrower"
           ],
-          "score": 120.1
+          "score": 94.4
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
-          "best_move": "Frustration",
-          "score": 10.2
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 6,
       "first_route": "Dark Cave",
-      "tier": "B"
-    },
-    {
-      "species": "Sandshrew",
-      "evolved": "Sandslash",
-      "score": 116.7,
-      "best_moveset": [
-        "Earthquake",
-        "Frustration",
-        "Iron Tail",
-        "Thief"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Frustration",
-            "Return",
-            "Iron Tail"
-          ],
-          "score": 116.7
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Frustration",
-            "Hyper Beam",
-            "Iron Tail"
-          ],
-          "score": 116.7
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Earthquake",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "Earthquake",
-          "score": 1.7
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Union Cave",
-      "tier": "B"
-    },
-    {
-      "species": "Aipom",
-      "evolved": "Aipom",
-      "score": 115.0,
-      "best_moveset": [
-        "Shadow Ball",
-        "Frustration",
-        "Screech",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Frustration",
-            "Return",
-            "Screech"
-          ],
-          "score": 115.0
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Return",
-            "Screech",
-            "Iron Tail"
-          ],
-          "score": 115.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 33 (headbutt)",
-      "tier": "B"
-    },
-    {
-      "species": "Chinchou",
-      "evolved": "Lanturn",
-      "score": 115.0,
-      "best_moveset": [
-        "Surf",
-        "Thunderbolt",
-        "Ice Beam",
-        "Thunder Wave"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Thunderbolt",
-            "Hydro Pump",
-            "Thunder Wave"
-          ],
-          "score": 115.0
-        },
-        {
-          "moves": [
-            "Surf",
-            "Thunderbolt",
-            "Hydro Pump",
-            "Ice Beam"
-          ],
-          "score": 106.6
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Surf",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 27 (good_rod)",
-      "tier": "B"
-    },
-    {
-      "species": "Farfetch'd",
-      "evolved": "Farfetch'd",
-      "score": 115.0,
-      "best_moveset": [
-        "Frustration",
-        "Swords Dance",
-        "Thief",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Swords Dance",
-            "Thief"
-          ],
-          "score": 115.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Swords Dance",
-            "Iron Tail"
-          ],
-          "score": 115.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 43",
-      "tier": "B"
-    },
-    {
-      "species": "Gligar",
-      "evolved": "Gligar",
-      "score": 115.0,
-      "best_moveset": [
-        "Frustration",
-        "Sludge Bomb",
-        "Screech",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Sludge Bomb",
-            "Screech"
-          ],
-          "score": 115.0
-        },
-        {
-          "moves": [
-            "Return",
-            "Sludge Bomb",
-            "Screech",
-            "Iron Tail"
-          ],
-          "score": 115.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 45",
-      "tier": "B"
+      "tier": "A"
     },
     {
       "species": "Goldeen",
       "evolved": "Seaking",
-      "score": 115.0,
+      "score": 127.0,
       "best_moveset": [
         "Frustration",
         "Surf",
@@ -1972,7 +980,7 @@
             "Surf",
             "Tail Whip"
           ],
-          "score": 115.0
+          "score": 127.0
         },
         {
           "moves": [
@@ -1981,13 +989,17 @@
             "Surf",
             "Ice Beam"
           ],
-          "score": 106.7
+          "score": 84.8
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -1995,131 +1007,47 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 30 (old_rod)",
-      "tier": "B"
+      "first_route": "Dark Cave (old_rod)",
+      "tier": "A"
     },
     {
-      "species": "Heracross",
-      "evolved": "Heracross",
-      "score": 115.0,
+      "species": "Lickitung",
+      "evolved": "Lickitung",
+      "score": 127.0,
       "best_moveset": [
+        "Screech",
         "Frustration",
-        "Earthquake",
-        "Leer",
-        "Fury Cutter"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Earthquake",
-            "Leer"
-          ],
-          "score": 115.0
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Strength",
-            "Take Down",
-            "Leer"
-          ],
-          "score": 115.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 33 (headbutt)",
-      "tier": "B"
-    },
-    {
-      "species": "Krabby",
-      "evolved": "Kingler",
-      "score": 115.0,
-      "best_moveset": [
-        "Frustration",
-        "Surf",
-        "Leer",
+        "Flamethrower",
         "Ice Beam"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Shadow Ball",
             "Frustration",
-            "Return",
-            "Surf",
-            "Leer"
+            "Flamethrower",
+            "Ice Beam"
           ],
-          "score": 115.0
+          "score": 85.2
         },
         {
           "moves": [
+            "Shadow Ball",
             "Frustration",
             "Return",
-            "Crabhammer",
-            "Leer"
+            "Flamethrower"
           ],
-          "score": 115.0
+          "score": 85.2
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 115.0
+          "score": 127.0
         },
-        "Alakazam_Lv48": {
+        "Mr. Mime_Lv46": {
           "best_move": "",
           "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "New Bark Town (old_rod)",
-      "tier": "B"
-    },
-    {
-      "species": "Lickitung",
-      "evolved": "Lickitung",
-      "score": 115.0,
-      "best_moveset": [
-        "Screech",
-        "Frustration",
-        "Surf",
-        "Thunderbolt"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Frustration",
-            "Surf",
-            "Thunderbolt"
-          ],
-          "score": 107.8
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Frustration",
-            "Return",
-            "Surf"
-          ],
-          "score": 107.8
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -2128,56 +1056,12 @@
       },
       "variants_tested": 6,
       "first_route": "Route 44",
-      "tier": "B"
-    },
-    {
-      "species": "Machamp",
-      "evolved": "Machamp",
-      "score": 115.0,
-      "best_moveset": [
-        "Cross Chop",
-        "Frustration",
-        "Earthquake",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Cross Chop",
-            "Frustration",
-            "Earthquake",
-            "Flamethrower"
-          ],
-          "score": 84.7
-        },
-        {
-          "moves": [
-            "Cross Chop",
-            "Vital Throw",
-            "Frustration",
-            "Earthquake"
-          ],
-          "score": 84.7
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 115.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod Dept Store 5F (trade Drowzee) (gift) (trade)",
-      "tier": "B"
+      "tier": "A"
     },
     {
       "species": "Meowth",
       "evolved": "Persian",
-      "score": 115.0,
+      "score": 127.0,
       "best_moveset": [
         "Shadow Ball",
         "Frustration",
@@ -2192,7 +1076,7 @@
             "Bite",
             "Thunderbolt"
           ],
-          "score": 98.9
+          "score": 77.8
         },
         {
           "moves": [
@@ -2201,13 +1085,17 @@
             "Return",
             "Bite"
           ],
-          "score": 98.9
+          "score": 77.8
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Shadow Ball",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -2216,86 +1104,142 @@
       },
       "variants_tested": 6,
       "first_route": "Route 38",
-      "tier": "B"
+      "tier": "A"
     },
     {
-      "species": "Rattata",
-      "evolved": "Raticate",
-      "score": 115.0,
+      "species": "Wooper",
+      "evolved": "Quagsire",
+      "score": 127.0,
       "best_moveset": [
-        "Shadow Ball",
+        "Earthquake",
+        "Surf",
         "Frustration",
-        "Tail Whip",
-        "Thunderbolt"
+        "Tail Whip"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Shadow Ball",
+            "Earthquake",
+            "Surf",
             "Frustration",
-            "Pursuit",
-            "Thunderbolt"
+            "Sludge Bomb"
           ],
-          "score": 107.5
+          "score": 107.8
         },
         {
           "moves": [
-            "Shadow Ball",
+            "Earthquake",
+            "Surf",
+            "Return",
+            "Sludge Bomb"
+          ],
+          "score": 107.8
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Earthquake",
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 32",
+      "tier": "A"
+    },
+    {
+      "species": "Skarmory",
+      "evolved": "Skarmory",
+      "score": 127.0,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Fly",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Fly",
+            "Thief",
+            "Sand Attack"
+          ],
+          "score": 120.0
+        },
+        {
+          "moves": [
             "Frustration",
             "Return",
-            "Pursuit"
+            "Fly",
+            "Thief"
           ],
-          "score": 107.5
+          "score": 120.0
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 115.0
+          "best_move": "Frustration",
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 29",
-      "tier": "B"
+      "variants_tested": 5,
+      "first_route": "Route 45",
+      "tier": "A"
     },
     {
-      "species": "Tentacool",
-      "evolved": "Tentacruel",
-      "score": 115.0,
+      "species": "Totodile",
+      "evolved": "Feraligatr",
+      "score": 127.0,
       "best_moveset": [
+        "Screech",
         "Surf",
-        "Sludge Bomb",
-        "Ice Beam",
-        "Screech"
+        "Frustration",
+        "Earthquake"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Bite",
             "Surf",
-            "Sludge Bomb",
-            "Screech",
-            "Frustration"
+            "Frustration",
+            "Earthquake"
           ],
-          "score": 115.0
+          "score": 102.5
         },
         {
           "moves": [
+            "Bite",
             "Surf",
-            "Sludge Bomb",
-            "Ice Beam",
-            "Frustration"
+            "Return",
+            "Earthquake"
           ],
-          "score": 80.0
+          "score": 102.5
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Sludge Bomb",
-          "score": 115.0
+          "best_move": "Frustration",
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -2303,13 +1247,13 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 32 (old_rod)",
-      "tier": "B"
+      "first_route": "Starter",
+      "tier": "A"
     },
     {
       "species": "Voltorb",
       "evolved": "Electrode",
-      "score": 115.0,
+      "score": 127.0,
       "best_moveset": [
         "Thunderbolt",
         "Light Screen",
@@ -2324,7 +1268,7 @@
             "Light Screen",
             "Frustration"
           ],
-          "score": 115.0
+          "score": 127.0
         },
         {
           "moves": [
@@ -2333,13 +1277,17 @@
             "Light Screen",
             "Return"
           ],
-          "score": 115.0
+          "score": 127.0
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Thunderbolt",
-          "score": 115.0
+          "score": 127.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -2348,86 +1296,46 @@
       },
       "variants_tested": 5,
       "first_route": "Olivine City (trade Krabby) (gift)",
-      "tier": "B"
+      "tier": "A"
     },
     {
-      "species": "Nidoking",
-      "evolved": "Nidoking",
-      "score": 114.6,
+      "species": "Tentacool",
+      "evolved": "Tentacruel",
+      "score": 126.3,
       "best_moveset": [
-        "Leer",
-        "Earthquake",
-        "Frustration",
-        "Surf"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Earthquake",
-            "Frustration",
-            "Surf"
-          ],
-          "score": 82.2
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Earthquake",
-            "Frustration",
-            "Thunderbolt"
-          ],
-          "score": 82.2
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Earthquake",
-          "score": 114.6
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Ekans",
-      "evolved": "Arbok",
-      "score": 112.8,
-      "best_moveset": [
+        "Surf",
         "Sludge Bomb",
-        "Bite",
-        "Frustration",
+        "Ice Beam",
         "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Surf",
             "Sludge Bomb",
             "Screech",
-            "Frustration",
-            "Earthquake"
+            "Frustration"
           ],
-          "score": 112.8
+          "score": 126.3
         },
         {
           "moves": [
+            "Surf",
             "Sludge Bomb",
-            "Bite",
-            "Frustration",
-            "Earthquake"
+            "Ice Beam",
+            "Frustration"
           ],
-          "score": 56.4
+          "score": 63.2
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Sludge Bomb",
-          "score": 112.8
+          "score": 126.3
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -2435,390 +1343,13 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 32",
-      "tier": "B"
+      "first_route": "New Bark Town (old_rod)",
+      "tier": "A"
     },
     {
-      "species": "Spearow",
-      "evolved": "Fearow",
-      "score": 110.4,
-      "best_moveset": [
-        "Frustration",
-        "Drill Peck",
-        "Pursuit",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Drill Peck",
-            "Pursuit"
-          ],
-          "score": 110.4
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Drill Peck",
-            "Thief"
-          ],
-          "score": 110.4
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 110.4
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "B"
-    },
-    {
-      "species": "Seel",
-      "evolved": "Dewgong",
-      "score": 106.1,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Frustration",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Blizzard",
-            "Frustration"
-          ],
-          "score": 106.1
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Blizzard",
-            "Return"
-          ],
-          "score": 106.1
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 106.1
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Whirl Islands",
-      "tier": "B"
-    },
-    {
-      "species": "Marill",
-      "evolved": "Azumarill",
-      "score": 105.9,
-      "best_moveset": [
-        "Surf",
-        "Frustration",
-        "Tail Whip",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Ice Beam",
-            "Iron Tail"
-          ],
-          "score": 70.6
-        },
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Ice Beam"
-          ],
-          "score": 70.6
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 105.9
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 42",
-      "tier": "B"
-    },
-    {
-      "species": "Sentret",
-      "evolved": "Furret",
-      "score": 103.9,
-      "best_moveset": [
-        "Shadow Ball",
-        "Frustration",
-        "Iron Tail",
-        "Surf"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 103.9
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "Route 29",
-      "tier": "B"
-    },
-    {
-      "species": "Ponyta",
-      "evolved": "Rapidash",
-      "score": 103.9,
-      "best_moveset": [
-        "Flamethrower",
-        "Frustration",
-        "Iron Tail",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Return"
-          ],
-          "score": 103.9
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Iron Tail"
-          ],
-          "score": 103.9
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 103.9
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 27",
-      "tier": "B"
-    },
-    {
-      "species": "Psyduck",
-      "evolved": "Golduck",
-      "score": 100.7,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Frustration",
-        "Screech"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Return",
-            "Screech"
-          ],
-          "score": 100.7
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Frustration",
-            "Return"
-          ],
-          "score": 100.7
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Surf",
-          "score": 100.7
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "National Park",
-      "tier": "B"
-    },
-    {
-      "species": "Ledyba",
-      "evolved": "Ledian",
-      "score": 100.5,
-      "best_moveset": [
-        "Thief",
-        "Light Screen",
-        "Ice Punch",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thief",
-            "Light Screen",
-            "Ice Punch",
-            "Return"
-          ],
-          "score": 100.5
-        },
-        {
-          "moves": [
-            "Thief",
-            "Light Screen",
-            "Reflect",
-            "Ice Punch"
-          ],
-          "score": 83.4
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 100.5
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30",
-      "tier": "B"
-    },
-    {
-      "species": "Dratini",
-      "evolved": "Dragonair",
-      "score": 99.6,
-      "best_moveset": [
-        "Frustration",
-        "Thunder Wave",
-        "Surf",
-        "Thunderbolt"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Thunder Wave",
-            "Surf",
-            "Flamethrower"
-          ],
-          "score": 99.6
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Thunder Wave",
-            "Surf",
-            "Ice Beam"
-          ],
-          "score": 99.6
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 99.6
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Dragon's Den (good_rod)",
-      "tier": "B"
-    },
-    {
-      "species": "Exeggcute",
-      "evolved": "Exeggcute",
-      "score": 98.7,
-      "best_moveset": [
-        "Thief",
-        "Leech Seed",
-        "Confusion",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thief",
-            "Leech Seed",
-            "Confusion",
-            "Return"
-          ],
-          "score": 98.7
-        },
-        {
-          "moves": [
-            "Thief",
-            "Reflect",
-            "Leech Seed",
-            "Sleep Powder"
-          ],
-          "score": 86.3
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 98.7
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29 (headbutt)",
-      "tier": "B"
-    },
-    {
-      "species": "Abra",
-      "evolved": "Kadabra",
-      "score": 92.7,
+      "species": "Alakazam",
+      "evolved": "Alakazam",
+      "score": 125.7,
       "best_moveset": [
         "Psychic",
         "Thief",
@@ -2833,22 +1364,26 @@
             "Reflect",
             "Ice Punch"
           ],
-          "score": 92.7
+          "score": 125.7
         },
         {
           "moves": [
             "Psychic",
             "Thief",
-            "Fire Punch",
-            "Ice Punch"
+            "Reflect",
+            "Thunder Punch"
           ],
-          "score": 92.7
+          "score": 125.7
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Thief",
-          "score": 92.7
+          "score": 125.7
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -2856,131 +1391,47 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 34",
-      "tier": "B"
+      "first_route": "Route 34 (trade)",
+      "tier": "A"
     },
     {
-      "species": "Sunflora",
-      "evolved": "Sunflora",
-      "score": 91.7,
+      "species": "Pineco",
+      "evolved": "Forretress",
+      "score": 125.1,
       "best_moveset": [
-        "Giga Drain",
         "Frustration",
-        "Sludge Bomb",
-        "Return"
+        "Sunny Day",
+        "Solar Beam",
+        "Attract"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
             "Frustration",
-            "Sludge Bomb",
-            "Hyper Beam"
+            "Return",
+            "Sunny Day",
+            "Solar Beam"
           ],
-          "score": 91.7
+          "score": 125.1
         },
         {
           "moves": [
-            "Giga Drain",
+            "Frustration",
             "Return",
-            "Sludge Bomb",
-            "Hyper Beam"
+            "Solar Beam",
+            "Attract"
           ],
-          "score": 91.7
+          "score": 125.1
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 91.7
+          "score": 125.1
         },
-        "Alakazam_Lv48": {
+        "Mr. Mime_Lv46": {
           "best_move": "",
           "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Sudowoodo",
-      "evolved": "Sudowoodo",
-      "score": 91.0,
-      "best_moveset": [
-        "Frustration",
-        "Rock Slide",
-        "Earthquake",
-        "Thief"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Rock Slide",
-            "Earthquake"
-          ],
-          "score": 91.0
-        },
-        {
-          "moves": [
-            "Rock Slide",
-            "Earthquake",
-            "Headbutt",
-            "Slam"
-          ],
-          "score": 91.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Rock Slide",
-          "score": 91.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 36 (Squirtbottle from Goldenrod Flower Shop) (gift)",
-      "tier": "B"
-    },
-    {
-      "species": "Vileplume",
-      "evolved": "Vileplume",
-      "score": 89.4,
-      "best_moveset": [
-        "Petal Dance",
-        "Sludge Bomb",
-        "Frustration",
-        "Stun Spore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Petal Dance",
-            "Sludge Bomb",
-            "Return",
-            "Stun Spore"
-          ],
-          "score": 89.4
-        },
-        {
-          "moves": [
-            "Petal Dance",
-            "Sludge Bomb",
-            "Frustration",
-            "Sleep Powder"
-          ],
-          "score": 67.1
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Sludge Bomb",
-          "score": 89.4
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -2988,43 +1439,47 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Ilex Forest (stone)",
-      "tier": "C"
+      "first_route": "Route 29 (headbutt)",
+      "tier": "A"
     },
     {
-      "species": "Zubat",
-      "evolved": "Golbat",
-      "score": 86.7,
+      "species": "Chinchou",
+      "evolved": "Lanturn",
+      "score": 124.1,
       "best_moveset": [
-        "Bite",
-        "Frustration",
-        "Wing Attack",
-        "Screech"
+        "Thunderbolt",
+        "Surf",
+        "Ice Beam",
+        "Thunder Wave"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Bite",
-            "Return",
-            "Wing Attack",
-            "Screech"
+            "Thunderbolt",
+            "Surf",
+            "Hydro Pump",
+            "Thunder Wave"
           ],
-          "score": 86.7
+          "score": 124.1
         },
         {
           "moves": [
-            "Bite",
-            "Frustration",
-            "Return",
-            "Wing Attack"
+            "Thunderbolt",
+            "Surf",
+            "Hydro Pump",
+            "Ice Beam"
           ],
-          "score": 43.3
+          "score": 93.1
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 86.7
+          "best_move": "Thunderbolt",
+          "score": 124.1
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -3032,145 +1487,13 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 30",
-      "tier": "C"
+      "first_route": "New Bark Town (good_rod)",
+      "tier": "A"
     },
     {
-      "species": "Nidoqueen",
-      "evolved": "Nidoqueen",
-      "score": 86.7,
-      "best_moveset": [
-        "Shadow Ball",
-        "Bite",
-        "Earthquake",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Bite",
-            "Earthquake",
-            "Return"
-          ],
-          "score": 86.7
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Bite",
-            "Earthquake",
-            "Surf"
-          ],
-          "score": 86.7
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 86.7
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park (stone)",
-      "tier": "C"
-    },
-    {
-      "species": "Yanma",
-      "evolved": "Yanma",
-      "score": 82.1,
-      "best_moveset": [
-        "Thief",
-        "Frustration",
-        "Wing Attack",
-        "Screech"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thief",
-            "Return",
-            "Wing Attack",
-            "Screech"
-          ],
-          "score": 82.1
-        },
-        {
-          "moves": [
-            "Thief",
-            "Frustration",
-            "Return",
-            "Screech"
-          ],
-          "score": 82.1
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 82.1
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 35",
-      "tier": "C"
-    },
-    {
-      "species": "Victreebel",
-      "evolved": "Victreebel",
-      "score": 81.9,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Return",
-        "Stun Spore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Sleep Powder",
-            "Razor Leaf"
-          ],
-          "score": 61.4
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Sleep Powder"
-          ],
-          "score": 61.4
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Sludge Bomb",
-          "score": 81.9
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31 (stone)",
-      "tier": "C"
-    },
-    {
-      "species": "Geodude",
-      "evolved": "Graveler",
-      "score": 79.5,
+      "species": "Golem",
+      "evolved": "Golem",
+      "score": 123.2,
       "best_moveset": [
         "Earthquake",
         "Frustration",
@@ -3185,7 +1508,7 @@
             "Return",
             "Rock Throw"
           ],
-          "score": 79.5
+          "score": 123.2
         },
         {
           "moves": [
@@ -3194,13 +1517,17 @@
             "Return",
             "Flamethrower"
           ],
-          "score": 79.5
+          "score": 123.2
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Earthquake",
-          "score": 79.5
+          "score": 123.2
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -3208,105 +1535,17 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 46",
-      "tier": "C"
+      "first_route": "Route 46 (trade)",
+      "tier": "A"
     },
     {
-      "species": "Cloyster",
-      "evolved": "Cloyster",
-      "score": 78.0,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Frustration",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Return",
-            "Leer"
-          ],
-          "score": 78.0
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Frustration",
-            "Return"
-          ],
-          "score": 52.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 78.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 27 (good_rod) (stone)",
-      "tier": "C"
-    },
-    {
-      "species": "Gengar",
-      "evolved": "Gengar",
-      "score": 76.0,
-      "best_moveset": [
-        "Shadow Ball",
-        "Thunderbolt",
-        "Thief",
-        "Fire Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Thunderbolt",
-            "Thief",
-            "Ice Punch"
-          ],
-          "score": 76.0
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Thunderbolt",
-            "Thief",
-            "Hypnosis"
-          ],
-          "score": 76.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Shadow Ball",
-          "score": 76.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31 (trade)",
-      "tier": "C"
-    },
-    {
-      "species": "Eevee",
-      "evolved": "Eevee",
-      "score": 71.4,
+      "species": "Aipom",
+      "evolved": "Aipom",
+      "score": 121.8,
       "best_moveset": [
         "Shadow Ball",
         "Frustration",
-        "Bite",
+        "Screech",
         "Iron Tail"
       ],
       "alt_movesets": [
@@ -3315,68 +1554,259 @@
             "Shadow Ball",
             "Frustration",
             "Return",
-            "Bite"
+            "Screech"
           ],
-          "score": 71.4
+          "score": 121.8
         },
         {
           "moves": [
             "Shadow Ball",
             "Return",
-            "Bite",
+            "Screech",
             "Iron Tail"
           ],
-          "score": 71.4
+          "score": 121.8
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Shadow Ball",
-          "score": 71.4
+          "score": 121.8
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house) (gift)",
-      "tier": "C"
+      "variants_tested": 5,
+      "first_route": "Route 33 (headbutt)",
+      "tier": "A"
     },
     {
-      "species": "Staryu",
-      "evolved": "Staryu",
-      "score": 70.5,
+      "species": "Rhyhorn",
+      "evolved": "Rhydon",
+      "score": 121.5,
+      "best_moveset": [
+        "Earthquake",
+        "Frustration",
+        "Iron Tail",
+        "Scary Face"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Frustration",
+            "Return",
+            "Iron Tail"
+          ],
+          "score": 121.5
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Frustration",
+            "Return",
+            "Scary Face"
+          ],
+          "score": 121.5
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Earthquake",
+          "score": 121.5
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Victory Road",
+      "tier": "B"
+    },
+    {
+      "species": "Tauros",
+      "evolved": "Tauros",
+      "score": 120.9,
+      "best_moveset": [
+        "Frustration",
+        "Earthquake",
+        "Iron Tail",
+        "Scary Face"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Earthquake",
+            "Iron Tail"
+          ],
+          "score": 120.9
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 120.9
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 2,
+      "first_route": "Route 38",
+      "tier": "B"
+    },
+    {
+      "species": "Bellossom",
+      "evolved": "Bellossom",
+      "score": 119.9,
+      "best_moveset": [
+        "Petal Dance",
+        "Frustration",
+        "Sleep Powder",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Petal Dance",
+            "Frustration",
+            "Return",
+            "Stun Spore"
+          ],
+          "score": 119.9
+        },
+        {
+          "moves": [
+            "Petal Dance",
+            "Return",
+            "Sleep Powder",
+            "Stun Spore"
+          ],
+          "score": 119.9
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 119.9
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Swinub",
+      "evolved": "Piloswine",
+      "score": 118.4,
+      "best_moveset": [
+        "Earthquake",
+        "Frustration",
+        "Ice Beam",
+        "Rain Dance"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Frustration",
+            "Return",
+            "Ice Beam"
+          ],
+          "score": 118.4
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Frustration",
+            "Return",
+            "Blizzard"
+          ],
+          "score": 118.4
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Earthquake",
+          "score": 118.4
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ice Path",
+      "tier": "B"
+    },
+    {
+      "species": "Mantine",
+      "evolved": "Mantine",
+      "score": 117.5,
       "best_moveset": [
         "Surf",
-        "Thunderbolt",
         "Ice Beam",
-        "Light Screen"
+        "Frustration",
+        "Wing Attack"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Thunderbolt",
-            "Light Screen",
-            "Blizzard"
+            "Ice Beam",
+            "Blizzard",
+            "Frustration"
           ],
-          "score": 70.5
+          "score": 117.5
         },
         {
           "moves": [
-            "Waterfall",
-            "Thunderbolt",
+            "Surf",
             "Ice Beam",
-            "Light Screen"
+            "Blizzard",
+            "Return"
           ],
-          "score": 59.7
+          "score": 117.5
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Surf",
-          "score": 70.5
+          "score": 117.5
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -3384,43 +1814,287 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "New Bark Town (good_rod)",
-      "tier": "C"
+      "first_route": "Route 41 (surf)",
+      "tier": "B"
     },
     {
-      "species": "Growlithe",
-      "evolved": "Growlithe",
-      "score": 67.9,
+      "species": "Farfetch'd",
+      "evolved": "Farfetch'd",
+      "score": 116.8,
       "best_moveset": [
-        "Leer",
-        "Flamethrower",
         "Frustration",
+        "Swords Dance",
+        "Thief",
+        "Fly"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Swords Dance",
+            "Thief"
+          ],
+          "score": 116.8
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Swords Dance",
+            "Fly"
+          ],
+          "score": 116.8
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 116.8
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 43",
+      "tier": "B"
+    },
+    {
+      "species": "Miltank",
+      "evolved": "Miltank",
+      "score": 116.0,
+      "best_moveset": [
+        "Shadow Ball",
+        "Frustration",
+        "Earthquake",
         "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Bite",
-            "Flamethrower",
+            "Shadow Ball",
             "Frustration",
+            "Return",
+            "Earthquake"
+          ],
+          "score": 116.0
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Frustration",
+            "Return",
             "Iron Tail"
           ],
-          "score": 45.3
+          "score": 116.0
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 116.0
         },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 38",
+      "tier": "B"
+    },
+    {
+      "species": "Cyndaquil",
+      "evolved": "Typhlosion",
+      "score": 115.8,
+      "best_moveset": [
+        "Flamethrower",
+        "Fire Blast",
+        "Frustration",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Flamethrower",
+            "Fire Blast",
+            "Return",
+            "Thunder Punch"
+          ],
+          "score": 115.8
+        },
+        {
+          "moves": [
+            "Flamethrower",
+            "Fire Blast",
+            "Frustration",
+            "Earthquake"
+          ],
+          "score": 115.8
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Fire Blast",
+          "score": 115.8
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Starter",
+      "tier": "B"
+    },
+    {
+      "species": "Natu",
+      "evolved": "Xatu",
+      "score": 112.2,
+      "best_moveset": [
+        "Future Sight",
+        "Thief",
+        "Frustration",
+        "Solar Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Future Sight",
+            "Thief",
+            "Frustration",
+            "Return"
+          ],
+          "score": 112.2
+        },
+        {
+          "moves": [
+            "Future Sight",
+            "Thief",
+            "Return",
+            "Solar Beam"
+          ],
+          "score": 112.2
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 112.2
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Ruins of Alph Outside",
+      "tier": "B"
+    },
+    {
+      "species": "Jolteon",
+      "evolved": "Jolteon",
+      "score": 108.1,
+      "best_moveset": [
+        "Bite",
+        "Thunderbolt",
+        "Shadow Ball",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Bite",
+            "Thunderbolt",
+            "Shadow Ball",
+            "Thunder"
+          ],
+          "score": 108.1
+        },
+        {
+          "moves": [
+            "Bite",
+            "Thunderbolt",
+            "Shadow Ball",
+            "Return"
+          ],
+          "score": 108.1
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Thunderbolt",
+          "score": 108.1
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Arcanine",
+      "evolved": "Arcanine",
+      "score": 107.7,
+      "best_moveset": [
+        "Bite",
+        "Flamethrower",
+        "Fire Blast",
+        "Frustration"
+      ],
+      "alt_movesets": [
         {
           "moves": [
             "Bite",
             "Flamethrower",
             "Fire Blast",
-            "Frustration"
+            "Return"
           ],
-          "score": 45.3
+          "score": 107.7
+        },
+        {
+          "moves": [
+            "Bite",
+            "Fire Blast",
+            "Frustration",
+            "Return"
+          ],
+          "score": 107.7
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 67.9
+          "best_move": "Fire Blast",
+          "score": 107.7
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -3428,87 +2102,47 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 35",
-      "tier": "C"
+      "first_route": "Route 35 (stone)",
+      "tier": "B"
     },
     {
-      "species": "Machop",
-      "evolved": "Machoke",
-      "score": 66.7,
+      "species": "Stantler",
+      "evolved": "Stantler",
+      "score": 104.8,
       "best_moveset": [
-        "Cross Chop",
         "Frustration",
         "Earthquake",
-        "Leer"
+        "Thief",
+        "Hypnosis"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Cross Chop",
             "Frustration",
+            "Return",
             "Earthquake",
-            "Flamethrower"
+            "Thief"
           ],
-          "score": 44.4
+          "score": 104.8
         },
         {
           "moves": [
-            "Cross Chop",
-            "Vital Throw",
             "Frustration",
-            "Earthquake"
+            "Return",
+            "Earthquake",
+            "Hypnosis"
           ],
-          "score": 44.4
+          "score": 104.8
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 66.7
+          "score": 104.8
         },
-        "Alakazam_Lv48": {
+        "Mr. Mime_Lv46": {
           "best_move": "",
           "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod Dept Store 5F (trade Drowzee) (gift)",
-      "tier": "C"
-    },
-    {
-      "species": "Onix",
-      "evolved": "Onix",
-      "score": 66.4,
-      "best_moveset": [
-        "Earthquake",
-        "Frustration",
-        "Screech",
-        "Rock Throw"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Frustration",
-            "Return",
-            "Screech"
-          ],
-          "score": 66.4
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Return",
-            "Screech",
-            "Rock Throw"
-          ],
-          "score": 66.4
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Earthquake",
-          "score": 66.4
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -3516,43 +2150,950 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Union Cave",
-      "tier": "C"
+      "first_route": "Route 37",
+      "tier": "B"
     },
     {
-      "species": "Caterpie",
-      "evolved": "Butterfree",
-      "score": 64.5,
+      "species": "Gligar",
+      "evolved": "Gligar",
+      "score": 103.7,
       "best_moveset": [
-        "Sleep Powder",
-        "Stun Spore",
-        "Psybeam",
-        "Frustration"
+        "Frustration",
+        "Sludge Bomb",
+        "Feint Attack",
+        "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sleep Powder",
-            "Stun Spore",
-            "Psybeam",
-            "Return"
+            "Frustration",
+            "Return",
+            "Sludge Bomb",
+            "Screech"
           ],
-          "score": 64.5
+          "score": 103.7
         },
         {
           "moves": [
-            "Sleep Powder",
-            "Psybeam",
-            "Frustration",
-            "Return"
+            "Return",
+            "Sludge Bomb",
+            "Feint Attack",
+            "Screech"
           ],
-          "score": 48.3
+          "score": 103.7
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 64.5
+          "score": 103.7
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 45",
+      "tier": "B"
+    },
+    {
+      "species": "Pidgey",
+      "evolved": "Pidgeot",
+      "score": 102.2,
+      "best_moveset": [
+        "Frustration",
+        "Wing Attack",
+        "Thief",
+        "Sand Attack"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Wing Attack",
+            "Thief"
+          ],
+          "score": 102.2
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Thief",
+            "Fly"
+          ],
+          "score": 102.2
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 102.2
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29",
+      "tier": "B"
+    },
+    {
+      "species": "Hoothoot",
+      "evolved": "Noctowl",
+      "score": 101.6,
+      "best_moveset": [
+        "Frustration",
+        "Thief",
+        "Reflect",
+        "Hypnosis"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Thief",
+            "Reflect"
+          ],
+          "score": 101.6
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Thief",
+            "Hypnosis"
+          ],
+          "score": 101.6
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 101.6
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29",
+      "tier": "B"
+    },
+    {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 99.5,
+      "best_moveset": [
+        "Shadow Ball",
+        "Frustration",
+        "Flamethrower",
+        "Ice Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Frustration",
+            "Return",
+            "Flamethrower"
+          ],
+          "score": 99.5
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Frustration",
+            "Return",
+            "Ice Beam"
+          ],
+          "score": 99.5
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 99.5
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Heracross",
+      "evolved": "Heracross",
+      "score": 99.4,
+      "best_moveset": [
+        "Frustration",
+        "Earthquake",
+        "Sunny Day",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Earthquake",
+            "Leer"
+          ],
+          "score": 99.4
+        },
+        {
+          "moves": [
+            "Return",
+            "Earthquake",
+            "Sunny Day",
+            "Leer"
+          ],
+          "score": 99.4
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 99.4
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 33 (headbutt)",
+      "tier": "B"
+    },
+    {
+      "species": "Doduo",
+      "evolved": "Dodrio",
+      "score": 98.5,
+      "best_moveset": [
+        "Frustration",
+        "Drill Peck",
+        "Pursuit",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Drill Peck",
+            "Pursuit"
+          ],
+          "score": 98.5
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Drill Peck",
+            "Thief"
+          ],
+          "score": 98.5
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 98.5
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 27",
+      "tier": "B"
+    },
+    {
+      "species": "Krabby",
+      "evolved": "Kingler",
+      "score": 95.4,
+      "best_moveset": [
+        "Frustration",
+        "Surf",
+        "Rain Dance",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Surf",
+            "Leer"
+          ],
+          "score": 95.4
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Crabhammer",
+            "Leer"
+          ],
+          "score": 95.4
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 95.4
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (old_rod)",
+      "tier": "B"
+    },
+    {
+      "species": "Cubone",
+      "evolved": "Marowak",
+      "score": 93.5,
+      "best_moveset": [
+        "Earthquake",
+        "Frustration",
+        "Flamethrower",
+        "Ice Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Frustration",
+            "Return",
+            "Flamethrower"
+          ],
+          "score": 93.5
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Frustration",
+            "Return",
+            "Ice Beam"
+          ],
+          "score": 93.5
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Earthquake",
+          "score": 93.5
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Game Corner (800 coins) (gift)",
+      "tier": "B"
+    },
+    {
+      "species": "Sandshrew",
+      "evolved": "Sandslash",
+      "score": 92.6,
+      "best_moveset": [
+        "Earthquake",
+        "Frustration",
+        "Iron Tail",
+        "Thief"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Frustration",
+            "Return",
+            "Iron Tail"
+          ],
+          "score": 92.6
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Headbutt",
+            "Slash",
+            "Iron Tail"
+          ],
+          "score": 92.6
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Earthquake",
+          "score": 92.6
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Union Cave",
+      "tier": "B"
+    },
+    {
+      "species": "Psyduck",
+      "evolved": "Golduck",
+      "score": 91.2,
+      "best_moveset": [
+        "Surf",
+        "Ice Beam",
+        "Frustration",
+        "Screech"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Return",
+            "Screech"
+          ],
+          "score": 91.2
+        },
+        {
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Frustration",
+            "Return"
+          ],
+          "score": 91.2
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Surf",
+          "score": 91.2
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest",
+      "tier": "B"
+    },
+    {
+      "species": "Ekans",
+      "evolved": "Arbok",
+      "score": 89.1,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Bite",
+        "Frustration",
+        "Screech"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Screech",
+            "Frustration",
+            "Earthquake"
+          ],
+          "score": 89.1
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Bite",
+            "Frustration",
+            "Earthquake"
+          ],
+          "score": 44.5
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Sludge Bomb",
+          "score": 89.1
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 32",
+      "tier": "B"
+    },
+    {
+      "species": "Spearow",
+      "evolved": "Fearow",
+      "score": 88.6,
+      "best_moveset": [
+        "Frustration",
+        "Drill Peck",
+        "Pursuit",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Drill Peck",
+            "Pursuit"
+          ],
+          "score": 88.6
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Drill Peck",
+            "Thief"
+          ],
+          "score": 88.6
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 88.6
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
+      "tier": "B"
+    },
+    {
+      "species": "Rattata",
+      "evolved": "Raticate",
+      "score": 88.0,
+      "best_moveset": [
+        "Shadow Ball",
+        "Frustration",
+        "Pursuit",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Frustration",
+            "Return",
+            "Pursuit"
+          ],
+          "score": 88.0
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Headbutt",
+            "Hyper Fang",
+            "Pursuit"
+          ],
+          "score": 88.0
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 88.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 29",
+      "tier": "B"
+    },
+    {
+      "species": "Seel",
+      "evolved": "Dewgong",
+      "score": 86.8,
+      "best_moveset": [
+        "Ice Beam",
+        "Surf",
+        "Frustration",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Blizzard",
+            "Frustration"
+          ],
+          "score": 86.8
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Blizzard",
+            "Return"
+          ],
+          "score": 86.8
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Ice Beam",
+          "score": 86.8
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Whirl Islands",
+      "tier": "B"
+    },
+    {
+      "species": "Abra",
+      "evolved": "Kadabra",
+      "score": 84.5,
+      "best_moveset": [
+        "Psychic",
+        "Thief",
+        "Reflect",
+        "Fire Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Thief",
+            "Reflect",
+            "Ice Punch"
+          ],
+          "score": 84.5
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Thief",
+            "Reflect",
+            "Thunder Punch"
+          ],
+          "score": 84.5
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Thief",
+          "score": 84.5
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 34",
+      "tier": "C"
+    },
+    {
+      "species": "Exeggcute",
+      "evolved": "Exeggcute",
+      "score": 83.6,
+      "best_moveset": [
+        "Thief",
+        "Solar Beam",
+        "Reflect",
+        "Leech Seed"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thief",
+            "Solar Beam",
+            "Leech Seed",
+            "Confusion"
+          ],
+          "score": 83.6
+        },
+        {
+          "moves": [
+            "Thief",
+            "Solar Beam",
+            "Reflect",
+            "Frustration"
+          ],
+          "score": 40.8
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Solar Beam",
+          "score": 83.6
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29 (headbutt)",
+      "tier": "C"
+    },
+    {
+      "species": "Ponyta",
+      "evolved": "Rapidash",
+      "score": 82.4,
+      "best_moveset": [
+        "Flamethrower",
+        "Frustration",
+        "Iron Tail",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Flamethrower",
+            "Fire Blast",
+            "Frustration",
+            "Return"
+          ],
+          "score": 82.4
+        },
+        {
+          "moves": [
+            "Flamethrower",
+            "Fire Blast",
+            "Frustration",
+            "Iron Tail"
+          ],
+          "score": 82.4
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 82.4
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 27",
+      "tier": "C"
+    },
+    {
+      "species": "Sentret",
+      "evolved": "Furret",
+      "score": 81.1,
+      "best_moveset": [
+        "Shadow Ball",
+        "Frustration",
+        "Iron Tail",
+        "Surf"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sunny Day",
+            "Frustration",
+            "Iron Tail",
+            "Surf"
+          ],
+          "score": 77.0
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 81.1
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 2,
+      "first_route": "Route 29",
+      "tier": "C"
+    },
+    {
+      "species": "Dratini",
+      "evolved": "Dragonair",
+      "score": 80.3,
+      "best_moveset": [
+        "Frustration",
+        "Thunder Wave",
+        "Flamethrower",
+        "Ice Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Thunder Wave",
+            "Flamethrower",
+            "Ice Beam"
+          ],
+          "score": 80.3
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Thunder Wave",
+            "Flamethrower",
+            "Thunderbolt"
+          ],
+          "score": 80.3
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 80.3
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Dragon's Den (good_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Ledyba",
+      "evolved": "Ledian",
+      "score": 72.1,
+      "best_moveset": [
+        "Thief",
+        "Reflect",
+        "Light Screen",
+        "Ice Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thief",
+            "Light Screen",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 71.0
+        },
+        {
+          "moves": [
+            "Thief",
+            "Reflect",
+            "Ice Punch",
+            "Frustration"
+          ],
+          "score": 39.7
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Thief",
+          "score": 72.1
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -3564,127 +3105,43 @@
       "tier": "C"
     },
     {
-      "species": "Corsola",
-      "evolved": "Corsola",
-      "score": 64.0,
+      "species": "Sunflora",
+      "evolved": "Sunflora",
+      "score": 72.1,
       "best_moveset": [
-        "Surf",
-        "Ice Beam",
+        "Giga Drain",
         "Frustration",
-        "Earthquake"
+        "Sludge Bomb",
+        "Sunny Day"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Surf",
-            "Ice Beam",
-            "Return",
-            "Earthquake"
-          ],
-          "score": 64.0
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Earthquake",
-            "Strength"
-          ],
-          "score": 64.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Surf",
-          "score": 64.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "New Bark Town (good_rod)",
-      "tier": "C"
-    },
-    {
-      "species": "Tyrogue",
-      "evolved": "Hitmonchan",
-      "score": 63.7,
-      "best_moveset": [
-        "Frustration",
-        "Mach Punch",
-        "Pursuit",
-        "Fire Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
+            "Giga Drain",
             "Frustration",
             "Return",
-            "Mach Punch",
-            "Pursuit"
+            "Sludge Bomb"
           ],
-          "score": 63.7
+          "score": 72.1
         },
         {
           "moves": [
+            "Solar Beam",
             "Frustration",
             "Return",
-            "Mach Punch",
-            "Thief"
+            "Sludge Bomb"
           ],
-          "score": 63.7
+          "score": 72.1
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 63.7
+          "score": 72.1
         },
-        "Alakazam_Lv48": {
+        "Mr. Mime_Lv46": {
           "best_move": "",
           "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Mortar (Karate King, requires Surf + Waterfall) (gift)",
-      "tier": "C"
-    },
-    {
-      "species": "Venonat",
-      "evolved": "Venomoth",
-      "score": 62.2,
-      "best_moveset": [
-        "Thief",
-        "Psychic",
-        "Sludge Bomb",
-        "Stun Spore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thief",
-            "Psychic",
-            "Sludge Bomb",
-            "Sleep Powder"
-          ],
-          "score": 46.6
-        },
-        {
-          "moves": [
-            "Thief",
-            "Psychic",
-            "Sludge Bomb",
-            "Frustration"
-          ],
-          "score": 46.6
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Sludge Bomb",
-          "score": 62.2
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -3692,57 +3149,13 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Ilex Forest",
+      "first_route": "National Park (stone)",
       "tier": "C"
     },
     {
-      "species": "Poliwrath",
-      "evolved": "Poliwrath",
-      "score": 59.0,
-      "best_moveset": [
-        "Surf",
-        "Frustration",
-        "Earthquake",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Return",
-            "Earthquake",
-            "Ice Beam"
-          ],
-          "score": 59.0
-        },
-        {
-          "moves": [
-            "Surf",
-            "Hydro Pump",
-            "Frustration",
-            "Earthquake"
-          ],
-          "score": 59.0
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 59.0
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 30 (stone)",
-      "tier": "C"
-    },
-    {
-      "species": "Oddish",
-      "evolved": "Gloom",
-      "score": 57.2,
+      "species": "Vileplume",
+      "evolved": "Vileplume",
+      "score": 71.9,
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
@@ -3757,7 +3170,7 @@
             "Return",
             "Stun Spore"
           ],
-          "score": 57.2
+          "score": 71.9
         },
         {
           "moves": [
@@ -3766,13 +3179,833 @@
             "Frustration",
             "Sleep Powder"
           ],
-          "score": 42.9
+          "score": 53.9
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Sludge Bomb",
-          "score": 57.2
+          "score": 71.9
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Sudowoodo",
+      "evolved": "Sudowoodo",
+      "score": 71.8,
+      "best_moveset": [
+        "Frustration",
+        "Rock Slide",
+        "Earthquake",
+        "Feint Attack"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Rock Slide",
+            "Earthquake"
+          ],
+          "score": 71.8
+        },
+        {
+          "moves": [
+            "Return",
+            "Rock Slide",
+            "Earthquake",
+            "Feint Attack"
+          ],
+          "score": 71.8
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Rock Slide",
+          "score": 71.8
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 36 (Squirtbottle from Goldenrod Flower Shop) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Nidoqueen",
+      "evolved": "Nidoqueen",
+      "score": 68.7,
+      "best_moveset": [
+        "Shadow Ball",
+        "Bite",
+        "Earthquake",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Bite",
+            "Earthquake",
+            "Return"
+          ],
+          "score": 68.7
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Bite",
+            "Earthquake",
+            "Flamethrower"
+          ],
+          "score": 68.7
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 68.7
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Zubat",
+      "evolved": "Golbat",
+      "score": 68.5,
+      "best_moveset": [
+        "Bite",
+        "Frustration",
+        "Wing Attack",
+        "Screech"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Bite",
+            "Return",
+            "Wing Attack",
+            "Screech"
+          ],
+          "score": 68.5
+        },
+        {
+          "moves": [
+            "Bite",
+            "Frustration",
+            "Return",
+            "Wing Attack"
+          ],
+          "score": 34.3
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 68.5
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "C"
+    },
+    {
+      "species": "Machamp",
+      "evolved": "Machamp",
+      "score": 66.9,
+      "best_moveset": [
+        "Cross Chop",
+        "Frustration",
+        "Earthquake",
+        "Flamethrower"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Cross Chop",
+            "Vital Throw",
+            "Frustration",
+            "Earthquake"
+          ],
+          "score": 66.9
+        },
+        {
+          "moves": [
+            "Cross Chop",
+            "Vital Throw",
+            "Return",
+            "Earthquake"
+          ],
+          "score": 66.9
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 66.9
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift) (trade)",
+      "tier": "C"
+    },
+    {
+      "species": "Yanma",
+      "evolved": "Yanma",
+      "score": 65.0,
+      "best_moveset": [
+        "Thief",
+        "Frustration",
+        "Wing Attack",
+        "Screech"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thief",
+            "Return",
+            "Wing Attack",
+            "Screech"
+          ],
+          "score": 65.0
+        },
+        {
+          "moves": [
+            "Thief",
+            "Frustration",
+            "Return",
+            "Wing Attack"
+          ],
+          "score": 32.5
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 65.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 35",
+      "tier": "C"
+    },
+    {
+      "species": "Nidoking",
+      "evolved": "Nidoking",
+      "score": 64.2,
+      "best_moveset": [
+        "Shadow Ball",
+        "Earthquake",
+        "Frustration",
+        "Flamethrower"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Earthquake",
+            "Frustration",
+            "Ice Beam"
+          ],
+          "score": 64.2
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Earthquake",
+            "Return",
+            "Flamethrower"
+          ],
+          "score": 64.2
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 64.2
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Geodude",
+      "evolved": "Graveler",
+      "score": 63.5,
+      "best_moveset": [
+        "Earthquake",
+        "Frustration",
+        "Rock Throw",
+        "Flamethrower"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Frustration",
+            "Return",
+            "Rock Throw"
+          ],
+          "score": 63.5
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Frustration",
+            "Return",
+            "Flamethrower"
+          ],
+          "score": 63.5
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Earthquake",
+          "score": 63.5
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 46",
+      "tier": "C"
+    },
+    {
+      "species": "Staryu",
+      "evolved": "Staryu",
+      "score": 62.7,
+      "best_moveset": [
+        "Surf",
+        "Ice Beam",
+        "Thunderbolt",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Thunderbolt",
+            "Light Screen",
+            "Blizzard"
+          ],
+          "score": 62.7
+        },
+        {
+          "moves": [
+            "Waterfall",
+            "Ice Beam",
+            "Thunderbolt",
+            "Light Screen"
+          ],
+          "score": 53.2
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Surf",
+          "score": 62.7
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (good_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Cloyster",
+      "evolved": "Cloyster",
+      "score": 62.6,
+      "best_moveset": [
+        "Ice Beam",
+        "Surf",
+        "Frustration",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Frustration",
+            "Rain Dance"
+          ],
+          "score": 41.7
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Frustration",
+            "Return"
+          ],
+          "score": 41.7
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 62.6
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod) (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Gengar",
+      "evolved": "Gengar",
+      "score": 60.3,
+      "best_moveset": [
+        "Shadow Ball",
+        "Thunderbolt",
+        "Thief",
+        "Fire Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Thunderbolt",
+            "Thief",
+            "Ice Punch"
+          ],
+          "score": 60.3
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Thunderbolt",
+            "Thief",
+            "Hypnosis"
+          ],
+          "score": 60.3
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 60.3
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 31 (trade)",
+      "tier": "C"
+    },
+    {
+      "species": "Marill",
+      "evolved": "Azumarill",
+      "score": 58.4,
+      "best_moveset": [
+        "Surf",
+        "Frustration",
+        "Ice Beam",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Frustration",
+            "Return",
+            "Ice Beam"
+          ],
+          "score": 58.4
+        },
+        {
+          "moves": [
+            "Surf",
+            "Frustration",
+            "Return",
+            "Ice Punch"
+          ],
+          "score": 58.4
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Surf",
+          "score": 58.4
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 42",
+      "tier": "C"
+    },
+    {
+      "species": "Eevee",
+      "evolved": "Eevee",
+      "score": 56.9,
+      "best_moveset": [
+        "Shadow Ball",
+        "Frustration",
+        "Bite",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Frustration",
+            "Return",
+            "Bite"
+          ],
+          "score": 56.9
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Return",
+            "Bite",
+            "Iron Tail"
+          ],
+          "score": 56.9
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Shadow Ball",
+          "score": 56.9
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Corsola",
+      "evolved": "Corsola",
+      "score": 56.1,
+      "best_moveset": [
+        "Surf",
+        "Ice Beam",
+        "Frustration",
+        "Ancient Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Return",
+            "Ancient Power"
+          ],
+          "score": 56.1
+        },
+        {
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Frustration",
+            "Earthquake"
+          ],
+          "score": 56.1
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Surf",
+          "score": 56.1
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Cherrygrove City (good_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Onix",
+      "evolved": "Onix",
+      "score": 54.5,
+      "best_moveset": [
+        "Earthquake",
+        "Frustration",
+        "Screech",
+        "Rock Throw"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Frustration",
+            "Return",
+            "Screech"
+          ],
+          "score": 54.5
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Return",
+            "Screech",
+            "Rock Throw"
+          ],
+          "score": 54.5
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Earthquake",
+          "score": 54.5
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Violet City (trade Bellsprout) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Tyrogue",
+      "evolved": "Hitmonchan",
+      "score": 51.3,
+      "best_moveset": [
+        "Frustration",
+        "Mach Punch",
+        "Sunny Day",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mach Punch",
+            "Sunny Day"
+          ],
+          "score": 51.3
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Dynamic Punch",
+            "Sunny Day"
+          ],
+          "score": 51.3
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 51.3
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Mt. Mortar (Karate King, requires Surf + Waterfall) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Caterpie",
+      "evolved": "Butterfree",
+      "score": 50.8,
+      "best_moveset": [
+        "Sleep Powder",
+        "Psybeam",
+        "Stun Spore",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sleep Powder",
+            "Psybeam",
+            "Stun Spore",
+            "Return"
+          ],
+          "score": 50.8
+        },
+        {
+          "moves": [
+            "Sleep Powder",
+            "Psybeam",
+            "Frustration",
+            "Solar Beam"
+          ],
+          "score": 38.1
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 50.8
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "C"
+    },
+    {
+      "species": "Venonat",
+      "evolved": "Venomoth",
+      "score": 48.7,
+      "best_moveset": [
+        "Thief",
+        "Psychic",
+        "Sludge Bomb",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thief",
+            "Psychic",
+            "Sludge Bomb",
+            "Sleep Powder"
+          ],
+          "score": 36.5
+        },
+        {
+          "moves": [
+            "Thief",
+            "Psychic",
+            "Sludge Bomb",
+            "Frustration"
+          ],
+          "score": 36.5
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Sludge Bomb",
+          "score": 48.7
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -3784,83 +4017,91 @@
       "tier": "C"
     },
     {
-      "species": "Weedle",
-      "evolved": "Beedrill",
-      "score": 55.4,
+      "species": "Victreebel",
+      "evolved": "Victreebel",
+      "score": 48.7,
       "best_moveset": [
         "Sludge Bomb",
         "Frustration",
-        "Twineedle",
-        "Pursuit"
+        "Solar Beam",
+        "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Twineedle"
+            "Solar Beam",
+            "Sleep Powder"
           ],
-          "score": 55.4
+          "score": 48.7
         },
         {
           "moves": [
             "Sludge Bomb",
+            "Frustration",
             "Return",
-            "Twineedle",
-            "Pursuit"
+            "Solar Beam"
           ],
-          "score": 55.4
+          "score": 48.7
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Sludge Bomb",
-          "score": 55.4
+          "score": 48.7
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 30",
+      "variants_tested": 5,
+      "first_route": "Route 31 (stone)",
       "tier": "C"
     },
     {
-      "species": "Koffing",
-      "evolved": "Weezing",
-      "score": 55.1,
+      "species": "Poliwrath",
+      "evolved": "Poliwrath",
+      "score": 48.0,
       "best_moveset": [
-        "Sludge Bomb",
+        "Surf",
         "Frustration",
-        "Thunderbolt",
-        "Flamethrower"
+        "Earthquake",
+        "Ice Beam"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sludge Bomb",
+            "Surf",
             "Return",
-            "Thunderbolt",
-            "Flamethrower"
+            "Earthquake",
+            "Ice Beam"
           ],
-          "score": 55.1
+          "score": 48.0
         },
         {
           "moves": [
-            "Sludge Bomb",
+            "Surf",
+            "Hydro Pump",
             "Frustration",
-            "Thunderbolt",
-            "Fire Blast"
+            "Earthquake"
           ],
-          "score": 55.1
+          "score": 48.0
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Sludge Bomb",
-          "score": 55.1
+          "best_move": "Frustration",
+          "score": 48.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -3868,13 +4109,13 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Burned Tower",
+      "first_route": "Route 30 (stone)",
       "tier": "C"
     },
     {
       "species": "Shuckle",
       "evolved": "Shuckle",
-      "score": 54.0,
+      "score": 45.4,
       "best_moveset": [
         "Frustration",
         "Earthquake",
@@ -3889,7 +4130,7 @@
             "Encore",
             "Sludge Bomb"
           ],
-          "score": 54.0
+          "score": 45.4
         },
         {
           "moves": [
@@ -3898,13 +4139,17 @@
             "Earthquake",
             "Encore"
           ],
-          "score": 54.0
+          "score": 45.4
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 54.0
+          "score": 45.4
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -3913,12 +4158,156 @@
       },
       "variants_tested": 5,
       "first_route": "Cianwood City (Kirk's house) (gift)",
-      "tier": "C"
+      "tier": "F"
+    },
+    {
+      "species": "Horsea",
+      "evolved": "Seadra",
+      "score": 44.9,
+      "best_moveset": [
+        "Surf",
+        "Ice Beam",
+        "Frustration",
+        "Dragon Breath"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Hydro Pump",
+            "Ice Beam",
+            "Frustration"
+          ],
+          "score": 44.9
+        },
+        {
+          "moves": [
+            "Surf",
+            "Hydro Pump",
+            "Ice Beam",
+            "Return"
+          ],
+          "score": 44.9
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Surf",
+          "score": 44.9
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Whirl Islands (good_rod)",
+      "tier": "F"
+    },
+    {
+      "species": "Oddish",
+      "evolved": "Gloom",
+      "score": 44.8,
+      "best_moveset": [
+        "Petal Dance",
+        "Sludge Bomb",
+        "Frustration",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Petal Dance",
+            "Sludge Bomb",
+            "Return",
+            "Stun Spore"
+          ],
+          "score": 44.8
+        },
+        {
+          "moves": [
+            "Petal Dance",
+            "Sludge Bomb",
+            "Frustration",
+            "Sleep Powder"
+          ],
+          "score": 33.6
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Sludge Bomb",
+          "score": 44.8
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest",
+      "tier": "F"
+    },
+    {
+      "species": "Weedle",
+      "evolved": "Beedrill",
+      "score": 44.0,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Frustration",
+        "Twineedle",
+        "Pursuit"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Twineedle"
+          ],
+          "score": 44.0
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Return",
+            "Twineedle",
+            "Pursuit"
+          ],
+          "score": 44.0
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Sludge Bomb",
+          "score": 44.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 30",
+      "tier": "F"
     },
     {
       "species": "Togepi",
       "evolved": "Togepi",
-      "score": 53.2,
+      "score": 43.9,
       "best_moveset": [
         "Flamethrower",
         "Shadow Ball",
@@ -3933,7 +4322,7 @@
             "Encore",
             "Return"
           ],
-          "score": 53.2
+          "score": 43.9
         },
         {
           "moves": [
@@ -3942,13 +4331,17 @@
             "Encore",
             "Frustration"
           ],
-          "score": 53.2
+          "score": 43.9
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Shadow Ball",
-          "score": 53.2
+          "score": 43.9
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -3956,43 +4349,47 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Violet City (Elm's Aide, Mystery Egg) (gift)",
-      "tier": "C"
+      "first_route": "Violet City Pokemon Center (Elm's aide, after Falkner) (gift)",
+      "tier": "F"
     },
     {
-      "species": "Horsea",
-      "evolved": "Seadra",
-      "score": 49.9,
+      "species": "Koffing",
+      "evolved": "Weezing",
+      "score": 43.7,
       "best_moveset": [
-        "Surf",
-        "Hydro Pump",
-        "Ice Beam",
-        "Frustration"
+        "Sludge Bomb",
+        "Frustration",
+        "Flamethrower",
+        "Thunderbolt"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Surf",
-            "Hydro Pump",
-            "Ice Beam",
-            "Return"
+            "Sludge Bomb",
+            "Return",
+            "Flamethrower",
+            "Thunderbolt"
           ],
-          "score": 49.9
+          "score": 43.7
         },
         {
           "moves": [
-            "Surf",
-            "Hydro Pump",
-            "Ice Beam",
-            "Headbutt"
+            "Sludge Bomb",
+            "Frustration",
+            "Thunderbolt",
+            "Fire Blast"
           ],
-          "score": 49.9
+          "score": 43.7
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Hydro Pump",
-          "score": 49.9
+          "best_move": "Sludge Bomb",
+          "score": 43.7
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -4000,13 +4397,61 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Whirl Islands (good_rod)",
-      "tier": "C"
+      "first_route": "Burned Tower",
+      "tier": "F"
+    },
+    {
+      "species": "Growlithe",
+      "evolved": "Growlithe",
+      "score": 40.2,
+      "best_moveset": [
+        "Bite",
+        "Flamethrower",
+        "Fire Blast",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Bite",
+            "Flamethrower",
+            "Fire Blast",
+            "Return"
+          ],
+          "score": 40.2
+        },
+        {
+          "moves": [
+            "Bite",
+            "Flamethrower",
+            "Fire Blast",
+            "Headbutt"
+          ],
+          "score": 40.2
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Fire Blast",
+          "score": 40.2
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 35",
+      "tier": "F"
     },
     {
       "species": "Spinarak",
       "evolved": "Ariados",
-      "score": 49.7,
+      "score": 39.1,
       "best_moveset": [
         "Sludge Bomb",
         "Frustration",
@@ -4021,7 +4466,7 @@
             "Return",
             "Leech Life"
           ],
-          "score": 49.7
+          "score": 39.1
         },
         {
           "moves": [
@@ -4030,13 +4475,17 @@
             "Leech Life",
             "Thief"
           ],
-          "score": 49.7
+          "score": 39.1
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Sludge Bomb",
-          "score": 49.7
+          "score": 39.1
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -4045,130 +4494,46 @@
       },
       "variants_tested": 6,
       "first_route": "Route 30",
-      "tier": "C"
+      "tier": "F"
     },
     {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 49.5,
+      "species": "Tangela",
+      "evolved": "Tangela",
+      "score": 38.0,
       "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Return",
+        "Thief",
+        "Solar Beam",
+        "Sleep Powder",
         "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Sleep Powder",
-            "Razor Leaf"
-          ],
-          "score": 37.1
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Sleep Powder"
-          ],
-          "score": 37.1
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Sludge Bomb",
-          "score": 49.5
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31",
-      "tier": "C"
-    },
-    {
-      "species": "Poliwag",
-      "evolved": "Poliwhirl",
-      "score": 45.4,
-      "best_moveset": [
-        "Surf",
-        "Frustration",
-        "Earthquake",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Earthquake"
-          ],
-          "score": 45.4
-        },
-        {
-          "moves": [
-            "Surf",
-            "Return",
-            "Earthquake",
-            "Ice Beam"
-          ],
-          "score": 45.4
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 45.4
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 30",
-      "tier": "C"
-    },
-    {
-      "species": "Tangela",
-      "evolved": "Tangela",
-      "score": 40.8,
-      "best_moveset": [
-        "Thief",
-        "Sleep Powder",
-        "Stun Spore",
-        "Mega Drain"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
             "Thief",
-            "Sleep Powder",
-            "Mega Drain",
+            "Solar Beam",
+            "Stun Spore",
             "Frustration"
           ],
-          "score": 31.9
+          "score": 38.0
         },
         {
           "moves": [
             "Thief",
-            "Sleep Powder",
-            "Mega Drain",
+            "Solar Beam",
+            "Stun Spore",
             "Return"
           ],
-          "score": 31.9
+          "score": 38.0
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Thief",
-          "score": 40.8
+          "best_move": "Solar Beam",
+          "score": 38.0
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -4180,14 +4545,110 @@
       "tier": "F"
     },
     {
+      "species": "Poliwag",
+      "evolved": "Poliwhirl",
+      "score": 36.1,
+      "best_moveset": [
+        "Surf",
+        "Frustration",
+        "Earthquake",
+        "Ice Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Return",
+            "Earthquake",
+            "Ice Beam"
+          ],
+          "score": 36.1
+        },
+        {
+          "moves": [
+            "Surf",
+            "Frustration",
+            "Return",
+            "Earthquake"
+          ],
+          "score": 36.1
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 36.1
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 30",
+      "tier": "F"
+    },
+    {
+      "species": "Machop",
+      "evolved": "Machoke",
+      "score": 35.4,
+      "best_moveset": [
+        "Cross Chop",
+        "Frustration",
+        "Earthquake",
+        "Flamethrower"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Cross Chop",
+            "Vital Throw",
+            "Frustration",
+            "Earthquake"
+          ],
+          "score": 35.4
+        },
+        {
+          "moves": [
+            "Cross Chop",
+            "Vital Throw",
+            "Return",
+            "Earthquake"
+          ],
+          "score": 35.4
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 35.4
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift)",
+      "tier": "F"
+    },
+    {
       "species": "Jigglypuff",
       "evolved": "Jigglypuff",
-      "score": 40.3,
+      "score": 32.5,
       "best_moveset": [
         "Shadow Ball",
         "Frustration",
-        "Thunderbolt",
-        "Flamethrower"
+        "Flamethrower",
+        "Ice Beam"
       ],
       "alt_movesets": [
         {
@@ -4195,24 +4656,28 @@
             "Shadow Ball",
             "Frustration",
             "Return",
-            "Thunderbolt"
+            "Flamethrower"
           ],
-          "score": 40.3
+          "score": 32.5
         },
         {
           "moves": [
             "Shadow Ball",
             "Frustration",
             "Return",
-            "Flamethrower"
+            "Ice Beam"
           ],
-          "score": 40.3
+          "score": 32.5
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Shadow Ball",
-          "score": 40.3
+          "score": 32.5
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -4226,7 +4691,7 @@
     {
       "species": "Gastly",
       "evolved": "Haunter",
-      "score": 39.1,
+      "score": 31.2,
       "best_moveset": [
         "Shadow Ball",
         "Thunderbolt",
@@ -4237,26 +4702,30 @@
         {
           "moves": [
             "Shadow Ball",
+            "Thunderbolt",
             "Thief",
-            "Thunder",
-            "Hypnosis"
+            "Confuse Ray"
           ],
-          "score": 39.1
+          "score": 31.2
         },
         {
           "moves": [
             "Shadow Ball",
-            "Thunderbolt",
             "Thief",
-            "Frustration"
+            "Thunder",
+            "Hypnosis"
           ],
-          "score": 39.1
+          "score": 31.2
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Shadow Ball",
-          "score": 39.1
+          "score": 31.2
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -4268,53 +4737,57 @@
       "tier": "F"
     },
     {
-      "species": "Nidoran♂",
-      "evolved": "Nidorino",
-      "score": 38.8,
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 29.2,
       "best_moveset": [
+        "Sludge Bomb",
         "Frustration",
-        "Thunderbolt",
-        "Ice Beam",
-        "Leer"
+        "Solar Beam",
+        "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Thunderbolt",
-            "Ice Beam",
-            "Thief"
+            "Sludge Bomb",
+            "Return",
+            "Solar Beam",
+            "Sleep Powder"
           ],
-          "score": 25.9
+          "score": 29.2
         },
         {
           "moves": [
+            "Sludge Bomb",
             "Frustration",
             "Return",
-            "Thunderbolt",
-            "Ice Beam"
+            "Solar Beam"
           ],
-          "score": 25.9
+          "score": 29.2
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 38.8
+          "best_move": "Sludge Bomb",
+          "score": 29.2
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "National Park",
+      "variants_tested": 5,
+      "first_route": "Route 31",
       "tier": "F"
     },
     {
       "species": "Delibird",
       "evolved": "Delibird",
-      "score": 32.6,
+      "score": 28.8,
       "best_moveset": [
         "Ice Beam",
         "Thief",
@@ -4329,7 +4802,7 @@
             "Thief",
             "Frustration"
           ],
-          "score": 32.6
+          "score": 28.8
         },
         {
           "moves": [
@@ -4338,13 +4811,17 @@
             "Thief",
             "Return"
           ],
-          "score": 32.6
+          "score": 28.8
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Ice Beam",
-          "score": 32.6
+          "score": 28.8
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -4356,14 +4833,110 @@
       "tier": "F"
     },
     {
+      "species": "Nidoran M",
+      "evolved": "Nidorino",
+      "score": 21.2,
+      "best_moveset": [
+        "Frustration",
+        "Ice Beam",
+        "Thunderbolt",
+        "Thief"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Ice Beam",
+            "Thunderbolt"
+          ],
+          "score": 21.2
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Ice Beam",
+            "Thief"
+          ],
+          "score": 21.2
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 21.2
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park",
+      "tier": "F"
+    },
+    {
+      "species": "Nidoran F",
+      "evolved": "Nidorina",
+      "score": 19.8,
+      "best_moveset": [
+        "Bite",
+        "Frustration",
+        "Ice Beam",
+        "Thunderbolt"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Bite",
+            "Return",
+            "Ice Beam",
+            "Thunderbolt"
+          ],
+          "score": 19.8
+        },
+        {
+          "moves": [
+            "Bite",
+            "Frustration",
+            "Return",
+            "Ice Beam"
+          ],
+          "score": 19.8
+        }
+      ],
+      "per_boss_mon": {
+        "Espeon_Lv46": {
+          "best_move": "Frustration",
+          "score": 19.8
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv48": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park",
+      "tier": "F"
+    },
+    {
       "species": "Shellder",
       "evolved": "Shellder",
-      "score": 27.1,
+      "score": 14.2,
       "best_moveset": [
         "Frustration",
         "Surf",
         "Ice Beam",
-        "Leer"
+        "Rain Dance"
       ],
       "alt_movesets": [
         {
@@ -4371,24 +4944,28 @@
             "Frustration",
             "Return",
             "Surf",
-            "Leer"
+            "Ice Beam"
           ],
-          "score": 27.1
+          "score": 14.2
         },
         {
           "moves": [
             "Frustration",
             "Return",
             "Surf",
-            "Ice Beam"
+            "Blizzard"
           ],
-          "score": 18.0
+          "score": 14.2
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 27.1
+          "score": 14.2
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -4396,101 +4973,61 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 27 (good_rod)",
-      "tier": "F"
-    },
-    {
-      "species": "Nidoran♀",
-      "evolved": "Nidorina",
-      "score": 24.2,
-      "best_moveset": [
-        "Bite",
-        "Frustration",
-        "Thunderbolt",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Bite",
-            "Return",
-            "Thunderbolt",
-            "Ice Beam"
-          ],
-          "score": 24.2
-        },
-        {
-          "moves": [
-            "Bite",
-            "Frustration",
-            "Return",
-            "Thunderbolt"
-          ],
-          "score": 24.2
-        }
-      ],
-      "per_boss_mon": {
-        "Espeon_Lv46": {
-          "best_move": "Frustration",
-          "score": 24.2
-        },
-        "Alakazam_Lv48": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park",
+      "first_route": "New Bark Town (good_rod)",
       "tier": "F"
     },
     {
       "species": "Sunkern",
       "evolved": "Sunkern",
-      "score": 10.4,
+      "score": 8.2,
       "best_moveset": [
         "Frustration",
         "Giga Drain",
         "Sludge Bomb",
-        "Return"
+        "Sunny Day"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
             "Return",
-            "Sludge Bomb",
-            "Mega Drain"
+            "Giga Drain",
+            "Sludge Bomb"
           ],
-          "score": 10.4
+          "score": 8.2
         },
         {
           "moves": [
             "Frustration",
             "Return",
             "Sludge Bomb",
-            "Absorb"
+            "Solar Beam"
           ],
-          "score": 10.4
+          "score": 8.2
         }
       ],
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Frustration",
-          "score": 10.4
+          "score": 8.2
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "National Park",
       "tier": "F"
     },
     {
       "species": "Wobbuffet",
       "evolved": "Wobbuffet",
-      "score": 4.6,
+      "score": 4.3,
       "best_moveset": [
         "Mirror Coat",
         "Counter"
@@ -4499,7 +5036,11 @@
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Mirror Coat",
-          "score": 4.6
+          "score": 4.3
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -4507,13 +5048,13 @@
         }
       },
       "variants_tested": 1,
-      "first_route": "Dark Cave Blackthorn",
+      "first_route": "Goldenrod Game Corner (1500 coins) (gift)",
       "tier": "F"
     },
     {
       "species": "Unown",
       "evolved": "Unown",
-      "score": 2.6,
+      "score": 2.4,
       "best_moveset": [
         "Hidden Power"
       ],
@@ -4521,7 +5062,11 @@
       "per_boss_mon": {
         "Espeon_Lv46": {
           "best_move": "Hidden Power",
-          "score": 2.6
+          "score": 2.4
+        },
+        "Mr. Mime_Lv46": {
+          "best_move": "",
+          "score": 0.0
         },
         "Alakazam_Lv48": {
           "best_move": "",
@@ -4536,151 +5081,151 @@
   "team_cores": [
     {
       "species": [
-        "Exeggutor",
-        "Flareon"
+        "Lugia",
+        "Magnemite"
       ],
       "evolved": [
-        "Exeggutor",
-        "Flareon"
+        "Lugia",
+        "Magneton"
       ],
-      "core_score": 235.0,
-      "combined_coverage": 225.0,
+      "core_score": 368.0,
+      "combined_coverage": 354.0,
+      "switch_safety": 14,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Ho-Oh",
+        "Magnemite"
+      ],
+      "evolved": [
+        "Ho-Oh",
+        "Magneton"
+      ],
+      "core_score": 364.0,
+      "combined_coverage": 354.0,
       "switch_safety": 10,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Exeggutor",
-        "Vaporeon"
+        "Drowzee",
+        "Magnemite"
       ],
       "evolved": [
-        "Exeggutor",
-        "Vaporeon"
+        "Hypno",
+        "Magneton"
       ],
-      "core_score": 233.0,
-      "combined_coverage": 225.0,
+      "core_score": 362.0,
+      "combined_coverage": 354.0,
       "switch_safety": 8,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Paras",
-        "Vaporeon"
+        "Ho-Oh",
+        "Exeggutor"
       ],
       "evolved": [
-        "Parasect",
-        "Vaporeon"
+        "Ho-Oh",
+        "Exeggutor"
       ],
-      "core_score": 233.0,
-      "combined_coverage": 225.0,
+      "core_score": 362.0,
+      "combined_coverage": 354.0,
       "switch_safety": 8,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Flareon",
-        "Paras"
-      ],
-      "evolved": [
-        "Flareon",
-        "Parasect"
-      ],
-      "core_score": 232.0,
-      "combined_coverage": 225.0,
-      "switch_safety": 10,
-      "shared_weaknesses": [
-        "Rock"
-      ]
-    },
-    {
-      "species": [
-        "Slowpoke",
-        "Sneasel"
-      ],
-      "evolved": [
-        "Slowbro",
-        "Sneasel"
-      ],
-      "core_score": 232.0,
-      "combined_coverage": 225.0,
-      "switch_safety": 10,
-      "shared_weaknesses": [
-        "Bug"
-      ]
-    },
-    {
-      "species": [
         "Sneasel",
-        "Starmie"
-      ],
-      "evolved": [
-        "Sneasel",
-        "Starmie"
-      ],
-      "core_score": 232.0,
-      "combined_coverage": 225.0,
-      "switch_safety": 10,
-      "shared_weaknesses": [
-        "Bug"
-      ]
-    },
-    {
-      "species": [
-        "Exeggutor",
-        "Magikarp"
-      ],
-      "evolved": [
-        "Exeggutor",
-        "Gyarados"
-      ],
-      "core_score": 231.0,
-      "combined_coverage": 225.0,
-      "switch_safety": 6,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Flareon",
         "Slowpoke"
       ],
       "evolved": [
-        "Flareon",
+        "Sneasel",
         "Slowbro"
       ],
-      "core_score": 231.0,
-      "combined_coverage": 225.0,
-      "switch_safety": 6,
-      "shared_weaknesses": []
+      "core_score": 361.0,
+      "combined_coverage": 354.0,
+      "switch_safety": 10,
+      "shared_weaknesses": [
+        "Bug"
+      ]
     },
     {
       "species": [
-        "Flareon",
+        "Sneasel",
         "Starmie"
       ],
       "evolved": [
-        "Flareon",
+        "Sneasel",
         "Starmie"
       ],
-      "core_score": 231.0,
-      "combined_coverage": 225.0,
-      "switch_safety": 6,
-      "shared_weaknesses": []
+      "core_score": 361.0,
+      "combined_coverage": 354.0,
+      "switch_safety": 10,
+      "shared_weaknesses": [
+        "Bug"
+      ]
     },
     {
       "species": [
-        "Magikarp",
+        "Ho-Oh",
         "Sneasel"
       ],
       "evolved": [
-        "Gyarados",
+        "Ho-Oh",
         "Sneasel"
       ],
-      "core_score": 230.0,
-      "combined_coverage": 225.0,
+      "core_score": 359.0,
+      "combined_coverage": 354.0,
       "switch_safety": 8,
       "shared_weaknesses": [
         "Rock"
       ]
+    },
+    {
+      "species": [
+        "Lugia",
+        "Sneasel"
+      ],
+      "evolved": [
+        "Lugia",
+        "Sneasel"
+      ],
+      "core_score": 359.0,
+      "combined_coverage": 354.0,
+      "switch_safety": 8,
+      "shared_weaknesses": [
+        "Rock"
+      ]
+    },
+    {
+      "species": [
+        "Drowzee",
+        "Teddiursa"
+      ],
+      "evolved": [
+        "Hypno",
+        "Ursaring"
+      ],
+      "core_score": 358.0,
+      "combined_coverage": 354.0,
+      "switch_safety": 4,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Lugia",
+        "Teddiursa"
+      ],
+      "evolved": [
+        "Lugia",
+        "Ursaring"
+      ],
+      "core_score": 358.0,
+      "combined_coverage": 354.0,
+      "switch_safety": 4,
+      "shared_weaknesses": []
     }
   ],
   "future_values": {
@@ -4736,7 +5281,7 @@
         "Red": 5.0
       }
     },
-    "Gyarados": {
+    "Mantine": {
       "total": 88.5,
       "bosses": {
         "Erika": 15.0,
@@ -4749,7 +5294,7 @@
         "Red": 5.0
       }
     },
-    "Mantine": {
+    "Gyarados": {
       "total": 88.5,
       "bosses": {
         "Erika": 15.0,
@@ -4775,7 +5320,7 @@
         "Red": 6.0
       }
     },
-    "Rhyhorn": {
+    "Golem": {
       "total": 73.5,
       "bosses": {
         "Erika": -4.5,
@@ -4788,7 +5333,7 @@
         "Red": 12.0
       }
     },
-    "Graveler": {
+    "Rhyhorn": {
       "total": 73.5,
       "bosses": {
         "Erika": -4.5,
@@ -4814,20 +5359,7 @@
         "Red": 12.0
       }
     },
-    "Golem": {
-      "total": 73.5,
-      "bosses": {
-        "Erika": -4.5,
-        "Misty": -10.0,
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
-    "Rhydon": {
+    "Graveler": {
       "total": 73.5,
       "bosses": {
         "Erika": -4.5,
@@ -4841,6 +5373,19 @@
       }
     },
     "Onix": {
+      "total": 73.5,
+      "bosses": {
+        "Erika": -4.5,
+        "Misty": -10.0,
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
+    "Rhydon": {
       "total": 73.5,
       "bosses": {
         "Erika": -4.5,
@@ -4892,7 +5437,7 @@
         "Red": 6.0
       }
     },
-    "Tentacool": {
+    "Tentacruel": {
       "total": 61.0,
       "bosses": {
         "Erika": 12.0,
@@ -4905,7 +5450,7 @@
         "Red": 1.0
       }
     },
-    "Tentacruel": {
+    "Tentacool": {
       "total": 61.0,
       "bosses": {
         "Erika": 12.0,
@@ -4944,7 +5489,7 @@
         "Red": 4.0
       }
     },
-    "Slowpoke": {
+    "Starmie": {
       "total": 58.0,
       "bosses": {
         "Erika": -5.5,
@@ -4957,7 +5502,7 @@
         "Red": 4.0
       }
     },
-    "Starmie": {
+    "Slowpoke": {
       "total": 58.0,
       "bosses": {
         "Erika": -5.5,

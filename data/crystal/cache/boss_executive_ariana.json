@@ -1,64 +1,16 @@
 {
   "level_cap": 32,
-  "species_count": 91,
+  "species_count": 96,
   "rankings": [
-    {
-      "species": "Alakazam",
-      "evolved": "Alakazam",
-      "score": 240.0,
-      "best_moveset": [
-        "Future Sight",
-        "Ice Punch",
-        "Fire Punch",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Future Sight",
-            "Psybeam",
-            "Ice Punch",
-            "Fire Punch"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Future Sight",
-            "Ice Punch",
-            "Confusion",
-            "Fire Punch"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Future Sight",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Future Sight",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Punch",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (trade)",
-      "tier": "S"
-    },
     {
       "species": "Ekans",
       "evolved": "Arbok",
-      "score": 240.0,
+      "score": 265.0,
       "best_moveset": [
         "Sludge Bomb",
         "Frustration",
         "Screech",
-        "Bite"
+        "Dig"
       ],
       "alt_movesets": [
         {
@@ -68,30 +20,30 @@
             "Return",
             "Screech"
           ],
-          "score": 240.0
+          "score": 265.0
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Bite"
+            "Screech",
+            "Dig"
           ],
-          "score": 240.0
+          "score": 265.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Sludge Bomb",
-          "score": 80.0
+          "score": 95.0
         },
         "Murkrow_Lv32": {
           "best_move": "Sludge Bomb",
-          "score": 80.0
+          "score": 85.0
         }
       },
       "variants_tested": 5,
@@ -101,9 +53,9 @@
     {
       "species": "Arcanine",
       "evolved": "Arcanine",
-      "score": 240.0,
+      "score": 265.0,
       "best_moveset": [
-        "Flamethrower",
+        "Fire Blast",
         "Frustration",
         "Iron Tail",
         "Bite"
@@ -111,35 +63,35 @@
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
             "Fire Blast",
             "Frustration",
-            "Iron Tail"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
             "Return",
             "Iron Tail"
           ],
-          "score": 240.0
+          "score": 265.0
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Return",
+            "Bite"
+          ],
+          "score": 265.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
-          "best_move": "Flamethrower",
-          "score": 80.0
+          "best_move": "Fire Blast",
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Flamethrower",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Flamethrower",
-          "score": 80.0
+          "best_move": "Fire Blast",
+          "score": 85.0
         }
       },
       "variants_tested": 6,
@@ -147,203 +99,11 @@
       "tier": "S"
     },
     {
-      "species": "Cyndaquil",
-      "evolved": "Quilava",
-      "score": 240.0,
-      "best_moveset": [
-        "Flamethrower",
-        "Frustration",
-        "Iron Tail",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Iron Tail"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Return",
-            "Iron Tail"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Flamethrower",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Flamethrower",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Flamethrower",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "S"
-    },
-    {
-      "species": "Drowzee",
-      "evolved": "Hypno",
-      "score": 240.0,
-      "best_moveset": [
-        "Ice Punch",
-        "Confusion",
-        "Fire Punch",
-        "Hypnosis"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Punch",
-            "Confusion",
-            "Fire Punch",
-            "Frustration"
-          ],
-          "score": 214.7
-        },
-        {
-          "moves": [
-            "Ice Punch",
-            "Confusion",
-            "Fire Punch",
-            "Return"
-          ],
-          "score": 214.7
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Confusion",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Confusion",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Punch",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "S"
-    },
-    {
-      "species": "Dunsparce",
-      "evolved": "Dunsparce",
-      "score": 240.0,
-      "best_moveset": [
-        "Frustration",
-        "Thunderbolt",
-        "Flamethrower",
-        "Screech"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Thunderbolt",
-            "Flamethrower"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Flamethrower",
-            "Thunder"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Flamethrower",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Dark Cave",
-      "tier": "S"
-    },
-    {
-      "species": "Spearow",
-      "evolved": "Fearow",
-      "score": 240.0,
-      "best_moveset": [
-        "Frustration",
-        "Peck",
-        "Growl",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Peck",
-            "Growl"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Peck",
-            "Leer"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "S"
-    },
-    {
       "species": "Flareon",
       "evolved": "Flareon",
-      "score": 240.0,
+      "score": 265.0,
       "best_moveset": [
-        "Flamethrower",
+        "Fire Blast",
         "Frustration",
         "Shadow Ball",
         "Iron Tail"
@@ -351,141 +111,45 @@
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
             "Fire Blast",
             "Frustration",
-            "Shadow Ball"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
             "Return",
             "Shadow Ball"
           ],
-          "score": 240.0
+          "score": 265.0
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Return",
+            "Shadow Ball",
+            "Iron Tail"
+          ],
+          "score": 265.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
+          "best_move": "Fire Blast",
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Flamethrower",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Flamethrower",
-          "score": 80.0
+          "best_move": "Fire Blast",
+          "score": 85.0
         }
       },
       "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house) (gift) (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Sentret",
-      "evolved": "Furret",
-      "score": 240.0,
-      "best_moveset": [
-        "Frustration",
-        "Ice Punch",
-        "Shadow Ball",
-        "Fire Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Punch",
-            "Shadow Ball"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Punch",
-            "Fire Punch"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 29",
-      "tier": "S"
-    },
-    {
-      "species": "Gengar",
-      "evolved": "Gengar",
-      "score": 240.0,
-      "best_moveset": [
-        "Ice Punch",
-        "Thunderbolt",
-        "Fire Punch",
-        "Hypnosis"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Punch",
-            "Thunderbolt",
-            "Fire Punch",
-            "Thunder"
-          ],
-          "score": 215.7
-        },
-        {
-          "moves": [
-            "Ice Punch",
-            "Thunderbolt",
-            "Fire Punch",
-            "Shadow Ball"
-          ],
-          "score": 215.7
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Punch",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31 (trade)",
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
       "tier": "S"
     },
     {
       "species": "Zubat",
       "evolved": "Golbat",
-      "score": 240.0,
+      "score": 265.0,
       "best_moveset": [
         "Wing Attack",
         "Frustration",
@@ -500,7 +164,7 @@
             "Return",
             "Screech"
           ],
-          "score": 240.0
+          "score": 265.0
         },
         {
           "moves": [
@@ -509,21 +173,21 @@
             "Return",
             "Bite"
           ],
-          "score": 240.0
+          "score": 205.9
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Wing Attack",
-          "score": 80.0
+          "score": 95.0
         },
         "Murkrow_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         }
       },
       "variants_tested": 5,
@@ -531,623 +195,95 @@
       "tier": "S"
     },
     {
-      "species": "Golduck",
-      "evolved": "Golduck",
-      "score": 240.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Confusion",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Confusion"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Frustration"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Surf",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Ilex Forest (surf)",
-      "tier": "S"
-    },
-    {
-      "species": "Magikarp",
-      "evolved": "Gyarados",
-      "score": 240.0,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Thunderbolt",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Thunderbolt"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Flamethrower"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "New Bark Town (old_rod)",
-      "tier": "S"
-    },
-    {
-      "species": "Heracross",
-      "evolved": "Heracross",
-      "score": 240.0,
-      "best_moveset": [
-        "Frustration",
-        "Leer",
-        "Rock Smash",
-        "Fury Cutter"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Leer",
-            "Rock Smash"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Cut",
-            "Leer",
-            "Snore",
-            "Rock Smash"
-          ],
-          "score": 172.8
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 3,
-      "first_route": "Route 33 (headbutt)",
-      "tier": "S"
-    },
-    {
-      "species": "Hoothoot",
-      "evolved": "Noctowl",
-      "score": 240.0,
-      "best_moveset": [
-        "Frustration",
-        "Reflect",
-        "Hypnosis",
-        "Peck"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Reflect",
-            "Peck"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Reflect",
-            "Fly"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29",
-      "tier": "S"
-    },
-    {
-      "species": "Jolteon",
-      "evolved": "Jolteon",
-      "score": 240.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Frustration",
-        "Bite",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Frustration",
-            "Bite"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Return",
-            "Bite"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Goldenrod City (Bill's house) (gift) (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Machamp",
-      "evolved": "Machamp",
-      "score": 240.0,
-      "best_moveset": [
-        "Vital Throw",
-        "Frustration",
-        "Ice Punch",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Vital Throw",
-            "Frustration",
-            "Return",
-            "Ice Punch"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Vital Throw",
-            "Return",
-            "Ice Punch",
-            "Flamethrower"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Vital Throw",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod Dept Store 5F (trade Drowzee) (gift) (trade)",
-      "tier": "S"
-    },
-    {
-      "species": "Machop",
-      "evolved": "Machoke",
-      "score": 240.0,
-      "best_moveset": [
-        "Vital Throw",
-        "Frustration",
-        "Leer",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Vital Throw",
-            "Frustration",
-            "Ice Punch",
-            "Fire Blast"
-          ],
-          "score": 229.8
-        },
-        {
-          "moves": [
-            "Vital Throw",
-            "Frustration",
-            "Ice Punch",
-            "Flamethrower"
-          ],
-          "score": 228.9
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Vital Throw",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod Dept Store 5F (trade Drowzee) (gift)",
-      "tier": "S"
-    },
-    {
       "species": "Magnemite",
       "evolved": "Magneton",
-      "score": 240.0,
+      "score": 265.0,
       "best_moveset": [
-        "Thunderbolt",
+        "Thunder",
         "Thunder Wave",
         "Frustration",
-        "Rollout"
+        "Rain Dance"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
             "Thunder",
+            "Thunder Shock",
             "Thunder Wave",
             "Frustration"
           ],
-          "score": 240.0
+          "score": 265.0
         },
         {
           "moves": [
-            "Thunderbolt",
             "Thunder",
+            "Thunder Shock",
             "Thunder Wave",
             "Return"
           ],
-          "score": 240.0
+          "score": 265.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 80.0
+          "best_move": "Thunder",
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Thunder",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 80.0
+          "best_move": "Thunder",
+          "score": 85.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 38",
-      "tier": "S"
-    },
-    {
-      "species": "Mantine",
-      "evolved": "Mantine",
-      "score": 240.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Blizzard"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Return"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Headbutt"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Surf",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 41 (surf)",
-      "tier": "S"
-    },
-    {
-      "species": "Marill",
-      "evolved": "Azumarill",
-      "score": 240.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Frustration"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Return"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Surf",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 42",
-      "tier": "S"
-    },
-    {
-      "species": "Miltank",
-      "evolved": "Miltank",
-      "score": 240.0,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Shadow Ball",
-        "Thunderbolt"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Shadow Ball"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Thunderbolt"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 38",
-      "tier": "S"
-    },
-    {
-      "species": "Nidoking",
-      "evolved": "Nidoking",
-      "score": 240.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Thunderbolt",
-        "Flamethrower",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Flamethrower",
-            "Return"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Fire Blast",
-            "Frustration"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park (stone)",
       "tier": "S"
     },
     {
       "species": "Nidoqueen",
       "evolved": "Nidoqueen",
-      "score": 240.0,
+      "score": 265.0,
       "best_moveset": [
-        "Ice Beam",
-        "Thunderbolt",
-        "Flamethrower",
+        "Ice Punch",
+        "Fire Blast",
+        "Thunder Punch",
         "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Flamethrower",
+            "Ice Punch",
+            "Fire Blast",
+            "Thunder Punch",
             "Return"
           ],
-          "score": 240.0
+          "score": 265.0
         },
         {
           "moves": [
-            "Ice Beam",
-            "Thunderbolt",
+            "Ice Punch",
             "Fire Blast",
-            "Frustration"
+            "Frustration",
+            "Thunder"
           ],
-          "score": 240.0
+          "score": 265.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
+          "best_move": "Ice Punch",
+          "score": 85.0
         }
       },
       "variants_tested": 6,
@@ -1157,228 +293,55 @@
     {
       "species": "Pineco",
       "evolved": "Forretress",
-      "score": 240.0,
+      "score": 265.0,
       "best_moveset": [
         "Frustration",
-        "Rollout",
-        "Rock Smash",
-        "Return"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "Route 29 (headbutt)",
-      "tier": "S"
-    },
-    {
-      "species": "Poliwrath",
-      "evolved": "Poliwrath",
-      "score": 240.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Hypnosis"
+        "Sunny Day",
+        "Attract",
+        "Rollout"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Frustration"
+            "Frustration",
+            "Return",
+            "Sunny Day",
+            "Rollout"
           ],
-          "score": 240.0
+          "score": 265.0
         },
         {
           "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Return"
+            "Frustration",
+            "Return",
+            "Attract",
+            "Rollout"
           ],
-          "score": 240.0
+          "score": 265.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
-          "best_move": "Surf",
-          "score": 80.0
+          "best_move": "Frustration",
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
+          "best_move": "Frustration",
+          "score": 85.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 30 (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Rattata",
-      "evolved": "Raticate",
-      "score": 240.0,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Thunderbolt",
-        "Tail Whip"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Ice Beam",
-            "Thunderbolt",
-            "Shadow Ball"
-          ],
-          "score": 234.2
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Thunderbolt"
-          ],
-          "score": 234.2
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 29",
-      "tier": "S"
-    },
-    {
-      "species": "Seaking",
-      "evolved": "Seaking",
-      "score": 240.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
-        "Surf",
-        "Peck"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Frustration",
-            "Return",
-            "Surf"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Frustration",
-            "Surf",
-            "Blizzard"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 42 (surf)",
-      "tier": "S"
-    },
-    {
-      "species": "Slowbro",
-      "evolved": "Slowbro",
-      "score": 240.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Confusion",
-        "Surf",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Confusion",
-            "Surf",
-            "Fire Blast"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Ice Punch",
-            "Confusion",
-            "Surf",
-            "Flamethrower"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Confusion",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Slowpoke Well (surf)",
+      "first_route": "Route 29 (headbutt)",
       "tier": "S"
     },
     {
       "species": "Snubbull",
       "evolved": "Granbull",
-      "score": 240.0,
+      "score": 265.0,
       "best_moveset": [
         "Frustration",
         "Sludge Bomb",
@@ -1393,7 +356,7 @@
             "Sludge Bomb",
             "Ice Punch"
           ],
-          "score": 240.0
+          "score": 265.0
         },
         {
           "moves": [
@@ -1402,21 +365,21 @@
             "Sludge Bomb",
             "Shadow Ball"
           ],
-          "score": 240.0
+          "score": 265.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 95.0
         },
         "Murkrow_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         }
       },
       "variants_tested": 6,
@@ -1424,110 +387,14 @@
       "tier": "S"
     },
     {
-      "species": "Stantler",
-      "evolved": "Stantler",
-      "score": 240.0,
-      "best_moveset": [
-        "Frustration",
-        "Hypnosis",
-        "Leer",
-        "Thief"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Hypnosis",
-            "Thief"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Hypnosis",
-            "Leer"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 37",
-      "tier": "S"
-    },
-    {
-      "species": "Tauros",
-      "evolved": "Tauros",
-      "score": 240.0,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Iron Tail",
-        "Thunderbolt"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Iron Tail"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Thunderbolt"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 38",
-      "tier": "S"
-    },
-    {
       "species": "Teddiursa",
       "evolved": "Ursaring",
-      "score": 240.0,
+      "score": 265.0,
       "best_moveset": [
         "Frustration",
         "Ice Punch",
         "Fire Punch",
-        "Dig"
+        "Thunder Punch"
       ],
       "alt_movesets": [
         {
@@ -1537,30 +404,30 @@
             "Ice Punch",
             "Fire Punch"
           ],
-          "score": 240.0
+          "score": 265.0
         },
         {
           "moves": [
             "Frustration",
-            "Hyper Beam",
+            "Return",
             "Ice Punch",
-            "Fire Punch"
+            "Thunder Punch"
           ],
-          "score": 240.0
+          "score": 265.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 95.0
         },
         "Murkrow_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         }
       },
       "variants_tested": 6,
@@ -1570,477 +437,237 @@
     {
       "species": "Tentacool",
       "evolved": "Tentacruel",
-      "score": 240.0,
+      "score": 265.0,
       "best_moveset": [
-        "Ice Beam",
         "Surf",
+        "Blizzard",
         "Sludge Bomb",
         "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
             "Surf",
             "Blizzard",
-            "Sludge Bomb"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
             "Sludge Bomb",
             "Return"
           ],
-          "score": 240.0
+          "score": 265.0
+        },
+        {
+          "moves": [
+            "Surf",
+            "Blizzard",
+            "Sludge Bomb",
+            "Icy Wind"
+          ],
+          "score": 265.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Surf",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
+          "best_move": "Blizzard",
+          "score": 85.0
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 32 (old_rod)",
-      "tier": "S"
-    },
-    {
-      "species": "Totodile",
-      "evolved": "Feraligatr",
-      "score": 240.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Frustration"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Return"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Starter",
+      "first_route": "New Bark Town (old_rod)",
       "tier": "S"
     },
     {
       "species": "Vaporeon",
       "evolved": "Vaporeon",
-      "score": 240.0,
+      "score": 265.0,
       "best_moveset": [
-        "Ice Beam",
         "Surf",
-        "Frustration",
-        "Bite"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Frustration"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Return"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Surf",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house) (gift) (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Victreebel",
-      "evolved": "Victreebel",
-      "score": 240.0,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Sleep Powder",
-        "Stun Spore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Sleep Powder"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Stun Spore"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31 (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Vileplume",
-      "evolved": "Vileplume",
-      "score": 240.0,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Sleep Powder",
-        "Stun Spore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Sleep Powder"
-          ],
-          "score": 240.0
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Stun Spore"
-          ],
-          "score": 240.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ilex Forest (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Weezing",
-      "evolved": "Weezing",
-      "score": 240.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Flamethrower",
-        "Sludge Bomb",
+        "Blizzard",
+        "Bite",
         "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Sludge Bomb",
-            "Return"
+            "Surf",
+            "Blizzard",
+            "Icy Wind",
+            "Bite"
           ],
-          "score": 240.0
+          "score": 265.0
         },
         {
           "moves": [
-            "Thunderbolt",
-            "Fire Blast",
-            "Sludge Bomb",
+            "Surf",
+            "Blizzard",
+            "Icy Wind",
             "Frustration"
           ],
-          "score": 240.0
+          "score": 265.0
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Surf",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "Blizzard",
+          "score": 85.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Magikarp",
+      "evolved": "Gyarados",
+      "score": 261.9,
+      "best_moveset": [
+        "Frustration",
+        "Fire Blast",
+        "Surf",
+        "Blizzard"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Fire Blast",
+            "Surf"
+          ],
+          "score": 261.9
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Fire Blast",
+            "Blizzard"
+          ],
+          "score": 261.9
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Flamethrower",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 80.0
+          "best_move": "Frustration",
+          "score": 81.9
         }
       },
       "variants_tested": 6,
-      "first_route": "Burned Tower",
+      "first_route": "New Bark Town (old_rod)",
       "tier": "S"
     },
     {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 240.0,
+      "species": "Nidoking",
+      "evolved": "Nidoking",
+      "score": 261.4,
       "best_moveset": [
-        "Ice Beam",
+        "Ice Punch",
+        "Fire Blast",
         "Frustration",
-        "Thunderbolt",
-        "Flamethrower"
+        "Thunder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
+            "Ice Punch",
+            "Fire Blast",
             "Return",
-            "Thunderbolt",
-            "Flamethrower"
+            "Thunder"
           ],
-          "score": 240.0
+          "score": 261.4
         },
         {
           "moves": [
-            "Ice Beam",
+            "Ice Punch",
+            "Fire Blast",
+            "Thunder Punch",
+            "Frustration"
+          ],
+          "score": 253.9
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "Thunder",
+          "score": 81.4
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Tauros",
+      "evolved": "Tauros",
+      "score": 248.1,
+      "best_moveset": [
+        "Frustration",
+        "Iron Tail",
+        "Fire Blast",
+        "Blizzard"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
             "Frustration",
-            "Thunderbolt",
+            "Return",
+            "Iron Tail",
             "Fire Blast"
           ],
-          "score": 240.0
+          "score": 248.1
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Iron Tail",
+            "Blizzard"
+          ],
+          "score": 248.1
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Phanpy",
-      "evolved": "Donphan",
-      "score": 234.1,
-      "best_moveset": [
-        "Frustration",
-        "Growl",
-        "Rollout",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Growl",
-            "Rollout"
-          ],
-          "score": 234.1
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Hyper Beam",
-            "Growl",
-            "Rollout"
-          ],
-          "score": 234.1
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
+          "score": 95.0
         },
         "Murkrow_Lv32": {
           "best_move": "Frustration",
-          "score": 74.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "S"
-    },
-    {
-      "species": "Spinarak",
-      "evolved": "Ariados",
-      "score": 223.9,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Dig",
-        "Leech Life"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Dig"
-          ],
-          "score": 223.9
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Leech Life"
-          ],
-          "score": 223.9
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 63.9
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 30",
-      "tier": "S"
-    },
-    {
-      "species": "Meowth",
-      "evolved": "Persian",
-      "score": 219.9,
-      "best_moveset": [
-        "Frustration",
-        "Thunderbolt",
-        "Icy Wind",
-        "Shadow Ball"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Thunderbolt",
-            "Icy Wind"
-          ],
-          "score": 219.9
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Thunderbolt",
-            "Shadow Ball"
-          ],
-          "score": 219.9
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 59.9
+          "score": 68.1
         }
       },
       "variants_tested": 6,
@@ -2048,61 +675,109 @@
       "tier": "S"
     },
     {
-      "species": "Exeggutor",
-      "evolved": "Exeggutor",
-      "score": 218.5,
+      "species": "Weezing",
+      "evolved": "Weezing",
+      "score": 244.0,
       "best_moveset": [
-        "Confusion",
-        "Reflect",
-        "Leech Seed",
-        "Frustration"
+        "Fire Blast",
+        "Sludge Bomb",
+        "Frustration",
+        "Thunder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Confusion",
-            "Leech Seed",
-            "Frustration",
-            "Sludge Bomb"
+            "Fire Blast",
+            "Sludge Bomb",
+            "Return",
+            "Thunder"
           ],
-          "score": 213.1
+          "score": 244.0
         },
         {
           "moves": [
-            "Confusion",
-            "Leech Seed",
-            "Return",
-            "Sludge Bomb"
+            "Fire Blast",
+            "Frustration",
+            "Thunder",
+            "Sludge"
           ],
-          "score": 213.1
+          "score": 244.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
-          "best_move": "Confusion",
-          "score": 80.0
+          "best_move": "Frustration",
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Confusion",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 58.5
+          "best_move": "Thunder",
+          "score": 64.0
         }
       },
-      "variants_tested": 5,
-      "first_route": "Route 29 (headbutt) (stone)",
+      "variants_tested": 6,
+      "first_route": "Burned Tower",
       "tier": "S"
     },
     {
-      "species": "Chikorita",
-      "evolved": "Meganium",
-      "score": 214.0,
+      "species": "Machamp",
+      "evolved": "Machamp",
+      "score": 242.8,
+      "best_moveset": [
+        "Vital Throw",
+        "Frustration",
+        "Ice Punch",
+        "Fire Blast"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Vital Throw",
+            "Return",
+            "Ice Punch",
+            "Fire Blast"
+          ],
+          "score": 242.8
+        },
+        {
+          "moves": [
+            "Vital Throw",
+            "Frustration",
+            "Return",
+            "Fire Blast"
+          ],
+          "score": 242.8
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "Vital Throw",
+          "score": 62.8
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift) (trade)",
+      "tier": "S"
+    },
+    {
+      "species": "Miltank",
+      "evolved": "Miltank",
+      "score": 237.6,
       "best_moveset": [
         "Frustration",
-        "Reflect",
-        "Razor Leaf",
+        "Ice Punch",
+        "Shadow Ball",
         "Iron Tail"
       ],
       "alt_movesets": [
@@ -2110,379 +785,427 @@
           "moves": [
             "Frustration",
             "Return",
-            "Reflect",
-            "Razor Leaf"
+            "Ice Punch",
+            "Shadow Ball"
           ],
-          "score": 214.0
+          "score": 237.6
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Reflect",
-            "Iron Tail"
+            "Shadow Ball",
+            "Blizzard"
           ],
-          "score": 214.0
+          "score": 237.6
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 54.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "A"
-    },
-    {
-      "species": "Tyrogue",
-      "evolved": "Hitmonchan",
-      "score": 211.9,
-      "best_moveset": [
-        "Frustration",
-        "Mach Punch",
-        "Ice Punch",
-        "Fire Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Mach Punch",
-            "Ice Punch"
-          ],
-          "score": 211.9
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Mach Punch",
-            "Fire Punch"
-          ],
-          "score": 211.9
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
+          "score": 95.0
         },
         "Murkrow_Lv32": {
           "best_move": "Frustration",
-          "score": 51.9
+          "score": 57.6
         }
       },
       "variants_tested": 6,
-      "first_route": "Mt. Mortar (Karate King, requires Surf + Waterfall) (gift)",
+      "first_route": "Route 38",
       "tier": "A"
     },
     {
-      "species": "Venonat",
-      "evolved": "Venomoth",
-      "score": 209.1,
+      "species": "Golduck",
+      "evolved": "Golduck",
+      "score": 213.4,
       "best_moveset": [
-        "Confusion",
-        "Sludge Bomb",
-        "Frustration",
-        "Stun Spore"
+        "Ice Punch",
+        "Surf",
+        "Blizzard",
+        "Confusion"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Confusion",
-            "Sludge Bomb",
-            "Return",
-            "Stun Spore"
-          ],
-          "score": 209.1
-        },
-        {
-          "moves": [
-            "Confusion",
-            "Sludge Bomb",
-            "Frustration",
-            "Return"
-          ],
-          "score": 196.8
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Confusion",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 49.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ilex Forest",
-      "tier": "A"
-    },
-    {
-      "species": "Natu",
-      "evolved": "Xatu",
-      "score": 208.4,
-      "best_moveset": [
-        "Future Sight",
-        "Frustration",
-        "Peck",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Future Sight",
-            "Return",
-            "Peck",
-            "Leer"
-          ],
-          "score": 208.4
-        },
-        {
-          "moves": [
-            "Future Sight",
-            "Frustration",
-            "Return",
-            "Peck"
-          ],
-          "score": 192.3
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Future Sight",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Future Sight",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 48.4
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ruins of Alph Outside",
-      "tier": "A"
-    },
-    {
-      "species": "Voltorb",
-      "evolved": "Electrode",
-      "score": 197.4,
-      "best_moveset": [
-        "Thunderbolt",
-        "Screech",
-        "Frustration",
-        "Rollout"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Screech",
+            "Ice Punch",
+            "Surf",
+            "Blizzard",
             "Frustration"
           ],
-          "score": 197.4
+          "score": 213.4
         },
         {
           "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Screech",
+            "Ice Punch",
+            "Surf",
+            "Blizzard",
             "Return"
           ],
-          "score": 197.4
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 37.4
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Olivine City (trade Krabby) (gift)",
-      "tier": "A"
-    },
-    {
-      "species": "Starmie",
-      "evolved": "Starmie",
-      "score": 195.3,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Thunderbolt",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Thunderbolt",
-            "Blizzard"
-          ],
-          "score": 195.3
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Thunderbolt",
-            "Return"
-          ],
-          "score": 195.3
+          "score": 213.4
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Surf",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 35.3
+          "best_move": "Blizzard",
+          "score": 33.4
         }
       },
       "variants_tested": 6,
-      "first_route": "New Bark Town (good_rod) (stone)",
+      "first_route": "Ilex Forest (surf)",
       "tier": "A"
     },
     {
-      "species": "Nidoran♂",
-      "evolved": "Nidorino",
-      "score": 186.8,
+      "species": "Mantine",
+      "evolved": "Mantine",
+      "score": 212.8,
       "best_moveset": [
-        "Ice Beam",
-        "Thunderbolt",
+        "Surf",
+        "Blizzard",
         "Frustration",
+        "Rain Dance"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Blizzard",
+            "Icy Wind",
+            "Frustration"
+          ],
+          "score": 212.8
+        },
+        {
+          "moves": [
+            "Surf",
+            "Blizzard",
+            "Icy Wind",
+            "Return"
+          ],
+          "score": 212.8
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Surf",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "Blizzard",
+          "score": 32.8
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 41 (surf)",
+      "tier": "A"
+    },
+    {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 212.8,
+      "best_moveset": [
+        "Sing",
+        "Frustration",
+        "Fire Blast",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Frustration",
+            "Fire Blast",
+            "Thunder"
+          ],
+          "score": 203.9
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Return",
+            "Fire Blast",
+            "Thunder"
+          ],
+          "score": 203.9
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "Thunder Punch",
+          "score": 32.8
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Dunsparce",
+      "evolved": "Dunsparce",
+      "score": 212.0,
+      "best_moveset": [
+        "Frustration",
+        "Thunder",
+        "Screech",
         "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Blizzard",
-            "Frustration"
+            "Frustration",
+            "Return",
+            "Thunder",
+            "Screech"
           ],
-          "score": 186.8
+          "score": 212.0
         },
         {
           "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Blizzard",
-            "Return"
+            "Frustration",
+            "Return",
+            "Thunder",
+            "Iron Tail"
           ],
-          "score": 186.8
+          "score": 177.7
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 26.8
+          "best_move": "Thunder",
+          "score": 32.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "National Park",
+      "variants_tested": 5,
+      "first_route": "Dark Cave",
       "tier": "A"
     },
     {
-      "species": "Weedle",
-      "evolved": "Beedrill",
-      "score": 185.7,
+      "species": "Alakazam",
+      "evolved": "Alakazam",
+      "score": 210.3,
       "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Twineedle",
-        "Pursuit"
+        "Future Sight",
+        "Ice Punch",
+        "Fire Punch",
+        "Thunder Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Twineedle"
+            "Future Sight",
+            "Psybeam",
+            "Ice Punch",
+            "Fire Punch"
           ],
-          "score": 185.7
+          "score": 210.3
         },
         {
           "moves": [
-            "Sludge Bomb",
+            "Future Sight",
+            "Psybeam",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 210.3
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Future Sight",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Future Sight",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "Ice Punch",
+          "score": 30.3
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (trade)",
+      "tier": "A"
+    },
+    {
+      "species": "Poliwrath",
+      "evolved": "Poliwrath",
+      "score": 209.7,
+      "best_moveset": [
+        "Ice Punch",
+        "Surf",
+        "Blizzard",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Surf",
+            "Blizzard",
+            "Return"
+          ],
+          "score": 209.7
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Surf",
+            "Blizzard",
+            "Body Slam"
+          ],
+          "score": 209.7
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Surf",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "Blizzard",
+          "score": 29.7
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30 (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Heracross",
+      "evolved": "Heracross",
+      "score": 207.0,
+      "best_moveset": [
+        "Frustration",
+        "Sunny Day",
+        "Leer",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
             "Frustration",
             "Return",
-            "Pursuit"
+            "Sunny Day",
+            "Leer"
           ],
-          "score": 185.7
+          "score": 207.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Leer",
+            "Attract"
+          ],
+          "score": 207.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 25.7
+          "best_move": "Frustration",
+          "score": 27.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 30",
+      "variants_tested": 5,
+      "first_route": "Route 33 (headbutt)",
       "tier": "A"
     },
     {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 184.7,
+      "species": "Stantler",
+      "evolved": "Stantler",
+      "score": 201.8,
+      "best_moveset": [
+        "Frustration",
+        "Hypnosis",
+        "Sand Attack",
+        "Rain Dance"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Hypnosis",
+            "Sand Attack"
+          ],
+          "score": 201.8
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Hypnosis",
+            "Rain Dance"
+          ],
+          "score": 201.8
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "Frustration",
+          "score": 21.8
+        }
+      },
+      "variants_tested": 4,
+      "first_route": "Route 37",
+      "tier": "A"
+    },
+    {
+      "species": "Victreebel",
+      "evolved": "Victreebel",
+      "score": 198.2,
       "best_moveset": [
         "Sludge Bomb",
         "Frustration",
@@ -2495,234 +1218,138 @@
             "Sludge Bomb",
             "Frustration",
             "Sleep Powder",
-            "Vine Whip"
+            "Stun Spore"
           ],
-          "score": 184.7
+          "score": 194.4
         },
         {
           "moves": [
             "Sludge Bomb",
             "Frustration",
-            "Sleep Powder",
+            "Return",
             "Stun Spore"
           ],
-          "score": 178.7
+          "score": 164.6
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Sludge Bomb",
-          "score": 80.0
+          "score": 95.0
         },
         "Murkrow_Lv32": {
           "best_move": "Sludge Bomb",
-          "score": 24.7
+          "score": 18.2
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 31",
+      "first_route": "Route 31 (stone)",
       "tier": "A"
     },
     {
-      "species": "Abra",
-      "evolved": "Kadabra",
-      "score": 183.8,
+      "species": "Slowbro",
+      "evolved": "Slowbro",
+      "score": 196.3,
       "best_moveset": [
-        "Future Sight",
-        "Ice Punch",
-        "Fire Punch",
-        "Thief"
+        "Confusion",
+        "Fire Blast",
+        "Surf",
+        "Blizzard"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Future Sight",
-            "Psybeam",
             "Ice Punch",
-            "Fire Punch"
+            "Confusion",
+            "Fire Blast",
+            "Blizzard"
           ],
-          "score": 183.8
+          "score": 196.3
         },
         {
           "moves": [
-            "Future Sight",
             "Ice Punch",
             "Confusion",
-            "Fire Punch"
+            "Fire Blast",
+            "Surf"
           ],
-          "score": 183.8
+          "score": 194.9
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
-          "best_move": "Future Sight",
-          "score": 80.0
+          "best_move": "Confusion",
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Future Sight",
-          "score": 80.0
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 95.0
         },
         "Murkrow_Lv32": {
-          "best_move": "Ice Punch",
-          "score": 23.8
+          "best_move": "Blizzard",
+          "score": 16.3
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 34",
+      "first_route": "Slowpoke Well (surf)",
       "tier": "A"
     },
     {
-      "species": "Growlithe",
-      "evolved": "Growlithe",
-      "score": 182.5,
+      "species": "Cyndaquil",
+      "evolved": "Quilava",
+      "score": 194.2,
       "best_moveset": [
-        "Flamethrower",
         "Fire Blast",
         "Frustration",
-        "Bite"
+        "Iron Tail",
+        "Dig"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
             "Fire Blast",
-            "Return",
-            "Bite"
-          ],
-          "score": 182.5
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
+            "Flame Wheel",
             "Frustration",
             "Iron Tail"
           ],
-          "score": 182.5
+          "score": 194.2
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Flame Wheel",
+            "Return",
+            "Iron Tail"
+          ],
+          "score": 194.2
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Fire Blast",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Fire Blast",
-          "score": 80.0
+          "score": 95.0
         },
         "Murkrow_Lv32": {
           "best_move": "Fire Blast",
-          "score": 22.5
+          "score": 14.2
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 35",
+      "first_route": "Starter",
       "tier": "A"
     },
     {
-      "species": "Nidoran♀",
-      "evolved": "Nidorina",
-      "score": 182.1,
-      "best_moveset": [
-        "Ice Beam",
-        "Thunderbolt",
-        "Frustration",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Blizzard",
-            "Frustration"
-          ],
-          "score": 182.1
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Blizzard",
-            "Return"
-          ],
-          "score": 182.1
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 22.1
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park",
-      "tier": "A"
-    },
-    {
-      "species": "Wooper",
-      "evolved": "Quagsire",
-      "score": 180.2,
-      "best_moveset": [
-        "Earthquake",
-        "Ice Beam",
-        "Surf",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Ice Beam",
-            "Surf",
-            "Return"
-          ],
-          "score": 180.2
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Ice Beam",
-            "Surf",
-            "Sludge Bomb"
-          ],
-          "score": 180.2
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Earthquake",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Earthquake",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 20.2
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 32",
-      "tier": "A"
-    },
-    {
-      "species": "Oddish",
-      "evolved": "Gloom",
-      "score": 179.6,
+      "species": "Vileplume",
+      "evolved": "Vileplume",
+      "score": 193.8,
       "best_moveset": [
         "Sludge Bomb",
         "Frustration",
@@ -2737,7 +1364,7 @@
             "Sleep Powder",
             "Stun Spore"
           ],
-          "score": 179.6
+          "score": 193.8
         },
         {
           "moves": [
@@ -2746,21 +1373,405 @@
             "Return",
             "Sleep Powder"
           ],
-          "score": 176.6
+          "score": 191.9
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Sludge Bomb",
-          "score": 80.0
+          "score": 95.0
         },
         "Murkrow_Lv32": {
           "best_move": "Sludge Bomb",
-          "score": 19.6
+          "score": 13.8
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Machop",
+      "evolved": "Machoke",
+      "score": 188.9,
+      "best_moveset": [
+        "Vital Throw",
+        "Frustration",
+        "Ice Punch",
+        "Fire Blast"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Vital Throw",
+            "Return",
+            "Ice Punch",
+            "Fire Blast"
+          ],
+          "score": 188.9
+        },
+        {
+          "moves": [
+            "Vital Throw",
+            "Frustration",
+            "Return",
+            "Fire Blast"
+          ],
+          "score": 188.9
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "Vital Throw",
+          "score": 8.9
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift)",
+      "tier": "A"
+    },
+    {
+      "species": "Natu",
+      "evolved": "Xatu",
+      "score": 183.7,
+      "best_moveset": [
+        "Future Sight",
+        "Frustration",
+        "Fly",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Future Sight",
+            "Return",
+            "Fly",
+            "Leer"
+          ],
+          "score": 183.7
+        },
+        {
+          "moves": [
+            "Future Sight",
+            "Frustration",
+            "Fly",
+            "Sunny Day"
+          ],
+          "score": 182.5
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Future Sight",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Future Sight",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "Frustration",
+          "score": 3.7
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ruins of Alph Outside",
+      "tier": "A"
+    },
+    {
+      "species": "Spinarak",
+      "evolved": "Ariados",
+      "score": 183.6,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Frustration",
+        "Dig",
+        "Scary Face"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Dig"
+          ],
+          "score": 183.6
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Scary Face"
+          ],
+          "score": 183.6
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Sludge Bomb",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "Sludge Bomb",
+          "score": 3.6
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "A"
+    },
+    {
+      "species": "Exeggutor",
+      "evolved": "Exeggutor",
+      "score": 180.0,
+      "best_moveset": [
+        "Confusion",
+        "Reflect",
+        "Leech Seed",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Confusion",
+            "Reflect",
+            "Frustration",
+            "Sludge Bomb"
+          ],
+          "score": 180.0
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Reflect",
+            "Return",
+            "Sludge Bomb"
+          ],
+          "score": 180.0
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Confusion",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Confusion",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29 (headbutt) (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Spearow",
+      "evolved": "Fearow",
+      "score": 180.0,
+      "best_moveset": [
+        "Frustration",
+        "Fly",
+        "Growl",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Fly",
+            "Growl"
+          ],
+          "score": 180.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Fly",
+            "Leer"
+          ],
+          "score": 180.0
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
+      "tier": "A"
+    },
+    {
+      "species": "Hoothoot",
+      "evolved": "Noctowl",
+      "score": 180.0,
+      "best_moveset": [
+        "Frustration",
+        "Reflect",
+        "Hypnosis",
+        "Fly"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Reflect",
+            "Fly"
+          ],
+          "score": 180.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Reflect",
+            "Peck"
+          ],
+          "score": 180.0
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 95.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29",
+      "tier": "A"
+    },
+    {
+      "species": "Totodile",
+      "evolved": "Feraligatr",
+      "score": 179.4,
+      "best_moveset": [
+        "Ice Punch",
+        "Surf",
+        "Blizzard",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Surf",
+            "Blizzard",
+            "Return"
+          ],
+          "score": 179.4
+        },
+        {
+          "moves": [
+            "Surf",
+            "Blizzard",
+            "Frustration",
+            "Return"
+          ],
+          "score": 179.4
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Surf",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 94.4
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Starter",
+      "tier": "A"
+    },
+    {
+      "species": "Venonat",
+      "evolved": "Venomoth",
+      "score": 175.9,
+      "best_moveset": [
+        "Confusion",
+        "Sludge Bomb",
+        "Frustration",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Confusion",
+            "Sludge Bomb",
+            "Return",
+            "Stun Spore"
+          ],
+          "score": 175.9
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Sludge Bomb",
+            "Frustration",
+            "Poison Powder"
+          ],
+          "score": 175.9
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Confusion",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Sludge Bomb",
+          "score": 90.9
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
@@ -2768,9 +1779,1113 @@
       "tier": "A"
     },
     {
+      "species": "Tyrogue",
+      "evolved": "Hitmonchan",
+      "score": 168.8,
+      "best_moveset": [
+        "Frustration",
+        "Mach Punch",
+        "Ice Punch",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mach Punch",
+            "Ice Punch"
+          ],
+          "score": 168.8
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mach Punch",
+            "Sunny Day"
+          ],
+          "score": 168.8
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 83.8
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Mt. Mortar (Karate King, requires Surf + Waterfall) (gift)",
+      "tier": "B"
+    },
+    {
+      "species": "Meowth",
+      "evolved": "Persian",
+      "score": 163.2,
+      "best_moveset": [
+        "Frustration",
+        "Thunder",
+        "Growl",
+        "Shadow Ball"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Thunder",
+            "Icy Wind",
+            "Shadow Ball"
+          ],
+          "score": 137.1
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Thunder",
+            "Icy Wind"
+          ],
+          "score": 137.1
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 78.2
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 38",
+      "tier": "B"
+    },
+    {
+      "species": "Drowzee",
+      "evolved": "Hypno",
+      "score": 163.0,
+      "best_moveset": [
+        "Hypnosis",
+        "Confusion",
+        "Fire Punch",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Confusion",
+            "Fire Punch",
+            "Thunder Punch"
+          ],
+          "score": 155.9
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Confusion",
+            "Fire Punch",
+            "Frustration"
+          ],
+          "score": 155.9
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Confusion",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Confusion",
+          "score": 78.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "B"
+    },
+    {
+      "species": "Chikorita",
+      "evolved": "Meganium",
+      "score": 162.3,
+      "best_moveset": [
+        "Frustration",
+        "Reflect",
+        "Razor Leaf",
+        "Poison Powder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Reflect",
+            "Razor Leaf"
+          ],
+          "score": 162.3
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Reflect",
+            "Iron Tail"
+          ],
+          "score": 162.3
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 77.3
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "B"
+    },
+    {
+      "species": "Chinchou",
+      "evolved": "Lanturn",
+      "score": 161.9,
+      "best_moveset": [
+        "Thunder",
+        "Surf",
+        "Thunder Wave",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunder",
+            "Spark",
+            "Surf",
+            "Thunder Wave"
+          ],
+          "score": 153.1
+        },
+        {
+          "moves": [
+            "Thunder",
+            "Spark",
+            "Surf",
+            "Frustration"
+          ],
+          "score": 142.7
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Surf",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 76.9
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod)",
+      "tier": "B"
+    },
+    {
+      "species": "Sentret",
+      "evolved": "Furret",
+      "score": 159.5,
+      "best_moveset": [
+        "Frustration",
+        "Ice Punch",
+        "Shadow Ball",
+        "Fire Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Ice Punch",
+            "Shadow Ball"
+          ],
+          "score": 159.5
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Ice Punch",
+            "Fire Punch"
+          ],
+          "score": 159.5
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 74.5
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 29",
+      "tier": "B"
+    },
+    {
+      "species": "Wooper",
+      "evolved": "Quagsire",
+      "score": 158.5,
+      "best_moveset": [
+        "Earthquake",
+        "Tail Whip",
+        "Surf",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Ice Punch",
+            "Surf",
+            "Frustration"
+          ],
+          "score": 134.0
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Ice Punch",
+            "Surf",
+            "Return"
+          ],
+          "score": 134.0
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Earthquake",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Earthquake",
+          "score": 73.5
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 32",
+      "tier": "B"
+    },
+    {
+      "species": "Farfetch'd",
+      "evolved": "Farfetch'd",
+      "score": 158.4,
+      "best_moveset": [
+        "Frustration",
+        "Swords Dance",
+        "Fly",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Swords Dance",
+            "Fly"
+          ],
+          "score": 158.4
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Swords Dance",
+            "Peck"
+          ],
+          "score": 158.4
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 73.4
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 43",
+      "tier": "B"
+    },
+    {
+      "species": "Jolteon",
+      "evolved": "Jolteon",
+      "score": 154.5,
+      "best_moveset": [
+        "Thunder",
+        "Bite",
+        "Frustration",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunder",
+            "Bite",
+            "Return",
+            "Growl"
+          ],
+          "score": 154.5
+        },
+        {
+          "moves": [
+            "Thunder",
+            "Bite",
+            "Frustration",
+            "Tail Whip"
+          ],
+          "score": 154.5
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Thunder",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 69.5
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Seaking",
+      "evolved": "Seaking",
+      "score": 150.5,
+      "best_moveset": [
+        "Frustration",
+        "Surf",
+        "Blizzard",
+        "Peck"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Surf",
+            "Blizzard"
+          ],
+          "score": 150.5
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Blizzard",
+            "Waterfall"
+          ],
+          "score": 150.5
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 65.5
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 42 (surf)",
+      "tier": "B"
+    },
+    {
+      "species": "Cubone",
+      "evolved": "Marowak",
+      "score": 149.8,
+      "best_moveset": [
+        "Bone Club",
+        "Frustration",
+        "Fire Blast",
+        "Blizzard"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Bone Club",
+            "Return",
+            "Fire Blast",
+            "Blizzard"
+          ],
+          "score": 149.8
+        },
+        {
+          "moves": [
+            "Bone Club",
+            "Frustration",
+            "Return",
+            "Fire Blast"
+          ],
+          "score": 149.8
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Bone Club",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 64.8
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Game Corner (800 coins) (gift)",
+      "tier": "B"
+    },
+    {
+      "species": "Weedle",
+      "evolved": "Beedrill",
+      "score": 146.5,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Frustration",
+        "Sunny Day",
+        "Twineedle"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Sunny Day"
+          ],
+          "score": 146.5
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Twineedle"
+          ],
+          "score": 146.5
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Sludge Bomb",
+          "score": 61.5
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "B"
+    },
+    {
+      "species": "Phanpy",
+      "evolved": "Donphan",
+      "score": 145.5,
+      "best_moveset": [
+        "Frustration",
+        "Growl",
+        "Mud-Slap",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Growl",
+            "Mud-Slap"
+          ],
+          "score": 145.5
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Sunny Day"
+          ],
+          "score": 145.5
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 60.5
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
+      "tier": "B"
+    },
+    {
+      "species": "Voltorb",
+      "evolved": "Electrode",
+      "score": 143.4,
+      "best_moveset": [
+        "Thunder",
+        "Screech",
+        "Frustration",
+        "Rain Dance"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunder",
+            "Screech",
+            "Frustration",
+            "Return"
+          ],
+          "score": 143.4
+        },
+        {
+          "moves": [
+            "Thunder",
+            "Screech",
+            "Frustration",
+            "Rollout"
+          ],
+          "score": 143.4
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Thunder",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 58.4
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Olivine City (trade Krabby) (gift)",
+      "tier": "B"
+    },
+    {
+      "species": "Rattata",
+      "evolved": "Raticate",
+      "score": 143.2,
+      "best_moveset": [
+        "Frustration",
+        "Blizzard",
+        "Shadow Ball",
+        "Thunder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Blizzard",
+            "Shadow Ball"
+          ],
+          "score": 143.2
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Blizzard",
+            "Thunder"
+          ],
+          "score": 143.2
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 58.2
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 29",
+      "tier": "B"
+    },
+    {
+      "species": "Ledyba",
+      "evolved": "Ledian",
+      "score": 140.3,
+      "best_moveset": [
+        "Ice Punch",
+        "Thunder Punch",
+        "Reflect",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Thunder Punch",
+            "Reflect",
+            "Frustration"
+          ],
+          "score": 97.3
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Thunder Punch",
+            "Reflect",
+            "Return"
+          ],
+          "score": 97.3
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Ice Punch",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Ice Punch",
+          "score": 55.3
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "B"
+    },
+    {
+      "species": "Marill",
+      "evolved": "Azumarill",
+      "score": 140.2,
+      "best_moveset": [
+        "Ice Punch",
+        "Surf",
+        "Blizzard",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Surf",
+            "Blizzard",
+            "Return"
+          ],
+          "score": 140.2
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Surf",
+            "Blizzard",
+            "Double-Edge"
+          ],
+          "score": 140.2
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Surf",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 55.2
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 42",
+      "tier": "B"
+    },
+    {
+      "species": "Abra",
+      "evolved": "Kadabra",
+      "score": 136.4,
+      "best_moveset": [
+        "Future Sight",
+        "Ice Punch",
+        "Fire Punch",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Future Sight",
+            "Psybeam",
+            "Ice Punch",
+            "Fire Punch"
+          ],
+          "score": 136.4
+        },
+        {
+          "moves": [
+            "Future Sight",
+            "Psybeam",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 136.4
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Future Sight",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Future Sight",
+          "score": 51.4
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "B"
+    },
+    {
+      "species": "Aipom",
+      "evolved": "Aipom",
+      "score": 136.2,
+      "best_moveset": [
+        "Frustration",
+        "Tail Whip",
+        "Shadow Ball",
+        "Fire Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Ice Punch",
+            "Shadow Ball",
+            "Fire Punch"
+          ],
+          "score": 119.1
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Ice Punch",
+            "Shadow Ball"
+          ],
+          "score": 119.1
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 51.2
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 33 (headbutt)",
+      "tier": "B"
+    },
+    {
+      "species": "Starmie",
+      "evolved": "Starmie",
+      "score": 128.7,
+      "best_moveset": [
+        "Surf",
+        "Blizzard",
+        "Thunder",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Blizzard",
+            "Thunder",
+            "Return"
+          ],
+          "score": 128.7
+        },
+        {
+          "moves": [
+            "Surf",
+            "Blizzard",
+            "Thunder",
+            "Icy Wind"
+          ],
+          "score": 128.7
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Surf",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 43.7
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Cherrygrove City (good_rod) (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Krabby",
+      "evolved": "Kingler",
+      "score": 128.6,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Surf",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Surf",
+            "Blizzard",
+            "Rain Dance"
+          ],
+          "score": 114.1
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Surf",
+            "Blizzard"
+          ],
+          "score": 114.1
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 43.6
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (old_rod)",
+      "tier": "B"
+    },
+    {
+      "species": "Growlithe",
+      "evolved": "Growlithe",
+      "score": 122.7,
+      "best_moveset": [
+        "Fire Blast",
+        "Frustration",
+        "Bite",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Return",
+            "Bite"
+          ],
+          "score": 122.7
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Return",
+            "Iron Tail"
+          ],
+          "score": 122.7
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 37.7
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 35",
+      "tier": "B"
+    },
+    {
+      "species": "Hoppip",
+      "evolved": "Jumpluff",
+      "score": 120.8,
+      "best_moveset": [
+        "Frustration",
+        "Leech Seed",
+        "Sleep Powder",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Leech Seed",
+            "Sleep Powder"
+          ],
+          "score": 118.3
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Leech Seed",
+            "Mega Drain"
+          ],
+          "score": 109.1
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 35.8
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29",
+      "tier": "B"
+    },
+    {
       "species": "Paras",
       "evolved": "Parasect",
-      "score": 179.0,
+      "score": 120.3,
       "best_moveset": [
         "Frustration",
         "Return",
@@ -2785,232 +2900,40 @@
             "Sludge Bomb",
             "Dig"
           ],
-          "score": 179.0
+          "score": 120.3
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Spore",
             "Sludge Bomb",
-            "Stun Spore"
+            "Dig"
           ],
-          "score": 177.1
+          "score": 120.3
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 35.3
         },
         "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 19.0
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Ilex Forest",
-      "tier": "A"
-    },
-    {
-      "species": "Aipom",
-      "evolved": "Aipom",
-      "score": 174.8,
-      "best_moveset": [
-        "Frustration",
-        "Tail Whip",
-        "Thunderbolt",
-        "Shadow Ball"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Ice Punch",
-            "Thunderbolt",
-            "Shadow Ball"
-          ],
-          "score": 169.9
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Punch",
-            "Thunderbolt"
-          ],
-          "score": 169.9
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 14.8
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 33 (headbutt)",
-      "tier": "A"
-    },
-    {
-      "species": "Pidgey",
-      "evolved": "Pidgeotto",
-      "score": 169.2,
-      "best_moveset": [
-        "Frustration",
-        "Wing Attack",
-        "Thief",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Wing Attack",
-            "Fly"
-          ],
-          "score": 169.2
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Wing Attack",
-            "Fly",
-            "Thief"
-          ],
-          "score": 169.2
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Wing Attack",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 9.2
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 29",
-      "tier": "A"
-    },
-    {
-      "species": "Sudowoodo",
-      "evolved": "Sudowoodo",
-      "score": 164.4,
-      "best_moveset": [
-        "Rock Slide",
-        "Frustration",
-        "Ice Punch",
-        "Dig"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Slide",
-            "Frustration",
-            "Return",
-            "Ice Punch"
-          ],
-          "score": 164.4
-        },
-        {
-          "moves": [
-            "Rock Slide",
-            "Frustration",
-            "Return",
-            "Dig"
-          ],
-          "score": 164.4
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Rock Slide",
-          "score": 4.4
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 36 (Squirtbottle from Goldenrod Flower Shop) (gift)",
-      "tier": "A"
-    },
-    {
-      "species": "Farfetch'd",
-      "evolved": "Farfetch'd",
-      "score": 163.1,
-      "best_moveset": [
-        "Frustration",
-        "Swords Dance",
-        "Peck",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Swords Dance",
-            "Peck"
-          ],
-          "score": 163.1
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Swords Dance",
-            "Fly"
-          ],
-          "score": 163.1
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 3.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 43",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Caterpie",
       "evolved": "Butterfree",
-      "score": 163.0,
+      "score": 119.8,
       "best_moveset": [
         "Confusion",
         "Sleep Powder",
@@ -3025,170 +2948,26 @@
             "Return",
             "Gust"
           ],
-          "score": 163.0
+          "score": 119.8
         },
         {
           "moves": [
             "Confusion",
             "Sleep Powder",
             "Stun Spore",
-            "Frustration"
+            "Poison Powder"
           ],
-          "score": 161.8
+          "score": 118.4
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Confusion",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Confusion",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "Frustration",
-          "score": 3.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30",
-      "tier": "A"
-    },
-    {
-      "species": "Eevee",
-      "evolved": "Eevee",
-      "score": 160.0,
-      "best_moveset": [
-        "Frustration",
-        "Return",
-        "Shadow Ball",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Shadow Ball",
-            "Iron Tail",
-            "Growl"
-          ],
-          "score": 160.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Shadow Ball",
-            "Iron Tail",
-            "Bite"
-          ],
-          "score": 143.3
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house) (gift)",
-      "tier": "A"
-    },
-    {
-      "species": "Krabby",
-      "evolved": "Kingler",
-      "score": 160.0,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Surf",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Surf"
-          ],
-          "score": 159.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Surf",
-            "Blizzard"
-          ],
-          "score": 159.0
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "New Bark Town (old_rod)",
-      "tier": "A"
-    },
-    {
-      "species": "Ledyba",
-      "evolved": "Ledian",
-      "score": 160.0,
-      "best_moveset": [
-        "Ice Punch",
-        "Light Screen",
-        "Reflect",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Punch",
-            "Light Screen",
-            "Reflect",
-            "Return"
-          ],
-          "score": 160.0
-        },
-        {
-          "moves": [
-            "Ice Punch",
-            "Reflect",
-            "Frustration",
-            "Return"
-          ],
-          "score": 141.2
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Ice Punch",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Punch",
-          "score": 80.0
+          "score": 34.8
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3197,46 +2976,46 @@
       },
       "variants_tested": 5,
       "first_route": "Route 30",
-      "tier": "A"
+      "tier": "B"
     },
     {
-      "species": "Sandshrew",
-      "evolved": "Sandslash",
-      "score": 150.7,
+      "species": "Sudowoodo",
+      "evolved": "Sudowoodo",
+      "score": 119.8,
       "best_moveset": [
+        "Rock Slide",
         "Frustration",
         "Dig",
-        "Iron Tail",
-        "Rollout"
+        "Ice Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Rock Slide",
             "Frustration",
             "Return",
-            "Dig",
-            "Iron Tail"
+            "Dig"
           ],
-          "score": 150.7
+          "score": 119.8
         },
         {
           "moves": [
+            "Rock Slide",
             "Frustration",
-            "Hyper Beam",
-            "Dig",
-            "Iron Tail"
+            "Return",
+            "Ice Punch"
           ],
-          "score": 150.7
+          "score": 119.8
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
+          "best_move": "Rock Slide",
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 70.7
+        "Vileplume_Lv32": {
+          "best_move": "Rock Slide",
+          "score": 34.8
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3244,47 +3023,143 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Union Cave",
+      "first_route": "Route 36 (Squirtbottle from Goldenrod Flower Shop) (gift)",
+      "tier": "B"
+    },
+    {
+      "species": "Oddish",
+      "evolved": "Gloom",
+      "score": 118.0,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Frustration",
+        "Sleep Powder",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Return",
+            "Sleep Powder",
+            "Stun Spore"
+          ],
+          "score": 118.0
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Sleep Powder"
+          ],
+          "score": 116.1
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Sludge Bomb",
+          "score": 33.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest",
+      "tier": "B"
+    },
+    {
+      "species": "Cloyster",
+      "evolved": "Cloyster",
+      "score": 116.1,
+      "best_moveset": [
+        "Blizzard",
+        "Surf",
+        "Frustration",
+        "Rain Dance"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Aurora Beam",
+            "Surf",
+            "Frustration"
+          ],
+          "score": 116.1
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Aurora Beam",
+            "Surf",
+            "Return"
+          ],
+          "score": 116.1
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Surf",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 31.1
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod) (stone)",
       "tier": "B"
     },
     {
       "species": "Horsea",
       "evolved": "Seadra",
-      "score": 149.2,
+      "score": 115.5,
       "best_moveset": [
-        "Ice Beam",
         "Surf",
+        "Blizzard",
         "Frustration",
         "Twister"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
             "Surf",
             "Blizzard",
+            "Icy Wind",
             "Frustration"
           ],
-          "score": 149.2
+          "score": 115.5
         },
         {
           "moves": [
-            "Ice Beam",
             "Surf",
             "Blizzard",
+            "Icy Wind",
             "Return"
           ],
-          "score": 149.2
+          "score": 115.5
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Surf",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 69.2
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 30.5
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3296,9 +3171,105 @@
       "tier": "B"
     },
     {
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 114.6,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Frustration",
+        "Return",
+        "Sleep Powder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Sleep Powder",
+            "Stun Spore"
+          ],
+          "score": 110.0
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Frustration",
+            "Return",
+            "Stun Spore"
+          ],
+          "score": 99.9
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Sludge Bomb",
+          "score": 29.6
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 31",
+      "tier": "B"
+    },
+    {
+      "species": "Eevee",
+      "evolved": "Eevee",
+      "score": 114.2,
+      "best_moveset": [
+        "Frustration",
+        "Shadow Ball",
+        "Iron Tail",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Shadow Ball",
+            "Iron Tail",
+            "Bite"
+          ],
+          "score": 104.4
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Shadow Ball",
+            "Iron Tail"
+          ],
+          "score": 104.4
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 29.2
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift)",
+      "tier": "B"
+    },
+    {
       "species": "Bellossom",
       "evolved": "Bellossom",
-      "score": 142.8,
+      "score": 114.0,
       "best_moveset": [
         "Frustration",
         "Return",
@@ -3311,28 +3282,28 @@
             "Frustration",
             "Return",
             "Sleep Powder",
-            "Absorb"
+            "Poison Powder"
           ],
-          "score": 142.8
+          "score": 114.0
         },
         {
           "moves": [
             "Frustration",
             "Sleep Powder",
             "Stun Spore",
-            "Acid"
+            "Poison Powder"
           ],
-          "score": 138.5
+          "score": 113.2
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Frustration",
-          "score": 62.8
+          "score": 29.0
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3344,43 +3315,43 @@
       "tier": "B"
     },
     {
-      "species": "Hoppip",
-      "evolved": "Jumpluff",
-      "score": 142.7,
+      "species": "Sandshrew",
+      "evolved": "Sandslash",
+      "score": 113.5,
       "best_moveset": [
         "Frustration",
-        "Leech Seed",
-        "Sleep Powder",
-        "Stun Spore"
+        "Dig",
+        "Iron Tail",
+        "Sand Attack"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
             "Return",
-            "Leech Seed",
-            "Sleep Powder"
+            "Dig",
+            "Iron Tail"
           ],
-          "score": 138.6
+          "score": 113.5
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Leech Seed",
-            "Mega Drain"
+            "Iron Tail",
+            "Mud-Slap"
           ],
-          "score": 123.1
+          "score": 113.5
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Frustration",
-          "score": 62.7
+          "score": 28.5
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3388,95 +3359,47 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 29",
-      "tier": "B"
-    },
-    {
-      "species": "Corsola",
-      "evolved": "Corsola",
-      "score": 132.9,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Rollout"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Frustration",
-            "Return"
-          ],
-          "score": 132.9
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Return",
-            "Rollout"
-          ],
-          "score": 132.9
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Surf",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 52.9
-        },
-        "Murkrow_Lv32": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "New Bark Town (good_rod)",
+      "first_route": "Union Cave",
       "tier": "B"
     },
     {
       "species": "Golem",
       "evolved": "Golem",
-      "score": 132.0,
+      "score": 112.1,
       "best_moveset": [
         "Frustration",
-        "Return",
         "Rock Throw",
+        "Dig",
         "Fire Blast"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Rock Throw",
-            "Flamethrower",
-            "Dig"
+            "Dig",
+            "Fire Blast"
           ],
-          "score": 131.3
+          "score": 112.1
         },
         {
           "moves": [
             "Frustration",
             "Return",
             "Rock Throw",
-            "Flamethrower"
+            "Fire Blast"
           ],
-          "score": 131.3
+          "score": 112.1
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Fire Blast",
-          "score": 52.0
+          "score": 27.1
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3488,91 +3411,43 @@
       "tier": "B"
     },
     {
-      "species": "Togepi",
-      "evolved": "Togepi",
-      "score": 131.5,
+      "species": "Pidgey",
+      "evolved": "Pidgeotto",
+      "score": 111.9,
       "best_moveset": [
-        "Flamethrower",
-        "Fire Blast",
-        "Encore",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Encore",
-            "Return"
-          ],
-          "score": 131.5
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Encore",
-            "Headbutt"
-          ],
-          "score": 131.5
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Fire Blast",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Fire Blast",
-          "score": 51.5
-        },
-        "Murkrow_Lv32": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Violet City (Elm's Aide, Mystery Egg) (gift)",
-      "tier": "B"
-    },
-    {
-      "species": "Seel",
-      "evolved": "Seel",
-      "score": 123.6,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
         "Frustration",
-        "Growl"
+        "Wing Attack",
+        "Sand Attack",
+        "Sunny Day"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Frustration"
+            "Frustration",
+            "Return",
+            "Wing Attack",
+            "Fly"
           ],
-          "score": 123.6
+          "score": 111.9
         },
         {
           "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Return"
+            "Frustration",
+            "Return",
+            "Wing Attack",
+            "Sand Attack"
           ],
-          "score": 123.6
+          "score": 111.9
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
-          "best_move": "Surf",
-          "score": 80.0
+          "best_move": "Frustration",
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 43.6
+        "Vileplume_Lv32": {
+          "best_move": "Wing Attack",
+          "score": 26.9
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3580,66 +3455,66 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Whirl Islands",
+      "first_route": "Route 29",
       "tier": "B"
     },
     {
-      "species": "Psyduck",
-      "evolved": "Psyduck",
-      "score": 122.7,
+      "species": "Nidoran M",
+      "evolved": "Nidorino",
+      "score": 104.2,
       "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Confusion",
-        "Frustration"
+        "Blizzard",
+        "Frustration",
+        "Thunder",
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Surf",
             "Blizzard",
-            "Confusion"
+            "Frustration",
+            "Return",
+            "Thunder"
           ],
-          "score": 122.7
+          "score": 104.2
         },
         {
           "moves": [
-            "Ice Beam",
-            "Surf",
             "Blizzard",
-            "Frustration"
+            "Return",
+            "Thunder",
+            "Iron Tail"
           ],
-          "score": 122.7
+          "score": 104.2
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
-          "best_move": "Surf",
-          "score": 80.0
+          "best_move": "Frustration",
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 42.7
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 19.2
         },
         "Murkrow_Lv32": {
           "best_move": "",
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "National Park",
-      "tier": "B"
+      "tier": "C"
     },
     {
       "species": "Shuckle",
       "evolved": "Shuckle",
-      "score": 122.5,
+      "score": 102.0,
       "best_moveset": [
         "Frustration",
         "Encore",
         "Sludge Bomb",
-        "Rollout"
+        "Dig"
       ],
       "alt_movesets": [
         {
@@ -3649,26 +3524,26 @@
             "Encore",
             "Sludge Bomb"
           ],
-          "score": 122.5
+          "score": 102.0
         },
         {
           "moves": [
             "Return",
             "Encore",
             "Sludge Bomb",
-            "Rollout"
+            "Dig"
           ],
-          "score": 122.5
+          "score": 102.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "Frustration",
-          "score": 42.5
+          "score": 17.0
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3677,14 +3552,254 @@
       },
       "variants_tested": 5,
       "first_route": "Cianwood City (Kirk's house) (gift)",
-      "tier": "B"
+      "tier": "C"
+    },
+    {
+      "species": "Gengar",
+      "evolved": "Gengar",
+      "score": 98.1,
+      "best_moveset": [
+        "Ice Punch",
+        "Fire Punch",
+        "Thunder",
+        "Hypnosis"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Fire Punch",
+            "Thunder Punch",
+            "Thunder"
+          ],
+          "score": 79.8
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Fire Punch",
+            "Thunder Punch",
+            "Hypnosis"
+          ],
+          "score": 71.5
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Thunder",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Ice Punch",
+          "score": 13.1
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 31 (trade)",
+      "tier": "C"
+    },
+    {
+      "species": "Seel",
+      "evolved": "Seel",
+      "score": 97.9,
+      "best_moveset": [
+        "Surf",
+        "Blizzard",
+        "Frustration",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Blizzard",
+            "Aurora Beam",
+            "Frustration"
+          ],
+          "score": 97.9
+        },
+        {
+          "moves": [
+            "Surf",
+            "Blizzard",
+            "Aurora Beam",
+            "Return"
+          ],
+          "score": 97.9
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Surf",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 12.9
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Whirl Islands",
+      "tier": "C"
+    },
+    {
+      "species": "Corsola",
+      "evolved": "Corsola",
+      "score": 97.2,
+      "best_moveset": [
+        "Surf",
+        "Frustration",
+        "Rollout",
+        "Rain Dance"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Frustration",
+            "Return",
+            "Rollout"
+          ],
+          "score": 97.2
+        },
+        {
+          "moves": [
+            "Surf",
+            "Frustration",
+            "Return",
+            "Rain Dance"
+          ],
+          "score": 97.2
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Surf",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 12.2
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (good_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Psyduck",
+      "evolved": "Psyduck",
+      "score": 93.9,
+      "best_moveset": [
+        "Ice Punch",
+        "Surf",
+        "Blizzard",
+        "Confusion"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Surf",
+            "Blizzard",
+            "Frustration"
+          ],
+          "score": 93.9
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Surf",
+            "Blizzard",
+            "Return"
+          ],
+          "score": 93.9
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Surf",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 8.9
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Ilex Forest",
+      "tier": "C"
+    },
+    {
+      "species": "Sunflora",
+      "evolved": "Sunflora",
+      "score": 92.4,
+      "best_moveset": [
+        "Frustration",
+        "Mega Drain",
+        "Sludge Bomb",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mega Drain",
+            "Sludge Bomb"
+          ],
+          "score": 92.4
+        },
+        {
+          "moves": [
+            "Return",
+            "Mega Drain",
+            "Sludge Bomb",
+            "Sunny Day"
+          ],
+          "score": 92.4
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "Frustration",
+          "score": 7.4
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "National Park (stone)",
+      "tier": "C"
     },
     {
       "species": "Poliwag",
       "evolved": "Poliwhirl",
-      "score": 114.3,
+      "score": 90.2,
       "best_moveset": [
-        "Ice Beam",
+        "Ice Punch",
         "Surf",
         "Frustration",
         "Hypnosis"
@@ -3692,31 +3807,31 @@
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
+            "Ice Punch",
             "Surf",
             "Blizzard",
             "Frustration"
           ],
-          "score": 108.9
+          "score": 87.3
         },
         {
           "moves": [
-            "Ice Beam",
+            "Ice Punch",
             "Surf",
             "Blizzard",
             "Return"
           ],
-          "score": 108.9
+          "score": 87.3
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Surf",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 34.3
+        "Vileplume_Lv32": {
+          "best_move": "Ice Punch",
+          "score": 5.2
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3725,94 +3840,46 @@
       },
       "variants_tested": 5,
       "first_route": "Route 30",
-      "tier": "B"
+      "tier": "C"
     },
     {
       "species": "Staryu",
       "evolved": "Staryu",
-      "score": 108.4,
+      "score": 89.4,
       "best_moveset": [
-        "Ice Beam",
         "Surf",
-        "Thunderbolt",
+        "Blizzard",
+        "Thunder",
         "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
             "Surf",
-            "Thunderbolt",
-            "Blizzard"
+            "Blizzard",
+            "Thunder",
+            "Return"
           ],
-          "score": 108.4
+          "score": 89.4
         },
         {
           "moves": [
-            "Ice Beam",
             "Surf",
-            "Thunderbolt",
-            "Return"
+            "Blizzard",
+            "Thunder",
+            "Icy Wind"
           ],
-          "score": 108.4
+          "score": 89.4
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Surf",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 28.4
-        },
-        "Murkrow_Lv32": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "New Bark Town (good_rod)",
-      "tier": "B"
-    },
-    {
-      "species": "Jigglypuff",
-      "evolved": "Jigglypuff",
-      "score": 104.0,
-      "best_moveset": [
-        "Charm",
-        "Frustration",
-        "Thunderbolt",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Frustration",
-            "Thunderbolt",
-            "Fire Blast"
-          ],
-          "score": 93.1
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Return",
-            "Thunderbolt",
-            "Fire Blast"
-          ],
-          "score": 93.1
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Flamethrower",
-          "score": 24.0
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 4.4
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3820,76 +3887,28 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "B"
-    },
-    {
-      "species": "Sunflora",
-      "evolved": "Sunflora",
-      "score": 103.2,
-      "best_moveset": [
-        "Frustration",
-        "Mega Drain",
-        "Sludge Bomb",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Mega Drain",
-            "Sludge Bomb",
-            "Hyper Beam"
-          ],
-          "score": 103.2
-        },
-        {
-          "moves": [
-            "Return",
-            "Mega Drain",
-            "Sludge Bomb",
-            "Hyper Beam"
-          ],
-          "score": 103.2
-        }
-      ],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 23.2
-        },
-        "Murkrow_Lv32": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park (stone)",
-      "tier": "B"
+      "first_route": "Cherrygrove City (good_rod)",
+      "tier": "C"
     },
     {
       "species": "Geodude",
       "evolved": "Graveler",
-      "score": 94.0,
+      "score": 88.6,
       "best_moveset": [
         "Frustration",
         "Rock Throw",
-        "Flamethrower",
-        "Dig"
+        "Dig",
+        "Fire Blast"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Rock Throw",
-            "Flamethrower"
+            "Dig",
+            "Fire Blast"
           ],
-          "score": 94.0
+          "score": 88.6
         },
         {
           "moves": [
@@ -3898,17 +3917,17 @@
             "Rock Throw",
             "Fire Blast"
           ],
-          "score": 94.0
+          "score": 88.6
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 14.0
+        "Vileplume_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 3.6
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3920,72 +3939,43 @@
       "tier": "C"
     },
     {
-      "species": "Yanma",
-      "evolved": "Yanma",
-      "score": 92.0,
+      "species": "Nidoran F",
+      "evolved": "Nidorina",
+      "score": 88.5,
       "best_moveset": [
+        "Blizzard",
         "Frustration",
-        "Thief",
-        "Return",
-        "Headbutt"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 80.0
-        },
-        "Gloom_Lv32": {
-          "best_move": "Frustration",
-          "score": 12.0
-        },
-        "Murkrow_Lv32": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "Route 35",
-      "tier": "C"
-    },
-    {
-      "species": "Goldeen",
-      "evolved": "Goldeen",
-      "score": 89.7,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Surf",
-        "Tail Whip"
+        "Thunder",
+        "Growl"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Blizzard",
             "Frustration",
-            "Ice Beam",
-            "Surf",
-            "Peck"
+            "Thunder",
+            "Iron Tail"
           ],
-          "score": 89.6
+          "score": 87.6
         },
         {
           "moves": [
+            "Blizzard",
             "Frustration",
             "Return",
-            "Ice Beam",
-            "Surf"
+            "Thunder"
           ],
-          "score": 89.6
+          "score": 87.6
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 9.7
+        "Vileplume_Lv32": {
+          "best_move": "Blizzard",
+          "score": 3.5
         },
         "Murkrow_Lv32": {
           "best_move": "",
@@ -3993,13 +3983,13 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 30 (old_rod)",
+      "first_route": "National Park",
       "tier": "C"
     },
     {
       "species": "Exeggcute",
       "evolved": "Exeggcute",
-      "score": 80.0,
+      "score": 85.0,
       "best_moveset": [
         "Confusion",
         "Reflect",
@@ -4014,7 +4004,7 @@
             "Frustration",
             "Sludge Bomb"
           ],
-          "score": 80.0
+          "score": 85.0
         },
         {
           "moves": [
@@ -4023,15 +4013,15 @@
             "Return",
             "Sludge Bomb"
           ],
-          "score": 80.0
+          "score": 85.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Confusion",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "",
           "score": 0.0
         },
@@ -4045,16 +4035,73 @@
       "tier": "C"
     },
     {
+      "species": "Goldeen",
+      "evolved": "Goldeen",
+      "score": 85.0,
+      "best_moveset": [
+        "Frustration",
+        "Surf",
+        "Blizzard",
+        "Tail Whip"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Surf",
+            "Blizzard",
+            "Peck"
+          ],
+          "score": 70.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Surf",
+            "Blizzard"
+          ],
+          "score": 70.0
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Dark Cave (old_rod)",
+      "tier": "C"
+    },
+    {
       "species": "Onix",
       "evolved": "Onix",
-      "score": 80.0,
+      "score": 85.0,
       "best_moveset": [
         "Frustration",
         "Rock Throw",
-        "Screech",
-        "Dig"
+        "Dig",
+        "Screech"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Rock Throw",
+            "Dig",
+            "Screech"
+          ],
+          "score": 85.0
+        },
         {
           "moves": [
             "Frustration",
@@ -4062,24 +4109,15 @@
             "Rock Throw",
             "Screech"
           ],
-          "score": 80.0
-        },
-        {
-          "moves": [
-            "Return",
-            "Rock Throw",
-            "Screech",
-            "Dig"
-          ],
-          "score": 80.0
+          "score": 85.0
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 80.0
+          "score": 85.0
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "",
           "score": 0.0
         },
@@ -4089,45 +4127,189 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Union Cave",
+      "first_route": "Violet City (trade Bellsprout) (gift)",
       "tier": "C"
     },
     {
-      "species": "Koffing",
-      "evolved": "Koffing",
-      "score": 74.3,
+      "species": "Togepi",
+      "evolved": "Togepi",
+      "score": 85.0,
       "best_moveset": [
-        "Thunderbolt",
-        "Flamethrower",
-        "Sludge Bomb",
-        "Frustration"
+        "Fire Blast",
+        "Encore",
+        "Frustration",
+        "Charm"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Sludge Bomb",
+            "Fire Blast",
+            "Encore",
+            "Frustration",
             "Return"
           ],
-          "score": 74.3
+          "score": 85.0
         },
         {
           "moves": [
-            "Thunderbolt",
             "Fire Blast",
-            "Sludge Bomb",
-            "Frustration"
+            "Encore",
+            "Return",
+            "Charm"
           ],
-          "score": 74.3
+          "score": 85.0
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Fire Blast",
+          "score": 85.0
+        },
+        "Vileplume_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Violet City Pokemon Center (Elm's aide, after Falkner) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Yanma",
+      "evolved": "Yanma",
+      "score": 74.5,
+      "best_moveset": [
+        "Frustration",
+        "Double Team",
+        "Sunny Day",
+        "Thief"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Double Team",
+            "Thief"
+          ],
+          "score": 74.5
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Sunny Day",
+            "Thief"
+          ],
+          "score": 74.5
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 74.3
+          "score": 74.5
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 35",
+      "tier": "C"
+    },
+    {
+      "species": "Jigglypuff",
+      "evolved": "Jigglypuff",
+      "score": 73.2,
+      "best_moveset": [
+        "Frustration",
+        "Ice Punch",
+        "Fire Blast",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Ice Punch",
+            "Fire Blast",
+            "Thunder Punch"
+          ],
+          "score": 73.2
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Ice Punch",
+            "Fire Blast"
+          ],
+          "score": 73.2
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 73.2
+        },
+        "Vileplume_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "C"
+    },
+    {
+      "species": "Koffing",
+      "evolved": "Koffing",
+      "score": 60.2,
+      "best_moveset": [
+        "Fire Blast",
+        "Sludge Bomb",
+        "Frustration",
+        "Thunder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Sludge Bomb",
+            "Return",
+            "Thunder"
+          ],
+          "score": 60.2
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Sludge",
+            "Thunder"
+          ],
+          "score": 60.2
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 60.2
+        },
+        "Vileplume_Lv32": {
           "best_move": "",
           "score": 0.0
         },
@@ -4143,39 +4325,39 @@
     {
       "species": "Gastly",
       "evolved": "Haunter",
-      "score": 65.5,
+      "score": 47.8,
       "best_moveset": [
-        "Thunderbolt",
+        "Thunder",
         "Hypnosis",
         "Shadow Ball",
-        "Frustration"
+        "Confuse Ray"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
             "Thunder",
             "Hypnosis",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Frustration"
           ],
-          "score": 65.5
+          "score": 47.8
         },
         {
           "moves": [
-            "Thunderbolt",
             "Thunder",
             "Hypnosis",
-            "Frustration"
+            "Shadow Ball",
+            "Return"
           ],
-          "score": 65.5
+          "score": 47.8
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
-          "best_move": "Thunderbolt",
-          "score": 65.5
+          "best_move": "Thunder",
+          "score": 47.8
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "",
           "score": 0.0
         },
@@ -4186,44 +4368,44 @@
       },
       "variants_tested": 5,
       "first_route": "Route 31",
-      "tier": "C"
+      "tier": "F"
     },
     {
       "species": "Slowpoke",
       "evolved": "Slowpoke",
-      "score": 51.0,
+      "score": 43.7,
       "best_moveset": [
-        "Ice Beam",
         "Frustration",
         "Confusion",
-        "Flamethrower"
+        "Fire Blast",
+        "Surf"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
             "Return",
             "Confusion",
-            "Flamethrower"
+            "Fire Blast",
+            "Surf"
           ],
-          "score": 51.0
+          "score": 43.7
         },
         {
           "moves": [
-            "Ice Beam",
             "Frustration",
             "Confusion",
-            "Surf"
+            "Fire Blast",
+            "Blizzard"
           ],
-          "score": 51.0
+          "score": 43.7
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
-          "best_move": "Frustration",
-          "score": 51.0
+          "best_move": "Confusion",
+          "score": 43.7
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "",
           "score": 0.0
         },
@@ -4234,44 +4416,44 @@
       },
       "variants_tested": 6,
       "first_route": "Slowpoke Well",
-      "tier": "C"
+      "tier": "F"
     },
     {
-      "species": "Sunkern",
-      "evolved": "Sunkern",
-      "score": 25.0,
+      "species": "Shellder",
+      "evolved": "Shellder",
+      "score": 34.9,
       "best_moveset": [
         "Frustration",
-        "Sludge Bomb",
-        "Mega Drain",
-        "Return"
+        "Surf",
+        "Blizzard",
+        "Rain Dance"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
             "Return",
-            "Sludge Bomb",
-            "Absorb"
+            "Surf",
+            "Blizzard"
           ],
-          "score": 25.0
+          "score": 34.9
         },
         {
           "moves": [
-            "Sludge Bomb",
-            "Mega Drain",
-            "Cut",
-            "Snore"
+            "Frustration",
+            "Return",
+            "Surf",
+            "Aurora Beam"
           ],
-          "score": 12.3
+          "score": 34.9
         }
       ],
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Frustration",
-          "score": 25.0
+          "score": 34.9
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "",
           "score": 0.0
         },
@@ -4280,14 +4462,89 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod)",
+      "tier": "F"
+    },
+    {
+      "species": "Wobbuffet",
+      "evolved": "Wobbuffet",
+      "score": 22.1,
+      "best_moveset": [
+        "Mirror Coat",
+        "Counter"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Mirror Coat",
+          "score": 22.1
+        },
+        "Vileplume_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Goldenrod Game Corner (1500 coins) (gift)",
+      "tier": "F"
+    },
+    {
+      "species": "Sunkern",
+      "evolved": "Sunkern",
+      "score": 20.3,
+      "best_moveset": [
+        "Frustration",
+        "Sludge Bomb",
+        "Mega Drain",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Sludge Bomb",
+            "Mega Drain"
+          ],
+          "score": 20.3
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Sludge Bomb",
+            "Sunny Day"
+          ],
+          "score": 20.3
+        }
+      ],
+      "per_boss_mon": {
+        "Arbok_Lv32": {
+          "best_move": "Frustration",
+          "score": 20.3
+        },
+        "Vileplume_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
       "first_route": "National Park",
       "tier": "F"
     },
     {
       "species": "Unown",
       "evolved": "Unown",
-      "score": 2.5,
+      "score": 2.2,
       "best_moveset": [
         "Hidden Power"
       ],
@@ -4295,9 +4552,9 @@
       "per_boss_mon": {
         "Arbok_Lv32": {
           "best_move": "Hidden Power",
-          "score": 2.5
+          "score": 2.2
         },
-        "Gloom_Lv32": {
+        "Vileplume_Lv32": {
           "best_move": "",
           "score": 0.0
         },
@@ -4314,152 +4571,154 @@
   "team_cores": [
     {
       "species": [
-        "Alakazam",
-        "Ekans"
+        "Zubat",
+        "Magnemite"
       ],
       "evolved": [
-        "Alakazam",
-        "Arbok"
+        "Golbat",
+        "Magneton"
       ],
-      "core_score": 244.0,
-      "combined_coverage": 240.0,
-      "switch_safety": 4,
+      "core_score": 277.0,
+      "combined_coverage": 265.0,
+      "switch_safety": 12,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Alakazam",
-        "Dunsparce"
+        "Magnemite",
+        "Magikarp"
       ],
       "evolved": [
-        "Alakazam",
-        "Dunsparce"
+        "Magneton",
+        "Gyarados"
       ],
-      "core_score": 244.0,
-      "combined_coverage": 240.0,
-      "switch_safety": 4,
+      "core_score": 275.0,
+      "combined_coverage": 265.0,
+      "switch_safety": 10,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Alakazam",
-        "Spearow"
+        "Nidoqueen",
+        "Magikarp"
       ],
       "evolved": [
-        "Alakazam",
-        "Fearow"
+        "Nidoqueen",
+        "Gyarados"
       ],
-      "core_score": 244.0,
-      "combined_coverage": 240.0,
-      "switch_safety": 4,
+      "core_score": 273.0,
+      "combined_coverage": 265.0,
+      "switch_safety": 8,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Alakazam",
-        "Sentret"
+        "Magnemite",
+        "Vaporeon"
       ],
       "evolved": [
-        "Alakazam",
-        "Furret"
+        "Magneton",
+        "Vaporeon"
       ],
-      "core_score": 244.0,
-      "combined_coverage": 240.0,
-      "switch_safety": 4,
+      "core_score": 271.0,
+      "combined_coverage": 265.0,
+      "switch_safety": 6,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Alakazam",
-        "Zubat"
+        "Nidoqueen",
+        "Vaporeon"
       ],
       "evolved": [
-        "Alakazam",
-        "Golbat"
+        "Nidoqueen",
+        "Vaporeon"
       ],
-      "core_score": 244.0,
-      "combined_coverage": 240.0,
-      "switch_safety": 4,
+      "core_score": 271.0,
+      "combined_coverage": 265.0,
+      "switch_safety": 6,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Ekans",
-        "Drowzee"
+        "Magnemite",
+        "Tentacool"
       ],
       "evolved": [
-        "Arbok",
-        "Hypno"
+        "Magneton",
+        "Tentacruel"
       ],
-      "core_score": 244.0,
-      "combined_coverage": 240.0,
-      "switch_safety": 4,
-      "shared_weaknesses": []
+      "core_score": 270.0,
+      "combined_coverage": 265.0,
+      "switch_safety": 8,
+      "shared_weaknesses": [
+        "Ground"
+      ]
     },
     {
       "species": [
         "Arcanine",
-        "Golduck"
+        "Vaporeon"
       ],
       "evolved": [
         "Arcanine",
-        "Golduck"
+        "Vaporeon"
       ],
-      "core_score": 244.0,
-      "combined_coverage": 240.0,
+      "core_score": 269.0,
+      "combined_coverage": 265.0,
       "switch_safety": 4,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Cyndaquil",
-        "Golduck"
+        "Flareon",
+        "Vaporeon"
       ],
       "evolved": [
-        "Quilava",
-        "Golduck"
+        "Flareon",
+        "Vaporeon"
       ],
-      "core_score": 244.0,
-      "combined_coverage": 240.0,
+      "core_score": 269.0,
+      "combined_coverage": 265.0,
       "switch_safety": 4,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Drowzee",
-        "Dunsparce"
+        "Zubat",
+        "Pineco"
       ],
       "evolved": [
-        "Hypno",
-        "Dunsparce"
+        "Golbat",
+        "Forretress"
       ],
-      "core_score": 244.0,
-      "combined_coverage": 240.0,
+      "core_score": 269.0,
+      "combined_coverage": 265.0,
       "switch_safety": 4,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Drowzee",
-        "Spearow"
+        "Nidoqueen",
+        "Pineco"
       ],
       "evolved": [
-        "Hypno",
-        "Fearow"
+        "Nidoqueen",
+        "Forretress"
       ],
-      "core_score": 244.0,
-      "combined_coverage": 240.0,
+      "core_score": 269.0,
+      "combined_coverage": 265.0,
       "switch_safety": 4,
       "shared_weaknesses": []
     }
   ],
   "future_values": {
     "Magnemite": {
-      "total": 199.5,
+      "total": 201.5,
       "bosses": {
         "Executive Archer": 0.5,
         "Clair": 4.5,
-        "Silver - Victory road": 21.0,
+        "Silver - Victory road": 23.0,
         "Will": 23.5,
         "Koga": 23.5,
         "Bruno": -7.0,
@@ -4477,12 +4736,12 @@
         "Red": 11.0
       }
     },
-    "Graveler": {
-      "total": 186.0,
+    "Golem": {
+      "total": 194.0,
       "bosses": {
         "Executive Archer": 14.0,
         "Clair": -3.0,
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -4501,11 +4760,11 @@
       }
     },
     "Geodude": {
-      "total": 186.0,
+      "total": 194.0,
       "bosses": {
         "Executive Archer": 14.0,
         "Clair": -3.0,
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -4523,12 +4782,12 @@
         "Red": 12.0
       }
     },
-    "Golem": {
-      "total": 186.0,
+    "Graveler": {
+      "total": 194.0,
       "bosses": {
         "Executive Archer": 14.0,
         "Clair": -3.0,
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -4547,11 +4806,11 @@
       }
     },
     "Onix": {
-      "total": 186.0,
+      "total": 194.0,
       "bosses": {
         "Executive Archer": 14.0,
         "Clair": -3.0,
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -4592,81 +4851,12 @@
         "Red": 6.0
       }
     },
-    "Magikarp": {
-      "total": 152.0,
-      "bosses": {
-        "Executive Archer": 10.0,
-        "Clair": 1.5,
-        "Silver - Victory road": 11.0,
-        "Will": 4.0,
-        "Koga": 10.0,
-        "Bruno": 22.0,
-        "Karen": 9.0,
-        "Lance": 6.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 0.0,
-        "Erika": 15.0,
-        "Misty": 7.5,
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
-    "Gyarados": {
-      "total": 152.0,
-      "bosses": {
-        "Executive Archer": 10.0,
-        "Clair": 1.5,
-        "Silver - Victory road": 11.0,
-        "Will": 4.0,
-        "Koga": 10.0,
-        "Bruno": 22.0,
-        "Karen": 9.0,
-        "Lance": 6.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 0.0,
-        "Erika": 15.0,
-        "Misty": 7.5,
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
-    "Mantine": {
-      "total": 152.0,
-      "bosses": {
-        "Executive Archer": 10.0,
-        "Clair": 1.5,
-        "Silver - Victory road": 11.0,
-        "Will": 4.0,
-        "Koga": 10.0,
-        "Bruno": 22.0,
-        "Karen": 9.0,
-        "Lance": 6.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 0.0,
-        "Erika": 15.0,
-        "Misty": 7.5,
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
     "Quagsire": {
-      "total": 149.5,
+      "total": 163.5,
       "bosses": {
         "Executive Archer": 14.0,
         "Clair": 0.0,
-        "Silver - Victory road": 13.5,
+        "Silver - Victory road": 27.5,
         "Will": -3.0,
         "Koga": 8.5,
         "Bruno": 4.0,
@@ -4685,11 +4875,11 @@
       }
     },
     "Wooper": {
-      "total": 149.5,
+      "total": 163.5,
       "bosses": {
         "Executive Archer": 14.0,
         "Clair": 0.0,
-        "Silver - Victory road": 13.5,
+        "Silver - Victory road": 27.5,
         "Will": -3.0,
         "Koga": 8.5,
         "Bruno": 4.0,
@@ -4707,12 +4897,104 @@
         "Red": 12.0
       }
     },
+    "Magikarp": {
+      "total": 150.0,
+      "bosses": {
+        "Executive Archer": 10.0,
+        "Clair": 1.5,
+        "Silver - Victory road": 9.0,
+        "Will": 4.0,
+        "Koga": 10.0,
+        "Bruno": 22.0,
+        "Karen": 9.0,
+        "Lance": 6.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 0.0,
+        "Erika": 15.0,
+        "Misty": 7.5,
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
+      }
+    },
+    "Mantine": {
+      "total": 150.0,
+      "bosses": {
+        "Executive Archer": 10.0,
+        "Clair": 1.5,
+        "Silver - Victory road": 9.0,
+        "Will": 4.0,
+        "Koga": 10.0,
+        "Bruno": 22.0,
+        "Karen": 9.0,
+        "Lance": 6.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 0.0,
+        "Erika": 15.0,
+        "Misty": 7.5,
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
+      }
+    },
+    "Gyarados": {
+      "total": 150.0,
+      "bosses": {
+        "Executive Archer": 10.0,
+        "Clair": 1.5,
+        "Silver - Victory road": 9.0,
+        "Will": 4.0,
+        "Koga": 10.0,
+        "Bruno": 22.0,
+        "Karen": 9.0,
+        "Lance": 6.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 0.0,
+        "Erika": 15.0,
+        "Misty": 7.5,
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
+      }
+    },
+    "Chinchou": {
+      "total": 133.5,
+      "bosses": {
+        "Executive Archer": 10.0,
+        "Clair": -1.5,
+        "Silver - Victory road": 15.5,
+        "Will": 12.0,
+        "Koga": 7.0,
+        "Bruno": 1.0,
+        "Karen": 7.0,
+        "Lance": 17.5,
+        "Lt. Surge": 1.0,
+        "Sabrina": 0.0,
+        "Erika": -13.0,
+        "Misty": 14.0,
+        "Janine": 4.0,
+        "Brock": 11.5,
+        "Silver - Mt Moon": 13.5,
+        "Blaine": 14.0,
+        "Blue": 14.0,
+        "Red": 6.0
+      }
+    },
     "Shuckle": {
-      "total": 131.5,
+      "total": 125.5,
       "bosses": {
         "Executive Archer": 8.5,
         "Clair": -3.0,
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 8.0,
         "Will": 14.5,
         "Koga": 13.0,
         "Bruno": -6.5,
@@ -4731,11 +5013,11 @@
       }
     },
     "Corsola": {
-      "total": 128.5,
+      "total": 124.5,
       "bosses": {
         "Executive Archer": 11.0,
         "Clair": 0.0,
-        "Silver - Victory road": 11.0,
+        "Silver - Victory road": 7.0,
         "Will": 12.0,
         "Koga": 16.5,
         "Bruno": -8.0,
@@ -4753,81 +5035,12 @@
         "Red": 2.0
       }
     },
-    "Slowbro": {
-      "total": 110.5,
-      "bosses": {
-        "Executive Archer": 8.0,
-        "Clair": 1.5,
-        "Silver - Victory road": 7.5,
-        "Will": 3.5,
-        "Koga": 8.5,
-        "Bruno": 21.0,
-        "Karen": 1.0,
-        "Lance": 8.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 3.5,
-        "Erika": -5.5,
-        "Misty": 5.5,
-        "Janine": 11.5,
-        "Brock": 12.5,
-        "Silver - Mt Moon": 7.5,
-        "Blaine": 14.0,
-        "Blue": 8.5,
-        "Red": 4.0
-      }
-    },
-    "Slowpoke": {
-      "total": 110.5,
-      "bosses": {
-        "Executive Archer": 8.0,
-        "Clair": 1.5,
-        "Silver - Victory road": 7.5,
-        "Will": 3.5,
-        "Koga": 8.5,
-        "Bruno": 21.0,
-        "Karen": 1.0,
-        "Lance": 8.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 3.5,
-        "Erika": -5.5,
-        "Misty": 5.5,
-        "Janine": 11.5,
-        "Brock": 12.5,
-        "Silver - Mt Moon": 7.5,
-        "Blaine": 14.0,
-        "Blue": 8.5,
-        "Red": 4.0
-      }
-    },
-    "Starmie": {
-      "total": 110.5,
-      "bosses": {
-        "Executive Archer": 8.0,
-        "Clair": 1.5,
-        "Silver - Victory road": 7.5,
-        "Will": 3.5,
-        "Koga": 8.5,
-        "Bruno": 21.0,
-        "Karen": 1.0,
-        "Lance": 8.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 3.5,
-        "Erika": -5.5,
-        "Misty": 5.5,
-        "Janine": 11.5,
-        "Brock": 12.5,
-        "Silver - Mt Moon": 7.5,
-        "Blaine": 14.0,
-        "Blue": 8.5,
-        "Red": 4.0
-      }
-    },
     "Nidoqueen": {
-      "total": 110.0,
+      "total": 122.0,
       "bosses": {
         "Executive Archer": 11.5,
         "Clair": -3.0,
-        "Silver - Victory road": 12.0,
+        "Silver - Victory road": 24.0,
         "Will": -12.0,
         "Koga": 9.0,
         "Bruno": 6.5,
@@ -4846,11 +5059,11 @@
       }
     },
     "Nidoking": {
-      "total": 110.0,
+      "total": 122.0,
       "bosses": {
         "Executive Archer": 11.5,
         "Clair": -3.0,
-        "Silver - Victory road": 12.0,
+        "Silver - Victory road": 24.0,
         "Will": -12.0,
         "Koga": 9.0,
         "Bruno": 6.5,
@@ -4868,12 +5081,81 @@
         "Red": 6.0
       }
     },
-    "Tentacool": {
-      "total": 92.5,
+    "Slowbro": {
+      "total": 108.5,
+      "bosses": {
+        "Executive Archer": 8.0,
+        "Clair": 1.5,
+        "Silver - Victory road": 5.5,
+        "Will": 3.5,
+        "Koga": 8.5,
+        "Bruno": 21.0,
+        "Karen": 1.0,
+        "Lance": 8.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 3.5,
+        "Erika": -5.5,
+        "Misty": 5.5,
+        "Janine": 11.5,
+        "Brock": 12.5,
+        "Silver - Mt Moon": 7.5,
+        "Blaine": 14.0,
+        "Blue": 8.5,
+        "Red": 4.0
+      }
+    },
+    "Starmie": {
+      "total": 108.5,
+      "bosses": {
+        "Executive Archer": 8.0,
+        "Clair": 1.5,
+        "Silver - Victory road": 5.5,
+        "Will": 3.5,
+        "Koga": 8.5,
+        "Bruno": 21.0,
+        "Karen": 1.0,
+        "Lance": 8.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 3.5,
+        "Erika": -5.5,
+        "Misty": 5.5,
+        "Janine": 11.5,
+        "Brock": 12.5,
+        "Silver - Mt Moon": 7.5,
+        "Blaine": 14.0,
+        "Blue": 8.5,
+        "Red": 4.0
+      }
+    },
+    "Slowpoke": {
+      "total": 108.5,
+      "bosses": {
+        "Executive Archer": 8.0,
+        "Clair": 1.5,
+        "Silver - Victory road": 5.5,
+        "Will": 3.5,
+        "Koga": 8.5,
+        "Bruno": 21.0,
+        "Karen": 1.0,
+        "Lance": 8.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 3.5,
+        "Erika": -5.5,
+        "Misty": 5.5,
+        "Janine": 11.5,
+        "Brock": 12.5,
+        "Silver - Mt Moon": 7.5,
+        "Blaine": 14.0,
+        "Blue": 8.5,
+        "Red": 4.0
+      }
+    },
+    "Tentacruel": {
+      "total": 90.5,
       "bosses": {
         "Executive Archer": 11.0,
         "Clair": 1.5,
-        "Silver - Victory road": 12.0,
+        "Silver - Victory road": 10.0,
         "Will": -6.0,
         "Koga": 8.5,
         "Bruno": 5.5,
@@ -4891,12 +5173,12 @@
         "Red": 1.0
       }
     },
-    "Tentacruel": {
-      "total": 92.5,
+    "Tentacool": {
+      "total": 90.5,
       "bosses": {
         "Executive Archer": 11.0,
         "Clair": 1.5,
-        "Silver - Victory road": 12.0,
+        "Silver - Victory road": 10.0,
         "Will": -6.0,
         "Koga": 8.5,
         "Bruno": 5.5,
@@ -4911,15 +5193,38 @@
         "Silver - Mt Moon": 12.0,
         "Blaine": 14.0,
         "Blue": 8.0,
+        "Red": 1.0
+      }
+    },
+    "Cloyster": {
+      "total": 81.5,
+      "bosses": {
+        "Executive Archer": 7.5,
+        "Clair": 10.5,
+        "Silver - Victory road": 4.0,
+        "Will": 9.5,
+        "Koga": 4.5,
+        "Bruno": -8.0,
+        "Karen": 8.5,
+        "Lance": 15.5,
+        "Lt. Surge": -11.0,
+        "Sabrina": 0.0,
+        "Erika": 5.0,
+        "Misty": 2.0,
+        "Janine": 3.0,
+        "Brock": 1.5,
+        "Silver - Mt Moon": 8.0,
+        "Blaine": 8.5,
+        "Blue": 11.5,
         "Red": 1.0
       }
     },
     "Natu": {
-      "total": 81.5,
+      "total": 75.5,
       "bosses": {
         "Executive Archer": -2.0,
         "Clair": 0.0,
-        "Silver - Victory road": 4.0,
+        "Silver - Victory road": -2.0,
         "Will": 7.5,
         "Koga": 13.5,
         "Bruno": 19.0,
@@ -4938,11 +5243,11 @@
       }
     },
     "Sudowoodo": {
-      "total": 73.0,
+      "total": 67.0,
       "bosses": {
         "Executive Archer": 11.0,
         "Clair": -3.0,
-        "Silver - Victory road": 6.0,
+        "Silver - Victory road": 0.0,
         "Will": 9.0,
         "Koga": 14.5,
         "Bruno": -16.5,
@@ -4960,12 +5265,81 @@
         "Red": 3.0
       }
     },
+    "Cubone": {
+      "total": 64.5,
+      "bosses": {
+        "Executive Archer": 11.5,
+        "Clair": -3.0,
+        "Silver - Victory road": 16.0,
+        "Will": -12.0,
+        "Koga": 4.5,
+        "Bruno": 4.0,
+        "Karen": 5.5,
+        "Lance": -14.0,
+        "Lt. Surge": 33.0,
+        "Sabrina": 0.0,
+        "Erika": -13.0,
+        "Misty": -11.0,
+        "Janine": 9.5,
+        "Brock": 18.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": 11.5,
+        "Blue": -4.0,
+        "Red": 4.0
+      }
+    },
+    "Sandshrew": {
+      "total": 64.5,
+      "bosses": {
+        "Executive Archer": 11.5,
+        "Clair": -3.0,
+        "Silver - Victory road": 16.0,
+        "Will": -12.0,
+        "Koga": 4.5,
+        "Bruno": 4.0,
+        "Karen": 5.5,
+        "Lance": -14.0,
+        "Lt. Surge": 33.0,
+        "Sabrina": 0.0,
+        "Erika": -13.0,
+        "Misty": -11.0,
+        "Janine": 9.5,
+        "Brock": 18.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": 11.5,
+        "Blue": -4.0,
+        "Red": 4.0
+      }
+    },
+    "Phanpy": {
+      "total": 64.5,
+      "bosses": {
+        "Executive Archer": 11.5,
+        "Clair": -3.0,
+        "Silver - Victory road": 16.0,
+        "Will": -12.0,
+        "Koga": 4.5,
+        "Bruno": 4.0,
+        "Karen": 5.5,
+        "Lance": -14.0,
+        "Lt. Surge": 33.0,
+        "Sabrina": 0.0,
+        "Erika": -13.0,
+        "Misty": -11.0,
+        "Janine": 9.5,
+        "Brock": 18.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": 11.5,
+        "Blue": -4.0,
+        "Red": 4.0
+      }
+    },
     "Gengar": {
-      "total": 62.5,
+      "total": 60.5,
       "bosses": {
         "Executive Archer": -4.0,
         "Clair": 0.0,
-        "Silver - Victory road": 7.0,
+        "Silver - Victory road": 5.0,
         "Will": 6.5,
         "Koga": 6.5,
         "Bruno": 11.5,
@@ -4984,11 +5358,11 @@
       }
     },
     "Gastly": {
-      "total": 62.5,
+      "total": 60.5,
       "bosses": {
         "Executive Archer": -4.0,
         "Clair": 0.0,
-        "Silver - Victory road": 7.0,
+        "Silver - Victory road": 5.0,
         "Will": 6.5,
         "Koga": 6.5,
         "Bruno": 11.5,
@@ -5007,11 +5381,11 @@
       }
     },
     "Voltorb": {
-      "total": 57.5,
+      "total": 59.5,
       "bosses": {
         "Executive Archer": 0.0,
         "Clair": -3.0,
-        "Silver - Victory road": 8.0,
+        "Silver - Victory road": 10.0,
         "Will": 12.0,
         "Koga": 7.0,
         "Bruno": -4.0,
@@ -5027,121 +5401,6 @@
         "Blaine": 0.0,
         "Blue": 4.5,
         "Red": 6.0
-      }
-    },
-    "Jolteon": {
-      "total": 57.5,
-      "bosses": {
-        "Executive Archer": 0.0,
-        "Clair": -3.0,
-        "Silver - Victory road": 8.0,
-        "Will": 12.0,
-        "Koga": 7.0,
-        "Bruno": -4.0,
-        "Karen": 3.0,
-        "Lance": 15.5,
-        "Lt. Surge": 1.0,
-        "Sabrina": 0.0,
-        "Erika": -3.0,
-        "Misty": 6.5,
-        "Janine": 4.0,
-        "Brock": -8.0,
-        "Silver - Mt Moon": 8.0,
-        "Blaine": 0.0,
-        "Blue": 4.5,
-        "Red": 6.0
-      }
-    },
-    "Spearow": {
-      "total": 53.5,
-      "bosses": {
-        "Executive Archer": 0.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 4.0,
-        "Will": 2.0,
-        "Koga": 9.0,
-        "Bruno": 13.5,
-        "Karen": 7.0,
-        "Lance": -3.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 1.0,
-        "Janine": 10.0,
-        "Brock": -6.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": -3.0,
-        "Blue": 6.0,
-        "Red": 1.0
-      }
-    },
-    "Fearow": {
-      "total": 53.5,
-      "bosses": {
-        "Executive Archer": 0.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 4.0,
-        "Will": 2.0,
-        "Koga": 9.0,
-        "Bruno": 13.5,
-        "Karen": 7.0,
-        "Lance": -3.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 1.0,
-        "Janine": 10.0,
-        "Brock": -6.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": -3.0,
-        "Blue": 6.0,
-        "Red": 1.0
-      }
-    },
-    "Pidgeotto": {
-      "total": 53.5,
-      "bosses": {
-        "Executive Archer": 0.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 4.0,
-        "Will": 2.0,
-        "Koga": 9.0,
-        "Bruno": 13.5,
-        "Karen": 7.0,
-        "Lance": -3.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 1.0,
-        "Janine": 10.0,
-        "Brock": -6.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": -3.0,
-        "Blue": 6.0,
-        "Red": 1.0
-      }
-    },
-    "Farfetch'd": {
-      "total": 53.5,
-      "bosses": {
-        "Executive Archer": 0.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 4.0,
-        "Will": 2.0,
-        "Koga": 9.0,
-        "Bruno": 13.5,
-        "Karen": 7.0,
-        "Lance": -3.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 1.0,
-        "Janine": 10.0,
-        "Brock": -6.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": -3.0,
-        "Blue": 6.0,
-        "Red": 1.0
       }
     }
   },

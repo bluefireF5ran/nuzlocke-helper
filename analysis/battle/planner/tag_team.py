@@ -5,6 +5,7 @@ Handles chip-then-finish patterns, pivot bait-and-switch, and doubles planning.
 
 import math
 
+from core.boss_team import boss_key as make_boss_key
 from analysis.battle.matchup import (
     get_matchup, has_leech_seed, get_hp, chip_info,
 )
@@ -177,7 +178,7 @@ def try_tag_team(matchups, party, b_species, b_level, current, hp_remaining):
 
 def find_pivot(matchups, pivot_damage, party, b_species, b_level, current,
                hp_remaining, fighter_species):
-    boss_key = f"{b_species}_Lv{b_level}"
+    boss_key = make_boss_key(b_species, b_level)
     pd = pivot_damage.get(boss_key, {})
     if not pd:
         return None

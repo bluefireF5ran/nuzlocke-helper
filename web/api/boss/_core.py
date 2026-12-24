@@ -2,6 +2,7 @@
 
 from flask import Blueprint, jsonify, request
 
+from core.boss_team import boss_key as make_boss_key
 from core.game_registry import registry
 from core.game_data import BOSSES, SPECIES_DATA, ENCOUNTERS
 from core.pokemon_data import get_effectiveness
@@ -448,13 +449,6 @@ def api_boss_analysis():
             continue
         pm_types = sp_data[0]
         row = {"species": pm["species"], "cells": []}
-        # Get player speed from speed tiers
-        pm_speed = None
-        for st in speed_tiers:
-            if st.get("name") == pm["species"] and st.get("side") == "player":
-                pm_speed = st.get("speed")
-                break
-
         for bm in boss_team:
             bm_types = bm.get("types", [])
             bm_species = bm.get("species", bm.get("name", "?"))
@@ -464,28 +458,21 @@ def api_boss_analysis():
             # Enrichment: best move from matchup data
             best_move = None
             worst_incoming = None
-            bm_key = f"{bm_species}_Lv{bm.get('level', '')}"
+            bm_key = make_boss_key(bm_species, bm.get("level", ""))
             pm_matchup = matchups.get(pm["species"], {})
             mu = pm_matchup.get(bm_key)
             if mu:
-                # Extract best move info if available
-                if mu.get("best_move"):
-                    best_move = {
-                        "name": mu["best_move"],
-                        "damage": mu.get("best_move_damage", ""),
-                    }
+                def label(hit):
+                    low, high = hit["damage_range"]
+                    return f"{hit['move']} ({low}-{high} HP)"
+                if mu.get("best_outgoing"):
+                    best_move = label(mu["best_outgoing"])
                 if mu.get("worst_incoming"):
-                    worst_incoming = {
-                        "name": mu["worst_incoming"],
-                        "damage": mu.get("worst_incoming_damage", ""),
-                    }
+                    worst_incoming = label(mu["worst_incoming"])
 
-            # Speed comparison
-            bm_speed = None
-            for st in speed_tiers:
-                if st.get("name") == bm_species and st.get("side") == "boss":
-                    bm_speed = st.get("speed")
-                    break
+            # Speed comparison (the pair's own numbers, badge boosts included)
+            mu = mu or {}
+            pm_speed, bm_speed = mu.get("player_speed"), mu.get("boss_speed")
             speed_cmp = None
             if pm_speed and bm_speed:
                 if pm_speed > bm_speed:

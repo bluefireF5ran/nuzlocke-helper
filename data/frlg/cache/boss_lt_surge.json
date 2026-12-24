@@ -123,7 +123,7 @@
             "Sleep Powder",
             "Secret Power",
             "Acid",
-            "Poisonpowder"
+            "Poison Powder"
           ],
           "score": 149.0
         }
@@ -154,7 +154,7 @@
         "Leech Seed",
         "Razor Leaf",
         "Sleep Powder",
-        "Poisonpowder"
+        "Poison Powder"
       ],
       "alt_movesets": [
         {
@@ -170,7 +170,7 @@
           "moves": [
             "Leech Seed",
             "Razor Leaf",
-            "Poisonpowder",
+            "Poison Powder",
             "Secret Power"
           ],
           "score": 149.0
@@ -226,7 +226,7 @@
       ],
       "per_boss_mon": {
         "Voltorb_Lv21": {
-          "best_move": "Brick Break",
+          "best_move": "Ember",
           "score": 47.0
         },
         "Pikachu_Lv18": {
@@ -250,7 +250,7 @@
         "Secret Power",
         "Encore",
         "Dig",
-        "Reflect"
+        "Brick Break"
       ],
       "alt_movesets": [
         {
@@ -258,16 +258,16 @@
             "Secret Power",
             "Encore",
             "Dig",
-            "Brick Break"
+            "Magical Leaf"
           ],
           "score": 149.0
         },
         {
           "moves": [
             "Secret Power",
+            "Encore",
             "Dig",
-            "Reflect",
-            "Brick Break"
+            "Water Pulse"
           ],
           "score": 149.0
         }
@@ -296,9 +296,9 @@
       "score": 149.0,
       "best_moveset": [
         "Encore",
-        "Reflect",
         "Secret Power",
-        "Dig"
+        "Dig",
+        "Magical Leaf"
       ],
       "alt_movesets": [
         {
@@ -339,54 +339,6 @@
       "tier": "S"
     },
     {
-      "species": "Drowzee",
-      "evolved": "Drowzee",
-      "score": 149.0,
-      "best_moveset": [
-        "Reflect",
-        "Brick Break",
-        "Headbutt",
-        "Hypnosis"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Reflect",
-            "Brick Break",
-            "Headbutt",
-            "Confusion"
-          ],
-          "score": 149.0
-        },
-        {
-          "moves": [
-            "Reflect",
-            "Brick Break",
-            "Secret Power",
-            "Confusion"
-          ],
-          "score": 149.0
-        }
-      ],
-      "per_boss_mon": {
-        "Voltorb_Lv21": {
-          "best_move": "Brick Break",
-          "score": 47.0
-        },
-        "Pikachu_Lv18": {
-          "best_move": "Brick Break",
-          "score": 40.0
-        },
-        "Raichu_Lv24": {
-          "best_move": "Brick Break",
-          "score": 62.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 11",
-      "tier": "S"
-    },
-    {
       "species": "Dugtrio",
       "evolved": "Dugtrio",
       "score": 149.0,
@@ -394,7 +346,7 @@
         "Dig",
         "Secret Power",
         "Growl",
-        "Sand-attack"
+        "Sand Attack"
       ],
       "alt_movesets": [
         {
@@ -410,7 +362,7 @@
           "moves": [
             "Dig",
             "Secret Power",
-            "Sand-attack",
+            "Sand Attack",
             "Rock Tomb"
           ],
           "score": 149.0
@@ -489,7 +441,7 @@
       "best_moveset": [
         "Secret Power",
         "Peck",
-        "Sand-attack",
+        "Sand Attack",
         "Leer"
       ],
       "alt_movesets": [
@@ -497,7 +449,7 @@
           "moves": [
             "Secret Power",
             "Peck",
-            "Sand-attack",
+            "Sand Attack",
             "Thief"
           ],
           "score": 149.0
@@ -585,16 +537,16 @@
       "best_moveset": [
         "Secret Power",
         "Dig",
-        "Reflect",
-        "Brick Break"
+        "Brick Break",
+        "Charm"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Secret Power",
             "Dig",
-            "Brick Break",
-            "Charm"
+            "Charm",
+            "Water Pulse"
           ],
           "score": 149.0
         },
@@ -602,10 +554,10 @@
           "moves": [
             "Secret Power",
             "Dig",
-            "Reflect",
-            "Water Pulse"
+            "Brick Break",
+            "Sing"
           ],
-          "score": 149.0
+          "score": 129.9
         }
       ],
       "per_boss_mon": {
@@ -624,6 +576,54 @@
       },
       "variants_tested": 5,
       "first_route": "Route 3",
+      "tier": "S"
+    },
+    {
+      "species": "Weedle",
+      "evolved": "Beedrill",
+      "score": 149.0,
+      "best_moveset": [
+        "Brick Break",
+        "Secret Power",
+        "Twineedle",
+        "Focus Energy"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Brick Break",
+            "Secret Power",
+            "Twineedle",
+            "Attract"
+          ],
+          "score": 149.0
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Secret Power",
+            "Twineedle",
+            "Poison Sting"
+          ],
+          "score": 149.0
+        }
+      ],
+      "per_boss_mon": {
+        "Voltorb_Lv21": {
+          "best_move": "Brick Break",
+          "score": 47.0
+        },
+        "Pikachu_Lv18": {
+          "best_move": "Brick Break",
+          "score": 40.0
+        },
+        "Raichu_Lv24": {
+          "best_move": "Brick Break",
+          "score": 62.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 2",
       "tier": "S"
     },
     {
@@ -671,7 +671,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Mt. Moon Center ($500) (gift)",
+      "first_route": "Route 4 Pokemon Center (500) (gift)",
       "tier": "S"
     },
     {
@@ -738,16 +738,16 @@
             "Light Screen",
             "Reflect",
             "Confusion",
-            "Thief"
+            "Magical Leaf"
           ],
           "score": 149.0
         },
         {
           "moves": [
             "Light Screen",
-            "Reflect",
             "Confusion",
-            "Brick Break"
+            "Substitute",
+            "Magical Leaf"
           ],
           "score": 149.0
         }
@@ -767,7 +767,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 2 Gate (trade Abra) (gift)",
+      "first_route": "Route 2 (house, trade Abra) (gift)",
       "tier": "S"
     },
     {
@@ -815,7 +815,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 2 Gate (trade Abra) (gift) (stone)",
+      "first_route": "Route 3 (stone)",
       "tier": "S"
     },
     {
@@ -863,11 +863,11 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 2 Gate (trade Abra) (gift) (stone)",
+      "first_route": "Route 3 (stone)",
       "tier": "S"
     },
     {
-      "species": "Nidoran\\sf",
+      "species": "Nidoran F",
       "evolved": "Nidorina",
       "score": 149.0,
       "best_moveset": [
@@ -911,11 +911,11 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 2 Gate (trade Abra) (gift)",
+      "first_route": "Route 3",
       "tier": "S"
     },
     {
-      "species": "Nidoran\\sm",
+      "species": "Nidoran M",
       "evolved": "Nidorino",
       "score": 149.0,
       "best_moveset": [
@@ -930,7 +930,7 @@
             "Dig",
             "Secret Power",
             "Water Pulse",
-            "Peck"
+            "Focus Energy"
           ],
           "score": 149.0
         },
@@ -939,7 +939,7 @@
             "Dig",
             "Secret Power",
             "Water Pulse",
-            "Focus Energy"
+            "Attract"
           ],
           "score": 149.0
         }
@@ -959,7 +959,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 2 Gate (trade Abra) (gift)",
+      "first_route": "Route 3",
       "tier": "S"
     },
     {
@@ -969,7 +969,7 @@
       "best_moveset": [
         "Sleep Powder",
         "Stun Spore",
-        "Poisonpowder",
+        "Poison Powder",
         "Secret Power"
       ],
       "alt_movesets": [
@@ -985,7 +985,7 @@
         {
           "moves": [
             "Sleep Powder",
-            "Poisonpowder",
+            "Poison Powder",
             "Secret Power",
             "Acid"
           ],
@@ -1018,7 +1018,7 @@
         "Dig",
         "Secret Power",
         "Stun Spore",
-        "Poisonpowder"
+        "Poison Powder"
       ],
       "alt_movesets": [
         {
@@ -1034,7 +1034,7 @@
           "moves": [
             "Dig",
             "Secret Power",
-            "Poisonpowder",
+            "Poison Powder",
             "Leech Life"
           ],
           "score": 149.0
@@ -1065,7 +1065,7 @@
       "best_moveset": [
         "Secret Power",
         "Gust",
-        "Sand-attack",
+        "Sand Attack",
         "Attract"
       ],
       "alt_movesets": [
@@ -1073,7 +1073,7 @@
           "moves": [
             "Secret Power",
             "Gust",
-            "Sand-attack",
+            "Sand Attack",
             "Thief"
           ],
           "score": 149.0
@@ -1162,7 +1162,7 @@
         "Dig",
         "Brick Break",
         "Secret Power",
-        "Sand-attack"
+        "Sand Attack"
       ],
       "alt_movesets": [
         {
@@ -1179,7 +1179,7 @@
             "Dig",
             "Brick Break",
             "Slash",
-            "Sand-attack"
+            "Sand Attack"
           ],
           "score": 149.0
         }
@@ -1286,7 +1286,7 @@
           "score": 47.0
         },
         "Pikachu_Lv18": {
-          "best_move": "Water Pulse",
+          "best_move": "Brick Break",
           "score": 40.0
         },
         "Raichu_Lv24": {
@@ -1305,16 +1305,16 @@
       "best_moveset": [
         "Secret Power",
         "Dig",
-        "Reflect",
-        "Brick Break"
+        "Brick Break",
+        "Charm"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Secret Power",
             "Dig",
-            "Reflect",
-            "Water Pulse"
+            "Brick Break",
+            "Sing"
           ],
           "score": 149.0
         },
@@ -1323,7 +1323,7 @@
             "Secret Power",
             "Dig",
             "Brick Break",
-            "Charm"
+            "Water Pulse"
           ],
           "score": 149.0
         }
@@ -1395,105 +1395,9 @@
       "tier": "S"
     },
     {
-      "species": "Weedle",
-      "evolved": "Beedrill",
-      "score": 148.1,
-      "best_moveset": [
-        "Brick Break",
-        "Secret Power",
-        "Twineedle",
-        "Focus Energy"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Secret Power",
-            "Twineedle",
-            "Attract"
-          ],
-          "score": 148.1
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Secret Power",
-            "Twineedle",
-            "Poison Sting"
-          ],
-          "score": 148.1
-        }
-      ],
-      "per_boss_mon": {
-        "Voltorb_Lv21": {
-          "best_move": "Brick Break",
-          "score": 47.0
-        },
-        "Pikachu_Lv18": {
-          "best_move": "Brick Break",
-          "score": 40.0
-        },
-        "Raichu_Lv24": {
-          "best_move": "Brick Break",
-          "score": 61.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 2",
-      "tier": "S"
-    },
-    {
-      "species": "Caterpie",
-      "evolved": "Butterfree",
-      "score": 138.1,
-      "best_moveset": [
-        "Sleep Powder",
-        "Poisonpowder",
-        "Confusion",
-        "Secret Power"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sleep Powder",
-            "Stun Spore",
-            "Poisonpowder",
-            "Confusion"
-          ],
-          "score": 135.9
-        },
-        {
-          "moves": [
-            "Sleep Powder",
-            "Poisonpowder",
-            "Confusion",
-            "Thief"
-          ],
-          "score": 135.9
-        }
-      ],
-      "per_boss_mon": {
-        "Voltorb_Lv21": {
-          "best_move": "Confusion",
-          "score": 47.0
-        },
-        "Pikachu_Lv18": {
-          "best_move": "Secret Power",
-          "score": 40.0
-        },
-        "Raichu_Lv24": {
-          "best_move": "Secret Power",
-          "score": 51.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 2",
-      "tier": "S"
-    },
-    {
       "species": "Meowth",
       "evolved": "Meowth",
-      "score": 132.7,
+      "score": 135.9,
       "best_moveset": [
         "Secret Power",
         "Dig",
@@ -1508,7 +1412,7 @@
             "Water Pulse",
             "Growl"
           ],
-          "score": 132.7
+          "score": 135.9
         },
         {
           "moves": [
@@ -1517,7 +1421,7 @@
             "Bite",
             "Water Pulse"
           ],
-          "score": 132.7
+          "score": 135.9
         }
       ],
       "per_boss_mon": {
@@ -1531,17 +1435,17 @@
         },
         "Raichu_Lv24": {
           "best_move": "Secret Power",
-          "score": 45.7
+          "score": 48.9
         }
       },
       "variants_tested": 6,
       "first_route": "Route 5",
-      "tier": "A"
+      "tier": "S"
     },
     {
       "species": "Pikachu",
       "evolved": "Pikachu",
-      "score": 128.1,
+      "score": 134.2,
       "best_moveset": [
         "Dig",
         "Brick Break",
@@ -1556,7 +1460,7 @@
             "Brick Break",
             "Charm"
           ],
-          "score": 128.1
+          "score": 134.2
         },
         {
           "moves": [
@@ -1565,7 +1469,7 @@
             "Brick Break",
             "Secret Power"
           ],
-          "score": 103.1
+          "score": 105.2
         }
       ],
       "per_boss_mon": {
@@ -1579,22 +1483,118 @@
         },
         "Raichu_Lv24": {
           "best_move": "Brick Break",
-          "score": 41.1
+          "score": 47.2
         }
       },
       "variants_tested": 5,
       "first_route": "Viridian Forest",
+      "tier": "S"
+    },
+    {
+      "species": "Caterpie",
+      "evolved": "Butterfree",
+      "score": 128.6,
+      "best_moveset": [
+        "Sleep Powder",
+        "Stun Spore",
+        "Confusion",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sleep Powder",
+            "Poison Powder",
+            "Confusion",
+            "Secret Power"
+          ],
+          "score": 128.6
+        },
+        {
+          "moves": [
+            "Sleep Powder",
+            "Stun Spore",
+            "Poison Powder",
+            "Confusion"
+          ],
+          "score": 126.0
+        }
+      ],
+      "per_boss_mon": {
+        "Voltorb_Lv21": {
+          "best_move": "Confusion",
+          "score": 47.0
+        },
+        "Pikachu_Lv18": {
+          "best_move": "Secret Power",
+          "score": 40.0
+        },
+        "Raichu_Lv24": {
+          "best_move": "Secret Power",
+          "score": 41.6
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 2",
+      "tier": "A"
+    },
+    {
+      "species": "Drowzee",
+      "evolved": "Drowzee",
+      "score": 127.9,
+      "best_moveset": [
+        "Brick Break",
+        "Headbutt",
+        "Hypnosis",
+        "Confusion"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Brick Break",
+            "Secret Power",
+            "Hypnosis",
+            "Confusion"
+          ],
+          "score": 127.9
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Headbutt",
+            "Secret Power",
+            "Hypnosis"
+          ],
+          "score": 127.1
+        }
+      ],
+      "per_boss_mon": {
+        "Voltorb_Lv21": {
+          "best_move": "Confusion",
+          "score": 47.0
+        },
+        "Pikachu_Lv18": {
+          "best_move": "Brick Break",
+          "score": 40.0
+        },
+        "Raichu_Lv24": {
+          "best_move": "Brick Break",
+          "score": 40.9
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 11",
       "tier": "A"
     },
     {
       "species": "Diglett",
       "evolved": "Diglett",
-      "score": 102.3,
+      "score": 102.7,
       "best_moveset": [
         "Dig",
         "Secret Power",
         "Growl",
-        "Sand-attack"
+        "Sand Attack"
       ],
       "alt_movesets": [
         {
@@ -1604,7 +1604,7 @@
             "Growl",
             "Rock Tomb"
           ],
-          "score": 102.3
+          "score": 102.7
         },
         {
           "moves": [
@@ -1613,7 +1613,7 @@
             "Growl",
             "Thief"
           ],
-          "score": 102.3
+          "score": 102.7
         }
       ],
       "per_boss_mon": {
@@ -1627,7 +1627,7 @@
         },
         "Raichu_Lv24": {
           "best_move": "Dig",
-          "score": 15.3
+          "score": 15.7
         }
       },
       "variants_tested": 5,
@@ -1770,12 +1770,12 @@
     },
     {
       "species": [
-        "Alakazam",
-        "Clefable"
+        "Abra",
+        "Jigglypuff"
       ],
       "evolved": [
-        "Alakazam",
-        "Clefable"
+        "Kadabra",
+        "Jigglypuff"
       ],
       "core_score": 153.0,
       "combined_coverage": 149.0,
@@ -1824,26 +1824,6 @@
         "Champion": 18.0
       }
     },
-    "Spearow": {
-      "total": 97.5,
-      "bosses": {
-        "Rival - Pokemon Tower": 14.0,
-        "Giovanni - Rocket Hideout": 0.0,
-        "Erika": 16.0,
-        "Rival - Silph Co.": 14.0,
-        "Giovanni - Silph Co.": 4.5,
-        "Koga": 0.0,
-        "Sabrina": 4.0,
-        "Blaine": 0.0,
-        "Giovanni - Viridian Gym": 9.0,
-        "Rival - Route 22 Rematch": 14.0,
-        "Lorelei": -10.0,
-        "Bruno": 10.5,
-        "Agatha": 10.5,
-        "Lance": -3.0,
-        "Champion": 14.0
-      }
-    },
     "Farfetch'd": {
       "total": 97.5,
       "bosses": {
@@ -1884,7 +1864,27 @@
         "Champion": 14.0
       }
     },
-    "Drowzee": {
+    "Spearow": {
+      "total": 97.5,
+      "bosses": {
+        "Rival - Pokemon Tower": 14.0,
+        "Giovanni - Rocket Hideout": 0.0,
+        "Erika": 16.0,
+        "Rival - Silph Co.": 14.0,
+        "Giovanni - Silph Co.": 4.5,
+        "Koga": 0.0,
+        "Sabrina": 4.0,
+        "Blaine": 0.0,
+        "Giovanni - Viridian Gym": 9.0,
+        "Rival - Route 22 Rematch": 14.0,
+        "Lorelei": -10.0,
+        "Bruno": 10.5,
+        "Agatha": 10.5,
+        "Lance": -3.0,
+        "Champion": 14.0
+      }
+    },
+    "Abra": {
       "total": 78.5,
       "bosses": {
         "Rival - Pokemon Tower": 4.5,
@@ -1924,7 +1924,7 @@
         "Champion": 4.5
       }
     },
-    "Abra": {
+    "Drowzee": {
       "total": 78.5,
       "bosses": {
         "Rival - Pokemon Tower": 4.5,
@@ -1964,10 +1964,50 @@
         "Champion": 4.5
       }
     },
-    "Zubat": {
-      "total": 71.0,
+    "Caterpie": {
+      "total": 68.0,
       "bosses": {
-        "Rival - Pokemon Tower": 9.5,
+        "Rival - Pokemon Tower": 9.0,
+        "Giovanni - Rocket Hideout": 2.0,
+        "Erika": 16.0,
+        "Rival - Silph Co.": 7.0,
+        "Giovanni - Silph Co.": 5.5,
+        "Koga": 0.0,
+        "Sabrina": 14.5,
+        "Blaine": -9.0,
+        "Giovanni - Viridian Gym": 11.5,
+        "Rival - Route 22 Rematch": 8.0,
+        "Lorelei": -2.5,
+        "Bruno": 16.0,
+        "Agatha": -2.0,
+        "Lance": -10.0,
+        "Champion": 2.0
+      }
+    },
+    "Metapod": {
+      "total": 68.0,
+      "bosses": {
+        "Rival - Pokemon Tower": 9.0,
+        "Giovanni - Rocket Hideout": 2.0,
+        "Erika": 16.0,
+        "Rival - Silph Co.": 7.0,
+        "Giovanni - Silph Co.": 5.5,
+        "Koga": 0.0,
+        "Sabrina": 14.5,
+        "Blaine": -9.0,
+        "Giovanni - Viridian Gym": 11.5,
+        "Rival - Route 22 Rematch": 8.0,
+        "Lorelei": -2.5,
+        "Bruno": 16.0,
+        "Agatha": -2.0,
+        "Lance": -10.0,
+        "Champion": 2.0
+      }
+    },
+    "Zubat": {
+      "total": 67.0,
+      "bosses": {
+        "Rival - Pokemon Tower": 5.5,
         "Giovanni - Rocket Hideout": 0.0,
         "Erika": 19.0,
         "Rival - Silph Co.": 5.5,
@@ -2004,50 +2044,10 @@
         "Champion": 6.5
       }
     },
-    "Caterpie": {
-      "total": 62.0,
-      "bosses": {
-        "Rival - Pokemon Tower": 3.0,
-        "Giovanni - Rocket Hideout": 2.0,
-        "Erika": 16.0,
-        "Rival - Silph Co.": 7.0,
-        "Giovanni - Silph Co.": 5.5,
-        "Koga": 0.0,
-        "Sabrina": 14.5,
-        "Blaine": -9.0,
-        "Giovanni - Viridian Gym": 11.5,
-        "Rival - Route 22 Rematch": 8.0,
-        "Lorelei": -2.5,
-        "Bruno": 16.0,
-        "Agatha": -2.0,
-        "Lance": -10.0,
-        "Champion": 2.0
-      }
-    },
-    "Metapod": {
-      "total": 62.0,
-      "bosses": {
-        "Rival - Pokemon Tower": 3.0,
-        "Giovanni - Rocket Hideout": 2.0,
-        "Erika": 16.0,
-        "Rival - Silph Co.": 7.0,
-        "Giovanni - Silph Co.": 5.5,
-        "Koga": 0.0,
-        "Sabrina": 14.5,
-        "Blaine": -9.0,
-        "Giovanni - Viridian Gym": 11.5,
-        "Rival - Route 22 Rematch": 8.0,
-        "Lorelei": -2.5,
-        "Bruno": 16.0,
-        "Agatha": -2.0,
-        "Lance": -10.0,
-        "Champion": 2.0
-      }
-    },
     "Nidoking": {
-      "total": 54.5,
+      "total": 50.5,
       "bosses": {
-        "Rival - Pokemon Tower": 5.0,
+        "Rival - Pokemon Tower": 1.0,
         "Giovanni - Rocket Hideout": 4.0,
         "Erika": 6.0,
         "Rival - Silph Co.": -3.5,
@@ -2065,9 +2065,9 @@
       }
     },
     "Nidoqueen": {
-      "total": 54.5,
+      "total": 50.5,
       "bosses": {
-        "Rival - Pokemon Tower": 5.0,
+        "Rival - Pokemon Tower": 1.0,
         "Giovanni - Rocket Hideout": 4.0,
         "Erika": 6.0,
         "Rival - Silph Co.": -3.5,
@@ -2104,7 +2104,7 @@
         "Champion": 15.0
       }
     },
-    "Dugtrio": {
+    "Diglett": {
       "total": 9.0,
       "bosses": {
         "Rival - Pokemon Tower": -11.0,
@@ -2144,7 +2144,7 @@
         "Champion": -13.5
       }
     },
-    "Diglett": {
+    "Dugtrio": {
       "total": 9.0,
       "bosses": {
         "Rival - Pokemon Tower": -11.0,
@@ -2162,6 +2162,66 @@
         "Agatha": 17.0,
         "Lance": -8.0,
         "Champion": -13.5
+      }
+    },
+    "Paras": {
+      "total": -8.5,
+      "bosses": {
+        "Rival - Pokemon Tower": 4.5,
+        "Giovanni - Rocket Hideout": 4.0,
+        "Erika": 1.0,
+        "Rival - Silph Co.": 3.0,
+        "Giovanni - Silph Co.": -2.5,
+        "Koga": -13.5,
+        "Sabrina": 5.5,
+        "Blaine": -13.5,
+        "Giovanni - Viridian Gym": 7.0,
+        "Rival - Route 22 Rematch": 5.0,
+        "Lorelei": 12.5,
+        "Bruno": 7.5,
+        "Agatha": -18.5,
+        "Lance": -9.5,
+        "Champion": -1.0
+      }
+    },
+    "Clefairy": {
+      "total": -14.0,
+      "bosses": {
+        "Rival - Pokemon Tower": 0.0,
+        "Giovanni - Rocket Hideout": -2.0,
+        "Erika": 0.0,
+        "Rival - Silph Co.": 0.0,
+        "Giovanni - Silph Co.": -1.0,
+        "Koga": 0.0,
+        "Sabrina": 0.0,
+        "Blaine": 0.0,
+        "Giovanni - Viridian Gym": -2.5,
+        "Rival - Route 22 Rematch": -1.0,
+        "Lorelei": 0.0,
+        "Bruno": -9.0,
+        "Agatha": 3.5,
+        "Lance": -1.0,
+        "Champion": -1.0
+      }
+    },
+    "Jigglypuff": {
+      "total": -14.0,
+      "bosses": {
+        "Rival - Pokemon Tower": 0.0,
+        "Giovanni - Rocket Hideout": -2.0,
+        "Erika": 0.0,
+        "Rival - Silph Co.": 0.0,
+        "Giovanni - Silph Co.": -1.0,
+        "Koga": 0.0,
+        "Sabrina": 0.0,
+        "Blaine": 0.0,
+        "Giovanni - Viridian Gym": -2.5,
+        "Rival - Route 22 Rematch": -1.0,
+        "Lorelei": 0.0,
+        "Bruno": -9.0,
+        "Agatha": 3.5,
+        "Lance": -1.0,
+        "Champion": -1.0
       }
     },
     "Clefable": {
@@ -2185,26 +2245,6 @@
       }
     },
     "Meowth": {
-      "total": -14.0,
-      "bosses": {
-        "Rival - Pokemon Tower": 0.0,
-        "Giovanni - Rocket Hideout": -2.0,
-        "Erika": 0.0,
-        "Rival - Silph Co.": 0.0,
-        "Giovanni - Silph Co.": -1.0,
-        "Koga": 0.0,
-        "Sabrina": 0.0,
-        "Blaine": 0.0,
-        "Giovanni - Viridian Gym": -2.5,
-        "Rival - Route 22 Rematch": -1.0,
-        "Lorelei": 0.0,
-        "Bruno": -9.0,
-        "Agatha": 3.5,
-        "Lance": -1.0,
-        "Champion": -1.0
-      }
-    },
-    "Clefairy": {
       "total": -14.0,
       "bosses": {
         "Rival - Pokemon Tower": 0.0,
@@ -2264,70 +2304,10 @@
         "Champion": -1.0
       }
     },
-    "Jigglypuff": {
-      "total": -14.0,
-      "bosses": {
-        "Rival - Pokemon Tower": 0.0,
-        "Giovanni - Rocket Hideout": -2.0,
-        "Erika": 0.0,
-        "Rival - Silph Co.": 0.0,
-        "Giovanni - Silph Co.": -1.0,
-        "Koga": 0.0,
-        "Sabrina": 0.0,
-        "Blaine": 0.0,
-        "Giovanni - Viridian Gym": -2.5,
-        "Rival - Route 22 Rematch": -1.0,
-        "Lorelei": 0.0,
-        "Bruno": -9.0,
-        "Agatha": 3.5,
-        "Lance": -1.0,
-        "Champion": -1.0
-      }
-    },
-    "Paras": {
-      "total": -14.5,
-      "bosses": {
-        "Rival - Pokemon Tower": -1.5,
-        "Giovanni - Rocket Hideout": 4.0,
-        "Erika": 1.0,
-        "Rival - Silph Co.": 3.0,
-        "Giovanni - Silph Co.": -2.5,
-        "Koga": -13.5,
-        "Sabrina": 5.5,
-        "Blaine": -13.5,
-        "Giovanni - Viridian Gym": 7.0,
-        "Rival - Route 22 Rematch": 5.0,
-        "Lorelei": 12.5,
-        "Bruno": 7.5,
-        "Agatha": -18.5,
-        "Lance": -9.5,
-        "Champion": -1.0
-      }
-    },
     "Oddish": {
-      "total": -15.0,
+      "total": -19.0,
       "bosses": {
-        "Rival - Pokemon Tower": -2.5,
-        "Giovanni - Rocket Hideout": 6.0,
-        "Erika": 7.0,
-        "Rival - Silph Co.": -8.5,
-        "Giovanni - Silph Co.": 2.0,
-        "Koga": -4.5,
-        "Sabrina": -8.0,
-        "Blaine": -9.0,
-        "Giovanni - Viridian Gym": 10.5,
-        "Rival - Route 22 Rematch": -5.5,
-        "Lorelei": 3.0,
-        "Bruno": 9.5,
-        "Agatha": -7.5,
-        "Lance": -6.0,
-        "Champion": -1.5
-      }
-    },
-    "Bulbasaur": {
-      "total": -15.0,
-      "bosses": {
-        "Rival - Pokemon Tower": -2.5,
+        "Rival - Pokemon Tower": -6.5,
         "Giovanni - Rocket Hideout": 6.0,
         "Erika": 7.0,
         "Rival - Silph Co.": -8.5,
@@ -2345,9 +2325,9 @@
       }
     },
     "Bellsprout": {
-      "total": -15.0,
+      "total": -19.0,
       "bosses": {
-        "Rival - Pokemon Tower": -2.5,
+        "Rival - Pokemon Tower": -6.5,
         "Giovanni - Rocket Hideout": 6.0,
         "Erika": 7.0,
         "Rival - Silph Co.": -8.5,
@@ -2364,10 +2344,30 @@
         "Champion": -1.5
       }
     },
-    "Nidoran\\sf": {
-      "total": -25.0,
+    "Bulbasaur": {
+      "total": -19.0,
       "bosses": {
-        "Rival - Pokemon Tower": 5.0,
+        "Rival - Pokemon Tower": -6.5,
+        "Giovanni - Rocket Hideout": 6.0,
+        "Erika": 7.0,
+        "Rival - Silph Co.": -8.5,
+        "Giovanni - Silph Co.": 2.0,
+        "Koga": -4.5,
+        "Sabrina": -8.0,
+        "Blaine": -9.0,
+        "Giovanni - Viridian Gym": 10.5,
+        "Rival - Route 22 Rematch": -5.5,
+        "Lorelei": 3.0,
+        "Bruno": 9.5,
+        "Agatha": -7.5,
+        "Lance": -6.0,
+        "Champion": -1.5
+      }
+    },
+    "Nidoran F": {
+      "total": -29.0,
+      "bosses": {
+        "Rival - Pokemon Tower": 1.0,
         "Giovanni - Rocket Hideout": -6.0,
         "Erika": 10.0,
         "Rival - Silph Co.": 1.0,

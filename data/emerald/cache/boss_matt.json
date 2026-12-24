@@ -1,49 +1,159 @@
 {
-  "level_cap": 37,
-  "species_count": 93,
+  "level_cap": 34,
+  "species_count": 89,
   "rankings": [
+    {
+      "species": "Abra",
+      "evolved": "Kadabra",
+      "score": 190.0,
+      "best_moveset": [
+        "Future Sight",
+        "Psybeam",
+        "Shock Wave",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Shock Wave",
+            "Light Screen",
+            "Toxic"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Future Sight",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 116",
+      "tier": "S"
+    },
+    {
+      "species": "Absol",
+      "evolved": "Absol",
+      "score": 190.0,
+      "best_moveset": [
+        "Swords Dance",
+        "Ice Beam",
+        "Thunderbolt",
+        "Strength"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Swords Dance",
+            "Ice Beam",
+            "Thunderbolt",
+            "Shadow Ball"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Swords Dance",
+            "Ice Beam",
+            "Thunderbolt",
+            "Secret Power"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Strength",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Ice Beam",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 120",
+      "tier": "S"
+    },
+    {
+      "species": "Alakazam",
+      "evolved": "Alakazam",
+      "score": 190.0,
+      "best_moveset": [
+        "Future Sight",
+        "Psybeam",
+        "Shock Wave",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Shock Wave",
+            "Light Screen",
+            "Toxic"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Future Sight",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 116 (trade)",
+      "tier": "S"
+    },
     {
       "species": "Aron",
       "evolved": "Lairon",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Iron Tail",
-        "Return",
-        "Toxic",
-        "Rock Tomb"
+        "Strength",
+        "Rock Tomb",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Iron Tail",
-            "Strength",
+            "Rock Tomb",
             "Toxic",
-            "Rock Tomb"
+            "Headbutt"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Iron Tail",
-            "Return",
+            "Rock Tomb",
             "Toxic",
-            "Metal Claw"
+            "Secret Power"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Iron Tail",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Rock Tomb",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -51,73 +161,183 @@
       "tier": "S"
     },
     {
-      "species": "Cyndaquil",
-      "evolved": "Typhlosion",
-      "score": 305.0,
+      "species": "Bagon",
+      "evolved": "Shelgon",
+      "score": 190.0,
       "best_moveset": [
-        "Overheat",
+        "Strength",
         "Toxic",
-        "Return",
-        "Rock Smash"
+        "Flamethrower",
+        "Dragon Breath"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Overheat",
-            "Flamethrower",
+            "Strength",
             "Toxic",
-            "Return"
+            "Fire Blast",
+            "Dragon Breath"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
-            "Overheat",
-            "Flamethrower",
+            "Strength",
             "Toxic",
-            "Strength"
+            "Flamethrower",
+            "Aerial Ace"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Overheat",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Overheat",
-          "score": 102.0
+          "best_move": "Strength",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Overheat",
-          "score": 105.0
+          "best_move": "Strength",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Littleroot Town",
+      "first_route": "Meteor Falls",
+      "tier": "S"
+    },
+    {
+      "species": "Castform",
+      "evolved": "Castform",
+      "score": 190.0,
+      "best_moveset": [
+        "Ice Beam",
+        "Thunderbolt",
+        "Secret Power",
+        "Flamethrower"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Secret Power",
+            "Fire Blast"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Flamethrower",
+            "Facade"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Ice Beam",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Ice Beam",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Weather Institute (gift)",
+      "tier": "S"
+    },
+    {
+      "species": "Chimecho",
+      "evolved": "Chimecho",
+      "score": 190.0,
+      "best_moveset": [
+        "Psychic",
+        "Yawn",
+        "Shock Wave",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Shock Wave",
+            "Light Screen",
+            "Toxic"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Psychic",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Mt. Pyre",
+      "tier": "S"
+    },
+    {
+      "species": "Doduo",
+      "evolved": "Dodrio",
+      "score": 190.0,
+      "best_moveset": [
+        "Tri Attack",
+        "Aerial Ace",
+        "Toxic",
+        "Steel Wing"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Secret Power",
+            "Facade",
+            "Aerial Ace",
+            "Toxic"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Tri Attack",
+            "Aerial Ace",
+            "Hyper Beam",
+            "Toxic"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Tri Attack",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Tri Attack",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
       "tier": "S"
     },
     {
       "species": "Electrike",
       "evolved": "Manectric",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
         "Toxic",
-        "Return"
+        "Bite"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Thunder Wave",
-            "Return"
-          ],
-          "score": 305.0
-        },
         {
           "moves": [
             "Thunderbolt",
@@ -125,21 +345,26 @@
             "Thunder Wave",
             "Bite"
           ],
-          "score": 305.0
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Thunder Wave",
+            "Strength"
+          ],
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -149,7 +374,7 @@
     {
       "species": "Voltorb",
       "evolved": "Electrode",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Thunderbolt",
         "Light Screen",
@@ -162,32 +387,28 @@
             "Thunderbolt",
             "Thunder",
             "Light Screen",
-            "Return"
+            "Secret Power"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Toxic",
-            "Return"
+            "Light Screen",
+            "Facade"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -195,47 +416,131 @@
       "tier": "S"
     },
     {
-      "species": "Golem",
-      "evolved": "Golem",
-      "score": 305.0,
+      "species": "Geodude",
+      "evolved": "Graveler",
+      "score": 190.0,
       "best_moveset": [
-        "Earthquake",
         "Rock Throw",
-        "Return",
-        "Toxic"
+        "Strength",
+        "Toxic",
+        "Dig"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Earthquake",
             "Rock Throw",
-            "Strength",
-            "Toxic"
+            "Toxic",
+            "Secret Power",
+            "Dig"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
-            "Earthquake",
             "Rock Throw",
             "Toxic",
-            "Secret Power"
+            "Facade",
+            "Dig"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Earthquake",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Earthquake",
-          "score": 102.0
+          "best_move": "Strength",
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Rock Throw",
-          "score": 105.0
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Granite Cave",
+      "tier": "S"
+    },
+    {
+      "species": "Girafarig",
+      "evolved": "Girafarig",
+      "score": 190.0,
+      "best_moveset": [
+        "Psychic",
+        "Thunderbolt",
+        "Strength",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Thunderbolt",
+            "Strength",
+            "Thunder"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Thunderbolt",
+            "Thunder",
+            "Secret Power"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Thunderbolt",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Psychic",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "S"
+    },
+    {
+      "species": "Golem",
+      "evolved": "Golem",
+      "score": 190.0,
+      "best_moveset": [
+        "Rock Throw",
+        "Strength",
+        "Toxic",
+        "Dig"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Rock Throw",
+            "Toxic",
+            "Secret Power",
+            "Dig"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Rock Throw",
+            "Toxic",
+            "Facade",
+            "Dig"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Strength",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Rock Throw",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -245,11 +550,11 @@
     {
       "species": "Gulpin",
       "evolved": "Swalot",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Ice Beam",
         "Sludge Bomb",
-        "Return",
+        "Spit Up",
         "Encore"
       ],
       "alt_movesets": [
@@ -257,33 +562,29 @@
           "moves": [
             "Ice Beam",
             "Sludge Bomb",
-            "Return",
+            "Spit Up",
             "Yawn"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Ice Beam",
             "Sludge Bomb",
-            "Return",
-            "Giga Drain"
+            "Spit Up",
+            "Shock Wave"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Sludge Bomb",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Sludge Bomb",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Ice Beam",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -291,95 +592,351 @@
       "tier": "S"
     },
     {
-      "species": "Koffing",
-      "evolved": "Weezing",
-      "score": 305.0,
+      "species": "Hoothoot",
+      "evolved": "Noctowl",
+      "score": 190.0,
+      "best_moveset": [
+        "Psychic",
+        "Reflect",
+        "Toxic",
+        "Hypnosis"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Reflect",
+            "Secret Power",
+            "Aerial Ace"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Reflect",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Psychic",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "S"
+    },
+    {
+      "species": "Houndour",
+      "evolved": "Houndoom",
+      "score": 190.0,
+      "best_moveset": [
+        "Overheat",
+        "Bite",
+        "Toxic",
+        "Sludge Bomb"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Bite",
+            "Toxic"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Bite",
+            "Sludge Bomb"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Overheat",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Overheat",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "S"
+    },
+    {
+      "species": "Illumise",
+      "evolved": "Illumise",
+      "score": 190.0,
       "best_moveset": [
         "Thunderbolt",
-        "Sludge Bomb",
-        "Return",
-        "Flamethrower"
+        "Encore",
+        "Light Screen",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Sludge Bomb",
-            "Return"
+            "Encore",
+            "Solar Beam"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Sludge Bomb",
-            "Flamethrower"
+            "Encore",
+            "Giga Drain"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Sludge Bomb",
-          "score": 102.0
+          "best_move": "Thunderbolt",
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 105.0
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 117",
+      "tier": "S"
+    },
+    {
+      "species": "Kecleon",
+      "evolved": "Kecleon",
+      "score": 190.0,
+      "best_moveset": [
+        "Strength",
+        "Ice Beam",
+        "Thunderbolt",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Strength",
+            "Ice Beam",
+            "Thunderbolt",
+            "Shadow Ball"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Secret Power",
+            "Slash",
+            "Ice Beam",
+            "Thunderbolt"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Strength",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Ice Beam",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 118",
+      "tier": "S"
+    },
+    {
+      "species": "Koffing",
+      "evolved": "Koffing",
+      "score": 190.0,
+      "best_moveset": [
+        "Thunderbolt",
+        "Sludge Bomb",
+        "Flamethrower",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Sludge Bomb",
+            "Fire Blast",
+            "Toxic"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Sludge Bomb",
+            "Flamethrower",
+            "Shadow Ball"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Sludge Bomb",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Thunderbolt",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Fiery Path",
+      "tier": "S"
+    },
+    {
+      "species": "Zigzagoon",
+      "evolved": "Linoone",
+      "score": 190.0,
+      "best_moveset": [
+        "Strength",
+        "Ice Beam",
+        "Thunderbolt",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Headbutt",
+            "Secret Power",
+            "Ice Beam",
+            "Thunderbolt"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Headbutt",
+            "Ice Beam",
+            "Thunderbolt",
+            "Facade"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Strength",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Ice Beam",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 101",
+      "tier": "S"
+    },
+    {
+      "species": "Whismur",
+      "evolved": "Loudred",
+      "score": 190.0,
+      "best_moveset": [
+        "Ice Beam",
+        "Strength",
+        "Overheat",
+        "Shock Wave"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Strength",
+            "Overheat",
+            "Blizzard"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Strength",
+            "Overheat",
+            "Flamethrower"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Overheat",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Ice Beam",
+          "score": 97.0
         }
       },
       "variants_tested": 6,
-      "first_route": "Fiery Path",
+      "first_route": "Route 116",
       "tier": "S"
     },
     {
       "species": "Machamp",
       "evolved": "Machamp",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Vital Throw",
-        "Return",
         "Bulk Up",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Vital Throw",
-            "Submission",
-            "Return",
-            "Bulk Up"
+            "Bulk Up",
+            "Toxic",
+            "Secret Power"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Vital Throw",
-            "Submission",
             "Bulk Up",
-            "Strength"
+            "Toxic",
+            "Facade"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Vital Throw",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Vital Throw",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 105.0
+          "best_move": "Strength",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -389,45 +946,41 @@
     {
       "species": "Machop",
       "evolved": "Machoke",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Vital Throw",
-        "Return",
         "Bulk Up",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Vital Throw",
-            "Submission",
-            "Return",
-            "Bulk Up"
+            "Bulk Up",
+            "Strength",
+            "Rock Tomb"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Vital Throw",
-            "Submission",
             "Bulk Up",
-            "Strength"
+            "Secret Power",
+            "Rock Tomb"
           ],
-          "score": 286.4
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Vital Throw",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Vital Throw",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 105.0
+          "best_move": "Strength",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -437,7 +990,7 @@
     {
       "species": "Magnemite",
       "evolved": "Magneton",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
@@ -450,32 +1003,28 @@
             "Thunderbolt",
             "Thunder",
             "Thunder Wave",
-            "Return"
+            "Reflect"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Reflect",
-            "Return"
+            "Thunder Wave",
+            "Toxic"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -485,23 +1034,14 @@
     {
       "species": "Makuhita",
       "evolved": "Hariyama",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Vital Throw",
-        "Return",
         "Bulk Up",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Vital Throw",
-            "Return",
-            "Bulk Up",
-            "Rock Tomb"
-          ],
-          "score": 305.0
-        },
         {
           "moves": [
             "Vital Throw",
@@ -509,21 +1049,26 @@
             "Strength",
             "Rock Tomb"
           ],
-          "score": 305.0
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Vital Throw",
+            "Bulk Up",
+            "Secret Power",
+            "Rock Tomb"
+          ],
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Vital Throw",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Vital Throw",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 105.0
+          "best_move": "Strength",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -533,7 +1078,7 @@
     {
       "species": "Mareep",
       "evolved": "Ampharos",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
@@ -546,32 +1091,28 @@
             "Thunderbolt",
             "Thunder",
             "Thunder Wave",
-            "Return"
+            "Strength"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Thunder Wave",
+            "Light Screen",
             "Strength"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -579,47 +1120,87 @@
       "tier": "S"
     },
     {
-      "species": "Miltank",
-      "evolved": "Miltank",
-      "score": 305.0,
+      "species": "Marill",
+      "evolved": "Azumarill",
+      "score": 190.0,
       "best_moveset": [
-        "Return",
-        "Thunderbolt",
-        "Toxic",
-        "Shadow Ball"
+        "Ice Beam",
+        "Surf",
+        "Strength",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Thunderbolt",
-            "Toxic",
-            "Ice Beam"
+            "Ice Beam",
+            "Surf",
+            "Blizzard",
+            "Strength"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
-            "Return",
-            "Thunderbolt",
-            "Shadow Ball",
-            "Ice Beam"
+            "Ice Beam",
+            "Surf",
+            "Blizzard",
+            "Toxic"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Surf",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 105.0
+          "best_move": "Ice Beam",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 104",
+      "tier": "S"
+    },
+    {
+      "species": "Miltank",
+      "evolved": "Miltank",
+      "score": 190.0,
+      "best_moveset": [
+        "Strength",
+        "Toxic",
+        "Shadow Ball",
+        "Ice Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Strength",
+            "Toxic",
+            "Shadow Ball",
+            "Thunderbolt"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Strength",
+            "Toxic",
+            "Ice Beam",
+            "Thunderbolt"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Strength",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Strength",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -629,7 +1210,7 @@
     {
       "species": "Minun",
       "evolved": "Minun",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
@@ -642,32 +1223,28 @@
             "Thunderbolt",
             "Thunder",
             "Thunder Wave",
-            "Return"
+            "Encore"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Encore",
-            "Return"
+            "Thunder Wave",
+            "Light Screen"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -676,46 +1253,42 @@
     },
     {
       "species": "Mudkip",
-      "evolved": "Swampert",
-      "score": 305.0,
+      "evolved": "Marshtomp",
+      "score": 190.0,
       "best_moveset": [
-        "Surf",
         "Ice Beam",
-        "Return",
-        "Mud Shot"
+        "Surf",
+        "Mud Shot",
+        "Strength"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Surf",
             "Ice Beam",
-            "Return",
+            "Surf",
+            "Mud Shot",
             "Toxic"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
-            "Surf",
             "Ice Beam",
+            "Surf",
             "Strength",
-            "Mud Shot"
+            "Toxic"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Surf",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Ice Beam",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -723,59 +1296,11 @@
       "tier": "S"
     },
     {
-      "species": "Numel",
-      "evolved": "Camerupt",
-      "score": 305.0,
+      "species": "Natu",
+      "evolved": "Xatu",
+      "score": 190.0,
       "best_moveset": [
-        "Overheat",
-        "Earthquake",
-        "Rock Slide",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Earthquake",
-            "Flamethrower",
-            "Rock Slide"
-          ],
-          "score": 305.0
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Earthquake",
-            "Flamethrower",
-            "Return"
-          ],
-          "score": 305.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Earthquake",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Overheat",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Overheat",
-          "score": 105.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 112",
-      "tier": "S"
-    },
-    {
-      "species": "Pineco",
-      "evolved": "Forretress",
-      "score": 305.0,
-      "best_moveset": [
-        "Return",
+        "Psychic",
         "Light Screen",
         "Reflect",
         "Toxic"
@@ -783,35 +1308,251 @@
       "alt_movesets": [
         {
           "moves": [
-            "Return",
+            "Psychic",
             "Light Screen",
-            "Reflect",
-            "Giga Drain"
+            "Aerial Ace",
+            "Shadow Ball"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
-            "Return",
-            "Light Screen",
-            "Toxic",
-            "Giga Drain"
+            "Psychic",
+            "Reflect",
+            "Aerial Ace",
+            "Shadow Ball"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 105.0
+          "best_move": "Psychic",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "S"
+    },
+    {
+      "species": "Ninetales",
+      "evolved": "Ninetales",
+      "score": 190.0,
+      "best_moveset": [
+        "Overheat",
+        "Toxic",
+        "Will-O-Wisp",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Will-O-Wisp",
+            "Secret Power"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Overheat",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Overheat",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Mt. Pyre (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Numel",
+      "evolved": "Camerupt",
+      "score": 190.0,
+      "best_moveset": [
+        "Overheat",
+        "Rock Slide",
+        "Strength",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Rock Slide",
+            "Strength"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Rock Slide",
+            "Toxic"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Overheat",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Overheat",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 112",
+      "tier": "S"
+    },
+    {
+      "species": "Phanpy",
+      "evolved": "Donphan",
+      "score": 190.0,
+      "best_moveset": [
+        "Strength",
+        "Toxic",
+        "Rock Tomb",
+        "Double Team"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Toxic",
+            "Secret Power",
+            "Facade",
+            "Rock Tomb"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Strength",
+            "Toxic",
+            "Hyper Beam",
+            "Rock Tomb"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Strength",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Strength",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "S"
+    },
+    {
+      "species": "Pikachu",
+      "evolved": "Pikachu",
+      "score": 190.0,
+      "best_moveset": [
+        "Thunderbolt",
+        "Thunder Wave",
+        "Strength",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Thunder Wave",
+            "Strength"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Thunder Wave",
+            "Secret Power"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Thunderbolt",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Thunderbolt",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "S"
+    },
+    {
+      "species": "Pineco",
+      "evolved": "Forretress",
+      "score": 190.0,
+      "best_moveset": [
+        "Strength",
+        "Light Screen",
+        "Reflect",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Light Screen",
+            "Reflect",
+            "Secret Power",
+            "Facade"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Strength",
+            "Light Screen",
+            "Reflect",
+            "Hyper Beam"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Strength",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Strength",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -821,45 +1562,41 @@
     {
       "species": "Pinsir",
       "evolved": "Pinsir",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Brick Break",
-        "Return",
         "Bulk Up",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Brick Break",
-            "Return",
             "Bulk Up",
-            "Hyper Beam"
+            "Toxic",
+            "Secret Power"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Brick Break",
             "Bulk Up",
-            "Strength",
-            "Toxic"
+            "Toxic",
+            "Facade"
           ],
-          "score": 303.3
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Brick Break",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Brick Break",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 105.0
+          "best_move": "Strength",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -869,7 +1606,7 @@
     {
       "species": "Plusle",
       "evolved": "Plusle",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
@@ -882,32 +1619,28 @@
             "Thunderbolt",
             "Thunder",
             "Thunder Wave",
-            "Return"
+            "Encore"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Encore",
-            "Return"
+            "Thunder Wave",
+            "Light Screen"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -917,11 +1650,11 @@
     {
       "species": "Raichu",
       "evolved": "Raichu",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Thunderbolt",
-        "Return",
         "Thunder Wave",
+        "Strength",
         "Light Screen"
       ],
       "alt_movesets": [
@@ -929,33 +1662,29 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Return",
-            "Thunder Wave"
+            "Thunder Wave",
+            "Strength"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Return",
-            "Light Screen"
+            "Thunder Wave",
+            "Secret Power"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -965,7 +1694,7 @@
     {
       "species": "Ralts",
       "evolved": "Gardevoir",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
         "Psychic",
         "Thunderbolt",
@@ -978,32 +1707,28 @@
             "Psychic",
             "Thunderbolt",
             "Calm Mind",
-            "Return"
+            "Reflect"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Psychic",
             "Thunderbolt",
             "Calm Mind",
-            "Reflect"
+            "Toxic"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Psychic",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -1011,14 +1736,146 @@
       "tier": "S"
     },
     {
+      "species": "Rhyhorn",
+      "evolved": "Rhyhorn",
+      "score": 190.0,
+      "best_moveset": [
+        "Strength",
+        "Rock Tomb",
+        "Toxic",
+        "Dig"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Strength",
+            "Rock Tomb",
+            "Toxic",
+            "Ice Beam"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Rock Tomb",
+            "Toxic",
+            "Secret Power",
+            "Dig"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Strength",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Rock Tomb",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "S"
+    },
+    {
+      "species": "Sableye",
+      "evolved": "Sableye",
+      "score": 190.0,
+      "best_moveset": [
+        "Psychic",
+        "Shadow Ball",
+        "Feint Attack",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Shadow Ball",
+            "Feint Attack",
+            "Secret Power"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Shadow Ball",
+            "Feint Attack",
+            "Shock Wave"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Shadow Ball",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Psychic",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Granite Cave",
+      "tier": "S"
+    },
+    {
+      "species": "Sandshrew",
+      "evolved": "Sandslash",
+      "score": 190.0,
+      "best_moveset": [
+        "Strength",
+        "Toxic",
+        "Aerial Ace",
+        "Dig"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Toxic",
+            "Secret Power",
+            "Aerial Ace",
+            "Dig"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Toxic",
+            "Slash",
+            "Aerial Ace",
+            "Dig"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Strength",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Strength",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 111",
+      "tier": "S"
+    },
+    {
       "species": "Skarmory",
       "evolved": "Skarmory",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
-        "Return",
         "Steel Wing",
-        "Air Cutter",
-        "Toxic"
+        "Aerial Ace",
+        "Toxic",
+        "Secret Power"
       ],
       "alt_movesets": [
         {
@@ -1028,30 +1885,26 @@
             "Toxic",
             "Secret Power"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
-            "Return",
             "Steel Wing",
+            "Aerial Ace",
             "Toxic",
-            "Peck"
+            "Facade"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Steel Wing",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 105.0
+          "best_move": "Steel Wing",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -1060,46 +1913,42 @@
     },
     {
       "species": "Slakoth",
-      "evolved": "Slaking",
-      "score": 305.0,
+      "evolved": "Vigoroth",
+      "score": 190.0,
       "best_moveset": [
-        "Return",
+        "Strength",
+        "Ice Beam",
         "Thunderbolt",
-        "Bulk Up",
         "Encore"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
+            "Strength",
+            "Ice Beam",
             "Thunderbolt",
-            "Hyper Beam",
-            "Bulk Up"
+            "Yawn"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
-            "Return",
+            "Strength",
+            "Ice Beam",
             "Thunderbolt",
-            "Hyper Beam",
-            "Encore"
+            "Bulk Up"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Strength",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 105.0
+          "best_move": "Ice Beam",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -1107,47 +1956,87 @@
       "tier": "S"
     },
     {
-      "species": "Snubbull",
-      "evolved": "Granbull",
-      "score": 305.0,
+      "species": "Slugma",
+      "evolved": "Slugma",
+      "score": 190.0,
       "best_moveset": [
-        "Return",
-        "Thunderbolt",
-        "Bulk Up",
-        "Sludge Bomb"
+        "Overheat",
+        "Yawn",
+        "Light Screen",
+        "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Thunderbolt",
-            "Bulk Up",
-            "Shadow Ball"
+            "Overheat",
+            "Flamethrower",
+            "Yawn",
+            "Reflect"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
-            "Return",
-            "Thunderbolt",
-            "Sludge Bomb",
-            "Toxic"
+            "Overheat",
+            "Flamethrower",
+            "Yawn",
+            "Secret Power"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Overheat",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 105.0
+          "best_move": "Overheat",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 113",
+      "tier": "S"
+    },
+    {
+      "species": "Snubbull",
+      "evolved": "Granbull",
+      "score": 190.0,
+      "best_moveset": [
+        "Strength",
+        "Bulk Up",
+        "Sludge Bomb",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Strength",
+            "Bulk Up",
+            "Sludge Bomb",
+            "Shadow Ball"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Strength",
+            "Bulk Up",
+            "Sludge Bomb",
+            "Thunderbolt"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Strength",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Strength",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -1155,47 +2044,131 @@
       "tier": "S"
     },
     {
-      "species": "Stantler",
-      "evolved": "Stantler",
-      "score": 305.0,
+      "species": "Solrock",
+      "evolved": "Solrock",
+      "score": 190.0,
       "best_moveset": [
-        "Thunderbolt",
-        "Return",
         "Psychic",
+        "Rock Throw",
+        "Light Screen",
         "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
-            "Return",
             "Psychic",
-            "Light Screen"
+            "Rock Throw",
+            "Light Screen",
+            "Shadow Ball"
           ],
-          "score": 290.6
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Rock Throw",
+            "Reflect",
+            "Shadow Ball"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Rock Throw",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Psychic",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Meteor Falls",
+      "tier": "S"
+    },
+    {
+      "species": "Spoink",
+      "evolved": "Grumpig",
+      "score": 190.0,
+      "best_moveset": [
+        "Psychic",
+        "Shock Wave",
+        "Light Screen",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Shock Wave",
+            "Reflect",
+            "Toxic"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Shock Wave",
+            "Light Screen",
+            "Thief"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Psychic",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Jagged Pass",
+      "tier": "S"
+    },
+    {
+      "species": "Stantler",
+      "evolved": "Stantler",
+      "score": 190.0,
+      "best_moveset": [
+        "Thunderbolt",
+        "Psychic",
+        "Secret Power",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Psychic",
+            "Secret Power",
+            "Reflect"
+          ],
+          "score": 190.0
         },
         {
           "moves": [
             "Thunderbolt",
-            "Return",
-            "Thunder",
-            "Psychic"
+            "Psychic",
+            "Secret Power",
+            "Toxic"
           ],
-          "score": 290.6
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Thunderbolt",
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Thunderbolt",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -1205,45 +2178,41 @@
     {
       "species": "Teddiursa",
       "evolved": "Ursaring",
-      "score": 305.0,
+      "score": 190.0,
       "best_moveset": [
-        "Return",
+        "Strength",
         "Bulk Up",
         "Toxic",
-        "Rock Tomb"
+        "Aerial Ace"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Hyper Beam",
+            "Secret Power",
+            "Facade",
             "Bulk Up",
-            "Toxic"
+            "Aerial Ace"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Strength",
-            "Hyper Beam",
             "Bulk Up",
-            "Toxic"
+            "Hyper Beam",
+            "Aerial Ace"
           ],
-          "score": 305.0
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Strength",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 105.0
+          "best_move": "Strength",
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -1252,46 +2221,42 @@
     },
     {
       "species": "Torchic",
-      "evolved": "Blaziken",
-      "score": 305.0,
+      "evolved": "Combusken",
+      "score": 190.0,
       "best_moveset": [
         "Overheat",
-        "Return",
-        "Double Kick",
-        "Bulk Up"
+        "Bulk Up",
+        "Strength",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Overheat",
             "Flamethrower",
-            "Return",
-            "Bulk Up"
+            "Bulk Up",
+            "Strength"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Overheat",
             "Flamethrower",
-            "Double Kick",
-            "Bulk Up"
+            "Bulk Up",
+            "Secret Power"
           ],
-          "score": 302.5
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Overheat",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Overheat",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
@@ -1299,95 +2264,175 @@
       "tier": "S"
     },
     {
-      "species": "Totodile",
-      "evolved": "Feraligatr",
-      "score": 305.0,
+      "species": "Torkoal",
+      "evolved": "Torkoal",
+      "score": 190.0,
+      "best_moveset": [
+        "Overheat",
+        "Body Slam",
+        "Sludge Bomb",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Body Slam",
+            "Sludge Bomb"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Body Slam",
+            "Toxic"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Overheat",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Overheat",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Fiery Path",
+      "tier": "S"
+    },
+    {
+      "species": "Vulpix",
+      "evolved": "Vulpix",
+      "score": 190.0,
+      "best_moveset": [
+        "Overheat",
+        "Toxic",
+        "Will-O-Wisp",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Will-O-Wisp",
+            "Secret Power"
+          ],
+          "score": 190.0
+        },
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Will-O-Wisp",
+            "Facade"
+          ],
+          "score": 190.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Overheat",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Overheat",
+          "score": 97.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Mt. Pyre",
+      "tier": "S"
+    },
+    {
+      "species": "Wingull",
+      "evolved": "Pelipper",
+      "score": 190.0,
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Return",
+        "Shock Wave",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ice Beam",
-            "Return",
-            "Waterfall",
-            "Toxic"
+            "Surf",
+            "Blizzard",
+            "Shock Wave"
           ],
-          "score": 305.0
+          "score": 190.0
         },
         {
           "moves": [
             "Ice Beam",
             "Surf",
-            "Strength",
+            "Blizzard",
             "Toxic"
           ],
-          "score": 292.2
+          "score": 190.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Surf",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Ice Beam",
-          "score": 105.0
+          "score": 97.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Littleroot Town",
+      "first_route": "Route 103",
       "tier": "S"
     },
     {
-      "species": "Phanpy",
-      "evolved": "Donphan",
-      "score": 303.1,
+      "species": "Gligar",
+      "evolved": "Gligar",
+      "score": 189.0,
       "best_moveset": [
-        "Return",
-        "Toxic",
-        "Rock Tomb",
-        "Rock Smash"
+        "Sludge Bomb",
+        "Aerial Ace",
+        "Strength",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Toxic",
-            "Hyper Beam",
-            "Rock Tomb"
+            "Sludge Bomb",
+            "Aerial Ace",
+            "Strength",
+            "Steel Wing"
           ],
-          "score": 303.1
+          "score": 189.0
         },
         {
           "moves": [
-            "Return",
+            "Sludge Bomb",
+            "Aerial Ace",
             "Toxic",
-            "Hyper Beam",
-            "Rock Smash"
+            "Secret Power"
           ],
-          "score": 303.1
+          "score": 177.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Sludge Bomb",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 103.1
+          "best_move": "Strength",
+          "score": 96.0
         }
       },
       "variants_tested": 5,
@@ -1395,335 +2440,131 @@
       "tier": "S"
     },
     {
-      "species": "Hoothoot",
-      "evolved": "Noctowl",
-      "score": 300.8,
+      "species": "Spinda",
+      "evolved": "Spinda",
+      "score": 187.5,
       "best_moveset": [
         "Psychic",
-        "Return",
-        "Reflect",
+        "Strength",
+        "Shock Wave",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psychic",
-            "Return",
-            "Reflect",
-            "Hypnosis"
+            "Secret Power",
+            "Shock Wave",
+            "Toxic"
           ],
-          "score": 300.8
+          "score": 187.5
         },
         {
           "moves": [
             "Psychic",
-            "Return",
-            "Reflect",
-            "Hyper Beam"
+            "Secret Power",
+            "Dizzy Punch",
+            "Shock Wave"
           ],
-          "score": 300.8
+          "score": 187.5
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Strength",
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Psychic",
-          "score": 100.8
+          "score": 94.5
         }
       },
       "variants_tested": 5,
-      "first_route": "Safari Zone",
+      "first_route": "Route 113",
       "tier": "S"
     },
     {
-      "species": "Chikorita",
-      "evolved": "Meganium",
-      "score": 299.9,
+      "species": "Baltoy",
+      "evolved": "Baltoy",
+      "score": 182.3,
       "best_moveset": [
-        "Giga Drain",
-        "Return",
-        "Light Screen",
+        "Psychic",
+        "Ice Beam",
+        "Ancient Power",
         "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
-            "Return",
-            "Reflect",
+            "Psychic",
+            "Ice Beam",
+            "Ancient Power",
+            "Light Screen"
+          ],
+          "score": 174.1
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Ice Beam",
+            "Ancient Power",
             "Toxic"
           ],
-          "score": 299.9
-        },
-        {
-          "moves": [
-            "Razor Leaf",
-            "Return",
-            "Light Screen",
-            "Reflect"
-          ],
-          "score": 293.5
+          "score": 174.1
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Giga Drain",
-          "score": 102.0
+          "best_move": "Ice Beam",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 99.9
+          "best_move": "Psychic",
+          "score": 89.3
         }
       },
       "variants_tested": 5,
-      "first_route": "Littleroot Town",
+      "first_route": "Route 111",
       "tier": "S"
     },
     {
-      "species": "Kecleon",
-      "evolved": "Kecleon",
-      "score": 286.9,
+      "species": "Seviper",
+      "evolved": "Seviper",
+      "score": 180.8,
       "best_moveset": [
-        "Return",
-        "Thunderbolt",
-        "Ice Beam",
-        "Toxic"
+        "Sludge Bomb",
+        "Flamethrower",
+        "Crunch",
+        "Strength"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Thunderbolt",
-            "Ice Beam",
-            "Shadow Ball"
-          ],
-          "score": 286.9
-        },
-        {
-          "moves": [
-            "Return",
-            "Thunderbolt",
-            "Ice Beam",
-            "Thunder"
-          ],
-          "score": 286.9
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 86.9
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 118",
-      "tier": "S"
-    },
-    {
-      "species": "Doduo",
-      "evolved": "Dodrio",
-      "score": 283.7,
-      "best_moveset": [
-        "Return",
-        "Drill Peck",
-        "Toxic",
-        "Steel Wing"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Drill Peck",
-            "Hyper Beam",
+            "Sludge Bomb",
+            "Flamethrower",
+            "Crunch",
             "Toxic"
           ],
-          "score": 283.7
+          "score": 180.8
         },
         {
           "moves": [
-            "Return",
-            "Drill Peck",
-            "Hyper Beam",
-            "Steel Wing"
-          ],
-          "score": 283.7
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 83.7
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "S"
-    },
-    {
-      "species": "Absol",
-      "evolved": "Absol",
-      "score": 280.8,
-      "best_moveset": [
-        "Thunderbolt",
-        "Swords Dance",
-        "Return",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Swords Dance",
-            "Return",
-            "Shadow Ball"
-          ],
-          "score": 280.8
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Swords Dance",
-            "Ice Beam",
-            "Strength"
-          ],
-          "score": 280.8
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Thunderbolt",
-          "score": 80.8
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 120",
-      "tier": "S"
-    },
-    {
-      "species": "Heracross",
-      "evolved": "Heracross",
-      "score": 279.1,
-      "best_moveset": [
-        "Brick Break",
-        "Return",
-        "Bulk Up",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Return",
-            "Bulk Up",
-            "Hyper Beam"
-          ],
-          "score": 279.1
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Bulk Up",
+            "Sludge Bomb",
+            "Flamethrower",
             "Strength",
             "Toxic"
           ],
-          "score": 261.8
+          "score": 180.8
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Brick Break",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Brick Break",
-          "score": 102.0
+          "best_move": "Sludge Bomb",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 79.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "S"
-    },
-    {
-      "species": "Swablu",
-      "evolved": "Altaria",
-      "score": 275.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Flamethrower",
-        "Return",
-        "Sing"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Fire Blast",
-            "Return",
-            "Sing"
-          ],
-          "score": 275.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Flamethrower",
-            "Return",
-            "Toxic"
-          ],
-          "score": 268.6
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Ice Beam",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Ice Beam",
-          "score": 75.0
+          "best_move": "Flamethrower",
+          "score": 87.8
         }
       },
       "variants_tested": 5,
@@ -1731,491 +2572,143 @@
       "tier": "S"
     },
     {
-      "species": "Shroomish",
-      "evolved": "Breloom",
-      "score": 272.8,
+      "species": "Zubat",
+      "evolved": "Golbat",
+      "score": 179.0,
       "best_moveset": [
-        "Sky Uppercut",
-        "Return",
-        "Bulk Up",
-        "Sludge Bomb"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sky Uppercut",
-            "Mach Punch",
-            "Return",
-            "Bulk Up"
-          ],
-          "score": 272.8
-        },
-        {
-          "moves": [
-            "Sky Uppercut",
-            "Mach Punch",
-            "Return",
-            "Leech Seed"
-          ],
-          "score": 246.1
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Sky Uppercut",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Sky Uppercut",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 72.8
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Petalburg Woods",
-      "tier": "A"
-    },
-    {
-      "species": "Castform",
-      "evolved": "Castform",
-      "score": 271.2,
-      "best_moveset": [
-        "Thunderbolt",
-        "Ice Beam",
-        "Return",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Thunder",
-            "Return"
-          ],
-          "score": 271.2
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Return",
-            "Fire Blast"
-          ],
-          "score": 271.2
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Thunderbolt",
-          "score": 71.2
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Weather Institute (gift)",
-      "tier": "A"
-    },
-    {
-      "species": "Ludicolo",
-      "evolved": "Ludicolo",
-      "score": 271.2,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Giga Drain",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Giga Drain",
-            "Return"
-          ],
-          "score": 271.2
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Giga Drain",
-            "Blizzard"
-          ],
-          "score": 271.2
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Surf",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Ice Beam",
-          "score": 71.2
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 102 (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Treecko",
-      "evolved": "Sceptile",
-      "score": 268.6,
-      "best_moveset": [
-        "Leaf Blade",
+        "Sludge Bomb",
+        "Wing Attack",
         "Toxic",
-        "Return",
-        "Screech"
+        "Shadow Ball"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Leaf Blade",
-            "Toxic",
-            "Screech",
-            "Strength"
-          ],
-          "score": 255.1
-        },
-        {
-          "moves": [
-            "Leaf Blade",
-            "Toxic",
-            "Screech",
-            "Secret Power"
-          ],
-          "score": 247.8
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Leaf Blade",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Leaf Blade",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 68.6
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "A"
-    },
-    {
-      "species": "Ninetales",
-      "evolved": "Ninetales",
-      "score": 268.5,
-      "best_moveset": [
-        "Overheat",
-        "Return",
-        "Toxic",
-        "Tail Whip"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Return",
-            "Toxic"
-          ],
-          "score": 268.5
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
+            "Sludge Bomb",
+            "Wing Attack",
             "Toxic",
             "Secret Power"
           ],
-          "score": 263.2
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Overheat",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Overheat",
-          "score": 68.5
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Mt. Pyre (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Houndour",
-      "evolved": "Houndoom",
-      "score": 266.1,
-      "best_moveset": [
-        "Overheat",
-        "Bite",
-        "Return",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Bite",
-            "Return"
-          ],
-          "score": 266.1
+          "score": 179.0
         },
         {
           "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Bite",
-            "Toxic"
-          ],
-          "score": 266.1
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Overheat",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Overheat",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Overheat",
-          "score": 66.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "A"
-    },
-    {
-      "species": "Cacnea",
-      "evolved": "Cacturne",
-      "score": 265.6,
-      "best_moveset": [
-        "Needle Arm",
-        "Revenge",
-        "Return",
-        "Leech Seed"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Needle Arm",
-            "Giga Drain",
-            "Revenge",
-            "Return"
-          ],
-          "score": 241.6
-        },
-        {
-          "moves": [
-            "Needle Arm",
-            "Revenge",
-            "Return",
-            "Toxic"
-          ],
-          "score": 241.6
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Needle Arm",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Revenge",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 65.6
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 111",
-      "tier": "A"
-    },
-    {
-      "species": "Illumise",
-      "evolved": "Illumise",
-      "score": 265.1,
-      "best_moveset": [
-        "Thunderbolt",
-        "Encore",
-        "Giga Drain",
-        "Light Screen"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Encore",
-            "Giga Drain"
-          ],
-          "score": 265.1
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Encore",
-            "Return"
-          ],
-          "score": 265.1
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Thunderbolt",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Thunderbolt",
-          "score": 65.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 117",
-      "tier": "A"
-    },
-    {
-      "species": "Torkoal",
-      "evolved": "Torkoal",
-      "score": 258.0,
-      "best_moveset": [
-        "Overheat",
-        "Return",
-        "Sludge Bomb",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Return",
-            "Sludge Bomb"
-          ],
-          "score": 258.0
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Return",
-            "Toxic"
-          ],
-          "score": 258.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Overheat",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Overheat",
-          "score": 58.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Fiery Path",
-      "tier": "A"
-    },
-    {
-      "species": "Vileplume",
-      "evolved": "Vileplume",
-      "score": 255.1,
-      "best_moveset": [
-        "Giga Drain",
-        "Sludge Bomb",
-        "Return",
-        "Stun Spore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
             "Sludge Bomb",
-            "Sleep Powder",
-            "Return"
+            "Wing Attack",
+            "Shadow Ball",
+            "Secret Power"
           ],
-          "score": 252.7
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Toxic",
-            "Return"
-          ],
-          "score": 241.3
+          "score": 179.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Sludge Bomb",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 55.1
+          "best_move": "Wing Attack",
+          "score": 86.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 110 (stone)",
-      "tier": "A"
+      "first_route": "Granite Cave",
+      "tier": "S"
+    },
+    {
+      "species": "Taillow",
+      "evolved": "Swellow",
+      "score": 177.0,
+      "best_moveset": [
+        "Secret Power",
+        "Wing Attack",
+        "Toxic",
+        "Steel Wing"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Secret Power",
+            "Facade",
+            "Wing Attack",
+            "Toxic"
+          ],
+          "score": 177.0
+        },
+        {
+          "moves": [
+            "Secret Power",
+            "Facade",
+            "Aerial Ace",
+            "Toxic"
+          ],
+          "score": 177.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Secret Power",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Secret Power",
+          "score": 84.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 104",
+      "tier": "S"
+    },
+    {
+      "species": "Anorith",
+      "evolved": "Anorith",
+      "score": 175.7,
+      "best_moveset": [
+        "Rock Tomb",
+        "Toxic",
+        "Secret Power",
+        "Aerial Ace"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Rock Tomb",
+            "Toxic",
+            "Secret Power",
+            "Metal Claw"
+          ],
+          "score": 175.7
+        },
+        {
+          "moves": [
+            "Rock Tomb",
+            "Toxic",
+            "Facade",
+            "Aerial Ace"
+          ],
+          "score": 175.7
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Secret Power",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Rock Tomb",
+          "score": 82.7
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Rustboro City (revive Claw Fossil) (gift)",
+      "tier": "S"
     },
     {
       "species": "Poochyena",
       "evolved": "Mightyena",
-      "score": 245.9,
+      "score": 175.3,
       "best_moveset": [
-        "Return",
+        "Strength",
         "Toxic",
         "Shadow Ball",
         "Bite"
@@ -2223,323 +2716,163 @@
       "alt_movesets": [
         {
           "moves": [
-            "Return",
             "Toxic",
             "Shadow Ball",
-            "Hyper Beam"
+            "Secret Power",
+            "Bite"
           ],
-          "score": 245.9
+          "score": 175.3
         },
         {
           "moves": [
-            "Return",
             "Toxic",
             "Shadow Ball",
-            "Rock Smash"
+            "Facade",
+            "Bite"
           ],
-          "score": 245.9
+          "score": 175.3
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Strength",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 45.9
+          "best_move": "Strength",
+          "score": 82.3
         }
       },
       "variants_tested": 5,
       "first_route": "Route 101",
-      "tier": "A"
+      "tier": "S"
     },
     {
-      "species": "Seviper",
-      "evolved": "Seviper",
-      "score": 243.8,
+      "species": "Wurmple",
+      "evolved": "Beautifly",
+      "score": 172.6,
       "best_moveset": [
-        "Sludge Bomb",
-        "Flamethrower",
-        "Return",
-        "Giga Drain"
+        "Psychic",
+        "Silver Wind",
+        "Toxic",
+        "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sludge Bomb",
-            "Flamethrower",
-            "Return",
-            "Crunch"
+            "Psychic",
+            "Silver Wind",
+            "Toxic",
+            "Aerial Ace"
           ],
-          "score": 243.8
+          "score": 152.7
         },
         {
           "moves": [
-            "Sludge Bomb",
-            "Flamethrower",
-            "Return",
-            "Toxic"
-          ],
-          "score": 243.8
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Sludge Bomb",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Sludge Bomb",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 43.8
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 114",
-      "tier": "A"
-    },
-    {
-      "species": "Zubat",
-      "evolved": "Golbat",
-      "score": 241.3,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Return",
-        "Wing Attack",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Wing Attack",
+            "Psychic",
+            "Silver Wind",
+            "Toxic",
             "Shadow Ball"
           ],
-          "score": 241.3
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Wing Attack",
-            "Giga Drain"
-          ],
-          "score": 241.3
+          "score": 152.7
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Sludge Bomb",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Sludge Bomb",
-          "score": 102.0
+          "best_move": "Silver Wind",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 41.3
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Granite Cave",
-      "tier": "A"
-    },
-    {
-      "species": "Shiftry",
-      "evolved": "Shiftry",
-      "score": 240.8,
-      "best_moveset": [
-        "Giga Drain",
-        "Return",
-        "Toxic",
-        "Shadow Ball"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Return",
-            "Toxic",
-            "Thief"
-          ],
-          "score": 240.8
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Return",
-            "Toxic",
-            "Rock Tomb"
-          ],
-          "score": 240.8
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 40.8
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 102 (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Tropius",
-      "evolved": "Tropius",
-      "score": 239.1,
-      "best_moveset": [
-        "Giga Drain",
-        "Return",
-        "Toxic",
-        "Steel Wing"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Return",
-            "Toxic",
-            "Hyper Beam"
-          ],
-          "score": 239.1
-        },
-        {
-          "moves": [
-            "Razor Leaf",
-            "Return",
-            "Toxic",
-            "Hyper Beam"
-          ],
-          "score": 236.6
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Giga Drain",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 39.1
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 119",
-      "tier": "A"
-    },
-    {
-      "species": "Zigzagoon",
-      "evolved": "Linoone",
-      "score": 238.3,
-      "best_moveset": [
-        "Return",
-        "Thunderbolt",
-        "Ice Beam",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Thunderbolt",
-            "Ice Beam",
-            "Thunder"
-          ],
-          "score": 238.3
-        },
-        {
-          "moves": [
-            "Return",
-            "Thunderbolt",
-            "Ice Beam",
-            "Hyper Beam"
-          ],
-          "score": 238.3
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 38.3
+          "best_move": "Psychic",
+          "score": 79.6
         }
       },
       "variants_tested": 5,
       "first_route": "Route 101",
+      "tier": "S"
+    },
+    {
+      "species": "Heracross",
+      "evolved": "Heracross",
+      "score": 168.0,
+      "best_moveset": [
+        "Brick Break",
+        "Bulk Up",
+        "Strength",
+        "Rock Tomb"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Brick Break",
+            "Bulk Up",
+            "Secret Power",
+            "Rock Tomb"
+          ],
+          "score": 168.0
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Bulk Up",
+            "Strength",
+            "Toxic"
+          ],
+          "score": 165.9
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Brick Break",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Rock Tomb",
+          "score": 75.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
       "tier": "A"
     },
     {
       "species": "Grimer",
       "evolved": "Grimer",
-      "score": 236.8,
+      "score": 166.2,
       "best_moveset": [
         "Sludge Bomb",
+        "Toxic",
         "Thunderbolt",
-        "Return",
-        "Screech"
+        "Secret Power"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
+            "Toxic",
             "Thunderbolt",
-            "Return",
-            "Toxic"
+            "Facade"
           ],
-          "score": 218.4
+          "score": 166.2
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Return",
-            "Toxic",
-            "Thunder"
+            "Thunderbolt",
+            "Secret Power",
+            "Screech"
           ],
-          "score": 218.4
+          "score": 166.2
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Sludge Bomb",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Sludge Bomb",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 36.8
+          "best_move": "Thunderbolt",
+          "score": 73.2
         }
       },
       "variants_tested": 5,
@@ -2547,143 +2880,43 @@
       "tier": "A"
     },
     {
-      "species": "Girafarig",
-      "evolved": "Girafarig",
-      "score": 231.9,
+      "species": "Cacnea",
+      "evolved": "Cacturne",
+      "score": 164.6,
       "best_moveset": [
-        "Psychic",
-        "Thunderbolt",
-        "Return",
-        "Light Screen"
+        "Feint Attack",
+        "Solar Beam",
+        "Strength",
+        "Leech Seed"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Psychic",
-            "Thunderbolt",
+            "Feint Attack",
+            "Giga Drain",
             "Strength",
-            "Light Screen"
+            "Leech Seed"
           ],
-          "score": 231.9
+          "score": 164.6
         },
         {
           "moves": [
-            "Psychic",
-            "Thunderbolt",
-            "Thunder",
-            "Return"
-          ],
-          "score": 226.8
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Psychic",
-          "score": 31.9
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "A"
-    },
-    {
-      "species": "Geodude",
-      "evolved": "Graveler",
-      "score": 231.7,
-      "best_moveset": [
-        "Earthquake",
-        "Rock Throw",
-        "Return",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Rock Throw",
-            "Strength",
-            "Toxic"
-          ],
-          "score": 231.7
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Rock Throw",
-            "Toxic",
+            "Feint Attack",
+            "Solar Beam",
+            "Leech Seed",
             "Secret Power"
           ],
-          "score": 231.7
+          "score": 158.5
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Earthquake",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Earthquake",
-          "score": 102.0
+          "best_move": "Solar Beam",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Rock Throw",
-          "score": 31.7
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Granite Cave",
-      "tier": "A"
-    },
-    {
-      "species": "Sandshrew",
-      "evolved": "Sandslash",
-      "score": 229.8,
-      "best_moveset": [
-        "Return",
-        "Toxic",
-        "Rock Tomb",
-        "Dig"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Toxic",
-            "Hyper Beam",
-            "Rock Tomb"
-          ],
-          "score": 229.8
-        },
-        {
-          "moves": [
-            "Return",
-            "Toxic",
-            "Hyper Beam",
-            "Dig"
-          ],
-          "score": 229.8
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 29.8
+          "best_move": "Strength",
+          "score": 71.6
         }
       },
       "variants_tested": 5,
@@ -2691,239 +2924,43 @@
       "tier": "A"
     },
     {
-      "species": "Lileep",
-      "evolved": "Lileep",
-      "score": 229.3,
+      "species": "Aipom",
+      "evolved": "Aipom",
+      "score": 164.5,
       "best_moveset": [
-        "Giga Drain",
-        "Toxic",
-        "Return",
-        "Sludge Bomb"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Toxic",
-            "Return",
-            "Acid"
-          ],
-          "score": 229.3
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Toxic",
-            "Return",
-            "Astonish"
-          ],
-          "score": 229.3
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Giga Drain",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 29.3
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Rustboro City",
-      "tier": "A"
-    },
-    {
-      "species": "Taillow",
-      "evolved": "Swellow",
-      "score": 229.3,
-      "best_moveset": [
-        "Return",
-        "Wing Attack",
-        "Toxic",
-        "Steel Wing"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Hyper Beam",
-            "Wing Attack",
-            "Toxic"
-          ],
-          "score": 229.3
-        },
-        {
-          "moves": [
-            "Return",
-            "Hyper Beam",
-            "Wing Attack",
-            "Steel Wing"
-          ],
-          "score": 229.3
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 29.3
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 104",
-      "tier": "A"
-    },
-    {
-      "species": "Oddish",
-      "evolved": "Gloom",
-      "score": 228.6,
-      "best_moveset": [
-        "Giga Drain",
-        "Sludge Bomb",
-        "Sleep Powder",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Return",
-            "Stun Spore"
-          ],
-          "score": 225.7
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Sleep Powder",
-            "Secret Power"
-          ],
-          "score": 220.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Sludge Bomb",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 28.6
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 110",
-      "tier": "A"
-    },
-    {
-      "species": "Volbeat",
-      "evolved": "Volbeat",
-      "score": 224.6,
-      "best_moveset": [
-        "Signal Beam",
+        "Strength",
         "Thunderbolt",
-        "Return",
-        "Light Screen"
+        "Toxic",
+        "Shadow Ball"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Signal Beam",
-            "Thunderbolt",
-            "Return",
-            "Toxic"
+            "Strength",
+            "Toxic",
+            "Shadow Ball",
+            "Thunder"
           ],
-          "score": 224.6
+          "score": 164.5
         },
         {
           "moves": [
-            "Signal Beam",
+            "Secret Power",
             "Thunderbolt",
-            "Return",
+            "Toxic",
             "Shadow Ball"
           ],
-          "score": 224.6
+          "score": 158.2
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Signal Beam",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Signal Beam",
-          "score": 102.0
+          "best_move": "Strength",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Thunderbolt",
-          "score": 24.6
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 117",
-      "tier": "A"
-    },
-    {
-      "species": "Spinarak",
-      "evolved": "Ariados",
-      "score": 221.5,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Return",
-        "Psychic",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Psychic",
-            "Leech Life"
-          ],
-          "score": 221.5
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Psychic",
-            "Giga Drain"
-          ],
-          "score": 221.5
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Sludge Bomb",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Sludge Bomb",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Psychic",
-          "score": 21.5
+          "best_move": "Strength",
+          "score": 71.5
         }
       },
       "variants_tested": 5,
@@ -2931,61 +2968,57 @@
       "tier": "A"
     },
     {
-      "species": "Marill",
-      "evolved": "Azumarill",
-      "score": 220.8,
+      "species": "Shroomish",
+      "evolved": "Breloom",
+      "score": 160.3,
       "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Return",
-        "Toxic"
+        "Mach Punch",
+        "Bulk Up",
+        "Sludge Bomb",
+        "Strength"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Surf",
-            "Ice Beam",
-            "Blizzard",
-            "Return"
+            "Mach Punch",
+            "Bulk Up",
+            "Sludge Bomb",
+            "Headbutt"
           ],
-          "score": 212.2
+          "score": 152.6
         },
         {
           "moves": [
-            "Surf",
-            "Ice Beam",
-            "Strength",
-            "Toxic"
+            "Mach Punch",
+            "Bulk Up",
+            "Sludge Bomb",
+            "Secret Power"
           ],
-          "score": 207.2
+          "score": 152.6
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Surf",
-          "score": 102.0
+          "best_move": "Mach Punch",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Ice Beam",
-          "score": 20.8
+          "best_move": "Strength",
+          "score": 67.3
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 104",
+      "first_route": "Petalburg Woods",
       "tier": "A"
     },
     {
-      "species": "Wurmple",
-      "evolved": "Beautifly",
-      "score": 220.0,
+      "species": "Cascoon",
+      "evolved": "Dustox",
+      "score": 158.3,
       "best_moveset": [
         "Silver Wind",
         "Psychic",
-        "Giga Drain",
+        "Sludge Bomb",
         "Stun Spore"
       ],
       "alt_movesets": [
@@ -2993,273 +3026,161 @@
           "moves": [
             "Silver Wind",
             "Psychic",
-            "Giga Drain",
-            "Toxic"
-          ],
-          "score": 215.0
-        },
-        {
-          "moves": [
-            "Silver Wind",
-            "Psychic",
-            "Giga Drain",
-            "Return"
-          ],
-          "score": 215.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Silver Wind",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Silver Wind",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Psychic",
-          "score": 20.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 101",
-      "tier": "A"
-    },
-    {
-      "species": "Cascoon",
-      "evolved": "Dustox",
-      "score": 219.4,
-      "best_moveset": [
-        "Silver Wind",
-        "Psychic",
-        "Sludge Bomb",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Silver Wind",
-            "Psychic",
-            "Sludge Bomb",
-            "Giga Drain"
-          ],
-          "score": 219.4
-        },
-        {
-          "moves": [
-            "Silver Wind",
-            "Psychic",
             "Sludge Bomb",
             "Light Screen"
           ],
-          "score": 219.4
+          "score": 141.9
+        },
+        {
+          "moves": [
+            "Silver Wind",
+            "Psychic",
+            "Sludge Bomb",
+            "Toxic"
+          ],
+          "score": 141.9
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Silver Wind",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Silver Wind",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Psychic",
-          "score": 19.4
+          "score": 65.3
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Petalburg Woods",
       "tier": "A"
     },
     {
-      "species": "Lotad",
-      "evolved": "Lombre",
-      "score": 215.5,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Giga Drain",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Giga Drain",
-            "Toxic"
-          ],
-          "score": 215.5
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Giga Drain",
-            "Blizzard"
-          ],
-          "score": 215.5
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Surf",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Ice Beam",
-          "score": 15.5
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 102",
-      "tier": "A"
-    },
-    {
-      "species": "Whismur",
-      "evolved": "Loudred",
-      "score": 213.4,
+      "species": "Swablu",
+      "evolved": "Swablu",
+      "score": 156.7,
       "best_moveset": [
         "Ice Beam",
-        "Return",
-        "Overheat",
+        "Secret Power",
+        "Aerial Ace",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ice Beam",
-            "Return",
-            "Overheat",
-            "Blizzard"
+            "Secret Power",
+            "Facade",
+            "Aerial Ace"
           ],
-          "score": 213.4
+          "score": 156.7
         },
         {
           "moves": [
             "Ice Beam",
-            "Return",
-            "Overheat",
-            "Flamethrower"
+            "Facade",
+            "Aerial Ace",
+            "Toxic"
           ],
-          "score": 213.4
+          "score": 156.7
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Ice Beam",
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Ice Beam",
-          "score": 13.4
+          "score": 63.7
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 116",
+      "first_route": "Route 114",
       "tier": "A"
     },
     {
-      "species": "Spinda",
-      "evolved": "Spinda",
-      "score": 210.3,
+      "species": "Shuppet",
+      "evolved": "Shuppet",
+      "score": 153.5,
       "best_moveset": [
-        "Return",
+        "Thunderbolt",
         "Psychic",
-        "Toxic",
-        "Shadow Ball"
+        "Shadow Ball",
+        "Will-O-Wisp"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Thunderbolt",
             "Psychic",
-            "Strength",
-            "Toxic",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Toxic"
           ],
-          "score": 98.0
+          "score": 143.5
         },
         {
           "moves": [
+            "Thunderbolt",
             "Psychic",
-            "Secret Power",
-            "Dizzy Punch",
-            "Toxic"
+            "Shadow Ball",
+            "Secret Power"
           ],
-          "score": 98.0
+          "score": 143.5
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Thunderbolt",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Thunderbolt",
+          "score": 60.5
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 121",
+      "tier": "A"
+    },
+    {
+      "species": "Spinarak",
+      "evolved": "Ariados",
+      "score": 151.0,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Psychic",
+        "Toxic",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Psychic",
+            "Toxic",
+            "Facade"
+          ],
+          "score": 151.0
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Psychic",
+            "Toxic",
+            "Hidden Power"
+          ],
+          "score": 151.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Sludge Bomb",
+          "score": 93.0
         },
         "Golbat_Lv34": {
           "best_move": "Psychic",
-          "score": 10.3
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 113",
-      "tier": "A"
-    },
-    {
-      "species": "Aipom",
-      "evolved": "Aipom",
-      "score": 209.0,
-      "best_moveset": [
-        "Return",
-        "Thunderbolt",
-        "Toxic",
-        "Shadow Ball"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Thunderbolt",
-            "Thunder",
-            "Toxic"
-          ],
-          "score": 209.0
-        },
-        {
-          "moves": [
-            "Return",
-            "Thunderbolt",
-            "Thunder",
-            "Shadow Ball"
-          ],
-          "score": 209.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 9.0
+          "score": 58.0
         }
       },
       "variants_tested": 5,
@@ -3267,1353 +3188,856 @@
       "tier": "A"
     },
     {
-      "species": "Seedot",
-      "evolved": "Nuzleaf",
-      "score": 207.3,
+      "species": "Nincada",
+      "evolved": "Ninjask",
+      "score": 146.0,
       "best_moveset": [
-        "Giga Drain",
-        "Return",
+        "Swords Dance",
+        "Aerial Ace",
         "Toxic",
         "Shadow Ball"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
-            "Return",
-            "Toxic",
-            "Rock Tomb"
+            "Swords Dance",
+            "Aerial Ace",
+            "Shadow Ball",
+            "Secret Power"
           ],
-          "score": 207.3
+          "score": 146.0
         },
         {
           "moves": [
-            "Giga Drain",
-            "Return",
+            "Swords Dance",
+            "Aerial Ace",
             "Shadow Ball",
-            "Rock Tomb"
+            "Slash"
           ],
-          "score": 207.3
+          "score": 146.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Shadow Ball",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 7.3
+          "best_move": "Shadow Ball",
+          "score": 53.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 102",
+      "first_route": "Route 116",
       "tier": "A"
     },
     {
-      "species": "Baltoy",
-      "evolved": "Claydol",
-      "score": 204.1,
+      "species": "Duskull",
+      "evolved": "Duskull",
+      "score": 145.9,
       "best_moveset": [
-        "Psychic",
+        "Shadow Ball",
         "Ice Beam",
-        "Return",
-        "Light Screen"
+        "Psychic",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Psychic",
+            "Shadow Ball",
             "Ice Beam",
-            "Return",
-            "Toxic"
+            "Psychic",
+            "Secret Power"
           ],
-          "score": 98.0
+          "score": 145.9
         },
         {
           "moves": [
-            "Psychic",
+            "Shadow Ball",
             "Ice Beam",
-            "Light Screen",
-            "Strength"
+            "Psychic",
+            "Facade"
           ],
-          "score": 98.0
+          "score": 145.9
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
           "best_move": "Ice Beam",
-          "score": 102.0
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Psychic",
-          "score": 4.1
+          "best_move": "Ice Beam",
+          "score": 52.9
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 111",
+      "first_route": "Mt. Pyre",
       "tier": "A"
     },
     {
-      "species": "Bagon",
-      "evolved": "Shelgon",
-      "score": 203.1,
+      "species": "Trapinch",
+      "evolved": "Trapinch",
+      "score": 145.7,
       "best_moveset": [
-        "Return",
+        "Strength",
         "Toxic",
-        "Flamethrower",
+        "Dig",
         "Rock Tomb"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
             "Toxic",
-            "Fire Blast",
+            "Secret Power",
+            "Dig",
             "Rock Tomb"
           ],
-          "score": 203.1
+          "score": 145.7
         },
         {
           "moves": [
-            "Return",
             "Toxic",
-            "Flamethrower",
-            "Fire Blast"
+            "Facade",
+            "Dig",
+            "Rock Tomb"
           ],
-          "score": 203.1
+          "score": 145.7
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Strength",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 3.1
+          "best_move": "Rock Tomb",
+          "score": 52.7
         }
       },
       "variants_tested": 5,
-      "first_route": "Meteor Falls",
+      "first_route": "Route 111",
       "tier": "A"
     },
     {
-      "species": "Gligar",
-      "evolved": "Gligar",
-      "score": 200.8,
+      "species": "Jigglypuff",
+      "evolved": "Jigglypuff",
+      "score": 142.1,
       "best_moveset": [
-        "Return",
-        "Sludge Bomb",
-        "Toxic",
-        "Steel Wing"
+        "Ice Beam",
+        "Thunderbolt",
+        "Psychic",
+        "Strength"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Sludge Bomb",
-            "Toxic",
-            "Rock Tomb"
+            "Ice Beam",
+            "Thunderbolt",
+            "Psychic",
+            "Secret Power"
           ],
-          "score": 200.8
+          "score": 142.1
         },
         {
           "moves": [
-            "Sludge Bomb",
-            "Strength",
-            "Toxic",
-            "Steel Wing"
+            "Ice Beam",
+            "Thunderbolt",
+            "Psychic",
+            "Flamethrower"
           ],
-          "score": 98.0
+          "score": 142.1
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Return",
-          "score": 102.0
+          "best_move": "Strength",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Return",
-          "score": 0.8
+          "best_move": "Ice Beam",
+          "score": 49.1
         }
       },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
+      "variants_tested": 6,
+      "first_route": "Route 115",
       "tier": "A"
     },
     {
-      "species": "Ledyba",
-      "evolved": "Ledian",
-      "score": 200.1,
+      "species": "Skitty",
+      "evolved": "Skitty",
+      "score": 140.1,
       "best_moveset": [
-        "Giga Drain",
-        "Light Screen",
-        "Reflect",
+        "Ice Beam",
+        "Thunderbolt",
+        "Secret Power",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
-            "Light Screen",
-            "Reflect",
-            "Return"
+            "Ice Beam",
+            "Thunderbolt",
+            "Secret Power",
+            "Shadow Ball"
           ],
-          "score": 98.0
+          "score": 140.1
         },
         {
           "moves": [
-            "Giga Drain",
-            "Light Screen",
-            "Toxic",
-            "Return"
+            "Ice Beam",
+            "Thunderbolt",
+            "Secret Power",
+            "Facade"
           ],
-          "score": 98.0
+          "score": 140.1
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "Giga Drain",
-          "score": 102.0
+          "best_move": "Secret Power",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "Giga Drain",
-          "score": 0.1
+          "best_move": "Ice Beam",
+          "score": 47.1
         }
       },
       "variants_tested": 5,
-      "first_route": "Safari Zone",
+      "first_route": "Route 116",
       "tier": "A"
     },
     {
-      "species": "Anorith",
-      "evolved": "Anorith",
-      "score": 98.0,
+      "species": "Shiftry",
+      "evolved": "Shiftry",
+      "score": 138.2,
       "best_moveset": [
-        "Return",
+        "Feint Attack",
+        "Strength",
         "Toxic",
-        "Rock Tomb",
-        "Metal Claw"
+        "Solar Beam"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
+            "Feint Attack",
+            "Strength",
             "Toxic",
-            "Rock Tomb",
-            "Rock Smash"
+            "Giga Drain"
           ],
-          "score": 98.0
+          "score": 138.2
         },
         {
           "moves": [
-            "Return",
+            "Feint Attack",
+            "Strength",
             "Toxic",
-            "Rock Tomb",
-            "Dig"
+            "Shadow Ball"
           ],
-          "score": 98.0
+          "score": 138.2
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Solar Beam",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Strength",
+          "score": 45.2
         }
       },
       "variants_tested": 5,
-      "first_route": "Rustboro City",
-      "tier": "C"
+      "first_route": "Route 102 (stone)",
+      "tier": "A"
     },
     {
-      "species": "Natu",
-      "evolved": "Xatu",
-      "score": 98.0,
+      "species": "Lotad",
+      "evolved": "Lombre",
+      "score": 137.5,
       "best_moveset": [
-        "Psychic",
-        "Giga Drain",
-        "Light Screen",
-        "Reflect"
+        "Ice Beam",
+        "Surf",
+        "Solar Beam",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Psychic",
+            "Ice Beam",
+            "Surf",
             "Giga Drain",
-            "Light Screen",
-            "Return"
+            "Toxic"
           ],
-          "score": 98.0
+          "score": 137.5
         },
         {
           "moves": [
-            "Psychic",
+            "Ice Beam",
+            "Surf",
+            "Blizzard",
+            "Solar Beam"
+          ],
+          "score": 137.5
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Surf",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Ice Beam",
+          "score": 44.5
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 102",
+      "tier": "A"
+    },
+    {
+      "species": "Tropius",
+      "evolved": "Tropius",
+      "score": 137.0,
+      "best_moveset": [
+        "Magical Leaf",
+        "Aerial Ace",
+        "Strength",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Solar Beam",
+            "Aerial Ace",
+            "Strength",
+            "Toxic"
+          ],
+          "score": 137.0
+        },
+        {
+          "moves": [
             "Giga Drain",
+            "Aerial Ace",
+            "Strength",
+            "Toxic"
+          ],
+          "score": 137.0
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Strength",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Strength",
+          "score": 44.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 119",
+      "tier": "A"
+    },
+    {
+      "species": "Vileplume",
+      "evolved": "Vileplume",
+      "score": 132.8,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Solar Beam",
+        "Sleep Powder",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Solar Beam",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 132.8
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Giga Drain",
+            "Sleep Powder",
+            "Secret Power"
+          ],
+          "score": 132.8
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Sludge Bomb",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Secret Power",
+          "score": 39.8
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 110 (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Volbeat",
+      "evolved": "Volbeat",
+      "score": 132.7,
+      "best_moveset": [
+        "Signal Beam",
+        "Thunderbolt",
+        "Light Screen",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Signal Beam",
+            "Thunderbolt",
             "Light Screen",
             "Shadow Ball"
           ],
-          "score": 98.0
+          "score": 132.7
+        },
+        {
+          "moves": [
+            "Signal Beam",
+            "Thunderbolt",
+            "Light Screen",
+            "Secret Power"
+          ],
+          "score": 132.7
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Signal Beam",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Thunderbolt",
+          "score": 39.7
         }
       },
       "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "C"
+      "first_route": "Route 117",
+      "tier": "A"
     },
     {
-      "species": "Nincada",
-      "evolved": "Ninjask",
-      "score": 98.0,
+      "species": "Lileep",
+      "evolved": "Lileep",
+      "score": 131.6,
       "best_moveset": [
-        "Swords Dance",
-        "Return",
+        "Solar Beam",
+        "Toxic",
+        "Sludge Bomb",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Giga Drain",
+            "Toxic",
+            "Sludge Bomb",
+            "Secret Power"
+          ],
+          "score": 131.6
+        },
+        {
+          "moves": [
+            "Solar Beam",
+            "Toxic",
+            "Sludge Bomb",
+            "Facade"
+          ],
+          "score": 131.6
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Solar Beam",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Secret Power",
+          "score": 38.6
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Rustboro City (revive Root Fossil) (gift)",
+      "tier": "A"
+    },
+    {
+      "species": "Treecko",
+      "evolved": "Grovyle",
+      "score": 128.8,
+      "best_moveset": [
+        "Leaf Blade",
+        "Toxic",
+        "Screech",
+        "Strength"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Leaf Blade",
+            "Toxic",
+            "Screech",
+            "Secret Power"
+          ],
+          "score": 125.4
+        },
+        {
+          "moves": [
+            "Leaf Blade",
+            "Toxic",
+            "Screech",
+            "Facade"
+          ],
+          "score": 125.4
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Leaf Blade",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Strength",
+          "score": 35.8
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "A"
+    },
+    {
+      "species": "Oddish",
+      "evolved": "Gloom",
+      "score": 118.1,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Solar Beam",
+        "Sleep Powder",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Solar Beam",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 118.1
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Giga Drain",
+            "Sleep Powder",
+            "Secret Power"
+          ],
+          "score": 118.1
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv34": {
+          "best_move": "Solar Beam",
+          "score": 93.0
+        },
+        "Golbat_Lv34": {
+          "best_move": "Secret Power",
+          "score": 25.1
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 110",
+      "tier": "B"
+    },
+    {
+      "species": "Seedot",
+      "evolved": "Nuzleaf",
+      "score": 114.0,
+      "best_moveset": [
+        "Strength",
+        "Feint Attack",
         "Toxic",
         "Shadow Ball"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Swords Dance",
-            "Return",
-            "Shadow Ball",
-            "Leech Life"
-          ],
-          "score": 98.0
-        },
-        {
-          "moves": [
-            "Swords Dance",
-            "Return",
-            "Shadow Ball",
-            "Screech"
-          ],
-          "score": 98.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 116",
-      "tier": "C"
-    },
-    {
-      "species": "Pikachu",
-      "evolved": "Pikachu",
-      "score": 98.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Return",
-        "Thunder Wave",
-        "Light Screen"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Return",
-            "Thunder Wave"
-          ],
-          "score": 98.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Return",
-            "Light Screen"
-          ],
-          "score": 98.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "C"
-    },
-    {
-      "species": "Sableye",
-      "evolved": "Sableye",
-      "score": 98.0,
-      "best_moveset": [
-        "Psychic",
-        "Shadow Ball",
-        "Return",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Shadow Ball",
+            "Strength",
+            "Feint Attack",
             "Toxic",
-            "Secret Power"
+            "Solar Beam"
           ],
-          "score": 89.4
+          "score": 114.0
         },
         {
           "moves": [
-            "Psychic",
-            "Shadow Ball",
+            "Strength",
+            "Feint Attack",
             "Toxic",
-            "Facade"
+            "Giga Drain"
           ],
-          "score": 89.4
+          "score": 114.0
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
         "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Strength",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Strength",
+          "score": 21.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Granite Cave",
-      "tier": "C"
+      "first_route": "Route 102",
+      "tier": "B"
     },
     {
-      "species": "Shuppet",
-      "evolved": "Banette",
-      "score": 98.0,
+      "species": "Ledyba",
+      "evolved": "Ledian",
+      "score": 98.9,
       "best_moveset": [
-        "Thunderbolt",
-        "Shadow Ball",
-        "Psychic",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Return",
-            "Toxic"
-          ],
-          "score": 98.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Psychic",
-            "Return"
-          ],
-          "score": 97.9
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 121",
-      "tier": "C"
-    },
-    {
-      "species": "Solrock",
-      "evolved": "Solrock",
-      "score": 98.0,
-      "best_moveset": [
-        "Rock Slide",
-        "Psychic",
-        "Return",
-        "Light Screen"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Slide",
-            "Psychic",
-            "Light Screen",
-            "Shadow Ball"
-          ],
-          "score": 98.0
-        },
-        {
-          "moves": [
-            "Rock Slide",
-            "Psychic",
-            "Return",
-            "Toxic"
-          ],
-          "score": 80.6
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Meteor Falls",
-      "tier": "C"
-    },
-    {
-      "species": "Spoink",
-      "evolved": "Grumpig",
-      "score": 98.0,
-      "best_moveset": [
-        "Psychic",
         "Light Screen",
         "Reflect",
-        "Return"
+        "Toxic",
+        "Solar Beam"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Psychic",
             "Light Screen",
-            "Toxic",
-            "Return"
-          ],
-          "score": 98.0
-        },
-        {
-          "moves": [
-            "Psychic",
             "Reflect",
-            "Toxic",
-            "Return"
+            "Solar Beam",
+            "Aerial Ace"
           ],
-          "score": 85.1
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Jagged Pass",
-      "tier": "C"
-    },
-    {
-      "species": "Wingull",
-      "evolved": "Pelipper",
-      "score": 98.0,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Toxic",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Blizzard",
-            "Toxic"
-          ],
-          "score": 98.0
+          "score": 98.9
         },
         {
           "moves": [
-            "Surf",
-            "Ice Beam",
-            "Toxic",
-            "Wing Attack"
-          ],
-          "score": 98.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Surf",
-          "score": 98.0
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 103",
-      "tier": "C"
-    },
-    {
-      "species": "Duskull",
-      "evolved": "Dusclops",
-      "score": 90.2,
-      "best_moveset": [
-        "Ice Beam",
-        "Toxic",
-        "Shadow Ball",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Psychic",
-            "Shadow Ball",
-            "Return"
-          ],
-          "score": 66.2
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Psychic",
-            "Shadow Ball",
-            "Toxic"
-          ],
-          "score": 64.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 90.2
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Pyre",
-      "tier": "C"
-    },
-    {
-      "species": "Trapinch",
-      "evolved": "Vibrava",
-      "score": 89.7,
-      "best_moveset": [
-        "Return",
-        "Toxic",
-        "Giga Drain",
-        "Crunch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Toxic",
-            "Giga Drain",
-            "Steel Wing"
-          ],
-          "score": 89.7
-        },
-        {
-          "moves": [
-            "Return",
-            "Toxic",
-            "Crunch",
-            "Steel Wing"
-          ],
-          "score": 89.7
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 89.7
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 111",
-      "tier": "C"
-    },
-    {
-      "species": "Slugma",
-      "evolved": "Slugma",
-      "score": 88.1,
-      "best_moveset": [
-        "Overheat",
-        "Yawn",
-        "Light Screen",
-        "Reflect"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
             "Light Screen",
-            "Return"
+            "Reflect",
+            "Giga Drain",
+            "Aerial Ace"
           ],
-          "score": 60.7
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Yawn",
-            "Light Screen"
-          ],
-          "score": 60.7
+          "score": 98.9
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Overheat",
-          "score": 88.1
-        },
         "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Solar Beam",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 113",
-      "tier": "C"
-    },
-    {
-      "species": "Rhyhorn",
-      "evolved": "Rhyhorn",
-      "score": 83.3,
-      "best_moveset": [
-        "Return",
-        "Toxic",
-        "Rock Tomb",
-        "Thunderbolt"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Toxic",
-            "Rock Tomb",
-            "Ice Beam"
-          ],
-          "score": 83.3
-        },
-        {
-          "moves": [
-            "Return",
-            "Toxic",
-            "Rock Tomb",
-            "Thunder"
-          ],
-          "score": 83.3
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 83.3
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Solar Beam",
+          "score": 5.9
         }
       },
       "variants_tested": 5,
       "first_route": "Safari Zone",
-      "tier": "C"
-    },
-    {
-      "species": "Jigglypuff",
-      "evolved": "Jigglypuff",
-      "score": 83.1,
-      "best_moveset": [
-        "Thunderbolt",
-        "Ice Beam",
-        "Return",
-        "Light Screen"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Return",
-            "Psychic"
-          ],
-          "score": 72.5
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Psychic",
-            "Strength"
-          ],
-          "score": 72.5
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 83.1
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 115",
-      "tier": "C"
-    },
-    {
-      "species": "Chimecho",
-      "evolved": "Chimecho",
-      "score": 82.7,
-      "best_moveset": [
-        "Psychic",
-        "Yawn",
-        "Light Screen",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Light Screen",
-            "Reflect",
-            "Return"
-          ],
-          "score": 82.7
-        },
-        {
-          "moves": [
-            "Psychic",
-            "Yawn",
-            "Toxic",
-            "Return"
-          ],
-          "score": 61.1
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 82.7
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Mt. Pyre",
-      "tier": "C"
-    },
-    {
-      "species": "Vulpix",
-      "evolved": "Vulpix",
-      "score": 69.1,
-      "best_moveset": [
-        "Overheat",
-        "Return",
-        "Toxic",
-        "Tail Whip"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Return",
-            "Toxic"
-          ],
-          "score": 69.1
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Toxic",
-            "Secret Power"
-          ],
-          "score": 69.1
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Overheat",
-          "score": 69.1
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Mt. Pyre",
-      "tier": "C"
-    },
-    {
-      "species": "Skitty",
-      "evolved": "Skitty",
-      "score": 65.1,
-      "best_moveset": [
-        "Thunderbolt",
-        "Return",
-        "Ice Beam",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Return",
-            "Ice Beam",
-            "Thunder"
-          ],
-          "score": 48.2
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Return",
-            "Ice Beam",
-            "Shadow Ball"
-          ],
-          "score": 48.2
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Return",
-          "score": 65.1
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 116",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "species": "Sunkern",
       "evolved": "Sunkern",
-      "score": 44.7,
+      "score": 98.1,
       "best_moveset": [
-        "Giga Drain",
-        "Return",
         "Sludge Bomb",
-        "Toxic"
+        "Solar Beam",
+        "Light Screen",
+        "Secret Power"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
             "Sludge Bomb",
-            "Toxic",
+            "Giga Drain",
+            "Light Screen",
             "Secret Power"
           ],
-          "score": 44.7
+          "score": 98.1
         },
         {
           "moves": [
-            "Giga Drain",
-            "Return",
             "Sludge Bomb",
-            "Light Screen"
+            "Solar Beam",
+            "Toxic",
+            "Secret Power"
           ],
-          "score": 44.4
+          "score": 98.1
         }
       ],
       "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Giga Drain",
-          "score": 44.7
-        },
         "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Solar Beam",
+          "score": 93.0
         },
         "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Secret Power",
+          "score": 5.1
         }
       },
       "variants_tested": 5,
       "first_route": "Safari Zone",
-      "tier": "F"
-    },
-    {
-      "species": "Alakazam",
-      "evolved": "Alakazam",
-      "score": 38.5,
-      "best_moveset": [
-        "Psychic",
-        "Light Screen",
-        "Reflect",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Future Sight",
-            "Psybeam",
-            "Light Screen",
-            "Thief"
-          ],
-          "score": 31.3
-        },
-        {
-          "moves": [
-            "Future Sight",
-            "Psybeam",
-            "Light Screen",
-            "Toxic"
-          ],
-          "score": 31.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "",
-          "score": 38.5
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 116 (trade)",
-      "tier": "F"
-    },
-    {
-      "species": "Abra",
-      "evolved": "Kadabra",
-      "score": 28.1,
-      "best_moveset": [
-        "Psychic",
-        "Light Screen",
-        "Reflect",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Future Sight",
-            "Psybeam",
-            "Light Screen",
-            "Toxic"
-          ],
-          "score": 19.1
-        },
-        {
-          "moves": [
-            "Future Sight",
-            "Psybeam",
-            "Light Screen",
-            "Thief"
-          ],
-          "score": 17.2
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "",
-          "score": 28.1
-        },
-        "Mightyena_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Golbat_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 116",
-      "tier": "F"
+      "tier": "B"
     }
   ],
   "team_cores": [
     {
       "species": [
-        "Aron",
-        "Machamp"
+        "Abra",
+        "Aron"
       ],
       "evolved": [
-        "Lairon",
-        "Machamp"
+        "Kadabra",
+        "Lairon"
       ],
-      "core_score": 309.0,
-      "combined_coverage": 305.0,
-      "switch_safety": 4,
+      "core_score": 198.0,
+      "combined_coverage": 190.0,
+      "switch_safety": 8,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Alakazam",
+        "Aron"
+      ],
+      "evolved": [
+        "Alakazam",
+        "Lairon"
+      ],
+      "core_score": 198.0,
+      "combined_coverage": 190.0,
+      "switch_safety": 8,
       "shared_weaknesses": []
     },
     {
       "species": [
         "Aron",
-        "Machop"
+        "Chimecho"
       ],
       "evolved": [
         "Lairon",
-        "Machoke"
+        "Chimecho"
       ],
-      "core_score": 309.0,
-      "combined_coverage": 305.0,
-      "switch_safety": 4,
+      "core_score": 198.0,
+      "combined_coverage": 190.0,
+      "switch_safety": 8,
       "shared_weaknesses": []
     },
     {
       "species": [
         "Aron",
-        "Makuhita"
+        "Bagon"
       ],
       "evolved": [
         "Lairon",
-        "Hariyama"
+        "Shelgon"
       ],
-      "core_score": 309.0,
-      "combined_coverage": 305.0,
-      "switch_safety": 4,
+      "core_score": 196.0,
+      "combined_coverage": 190.0,
+      "switch_safety": 6,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Machamp",
-        "Magnemite"
+        "Aron",
+        "Doduo"
       ],
       "evolved": [
-        "Machamp",
-        "Magneton"
+        "Lairon",
+        "Dodrio"
       ],
-      "core_score": 309.0,
-      "combined_coverage": 305.0,
-      "switch_safety": 4,
+      "core_score": 196.0,
+      "combined_coverage": 190.0,
+      "switch_safety": 6,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Machop",
-        "Magnemite"
+        "Doduo",
+        "Geodude"
       ],
       "evolved": [
-        "Machoke",
-        "Magneton"
+        "Dodrio",
+        "Graveler"
       ],
-      "core_score": 309.0,
-      "combined_coverage": 305.0,
-      "switch_safety": 4,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Magnemite",
-        "Makuhita"
-      ],
-      "evolved": [
-        "Magneton",
-        "Hariyama"
-      ],
-      "core_score": 309.0,
-      "combined_coverage": 305.0,
-      "switch_safety": 4,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Cyndaquil",
-        "Golem"
-      ],
-      "evolved": [
-        "Typhlosion",
-        "Golem"
-      ],
-      "core_score": 307.0,
-      "combined_coverage": 305.0,
+      "core_score": 195.0,
+      "combined_coverage": 190.0,
       "switch_safety": 8,
       "shared_weaknesses": [
-        "Ground",
-        "Water"
+        "Ice"
       ]
     },
     {
       "species": [
-        "Cyndaquil",
-        "Machamp"
+        "Abra",
+        "Castform"
       ],
       "evolved": [
-        "Typhlosion",
-        "Machamp"
+        "Kadabra",
+        "Castform"
       ],
-      "core_score": 307.0,
-      "combined_coverage": 305.0,
-      "switch_safety": 2,
+      "core_score": 194.0,
+      "combined_coverage": 190.0,
+      "switch_safety": 4,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Cyndaquil",
-        "Machop"
+        "Abra",
+        "Doduo"
       ],
       "evolved": [
-        "Typhlosion",
-        "Machoke"
+        "Kadabra",
+        "Dodrio"
       ],
-      "core_score": 307.0,
-      "combined_coverage": 305.0,
-      "switch_safety": 2,
+      "core_score": 194.0,
+      "combined_coverage": 190.0,
+      "switch_safety": 4,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Cyndaquil",
-        "Makuhita"
+        "Alakazam",
+        "Castform"
       ],
       "evolved": [
-        "Typhlosion",
-        "Hariyama"
+        "Alakazam",
+        "Castform"
       ],
-      "core_score": 307.0,
-      "combined_coverage": 305.0,
-      "switch_safety": 2,
+      "core_score": 194.0,
+      "combined_coverage": 190.0,
+      "switch_safety": 4,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Alakazam",
+        "Doduo"
+      ],
+      "evolved": [
+        "Alakazam",
+        "Dodrio"
+      ],
+      "core_score": 194.0,
+      "combined_coverage": 190.0,
+      "switch_safety": 4,
       "shared_weaknesses": []
     }
   ],
   "future_values": {
-    "Magnemite": {
+    "Magneton": {
       "total": 142.5,
       "bosses": {
         "Tate & Liza": 19.0,
@@ -4630,7 +4054,7 @@
         "Steven": 19.0
       }
     },
-    "Magneton": {
+    "Magnemite": {
       "total": 142.5,
       "bosses": {
         "Tate & Liza": 19.0,
@@ -4681,23 +4105,6 @@
         "Steven": 15.5
       }
     },
-    "Shiftry": {
-      "total": 109.5,
-      "bosses": {
-        "Tate & Liza": 29.0,
-        "Maxie & Tabitha": -8.5,
-        "Shelly - Seafloor Cavern": 9.0,
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
     "Seedot": {
       "total": 109.5,
       "bosses": {
@@ -4715,7 +4122,7 @@
         "Steven": 7.5
       }
     },
-    "Nuzleaf": {
+    "Shiftry": {
       "total": 109.5,
       "bosses": {
         "Tate & Liza": 29.0,
@@ -4733,6 +4140,23 @@
       }
     },
     "Cacnea": {
+      "total": 109.5,
+      "bosses": {
+        "Tate & Liza": 29.0,
+        "Maxie & Tabitha": -8.5,
+        "Shelly - Seafloor Cavern": 9.0,
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Nuzleaf": {
       "total": 109.5,
       "bosses": {
         "Tate & Liza": 29.0,
@@ -4834,23 +4258,6 @@
         "Steven": 5.0
       }
     },
-    "Ludicolo": {
-      "total": 67.5,
-      "bosses": {
-        "Tate & Liza": 11.0,
-        "Maxie & Tabitha": 2.0,
-        "Shelly - Seafloor Cavern": 6.0,
-        "Archie": 2.0,
-        "Juan": 18.5,
-        "Wally - Victory Road": -5.0,
-        "Sidney": 2.0,
-        "Phoebe": 0.0,
-        "Glacia": 14.0,
-        "Drake": -6.5,
-        "Wallace": 14.0,
-        "Steven": 9.5
-      }
-    },
     "Lombre": {
       "total": 67.5,
       "bosses": {
@@ -4885,6 +4292,23 @@
         "Steven": 9.5
       }
     },
+    "Mightyena": {
+      "total": 64.5,
+      "bosses": {
+        "Tate & Liza": 30.0,
+        "Maxie & Tabitha": 0.0,
+        "Shelly - Seafloor Cavern": 0.0,
+        "Archie": 0.0,
+        "Juan": 0.0,
+        "Wally - Victory Road": 8.0,
+        "Sidney": 0.0,
+        "Phoebe": 20.0,
+        "Glacia": 0.0,
+        "Drake": 0.0,
+        "Wallace": 0.0,
+        "Steven": 6.5
+      }
+    },
     "Absol": {
       "total": 64.5,
       "bosses": {
@@ -4903,23 +4327,6 @@
       }
     },
     "Poochyena": {
-      "total": 64.5,
-      "bosses": {
-        "Tate & Liza": 30.0,
-        "Maxie & Tabitha": 0.0,
-        "Shelly - Seafloor Cavern": 0.0,
-        "Archie": 0.0,
-        "Juan": 0.0,
-        "Wally - Victory Road": 8.0,
-        "Sidney": 0.0,
-        "Phoebe": 20.0,
-        "Glacia": 0.0,
-        "Drake": 0.0,
-        "Wallace": 0.0,
-        "Steven": 6.5
-      }
-    },
-    "Mightyena": {
       "total": 64.5,
       "bosses": {
         "Tate & Liza": 30.0,
@@ -5004,23 +4411,6 @@
         "Steven": 8.5
       }
     },
-    "Nincada": {
-      "total": 45.0,
-      "bosses": {
-        "Tate & Liza": 7.0,
-        "Maxie & Tabitha": 4.5,
-        "Shelly - Seafloor Cavern": 9.0,
-        "Archie": 5.5,
-        "Juan": 4.0,
-        "Wally - Victory Road": 3.5,
-        "Sidney": 18.5,
-        "Phoebe": 0.0,
-        "Glacia": -11.0,
-        "Drake": -2.0,
-        "Wallace": 5.0,
-        "Steven": 1.0
-      }
-    },
     "Ledyba": {
       "total": 45.0,
       "bosses": {
@@ -5072,6 +4462,23 @@
         "Steven": 1.0
       }
     },
+    "Nincada": {
+      "total": 45.0,
+      "bosses": {
+        "Tate & Liza": 7.0,
+        "Maxie & Tabitha": 4.5,
+        "Shelly - Seafloor Cavern": 9.0,
+        "Archie": 5.5,
+        "Juan": 4.0,
+        "Wally - Victory Road": 3.5,
+        "Sidney": 18.5,
+        "Phoebe": 0.0,
+        "Glacia": -11.0,
+        "Drake": -2.0,
+        "Wallace": 5.0,
+        "Steven": 1.0
+      }
+    },
     "Mudkip": {
       "total": 42.5,
       "bosses": {
@@ -5089,38 +4496,55 @@
         "Steven": 18.0
       }
     },
-    "Swablu": {
-      "total": 42.0,
+    "Electrike": {
+      "total": 39.0,
       "bosses": {
-        "Tate & Liza": -3.0,
-        "Maxie & Tabitha": 10.0,
-        "Shelly - Seafloor Cavern": 1.5,
-        "Archie": 1.5,
-        "Juan": 8.0,
-        "Wally - Victory Road": 4.0,
-        "Sidney": 9.0,
+        "Tate & Liza": 0.0,
+        "Maxie & Tabitha": -2.0,
+        "Shelly - Seafloor Cavern": 4.5,
+        "Archie": 8.5,
+        "Juan": 5.0,
+        "Wally - Victory Road": 1.0,
+        "Sidney": 1.0,
         "Phoebe": 0.0,
-        "Glacia": -7.5,
-        "Drake": 9.5,
-        "Wallace": 13.5,
-        "Steven": -4.5
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
       }
     },
-    "Trapinch": {
-      "total": 40.5,
+    "Plusle": {
+      "total": 39.0,
       "bosses": {
-        "Tate & Liza": 12.0,
-        "Maxie & Tabitha": 12.0,
-        "Shelly - Seafloor Cavern": 0.0,
-        "Archie": 1.0,
-        "Juan": -0.5,
-        "Wally - Victory Road": 8.0,
-        "Sidney": 0.0,
+        "Tate & Liza": 0.0,
+        "Maxie & Tabitha": -2.0,
+        "Shelly - Seafloor Cavern": 4.5,
+        "Archie": 8.5,
+        "Juan": 5.0,
+        "Wally - Victory Road": 1.0,
+        "Sidney": 1.0,
         "Phoebe": 0.0,
-        "Glacia": -11.0,
-        "Drake": 5.5,
-        "Wallace": 4.0,
-        "Steven": 9.5
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
+      }
+    },
+    "Mareep": {
+      "total": 39.0,
+      "bosses": {
+        "Tate & Liza": 0.0,
+        "Maxie & Tabitha": -2.0,
+        "Shelly - Seafloor Cavern": 4.5,
+        "Archie": 8.5,
+        "Juan": 5.0,
+        "Wally - Victory Road": 1.0,
+        "Sidney": 1.0,
+        "Phoebe": 0.0,
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
       }
     }
   },

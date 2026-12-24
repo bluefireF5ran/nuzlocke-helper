@@ -1,131 +1,611 @@
 {
   "level_cap": 22,
-  "species_count": 62,
+  "species_count": 66,
   "rankings": [
+    {
+      "species": "Arcanine",
+      "evolved": "Arcanine",
+      "score": 213.3,
+      "best_moveset": [
+        "Fire Blast",
+        "Frustration",
+        "Leer",
+        "Bite"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Dig",
+            "Bite"
+          ],
+          "score": 207.8
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Return",
+            "Dig",
+            "Bite"
+          ],
+          "score": 207.8
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 65.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 67.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 64.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 35 (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Exeggutor",
+      "evolved": "Exeggutor",
+      "score": 213.3,
+      "best_moveset": [
+        "Confusion",
+        "Reflect",
+        "Leech Seed",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Confusion",
+            "Reflect",
+            "Leech Seed",
+            "Return"
+          ],
+          "score": 213.3
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Leech Seed",
+            "Frustration",
+            "Return"
+          ],
+          "score": 212.2
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Confusion",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Confusion",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Confusion",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Confusion",
+          "score": 65.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Confusion",
+          "score": 67.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 64.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29 (headbutt) (stone)",
+      "tier": "S"
+    },
     {
       "species": "Flareon",
       "evolved": "Flareon",
-      "score": 306.0,
+      "score": 213.3,
       "best_moveset": [
-        "Flamethrower",
+        "Fire Blast",
         "Frustration",
-        "Growl",
+        "Return",
         "Tail Whip"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
             "Fire Blast",
             "Frustration",
-            "Return"
+            "Mud-Slap",
+            "Growl"
           ],
-          "score": 306.0
+          "score": 211.3
         },
         {
           "moves": [
-            "Flamethrower",
             "Fire Blast",
             "Frustration",
-            "Growl"
+            "Return",
+            "Mud-Slap"
           ],
-          "score": 306.0
+          "score": 211.3
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
-          "best_move": "Flamethrower",
-          "score": 48.0
+          "best_move": "Fire Blast",
+          "score": 54.0
         },
         "Magnemite_Lv18": {
-          "best_move": "Flamethrower",
-          "score": 37.0
+          "best_move": "Fire Blast",
+          "score": 42.0
         },
         "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
+          "best_move": "Fire Blast",
+          "score": 52.0
         },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
+        "Bayleef_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 65.0
         },
         "Croconaw_Lv22": {
           "best_move": "Frustration",
-          "score": 60.0
+          "score": 67.0
         },
-        "Bayleef_Lv22": {
-          "best_move": "Flamethrower",
-          "score": 58.0
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 64.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Goldenrod City (Bill's house) (gift) (stone)",
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
       "tier": "S"
     },
     {
-      "species": "Hoothoot",
-      "evolved": "Noctowl",
-      "score": 306.0,
+      "species": "Stantler",
+      "evolved": "Stantler",
+      "score": 213.3,
       "best_moveset": [
         "Frustration",
-        "Return",
         "Hypnosis",
-        "Peck"
+        "Mud-Slap",
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
-            "Reflect",
+            "Return",
             "Hypnosis",
-            "Peck"
+            "Mud-Slap"
           ],
-          "score": 299.8
+          "score": 213.3
         },
         {
           "moves": [
+            "Frustration",
             "Return",
-            "Reflect",
-            "Hypnosis",
-            "Peck"
+            "Mud-Slap",
+            "Leer"
           ],
-          "score": 299.8
+          "score": 213.3
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
-          "best_move": "Peck",
-          "score": 48.0
+          "best_move": "Mud-Slap",
+          "score": 54.0
         },
         "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
+          "best_move": "Mud-Slap",
+          "score": 42.0
         },
         "Zubat_Lv20": {
           "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 60.0
+          "score": 52.0
         },
         "Bayleef_Lv22": {
           "best_move": "Frustration",
-          "score": 58.0
+          "score": 65.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 67.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 64.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 29",
+      "first_route": "Route 37",
+      "tier": "S"
+    },
+    {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 213.3,
+      "best_moveset": [
+        "Fire Blast",
+        "Ice Punch",
+        "Thunder Punch",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Ice Punch",
+            "Thunder Punch",
+            "Return"
+          ],
+          "score": 213.3
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Thunder Punch",
+            "Frustration",
+            "Blizzard"
+          ],
+          "score": 213.3
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Ice Punch",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 65.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Thunder Punch",
+          "score": 67.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 64.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Nidoqueen",
+      "evolved": "Nidoqueen",
+      "score": 213.2,
+      "best_moveset": [
+        "Fire Blast",
+        "Thunder Punch",
+        "Blizzard",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Thunder Punch",
+            "Blizzard",
+            "Return"
+          ],
+          "score": 213.2
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Growl",
+            "Thunder Punch",
+            "Frustration"
+          ],
+          "score": 213.0
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Blizzard",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 65.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Thunder Punch",
+          "score": 66.5
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 64.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Alakazam",
+      "evolved": "Alakazam",
+      "score": 210.8,
+      "best_moveset": [
+        "Psybeam",
+        "Ice Punch",
+        "Fire Punch",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psybeam",
+            "Flash",
+            "Fire Punch",
+            "Thunder Punch"
+          ],
+          "score": 210.8
+        },
+        {
+          "moves": [
+            "Psybeam",
+            "Ice Punch",
+            "Fire Punch",
+            "Frustration"
+          ],
+          "score": 203.5
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Psybeam",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Punch",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Psybeam",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Ice Punch",
+          "score": 65.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Thunder Punch",
+          "score": 60.6
+        },
+        "Quilava_Lv22": {
+          "best_move": "Psybeam",
+          "score": 62.8
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (trade)",
+      "tier": "S"
+    },
+    {
+      "species": "Nidoking",
+      "evolved": "Nidoking",
+      "score": 210.4,
+      "best_moveset": [
+        "Fire Blast",
+        "Thunder Punch",
+        "Blizzard",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Thunder Punch",
+            "Blizzard",
+            "Return"
+          ],
+          "score": 210.4
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Ice Punch",
+            "Thunder Punch",
+            "Frustration"
+          ],
+          "score": 210.2
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Blizzard",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 65.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Thunder Punch",
+          "score": 58.3
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 64.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Dunsparce",
+      "evolved": "Dunsparce",
+      "score": 208.9,
+      "best_moveset": [
+        "Frustration",
+        "Thunder",
+        "Dig",
+        "Rollout"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Thunder",
+            "Dig"
+          ],
+          "score": 208.9
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Thunder",
+            "Dig",
+            "Attract"
+          ],
+          "score": 208.9
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Thunder",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Dig",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 51.6
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Thunder",
+          "score": 67.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 64.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Dark Cave",
+      "tier": "S"
+    },
+    {
+      "species": "Weezing",
+      "evolved": "Weezing",
+      "score": 206.8,
+      "best_moveset": [
+        "Fire Blast",
+        "Sludge",
+        "Thunder",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Sludge",
+            "Thunder",
+            "Return"
+          ],
+          "score": 206.8
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Attract",
+            "Thunder",
+            "Frustration"
+          ],
+          "score": 206.8
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Thunder",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Sludge",
+          "score": 65.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Thunder",
+          "score": 67.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 44.3
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Burned Tower",
       "tier": "S"
     },
     {
       "species": "Hoppip",
       "evolved": "Skiploom",
-      "score": 306.0,
+      "score": 206.5,
       "best_moveset": [
         "Frustration",
         "Leech Seed",
@@ -140,7 +620,7 @@
             "Leech Seed",
             "Sleep Powder"
           ],
-          "score": 295.8
+          "score": 201.7
         },
         {
           "moves": [
@@ -149,948 +629,528 @@
             "Leech Seed",
             "Stun Spore"
           ],
-          "score": 188.0
+          "score": 191.1
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
           "best_move": "",
-          "score": 48.0
+          "score": 54.0
         },
         "Magnemite_Lv18": {
           "best_move": "Frustration",
-          "score": 37.0
+          "score": 42.0
         },
         "Zubat_Lv20": {
           "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 60.0
+          "score": 52.0
         },
         "Bayleef_Lv22": {
           "best_move": "Frustration",
-          "score": 58.0
+          "score": 65.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 67.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 43.6
         }
       },
       "variants_tested": 5,
       "first_route": "Route 29",
       "tier": "S"
-    },
-    {
-      "species": "Magikarp",
-      "evolved": "Gyarados",
-      "score": 306.0,
-      "best_moveset": [
-        "Frustration",
-        "Thunderbolt",
-        "Flamethrower",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Thunderbolt",
-            "Flamethrower",
-            "Ice Beam"
-          ],
-          "score": 306.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Thunderbolt",
-            "Ice Beam",
-            "Fire Blast"
-          ],
-          "score": 306.0
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Flamethrower",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 60.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "Frustration",
-          "score": 58.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "New Bark Town (old_rod)",
-      "tier": "S"
-    },
-    {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 306.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Flamethrower",
-        "Ice Beam",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Ice Beam",
-            "Return"
-          ],
-          "score": 306.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Fire Blast",
-            "Frustration"
-          ],
-          "score": 306.0
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Flamethrower",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 60.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "Flamethrower",
-          "score": 58.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Dunsparce",
-      "evolved": "Dunsparce",
-      "score": 294.3,
-      "best_moveset": [
-        "Thunderbolt",
-        "Flamethrower",
-        "Frustration",
-        "Dig"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Frustration",
-            "Return"
-          ],
-          "score": 294.3
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Frustration",
-            "Thunder"
-          ],
-          "score": 294.3
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Flamethrower",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 60.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "Flamethrower",
-          "score": 46.3
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Dark Cave",
-      "tier": "S"
-    },
-    {
-      "species": "Exeggutor",
-      "evolved": "Exeggutor",
-      "score": 282.9,
-      "best_moveset": [
-        "Confusion",
-        "Leech Seed",
-        "Frustration",
-        "Hypnosis"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Confusion",
-            "Leech Seed",
-            "Reflect",
-            "Frustration"
-          ],
-          "score": 207.2
-        },
-        {
-          "moves": [
-            "Confusion",
-            "Leech Seed",
-            "Reflect",
-            "Return"
-          ],
-          "score": 207.2
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Confusion",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Confusion",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Confusion",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Confusion",
-          "score": 60.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "Confusion",
-          "score": 34.9
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29 (headbutt) (stone)",
-      "tier": "S"
-    },
-    {
-      "species": "Weezing",
-      "evolved": "Weezing",
-      "score": 281.3,
-      "best_moveset": [
-        "Flamethrower",
-        "Thunderbolt",
-        "Fire Blast",
-        "Sludge"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Fire Blast",
-            "Sludge",
-            "Frustration"
-          ],
-          "score": 281.3
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Fire Blast",
-            "Sludge",
-            "Return"
-          ],
-          "score": 281.3
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Fire Blast",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Blast",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Sludge",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 60.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "Sludge",
-          "score": 33.3
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Burned Tower",
-      "tier": "S"
-    },
-    {
-      "species": "Spearow",
-      "evolved": "Fearow",
-      "score": 271.0,
-      "best_moveset": [
-        "Frustration",
-        "Peck",
-        "Growl",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Peck",
-            "Leer"
-          ],
-          "score": 271.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Peck",
-            "Growl"
-          ],
-          "score": 263.3
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Peck",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 60.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "Frustration",
-          "score": 23.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "A"
-    },
-    {
-      "species": "Nidoqueen",
-      "evolved": "Nidoqueen",
-      "score": 259.1,
-      "best_moveset": [
-        "Thunderbolt",
-        "Ice Beam",
-        "Fire Blast",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Fire Blast",
-            "Return"
-          ],
-          "score": 259.1
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Ice Beam",
-            "Frustration"
-          ],
-          "score": 256.8
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Fire Blast",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Blast",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 60.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "Fire Blast",
-          "score": 11.1
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park (stone)",
-      "tier": "A"
     },
     {
       "species": "Rattata",
       "evolved": "Raticate",
-      "score": 257.9,
+      "score": 201.8,
       "best_moveset": [
         "Frustration",
-        "Thunderbolt",
-        "Ice Beam",
-        "Dig"
+        "Blizzard",
+        "Dig",
+        "Thunder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
-            "Thunderbolt",
-            "Ice Beam",
-            "Tail Whip"
+            "Return",
+            "Blizzard",
+            "Dig"
           ],
-          "score": 253.0
+          "score": 201.8
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Thunderbolt",
-            "Ice Beam"
+            "Dig",
+            "Thunder"
           ],
-          "score": 251.3
+          "score": 201.8
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 48.0
+          "best_move": "Dig",
+          "score": 54.0
         },
         "Magnemite_Lv18": {
           "best_move": "Dig",
-          "score": 37.0
+          "score": 42.0
         },
         "Zubat_Lv20": {
           "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 60.0
+          "score": 52.0
         },
         "Bayleef_Lv22": {
           "best_move": "Frustration",
-          "score": 9.9
+          "score": 46.9
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 57.8
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 56.8
         }
       },
       "variants_tested": 6,
       "first_route": "Route 29",
-      "tier": "A"
-    },
-    {
-      "species": "Arcanine",
-      "evolved": "Arcanine",
-      "score": 254.1,
-      "best_moveset": [
-        "Flamethrower",
-        "Fire Blast",
-        "Frustration",
-        "Bite"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Return",
-            "Bite"
-          ],
-          "score": 254.1
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Dig"
-          ],
-          "score": 254.1
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Fire Blast",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Blast",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Fire Blast",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 60.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "Fire Blast",
-          "score": 6.1
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 35 (stone)",
-      "tier": "A"
+      "tier": "S"
     },
     {
       "species": "Sentret",
       "evolved": "Furret",
-      "score": 251.5,
+      "score": 198.9,
       "best_moveset": [
         "Frustration",
+        "Return",
         "Fire Punch",
-        "Ice Punch",
         "Dig"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Fire Punch",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 195.5
+        },
         {
           "moves": [
             "Frustration",
             "Return",
             "Fire Punch",
-            "Dig"
+            "Ice Punch"
           ],
-          "score": 251.5
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Punch",
-            "Dig"
-          ],
-          "score": 251.5
+          "score": 195.5
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
-          "best_move": "Fire Punch",
-          "score": 48.0
+          "best_move": "Dig",
+          "score": 54.0
         },
         "Magnemite_Lv18": {
           "best_move": "Dig",
-          "score": 37.0
+          "score": 42.0
         },
         "Zubat_Lv20": {
           "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 60.0
+          "score": 52.0
         },
         "Bayleef_Lv22": {
           "best_move": "Frustration",
-          "score": 3.5
+          "score": 41.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 57.1
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 54.6
         }
       },
       "variants_tested": 6,
       "first_route": "Route 29",
-      "tier": "A"
+      "tier": "S"
     },
     {
       "species": "Wooper",
       "evolved": "Quagsire",
-      "score": 249.8,
+      "score": 196.7,
       "best_moveset": [
-        "Ice Beam",
-        "Frustration",
         "Dig",
-        "Water Gun"
+        "Ice Punch",
+        "Frustration",
+        "Tail Whip"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
+            "Dig",
+            "Ice Punch",
             "Frustration",
-            "Return",
-            "Dig"
+            "Water Gun"
           ],
-          "score": 249.8
+          "score": 196.0
         },
         {
           "moves": [
-            "Ice Beam",
-            "Return",
             "Dig",
-            "Water Gun"
+            "Ice Punch",
+            "Frustration",
+            "Return"
           ],
-          "score": 249.8
+          "score": 196.0
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 48.0
+          "best_move": "Dig",
+          "score": 54.0
         },
         "Magnemite_Lv18": {
           "best_move": "Dig",
-          "score": 37.0
+          "score": 42.0
         },
         "Zubat_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 46.0
+          "best_move": "Ice Punch",
+          "score": 52.0
         },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
+        "Bayleef_Lv22": {
+          "best_move": "Ice Punch",
+          "score": 15.0
         },
         "Croconaw_Lv22": {
           "best_move": "Frustration",
-          "score": 60.0
+          "score": 67.0
         },
-        "Bayleef_Lv22": {
-          "best_move": "Ice Beam",
-          "score": 1.8
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 64.0
         }
       },
       "variants_tested": 6,
       "first_route": "Route 32",
-      "tier": "A"
+      "tier": "S"
     },
     {
-      "species": "Teddiursa",
-      "evolved": "Teddiursa",
-      "score": 248.0,
+      "species": "Cyndaquil",
+      "evolved": "Quilava",
+      "score": 196.2,
+      "best_moveset": [
+        "Fire Blast",
+        "Frustration",
+        "Dig",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Ember",
+            "Frustration",
+            "Leer"
+          ],
+          "score": 196.2
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Ember",
+            "Frustration",
+            "Dig"
+          ],
+          "score": 190.2
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 65.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 15.6
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 64.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "S"
+    },
+    {
+      "species": "Ekans",
+      "evolved": "Arbok",
+      "score": 194.2,
       "best_moveset": [
         "Frustration",
-        "Fire Punch",
-        "Ice Punch",
+        "Dig",
+        "Bite",
         "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
-            "Fire Punch",
-            "Ice Punch",
-            "Dig"
+            "Return",
+            "Dig",
+            "Leer"
           ],
-          "score": 237.6
+          "score": 179.6
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Fire Punch",
-            "Dig"
-          ],
-          "score": 237.6
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Fire Punch",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Punch",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 60.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Dark Cave",
-      "tier": "A"
-    },
-    {
-      "species": "Nidoking",
-      "evolved": "Nidoking",
-      "score": 246.4,
-      "best_moveset": [
-        "Thunderbolt",
-        "Ice Beam",
-        "Fire Blast",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Fire Blast",
-            "Return"
-          ],
-          "score": 246.4
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Ice Beam",
-            "Frustration"
-          ],
-          "score": 244.8
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Fire Blast",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Blast",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 58.4
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Alakazam",
-      "evolved": "Alakazam",
-      "score": 233.0,
-      "best_moveset": [
-        "Psybeam",
-        "Fire Punch",
-        "Ice Punch",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psybeam",
-            "Fire Punch",
-            "Ice Punch",
-            "Return"
-          ],
-          "score": 233.0
-        },
-        {
-          "moves": [
-            "Psybeam",
-            "Fire Punch",
-            "Ice Punch",
-            "Headbutt"
-          ],
-          "score": 233.0
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Psybeam",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Punch",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Psybeam",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Psybeam",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Psybeam",
-          "score": 45.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (trade)",
-      "tier": "A"
-    },
-    {
-      "species": "Totodile",
-      "evolved": "Croconaw",
-      "score": 232.3,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
-        "Leer",
-        "Bite"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Frustration",
             "Dig",
             "Bite"
           ],
-          "score": 227.1
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Dig"
-          ],
-          "score": 222.2
+          "score": 178.8
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
           "best_move": "Bite",
-          "score": 48.0
+          "score": 54.0
         },
         "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
+          "best_move": "Dig",
+          "score": 42.0
         },
         "Zubat_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
           "best_move": "Frustration",
-          "score": 57.0
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 61.7
         },
         "Croconaw_Lv22": {
           "best_move": "Frustration",
-          "score": 44.3
+          "score": 39.1
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 37.8
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 32",
+      "tier": "S"
+    },
+    {
+      "species": "Growlithe",
+      "evolved": "Growlithe",
+      "score": 187.3,
+      "best_moveset": [
+        "Fire Blast",
+        "Frustration",
+        "Leer",
+        "Dig"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Bite",
+            "Dig"
+          ],
+          "score": 181.4
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Return",
+            "Bite",
+            "Dig"
+          ],
+          "score": 181.4
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 52.0
         },
         "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Fire Blast",
+          "score": 65.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 12.5
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 40.4
         }
       },
       "variants_tested": 6,
-      "first_route": "Starter",
+      "first_route": "Route 35",
+      "tier": "A"
+    },
+    {
+      "species": "Sandshrew",
+      "evolved": "Sandslash",
+      "score": 183.1,
+      "best_moveset": [
+        "Dig",
+        "Frustration",
+        "Rollout",
+        "Sand Attack"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Dig",
+            "Frustration",
+            "Return",
+            "Rollout"
+          ],
+          "score": 183.1
+        },
+        {
+          "moves": [
+            "Dig",
+            "Frustration",
+            "Return",
+            "Sand Attack"
+          ],
+          "score": 183.1
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Dig",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Dig",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 21.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 28.7
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 55.5
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Union Cave",
+      "tier": "A"
+    },
+    {
+      "species": "Teddiursa",
+      "evolved": "Teddiursa",
+      "score": 182.1,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Fire Punch",
+        "Dig"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Fire Punch",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 179.4
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Fire Punch",
+            "Ice Punch"
+          ],
+          "score": 179.4
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Dig",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Dig",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 28.4
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 37.6
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 36.3
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Dark Cave",
       "tier": "A"
     },
     {
       "species": "Sudowoodo",
       "evolved": "Sudowoodo",
-      "score": 227.9,
+      "score": 180.0,
       "best_moveset": [
         "Rock Throw",
         "Frustration",
         "Dig",
-        "Ice Punch"
+        "Low Kick"
       ],
       "alt_movesets": [
         {
@@ -1100,42 +1160,42 @@
             "Return",
             "Dig"
           ],
-          "score": 227.9
+          "score": 180.0
         },
         {
           "moves": [
             "Rock Throw",
-            "Frustration",
+            "Return",
             "Dig",
-            "Fire Punch"
+            "Low Kick"
           ],
-          "score": 227.9
+          "score": 180.0
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
           "best_move": "Rock Throw",
-          "score": 48.0
+          "score": 54.0
         },
         "Magnemite_Lv18": {
           "best_move": "Dig",
-          "score": 37.0
+          "score": 42.0
         },
         "Zubat_Lv20": {
           "best_move": "Rock Throw",
-          "score": 46.0
+          "score": 52.0
         },
-        "Quilava_Lv22": {
-          "best_move": "Rock Throw",
-          "score": 57.0
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 13.7
         },
         "Croconaw_Lv22": {
           "best_move": "Frustration",
-          "score": 39.9
+          "score": 18.2
         },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
+        "Quilava_Lv22": {
+          "best_move": "Rock Throw",
+          "score": 64.0
         }
       },
       "variants_tested": 6,
@@ -1143,59 +1203,179 @@
       "tier": "A"
     },
     {
-      "species": "Zubat",
-      "evolved": "Golbat",
-      "score": 227.5,
+      "species": "Abra",
+      "evolved": "Kadabra",
+      "score": 170.1,
+      "best_moveset": [
+        "Psybeam",
+        "Ice Punch",
+        "Fire Punch",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psybeam",
+            "Flash",
+            "Fire Punch",
+            "Thunder Punch"
+          ],
+          "score": 170.1
+        },
+        {
+          "moves": [
+            "Psybeam",
+            "Ice Punch",
+            "Fire Punch",
+            "Flash"
+          ],
+          "score": 167.8
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Psybeam",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Punch",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Psybeam",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Ice Punch",
+          "score": 26.6
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Thunder Punch",
+          "score": 19.8
+        },
+        "Quilava_Lv22": {
+          "best_move": "Psybeam",
+          "score": 19.9
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "A"
+    },
+    {
+      "species": "Chikorita",
+      "evolved": "Bayleef",
+      "score": 169.6,
+      "best_moveset": [
+        "Razor Leaf",
+        "Frustration",
+        "Reflect",
+        "Mud-Slap"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Razor Leaf",
+            "Return",
+            "Reflect",
+            "Mud-Slap"
+          ],
+          "score": 169.6
+        },
+        {
+          "moves": [
+            "Razor Leaf",
+            "Frustration",
+            "Reflect",
+            "Poison Powder"
+          ],
+          "score": 123.8
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Mud-Slap",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Mud-Slap",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 24.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Razor Leaf",
+          "score": 33.1
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 7.6
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "A"
+    },
+    {
+      "species": "Spinarak",
+      "evolved": "Ariados",
+      "score": 169.0,
       "best_moveset": [
         "Frustration",
-        "Bite",
-        "Screech",
-        "Leech Life"
+        "Dig",
+        "Scary Face",
+        "Flash"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
             "Return",
-            "Bite",
-            "Screech"
+            "Dig",
+            "Scary Face"
           ],
-          "score": 227.5
+          "score": 169.0
         },
         {
           "moves": [
             "Frustration",
-            "Bite",
-            "Screech",
-            "Hyper Beam"
+            "Return",
+            "Dig",
+            "Flash"
           ],
-          "score": 227.5
+          "score": 169.0
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
-          "best_move": "Bite",
-          "score": 48.0
+          "best_move": "Dig",
+          "score": 54.0
         },
         "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
+          "best_move": "Dig",
+          "score": 42.0
         },
         "Zubat_Lv20": {
           "best_move": "Frustration",
-          "score": 46.0
+          "score": 52.0
         },
-        "Quilava_Lv22": {
+        "Bayleef_Lv22": {
           "best_move": "Frustration",
-          "score": 57.0
+          "score": 43.9
         },
         "Croconaw_Lv22": {
           "best_move": "Frustration",
-          "score": 39.5
+          "score": 12.5
         },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 6.6
         }
       },
       "variants_tested": 5,
@@ -1203,25 +1383,76 @@
       "tier": "A"
     },
     {
-      "species": "Aipom",
-      "evolved": "Aipom",
-      "score": 216.6,
+      "species": "Onix",
+      "evolved": "Onix",
+      "score": 169.0,
       "best_moveset": [
+        "Dig",
+        "Rock Throw",
         "Frustration",
-        "Thunderbolt",
-        "Fire Punch",
-        "Ice Punch"
+        "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Dig",
+            "Rock Throw",
             "Return",
-            "Thunderbolt",
-            "Fire Punch"
+            "Screech"
           ],
-          "score": 216.6
+          "score": 169.0
         },
+        {
+          "moves": [
+            "Dig",
+            "Rock Throw",
+            "Frustration",
+            "Return"
+          ],
+          "score": 157.0
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Dig",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Dig",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Rock Throw",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 3.4
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 4.4
+        },
+        "Quilava_Lv22": {
+          "best_move": "Rock Throw",
+          "score": 55.2
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Violet City (trade Bellsprout) (gift)",
+      "tier": "A"
+    },
+    {
+      "species": "Aipom",
+      "evolved": "Aipom",
+      "score": 168.5,
+      "best_moveset": [
+        "Frustration",
+        "Fire Punch",
+        "Ice Punch",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
         {
           "moves": [
             "Frustration",
@@ -1229,33 +1460,42 @@
             "Fire Punch",
             "Ice Punch"
           ],
-          "score": 215.0
+          "score": 168.5
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Fire Punch",
+            "Thunder Punch"
+          ],
+          "score": 168.5
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 48.0
+          "best_move": "Fire Punch",
+          "score": 54.0
         },
         "Magnemite_Lv18": {
           "best_move": "Fire Punch",
-          "score": 37.0
+          "score": 42.0
         },
         "Zubat_Lv20": {
           "best_move": "Frustration",
-          "score": 46.0
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 16.4
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 22.8
         },
         "Quilava_Lv22": {
           "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 28.6
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
+          "score": 22.3
         }
       },
       "variants_tested": 6,
@@ -1263,1194 +1503,13 @@
       "tier": "A"
     },
     {
-      "species": "Ekans",
-      "evolved": "Arbok",
-      "score": 216.3,
+      "species": "Eevee",
+      "evolved": "Eevee",
+      "score": 166.5,
       "best_moveset": [
         "Frustration",
-        "Bite",
-        "Dig",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Bite",
-            "Dig"
-          ],
-          "score": 206.9
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Bite",
-            "Leer"
-          ],
-          "score": 196.4
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Bite",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Dig",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 28.3
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 32",
-      "tier": "A"
-    },
-    {
-      "species": "Snubbull",
-      "evolved": "Snubbull",
-      "score": 212.0,
-      "best_moveset": [
-        "Frustration",
-        "Thunderbolt",
-        "Fire Punch",
-        "Ice Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Thunderbolt",
-            "Fire Punch"
-          ],
-          "score": 212.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Fire Punch",
-            "Ice Punch"
-          ],
-          "score": 212.0
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Punch",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 24.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "A"
-    },
-    {
-      "species": "Cyndaquil",
-      "evolved": "Quilava",
-      "score": 205.3,
-      "best_moveset": [
-        "Flamethrower",
-        "Fire Blast",
-        "Frustration",
-        "Dig"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Return",
-            "Dig"
-          ],
-          "score": 205.3
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Leer"
-          ],
-          "score": 205.3
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Fire Blast",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Blast",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Fire Blast",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Fire Blast",
-          "score": 17.3
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "A"
-    },
-    {
-      "species": "Pidgey",
-      "evolved": "Pidgeotto",
-      "score": 204.1,
-      "best_moveset": [
-        "Frustration",
-        "Gust",
-        "Return",
-        "Quick Attack"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Gust",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 16.1
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "Route 29",
-      "tier": "A"
-    },
-    {
-      "species": "Growlithe",
-      "evolved": "Growlithe",
-      "score": 198.8,
-      "best_moveset": [
-        "Flamethrower",
-        "Frustration",
-        "Leer",
-        "Dig"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Bite"
-          ],
-          "score": 196.2
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Return",
-            "Bite"
-          ],
-          "score": 196.2
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Flamethrower",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Flamethrower",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Flamethrower",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 10.8
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 35",
-      "tier": "B"
-    },
-    {
-      "species": "Sandshrew",
-      "evolved": "Sandslash",
-      "score": 196.2,
-      "best_moveset": [
-        "Frustration",
-        "Dig",
-        "Rollout",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Dig",
-            "Rollout"
-          ],
-          "score": 196.2
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Dig",
-            "Hyper Beam",
-            "Rollout"
-          ],
-          "score": 196.2
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Rollout",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Dig",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 8.2
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Union Cave",
-      "tier": "B"
-    },
-    {
-      "species": "Abra",
-      "evolved": "Kadabra",
-      "score": 192.6,
-      "best_moveset": [
-        "Psybeam",
-        "Fire Punch",
-        "Ice Punch",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psybeam",
-            "Fire Punch",
-            "Ice Punch",
-            "Return"
-          ],
-          "score": 192.6
-        },
-        {
-          "moves": [
-            "Psybeam",
-            "Fire Punch",
-            "Ice Punch",
-            "Headbutt"
-          ],
-          "score": 192.6
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Psybeam",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Punch",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Psybeam",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Psybeam",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Psybeam",
-          "score": 4.6
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "B"
-    },
-    {
-      "species": "Geodude",
-      "evolved": "Geodude",
-      "score": 189.7,
-      "best_moveset": [
-        "Rock Throw",
-        "Frustration",
-        "Dig",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Throw",
-            "Return",
-            "Dig",
-            "Flamethrower"
-          ],
-          "score": 189.7
-        },
-        {
-          "moves": [
-            "Rock Throw",
-            "Frustration",
-            "Return",
-            "Dig"
-          ],
-          "score": 189.7
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Rock Throw",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Dig",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Rock Throw",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Rock Throw",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 1.7
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 46",
-      "tier": "B"
-    },
-    {
-      "species": "Onix",
-      "evolved": "Onix",
-      "score": 189.2,
-      "best_moveset": [
-        "Rock Throw",
-        "Frustration",
-        "Dig",
-        "Screech"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Throw",
-            "Return",
-            "Dig",
-            "Screech"
-          ],
-          "score": 189.2
-        },
-        {
-          "moves": [
-            "Rock Throw",
-            "Dig",
-            "Headbutt",
-            "Screech"
-          ],
-          "score": 189.0
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Rock Throw",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Dig",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Rock Throw",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Rock Throw",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 1.2
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Union Cave",
-      "tier": "B"
-    },
-    {
-      "species": "Psyduck",
-      "evolved": "Psyduck",
-      "score": 188.2,
-      "best_moveset": [
-        "Ice Beam",
-        "Confusion",
-        "Frustration",
-        "Dig"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Tail Whip",
-            "Frustration",
-            "Dig"
-          ],
-          "score": 188.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Confusion",
-            "Frustration"
-          ],
-          "score": 173.9
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Confusion",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Dig",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 57.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "Frustration",
-          "score": 0.2
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park",
-      "tier": "B"
-    },
-    {
-      "species": "Machop",
-      "evolved": "Machop",
-      "score": 180.4,
-      "best_moveset": [
-        "Karate Chop",
-        "Frustration",
-        "Flamethrower",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Karate Chop",
-            "Frustration",
-            "Return",
-            "Fire Blast"
-          ],
-          "score": 164.5
-        },
-        {
-          "moves": [
-            "Karate Chop",
-            "Frustration",
-            "Fire Blast",
-            "Dig"
-          ],
-          "score": 164.5
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Flamethrower",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Karate Chop",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 49.4
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod Dept Store 5F (trade Drowzee) (gift)",
-      "tier": "B"
-    },
-    {
-      "species": "Jigglypuff",
-      "evolved": "Jigglypuff",
-      "score": 179.8,
-      "best_moveset": [
-        "Thunderbolt",
-        "Ice Beam",
-        "Fire Blast",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Fire Blast",
-            "Return"
-          ],
-          "score": 179.8
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Ice Beam",
-            "Frustration"
-          ],
-          "score": 179.4
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Fire Blast",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Blast",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 48.8
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "B"
-    },
-    {
-      "species": "Nidoran♂",
-      "evolved": "Nidorino",
-      "score": 176.7,
-      "best_moveset": [
-        "Thunderbolt",
-        "Ice Beam",
-        "Frustration",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Frustration",
-            "Double Kick"
-          ],
-          "score": 166.2
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Thunder",
-            "Frustration"
-          ],
-          "score": 161.3
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 45.7
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park",
-      "tier": "B"
-    },
-    {
-      "species": "Slowpoke",
-      "evolved": "Slowpoke",
-      "score": 169.6,
-      "best_moveset": [
-        "Ice Beam",
-        "Fire Blast",
-        "Frustration",
-        "Confusion"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Fire Blast",
-            "Return",
-            "Confusion"
-          ],
-          "score": 169.6
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Ice Beam",
-            "Frustration",
-            "Confusion"
-          ],
-          "score": 169.0
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Confusion",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Blast",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 38.6
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Slowpoke Well",
-      "tier": "B"
-    },
-    {
-      "species": "Nidoran♀",
-      "evolved": "Nidorina",
-      "score": 166.9,
-      "best_moveset": [
-        "Thunderbolt",
-        "Ice Beam",
-        "Frustration",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Thunder",
-            "Frustration"
-          ],
-          "score": 163.7
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Thunder",
-            "Return"
-          ],
-          "score": 163.7
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Thunderbolt",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 35.9
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "National Park",
-      "tier": "B"
-    },
-    {
-      "species": "Victreebel",
-      "evolved": "Victreebel",
-      "score": 164.1,
-      "best_moveset": [
-        "Frustration",
-        "Sleep Powder",
-        "Vine Whip",
-        "Stun Spore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Sleep Powder",
-            "Vine Whip",
-            "Stun Spore"
-          ],
-          "score": 164.1
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Vine Whip",
-            "Stun Spore"
-          ],
-          "score": 158.0
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Vine Whip",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 33.1
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31 (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Koffing",
-      "evolved": "Koffing",
-      "score": 160.5,
-      "best_moveset": [
-        "Flamethrower",
-        "Thunderbolt",
-        "Fire Blast",
-        "Sludge"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Fire Blast",
-            "Sludge",
-            "Frustration"
-          ],
-          "score": 160.5
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Fire Blast",
-            "Sludge",
-            "Return"
-          ],
-          "score": 160.5
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Fire Blast",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Blast",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Sludge",
-          "score": 29.5
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Burned Tower",
-      "tier": "B"
-    },
-    {
-      "species": "Ledyba",
-      "evolved": "Ledian",
-      "score": 160.1,
-      "best_moveset": [
-        "Ice Punch",
-        "Light Screen",
-        "Frustration",
-        "Dig"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Punch",
-            "Light Screen",
-            "Return",
-            "Dig"
-          ],
-          "score": 160.1
-        },
-        {
-          "moves": [
-            "Ice Punch",
-            "Light Screen",
-            "Reflect",
-            "Frustration"
-          ],
-          "score": 157.8
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Ice Punch",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Dig",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Ice Punch",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 29.1
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30",
-      "tier": "B"
-    },
-    {
-      "species": "Exeggcute",
-      "evolved": "Exeggcute",
-      "score": 159.8,
-      "best_moveset": [
-        "Confusion",
-        "Leech Seed",
-        "Hypnosis",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Confusion",
-            "Leech Seed",
-            "Hypnosis",
-            "Return"
-          ],
-          "score": 159.8
-        },
-        {
-          "moves": [
-            "Confusion",
-            "Leech Seed",
-            "Reflect",
-            "Hypnosis"
-          ],
-          "score": 155.9
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Confusion",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Confusion",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Confusion",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Confusion",
-          "score": 28.8
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29 (headbutt)",
-      "tier": "B"
-    },
-    {
-      "species": "Togepi",
-      "evolved": "Togepi",
-      "score": 155.6,
-      "best_moveset": [
-        "Flamethrower",
-        "Fire Blast",
-        "Frustration",
-        "Charm"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Return",
-            "Charm"
-          ],
-          "score": 155.6
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration",
-            "Growl"
-          ],
-          "score": 155.6
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Fire Blast",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Fire Blast",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Fire Blast",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 24.6
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Violet City (Elm's Aide, Mystery Egg) (gift)",
-      "tier": "B"
-    },
-    {
-      "species": "Goldeen",
-      "evolved": "Goldeen",
-      "score": 154.0,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Peck",
+        "Mud-Slap",
+        "Growl",
         "Tail Whip"
       ],
       "alt_movesets": [
@@ -2458,576 +1517,475 @@
           "moves": [
             "Frustration",
             "Return",
-            "Ice Beam",
+            "Mud-Slap",
             "Tail Whip"
           ],
-          "score": 154.0
+          "score": 166.5
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Ice Beam",
-            "Peck"
-          ],
-          "score": 145.0
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 23.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30 (old_rod)",
-      "tier": "B"
-    },
-    {
-      "species": "Chikorita",
-      "evolved": "Bayleef",
-      "score": 153.3,
-      "best_moveset": [
-        "Razor Leaf",
-        "Frustration",
-        "Reflect",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Razor Leaf",
-            "Frustration",
-            "Reflect",
-            "Rock Smash"
-          ],
-          "score": 149.6
-        },
-        {
-          "moves": [
-            "Razor Leaf",
-            "Return",
-            "Reflect",
-            "Rock Smash"
-          ],
-          "score": 149.6
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Razor Leaf",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Razor Leaf",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 22.3
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "B"
-    },
-    {
-      "species": "Vileplume",
-      "evolved": "Vileplume",
-      "score": 149.6,
-      "best_moveset": [
-        "Frustration",
-        "Sleep Powder",
-        "Stun Spore",
-        "Absorb"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Sleep Powder",
-            "Stun Spore",
-            "Absorb"
-          ],
-          "score": 149.6
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Stun Spore",
-            "Absorb"
-          ],
-          "score": 144.2
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Absorb",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 18.6
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ilex Forest (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Caterpie",
-      "evolved": "Butterfree",
-      "score": 149.3,
-      "best_moveset": [
-        "Confusion",
-        "Sleep Powder",
-        "Stun Spore",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Confusion",
-            "Sleep Powder",
-            "Stun Spore",
-            "Return"
-          ],
-          "score": 149.3
-        },
-        {
-          "moves": [
-            "Confusion",
-            "Sleep Powder",
-            "Frustration",
-            "Return"
-          ],
-          "score": 148.3
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Confusion",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Confusion",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Confusion",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 18.3
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30",
-      "tier": "B"
-    },
-    {
-      "species": "Bellossom",
-      "evolved": "Bellossom",
-      "score": 149.0,
-      "best_moveset": [
-        "Frustration",
-        "Sleep Powder",
-        "Stun Spore",
-        "Absorb"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Sleep Powder",
-            "Stun Spore",
-            "Absorb"
-          ],
-          "score": 149.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Stun Spore",
-            "Absorb"
-          ],
-          "score": 143.0
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Absorb",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 18.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ilex Forest (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Gastly",
-      "evolved": "Gastly",
-      "score": 146.3,
-      "best_moveset": [
-        "Thunderbolt",
-        "Hypnosis",
-        "Frustration",
-        "Lick"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Hypnosis",
-            "Frustration"
-          ],
-          "score": 146.3
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Hypnosis",
-            "Return"
-          ],
-          "score": 146.3
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Thunderbolt",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Thunderbolt",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Thunderbolt",
-          "score": 15.3
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31",
-      "tier": "B"
-    },
-    {
-      "species": "Krabby",
-      "evolved": "Krabby",
-      "score": 145.5,
-      "best_moveset": [
-        "Frustration",
-        "Ice Beam",
-        "Leer",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Leer"
-          ],
-          "score": 145.5
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Beam",
-            "Rock Smash"
-          ],
-          "score": 140.6
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 14.5
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "New Bark Town (old_rod)",
-      "tier": "B"
-    },
-    {
-      "species": "Sunflora",
-      "evolved": "Sunflora",
-      "score": 144.7,
-      "best_moveset": [
-        "Mega Drain",
-        "Frustration",
-        "Return",
-        "Hyper Beam"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Mega Drain",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Mega Drain",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 13.7
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "National Park (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Phanpy",
-      "evolved": "Phanpy",
-      "score": 144.5,
-      "best_moveset": [
-        "Frustration",
-        "Rollout",
-        "Growl",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Rollout",
-            "Growl",
-            "Rock Smash"
-          ],
-          "score": 144.5
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Rollout",
+            "Mud-Slap",
             "Growl"
           ],
-          "score": 143.6
+          "score": 160.3
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
-          "best_move": "Rollout",
-          "score": 48.0
+          "best_move": "Mud-Slap",
+          "score": 54.0
         },
         "Magnemite_Lv18": {
-          "best_move": "Rock Smash",
-          "score": 37.0
+          "best_move": "Mud-Slap",
+          "score": 42.0
         },
         "Zubat_Lv20": {
           "best_move": "Frustration",
-          "score": 46.0
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 15.2
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 20.4
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 19.9
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift)",
+      "tier": "A"
+    },
+    {
+      "species": "Cubone",
+      "evolved": "Cubone",
+      "score": 165.8,
+      "best_moveset": [
+        "Bone Club",
+        "Fire Blast",
+        "Thunder Punch",
+        "Blizzard"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Bone Club",
+            "Fire Blast",
+            "Blizzard",
+            "Frustration"
+          ],
+          "score": 164.4
+        },
+        {
+          "moves": [
+            "Bone Club",
+            "Fire Blast",
+            "Blizzard",
+            "Return"
+          ],
+          "score": 164.4
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Bone Club",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Bone Club",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Blizzard",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 10.7
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Thunder Punch",
+          "score": 13.1
+        },
+        "Quilava_Lv22": {
+          "best_move": "Bone Club",
+          "score": 29.6
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Game Corner (800 coins) (gift)",
+      "tier": "A"
+    },
+    {
+      "species": "Geodude",
+      "evolved": "Geodude",
+      "score": 164.1,
+      "best_moveset": [
+        "Dig",
+        "Rock Throw",
+        "Frustration",
+        "Fire Blast"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Dig",
+            "Rock Throw",
+            "Return",
+            "Fire Blast"
+          ],
+          "score": 164.1
+        },
+        {
+          "moves": [
+            "Dig",
+            "Rock Throw",
+            "Frustration",
+            "Return"
+          ],
+          "score": 164.1
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Dig",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Dig",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Rock Throw",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 2.7
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 3.6
+        },
+        "Quilava_Lv22": {
+          "best_move": "Rock Throw",
+          "score": 41.9
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 46",
+      "tier": "A"
+    },
+    {
+      "species": "Magikarp",
+      "evolved": "Gyarados",
+      "score": 162.8,
+      "best_moveset": [
+        "Frustration",
+        "Fire Blast",
+        "Blizzard",
+        "Thunder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Fire Blast",
+            "Thunder"
+          ],
+          "score": 162.8
+        },
+        {
+          "moves": [
+            "Return",
+            "Fire Blast",
+            "Blizzard",
+            "Thunder"
+          ],
+          "score": 162.8
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 10.4
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Thunder",
+          "score": 14.2
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 19.6
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "New Bark Town (old_rod)",
+      "tier": "A"
+    },
+    {
+      "species": "Jigglypuff",
+      "evolved": "Jigglypuff",
+      "score": 162.1,
+      "best_moveset": [
+        "Fire Blast",
+        "Frustration",
+        "Sing",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Ice Punch",
+            "Thunder"
+          ],
+          "score": 159.7
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Thunder Punch",
+            "Blizzard"
+          ],
+          "score": 159.4
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 12.9
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Thunder Punch",
+          "score": 15.8
         },
         "Quilava_Lv22": {
           "best_move": "Frustration",
           "score": 13.5
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
         }
       },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "B"
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "A"
     },
     {
-      "species": "Drowzee",
-      "evolved": "Drowzee",
-      "score": 143.7,
+      "species": "Exeggcute",
+      "evolved": "Exeggcute",
+      "score": 159.2,
       "best_moveset": [
         "Confusion",
-        "Fire Punch",
-        "Ice Punch",
+        "Reflect",
+        "Leech Seed",
         "Hypnosis"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Confusion",
-            "Fire Punch",
-            "Ice Punch",
+            "Reflect",
+            "Leech Seed",
             "Frustration"
           ],
-          "score": 141.7
+          "score": 153.0
         },
         {
           "moves": [
             "Confusion",
-            "Fire Punch",
-            "Ice Punch",
+            "Reflect",
+            "Leech Seed",
             "Return"
           ],
-          "score": 141.7
+          "score": 153.0
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
           "best_move": "Confusion",
-          "score": 48.0
+          "score": 54.0
         },
         "Magnemite_Lv18": {
-          "best_move": "Fire Punch",
-          "score": 37.0
+          "best_move": "Confusion",
+          "score": 42.0
         },
         "Zubat_Lv20": {
           "best_move": "Confusion",
-          "score": 46.0
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Confusion",
+          "score": 13.8
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Confusion",
+          "score": 11.8
         },
         "Quilava_Lv22": {
           "best_move": "Confusion",
-          "score": 12.7
+          "score": 7.9
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29 (headbutt)",
+      "tier": "A"
+    },
+    {
+      "species": "Phanpy",
+      "evolved": "Phanpy",
+      "score": 156.4,
+      "best_moveset": [
+        "Frustration",
+        "Mud-Slap",
+        "Rollout",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Growl"
+          ],
+          "score": 156.4
         },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Rollout"
+          ],
+          "score": 155.2
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Mud-Slap",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Mud-Slap",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
         },
         "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Frustration",
+          "score": 5.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 6.6
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 13.6
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
+      "tier": "A"
+    },
+    {
+      "species": "Snubbull",
+      "evolved": "Snubbull",
+      "score": 155.9,
+      "best_moveset": [
+        "Frustration",
+        "Ice Punch",
+        "Fire Punch",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Ice Punch",
+            "Fire Punch"
+          ],
+          "score": 155.9
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Fire Punch",
+            "Thunder Punch"
+          ],
+          "score": 155.9
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Ice Punch",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Punch",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 6.5
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 8.5
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 8.6
         }
       },
       "variants_tested": 6,
       "first_route": "Route 34",
-      "tier": "B"
+      "tier": "A"
     },
     {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 140.1,
+      "species": "Victreebel",
+      "evolved": "Victreebel",
+      "score": 155.5,
       "best_moveset": [
         "Frustration",
         "Sleep Powder",
@@ -3037,12 +1995,1194 @@
       "alt_movesets": [
         {
           "moves": [
+            "Frustration",
             "Return",
             "Sleep Powder",
+            "Vine Whip"
+          ],
+          "score": 152.5
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
             "Vine Whip",
             "Stun Spore"
           ],
-          "score": 140.1
+          "score": 142.1
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Vine Whip",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Frustration",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 12.9
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Vine Whip",
+          "score": 7.2
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 2.4
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 31 (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Spearow",
+      "evolved": "Fearow",
+      "score": 150.4,
+      "best_moveset": [
+        "Frustration",
+        "Peck",
+        "Mud-Slap",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Peck",
+            "Mud-Slap"
+          ],
+          "score": 150.4
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Peck",
+            "Leer"
+          ],
+          "score": 96.0
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Peck",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Mud-Slap",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Frustration",
+          "score": 3.1
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 1.9
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 2.1
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
+      "tier": "A"
+    },
+    {
+      "species": "Machop",
+      "evolved": "Machop",
+      "score": 148.2,
+      "best_moveset": [
+        "Karate Chop",
+        "Frustration",
+        "Dig",
+        "Fire Blast"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Karate Chop",
+            "Return",
+            "Dig",
+            "Fire Blast"
+          ],
+          "score": 148.2
+        },
+        {
+          "moves": [
+            "Karate Chop",
+            "Frustration",
+            "Return",
+            "Dig"
+          ],
+          "score": 148.2
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Dig",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Karate Chop",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 0.2
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 0.2
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 0.2
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift)",
+      "tier": "A"
+    },
+    {
+      "species": "Togepi",
+      "evolved": "Togepi",
+      "score": 148.2,
+      "best_moveset": [
+        "Fire Blast",
+        "Frustration",
+        "Charm",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Return",
+            "Charm"
+          ],
+          "score": 148.2
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Return",
+            "Growl"
+          ],
+          "score": 148.2
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 52.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "Fire Blast",
+          "score": 0.3
+        },
+        "Croconaw_Lv22": {
+          "best_move": "Frustration",
+          "score": 0.2
+        },
+        "Quilava_Lv22": {
+          "best_move": "Frustration",
+          "score": 0.2
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Violet City Pokemon Center (Elm's aide, after Falkner) (gift)",
+      "tier": "A"
+    },
+    {
+      "species": "Koffing",
+      "evolved": "Koffing",
+      "score": 144.1,
+      "best_moveset": [
+        "Fire Blast",
+        "Sludge",
+        "Thunder",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Sludge",
+            "Thunder",
+            "Return"
+          ],
+          "score": 144.1
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Sludge",
+            "Thunder",
+            "Rollout"
+          ],
+          "score": 144.1
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Fire Blast",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Thunder",
+          "score": 48.1
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Burned Tower",
+      "tier": "A"
+    },
+    {
+      "species": "Paras",
+      "evolved": "Paras",
+      "score": 122.8,
+      "best_moveset": [
+        "Frustration",
+        "Dig",
+        "Stun Spore",
+        "Poison Powder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Dig",
+            "Stun Spore"
+          ],
+          "score": 122.8
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Dig",
+            "Poison Powder"
+          ],
+          "score": 113.3
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Dig",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Dig",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 26.8
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest",
+      "tier": "B"
+    },
+    {
+      "species": "Hoothoot",
+      "evolved": "Noctowl",
+      "score": 114.7,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Hypnosis",
+        "Peck"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Reflect",
+            "Hypnosis",
+            "Peck"
+          ],
+          "score": 95.5
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Reflect",
+            "Peck"
+          ],
+          "score": 95.5
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Peck",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Frustration",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 18.7
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29",
+      "tier": "B"
+    },
+    {
+      "species": "Totodile",
+      "evolved": "Croconaw",
+      "score": 103.6,
+      "best_moveset": [
+        "Ice Punch",
+        "Frustration",
+        "Dig",
+        "Bite"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Return",
+            "Dig",
+            "Bite"
+          ],
+          "score": 103.6
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Frustration",
+            "Dig"
+          ],
+          "score": 92.6
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Bite",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Dig",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Ice Punch",
+          "score": 7.6
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Starter",
+      "tier": "B"
+    },
+    {
+      "species": "Vileplume",
+      "evolved": "Vileplume",
+      "score": 103.1,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Stun Spore",
+        "Absorb"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Sleep Powder",
+            "Absorb"
+          ],
+          "score": 84.0
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Absorb",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Frustration",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Frustration",
+          "score": 7.1
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Drowzee",
+      "evolved": "Drowzee",
+      "score": 98.5,
+      "best_moveset": [
+        "Hypnosis",
+        "Fire Punch",
+        "Thunder Punch",
+        "Confusion"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Fire Punch",
+            "Thunder Punch",
+            "Confusion"
+          ],
+          "score": 86.2
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Fire Punch",
+            "Confusion",
+            "Frustration"
+          ],
+          "score": 86.2
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Confusion",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Punch",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Thunder Punch",
+          "score": 2.5
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "B"
+    },
+    {
+      "species": "Nidoran F",
+      "evolved": "Nidorina",
+      "score": 98.4,
+      "best_moveset": [
+        "Blizzard",
+        "Thunder",
+        "Frustration",
+        "Mud-Slap"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Thunder",
+            "Return",
+            "Mud-Slap"
+          ],
+          "score": 98.4
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Thunder",
+            "Frustration",
+            "Double Kick"
+          ],
+          "score": 82.9
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Blizzard",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Mud-Slap",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "Blizzard",
+          "score": 2.4
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "National Park",
+      "tier": "B"
+    },
+    {
+      "species": "Zubat",
+      "evolved": "Golbat",
+      "score": 96.0,
+      "best_moveset": [
+        "Frustration",
+        "Bite",
+        "Screech",
+        "Confuse Ray"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Bite",
+            "Screech"
+          ],
+          "score": 96.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Bite",
+            "Confuse Ray"
+          ],
+          "score": 76.4
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Bite",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Frustration",
+          "score": 42.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "B"
+    },
+    {
+      "species": "Nidoran M",
+      "evolved": "Nidorino",
+      "score": 92.1,
+      "best_moveset": [
+        "Blizzard",
+        "Thunder",
+        "Frustration",
+        "Mud-Slap"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Thunder",
+            "Return",
+            "Mud-Slap"
+          ],
+          "score": 92.1
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Thunder",
+            "Frustration",
+            "Leer"
+          ],
+          "score": 80.0
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Blizzard",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Mud-Slap",
+          "score": 38.1
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park",
+      "tier": "B"
+    },
+    {
+      "species": "Sunflora",
+      "evolved": "Sunflora",
+      "score": 88.0,
+      "best_moveset": [
+        "Mega Drain",
+        "Frustration",
+        "Sunny Day",
+        "Flash"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Mega Drain",
+            "Frustration",
+            "Return",
+            "Sunny Day"
+          ],
+          "score": 88.0
+        },
+        {
+          "moves": [
+            "Mega Drain",
+            "Frustration",
+            "Return",
+            "Flash"
+          ],
+          "score": 88.0
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Mega Drain",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Mega Drain",
+          "score": 34.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "National Park (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Pidgey",
+      "evolved": "Pidgeotto",
+      "score": 84.3,
+      "best_moveset": [
+        "Frustration",
+        "Gust",
+        "Mud-Slap",
+        "Sand Attack"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Gust",
+            "Mud-Slap"
+          ],
+          "score": 84.3
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Sand Attack"
+          ],
+          "score": 84.3
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Gust",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Mud-Slap",
+          "score": 30.3
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29",
+      "tier": "C"
+    },
+    {
+      "species": "Slowpoke",
+      "evolved": "Slowpoke",
+      "score": 82.5,
+      "best_moveset": [
+        "Fire Blast",
+        "Frustration",
+        "Confusion",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Frustration",
+            "Confusion",
+            "Dig"
+          ],
+          "score": 81.1
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Return",
+            "Confusion",
+            "Dig"
+          ],
+          "score": 81.1
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Confusion",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Fire Blast",
+          "score": 28.5
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Slowpoke Well",
+      "tier": "C"
+    },
+    {
+      "species": "Ledyba",
+      "evolved": "Ledian",
+      "score": 79.3,
+      "best_moveset": [
+        "Ice Punch",
+        "Thunder Punch",
+        "Reflect",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Thunder Punch",
+            "Light Screen",
+            "Frustration"
+          ],
+          "score": 72.9
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Thunder Punch",
+            "Light Screen",
+            "Return"
+          ],
+          "score": 72.9
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Ice Punch",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Ice Punch",
+          "score": 25.3
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "C"
+    },
+    {
+      "species": "Bellossom",
+      "evolved": "Bellossom",
+      "score": 78.8,
+      "best_moveset": [
+        "Frustration",
+        "Return",
+        "Stun Spore",
+        "Absorb"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Sleep Powder",
+            "Absorb"
+          ],
+          "score": 57.8
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Absorb",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Frustration",
+          "score": 24.8
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Psyduck",
+      "evolved": "Psyduck",
+      "score": 76.0,
+      "best_moveset": [
+        "Ice Punch",
+        "Tail Whip",
+        "Frustration",
+        "Dig"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Confusion",
+            "Frustration",
+            "Dig"
+          ],
+          "score": 73.3
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Confusion",
+            "Dig"
+          ],
+          "score": 73.3
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Ice Punch",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Dig",
+          "score": 22.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Ilex Forest",
+      "tier": "C"
+    },
+    {
+      "species": "Krabby",
+      "evolved": "Krabby",
+      "score": 75.0,
+      "best_moveset": [
+        "Frustration",
+        "Mud-Slap",
+        "Leer",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Leer"
+          ],
+          "score": 75.0
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mud-Slap",
+            "Attract"
+          ],
+          "score": 67.7
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Mud-Slap",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Mud-Slap",
+          "score": 21.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (old_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 73.2,
+      "best_moveset": [
+        "Frustration",
+        "Sleep Powder",
+        "Vine Whip",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Vine Whip",
+            "Stun Spore"
+          ],
+          "score": 69.0
         },
         {
           "moves": [
@@ -3051,184 +3191,203 @@
             "Sleep Powder",
             "Vine Whip"
           ],
-          "score": 138.1
+          "score": 62.9
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
           "best_move": "Vine Whip",
-          "score": 48.0
+          "score": 54.0
         },
         "Magnemite_Lv18": {
           "best_move": "Frustration",
-          "score": 37.0
+          "score": 19.2
         },
         "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
+          "best_move": "",
+          "score": 0.0
         },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 9.1
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Croconaw_Lv22": {
           "best_move": "",
           "score": 0.0
         },
-        "Bayleef_Lv22": {
+        "Quilava_Lv22": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 31",
-      "tier": "B"
+      "tier": "C"
     },
     {
       "species": "Venonat",
       "evolved": "Venonat",
-      "score": 137.1,
+      "score": 68.5,
       "best_moveset": [
         "Frustration",
         "Confusion",
-        "Return",
-        "Tackle"
-      ],
-      "alt_movesets": [],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Confusion",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Frustration",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "Frustration",
-          "score": 6.1
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 1,
-      "first_route": "Ilex Forest",
-      "tier": "B"
-    },
-    {
-      "species": "Poliwag",
-      "evolved": "Poliwag",
-      "score": 132.4,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
-        "Water Gun",
-        "Hypnosis"
+        "Poison Powder",
+        "Attract"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Blizzard",
             "Frustration",
-            "Water Gun"
+            "Return",
+            "Confusion",
+            "Poison Powder"
           ],
-          "score": 116.2
+          "score": 68.5
         },
         {
           "moves": [
-            "Ice Beam",
-            "Blizzard",
+            "Frustration",
             "Return",
-            "Water Gun"
+            "Confusion",
+            "Attract"
           ],
-          "score": 116.2
+          "score": 68.5
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 48.0
+          "best_move": "Confusion",
+          "score": 54.0
         },
         "Magnemite_Lv18": {
-          "best_move": "Water Gun",
-          "score": 37.0
+          "best_move": "Frustration",
+          "score": 14.5
         },
         "Zubat_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 46.0
+          "best_move": "",
+          "score": 0.0
         },
-        "Quilava_Lv22": {
-          "best_move": "Water Gun",
-          "score": 1.4
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
         },
         "Croconaw_Lv22": {
           "best_move": "",
           "score": 0.0
         },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Ilex Forest",
+      "tier": "C"
+    },
+    {
+      "species": "Caterpie",
+      "evolved": "Butterfree",
+      "score": 66.9,
+      "best_moveset": [
+        "Confusion",
+        "Sleep Powder",
+        "Poison Powder",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Confusion",
+            "Sleep Powder",
+            "Poison Powder",
+            "Return"
+          ],
+          "score": 66.9
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Sleep Powder",
+            "Stun Spore",
+            "Frustration"
+          ],
+          "score": 66.1
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Confusion",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Frustration",
+          "score": 12.9
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
         "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 5,
       "first_route": "Route 30",
-      "tier": "B"
+      "tier": "C"
     },
     {
-      "species": "Oddish",
-      "evolved": "Gloom",
-      "score": 131.0,
+      "species": "Goldeen",
+      "evolved": "Goldeen",
+      "score": 61.8,
       "best_moveset": [
         "Frustration",
-        "Sleep Powder",
-        "Stun Spore",
-        "Absorb"
+        "Blizzard",
+        "Peck",
+        "Tail Whip"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Frustration",
             "Return",
-            "Sleep Powder",
-            "Stun Spore",
-            "Absorb"
+            "Blizzard",
+            "Tail Whip"
           ],
-          "score": 131.0
+          "score": 61.8
         },
         {
           "moves": [
             "Frustration",
             "Return",
-            "Stun Spore",
-            "Absorb"
+            "Blizzard",
+            "Peck"
           ],
-          "score": 111.4
+          "score": 59.2
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
-          "best_move": "Absorb",
-          "score": 48.0
+          "best_move": "Blizzard",
+          "score": 54.0
         },
         "Magnemite_Lv18": {
           "best_move": "Frustration",
-          "score": 37.0
+          "score": 7.8
         },
         "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 46.0
+          "best_move": "",
+          "score": 0.0
         },
-        "Quilava_Lv22": {
+        "Bayleef_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -3236,119 +3395,59 @@
           "best_move": "",
           "score": 0.0
         },
-        "Bayleef_Lv22": {
+        "Quilava_Lv22": {
           "best_move": "",
           "score": 0.0
         }
       },
       "variants_tested": 5,
-      "first_route": "Ilex Forest",
-      "tier": "B"
-    },
-    {
-      "species": "Tentacool",
-      "evolved": "Tentacool",
-      "score": 130.1,
-      "best_moveset": [
-        "Ice Beam",
-        "Frustration",
-        "Acid",
-        "Blizzard"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Return",
-            "Acid"
-          ],
-          "score": 130.1
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Return"
-          ],
-          "score": 130.1
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 48.0
-        },
-        "Magnemite_Lv18": {
-          "best_move": "Ice Beam",
-          "score": 37.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "Ice Beam",
-          "score": 45.1
-        },
-        "Quilava_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 32 (old_rod)",
-      "tier": "B"
+      "first_route": "Dark Cave (old_rod)",
+      "tier": "C"
     },
     {
       "species": "Pineco",
       "evolved": "Pineco",
-      "score": 116.6,
+      "score": 59.0,
       "best_moveset": [
         "Frustration",
         "Rollout",
-        "Rock Smash",
-        "Return"
+        "Attract",
+        "Rock Smash"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Headbutt",
-            "Take Down",
+            "Frustration",
+            "Return",
             "Rollout",
-            "Rock Smash"
+            "Attract"
           ],
-          "score": 109.1
+          "score": 59.0
         },
         {
           "moves": [
-            "Take Down",
+            "Frustration",
+            "Return",
             "Rollout",
-            "Tackle",
             "Rock Smash"
           ],
-          "score": 109.1
+          "score": 59.0
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
           "best_move": "Rollout",
-          "score": 48.0
+          "score": 54.0
         },
         "Magnemite_Lv18": {
           "best_move": "Frustration",
-          "score": 37.0
+          "score": 5.0
         },
         "Zubat_Lv20": {
-          "best_move": "Frustration",
-          "score": 31.6
+          "best_move": "",
+          "score": 0.0
         },
-        "Quilava_Lv22": {
+        "Bayleef_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -3356,7 +3455,7 @@
           "best_move": "",
           "score": 0.0
         },
-        "Bayleef_Lv22": {
+        "Quilava_Lv22": {
           "best_move": "",
           "score": 0.0
         }
@@ -3366,39 +3465,210 @@
       "tier": "C"
     },
     {
-      "species": "Spinarak",
-      "evolved": "Ariados",
-      "score": 39.5,
+      "species": "Tentacool",
+      "evolved": "Tentacool",
+      "score": 56.3,
+      "best_moveset": [
+        "Blizzard",
+        "Frustration",
+        "Acid",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Frustration",
+            "Return",
+            "Acid"
+          ],
+          "score": 56.3
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Return",
+            "Acid",
+            "Attract"
+          ],
+          "score": 56.3
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Blizzard",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Blizzard",
+          "score": 2.3
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (old_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Poliwag",
+      "evolved": "Poliwag",
+      "score": 56.2,
+      "best_moveset": [
+        "Blizzard",
+        "Frustration",
+        "Water Gun",
+        "Hypnosis"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Return",
+            "Water Gun",
+            "Hypnosis"
+          ],
+          "score": 56.2
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Frustration",
+            "Return",
+            "Water Gun"
+          ],
+          "score": 55.7
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Blizzard",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Water Gun",
+          "score": 2.2
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "C"
+    },
+    {
+      "species": "Gastly",
+      "evolved": "Gastly",
+      "score": 54.5,
+      "best_moveset": [
+        "Thunder",
+        "Hypnosis",
+        "Frustration",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunder",
+            "Hypnosis",
+            "Frustration",
+            "Lick"
+          ],
+          "score": 54.5
+        },
+        {
+          "moves": [
+            "Thunder",
+            "Hypnosis",
+            "Return",
+            "Lick"
+          ],
+          "score": 54.5
+        }
+      ],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Thunder",
+          "score": 54.0
+        },
+        "Magnemite_Lv18": {
+          "best_move": "Thunder",
+          "score": 0.5
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 31",
+      "tier": "C"
+    },
+    {
+      "species": "Oddish",
+      "evolved": "Gloom",
+      "score": 53.5,
       "best_moveset": [
         "Frustration",
-        "Dig",
-        "Poison Sting",
-        "Night Shade"
+        "Return",
+        "Stun Spore",
+        "Absorb"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
             "Return",
-            "Dig",
-            "Night Shade"
+            "Sleep Powder",
+            "Absorb"
           ],
-          "score": 39.5
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Poison Sting",
-            "Night Shade"
-          ],
-          "score": 39.5
+          "score": 40.2
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
-          "best_move": "Night Shade",
-          "score": 39.5
+          "best_move": "Absorb",
+          "score": 53.5
         },
         "Magnemite_Lv18": {
           "best_move": "",
@@ -3408,7 +3678,7 @@
           "best_move": "",
           "score": 0.0
         },
-        "Quilava_Lv22": {
+        "Bayleef_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -3416,22 +3686,61 @@
           "best_move": "",
           "score": 0.0
         },
-        "Bayleef_Lv22": {
+        "Quilava_Lv22": {
           "best_move": "",
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 30",
+      "variants_tested": 5,
+      "first_route": "Ilex Forest",
+      "tier": "C"
+    },
+    {
+      "species": "Wobbuffet",
+      "evolved": "Wobbuffet",
+      "score": 38.3,
+      "best_moveset": [
+        "Mirror Coat",
+        "Counter"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Haunter_Lv20": {
+          "best_move": "Mirror Coat",
+          "score": 38.3
+        },
+        "Magnemite_Lv18": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Zubat_Lv20": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Bayleef_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Croconaw_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Quilava_Lv22": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Goldenrod Game Corner (1500 coins) (gift)",
       "tier": "F"
     },
     {
       "species": "Heracross",
       "evolved": "Heracross",
-      "score": 34.7,
+      "score": 22.0,
       "best_moveset": [
         "Frustration",
-        "Rock Smash",
+        "Return",
         "Leer",
         "Fury Cutter"
       ],
@@ -3440,25 +3749,16 @@
           "moves": [
             "Frustration",
             "Return",
-            "Leer",
-            "Fury Cutter"
-          ],
-          "score": 34.7
-        },
-        {
-          "moves": [
-            "Return",
             "Rock Smash",
-            "Leer",
             "Fury Cutter"
           ],
-          "score": 34.7
+          "score": 14.7
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
           "best_move": "Fury Cutter",
-          "score": 34.7
+          "score": 22.0
         },
         "Magnemite_Lv18": {
           "best_move": "",
@@ -3468,7 +3768,7 @@
           "best_move": "",
           "score": 0.0
         },
-        "Quilava_Lv22": {
+        "Bayleef_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -3476,7 +3776,7 @@
           "best_move": "",
           "score": 0.0
         },
-        "Bayleef_Lv22": {
+        "Quilava_Lv22": {
           "best_move": "",
           "score": 0.0
         }
@@ -3486,99 +3786,39 @@
       "tier": "F"
     },
     {
-      "species": "Paras",
-      "evolved": "Paras",
-      "score": 24.1,
-      "best_moveset": [
-        "Frustration",
-        "Dig",
-        "Stun Spore",
-        "Leech Life"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Stun Spore",
-            "Leech Life"
-          ],
-          "score": 24.1
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Dig",
-            "Leech Life"
-          ],
-          "score": 18.1
-        }
-      ],
-      "per_boss_mon": {
-        "Haunter_Lv20": {
-          "best_move": "Leech Life",
-          "score": 24.1
-        },
-        "Magnemite_Lv18": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Zubat_Lv20": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Quilava_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Croconaw_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Bayleef_Lv22": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Ilex Forest",
-      "tier": "F"
-    },
-    {
       "species": "Weedle",
       "evolved": "Beedrill",
-      "score": 22.5,
+      "score": 16.7,
       "best_moveset": [
         "Frustration",
         "Twineedle",
-        "Poison Sting",
-        "Return"
+        "Focus Energy",
+        "Attract"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Frustration",
-            "Hyper Beam",
+            "Return",
             "Twineedle",
-            "Poison Sting"
+            "Focus Energy"
           ],
-          "score": 22.5
+          "score": 16.7
         },
         {
           "moves": [
+            "Frustration",
             "Return",
-            "Hyper Beam",
             "Twineedle",
-            "Poison Sting"
+            "Attract"
           ],
-          "score": 22.5
+          "score": 16.7
         }
       ],
       "per_boss_mon": {
         "Haunter_Lv20": {
           "best_move": "Twineedle",
-          "score": 22.5
+          "score": 16.7
         },
         "Magnemite_Lv18": {
           "best_move": "",
@@ -3588,7 +3828,7 @@
           "best_move": "",
           "score": 0.0
         },
-        "Quilava_Lv22": {
+        "Bayleef_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -3596,30 +3836,49 @@
           "best_move": "",
           "score": 0.0
         },
-        "Bayleef_Lv22": {
+        "Quilava_Lv22": {
           "best_move": "",
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 30",
       "tier": "F"
     },
     {
       "species": "Sunkern",
       "evolved": "Sunkern",
-      "score": 22.5,
+      "score": 14.3,
       "best_moveset": [
         "Frustration",
         "Mega Drain",
-        "Return",
-        "Cut"
+        "Sunny Day",
+        "Flash"
       ],
-      "alt_movesets": [],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mega Drain",
+            "Sunny Day"
+          ],
+          "score": 14.3
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Mega Drain",
+            "Flash"
+          ],
+          "score": 14.3
+        }
+      ],
       "per_boss_mon": {
         "Haunter_Lv20": {
           "best_move": "Mega Drain",
-          "score": 22.5
+          "score": 14.3
         },
         "Magnemite_Lv18": {
           "best_move": "",
@@ -3629,7 +3888,7 @@
           "best_move": "",
           "score": 0.0
         },
-        "Quilava_Lv22": {
+        "Bayleef_Lv22": {
           "best_move": "",
           "score": 0.0
         },
@@ -3637,12 +3896,12 @@
           "best_move": "",
           "score": 0.0
         },
-        "Bayleef_Lv22": {
+        "Quilava_Lv22": {
           "best_move": "",
           "score": 0.0
         }
       },
-      "variants_tested": 1,
+      "variants_tested": 5,
       "first_route": "National Park",
       "tier": "F"
     }
@@ -3650,45 +3909,93 @@
   "team_cores": [
     {
       "species": [
-        "Flareon",
+        "Arcanine",
         "Exeggutor"
       ],
       "evolved": [
-        "Flareon",
+        "Arcanine",
         "Exeggutor"
       ],
-      "core_score": 316.0,
-      "combined_coverage": 306.0,
+      "core_score": 354.0,
+      "combined_coverage": 344.0,
       "switch_safety": 10,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Magikarp",
-        "Nidoqueen"
+        "Exeggutor",
+        "Flareon"
       ],
       "evolved": [
-        "Gyarados",
-        "Nidoqueen"
+        "Exeggutor",
+        "Flareon"
       ],
-      "core_score": 314.0,
-      "combined_coverage": 306.0,
+      "core_score": 354.0,
+      "combined_coverage": 344.0,
+      "switch_safety": 10,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Exeggutor",
+        "Weezing"
+      ],
+      "evolved": [
+        "Exeggutor",
+        "Weezing"
+      ],
+      "core_score": 352.0,
+      "combined_coverage": 344.0,
       "switch_safety": 8,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Magikarp",
-        "Exeggutor"
+        "Exeggutor",
+        "Nidoqueen"
       ],
       "evolved": [
-        "Gyarados",
-        "Exeggutor"
+        "Exeggutor",
+        "Nidoqueen"
       ],
-      "core_score": 312.0,
-      "combined_coverage": 306.0,
-      "switch_safety": 6,
-      "shared_weaknesses": []
+      "core_score": 351.0,
+      "combined_coverage": 344.0,
+      "switch_safety": 10,
+      "shared_weaknesses": [
+        "Ice"
+      ]
+    },
+    {
+      "species": [
+        "Exeggutor",
+        "Nidoking"
+      ],
+      "evolved": [
+        "Exeggutor",
+        "Nidoking"
+      ],
+      "core_score": 351.0,
+      "combined_coverage": 344.0,
+      "switch_safety": 10,
+      "shared_weaknesses": [
+        "Ice"
+      ]
+    },
+    {
+      "species": [
+        "Arcanine",
+        "Hoppip"
+      ],
+      "evolved": [
+        "Arcanine",
+        "Skiploom"
+      ],
+      "core_score": 349.0,
+      "combined_coverage": 344.0,
+      "switch_safety": 8,
+      "shared_weaknesses": [
+        "Rock"
+      ]
     },
     {
       "species": [
@@ -3699,8 +4006,8 @@
         "Flareon",
         "Skiploom"
       ],
-      "core_score": 311.0,
-      "combined_coverage": 306.0,
+      "core_score": 349.0,
+      "combined_coverage": 344.0,
       "switch_safety": 8,
       "shared_weaknesses": [
         "Rock"
@@ -3708,15 +4015,15 @@
     },
     {
       "species": [
-        "Hoppip",
-        "Nidoqueen"
+        "Nidoqueen",
+        "Hoppip"
       ],
       "evolved": [
-        "Skiploom",
-        "Nidoqueen"
+        "Nidoqueen",
+        "Skiploom"
       ],
-      "core_score": 311.0,
-      "combined_coverage": 306.0,
+      "core_score": 349.0,
+      "combined_coverage": 344.0,
       "switch_safety": 8,
       "shared_weaknesses": [
         "Ice"
@@ -3724,84 +4031,38 @@
     },
     {
       "species": [
-        "Hoppip",
-        "Arcanine"
+        "Nidoking",
+        "Hoppip"
       ],
       "evolved": [
-        "Skiploom",
-        "Arcanine"
+        "Nidoking",
+        "Skiploom"
       ],
-      "core_score": 311.0,
-      "combined_coverage": 306.0,
+      "core_score": 349.0,
+      "combined_coverage": 344.0,
       "switch_safety": 8,
       "shared_weaknesses": [
-        "Rock"
-      ]
-    },
-    {
-      "species": [
-        "Hoppip",
-        "Weezing"
-      ],
-      "evolved": [
-        "Skiploom",
-        "Weezing"
-      ],
-      "core_score": 310.0,
-      "combined_coverage": 306.0,
-      "switch_safety": 4,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Wigglytuff",
-        "Exeggutor"
-      ],
-      "evolved": [
-        "Wigglytuff",
-        "Exeggutor"
-      ],
-      "core_score": 310.0,
-      "combined_coverage": 306.0,
-      "switch_safety": 4,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Hoothoot",
-        "Exeggutor"
-      ],
-      "evolved": [
-        "Noctowl",
-        "Exeggutor"
-      ],
-      "core_score": 309.0,
-      "combined_coverage": 306.0,
-      "switch_safety": 6,
-      "shared_weaknesses": [
         "Ice"
       ]
     },
     {
       "species": [
-        "Hoothoot",
-        "Nidoqueen"
+        "Exeggutor",
+        "Stantler"
       ],
       "evolved": [
-        "Noctowl",
-        "Nidoqueen"
+        "Exeggutor",
+        "Stantler"
       ],
-      "core_score": 309.0,
-      "combined_coverage": 306.0,
-      "switch_safety": 6,
-      "shared_weaknesses": [
-        "Ice"
-      ]
+      "core_score": 348.0,
+      "combined_coverage": 344.0,
+      "switch_safety": 4,
+      "shared_weaknesses": []
     }
   ],
   "future_values": {
     "Onix": {
-      "total": 283.0,
+      "total": 292.5,
       "bosses": {
         "Morty": 18.0,
         "Eusine": 13.0,
@@ -3810,13 +4071,13 @@
         "Executive Petrel - Rocket Hideout": 10.5,
         "Executive Ariana & Grunt": 9.0,
         "Pryce": -9.0,
-        "Silver - Goldenrod tunnel": 13.0,
+        "Silver - Goldenrod tunnel": 14.5,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": 7.5,
         "Executive Ariana": 10.5,
         "Executive Archer": 14.0,
         "Clair": -3.0,
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -3835,7 +4096,7 @@
       }
     },
     "Geodude": {
-      "total": 283.0,
+      "total": 292.5,
       "bosses": {
         "Morty": 18.0,
         "Eusine": 13.0,
@@ -3844,13 +4105,13 @@
         "Executive Petrel - Rocket Hideout": 10.5,
         "Executive Ariana & Grunt": 9.0,
         "Pryce": -9.0,
-        "Silver - Goldenrod tunnel": 13.0,
+        "Silver - Goldenrod tunnel": 14.5,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": 7.5,
         "Executive Ariana": 10.5,
         "Executive Archer": 14.0,
         "Clair": -3.0,
-        "Silver - Victory road": 14.0,
+        "Silver - Victory road": 22.0,
         "Will": 7.0,
         "Koga": 17.5,
         "Bruno": -7.0,
@@ -3869,7 +4130,7 @@
       }
     },
     "Wooper": {
-      "total": 256.5,
+      "total": 272.5,
       "bosses": {
         "Morty": 18.0,
         "Eusine": 13.0,
@@ -3878,13 +4139,13 @@
         "Executive Petrel - Rocket Hideout": 5.0,
         "Executive Ariana & Grunt": 3.0,
         "Pryce": 4.5,
-        "Silver - Goldenrod tunnel": 11.5,
+        "Silver - Goldenrod tunnel": 13.5,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": 1.5,
         "Executive Ariana": 4.5,
         "Executive Archer": 14.0,
         "Clair": 0.0,
-        "Silver - Victory road": 13.5,
+        "Silver - Victory road": 27.5,
         "Will": -3.0,
         "Koga": 8.5,
         "Bruno": 4.0,
@@ -3903,7 +4164,7 @@
       }
     },
     "Nidoqueen": {
-      "total": 196.0,
+      "total": 207.5,
       "bosses": {
         "Morty": 18.0,
         "Eusine": 11.0,
@@ -3912,13 +4173,47 @@
         "Executive Petrel - Rocket Hideout": 4.0,
         "Executive Ariana & Grunt": 5.0,
         "Pryce": -12.0,
-        "Silver - Goldenrod tunnel": 13.5,
+        "Silver - Goldenrod tunnel": 13.0,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": 0.0,
         "Executive Ariana": 7.5,
         "Executive Archer": 11.5,
         "Clair": -3.0,
-        "Silver - Victory road": 12.0,
+        "Silver - Victory road": 24.0,
+        "Will": -12.0,
+        "Koga": 9.0,
+        "Bruno": 6.5,
+        "Karen": 9.5,
+        "Lance": -2.0,
+        "Lt. Surge": 33.0,
+        "Sabrina": -7.0,
+        "Erika": 12.0,
+        "Misty": -16.0,
+        "Janine": 13.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 12.0,
+        "Blaine": 11.5,
+        "Blue": 3.0,
+        "Red": 6.0
+      }
+    },
+    "Nidoking": {
+      "total": 207.5,
+      "bosses": {
+        "Morty": 18.0,
+        "Eusine": 11.0,
+        "Chuck": -0.5,
+        "Jasmine": 13.5,
+        "Executive Petrel - Rocket Hideout": 4.0,
+        "Executive Ariana & Grunt": 5.0,
+        "Pryce": -12.0,
+        "Silver - Goldenrod tunnel": 13.0,
+        "Executive Petrel - Goldenrod Radio Tower": 26.0,
+        "Executive Proton": 0.0,
+        "Executive Ariana": 7.5,
+        "Executive Archer": 11.5,
+        "Clair": -3.0,
+        "Silver - Victory road": 24.0,
         "Will": -12.0,
         "Koga": 9.0,
         "Bruno": 6.5,
@@ -3937,7 +4232,7 @@
       }
     },
     "Magikarp": {
-      "total": 196.0,
+      "total": 196.5,
       "bosses": {
         "Morty": 0.0,
         "Eusine": -3.0,
@@ -3946,13 +4241,13 @@
         "Executive Petrel - Rocket Hideout": 0.0,
         "Executive Ariana & Grunt": 3.0,
         "Pryce": 11.0,
-        "Silver - Goldenrod tunnel": 8.5,
+        "Silver - Goldenrod tunnel": 11.0,
         "Executive Petrel - Goldenrod Radio Tower": 0.0,
         "Executive Proton": 0.0,
         "Executive Ariana": 4.5,
         "Executive Archer": 10.0,
         "Clair": 1.5,
-        "Silver - Victory road": 11.0,
+        "Silver - Victory road": 9.0,
         "Will": 4.0,
         "Koga": 10.0,
         "Bruno": 22.0,
@@ -3970,40 +4265,6 @@
         "Red": 5.0
       }
     },
-    "Nidoking": {
-      "total": 196.0,
-      "bosses": {
-        "Morty": 18.0,
-        "Eusine": 11.0,
-        "Chuck": -0.5,
-        "Jasmine": 13.5,
-        "Executive Petrel - Rocket Hideout": 4.0,
-        "Executive Ariana & Grunt": 5.0,
-        "Pryce": -12.0,
-        "Silver - Goldenrod tunnel": 13.5,
-        "Executive Petrel - Goldenrod Radio Tower": 26.0,
-        "Executive Proton": 0.0,
-        "Executive Ariana": 7.5,
-        "Executive Archer": 11.5,
-        "Clair": -3.0,
-        "Silver - Victory road": 12.0,
-        "Will": -12.0,
-        "Koga": 9.0,
-        "Bruno": 6.5,
-        "Karen": 9.5,
-        "Lance": -2.0,
-        "Lt. Surge": 33.0,
-        "Sabrina": -7.0,
-        "Erika": 12.0,
-        "Misty": -16.0,
-        "Janine": 13.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 12.0,
-        "Blaine": 11.5,
-        "Blue": 3.0,
-        "Red": 6.0
-      }
-    },
     "Slowpoke": {
       "total": 176.5,
       "bosses": {
@@ -4014,13 +4275,13 @@
         "Executive Petrel - Rocket Hideout": 6.0,
         "Executive Ariana & Grunt": 1.0,
         "Pryce": 9.0,
-        "Silver - Goldenrod tunnel": 4.0,
+        "Silver - Goldenrod tunnel": 6.0,
         "Executive Petrel - Goldenrod Radio Tower": 19.5,
         "Executive Proton": 4.5,
         "Executive Ariana": 3.0,
         "Executive Archer": 8.0,
         "Clair": 1.5,
-        "Silver - Victory road": 7.5,
+        "Silver - Victory road": 5.5,
         "Will": 3.5,
         "Koga": 8.5,
         "Bruno": 21.0,
@@ -4038,42 +4299,8 @@
         "Red": 4.0
       }
     },
-    "Tentacool": {
-      "total": 130.5,
-      "bosses": {
-        "Morty": 4.5,
-        "Eusine": -4.0,
-        "Chuck": 4.0,
-        "Jasmine": 1.0,
-        "Executive Petrel - Rocket Hideout": 2.0,
-        "Executive Ariana & Grunt": 2.0,
-        "Pryce": 6.0,
-        "Silver - Goldenrod tunnel": 11.5,
-        "Executive Petrel - Goldenrod Radio Tower": 6.5,
-        "Executive Proton": 1.5,
-        "Executive Ariana": 3.0,
-        "Executive Archer": 11.0,
-        "Clair": 1.5,
-        "Silver - Victory road": 12.0,
-        "Will": -6.0,
-        "Koga": 8.5,
-        "Bruno": 5.5,
-        "Karen": 8.0,
-        "Lance": 8.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": -7.0,
-        "Erika": 12.0,
-        "Misty": 0.5,
-        "Janine": 8.0,
-        "Brock": 5.5,
-        "Silver - Mt Moon": 12.0,
-        "Blaine": 14.0,
-        "Blue": 8.0,
-        "Red": 1.0
-      }
-    },
-    "Sandshrew": {
-      "total": 120.5,
+    "Cubone": {
+      "total": 132.0,
       "bosses": {
         "Morty": 18.0,
         "Eusine": 13.0,
@@ -4082,13 +4309,47 @@
         "Executive Petrel - Rocket Hideout": 3.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": -9.0,
-        "Silver - Goldenrod tunnel": 3.5,
+        "Silver - Goldenrod tunnel": 3.0,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": -1.5,
         "Executive Ariana": 1.5,
         "Executive Archer": 11.5,
         "Clair": -3.0,
-        "Silver - Victory road": 4.0,
+        "Silver - Victory road": 16.0,
+        "Will": -12.0,
+        "Koga": 4.5,
+        "Bruno": 4.0,
+        "Karen": 5.5,
+        "Lance": -14.0,
+        "Lt. Surge": 33.0,
+        "Sabrina": 0.0,
+        "Erika": -13.0,
+        "Misty": -11.0,
+        "Janine": 9.5,
+        "Brock": 18.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": 11.5,
+        "Blue": -4.0,
+        "Red": 4.0
+      }
+    },
+    "Sandshrew": {
+      "total": 132.0,
+      "bosses": {
+        "Morty": 18.0,
+        "Eusine": 13.0,
+        "Chuck": -3.0,
+        "Jasmine": 16.5,
+        "Executive Petrel - Rocket Hideout": 3.0,
+        "Executive Ariana & Grunt": 0.0,
+        "Pryce": -9.0,
+        "Silver - Goldenrod tunnel": 3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 26.0,
+        "Executive Proton": -1.5,
+        "Executive Ariana": 1.5,
+        "Executive Archer": 11.5,
+        "Clair": -3.0,
+        "Silver - Victory road": 16.0,
         "Will": -12.0,
         "Koga": 4.5,
         "Bruno": 4.0,
@@ -4107,7 +4368,7 @@
       }
     },
     "Phanpy": {
-      "total": 120.5,
+      "total": 132.0,
       "bosses": {
         "Morty": 18.0,
         "Eusine": 13.0,
@@ -4116,13 +4377,13 @@
         "Executive Petrel - Rocket Hideout": 3.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": -9.0,
-        "Silver - Goldenrod tunnel": 3.5,
+        "Silver - Goldenrod tunnel": 3.0,
         "Executive Petrel - Goldenrod Radio Tower": 26.0,
         "Executive Proton": -1.5,
         "Executive Ariana": 1.5,
         "Executive Archer": 11.5,
         "Clair": -3.0,
-        "Silver - Victory road": 4.0,
+        "Silver - Victory road": 16.0,
         "Will": -12.0,
         "Koga": 4.5,
         "Bruno": 4.0,
@@ -4140,8 +4401,42 @@
         "Red": 4.0
       }
     },
+    "Tentacool": {
+      "total": 131.5,
+      "bosses": {
+        "Morty": 4.5,
+        "Eusine": -4.0,
+        "Chuck": 4.0,
+        "Jasmine": 1.0,
+        "Executive Petrel - Rocket Hideout": 2.0,
+        "Executive Ariana & Grunt": 2.0,
+        "Pryce": 6.0,
+        "Silver - Goldenrod tunnel": 14.5,
+        "Executive Petrel - Goldenrod Radio Tower": 6.5,
+        "Executive Proton": 1.5,
+        "Executive Ariana": 3.0,
+        "Executive Archer": 11.0,
+        "Clair": 1.5,
+        "Silver - Victory road": 10.0,
+        "Will": -6.0,
+        "Koga": 8.5,
+        "Bruno": 5.5,
+        "Karen": 8.0,
+        "Lance": 8.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": -7.0,
+        "Erika": 12.0,
+        "Misty": 0.5,
+        "Janine": 8.0,
+        "Brock": 5.5,
+        "Silver - Mt Moon": 12.0,
+        "Blaine": 14.0,
+        "Blue": 8.0,
+        "Red": 1.0
+      }
+    },
     "Gastly": {
-      "total": 94.5,
+      "total": 91.5,
       "bosses": {
         "Morty": 9.0,
         "Eusine": 3.0,
@@ -4150,13 +4445,13 @@
         "Executive Petrel - Rocket Hideout": 6.5,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": -3.0,
-        "Silver - Goldenrod tunnel": 6.0,
+        "Silver - Goldenrod tunnel": 5.0,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": 1.5,
         "Executive Ariana": 1.5,
         "Executive Archer": -4.0,
         "Clair": 0.0,
-        "Silver - Victory road": 7.0,
+        "Silver - Victory road": 5.0,
         "Will": 6.5,
         "Koga": 6.5,
         "Bruno": 11.5,
@@ -4175,7 +4470,7 @@
       }
     },
     "Sudowoodo": {
-      "total": 89.0,
+      "total": 85.5,
       "bosses": {
         "Morty": 4.5,
         "Eusine": 1.0,
@@ -4184,13 +4479,13 @@
         "Executive Petrel - Rocket Hideout": 7.5,
         "Executive Ariana & Grunt": 6.0,
         "Pryce": -4.0,
-        "Silver - Goldenrod tunnel": 5.0,
+        "Silver - Goldenrod tunnel": 7.5,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": 7.5,
         "Executive Ariana": 6.0,
         "Executive Archer": 11.0,
         "Clair": -3.0,
-        "Silver - Victory road": 6.0,
+        "Silver - Victory road": 0.0,
         "Will": 9.0,
         "Koga": 14.5,
         "Bruno": -16.5,
@@ -4208,42 +4503,8 @@
         "Red": 3.0
       }
     },
-    "Noctowl": {
-      "total": 85.0,
-      "bosses": {
-        "Morty": 13.5,
-        "Eusine": 0.0,
-        "Chuck": 7.5,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": 0.0,
-        "Executive Ariana & Grunt": 4.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 4.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": 0.0,
-        "Executive Ariana": 6.0,
-        "Executive Archer": 0.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 4.0,
-        "Will": 2.0,
-        "Koga": 9.0,
-        "Bruno": 13.5,
-        "Karen": 7.0,
-        "Lance": -3.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 1.0,
-        "Janine": 10.0,
-        "Brock": -6.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": -3.0,
-        "Blue": 6.0,
-        "Red": 1.0
-      }
-    },
     "Spearow": {
-      "total": 85.0,
+      "total": 78.0,
       "bosses": {
         "Morty": 13.5,
         "Eusine": 0.0,
@@ -4252,81 +4513,13 @@
         "Executive Petrel - Rocket Hideout": 0.0,
         "Executive Ariana & Grunt": 4.0,
         "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 4.0,
+        "Silver - Goldenrod tunnel": 3.0,
         "Executive Petrel - Goldenrod Radio Tower": 0.0,
         "Executive Proton": 0.0,
         "Executive Ariana": 6.0,
         "Executive Archer": 0.0,
         "Clair": 0.0,
-        "Silver - Victory road": 4.0,
-        "Will": 2.0,
-        "Koga": 9.0,
-        "Bruno": 13.5,
-        "Karen": 7.0,
-        "Lance": -3.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 1.0,
-        "Janine": 10.0,
-        "Brock": -6.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": -3.0,
-        "Blue": 6.0,
-        "Red": 1.0
-      }
-    },
-    "Hoothoot": {
-      "total": 85.0,
-      "bosses": {
-        "Morty": 13.5,
-        "Eusine": 0.0,
-        "Chuck": 7.5,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": 0.0,
-        "Executive Ariana & Grunt": 4.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 4.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": 0.0,
-        "Executive Ariana": 6.0,
-        "Executive Archer": 0.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 4.0,
-        "Will": 2.0,
-        "Koga": 9.0,
-        "Bruno": 13.5,
-        "Karen": 7.0,
-        "Lance": -3.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 1.0,
-        "Janine": 10.0,
-        "Brock": -6.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": -3.0,
-        "Blue": 6.0,
-        "Red": 1.0
-      }
-    },
-    "Pidgeotto": {
-      "total": 85.0,
-      "bosses": {
-        "Morty": 13.5,
-        "Eusine": 0.0,
-        "Chuck": 7.5,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": 0.0,
-        "Executive Ariana & Grunt": 4.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 4.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": 0.0,
-        "Executive Ariana": 6.0,
-        "Executive Archer": 0.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 4.0,
+        "Silver - Victory road": -2.0,
         "Will": 2.0,
         "Koga": 9.0,
         "Bruno": 13.5,
@@ -4345,7 +4538,7 @@
       }
     },
     "Pidgey": {
-      "total": 85.0,
+      "total": 78.0,
       "bosses": {
         "Morty": 13.5,
         "Eusine": 0.0,
@@ -4354,13 +4547,115 @@
         "Executive Petrel - Rocket Hideout": 0.0,
         "Executive Ariana & Grunt": 4.0,
         "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 4.0,
+        "Silver - Goldenrod tunnel": 3.0,
         "Executive Petrel - Goldenrod Radio Tower": 0.0,
         "Executive Proton": 0.0,
         "Executive Ariana": 6.0,
         "Executive Archer": 0.0,
         "Clair": 0.0,
-        "Silver - Victory road": 4.0,
+        "Silver - Victory road": -2.0,
+        "Will": 2.0,
+        "Koga": 9.0,
+        "Bruno": 13.5,
+        "Karen": 7.0,
+        "Lance": -3.0,
+        "Lt. Surge": -12.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": 1.0,
+        "Janine": 10.0,
+        "Brock": -6.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": -3.0,
+        "Blue": 6.0,
+        "Red": 1.0
+      }
+    },
+    "Noctowl": {
+      "total": 78.0,
+      "bosses": {
+        "Morty": 13.5,
+        "Eusine": 0.0,
+        "Chuck": 7.5,
+        "Jasmine": -3.0,
+        "Executive Petrel - Rocket Hideout": 0.0,
+        "Executive Ariana & Grunt": 4.0,
+        "Pryce": -0.5,
+        "Silver - Goldenrod tunnel": 3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": 0.0,
+        "Executive Ariana": 6.0,
+        "Executive Archer": 0.0,
+        "Clair": 0.0,
+        "Silver - Victory road": -2.0,
+        "Will": 2.0,
+        "Koga": 9.0,
+        "Bruno": 13.5,
+        "Karen": 7.0,
+        "Lance": -3.0,
+        "Lt. Surge": -12.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": 1.0,
+        "Janine": 10.0,
+        "Brock": -6.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": -3.0,
+        "Blue": 6.0,
+        "Red": 1.0
+      }
+    },
+    "Pidgeotto": {
+      "total": 78.0,
+      "bosses": {
+        "Morty": 13.5,
+        "Eusine": 0.0,
+        "Chuck": 7.5,
+        "Jasmine": -3.0,
+        "Executive Petrel - Rocket Hideout": 0.0,
+        "Executive Ariana & Grunt": 4.0,
+        "Pryce": -0.5,
+        "Silver - Goldenrod tunnel": 3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": 0.0,
+        "Executive Ariana": 6.0,
+        "Executive Archer": 0.0,
+        "Clair": 0.0,
+        "Silver - Victory road": -2.0,
+        "Will": 2.0,
+        "Koga": 9.0,
+        "Bruno": 13.5,
+        "Karen": 7.0,
+        "Lance": -3.0,
+        "Lt. Surge": -12.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": 1.0,
+        "Janine": 10.0,
+        "Brock": -6.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": -3.0,
+        "Blue": 6.0,
+        "Red": 1.0
+      }
+    },
+    "Hoothoot": {
+      "total": 78.0,
+      "bosses": {
+        "Morty": 13.5,
+        "Eusine": 0.0,
+        "Chuck": 7.5,
+        "Jasmine": -3.0,
+        "Executive Petrel - Rocket Hideout": 0.0,
+        "Executive Ariana & Grunt": 4.0,
+        "Pryce": -0.5,
+        "Silver - Goldenrod tunnel": 3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": 0.0,
+        "Executive Ariana": 6.0,
+        "Executive Archer": 0.0,
+        "Clair": 0.0,
+        "Silver - Victory road": -2.0,
         "Will": 2.0,
         "Koga": 9.0,
         "Bruno": 13.5,
@@ -4379,7 +4674,7 @@
       }
     },
     "Zubat": {
-      "total": 71.5,
+      "total": 64.5,
       "bosses": {
         "Morty": 4.5,
         "Eusine": -4.0,
@@ -4388,13 +4683,13 @@
         "Executive Petrel - Rocket Hideout": 2.0,
         "Executive Ariana & Grunt": 6.0,
         "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 3.0,
+        "Silver - Goldenrod tunnel": 2.0,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": 1.5,
         "Executive Ariana": 9.0,
         "Executive Archer": 1.0,
         "Clair": 0.0,
-        "Silver - Victory road": 1.0,
+        "Silver - Victory road": -5.0,
         "Will": -9.0,
         "Koga": 13.5,
         "Bruno": 18.0,
@@ -4413,7 +4708,7 @@
       }
     },
     "Golbat": {
-      "total": 71.5,
+      "total": 64.5,
       "bosses": {
         "Morty": 4.5,
         "Eusine": -4.0,
@@ -4422,13 +4717,13 @@
         "Executive Petrel - Rocket Hideout": 2.0,
         "Executive Ariana & Grunt": 6.0,
         "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 3.0,
+        "Silver - Goldenrod tunnel": 2.0,
         "Executive Petrel - Goldenrod Radio Tower": 6.5,
         "Executive Proton": 1.5,
         "Executive Ariana": 9.0,
         "Executive Archer": 1.0,
         "Clair": 0.0,
-        "Silver - Victory road": 1.0,
+        "Silver - Victory road": -5.0,
         "Will": -9.0,
         "Koga": 13.5,
         "Bruno": 18.0,
@@ -4447,7 +4742,7 @@
       }
     },
     "Alakazam": {
-      "total": 67.5,
+      "total": 63.5,
       "bosses": {
         "Morty": 4.5,
         "Eusine": 1.0,
@@ -4456,13 +4751,13 @@
         "Executive Petrel - Rocket Hideout": 6.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": 0.0,
-        "Silver - Goldenrod tunnel": -1.0,
+        "Silver - Goldenrod tunnel": -3.0,
         "Executive Petrel - Goldenrod Radio Tower": 19.5,
         "Executive Proton": 4.5,
         "Executive Ariana": 3.0,
         "Executive Archer": -7.0,
         "Clair": 0.0,
-        "Silver - Victory road": -1.0,
+        "Silver - Victory road": -3.0,
         "Will": 0.0,
         "Koga": 6.5,
         "Bruno": 18.0,
@@ -4481,7 +4776,7 @@
       }
     },
     "Abra": {
-      "total": 67.5,
+      "total": 63.5,
       "bosses": {
         "Morty": 4.5,
         "Eusine": 1.0,
@@ -4490,13 +4785,47 @@
         "Executive Petrel - Rocket Hideout": 6.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": 0.0,
-        "Silver - Goldenrod tunnel": -1.0,
+        "Silver - Goldenrod tunnel": -3.0,
         "Executive Petrel - Goldenrod Radio Tower": 19.5,
         "Executive Proton": 4.5,
         "Executive Ariana": 3.0,
         "Executive Archer": -7.0,
         "Clair": 0.0,
-        "Silver - Victory road": -1.0,
+        "Silver - Victory road": -3.0,
+        "Will": 0.0,
+        "Koga": 6.5,
+        "Bruno": 18.0,
+        "Karen": -10.0,
+        "Lance": 0.0,
+        "Lt. Surge": -1.0,
+        "Sabrina": 0.0,
+        "Erika": 4.5,
+        "Misty": 0.0,
+        "Janine": 11.5,
+        "Brock": 0.0,
+        "Silver - Mt Moon": -1.0,
+        "Blaine": 0.0,
+        "Blue": 0.0,
+        "Red": 3.0
+      }
+    },
+    "Wobbuffet": {
+      "total": 63.5,
+      "bosses": {
+        "Morty": 4.5,
+        "Eusine": 1.0,
+        "Chuck": 10.0,
+        "Jasmine": -3.5,
+        "Executive Petrel - Rocket Hideout": 6.0,
+        "Executive Ariana & Grunt": 0.0,
+        "Pryce": 0.0,
+        "Silver - Goldenrod tunnel": -3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 19.5,
+        "Executive Proton": 4.5,
+        "Executive Ariana": 3.0,
+        "Executive Archer": -7.0,
+        "Clair": 0.0,
+        "Silver - Victory road": -3.0,
         "Will": 0.0,
         "Koga": 6.5,
         "Bruno": 18.0,
@@ -4515,7 +4844,7 @@
       }
     },
     "Drowzee": {
-      "total": 67.5,
+      "total": 63.5,
       "bosses": {
         "Morty": 4.5,
         "Eusine": 1.0,
@@ -4524,13 +4853,13 @@
         "Executive Petrel - Rocket Hideout": 6.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": 0.0,
-        "Silver - Goldenrod tunnel": -1.0,
+        "Silver - Goldenrod tunnel": -3.0,
         "Executive Petrel - Goldenrod Radio Tower": 19.5,
         "Executive Proton": 4.5,
         "Executive Ariana": 3.0,
         "Executive Archer": -7.0,
         "Clair": 0.0,
-        "Silver - Victory road": -1.0,
+        "Silver - Victory road": -3.0,
         "Will": 0.0,
         "Koga": 6.5,
         "Bruno": 18.0,
@@ -4549,7 +4878,7 @@
       }
     },
     "Unown": {
-      "total": 67.5,
+      "total": 63.5,
       "bosses": {
         "Morty": 4.5,
         "Eusine": 1.0,
@@ -4558,13 +4887,13 @@
         "Executive Petrel - Rocket Hideout": 6.0,
         "Executive Ariana & Grunt": 0.0,
         "Pryce": 0.0,
-        "Silver - Goldenrod tunnel": -1.0,
+        "Silver - Goldenrod tunnel": -3.0,
         "Executive Petrel - Goldenrod Radio Tower": 19.5,
         "Executive Proton": 4.5,
         "Executive Ariana": 3.0,
         "Executive Archer": -7.0,
         "Clair": 0.0,
-        "Silver - Victory road": -1.0,
+        "Silver - Victory road": -3.0,
         "Will": 0.0,
         "Koga": 6.5,
         "Bruno": 18.0,
@@ -4583,7 +4912,7 @@
       }
     },
     "Heracross": {
-      "total": 46.0,
+      "total": 53.0,
       "bosses": {
         "Morty": -4.5,
         "Eusine": 0.0,
@@ -4592,13 +4921,13 @@
         "Executive Petrel - Rocket Hideout": 0.5,
         "Executive Ariana & Grunt": -1.5,
         "Pryce": 9.0,
-        "Silver - Goldenrod tunnel": 7.0,
+        "Silver - Goldenrod tunnel": 8.0,
         "Executive Petrel - Goldenrod Radio Tower": -6.5,
         "Executive Proton": -4.5,
         "Executive Ariana": -1.5,
         "Executive Archer": 4.0,
         "Clair": 0.0,
-        "Silver - Victory road": 7.0,
+        "Silver - Victory road": 13.0,
         "Will": -6.0,
         "Koga": -4.5,
         "Bruno": 8.5,
@@ -4616,208 +4945,140 @@
         "Red": 0.0
       }
     },
-    "Exeggcute": {
-      "total": 41.0,
+    "Growlithe": {
+      "total": 42.5,
       "bosses": {
-        "Morty": -4.5,
-        "Eusine": 1.5,
-        "Chuck": 11.5,
-        "Jasmine": 1.5,
+        "Morty": 0.0,
+        "Eusine": 0.0,
+        "Chuck": -4.5,
+        "Jasmine": 11.0,
         "Executive Petrel - Rocket Hideout": 0.0,
-        "Executive Ariana & Grunt": -4.5,
-        "Pryce": 9.0,
-        "Silver - Goldenrod tunnel": -2.5,
-        "Executive Petrel - Goldenrod Radio Tower": 6.5,
-        "Executive Proton": -1.5,
-        "Executive Ariana": -3.0,
-        "Executive Archer": -11.5,
-        "Clair": 1.5,
-        "Silver - Victory road": -0.5,
-        "Will": 0.0,
-        "Koga": -5.5,
-        "Bruno": 22.0,
-        "Karen": -13.5,
-        "Lance": -14.0,
-        "Lt. Surge": 4.5,
-        "Sabrina": 3.5,
-        "Erika": 4.5,
-        "Misty": 18.5,
-        "Janine": -1.5,
-        "Brock": 22.0,
-        "Silver - Mt Moon": -0.5,
-        "Blaine": -7.0,
-        "Blue": 0.0,
-        "Red": 4.5
+        "Executive Ariana & Grunt": 4.0,
+        "Pryce": -1.0,
+        "Silver - Goldenrod tunnel": 11.5,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": 0.0,
+        "Executive Ariana": 6.0,
+        "Executive Archer": 0.0,
+        "Clair": -7.5,
+        "Silver - Victory road": 17.5,
+        "Will": 5.0,
+        "Koga": 13.0,
+        "Bruno": -5.0,
+        "Karen": 4.0,
+        "Lance": -9.5,
+        "Lt. Surge": 4.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": -13.5,
+        "Janine": 10.0,
+        "Brock": -27.5,
+        "Silver - Mt Moon": 9.5,
+        "Blaine": -2.0,
+        "Blue": -3.5,
+        "Red": 1.0
       }
     },
-    "Exeggutor": {
-      "total": 41.0,
+    "Arcanine": {
+      "total": 42.5,
       "bosses": {
-        "Morty": -4.5,
-        "Eusine": 1.5,
-        "Chuck": 11.5,
-        "Jasmine": 1.5,
+        "Morty": 0.0,
+        "Eusine": 0.0,
+        "Chuck": -4.5,
+        "Jasmine": 11.0,
         "Executive Petrel - Rocket Hideout": 0.0,
-        "Executive Ariana & Grunt": -4.5,
-        "Pryce": 9.0,
-        "Silver - Goldenrod tunnel": -2.5,
-        "Executive Petrel - Goldenrod Radio Tower": 6.5,
-        "Executive Proton": -1.5,
-        "Executive Ariana": -3.0,
-        "Executive Archer": -11.5,
-        "Clair": 1.5,
-        "Silver - Victory road": -0.5,
-        "Will": 0.0,
-        "Koga": -5.5,
-        "Bruno": 22.0,
-        "Karen": -13.5,
-        "Lance": -14.0,
-        "Lt. Surge": 4.5,
-        "Sabrina": 3.5,
-        "Erika": 4.5,
-        "Misty": 18.5,
-        "Janine": -1.5,
-        "Brock": 22.0,
-        "Silver - Mt Moon": -0.5,
-        "Blaine": -7.0,
-        "Blue": 0.0,
-        "Red": 4.5
+        "Executive Ariana & Grunt": 4.0,
+        "Pryce": -1.0,
+        "Silver - Goldenrod tunnel": 11.5,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": 0.0,
+        "Executive Ariana": 6.0,
+        "Executive Archer": 0.0,
+        "Clair": -7.5,
+        "Silver - Victory road": 17.5,
+        "Will": 5.0,
+        "Koga": 13.0,
+        "Bruno": -5.0,
+        "Karen": 4.0,
+        "Lance": -9.5,
+        "Lt. Surge": 4.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": -13.5,
+        "Janine": 10.0,
+        "Brock": -27.5,
+        "Silver - Mt Moon": 9.5,
+        "Blaine": -2.0,
+        "Blue": -3.5,
+        "Red": 1.0
       }
     },
-    "Ledyba": {
-      "total": 38.0,
+    "Flareon": {
+      "total": 42.5,
       "bosses": {
         "Morty": 0.0,
         "Eusine": 0.0,
-        "Chuck": 10.0,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": -2.0,
-        "Executive Ariana & Grunt": 1.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 0.0,
+        "Chuck": -4.5,
+        "Jasmine": 11.0,
+        "Executive Petrel - Rocket Hideout": 0.0,
+        "Executive Ariana & Grunt": 4.0,
+        "Pryce": -1.0,
+        "Silver - Goldenrod tunnel": 11.5,
         "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": -3.0,
-        "Executive Ariana": 3.0,
-        "Executive Archer": -5.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 2.0,
-        "Will": 3.0,
-        "Koga": 6.0,
-        "Bruno": 19.0,
-        "Karen": 2.0,
-        "Lance": -18.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 10.5,
-        "Erika": 18.0,
-        "Misty": 5.5,
-        "Janine": 8.0,
-        "Brock": -0.5,
-        "Silver - Mt Moon": 2.0,
-        "Blaine": -10.0,
-        "Blue": 2.0,
-        "Red": 0.0
+        "Executive Proton": 0.0,
+        "Executive Ariana": 6.0,
+        "Executive Archer": 0.0,
+        "Clair": -7.5,
+        "Silver - Victory road": 17.5,
+        "Will": 5.0,
+        "Koga": 13.0,
+        "Bruno": -5.0,
+        "Karen": 4.0,
+        "Lance": -9.5,
+        "Lt. Surge": 4.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": -13.5,
+        "Janine": 10.0,
+        "Brock": -27.5,
+        "Silver - Mt Moon": 9.5,
+        "Blaine": -2.0,
+        "Blue": -3.5,
+        "Red": 1.0
       }
     },
-    "Metapod": {
-      "total": 38.0,
+    "Cyndaquil": {
+      "total": 42.5,
       "bosses": {
         "Morty": 0.0,
         "Eusine": 0.0,
-        "Chuck": 10.0,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": -2.0,
-        "Executive Ariana & Grunt": 1.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 0.0,
+        "Chuck": -4.5,
+        "Jasmine": 11.0,
+        "Executive Petrel - Rocket Hideout": 0.0,
+        "Executive Ariana & Grunt": 4.0,
+        "Pryce": -1.0,
+        "Silver - Goldenrod tunnel": 11.5,
         "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": -3.0,
-        "Executive Ariana": 3.0,
-        "Executive Archer": -5.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 2.0,
-        "Will": 3.0,
-        "Koga": 6.0,
-        "Bruno": 19.0,
-        "Karen": 2.0,
-        "Lance": -18.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 10.5,
-        "Erika": 18.0,
-        "Misty": 5.5,
-        "Janine": 8.0,
-        "Brock": -0.5,
-        "Silver - Mt Moon": 2.0,
-        "Blaine": -10.0,
-        "Blue": 2.0,
-        "Red": 0.0
-      }
-    },
-    "Yanma": {
-      "total": 38.0,
-      "bosses": {
-        "Morty": 0.0,
-        "Eusine": 0.0,
-        "Chuck": 10.0,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": -2.0,
-        "Executive Ariana & Grunt": 1.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 0.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": -3.0,
-        "Executive Ariana": 3.0,
-        "Executive Archer": -5.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 2.0,
-        "Will": 3.0,
-        "Koga": 6.0,
-        "Bruno": 19.0,
-        "Karen": 2.0,
-        "Lance": -18.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 10.5,
-        "Erika": 18.0,
-        "Misty": 5.5,
-        "Janine": 8.0,
-        "Brock": -0.5,
-        "Silver - Mt Moon": 2.0,
-        "Blaine": -10.0,
-        "Blue": 2.0,
-        "Red": 0.0
-      }
-    },
-    "Butterfree": {
-      "total": 38.0,
-      "bosses": {
-        "Morty": 0.0,
-        "Eusine": 0.0,
-        "Chuck": 10.0,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": -2.0,
-        "Executive Ariana & Grunt": 1.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 0.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": -3.0,
-        "Executive Ariana": 3.0,
-        "Executive Archer": -5.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 2.0,
-        "Will": 3.0,
-        "Koga": 6.0,
-        "Bruno": 19.0,
-        "Karen": 2.0,
-        "Lance": -18.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 10.5,
-        "Erika": 18.0,
-        "Misty": 5.5,
-        "Janine": 8.0,
-        "Brock": -0.5,
-        "Silver - Mt Moon": 2.0,
-        "Blaine": -10.0,
-        "Blue": 2.0,
-        "Red": 0.0
+        "Executive Proton": 0.0,
+        "Executive Ariana": 6.0,
+        "Executive Archer": 0.0,
+        "Clair": -7.5,
+        "Silver - Victory road": 17.5,
+        "Will": 5.0,
+        "Koga": 13.0,
+        "Bruno": -5.0,
+        "Karen": 4.0,
+        "Lance": -9.5,
+        "Lt. Surge": 4.0,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": -13.5,
+        "Janine": 10.0,
+        "Brock": -27.5,
+        "Silver - Mt Moon": 9.5,
+        "Blaine": -2.0,
+        "Blue": -3.5,
+        "Red": 1.0
       }
     }
   },

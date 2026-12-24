@@ -12,6 +12,7 @@ from bridge.smogon_bridge_client import (
     build_smogon_boss_team, build_smogon_party, call_smogon_bridge,
 )
 from analysis.moveset_utils import UNUSABLE_MOVES, _hit_chance
+from core.boss_team import mon_key
 from core.gen_mechanics import GEN
 from core.pokemon_data import MOVE_DATA
 
@@ -25,7 +26,7 @@ def clean_moves(raw) -> list[str]:
 
 
 def boss_key(boss_mon) -> str:
-    return f"{boss_mon['species']}_Lv{boss_mon['level']}"
+    return mon_key(boss_mon)
 
 
 def roster_entries(party, pc=()):

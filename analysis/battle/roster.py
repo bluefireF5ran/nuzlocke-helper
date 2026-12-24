@@ -12,6 +12,7 @@ from analysis.battle.planner import find_best_plan
 from analysis.battle.planner.plan_helpers import get_available_stone_evolutions
 from analysis.battle.matchup import get_matchup, is_immune_to_boss, get_hp
 from analysis.battle.simulator import BattleSimulator
+from core.boss_team import boss_key as make_boss_key, mon_key
 from core.gen_mechanics import GEN
 from core.pokemon_data import SPECIES_DATA
 
@@ -170,7 +171,7 @@ def _run_monte_carlo(roster_party, smogon_boss, matchups, boss_data, plans,
     boss_mons = []
     for bm in smogon_boss:
         hp = _get_hp_from_matchups(matchups, bm["species"], smogon_boss, is_player=False,
-                                   boss_key=f"{bm['species']}_Lv{bm['level']}")
+                                   boss_key=mon_key(bm))
         boss_mons.append({
             "species": bm["species"],
             "types": bm.get("types", []),
@@ -279,7 +280,7 @@ def _score_mon(species, boss_team, matchups, ace_species):
     handles_ace = False
 
     for b in boss_team:
-        bk = f"{b['species']}_Lv{b['level']}"
+        bk = mon_key(b)
         m = matchups.get(species, {}).get(bk)
         if not m:
             continue
@@ -372,7 +373,7 @@ def _check_explosion_ohko(boss, move_name, matchups):
     """
     boss_species = boss["species"]
     boss_level = boss.get("level", 50)
-    boss_key = f"{boss_species}_Lv{boss_level}"
+    boss_key = make_boss_key(boss_species, boss_level)
     ohko_targets = []
 
     for player_species, player_matchups in matchups.items():

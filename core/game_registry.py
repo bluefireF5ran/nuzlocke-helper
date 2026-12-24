@@ -78,6 +78,7 @@ class GameRegistry:
 
         self._game_data = canonical_species_in(self._game_data)
         self._normalize_move_names()
+        self._add_player_boosts()
 
     def _normalize_move_names(self):
         """Give every loaded table the same spelling for each move."""
@@ -96,6 +97,22 @@ class GameRegistry:
             sp: list(dict.fromkeys(canonical_move(m) for m in moves))
             for sp, moves in (game["tm_compat"] or {}).items()
         }
+
+    def _add_player_boosts(self):
+        """Note in each boss the badge boosts the player has by then.
+
+        {"mult": 1.1, "stats": ["Atk", ...], "types": [...]}, from the leaders
+        that come earlier in the game's order.
+        """
+        rules, beaten = self.badge_boosts(), set()
+        if not rules:
+            return
+        for name, boss in self._game_data["bosses"].items():
+            stats = [s for leader, given in rules["stats"].items() if leader in beaten for s in given]
+            types = [t for leader, t in rules.get("types", {}).items() if leader in beaten]
+            if stats or types:
+                boss["player_boosts"] = {"mult": rules["mult"], "stats": stats, "types": types}
+            beaten.add(name)
 
     @property
     def game_id(self):
@@ -209,6 +226,10 @@ class GameRegistry:
     def starter_families(self):
         """Returns dict: {starter: [family_members]}."""
         return self._game_data["starter_families"]
+
+    def badge_boosts(self):
+        """Stat (and Gen 2 type) boosts each badge gives the player in battle."""
+        return self._game_data.get("game", {}).get("badge_boosts")
 
     def rival_fights(self):
         return self._game_data["rival_fights"]

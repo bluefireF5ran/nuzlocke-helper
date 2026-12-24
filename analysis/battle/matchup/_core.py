@@ -8,6 +8,7 @@ import json
 import math
 import os
 
+from core.boss_team import boss_key as make_boss_key
 from core.game_data import (
     MOVE_EFFECTS, MULTI_TURN_MOVES,
     get_move_info, get_move_category, stat_stage_mult,
@@ -61,7 +62,7 @@ def _move_secondary_stat_drop(move_name: str):
 
 def get_matchup(matchups, player_species, boss_species, boss_level):
     p_data = matchups.get(player_species, {})
-    key = f"{boss_species}_Lv{boss_level}"
+    key = make_boss_key(boss_species, boss_level)
     return p_data.get(key)
 
 
@@ -486,7 +487,7 @@ def hp_after_fight(m, current_hp, is_switch=False, worst_case=True, vol_switch_d
 
 def voluntary_switch_dmg(matchups, pivot_damage, current, fighter,
                          b_species, b_level):
-    boss_key = f"{b_species}_Lv{b_level}"
+    boss_key = make_boss_key(b_species, b_level)
     pd = pivot_damage.get(boss_key, {})
     if not pd:
         return None

@@ -1,6 +1,7 @@
 ﻿"""Item, TM/tutor recommendation engine with resource economics for Nuzlocke planning."""
 
 from analysis.types import ItemRecommendation
+from core.boss_team import mon_key
 from core.pokemon_data import SPECIES_DATA, MOVE_DATA, LEVEL_EVOLUTIONS, get_effectiveness
 from core.game_logic import (
     TMS, HELD_ITEMS, EVOLUTION_STONES, MOVE_TUTORS,
@@ -316,7 +317,7 @@ def recommend_tms_for_boss(party, boss_team, matchups, badge_count, used_tms=Non
             known_moves.add(clean)
 
         for b in boss_team:
-            b_key = f"{b['species']}_Lv{b['level']}"
+            b_key = mon_key(b)
             m = matchups.get(p_species, {}).get(b_key)
             if not m:
                 continue

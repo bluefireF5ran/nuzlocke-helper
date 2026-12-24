@@ -17,6 +17,7 @@ from core.game_logic import (
     TM_COMPAT, WATER_ENCOUNTERS, detect_player_starter, get_next_boss,
     get_accessible_encounters, get_rival_starter,
 )
+from core.boss_team import applies, mon_ivs
 from core.game_registry import registry
 from core.mechanics import (
     calc_damage, get_ability_immunity, get_effectiveness, get_move_category,
@@ -225,7 +226,7 @@ def _profile(mon, cap, extra_moves=()):
 
 
 def _average_iv():
-    return 7 if registry.generation < 3 else 15
+    return 15  # Gen 2: a DV of 7, on the same scale
 
 
 def _boss_mons(boss_data, starter):
@@ -233,29 +234,17 @@ def _boss_mons(boss_data, starter):
     rival = get_rival_starter(starter) if starter else None
     out, raw = [], []
     for p in boss_data.get("pokemon", []):
-        note = p.get("notes") or ""
-        skip = False
-        for s in STARTER_FAMILIES:
-            if f"Rival starter: {s}" in note:
-                skip = s != rival
-                break
-            if any(f"{t} {s}" in note for t in ("If player chose", "If you picked",
-                                                "Ace if you picked")):
-                skip = s != starter
-                break
         name = p.get("name") or p.get("species")
-        if skip or name not in SPECIES_DATA:
+        if not applies(p, starter, rival) or name not in SPECIES_DATA:
             continue
         raw.append({**p, "name": name, "notes": ""})
-        iv_raw = p.get("iv") if p.get("iv") is not None else p.get("iv_scale")
-        top = 15 if registry.generation < 3 else 31
-        iv = top if iv_raw is None else min(top, iv_raw * top // 255)
+        ivs = mon_ivs(p, boss_data)
         prof = _profile({"species": name, "level": p["level"], "moves": p.get("moves", []),
-                         "ability": p.get("ability", ""),
-                         "ivs": dict.fromkeys(_STAT_KEYS, iv)}, p["level"])
+                         "ability": p.get("ability", ""), "nature": p.get("nature", ""),
+                         "ivs": ivs}, p["level"])
         # A boss mon is exactly the listed species, never an evolution of it
         if prof["species"] != name:
-            prof = _exact_profile(name, p, iv)
+            prof = _exact_profile(name, p, ivs)
         if not p.get("moves"):
             prof["moves"] = _clean_moves(
                 _level_up_moves(name, 0, p["level"])[-4:])
@@ -263,15 +252,16 @@ def _boss_mons(boss_data, starter):
     return out, {**boss_data, "pokemon": raw}
 
 
-def _exact_profile(name, entry, iv):
-    from core.mechanics import calc_stat
+def _exact_profile(name, entry, ivs):
+    from core.mechanics import calc_stat, get_nature_mod
     types, base, _ = SPECIES_DATA[name]
     keys = ("HP", "Atk", "Def", "SpA", "SpD", "Spe")
     return {
         "species": name, "original": name, "level": entry["level"],
         "types": list(types), "moves": _clean_moves(entry.get("moves")),
         "ability": _ability(entry.get("ability", ""), name),
-        "stats": {k: calc_stat(b, iv, 0, entry["level"], is_hp=k == "HP")
+        "stats": {k: calc_stat(b, ivs["Spd" if k == "Spe" else k], 0, entry["level"], is_hp=k == "HP",
+                               nature_mod=get_nature_mod(entry.get("nature", ""), k))
                   for k, b in zip(keys, base)},
     }
 

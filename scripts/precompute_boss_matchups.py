@@ -28,11 +28,12 @@ if _ROOT not in sys.path:
 from core.game_logic import (
     BOSSES, ENCOUNTERS, GIFTS, ROUTE_PROGRESSION,
     TMS, TM_COMPAT, MOVE_TUTORS, LEARNSETS, HM_MOVES,
-    STARTER_FAMILIES, GYM_LEADERS, reload_game,
+    STARTER_FAMILIES, GYM_LEADERS, get_rival_starter, reload_game,
     WATER_ENCOUNTERS, EVOLUTION_STONES, WATER_GATES,
 )
+from core.boss_team import applies, mon_ivs, mon_key, number_repeats
 from core.pokemon_data import SPECIES_DATA, MOVE_DATA
-from core.mechanics import project_evolution, get_effectiveness, calc_stat, calc_damage
+from core.mechanics import project_evolution, get_effectiveness, get_nature_mod, calc_stat, calc_damage
 from analysis.moveset_utils import (
     candidate_moves, optimize_moveset, generate_moveset_candidates,
     moveset_score, stat_match_factor, evo_chain,
@@ -462,21 +463,35 @@ _STATUS_COMBAT: dict[str, dict] = {
 
 # ── Combat simulation helpers ────────────────────────────────────────────────
 
-def _calc_stats(species: str, level: int, iv: int = 0) -> dict | None:
-    """All six stats for *species* at *level* / *iv* / 0 EV / Hardy."""
+def _calc_stats(species: str, level: int, ivs: dict | None = None,
+                nature: str = "") -> dict | None:
+    """All six stats for *species* at *level* and 0 EV (0 IV by default)."""
     sp = SPECIES_DATA.get(species)
     if not sp:
         return None
     _, base, _ = sp
-    iv = min(iv, 31)
-    return {
-        "hp":  calc_stat(base[0], iv, 0, level, is_hp=True),
-        "atk": calc_stat(base[1], iv, 0, level),
-        "def": calc_stat(base[2], iv, 0, level),
-        "spa": calc_stat(base[3], iv, 0, level),
-        "spd": calc_stat(base[4], iv, 0, level),
-        "spe": calc_stat(base[5], iv, 0, level),
-    }
+    return {name: calc_stat(base[i], (ivs or {}).get(key, 0), 0, level, is_hp=i == 0,
+                            nature_mod=get_nature_mod(nature, key))
+            for i, (name, key) in enumerate(_STAT_KEYS)}
+
+
+_STAT_KEYS = (("hp", "HP"), ("atk", "Atk"), ("def", "Def"),
+              ("spa", "SpA"), ("spd", "SpD"), ("spe", "Spd"))
+
+
+def _boss_stats(bmon: dict, boss_data: dict) -> dict | None:
+    return _calc_stats(bmon["name"], bmon["level"], mon_ivs(bmon, boss_data), bmon.get("nature", ""))
+
+
+def _teams(boss_data: dict) -> list[list[dict]]:
+    """The teams this boss can bring: one per starter if it is the rival."""
+    out = []
+    for starter in list(STARTER_FAMILIES) or [""]:
+        rival = get_rival_starter(starter) if starter else ""
+        team = [m for m in boss_data.get("pokemon", []) if applies(m, starter, rival)]
+        if team not in out:
+            out.append(team)
+    return [number_repeats([dict(m) for m in team], "name") for team in out]
 
 
 def _move_dpt(atk_types, atk_level: int, atk_stats: dict,
@@ -507,13 +522,9 @@ def _move_dpt(atk_types, atk_level: int, atk_stats: dict,
 
 
 def _boss_total_hp(boss_data: dict) -> float:
-    """Sum HP of all boss mons (for tier effectiveness calculation)."""
-    total = 0.0
-    for bmon in boss_data.get("pokemon", []):
-        bs = _calc_stats(bmon["name"], bmon["level"], iv=bmon.get("iv", 0))
-        if bs:
-            total += bs["hp"]
-    return total
+    """HP of the boss team (for tier effectiveness), averaged over its teams."""
+    teams = _teams(boss_data)
+    return sum((_boss_stats(m, boss_data) or {"hp": 0})["hp"] for t in teams for m in t) / len(teams)
 
 
 # ── Turn-based combat simulation ─────────────────────────────────────────────
@@ -521,6 +532,19 @@ def _boss_total_hp(boss_data: dict) -> float:
 def _simulate_combat(player_species: str, player_level: int,
                      player_moves: list[str],
                      boss_data: dict) -> tuple[float, float, dict]:
+    """Average of :func:`_simulate_team` over the teams the boss can bring."""
+    results = [_simulate_team(player_species, player_level, player_moves, boss_data, team)
+               for team in _teams(boss_data)]
+    dealt = sum(r[0] for r in results) / len(results)
+    boss_hp = sum(r[1] for r in results) / len(results)
+    # A mon shared by several teams keeps its result from the first
+    breakdown = {k: v for r in reversed(results) for k, v in r[2].items()}
+    return dealt, boss_hp, breakdown
+
+
+def _simulate_team(player_species: str, player_level: int,
+                   player_moves: list[str], boss_data: dict,
+                   team: list[dict]) -> tuple[float, float, dict]:
     """Deterministic turn-based sequential combat estimation.
 
     Carries player HP across boss mons to capture sweep potential.
@@ -535,7 +559,7 @@ def _simulate_combat(player_species: str, player_level: int,
         return 0.0, 1.0, {}
     p_types = p_sp[0]
     p_ability = p_sp[2][0] if p_sp[2] else ""
-    p_stats = _calc_stats(player_species, player_level, iv=0)
+    p_stats = _calc_stats(player_species, player_level)
     if not p_stats:
         return 0.0, 1.0, {}
 
@@ -545,17 +569,17 @@ def _simulate_combat(player_species: str, player_level: int,
     total_dealt = 0.0
     breakdown: dict[str, dict] = {}
 
-    for bmon in boss_data.get("pokemon", []):
+    for bmon in team:
         bname = bmon["name"]
         blevel = bmon["level"]
         btypes = bmon.get("types", [])
-        bkey = f"{bname}_Lv{blevel}"
+        bkey = mon_key(bmon)
 
         # Look up defender ability from species data
         b_sp = SPECIES_DATA.get(bname)
-        b_ability = b_sp[2][0] if b_sp and b_sp[2] else ""
+        b_ability = bmon.get("ability") or (b_sp[2][0] if b_sp and b_sp[2] else "")
 
-        b_stats = _calc_stats(bname, blevel, iv=bmon.get("iv", 0))
+        b_stats = _boss_stats(bmon, boss_data)
         if not b_stats:
             continue
         boss_hp = float(b_stats["hp"])

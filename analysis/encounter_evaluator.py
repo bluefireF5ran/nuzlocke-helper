@@ -16,6 +16,7 @@ from typing import TYPE_CHECKING
 if TYPE_CHECKING:
     from analysis.types import DeepEncounterResult
 
+from core.boss_team import applies, mon_ivs, mon_key
 from core.game_registry import registry
 from core.pokemon_data import SPECIES_DATA, MOVE_DATA, get_effectiveness
 from core.game_logic import (
@@ -23,7 +24,7 @@ from core.game_logic import (
     ENCOUNTERS, EVOLUTION_STONES, get_accessible_encounters,
     get_rival_starter,
 )
-from core.mechanics import project_evolution, calc_stat, get_move_category, calc_damage, project_mon_to_cap
+from core.mechanics import project_evolution, calc_stat, get_move_category, calc_damage, get_nature_mod, project_mon_to_cap
 from bridge.smogon_bridge_client import call_smogon_bridge, build_smogon_boss_team
 from analysis.encounter_tracker import (
     _build_boss_badge_groups, _build_evo_families, access_before,
@@ -405,44 +406,24 @@ def compute_team_gaps(party, pc, remaining_bosses, boss_data_map, starter,
         boss_team_raw = boss_data.get("pokemon", [])
         boss_team = []
         for bmon in boss_team_raw:
-            note = bmon.get("notes", "")
-            if note and all_starters:
-                skip = False
-                for st in all_starters:
-                    if (f"If player chose {st}" in note
-                            or f"If you picked {st}" in note
-                            or f"Ace if you picked {st}" in note):
-                        if starter and starter != st:
-                            skip = True
-                        elif not starter:
-                            skip = True
-                        break
-                for st in all_starters:
-                    if f"Rival starter: {st}" in note:
-                        if rival_starter and rival_starter != st:
-                            skip = True
-                        elif not rival_starter:
-                            skip = True
-                        break
-                if skip:
-                    continue
+            if not applies(bmon, starter, rival_starter):
+                continue
 
             b_data = SPECIES_DATA.get(bmon["name"])
             if not b_data:
                 continue
             b_types, b_stats, _ = b_data
             b_level = bmon["level"]
-            iv_raw = bmon.get("iv") or bmon.get("iv_scale")
-            iv = (iv_raw * 31 // 255) if iv_raw is not None else 31
+            ivs, nature = mon_ivs(bmon, boss_data), bmon.get("nature", "")
+            stat = {key: calc_stat(b_stats[i], ivs[key], 0, b_level, is_hp=i == 0,
+                                   nature_mod=get_nature_mod(nature, key))
+                    for i, key in enumerate(("HP", "Atk", "Def", "SpA", "SpD"))}
             boss_team.append({
                 "species": bmon["name"],
                 "types": b_types,
                 "level": b_level,
-                "hp":   calc_stat(b_stats[0], iv, 0, b_level, is_hp=True),
-                "atk":  calc_stat(b_stats[1], iv, 0, b_level),
-                "def_": calc_stat(b_stats[2], iv, 0, b_level),
-                "spa":  calc_stat(b_stats[3], iv, 0, b_level),
-                "spd":  calc_stat(b_stats[4], iv, 0, b_level),
+                "hp": stat["HP"], "atk": stat["Atk"], "def_": stat["Def"],
+                "spa": stat["SpA"], "spd": stat["SpD"],
                 "moves": bmon.get("moves", []),
             })
 
@@ -675,7 +656,6 @@ def compute_route_exclusivity(tracker_data, family_map, owned_families):
         for sp in enc_data.get("pokemon", []):
             all_species.add(sp)
         from config import get_game_version
-        from core.game_registry import registry
         for suffix in registry.get_version_include_suffixes(get_game_version()):
             for sp in enc_data.get(suffix, []):
                 all_species.add(sp)
@@ -984,7 +964,7 @@ def evaluate_candidates(candidates, remaining_bosses, boss_data_map,
             details = {"safe_handles": [], "risky_handles": [], "handles_ace": False}
 
             for bmon in boss_team:
-                bkey = f"{bmon['species']}_Lv{bmon['level']}"
+                bkey = mon_key(bmon)
                 mu = mon_matchups.get(bkey, {})
 
                 if mu.get("can_solo_safely"):

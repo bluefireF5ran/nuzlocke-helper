@@ -15,6 +15,42 @@
 
 const calc = require('../../repos/damage-calc/calc/dist');
 
+const { Stats } = require('../../repos/damage-calc/calc/dist/stats');
+
+// The library gives every Gen 1-2 mon full stat experience. Trainer mons have
+// none and the player's have what they earned, so "ev" is read here as the raw
+// stat experience (0-65535).
+const libraryStat = Stats.calcStat.bind(Stats);
+Stats.calcStat = (g, stat, base, iv, ev, level, nature) => {
+  if (g.num > 2) return libraryStat(g, stat, base, iv, ev, level, nature);
+  const bonus = Math.floor(Math.min(255, Math.ceil(Math.sqrt(ev || 0))) / 4);
+  const core = Math.floor(((base + Math.floor(iv / 2)) * 2 + bonus) * level / 100);
+  return core + (stat === 'hp' ? level + 10 : 5);
+};
+
+// Badge boosts have to survive the copies the library makes before each calc.
+const BasePokemon = Object.getPrototypeOf(calc.Pokemon.prototype);
+const libraryClone = BasePokemon.clone;
+BasePokemon.clone = function () {
+  return applyBadges(libraryClone.call(this), this.badgeBoosts);
+};
+
+const BOOST_IDS = { Atk: 'atk', Def: 'def', SpA: 'spa', SpD: 'spd', Spd: 'spe' };
+
+function applyBadges(mon, boosts) {
+  if (!boosts) return mon;
+  mon.badgeBoosts = boosts;
+  for (const key of boosts.stats) {
+    const stat = BOOST_IDS[key];
+    // 110/100 in Gen 3; +1/8, up to 999, in Gen 2
+    const value = gen.num > 2 ? Math.floor(mon.rawStats[stat] * 110 / 100)
+      : Math.min(999, mon.rawStats[stat] + Math.floor(mon.rawStats[stat] / 8));
+    mon.rawStats[stat] = value;
+    mon.stats[stat] = value;
+  }
+  return mon;
+}
+
 // Generation is set per-request from the input JSON (default: 3)
 let gen = calc.Generations.get(3);
 
@@ -22,11 +58,18 @@ function setGeneration(genNum) {
   gen = calc.Generations.get(genNum || 3);
 }
 
+// Saves write "TwistedSpoon" or "BrightPowder"; the library wants its own spelling.
+function itemName(name) {
+  if (!name) return undefined;
+  const item = gen.items.get(moveId(name));
+  return item ? item.name : name;
+}
+
 function buildPokemon(data) {
   const opts = {
     level: data.level || 50,
     nature: data.nature || undefined,
-    item: data.item || undefined,
+    item: itemName(data.item),
     ability: data.ability || undefined,
     curHP: data.current_hp,
   };
@@ -46,14 +89,15 @@ function buildPokemon(data) {
       opts.ivs.spd = spc;
     }
   }
-  if (data.evs) {
+  if (data.evs || gen.num < 3) {
+    const evs = data.evs || {};
     opts.evs = {
-      hp: data.evs.HP ?? 0,
-      atk: data.evs.Atk ?? 0,
-      def: data.evs.Def ?? 0,
-      spa: data.evs.SpA ?? 0,
-      spd: data.evs.SpD ?? 0,
-      spe: data.evs.Spd ?? data.evs.Spe ?? 0,
+      hp: evs.HP ?? 0,
+      atk: evs.Atk ?? 0,
+      def: evs.Def ?? 0,
+      spa: evs.SpA ?? 0,
+      spd: evs.SpD ?? 0,
+      spe: evs.Spd ?? evs.Spe ?? 0,
     };
     // Gen 1-2: Special is unified — SpA and SpD EVs must match
     if (gen.num < 3) {
@@ -203,6 +247,29 @@ function calcSingle(attacker, defender, moveName, field) {
   };
 }
 
+// Same species and level can appear twice in a team; those mons carry a key.
+const foeKey = data => data.key || `${data.species}_Lv${data.level}`;
+
+// Gen 2 badges also add 1/8 to the damage of moves of their type.
+function boostByType(result, boosts) {
+  if (!boosts || !boosts.types || !boosts.types.length || !result.damage_range[1]) return result;
+  const move = gen.moves.get(moveId(result.move));
+  if (!move || !boosts.types.includes(move.type)) return result;
+  const up = n => n + Math.floor(n / 8);
+  const hp = result.defender_hp;
+  const [min, max] = result.damage_range.map(up);
+  return {
+    ...result,
+    damage_range: [min, max],
+    damage_rolls: result.damage_rolls.map(up),
+    pct_range: [min, max].map(n => +(n / hp * 100).toFixed(1)),
+    nHKO_worst: Math.ceil(hp / min),
+    nHKO_best: Math.ceil(hp / max),
+    is_ohko: max >= hp,
+    guaranteed_ohko: min >= hp,
+  };
+}
+
 function processSingle(input) {
   const attacker = buildPokemon(input.attacker);
   const defender = buildPokemon(input.defender);
@@ -240,8 +307,8 @@ function processBatch(input) {
     results.matchups[pName] = {};
 
     for (const b of bossTeam) {
-      const bName = b.data.species;
-      const bLevel = b.data.level;
+      const boosts = b.data.player_boosts;
+      const player = applyBadges(p.mon.clone(), boosts);
 
       // Outgoing: player's moves → boss
       const outgoing = [];
@@ -249,14 +316,14 @@ function processBatch(input) {
       for (const moveName of playerMoves) {
         const cleaned = moveName.replace(/\s*\(.*?\)\s*$/, '').trim();
         if (!cleaned || cleaned === '---' || cleaned === '(none)') continue;
-        outgoing.push(calcSingle(p.mon.clone(), b.mon.clone(), cleaned, field));
+        outgoing.push(boostByType(calcSingle(player.clone(), b.mon.clone(), cleaned, field), boosts));
       }
 
       // Incoming: boss's moves → player
       const incoming = [];
       const bossMoves = b.data.moves || [];
       for (const moveName of bossMoves) {
-        incoming.push(calcSingle(b.mon.clone(), p.mon.clone(), moveName, field));
+        incoming.push(calcSingle(b.mon.clone(), player.clone(), moveName, field));
       }
 
       // Best outgoing (highest avg damage, excluding self-KO moves)
@@ -279,7 +346,7 @@ function processBatch(input) {
         .sort((a, b) => b.damage_range[1] - a.damage_range[1])[0] || null;
 
       // Speed comparison
-      const pSpeed = p.mon.stats.spe;
+      const pSpeed = player.stats.spe;
       const bSpeed = b.mon.stats.spe;
       const playerFaster = pSpeed > bSpeed;
 
@@ -347,7 +414,7 @@ function processBatch(input) {
         switchInDmg = worstIn.damage_range;
       }
 
-      results.matchups[pName][`${bName}_Lv${bLevel}`] = {
+      results.matchups[pName][foeKey(b.data)] = {
         outgoing: outgoing,
         incoming: incoming,
         best_outgoing: bestOut,
@@ -373,13 +440,14 @@ function processBatch(input) {
   // Allows the planner to compute: "if boss chose Ember (for Ivysaur), how much does Ember do to Nidoking?"
   results.pivot_damage = {};  // {bossMon_LvN: {moveName: {playerSpecies: [min, max]}}}
   for (const b of bossTeam) {
-    const bKey = `${b.data.species}_Lv${b.data.level}`;
+    const bKey = foeKey(b.data);
     results.pivot_damage[bKey] = {};
     const bossMoves = b.data.moves || [];
     for (const moveName of bossMoves) {
       results.pivot_damage[bKey][moveName] = {};
       for (const p of party) {
-        const res = calcSingle(b.mon.clone(), p.mon.clone(), moveName, field);
+        const player = applyBadges(p.mon.clone(), b.data.player_boosts);
+        const res = calcSingle(b.mon.clone(), player, moveName, field);
         results.pivot_damage[bKey][moveName][p.data.key || p.data.species] = res.damage_range;
       }
     }

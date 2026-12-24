@@ -1,11 +1,67 @@
 {
   "level_cap": 53,
-  "species_count": 106,
+  "species_count": 103,
   "rankings": [
+    {
+      "species": "Relicanth",
+      "evolved": "Relicanth",
+      "score": 680.8,
+      "best_moveset": [
+        "Ancient Power",
+        "Earthquake",
+        "Yawn",
+        "Rock Smash"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ancient Power",
+            "Calm Mind",
+            "Earthquake",
+            "Yawn"
+          ],
+          "score": 616.9
+        },
+        {
+          "moves": [
+            "Ancient Power",
+            "Calm Mind",
+            "Earthquake",
+            "Rock Smash"
+          ],
+          "score": 491.0
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Ancient Power",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Ancient Power",
+          "score": 155.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "Ancient Power",
+          "score": 171.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "Ancient Power",
+          "score": 160.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "Ancient Power",
+          "score": 29.8
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 124",
+      "tier": "S"
+    },
     {
       "species": "Slugma",
       "evolved": "Magcargo",
-      "score": 663.9,
+      "score": 664.0,
       "best_moveset": [
         "Overheat",
         "Flamethrower",
@@ -15,21 +71,21 @@
       "alt_movesets": [
         {
           "moves": [
-            "Overheat",
-            "Rock Slide",
-            "Yawn",
-            "Light Screen"
-          ],
-          "score": 656.5
-        },
-        {
-          "moves": [
             "Flamethrower",
             "Fire Blast",
             "Rock Slide",
             "Yawn"
           ],
-          "score": 655.9
+          "score": 654.9
+        },
+        {
+          "moves": [
+            "Overheat",
+            "Rock Slide",
+            "Yawn",
+            "Light Screen"
+          ],
+          "score": 654.3
         }
       ],
       "per_boss_mon": {
@@ -47,11 +103,11 @@
         },
         "Glalie_Lv52": {
           "best_move": "Overheat",
-          "score": 161.0
+          "score": 160.0
         },
         "Walrein_Lv53": {
           "best_move": "Overheat",
-          "score": 11.9
+          "score": 13.0
         }
       },
       "variants_tested": 5,
@@ -61,12 +117,12 @@
     {
       "species": "Torchic",
       "evolved": "Blaziken",
-      "score": 652.5,
+      "score": 539.9,
       "best_moveset": [
         "Sky Uppercut",
         "Overheat",
         "Bulk Up",
-        "Return"
+        "Earthquake"
       ],
       "alt_movesets": [
         {
@@ -74,9 +130,9 @@
             "Sky Uppercut",
             "Overheat",
             "Rock Tomb",
-            "Return"
+            "Earthquake"
           ],
-          "score": 652.3
+          "score": 537.8
         },
         {
           "moves": [
@@ -85,7 +141,7 @@
             "Overheat",
             "Flamethrower"
           ],
-          "score": 652.3
+          "score": 537.8
         }
       ],
       "per_boss_mon": {
@@ -103,11 +159,11 @@
         },
         "Glalie_Lv52": {
           "best_move": "Overheat",
-          "score": 161.0
+          "score": 48.9
         },
         "Walrein_Lv53": {
-          "best_move": "Sky Uppercut",
-          "score": 0.5
+          "best_move": "",
+          "score": 0.0
         }
       },
       "variants_tested": 6,
@@ -115,121 +171,9 @@
       "tier": "S"
     },
     {
-      "species": "Cyndaquil",
-      "evolved": "Typhlosion",
-      "score": 611.0,
-      "best_moveset": [
-        "Overheat",
-        "Brick Break",
-        "Toxic",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Brick Break",
-            "Toxic"
-          ],
-          "score": 611.0
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Brick Break",
-            "Return"
-          ],
-          "score": 594.5
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Overheat",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Overheat",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "Overheat",
-          "score": 171.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "Overheat",
-          "score": 120.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Littleroot Town",
-      "tier": "S"
-    },
-    {
-      "species": "Spheal",
-      "evolved": "Walrein",
-      "score": 504.3,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Rock Tomb",
-        "Encore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Iron Tail",
-            "Encore"
-          ],
-          "score": 503.6
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Iron Tail",
-            "Return"
-          ],
-          "score": 301.8
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Surf",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Surf",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "Rock Tomb",
-          "score": 171.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "Surf",
-          "score": 13.3
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Shoal Cave",
-      "tier": "S"
-    },
-    {
       "species": "Magnemite",
       "evolved": "Magneton",
-      "score": 497.6,
+      "score": 494.8,
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
@@ -242,18 +186,18 @@
             "Thunderbolt",
             "Thunder",
             "Thunder Wave",
-            "Return"
+            "Toxic"
           ],
-          "score": 495.7
+          "score": 494.8
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Thunder Wave",
-            "Frustration"
+            "Reflect",
+            "Toxic"
           ],
-          "score": 495.7
+          "score": 493.9
         }
       ],
       "per_boss_mon": {
@@ -271,7 +215,7 @@
         },
         "Glalie_Lv52": {
           "best_move": "Thunderbolt",
-          "score": 6.6
+          "score": 3.8
         },
         "Walrein_Lv53": {
           "best_move": "",
@@ -280,62 +224,6 @@
       },
       "variants_tested": 5,
       "first_route": "New Mauville",
-      "tier": "S"
-    },
-    {
-      "species": "Machamp",
-      "evolved": "Machamp",
-      "score": 493.0,
-      "best_moveset": [
-        "Cross Chop",
-        "Bulk Up",
-        "Flamethrower",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Cross Chop",
-            "Rock Tomb",
-            "Flamethrower",
-            "Return"
-          ],
-          "score": 492.3
-        },
-        {
-          "moves": [
-            "Cross Chop",
-            "Vital Throw",
-            "Rock Tomb",
-            "Flamethrower"
-          ],
-          "score": 492.3
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Cross Chop",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Cross Chop",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "Cross Chop",
-          "score": 171.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "Cross Chop",
-          "score": 2.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Jagged Pass (trade)",
       "tier": "S"
     },
     {
@@ -354,7 +242,7 @@
             "Brick Break",
             "Megahorn",
             "Bulk Up",
-            "Return"
+            "Earthquake"
           ],
           "score": 491.0
         },
@@ -363,9 +251,9 @@
             "Brick Break",
             "Megahorn",
             "Rock Tomb",
-            "Return"
+            "Toxic"
           ],
-          "score": 450.9
+          "score": 465.8
         }
       ],
       "per_boss_mon": {
@@ -395,46 +283,46 @@
       "tier": "S"
     },
     {
-      "species": "Houndour",
-      "evolved": "Houndoom",
+      "species": "Machamp",
+      "evolved": "Machamp",
       "score": 491.0,
       "best_moveset": [
-        "Overheat",
+        "Cross Chop",
+        "Bulk Up",
         "Flamethrower",
-        "Crunch",
-        "Toxic"
+        "Earthquake"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Overheat",
-            "Crunch",
-            "Toxic",
-            "Return"
+            "Cross Chop",
+            "Rock Tomb",
+            "Flamethrower",
+            "Earthquake"
           ],
-          "score": 491.0
+          "score": 486.1
         },
         {
           "moves": [
-            "Overheat",
-            "Crunch",
-            "Iron Tail",
-            "Return"
+            "Cross Chop",
+            "Vital Throw",
+            "Rock Tomb",
+            "Flamethrower"
           ],
-          "score": 474.4
+          "score": 486.1
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Overheat",
+          "best_move": "Cross Chop",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Overheat",
+          "best_move": "Cross Chop",
           "score": 155.0
         },
         "Sealeo_Lv52": {
-          "best_move": "Overheat",
+          "best_move": "Cross Chop",
           "score": 171.0
         },
         "Glalie_Lv52": {
@@ -447,63 +335,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Safari Zone",
-      "tier": "S"
-    },
-    {
-      "species": "Mareep",
-      "evolved": "Ampharos",
-      "score": 491.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Brick Break",
-        "Thunder Wave",
-        "Light Screen"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Brick Break",
-            "Light Screen"
-          ],
-          "score": 491.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Brick Break",
-            "Thunder Wave"
-          ],
-          "score": 360.4
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Thunderbolt",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Thunderbolt",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "Thunderbolt",
-          "score": 171.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
+      "first_route": "Jagged Pass (trade)",
       "tier": "S"
     },
     {
@@ -513,8 +345,8 @@
       "best_moveset": [
         "Overheat",
         "Iron Tail",
-        "Return",
-        "Toxic"
+        "Toxic",
+        "Will-O-Wisp"
       ],
       "alt_movesets": [
         {
@@ -522,7 +354,7 @@
             "Overheat",
             "Flamethrower",
             "Iron Tail",
-            "Toxic"
+            "Will-O-Wisp"
           ],
           "score": 491.0
         },
@@ -531,9 +363,9 @@
             "Overheat",
             "Flamethrower",
             "Iron Tail",
-            "Return"
+            "Toxic"
           ],
-          "score": 455.0
+          "score": 393.9
         }
       ],
       "per_boss_mon": {
@@ -563,69 +395,13 @@
       "tier": "S"
     },
     {
-      "species": "Ralts",
-      "evolved": "Gardevoir",
-      "score": 491.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Psychic",
-        "Calm Mind",
-        "Light Screen"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Psychic",
-            "Light Screen",
-            "Return"
-          ],
-          "score": 354.3
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Psychic",
-            "Calm Mind",
-            "Return"
-          ],
-          "score": 337.6
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Thunderbolt",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Psychic",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "Thunderbolt",
-          "score": 171.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 102",
-      "tier": "S"
-    },
-    {
       "species": "Slakoth",
       "evolved": "Slaking",
       "score": 491.0,
       "best_moveset": [
-        "Bulk Up",
+        "Encore",
         "Thunderbolt",
-        "Return",
+        "Strength",
         "Flamethrower"
       ],
       "alt_movesets": [
@@ -633,32 +409,32 @@
           "moves": [
             "Brick Break",
             "Thunderbolt",
-            "Return",
+            "Strength",
             "Flamethrower"
           ],
-          "score": 456.9
+          "score": 450.0
         },
         {
           "moves": [
             "Brick Break",
             "Thunderbolt",
-            "Frustration",
-            "Flamethrower"
+            "Strength",
+            "Fire Blast"
           ],
-          "score": 456.9
+          "score": 450.0
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Strength",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Return",
+          "best_move": "Strength",
           "score": 155.0
         },
         "Sealeo_Lv52": {
-          "best_move": "Return",
+          "best_move": "Strength",
           "score": 171.0
         },
         "Glalie_Lv52": {
@@ -680,8 +456,8 @@
       "score": 491.0,
       "best_moveset": [
         "Overheat",
+        "Flamethrower",
         "Iron Tail",
-        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -689,19 +465,19 @@
           "moves": [
             "Overheat",
             "Iron Tail",
-            "Return",
+            "Toxic",
             "Sludge Bomb"
           ],
-          "score": 467.7
+          "score": 491.0
         },
         {
           "moves": [
             "Overheat",
-            "Flamethrower",
             "Iron Tail",
-            "Return"
+            "Body Slam",
+            "Sludge Bomb"
           ],
-          "score": 467.7
+          "score": 461.0
         }
       ],
       "per_boss_mon": {
@@ -728,6 +504,118 @@
       },
       "variants_tested": 6,
       "first_route": "Fiery Path",
+      "tier": "S"
+    },
+    {
+      "species": "Makuhita",
+      "evolved": "Hariyama",
+      "score": 480.9,
+      "best_moveset": [
+        "Brick Break",
+        "Rock Tomb",
+        "Earthquake",
+        "Bulk Up"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Vital Throw",
+            "Rock Tomb",
+            "Earthquake",
+            "Bulk Up"
+          ],
+          "score": 446.1
+        },
+        {
+          "moves": [
+            "Vital Throw",
+            "Rock Tomb",
+            "Bulk Up",
+            "Strength"
+          ],
+          "score": 446.1
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Brick Break",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Brick Break",
+          "score": 155.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "Brick Break",
+          "score": 160.9
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Granite Cave",
+      "tier": "S"
+    },
+    {
+      "species": "Mareep",
+      "evolved": "Ampharos",
+      "score": 477.5,
+      "best_moveset": [
+        "Thunderbolt",
+        "Brick Break",
+        "Thunder Wave",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Brick Break",
+            "Light Screen"
+          ],
+          "score": 438.8
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Brick Break",
+            "Thunder Wave"
+          ],
+          "score": 346.7
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Thunderbolt",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Thunderbolt",
+          "score": 155.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "Thunderbolt",
+          "score": 157.5
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
       "tier": "S"
     },
     {
@@ -784,204 +672,36 @@
       },
       "variants_tested": 6,
       "first_route": "Granite Cave",
-      "tier": "A"
-    },
-    {
-      "species": "Makuhita",
-      "evolved": "Hariyama",
-      "score": 457.0,
-      "best_moveset": [
-        "Vital Throw",
-        "Rock Tomb",
-        "Return",
-        "Bulk Up"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Vital Throw",
-            "Rock Tomb",
-            "Frustration",
-            "Bulk Up"
-          ],
-          "score": 457.0
-        },
-        {
-          "moves": [
-            "Vital Throw",
-            "Rock Tomb",
-            "Earthquake",
-            "Bulk Up"
-          ],
-          "score": 457.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Vital Throw",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Vital Throw",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "Vital Throw",
-          "score": 137.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Granite Cave",
-      "tier": "A"
-    },
-    {
-      "species": "Relicanth",
-      "evolved": "Relicanth",
-      "score": 427.2,
-      "best_moveset": [
-        "Rock Tomb",
-        "Return",
-        "Earthquake",
-        "Yawn"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Tomb",
-            "Frustration",
-            "Earthquake",
-            "Yawn"
-          ],
-          "score": 427.2
-        },
-        {
-          "moves": [
-            "Rock Tomb",
-            "Return",
-            "Earthquake",
-            "Toxic"
-          ],
-          "score": 384.6
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Rock Tomb",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Rock Tomb",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "Rock Tomb",
-          "score": 107.2
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 124",
-      "tier": "A"
-    },
-    {
-      "species": "Chinchou",
-      "evolved": "Lanturn",
-      "score": 424.1,
-      "best_moveset": [
-        "Thunderbolt",
-        "Surf",
-        "Ice Beam",
-        "Thunder Wave"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Surf",
-            "Thunder Wave"
-          ],
-          "score": 424.1
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Hydro Pump",
-            "Thunder Wave"
-          ],
-          "score": 424.1
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Thunderbolt",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Thunderbolt",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "Thunderbolt",
-          "score": 104.1
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 124",
-      "tier": "A"
+      "tier": "S"
     },
     {
       "species": "Numel",
       "evolved": "Camerupt",
-      "score": 422.6,
+      "score": 412.6,
       "best_moveset": [
         "Eruption",
-        "Toxic",
+        "Rock Slide",
         "Earthquake",
-        "Return"
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Eruption",
-            "Rock Slide",
+            "Toxic",
             "Earthquake",
-            "Return"
+            "Strength"
           ],
-          "score": 401.2
+          "score": 412.6
         },
         {
           "moves": [
             "Eruption",
             "Rock Slide",
             "Earthquake",
-            "Frustration"
+            "Strength"
           ],
-          "score": 401.2
+          "score": 393.4
         }
       ],
       "per_boss_mon": {
@@ -995,7 +715,7 @@
         },
         "Sealeo_Lv52": {
           "best_move": "Eruption",
-          "score": 102.6
+          "score": 92.6
         },
         "Glalie_Lv52": {
           "best_move": "",
@@ -1008,50 +728,50 @@
       },
       "variants_tested": 6,
       "first_route": "Route 112",
-      "tier": "A"
+      "tier": "S"
     },
     {
-      "species": "Totodile",
-      "evolved": "Feraligatr",
-      "score": 408.6,
+      "species": "Houndour",
+      "evolved": "Houndoom",
+      "score": 389.2,
       "best_moveset": [
-        "Brick Break",
-        "Iron Tail",
-        "Surf",
-        "Return"
+        "Overheat",
+        "Solar Beam",
+        "Crunch",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Brick Break",
-            "Iron Tail",
-            "Surf",
-            "Frustration"
+            "Overheat",
+            "Solar Beam",
+            "Crunch",
+            "Iron Tail"
           ],
-          "score": 408.6
+          "score": 373.1
         },
         {
           "moves": [
-            "Brick Break",
-            "Iron Tail",
-            "Surf",
-            "Earthquake"
+            "Overheat",
+            "Flamethrower",
+            "Solar Beam",
+            "Crunch"
           ],
-          "score": 408.6
+          "score": 373.1
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Brick Break",
+          "best_move": "Overheat",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Brick Break",
+          "best_move": "Overheat",
           "score": 155.0
         },
         "Sealeo_Lv52": {
-          "best_move": "Brick Break",
-          "score": 88.6
+          "best_move": "Overheat",
+          "score": 69.2
         },
         "Glalie_Lv52": {
           "best_move": "",
@@ -1063,51 +783,51 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Littleroot Town",
+      "first_route": "Safari Zone",
       "tier": "A"
     },
     {
       "species": "Pineco",
       "evolved": "Forretress",
-      "score": 331.9,
+      "score": 384.2,
       "best_moveset": [
-        "Return",
         "Earthquake",
-        "Giga Drain",
-        "Light Screen"
+        "Solar Beam",
+        "Light Screen",
+        "Double-Edge"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Earthquake",
-            "Giga Drain",
+            "Solar Beam",
+            "Strength",
             "Light Screen"
           ],
-          "score": 331.9
+          "score": 326.8
         },
         {
           "moves": [
-            "Return",
             "Earthquake",
             "Giga Drain",
-            "Toxic"
+            "Strength",
+            "Light Screen"
           ],
-          "score": 320.0
+          "score": 326.8
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Double-Edge",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Return",
+          "best_move": "Double-Edge",
           "score": 155.0
         },
         "Sealeo_Lv52": {
-          "best_move": "Return",
-          "score": 11.9
+          "best_move": "Double-Edge",
+          "score": 64.2
         },
         "Glalie_Lv52": {
           "best_move": "",
@@ -1123,206 +843,38 @@
       "tier": "A"
     },
     {
-      "species": "Mudkip",
-      "evolved": "Swampert",
-      "score": 321.9,
+      "species": "Ralts",
+      "evolved": "Gardevoir",
+      "score": 383.5,
       "best_moveset": [
-        "Brick Break",
-        "Earthquake",
-        "Iron Tail",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Earthquake",
-            "Iron Tail",
-            "Rock Tomb"
-          ],
-          "score": 321.4
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Earthquake",
-            "Iron Tail",
-            "Surf"
-          ],
-          "score": 321.4
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Brick Break",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Brick Break",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "Brick Break",
-          "score": 1.9
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Starter",
-      "tier": "A"
-    },
-    {
-      "species": "Grimer",
-      "evolved": "Muk",
-      "score": 321.8,
-      "best_moveset": [
-        "Brick Break",
         "Thunderbolt",
-        "Sludge Bomb",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Thunderbolt",
-            "Sludge Bomb",
-            "Fire Blast"
-          ],
-          "score": 321.8
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Thunderbolt",
-            "Sludge Bomb",
-            "Rock Tomb"
-          ],
-          "score": 321.8
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Brick Break",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Brick Break",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "Brick Break",
-          "score": 1.8
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Fiery Path",
-      "tier": "A"
-    },
-    {
-      "species": "Anorith",
-      "evolved": "Armaldo",
-      "score": 320.0,
-      "best_moveset": [
-        "Brick Break",
-        "Rock Tomb",
-        "Iron Tail",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Toxic",
-            "Rock Tomb",
-            "Iron Tail",
-            "Return"
-          ],
-          "score": 320.0
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Rock Tomb",
-            "Iron Tail",
-            "Return"
-          ],
-          "score": 313.6
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Brick Break",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Brick Break",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Rustboro City",
-      "tier": "A"
-    },
-    {
-      "species": "Chimecho",
-      "evolved": "Chimecho",
-      "score": 320.0,
-      "best_moveset": [
         "Psychic",
         "Calm Mind",
-        "Yawn",
         "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Thunderbolt",
             "Psychic",
             "Calm Mind",
-            "Light Screen",
-            "Return"
+            "Hypnosis"
           ],
-          "score": 320.0
+          "score": 332.4
         },
         {
           "moves": [
+            "Thunderbolt",
             "Psychic",
             "Calm Mind",
-            "Light Screen",
-            "Frustration"
+            "Reflect"
           ],
           "score": 320.0
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Psychic",
+          "best_move": "Thunderbolt",
           "score": 165.0
         },
         "Glalie_Lv50": {
@@ -1330,8 +882,8 @@
           "score": 155.0
         },
         "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Thunderbolt",
+          "score": 63.5
         },
         "Glalie_Lv52": {
           "best_move": "",
@@ -1343,7 +895,175 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Mt. Pyre",
+      "first_route": "Route 102",
+      "tier": "A"
+    },
+    {
+      "species": "Spheal",
+      "evolved": "Walrein",
+      "score": 378.7,
+      "best_moveset": [
+        "Ice Beam",
+        "Surf",
+        "Rock Tomb",
+        "Encore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Iron Tail",
+            "Encore"
+          ],
+          "score": 378.4
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Iron Tail",
+            "Earthquake"
+          ],
+          "score": 278.9
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Surf",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Surf",
+          "score": 155.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "Rock Tomb",
+          "score": 58.7
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Shoal Cave",
+      "tier": "A"
+    },
+    {
+      "species": "Anorith",
+      "evolved": "Armaldo",
+      "score": 370.6,
+      "best_moveset": [
+        "Ancient Power",
+        "Brick Break",
+        "Iron Tail",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ancient Power",
+            "Toxic",
+            "Iron Tail",
+            "Earthquake"
+          ],
+          "score": 370.6
+        },
+        {
+          "moves": [
+            "Ancient Power",
+            "Brick Break",
+            "Iron Tail",
+            "Earthquake"
+          ],
+          "score": 359.7
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Ancient Power",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Ancient Power",
+          "score": 155.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "Ancient Power",
+          "score": 50.6
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Rustboro City (revive Claw Fossil) (gift)",
+      "tier": "A"
+    },
+    {
+      "species": "Chinchou",
+      "evolved": "Lanturn",
+      "score": 357.3,
+      "best_moveset": [
+        "Thunderbolt",
+        "Surf",
+        "Ice Beam",
+        "Thunder Wave"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Surf",
+            "Thunder Wave"
+          ],
+          "score": 357.3
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Hydro Pump",
+            "Thunder Wave"
+          ],
+          "score": 357.3
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Thunderbolt",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Thunderbolt",
+          "score": 155.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "Thunderbolt",
+          "score": 37.3
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 124",
       "tier": "A"
     },
     {
@@ -1362,18 +1082,18 @@
             "Thunderbolt",
             "Thunder",
             "Light Screen",
-            "Return"
+            "Rollout"
           ],
-          "score": 295.7
+          "score": 287.9
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
             "Light Screen",
-            "Frustration"
+            "Secret Power"
           ],
-          "score": 295.7
+          "score": 287.9
         }
       ],
       "per_boss_mon": {
@@ -1403,33 +1123,33 @@
       "tier": "A"
     },
     {
-      "species": "Gulpin",
-      "evolved": "Swalot",
+      "species": "Grimer",
+      "evolved": "Muk",
       "score": 320.0,
       "best_moveset": [
-        "Giga Drain",
+        "Toxic",
+        "Thunderbolt",
         "Sludge Bomb",
-        "Ice Beam",
-        "Encore"
+        "Flamethrower"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Encore",
+            "Brick Break",
+            "Thunderbolt",
             "Sludge Bomb",
-            "Ice Beam",
-            "Return"
+            "Flamethrower"
           ],
-          "score": 320.0
+          "score": 311.6
         },
         {
           "moves": [
-            "Giga Drain",
+            "Brick Break",
+            "Thunderbolt",
             "Sludge Bomb",
-            "Ice Beam",
-            "Yawn"
+            "Rock Tomb"
           ],
-          "score": 242.7
+          "score": 311.6
         }
       ],
       "per_boss_mon": {
@@ -1455,7 +1175,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 110",
+      "first_route": "Fiery Path",
       "tier": "A"
     },
     {
@@ -1466,7 +1186,7 @@
         "Cross Chop",
         "Bulk Up",
         "Flamethrower",
-        "Return"
+        "Earthquake"
       ],
       "alt_movesets": [
         {
@@ -1474,9 +1194,9 @@
             "Cross Chop",
             "Rock Tomb",
             "Flamethrower",
-            "Return"
+            "Earthquake"
           ],
-          "score": 301.2
+          "score": 295.1
         },
         {
           "moves": [
@@ -1485,7 +1205,7 @@
             "Rock Tomb",
             "Flamethrower"
           ],
-          "score": 301.2
+          "score": 295.1
         }
       ],
       "per_boss_mon": {
@@ -1515,62 +1235,6 @@
       "tier": "A"
     },
     {
-      "species": "Mawile",
-      "evolved": "Mawile",
-      "score": 320.0,
-      "best_moveset": [
-        "Brick Break",
-        "Flamethrower",
-        "Toxic",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Flamethrower",
-            "Rock Tomb",
-            "Return"
-          ],
-          "score": 272.2
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Flamethrower",
-            "Rock Tomb",
-            "Frustration"
-          ],
-          "score": 272.2
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Brick Break",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Brick Break",
-          "score": 155.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Cave of Origin",
-      "tier": "A"
-    },
-    {
       "species": "Minun",
       "evolved": "Minun",
       "score": 320.0,
@@ -1588,7 +1252,7 @@
             "Encore",
             "Iron Tail"
           ],
-          "score": 275.5
+          "score": 266.5
         },
         {
           "moves": [
@@ -1597,7 +1261,7 @@
             "Light Screen",
             "Iron Tail"
           ],
-          "score": 258.6
+          "score": 248.1
         }
       ],
       "per_boss_mon": {
@@ -1627,6 +1291,62 @@
       "tier": "A"
     },
     {
+      "species": "Mudkip",
+      "evolved": "Swampert",
+      "score": 320.0,
+      "best_moveset": [
+        "Brick Break",
+        "Earthquake",
+        "Iron Tail",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Brick Break",
+            "Earthquake",
+            "Iron Tail",
+            "Rock Tomb"
+          ],
+          "score": 314.8
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Earthquake",
+            "Iron Tail",
+            "Surf"
+          ],
+          "score": 314.8
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Brick Break",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Brick Break",
+          "score": 155.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Starter",
+      "tier": "A"
+    },
+    {
       "species": "Pinsir",
       "evolved": "Pinsir",
       "score": 320.0,
@@ -1634,7 +1354,7 @@
         "Brick Break",
         "Rock Tomb",
         "Swords Dance",
-        "Return"
+        "Earthquake"
       ],
       "alt_movesets": [
         {
@@ -1651,9 +1371,9 @@
             "Brick Break",
             "Submission",
             "Rock Tomb",
-            "Return"
+            "Bulk Up"
           ],
-          "score": 272.8
+          "score": 320.0
         }
       ],
       "per_boss_mon": {
@@ -1700,7 +1420,7 @@
             "Encore",
             "Iron Tail"
           ],
-          "score": 263.4
+          "score": 251.2
         },
         {
           "moves": [
@@ -1709,7 +1429,7 @@
             "Light Screen",
             "Iron Tail"
           ],
-          "score": 251.3
+          "score": 237.8
         }
       ],
       "per_boss_mon": {
@@ -1739,42 +1459,42 @@
       "tier": "A"
     },
     {
-      "species": "Snubbull",
-      "evolved": "Granbull",
+      "species": "Solrock",
+      "evolved": "Solrock",
       "score": 320.0,
       "best_moveset": [
-        "Bulk Up",
-        "Return",
-        "Thunderbolt",
-        "Iron Tail"
+        "Rock Slide",
+        "Overheat",
+        "Earthquake",
+        "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Brick Break",
-            "Return",
-            "Thunderbolt",
-            "Iron Tail"
+            "Rock Slide",
+            "Overheat",
+            "Calm Mind",
+            "Earthquake"
           ],
-          "score": 265.2
+          "score": 318.5
         },
         {
           "moves": [
-            "Brick Break",
-            "Frustration",
-            "Thunderbolt",
-            "Iron Tail"
+            "Rock Slide",
+            "Flamethrower",
+            "Calm Mind",
+            "Earthquake"
           ],
-          "score": 265.2
+          "score": 318.5
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Rock Slide",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Return",
+          "best_move": "Rock Slide",
           "score": 155.0
         },
         "Sealeo_Lv52": {
@@ -1790,8 +1510,8 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Safari Zone",
+      "variants_tested": 5,
+      "first_route": "Meteor Falls",
       "tier": "A"
     },
     {
@@ -1800,28 +1520,28 @@
       "score": 320.0,
       "best_moveset": [
         "Psychic",
+        "Shock Wave",
         "Calm Mind",
-        "Light Screen",
-        "Reflect"
+        "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psychic",
+            "Shock Wave",
             "Calm Mind",
-            "Light Screen",
-            "Iron Tail"
+            "Reflect"
           ],
           "score": 320.0
         },
         {
           "moves": [
             "Psychic",
+            "Shock Wave",
             "Calm Mind",
-            "Reflect",
             "Iron Tail"
           ],
-          "score": 320.0
+          "score": 258.9
         }
       ],
       "per_boss_mon": {
@@ -1856,37 +1576,37 @@
       "score": 320.0,
       "best_moveset": [
         "Brick Break",
-        "Return",
-        "Bulk Up",
-        "Earthquake"
+        "Thrash",
+        "Rock Tomb",
+        "Bulk Up"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Brick Break",
-            "Return",
+            "Strength",
             "Rock Tomb",
-            "Earthquake"
+            "Bulk Up"
           ],
-          "score": 304.4
+          "score": 320.0
         },
         {
           "moves": [
             "Brick Break",
-            "Return",
-            "Frustration",
-            "Rock Tomb"
+            "Thrash",
+            "Bulk Up",
+            "Earthquake"
           ],
-          "score": 304.4
+          "score": 320.0
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Brick Break",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Return",
+          "best_move": "Brick Break",
           "score": 155.0
         },
         "Sealeo_Lv52": {
@@ -1907,33 +1627,89 @@
       "tier": "A"
     },
     {
-      "species": "Tentacool",
-      "evolved": "Tentacruel",
-      "score": 319.7,
+      "species": "Mawile",
+      "evolved": "Mawile",
+      "score": 316.1,
       "best_moveset": [
-        "Surf",
+        "Brick Break",
+        "Flamethrower",
         "Toxic",
-        "Sludge Bomb",
-        "Ice Beam"
+        "Spit Up"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Surf",
-            "Giga Drain",
-            "Hydro Pump",
-            "Sludge Bomb"
+            "Brick Break",
+            "Flamethrower",
+            "Rock Tomb",
+            "Spit Up"
           ],
-          "score": 227.5
+          "score": 267.5
         },
         {
           "moves": [
-            "Surf",
-            "Giga Drain",
-            "Hydro Pump",
-            "Ice Beam"
+            "Brick Break",
+            "Fire Blast",
+            "Rock Tomb",
+            "Spit Up"
           ],
-          "score": 227.5
+          "score": 267.5
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Brick Break",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Brick Break",
+          "score": 151.1
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Victory Road",
+      "tier": "A"
+    },
+    {
+      "species": "Gulpin",
+      "evolved": "Swalot",
+      "score": 313.2,
+      "best_moveset": [
+        "Encore",
+        "Solar Beam",
+        "Sludge Bomb",
+        "Spit Up"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shock Wave",
+            "Solar Beam",
+            "Sludge Bomb",
+            "Spit Up"
+          ],
+          "score": 212.7
+        },
+        {
+          "moves": [
+            "Shock Wave",
+            "Giga Drain",
+            "Sludge Bomb",
+            "Spit Up"
+          ],
+          "score": 212.7
         }
       ],
       "per_boss_mon": {
@@ -1942,8 +1718,8 @@
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Surf",
-          "score": 154.7
+          "best_move": "Sludge Bomb",
+          "score": 148.2
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -1959,159 +1735,47 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Abandoned Ship",
-      "tier": "B"
+      "first_route": "Route 110",
+      "tier": "A"
     },
     {
-      "species": "Alakazam",
-      "evolved": "Alakazam",
-      "score": 318.8,
+      "species": "Snubbull",
+      "evolved": "Granbull",
+      "score": 308.3,
       "best_moveset": [
-        "Psychic",
-        "Calm Mind",
-        "Light Screen",
-        "Reflect"
+        "Bulk Up",
+        "Strength",
+        "Thunderbolt",
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Psychic",
-            "Calm Mind",
-            "Light Screen",
+            "Brick Break",
+            "Strength",
+            "Thunderbolt",
             "Iron Tail"
           ],
-          "score": 318.8
-        },
-        {
-          "moves": [
-            "Psychic",
-            "Calm Mind",
-            "Reflect",
-            "Iron Tail"
-          ],
-          "score": 261.8
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Psychic",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Psychic",
-          "score": 153.8
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 116 (trade)",
-      "tier": "B"
-    },
-    {
-      "species": "Solrock",
-      "evolved": "Solrock",
-      "score": 318.5,
-      "best_moveset": [
-        "Rock Slide",
-        "Overheat",
-        "Return",
-        "Calm Mind"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Slide",
-            "Overheat",
-            "Frustration",
-            "Calm Mind"
-          ],
-          "score": 318.5
-        },
-        {
-          "moves": [
-            "Rock Slide",
-            "Overheat",
-            "Calm Mind",
-            "Earthquake"
-          ],
-          "score": 318.5
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Rock Slide",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Rock Slide",
-          "score": 153.5
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Meteor Falls",
-      "tier": "B"
-    },
-    {
-      "species": "Marill",
-      "evolved": "Azumarill",
-      "score": 312.9,
-      "best_moveset": [
-        "Brick Break",
-        "Surf",
-        "Iron Tail",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Toxic",
-            "Surf",
-            "Iron Tail",
-            "Ice Beam"
-          ],
-          "score": 264.3
+          "score": 258.0
         },
         {
           "moves": [
             "Brick Break",
-            "Surf",
-            "Iron Tail",
-            "Ice Beam"
+            "Strength",
+            "Thunderbolt",
+            "Rock Tomb"
           ],
-          "score": 217.9
+          "score": 258.0
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Brick Break",
+          "best_move": "Strength",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Brick Break",
-          "score": 147.9
+          "best_move": "Iron Tail",
+          "score": 143.3
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -2127,13 +1791,13 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 104",
+      "first_route": "Safari Zone",
       "tier": "B"
     },
     {
       "species": "Electrike",
       "evolved": "Manectric",
-      "score": 309.5,
+      "score": 303.9,
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
@@ -2148,7 +1812,7 @@
             "Iron Tail",
             "Toxic"
           ],
-          "score": 273.4
+          "score": 269.2
         },
         {
           "moves": [
@@ -2157,7 +1821,7 @@
             "Thunder Wave",
             "Iron Tail"
           ],
-          "score": 268.0
+          "score": 264.0
         }
       ],
       "per_boss_mon": {
@@ -2167,7 +1831,7 @@
         },
         "Glalie_Lv50": {
           "best_move": "Thunderbolt",
-          "score": 144.5
+          "score": 138.9
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -2187,43 +1851,43 @@
       "tier": "B"
     },
     {
-      "species": "Magikarp",
-      "evolved": "Gyarados",
-      "score": 305.8,
+      "species": "Shuppet",
+      "evolved": "Banette",
+      "score": 300.2,
       "best_moveset": [
         "Thunderbolt",
-        "Dragon Dance",
-        "Return",
-        "Flamethrower"
+        "Shadow Ball",
+        "Calm Mind",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunderbolt",
-            "Dragon Dance",
-            "Frustration",
-            "Flamethrower"
+            "Thunder",
+            "Shadow Ball",
+            "Calm Mind"
           ],
-          "score": 305.8
+          "score": 265.0
         },
         {
           "moves": [
             "Thunderbolt",
-            "Dragon Dance",
-            "Return",
-            "Earthquake"
+            "Thunder",
+            "Shadow Ball",
+            "Toxic"
           ],
-          "score": 305.8
+          "score": 251.0
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Thunderbolt",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Return",
-          "score": 140.8
+          "best_move": "Shadow Ball",
+          "score": 135.2
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -2239,47 +1903,215 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Abandoned Ship",
+      "first_route": "Route 121",
+      "tier": "B"
+    },
+    {
+      "species": "Chimecho",
+      "evolved": "Chimecho",
+      "score": 300.0,
+      "best_moveset": [
+        "Psychic",
+        "Shock Wave",
+        "Calm Mind",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Shock Wave",
+            "Calm Mind",
+            "Yawn"
+          ],
+          "score": 290.7
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Shock Wave",
+            "Calm Mind",
+            "Reflect"
+          ],
+          "score": 275.9
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Psychic",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Psychic",
+          "score": 135.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Mt. Pyre",
+      "tier": "B"
+    },
+    {
+      "species": "Raichu",
+      "evolved": "Raichu",
+      "score": 299.1,
+      "best_moveset": [
+        "Thunderbolt",
+        "Thunder",
+        "Brick Break",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Brick Break",
+            "Iron Tail",
+            "Thunder Wave"
+          ],
+          "score": 254.4
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Brick Break",
+            "Thunder Wave"
+          ],
+          "score": 254.4
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Thunderbolt",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Brick Break",
+          "score": 134.1
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Marill",
+      "evolved": "Azumarill",
+      "score": 297.4,
+      "best_moveset": [
+        "Brick Break",
+        "Surf",
+        "Iron Tail",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Toxic",
+            "Surf",
+            "Iron Tail",
+            "Ice Beam"
+          ],
+          "score": 245.0
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Surf",
+            "Iron Tail",
+            "Ice Beam"
+          ],
+          "score": 205.8
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Brick Break",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Brick Break",
+          "score": 132.4
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 104",
       "tier": "B"
     },
     {
       "species": "Whismur",
       "evolved": "Exploud",
-      "score": 305.7,
+      "score": 291.5,
       "best_moveset": [
-        "Toxic",
+        "Brick Break",
         "Overheat",
-        "Return",
-        "Ice Beam"
+        "Toxic",
+        "Solar Beam"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Brick Break",
             "Overheat",
-            "Return",
-            "Ice Beam"
+            "Shock Wave",
+            "Solar Beam"
           ],
-          "score": 276.6
+          "score": 265.3
         },
         {
           "moves": [
             "Brick Break",
             "Overheat",
             "Flamethrower",
-            "Return"
+            "Shock Wave"
           ],
-          "score": 276.6
+          "score": 265.3
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Brick Break",
           "score": 165.0
         },
         "Glalie_Lv50": {
           "best_move": "Overheat",
-          "score": 140.7
+          "score": 126.5
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -2299,43 +2131,155 @@
       "tier": "B"
     },
     {
-      "species": "Ludicolo",
-      "evolved": "Ludicolo",
-      "score": 301.0,
+      "species": "Koffing",
+      "evolved": "Weezing",
+      "score": 290.7,
       "best_moveset": [
-        "Giga Drain",
-        "Brick Break",
-        "Surf",
+        "Thunderbolt",
+        "Flamethrower",
+        "Sludge Bomb",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Thunderbolt",
+            "Flamethrower",
+            "Fire Blast",
+            "Sludge Bomb"
+          ],
+          "score": 262.9
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Fire Blast",
+            "Thunder",
+            "Sludge Bomb"
+          ],
+          "score": 262.9
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Thunderbolt",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Flamethrower",
+          "score": 125.7
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Fiery Path",
+      "tier": "B"
+    },
+    {
+      "species": "Magikarp",
+      "evolved": "Gyarados",
+      "score": 288.9,
+      "best_moveset": [
+        "Thunderbolt",
+        "Dragon Dance",
+        "Flamethrower",
+        "Earthquake"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Dragon Dance",
+            "Thrash",
+            "Earthquake"
+          ],
+          "score": 288.9
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Dragon Dance",
+            "Fire Blast",
+            "Earthquake"
+          ],
+          "score": 249.3
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Earthquake",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Earthquake",
+          "score": 123.9
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Abandoned Ship",
+      "tier": "B"
+    },
+    {
+      "species": "Ludicolo",
+      "evolved": "Ludicolo",
+      "score": 288.1,
+      "best_moveset": [
+        "Solar Beam",
+        "Toxic",
+        "Surf",
+        "Ice Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
             "Giga Drain",
-            "Toxic",
-            "Surf",
+            "Brick Break",
+            "Hydro Pump",
             "Ice Beam"
           ],
-          "score": 301.0
+          "score": 251.1
         },
         {
           "moves": [
             "Giga Drain",
             "Brick Break",
             "Surf",
-            "Hydro Pump"
+            "Ice Beam"
           ],
-          "score": 258.8
+          "score": 250.0
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Giga Drain",
+          "best_move": "Solar Beam",
           "score": 165.0
         },
         "Glalie_Lv50": {
           "best_move": "Surf",
-          "score": 136.0
+          "score": 123.1
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -2355,16 +2299,81 @@
       "tier": "B"
     },
     {
+      "species": "Tentacool",
+      "evolved": "Tentacruel",
+      "score": 283.5,
+      "best_moveset": [
+        "Surf",
+        "Giga Drain",
+        "Sludge Bomb",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Toxic",
+            "Sludge Bomb",
+            "Ice Beam"
+          ],
+          "score": 280.8
+        },
+        {
+          "moves": [
+            "Surf",
+            "Giga Drain",
+            "Hydro Pump",
+            "Sludge Bomb"
+          ],
+          "score": 196.8
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Giga Drain",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Surf",
+          "score": 118.5
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Abandoned Ship",
+      "tier": "B"
+    },
+    {
       "species": "Wigglytuff",
       "evolved": "Wigglytuff",
-      "score": 294.7,
+      "score": 278.7,
       "best_moveset": [
         "Thunderbolt",
         "Light Screen",
         "Flamethrower",
-        "Return"
+        "Solar Beam"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Brick Break",
+            "Fire Blast",
+            "Solar Beam"
+          ],
+          "score": 226.1
+        },
         {
           "moves": [
             "Thunderbolt",
@@ -2372,16 +2381,7 @@
             "Flamethrower",
             "Fire Blast"
           ],
-          "score": 234.7
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Brick Break",
-            "Fire Blast",
-            "Return"
-          ],
-          "score": 234.7
+          "score": 226.1
         }
       ],
       "per_boss_mon": {
@@ -2391,7 +2391,7 @@
         },
         "Glalie_Lv50": {
           "best_move": "Flamethrower",
-          "score": 129.7
+          "score": 113.7
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -2413,10 +2413,10 @@
     {
       "species": "Miltank",
       "evolved": "Miltank",
-      "score": 288.9,
+      "score": 273.7,
       "best_moveset": [
         "Toxic",
-        "Return",
+        "Body Slam",
         "Thunderbolt",
         "Iron Tail"
       ],
@@ -2424,30 +2424,30 @@
         {
           "moves": [
             "Brick Break",
-            "Return",
+            "Body Slam",
             "Thunderbolt",
             "Iron Tail"
           ],
-          "score": 245.9
+          "score": 240.1
         },
         {
           "moves": [
             "Brick Break",
-            "Frustration",
+            "Body Slam",
             "Thunderbolt",
-            "Iron Tail"
+            "Rock Tomb"
           ],
-          "score": 245.9
+          "score": 240.1
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Body Slam",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Return",
-          "score": 123.9
+          "best_move": "Iron Tail",
+          "score": 108.7
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -2467,99 +2467,43 @@
       "tier": "B"
     },
     {
-      "species": "Koffing",
-      "evolved": "Weezing",
-      "score": 279.7,
+      "species": "Alakazam",
+      "evolved": "Alakazam",
+      "score": 268.0,
       "best_moveset": [
-        "Toxic",
-        "Flamethrower",
-        "Sludge Bomb",
-        "Return"
+        "Psychic",
+        "Shock Wave",
+        "Calm Mind",
+        "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Fire Blast",
-            "Sludge Bomb"
+            "Psychic",
+            "Shock Wave",
+            "Calm Mind",
+            "Reflect"
           ],
-          "score": 267.2
+          "score": 238.4
         },
         {
           "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Fire Blast",
-            "Thunder"
+            "Psychic",
+            "Shock Wave",
+            "Calm Mind",
+            "Toxic"
           ],
-          "score": 267.2
+          "score": 228.0
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Sludge Bomb",
+          "best_move": "Psychic",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Flamethrower",
-          "score": 114.7
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Fiery Path",
-      "tier": "B"
-    },
-    {
-      "species": "Snorunt",
-      "evolved": "Glalie",
-      "score": 270.6,
-      "best_moveset": [
-        "Ice Beam",
-        "Return",
-        "Earthquake",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Return",
-            "Earthquake",
-            "Light Screen"
-          ],
-          "score": 221.9
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Frustration",
-            "Earthquake",
-            "Light Screen"
-          ],
-          "score": 221.9
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Return",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Return",
-          "score": 105.6
+          "best_move": "Psychic",
+          "score": 103.0
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -2575,47 +2519,47 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Shoal Cave",
+      "first_route": "Route 116 (trade)",
       "tier": "B"
     },
     {
       "species": "Skarmory",
       "evolved": "Skarmory",
-      "score": 267.0,
+      "score": 264.9,
       "best_moveset": [
         "Steel Wing",
-        "Return",
-        "Air Cutter",
-        "Toxic"
+        "Aerial Ace",
+        "Toxic",
+        "Rock Smash"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Steel Wing",
-            "Frustration",
-            "Air Cutter",
-            "Toxic"
+            "Aerial Ace",
+            "Toxic",
+            "Secret Power"
           ],
-          "score": 267.0
+          "score": 264.9
         },
         {
           "moves": [
             "Steel Wing",
-            "Return",
+            "Air Cutter",
             "Toxic",
             "Rock Smash"
           ],
-          "score": 267.0
+          "score": 264.9
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Steel Wing",
           "score": 165.0
         },
         "Glalie_Lv50": {
           "best_move": "Steel Wing",
-          "score": 102.0
+          "score": 99.9
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -2635,211 +2579,43 @@
       "tier": "B"
     },
     {
-      "species": "Shuppet",
-      "evolved": "Banette",
-      "score": 265.0,
+      "species": "Lileep",
+      "evolved": "Cradily",
+      "score": 256.4,
       "best_moveset": [
-        "Thunderbolt",
-        "Shadow Ball",
-        "Return",
-        "Calm Mind"
+        "Ancient Power",
+        "Solar Beam",
+        "Spit Up",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Frustration",
-            "Calm Mind"
-          ],
-          "score": 265.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Shadow Ball",
-            "Calm Mind"
-          ],
-          "score": 265.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Thunderbolt",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Shadow Ball",
-          "score": 100.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 121",
-      "tier": "B"
-    },
-    {
-      "species": "Kecleon",
-      "evolved": "Kecleon",
-      "score": 262.2,
-      "best_moveset": [
-        "Toxic",
-        "Thunderbolt",
-        "Return",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Thunderbolt",
-            "Return",
-            "Flamethrower"
-          ],
-          "score": 232.6
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Thunderbolt",
-            "Frustration",
-            "Flamethrower"
-          ],
-          "score": 232.6
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Return",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Return",
-          "score": 97.2
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 118",
-      "tier": "B"
-    },
-    {
-      "species": "Raichu",
-      "evolved": "Raichu",
-      "score": 261.5,
-      "best_moveset": [
-        "Thunderbolt",
-        "Thunder",
-        "Brick Break",
-        "Thunder Wave"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder Wave",
-            "Iron Tail",
-            "Return"
-          ],
-          "score": 261.3
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Brick Break",
-            "Iron Tail",
-            "Return"
-          ],
-          "score": 237.4
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Thunderbolt",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Brick Break",
-          "score": 96.5
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Safari Zone (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Chikorita",
-      "evolved": "Meganium",
-      "score": 256.2,
-      "best_moveset": [
-        "Giga Drain",
-        "Iron Tail",
-        "Return",
-        "Light Screen"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Iron Tail",
-            "Return",
+            "Ancient Power",
+            "Solar Beam",
+            "Spit Up",
             "Earthquake"
           ],
-          "score": 210.6
+          "score": 230.1
         },
         {
           "moves": [
+            "Ancient Power",
             "Giga Drain",
-            "Iron Tail",
-            "Frustration",
+            "Spit Up",
             "Earthquake"
           ],
-          "score": 210.6
+          "score": 230.1
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Giga Drain",
+          "best_move": "Ancient Power",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Iron Tail",
-          "score": 91.2
+          "best_move": "Ancient Power",
+          "score": 91.4
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -2855,7 +2631,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Littleroot Town",
+      "first_route": "Rustboro City (revive Root Fossil) (gift)",
       "tier": "B"
     },
     {
@@ -2865,16 +2641,16 @@
       "best_moveset": [
         "Rock Tomb",
         "Shadow Ball",
-        "Return",
-        "Calm Mind"
+        "Calm Mind",
+        "Earthquake"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Rock Tomb",
             "Shadow Ball",
-            "Frustration",
-            "Calm Mind"
+            "Calm Mind",
+            "Ice Beam"
           ],
           "score": 255.9
         },
@@ -2883,7 +2659,7 @@
             "Rock Tomb",
             "Shadow Ball",
             "Calm Mind",
-            "Earthquake"
+            "Strength"
           ],
           "score": 255.9
         }
@@ -2920,26 +2696,26 @@
       "score": 254.9,
       "best_moveset": [
         "Sky Uppercut",
-        "Brick Break",
         "Iron Tail",
+        "Solar Beam",
         "Bulk Up"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sky Uppercut",
+            "Brick Break",
             "Iron Tail",
-            "Bulk Up",
-            "Return"
+            "Bulk Up"
           ],
           "score": 254.9
         },
         {
           "moves": [
             "Sky Uppercut",
+            "Brick Break",
             "Iron Tail",
-            "Giga Drain",
-            "Return"
+            "Solar Beam"
           ],
           "score": 224.9
         }
@@ -2966,48 +2742,48 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Petalburg Woods",
       "tier": "B"
     },
     {
-      "species": "Absol",
-      "evolved": "Absol",
-      "score": 251.3,
+      "species": "Snorunt",
+      "evolved": "Glalie",
+      "score": 252.5,
       "best_moveset": [
-        "Thunderbolt",
-        "Iron Tail",
-        "Flamethrower",
-        "Swords Dance"
+        "Ice Beam",
+        "Earthquake",
+        "Crunch",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
-            "Iron Tail",
-            "Fire Blast",
-            "Swords Dance"
+            "Ice Beam",
+            "Earthquake",
+            "Crunch",
+            "Light Screen"
           ],
-          "score": 251.3
+          "score": 191.1
         },
         {
           "moves": [
-            "Thunderbolt",
-            "Iron Tail",
-            "Flamethrower",
-            "Return"
+            "Ice Beam",
+            "Blizzard",
+            "Earthquake",
+            "Light Screen"
           ],
-          "score": 208.1
+          "score": 191.1
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Thunderbolt",
+          "best_move": "Earthquake",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Iron Tail",
-          "score": 86.3
+          "best_move": "Earthquake",
+          "score": 87.5
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -3023,37 +2799,37 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 120",
+      "first_route": "Shoal Cave",
       "tier": "B"
     },
     {
-      "species": "Stantler",
-      "evolved": "Stantler",
-      "score": 248.7,
+      "species": "Girafarig",
+      "evolved": "Girafarig",
+      "score": 251.5,
       "best_moveset": [
         "Thunderbolt",
-        "Return",
-        "Iron Tail",
+        "Thunder",
+        "Psychic",
         "Calm Mind"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Return",
+            "Calm Mind",
+            "Psychic",
+            "Strength",
             "Iron Tail"
           ],
-          "score": 220.8
+          "score": 208.5
         },
         {
           "moves": [
             "Thunderbolt",
-            "Thunder",
-            "Frustration",
+            "Psychic",
+            "Strength",
             "Iron Tail"
           ],
-          "score": 220.8
+          "score": 203.5
         }
       ],
       "per_boss_mon": {
@@ -3062,8 +2838,8 @@
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Return",
-          "score": 83.7
+          "best_move": "Psychic",
+          "score": 86.5
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -3078,48 +2854,104 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Safari Zone",
+      "tier": "B"
+    },
+    {
+      "species": "Kecleon",
+      "evolved": "Kecleon",
+      "score": 244.7,
+      "best_moveset": [
+        "Brick Break",
+        "Toxic",
+        "Thunderbolt",
+        "Flamethrower"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Brick Break",
+            "Ancient Power",
+            "Thunderbolt",
+            "Flamethrower"
+          ],
+          "score": 220.4
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Ancient Power",
+            "Thunderbolt",
+            "Fire Blast"
+          ],
+          "score": 220.4
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Brick Break",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Brick Break",
+          "score": 79.7
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 118",
       "tier": "B"
     },
     {
       "species": "Sunflora",
       "evolved": "Sunflora",
-      "score": 248.0,
+      "score": 237.0,
       "best_moveset": [
-        "Giga Drain",
+        "Solar Beam",
         "Light Screen",
         "Toxic",
-        "Return"
+        "Sludge Bomb"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Giga Drain",
             "Light Screen",
-            "Return",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Secret Power"
           ],
-          "score": 216.3
+          "score": 210.9
         },
         {
           "moves": [
-            "Giga Drain",
+            "Solar Beam",
             "Light Screen",
-            "Frustration",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Secret Power"
           ],
-          "score": 216.3
+          "score": 209.0
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Giga Drain",
+          "best_move": "Solar Beam",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Giga Drain",
-          "score": 83.0
+          "best_move": "Solar Beam",
+          "score": 72.0
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -3139,33 +2971,89 @@
       "tier": "B"
     },
     {
+      "species": "Absol",
+      "evolved": "Absol",
+      "score": 235.4,
+      "best_moveset": [
+        "Thunderbolt",
+        "Iron Tail",
+        "Flamethrower",
+        "Swords Dance"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Iron Tail",
+            "Fire Blast",
+            "Swords Dance"
+          ],
+          "score": 235.4
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Iron Tail",
+            "Flamethrower",
+            "Calm Mind"
+          ],
+          "score": 217.8
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Thunderbolt",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Iron Tail",
+          "score": 70.4
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 120",
+      "tier": "B"
+    },
+    {
       "species": "Bellossom",
       "evolved": "Bellossom",
-      "score": 236.0,
+      "score": 235.4,
       "best_moveset": [
         "Petal Dance",
-        "Return",
         "Sleep Powder",
-        "Toxic"
+        "Toxic",
+        "Sludge Bomb"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Petal Dance",
-            "Return",
             "Toxic",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Secret Power"
           ],
-          "score": 228.3
+          "score": 227.6
         },
         {
           "moves": [
             "Petal Dance",
-            "Frustration",
-            "Toxic",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Stun Spore",
+            "Secret Power"
           ],
-          "score": 228.3
+          "score": 216.6
         }
       ],
       "per_boss_mon": {
@@ -3175,7 +3063,7 @@
         },
         "Glalie_Lv50": {
           "best_move": "Petal Dance",
-          "score": 71.0
+          "score": 70.4
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -3210,7 +3098,7 @@
             "Petal Dance",
             "Sludge Bomb",
             "Toxic",
-            "Return"
+            "Secret Power"
           ],
           "score": 227.8
         },
@@ -3218,10 +3106,10 @@
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Toxic",
-            "Frustration"
+            "Stun Spore",
+            "Secret Power"
           ],
-          "score": 227.8
+          "score": 218.9
         }
       ],
       "per_boss_mon": {
@@ -3251,43 +3139,155 @@
       "tier": "B"
     },
     {
-      "species": "Lileep",
-      "evolved": "Cradily",
-      "score": 227.9,
+      "species": "Sableye",
+      "evolved": "Sableye",
+      "score": 225.5,
       "best_moveset": [
-        "Giga Drain",
-        "Toxic",
-        "Return",
-        "Earthquake"
+        "Brick Break",
+        "Rock Tomb",
+        "Shock Wave",
+        "Calm Mind"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
+            "Brick Break",
             "Rock Tomb",
-            "Return",
-            "Earthquake"
+            "Shadow Ball",
+            "Calm Mind"
           ],
-          "score": 209.2
+          "score": 225.5
         },
         {
           "moves": [
-            "Giga Drain",
-            "Rock Tomb",
-            "Frustration",
-            "Earthquake"
+            "Brick Break",
+            "Shock Wave",
+            "Shadow Ball",
+            "Calm Mind"
           ],
-          "score": 209.2
+          "score": 225.5
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Giga Drain",
+          "best_move": "Brick Break",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Return",
-          "score": 62.9
+          "best_move": "Brick Break",
+          "score": 60.5
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Granite Cave",
+      "tier": "B"
+    },
+    {
+      "species": "Treecko",
+      "evolved": "Sceptile",
+      "score": 220.6,
+      "best_moveset": [
+        "Leaf Blade",
+        "Brick Break",
+        "Iron Tail",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Leaf Blade",
+            "Brick Break",
+            "Rock Tomb",
+            "Toxic"
+          ],
+          "score": 220.6
+        },
+        {
+          "moves": [
+            "Leaf Blade",
+            "Brick Break",
+            "Iron Tail",
+            "Rock Tomb"
+          ],
+          "score": 202.9
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Leaf Blade",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Brick Break",
+          "score": 55.6
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "C"
+    },
+    {
+      "species": "Baltoy",
+      "evolved": "Claydol",
+      "score": 219.8,
+      "best_moveset": [
+        "Light Screen",
+        "Psychic",
+        "Earthquake",
+        "Solar Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ancient Power",
+            "Psychic",
+            "Earthquake",
+            "Solar Beam"
+          ],
+          "score": 192.4
+        },
+        {
+          "moves": [
+            "Ancient Power",
+            "Earthquake",
+            "Solar Beam",
+            "Psybeam"
+          ],
+          "score": 192.4
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Earthquake",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Earthquake",
+          "score": 54.8
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -3303,20 +3303,29 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Rustboro City",
-      "tier": "B"
+      "first_route": "Route 111",
+      "tier": "C"
     },
     {
       "species": "Illumise",
       "evolved": "Illumise",
-      "score": 227.3,
+      "score": 219.8,
       "best_moveset": [
         "Thunderbolt",
         "Brick Break",
-        "Giga Drain",
+        "Solar Beam",
         "Encore"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Brick Break",
+            "Giga Drain",
+            "Encore"
+          ],
+          "score": 219.8
+        },
         {
           "moves": [
             "Thunderbolt",
@@ -3324,16 +3333,7 @@
             "Brick Break",
             "Encore"
           ],
-          "score": 227.3
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Brick Break",
-            "Giga Drain",
-            "Light Screen"
-          ],
-          "score": 199.3
+          "score": 219.8
         }
       ],
       "per_boss_mon": {
@@ -3343,7 +3343,7 @@
         },
         "Glalie_Lv50": {
           "best_move": "Brick Break",
-          "score": 62.3
+          "score": 54.8
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -3365,7 +3365,7 @@
     {
       "species": "Seviper",
       "evolved": "Seviper",
-      "score": 226.4,
+      "score": 215.3,
       "best_moveset": [
         "Flamethrower",
         "Toxic",
@@ -3380,16 +3380,16 @@
             "Sludge Bomb",
             "Iron Tail"
           ],
-          "score": 211.7
+          "score": 203.3
         },
         {
           "moves": [
             "Flamethrower",
             "Giga Drain",
             "Sludge Bomb",
-            "Return"
+            "Earthquake"
           ],
-          "score": 211.7
+          "score": 203.3
         }
       ],
       "per_boss_mon": {
@@ -3399,7 +3399,7 @@
         },
         "Glalie_Lv50": {
           "best_move": "Flamethrower",
-          "score": 61.4
+          "score": 50.3
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -3419,211 +3419,43 @@
       "tier": "C"
     },
     {
-      "species": "Sableye",
-      "evolved": "Sableye",
-      "score": 226.2,
+      "species": "Stantler",
+      "evolved": "Stantler",
+      "score": 212.8,
       "best_moveset": [
-        "Brick Break",
-        "Rock Tomb",
-        "Shadow Ball",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Rock Tomb",
-            "Shadow Ball",
-            "Calm Mind"
-          ],
-          "score": 225.5
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Calm Mind",
-            "Shadow Ball",
-            "Return"
-          ],
-          "score": 225.5
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Brick Break",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Brick Break",
-          "score": 61.2
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Granite Cave",
-      "tier": "C"
-    },
-    {
-      "species": "Castform",
-      "evolved": "Castform",
-      "score": 225.7,
-      "best_moveset": [
-        "Toxic",
-        "Flamethrower",
-        "Return",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Fire Blast",
-            "Return"
-          ],
-          "score": 218.7
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Flamethrower",
-            "Fire Blast",
-            "Frustration"
-          ],
-          "score": 218.7
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Return",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Flamethrower",
-          "score": 60.7
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Weather Institute (gift)",
-      "tier": "C"
-    },
-    {
-      "species": "Treecko",
-      "evolved": "Sceptile",
-      "score": 225.0,
-      "best_moveset": [
-        "Leaf Blade",
-        "Brick Break",
+        "Thunderbolt",
+        "Solar Beam",
         "Iron Tail",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Leaf Blade",
-            "Brick Break",
-            "Rock Tomb",
-            "Toxic"
-          ],
-          "score": 225.0
-        },
-        {
-          "moves": [
-            "Leaf Blade",
-            "Brick Break",
-            "Iron Tail",
-            "Rock Tomb"
-          ],
-          "score": 206.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Leaf Blade",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Brick Break",
-          "score": 60.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "C"
-    },
-    {
-      "species": "Girafarig",
-      "evolved": "Girafarig",
-      "score": 224.5,
-      "best_moveset": [
-        "Calm Mind",
-        "Psychic",
-        "Return",
-        "Iron Tail"
+        "Secret Power"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunderbolt",
-            "Psychic",
-            "Return",
+            "Thunder",
+            "Solar Beam",
             "Iron Tail"
           ],
-          "score": 208.6
+          "score": 212.8
         },
         {
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Psychic",
-            "Return"
+            "Iron Tail",
+            "Secret Power"
           ],
-          "score": 208.6
+          "score": 212.8
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Psychic",
+          "best_move": "Thunderbolt",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Psychic",
-          "score": 59.5
+          "best_move": "Iron Tail",
+          "score": 47.8
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -3639,230 +3471,6 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Safari Zone",
-      "tier": "C"
-    },
-    {
-      "species": "Horsea",
-      "evolved": "Seadra",
-      "score": 222.5,
-      "best_moveset": [
-        "Surf",
-        "Hydro Pump",
-        "Ice Beam",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Dragon Dance",
-            "Toxic"
-          ],
-          "score": 199.8
-        },
-        {
-          "moves": [
-            "Surf",
-            "Hydro Pump",
-            "Ice Beam",
-            "Dragon Dance"
-          ],
-          "score": 160.2
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Hydro Pump",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Hydro Pump",
-          "score": 57.5
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Pacifidlog Town (trade for Bagon) (gift)",
-      "tier": "C"
-    },
-    {
-      "species": "Wingull",
-      "evolved": "Pelipper",
-      "score": 220.6,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Toxic",
-        "Steel Wing"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Toxic",
-            "Spit Up"
-          ],
-          "score": 220.6
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Toxic",
-            "Return"
-          ],
-          "score": 220.6
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Surf",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Surf",
-          "score": 55.6
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 103",
-      "tier": "C"
-    },
-    {
-      "species": "Baltoy",
-      "evolved": "Claydol",
-      "score": 220.0,
-      "best_moveset": [
-        "Earthquake",
-        "Psychic",
-        "Rock Tomb",
-        "Light Screen"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Psychic",
-            "Light Screen",
-            "Ice Beam"
-          ],
-          "score": 220.0
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Psychic",
-            "Rock Tomb",
-            "Ice Beam"
-          ],
-          "score": 192.5
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Earthquake",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Earthquake",
-          "score": 55.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 111",
-      "tier": "C"
-    },
-    {
-      "species": "Spinarak",
-      "evolved": "Ariados",
-      "score": 217.1,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Return",
-        "Giga Drain",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Giga Drain",
-            "Toxic"
-          ],
-          "score": 217.1
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Frustration",
-            "Giga Drain"
-          ],
-          "score": 197.3
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Sludge Bomb",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Sludge Bomb",
-          "score": 52.1
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
       "first_route": "Safari Zone",
       "tier": "C"
     },
@@ -3882,7 +3490,7 @@
             "Earthquake",
             "Iron Tail",
             "Toxic",
-            "Return"
+            "Strength"
           ],
           "score": 212.0
         },
@@ -3891,7 +3499,7 @@
             "Earthquake",
             "Iron Tail",
             "Rock Tomb",
-            "Return"
+            "Strength"
           ],
           "score": 200.1
         }
@@ -3923,155 +3531,99 @@
       "tier": "C"
     },
     {
-      "species": "Poochyena",
-      "evolved": "Mightyena",
-      "score": 210.0,
-      "best_moveset": [
-        "Iron Tail",
-        "Return",
-        "Crunch",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Iron Tail",
-            "Frustration",
-            "Crunch",
-            "Toxic"
-          ],
-          "score": 210.0
-        },
-        {
-          "moves": [
-            "Iron Tail",
-            "Return",
-            "Crunch",
-            "Shadow Ball"
-          ],
-          "score": 178.0
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Return",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Iron Tail",
-          "score": 45.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 101",
-      "tier": "C"
-    },
-    {
-      "species": "Cacnea",
-      "evolved": "Cacturne",
-      "score": 206.8,
-      "best_moveset": [
-        "Needle Arm",
-        "Revenge",
-        "Return",
-        "Leech Seed"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Needle Arm",
-            "Revenge",
-            "Giga Drain",
-            "Leech Seed"
-          ],
-          "score": 206.8
-        },
-        {
-          "moves": [
-            "Needle Arm",
-            "Revenge",
-            "Giga Drain",
-            "Return"
-          ],
-          "score": 188.9
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Needle Arm",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Revenge",
-          "score": 41.8
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 111",
-      "tier": "C"
-    },
-    {
-      "species": "Zigzagoon",
-      "evolved": "Linoone",
-      "score": 205.0,
+      "species": "Castform",
+      "evolved": "Castform",
+      "score": 211.3,
       "best_moveset": [
         "Thunderbolt",
-        "Return",
-        "Iron Tail",
-        "Toxic"
+        "Flamethrower",
+        "Fire Blast",
+        "Solar Beam"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunderbolt",
-            "Return",
-            "Frustration",
-            "Iron Tail"
+            "Fire Blast",
+            "Thunder",
+            "Solar Beam"
           ],
-          "score": 183.0
+          "score": 211.3
         },
         {
           "moves": [
             "Thunderbolt",
-            "Return",
-            "Thunder",
-            "Iron Tail"
+            "Flamethrower",
+            "Fire Blast",
+            "Thunder"
           ],
-          "score": 183.0
+          "score": 211.3
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Thunderbolt",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Return",
-          "score": 40.0
+          "best_move": "Fire Blast",
+          "score": 46.3
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Weather Institute (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Wingull",
+      "evolved": "Pelipper",
+      "score": 209.6,
+      "best_moveset": [
+        "Surf",
+        "Shock Wave",
+        "Ice Beam",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Shock Wave",
+            "Toxic",
+            "Blizzard"
+          ],
+          "score": 209.6
+        },
+        {
+          "moves": [
+            "Surf",
+            "Shock Wave",
+            "Ice Beam",
+            "Steel Wing"
+          ],
+          "score": 145.9
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Surf",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Surf",
+          "score": 44.6
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -4087,7 +3639,119 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 101",
+      "first_route": "Route 103",
+      "tier": "C"
+    },
+    {
+      "species": "Horsea",
+      "evolved": "Seadra",
+      "score": 209.2,
+      "best_moveset": [
+        "Surf",
+        "Hydro Pump",
+        "Ice Beam",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Dragon Dance",
+            "Toxic"
+          ],
+          "score": 184.2
+        },
+        {
+          "moves": [
+            "Surf",
+            "Hydro Pump",
+            "Ice Beam",
+            "Dragon Dance"
+          ],
+          "score": 144.4
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Hydro Pump",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Hydro Pump",
+          "score": 44.2
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Pacifidlog Town (trade for Bagon) (gift)",
+      "tier": "C"
+    },
+    {
+      "species": "Spinarak",
+      "evolved": "Ariados",
+      "score": 208.7,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Solar Beam",
+        "Toxic",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Giga Drain",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 208.7
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Solar Beam",
+            "Toxic",
+            "Facade"
+          ],
+          "score": 208.7
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Sludge Bomb",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Sludge Bomb",
+          "score": 43.7
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
       "tier": "C"
     },
     {
@@ -4106,7 +3770,7 @@
             "Petal Dance",
             "Sludge Bomb",
             "Toxic",
-            "Return"
+            "Secret Power"
           ],
           "score": 195.3
         },
@@ -4114,10 +3778,10 @@
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Toxic",
-            "Frustration"
+            "Sleep Powder",
+            "Secret Power"
           ],
-          "score": 195.3
+          "score": 189.4
         }
       ],
       "per_boss_mon": {
@@ -4147,43 +3811,43 @@
       "tier": "C"
     },
     {
-      "species": "Shiftry",
-      "evolved": "Shiftry",
-      "score": 203.3,
+      "species": "Vulpix",
+      "evolved": "Vulpix",
+      "score": 202.9,
       "best_moveset": [
-        "Brick Break",
-        "Giga Drain",
-        "Rock Tomb",
-        "Toxic"
+        "Overheat",
+        "Iron Tail",
+        "Toxic",
+        "Will-O-Wisp"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Brick Break",
-            "Giga Drain",
-            "Toxic",
-            "Return"
+            "Overheat",
+            "Flamethrower",
+            "Iron Tail",
+            "Will-O-Wisp"
           ],
-          "score": 203.3
+          "score": 165.0
         },
         {
           "moves": [
-            "Brick Break",
-            "Giga Drain",
-            "Rock Tomb",
-            "Return"
+            "Overheat",
+            "Flamethrower",
+            "Iron Tail",
+            "Toxic"
           ],
-          "score": 192.5
+          "score": 130.2
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Giga Drain",
+          "best_move": "Overheat",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Brick Break",
-          "score": 38.3
+          "best_move": "Overheat",
+          "score": 37.9
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -4198,8 +3862,8 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 102 (stone)",
+      "variants_tested": 5,
+      "first_route": "Mt. Pyre",
       "tier": "C"
     },
     {
@@ -4261,14 +3925,23 @@
     {
       "species": "Rhyhorn",
       "evolved": "Rhydon",
-      "score": 202.3,
+      "score": 202.8,
       "best_moveset": [
-        "Toxic",
+        "Brick Break",
         "Rock Tomb",
         "Earthquake",
-        "Iron Tail"
+        "Toxic"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Toxic",
+            "Rock Tomb",
+            "Earthquake",
+            "Iron Tail"
+          ],
+          "score": 202.3
+        },
         {
           "moves": [
             "Brick Break",
@@ -4277,25 +3950,16 @@
             "Iron Tail"
           ],
           "score": 193.8
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Rock Tomb",
-            "Earthquake",
-            "Return"
-          ],
-          "score": 193.7
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Earthquake",
+          "best_move": "Brick Break",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Iron Tail",
-          "score": 37.3
+          "best_move": "Brick Break",
+          "score": 37.8
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -4315,43 +3979,155 @@
       "tier": "C"
     },
     {
-      "species": "Hoothoot",
-      "evolved": "Noctowl",
-      "score": 201.0,
+      "species": "Shiftry",
+      "evolved": "Shiftry",
+      "score": 202.5,
       "best_moveset": [
-        "Return",
-        "Psychic",
-        "Reflect",
+        "Brick Break",
+        "Solar Beam",
+        "Rock Tomb",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Psychic",
+            "Brick Break",
+            "Solar Beam",
             "Toxic",
-            "Steel Wing"
+            "Feint Attack"
           ],
-          "score": 184.5
+          "score": 202.5
         },
         {
           "moves": [
-            "Frustration",
-            "Psychic",
-            "Toxic",
-            "Steel Wing"
+            "Brick Break",
+            "Giga Drain",
+            "Rock Tomb",
+            "Feint Attack"
           ],
-          "score": 184.5
+          "score": 192.5
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Solar Beam",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Return",
-          "score": 36.0
+          "best_move": "Brick Break",
+          "score": 37.5
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 102 (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Cacnea",
+      "evolved": "Cacturne",
+      "score": 198.5,
+      "best_moveset": [
+        "Needle Arm",
+        "Feint Attack",
+        "Strength",
+        "Leech Seed"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Needle Arm",
+            "Giga Drain",
+            "Feint Attack",
+            "Leech Seed"
+          ],
+          "score": 198.5
+        },
+        {
+          "moves": [
+            "Needle Arm",
+            "Giga Drain",
+            "Feint Attack",
+            "Toxic"
+          ],
+          "score": 193.3
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Needle Arm",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Needle Arm",
+          "score": 33.5
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 111",
+      "tier": "C"
+    },
+    {
+      "species": "Hoothoot",
+      "evolved": "Noctowl",
+      "score": 195.8,
+      "best_moveset": [
+        "Psychic",
+        "Reflect",
+        "Toxic",
+        "Steel Wing"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Toxic",
+            "Steel Wing",
+            "Secret Power"
+          ],
+          "score": 170.9
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Reflect",
+            "Steel Wing",
+            "Secret Power"
+          ],
+          "score": 165.0
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Psychic",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Psychic",
+          "score": 30.8
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -4371,12 +4147,68 @@
       "tier": "C"
     },
     {
+      "species": "Zigzagoon",
+      "evolved": "Linoone",
+      "score": 193.6,
+      "best_moveset": [
+        "Thunderbolt",
+        "Strength",
+        "Iron Tail",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Strength",
+            "Iron Tail"
+          ],
+          "score": 171.8
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Iron Tail",
+            "Headbutt"
+          ],
+          "score": 171.8
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Thunderbolt",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Iron Tail",
+          "score": 28.6
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 101",
+      "tier": "C"
+    },
+    {
       "species": "Natu",
       "evolved": "Xatu",
-      "score": 200.1,
+      "score": 192.9,
       "best_moveset": [
         "Psychic",
-        "Giga Drain",
+        "Solar Beam",
         "Calm Mind",
         "Steel Wing"
       ],
@@ -4386,18 +4218,18 @@
             "Psychic",
             "Giga Drain",
             "Calm Mind",
-            "Return"
+            "Steel Wing"
           ],
-          "score": 200.1
+          "score": 192.9
         },
         {
           "moves": [
             "Psychic",
-            "Giga Drain",
-            "Calm Mind",
-            "Frustration"
+            "Solar Beam",
+            "Steel Wing",
+            "Light Screen"
           ],
-          "score": 200.1
+          "score": 189.8
         }
       ],
       "per_boss_mon": {
@@ -4407,7 +4239,7 @@
         },
         "Glalie_Lv50": {
           "best_move": "Psychic",
-          "score": 35.1
+          "score": 27.9
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -4442,7 +4274,7 @@
             "Sludge Bomb",
             "Toxic",
             "Steel Wing",
-            "Return"
+            "Wing Attack"
           ],
           "score": 189.6
         },
@@ -4451,7 +4283,7 @@
             "Sludge Bomb",
             "Giga Drain",
             "Steel Wing",
-            "Return"
+            "Wing Attack"
           ],
           "score": 175.9
         }
@@ -4483,155 +4315,43 @@
       "tier": "C"
     },
     {
-      "species": "Volbeat",
-      "evolved": "Volbeat",
-      "score": 189.4,
+      "species": "Poochyena",
+      "evolved": "Mightyena",
+      "score": 189.5,
       "best_moveset": [
-        "Brick Break",
-        "Thunderbolt",
-        "Signal Beam",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Thunderbolt",
-            "Signal Beam",
-            "Light Screen"
-          ],
-          "score": 179.6
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Thunderbolt",
-            "Signal Beam",
-            "Return"
-          ],
-          "score": 172.3
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Brick Break",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Brick Break",
-          "score": 24.4
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 117",
-      "tier": "C"
-    },
-    {
-      "species": "Delcatty",
-      "evolved": "Delcatty",
-      "score": 188.2,
-      "best_moveset": [
-        "Thunderbolt",
-        "Return",
         "Iron Tail",
-        "Calm Mind"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Frustration",
-            "Iron Tail",
-            "Calm Mind"
-          ],
-          "score": 188.2
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Return",
-            "Iron Tail"
-          ],
-          "score": 180.4
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Thunderbolt",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Return",
-          "score": 23.2
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 116 (stone)",
-      "tier": "C"
-    },
-    {
-      "species": "Doduo",
-      "evolved": "Dodrio",
-      "score": 186.2,
-      "best_moveset": [
-        "Return",
-        "Drill Peck",
-        "Steel Wing",
+        "Crunch",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Drill Peck",
-            "Steel Wing",
-            "Toxic"
+            "Iron Tail",
+            "Crunch",
+            "Toxic",
+            "Shadow Ball"
           ],
-          "score": 186.2
+          "score": 189.5
         },
         {
           "moves": [
-            "Return",
-            "Frustration",
-            "Drill Peck",
-            "Toxic"
+            "Iron Tail",
+            "Crunch",
+            "Toxic",
+            "Rock Smash"
           ],
-          "score": 186.2
+          "score": 189.5
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Crunch",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Return",
-          "score": 21.2
+          "best_move": "Iron Tail",
+          "score": 24.5
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -4647,7 +4367,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Safari Zone",
+      "first_route": "Route 101",
       "tier": "C"
     },
     {
@@ -4665,17 +4385,17 @@
           "moves": [
             "Brick Break",
             "Earthquake",
-            "Iron Tail",
-            "Rock Tomb"
+            "Rock Tomb",
+            "Toxic"
           ],
-          "score": 179.0
+          "score": 184.5
         },
         {
           "moves": [
             "Brick Break",
             "Earthquake",
             "Iron Tail",
-            "Return"
+            "Rock Tomb"
           ],
           "score": 179.0
         }
@@ -4702,7 +4422,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 111",
       "tier": "C"
     },
@@ -4763,43 +4483,155 @@
       "tier": "C"
     },
     {
-      "species": "Clamperl",
-      "evolved": "Clamperl",
-      "score": 178.1,
+      "species": "Delcatty",
+      "evolved": "Delcatty",
+      "score": 180.6,
       "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Return",
+        "Thunderbolt",
+        "Iron Tail",
+        "Solar Beam",
+        "Double-Edge"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Strength",
+            "Iron Tail",
+            "Solar Beam"
+          ],
+          "score": 173.6
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Strength",
+            "Iron Tail"
+          ],
+          "score": 173.6
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Double-Edge",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Double-Edge",
+          "score": 15.6
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 116 (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Volbeat",
+      "evolved": "Volbeat",
+      "score": 176.2,
+      "best_moveset": [
+        "Brick Break",
+        "Thunderbolt",
+        "Signal Beam",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Surf",
-            "Ice Beam",
-            "Frustration",
-            "Toxic"
+            "Brick Break",
+            "Thunderbolt",
+            "Signal Beam",
+            "Solar Beam"
           ],
-          "score": 178.1
+          "score": 161.4
         },
         {
           "moves": [
-            "Waterfall",
-            "Ice Beam",
-            "Return",
-            "Toxic"
+            "Brick Break",
+            "Thunderbolt",
+            "Signal Beam",
+            "Giga Drain"
           ],
-          "score": 176.7
+          "score": 161.4
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Brick Break",
           "score": 165.0
         },
         "Glalie_Lv50": {
-          "best_move": "Surf",
-          "score": 13.1
+          "best_move": "Brick Break",
+          "score": 11.2
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 117",
+      "tier": "C"
+    },
+    {
+      "species": "Doduo",
+      "evolved": "Dodrio",
+      "score": 170.5,
+      "best_moveset": [
+        "Tri Attack",
+        "Drill Peck",
+        "Steel Wing",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Drill Peck",
+            "Steel Wing",
+            "Secret Power",
+            "Toxic"
+          ],
+          "score": 170.5
+        },
+        {
+          "moves": [
+            "Drill Peck",
+            "Steel Wing",
+            "Facade",
+            "Toxic"
+          ],
+          "score": 170.5
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Tri Attack",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "Steel Wing",
+          "score": 5.5
         },
         "Sealeo_Lv52": {
           "best_move": "",
@@ -4815,176 +4647,8 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 124",
-      "tier": "C"
-    },
-    {
-      "species": "Aipom",
-      "evolved": "Aipom",
-      "score": 172.8,
-      "best_moveset": [
-        "Toxic",
-        "Return",
-        "Thunderbolt",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Return",
-            "Thunderbolt",
-            "Iron Tail"
-          ],
-          "score": 158.6
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Frustration",
-            "Thunderbolt",
-            "Iron Tail"
-          ],
-          "score": 158.6
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Return",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Return",
-          "score": 7.8
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
       "first_route": "Safari Zone",
       "tier": "C"
-    },
-    {
-      "species": "Lotad",
-      "evolved": "Lombre",
-      "score": 170.3,
-      "best_moveset": [
-        "Giga Drain",
-        "Toxic",
-        "Surf",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Brick Break",
-            "Surf",
-            "Ice Beam"
-          ],
-          "score": 156.9
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Brick Break",
-            "Hydro Pump",
-            "Ice Beam"
-          ],
-          "score": 156.9
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Giga Drain",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Surf",
-          "score": 5.3
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 102",
-      "tier": "C"
-    },
-    {
-      "species": "Tropius",
-      "evolved": "Tropius",
-      "score": 167.1,
-      "best_moveset": [
-        "Giga Drain",
-        "Steel Wing",
-        "Return",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Steel Wing",
-            "Frustration",
-            "Toxic"
-          ],
-          "score": 167.1
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Toxic",
-            "Return",
-            "Earthquake"
-          ],
-          "score": 166.8
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Giga Drain",
-          "score": 165.0
-        },
-        "Glalie_Lv50": {
-          "best_move": "Steel Wing",
-          "score": 2.1
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 119",
-      "tier": "F"
     },
     {
       "species": "Abra",
@@ -4992,26 +4656,26 @@
       "score": 165.0,
       "best_moveset": [
         "Psychic",
+        "Shock Wave",
         "Calm Mind",
-        "Light Screen",
         "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Future Sight",
-            "Psybeam",
+            "Psychic",
+            "Shock Wave",
             "Calm Mind",
-            "Reflect"
+            "Toxic"
           ],
           "score": 165.0
         },
         {
           "moves": [
             "Psychic",
-            "Calm Mind",
+            "Shock Wave",
             "Light Screen",
-            "Thief"
+            "Reflect"
           ],
           "score": 165.0
         }
@@ -5043,6 +4707,118 @@
       "tier": "F"
     },
     {
+      "species": "Aipom",
+      "evolved": "Aipom",
+      "score": 165.0,
+      "best_moveset": [
+        "Toxic",
+        "Thunderbolt",
+        "Strength",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Brick Break",
+            "Thunderbolt",
+            "Strength",
+            "Iron Tail"
+          ],
+          "score": 144.2
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Thunderbolt",
+            "Iron Tail",
+            "Secret Power"
+          ],
+          "score": 144.2
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Strength",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Safari Zone",
+      "tier": "F"
+    },
+    {
+      "species": "Clamperl",
+      "evolved": "Clamperl",
+      "score": 165.0,
+      "best_moveset": [
+        "Surf",
+        "Ice Beam",
+        "Toxic",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Toxic",
+            "Facade"
+          ],
+          "score": 165.0
+        },
+        {
+          "moves": [
+            "Surf",
+            "Ice Beam",
+            "Toxic",
+            "Blizzard"
+          ],
+          "score": 165.0
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Surf",
+          "score": 165.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 124",
+      "tier": "F"
+    },
+    {
       "species": "Geodude",
       "evolved": "Graveler",
       "score": 165.0,
@@ -5050,7 +4826,7 @@
         "Toxic",
         "Rock Throw",
         "Earthquake",
-        "Return"
+        "Flamethrower"
       ],
       "alt_movesets": [
         {
@@ -5058,7 +4834,7 @@
             "Brick Break",
             "Rock Throw",
             "Earthquake",
-            "Return"
+            "Flamethrower"
           ],
           "score": 144.7
         },
@@ -5067,7 +4843,7 @@
             "Brick Break",
             "Rock Throw",
             "Earthquake",
-            "Frustration"
+            "Fire Blast"
           ],
           "score": 144.7
         }
@@ -5104,7 +4880,7 @@
       "score": 165.0,
       "best_moveset": [
         "Brick Break",
-        "Giga Drain",
+        "Solar Beam",
         "Light Screen",
         "Reflect"
       ],
@@ -5114,23 +4890,23 @@
             "Brick Break",
             "Giga Drain",
             "Reflect",
-            "Return"
+            "Aerial Ace"
           ],
           "score": 156.9
         },
         {
           "moves": [
             "Brick Break",
-            "Giga Drain",
+            "Solar Beam",
             "Reflect",
-            "Frustration"
+            "Aerial Ace"
           ],
-          "score": 156.9
+          "score": 150.7
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Giga Drain",
+          "best_move": "Solar Beam",
           "score": 165.0
         },
         "Glalie_Lv50": {
@@ -5155,38 +4931,38 @@
       "tier": "F"
     },
     {
-      "species": "Nincada",
-      "evolved": "Ninjask",
+      "species": "Lotad",
+      "evolved": "Lombre",
       "score": 165.0,
       "best_moveset": [
-        "Swords Dance",
-        "Metal Claw",
-        "Return",
-        "Giga Drain"
+        "Solar Beam",
+        "Toxic",
+        "Surf",
+        "Ice Beam"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Swords Dance",
-            "Metal Claw",
-            "Frustration",
-            "Giga Drain"
+            "Giga Drain",
+            "Brick Break",
+            "Surf",
+            "Ice Beam"
           ],
-          "score": 165.0
+          "score": 143.7
         },
         {
           "moves": [
-            "Swords Dance",
-            "Metal Claw",
-            "Return",
-            "Shadow Ball"
+            "Giga Drain",
+            "Brick Break",
+            "Hydro Pump",
+            "Ice Beam"
           ],
-          "score": 165.0
+          "score": 143.7
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Solar Beam",
           "score": 165.0
         },
         "Glalie_Lv50": {
@@ -5206,8 +4982,8 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
-      "first_route": "Route 116",
+      "variants_tested": 6,
+      "first_route": "Route 102",
       "tier": "F"
     },
     {
@@ -5216,7 +4992,7 @@
       "score": 165.0,
       "best_moveset": [
         "Brick Break",
-        "Giga Drain",
+        "Solar Beam",
         "Rock Tomb",
         "Toxic"
       ],
@@ -5224,9 +5000,9 @@
         {
           "moves": [
             "Brick Break",
-            "Giga Drain",
+            "Solar Beam",
             "Toxic",
-            "Return"
+            "Strength"
           ],
           "score": 165.0
         },
@@ -5235,14 +5011,14 @@
             "Brick Break",
             "Giga Drain",
             "Rock Tomb",
-            "Return"
+            "Strength"
           ],
           "score": 119.8
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Giga Drain",
+          "best_move": "Solar Beam",
           "score": 165.0
         },
         "Glalie_Lv50": {
@@ -5271,21 +5047,12 @@
       "evolved": "Beautifly",
       "score": 165.0,
       "best_moveset": [
-        "Giga Drain",
+        "Solar Beam",
         "Psychic",
         "Toxic",
-        "Return"
+        "Silver Wind"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Psychic",
-            "Toxic",
-            "Frustration"
-          ],
-          "score": 165.0
-        },
         {
           "moves": [
             "Giga Drain",
@@ -5294,11 +5061,20 @@
             "Silver Wind"
           ],
           "score": 165.0
+        },
+        {
+          "moves": [
+            "Solar Beam",
+            "Psychic",
+            "Toxic",
+            "Aerial Ace"
+          ],
+          "score": 165.0
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Giga Drain",
+          "best_move": "Solar Beam",
           "score": 165.0
         },
         "Glalie_Lv50": {
@@ -5327,25 +5103,25 @@
       "evolved": "Swellow",
       "score": 165.0,
       "best_moveset": [
-        "Return",
         "Steel Wing",
+        "Secret Power",
         "Wing Attack",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Frustration",
             "Steel Wing",
+            "Secret Power",
+            "Aerial Ace",
             "Toxic"
           ],
           "score": 165.0
         },
         {
           "moves": [
-            "Frustration",
             "Steel Wing",
+            "Facade",
             "Wing Attack",
             "Toxic"
           ],
@@ -5354,7 +5130,7 @@
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Return",
+          "best_move": "Secret Power",
           "score": 165.0
         },
         "Glalie_Lv50": {
@@ -5435,151 +5211,39 @@
       "tier": "F"
     },
     {
-      "species": "Spinda",
-      "evolved": "Spinda",
-      "score": 152.7,
+      "species": "Tropius",
+      "evolved": "Tropius",
+      "score": 163.9,
       "best_moveset": [
-        "Brick Break",
-        "Return",
-        "Rock Tomb",
-        "Calm Mind"
+        "Magical Leaf",
+        "Toxic",
+        "Earthquake",
+        "Body Slam"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Brick Break",
-            "Return",
-            "Frustration",
-            "Rock Tomb"
+            "Magical Leaf",
+            "Razor Leaf",
+            "Steel Wing",
+            "Earthquake"
           ],
-          "score": 152.7
+          "score": 151.3
         },
         {
           "moves": [
-            "Brick Break",
-            "Return",
-            "Rock Tomb",
-            "Psychic"
+            "Magical Leaf",
+            "Razor Leaf",
+            "Steel Wing",
+            "Body Slam"
           ],
-          "score": 152.7
+          "score": 151.3
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Brick Break",
-          "score": 152.7
-        },
-        "Glalie_Lv50": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 113",
-      "tier": "F"
-    },
-    {
-      "species": "Vulpix",
-      "evolved": "Vulpix",
-      "score": 144.3,
-      "best_moveset": [
-        "Overheat",
-        "Iron Tail",
-        "Return",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Iron Tail",
-            "Toxic"
-          ],
-          "score": 144.3
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Iron Tail",
-            "Return"
-          ],
-          "score": 91.2
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Overheat",
-          "score": 144.3
-        },
-        "Glalie_Lv50": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Mt. Pyre",
-      "tier": "F"
-    },
-    {
-      "species": "Pikachu",
-      "evolved": "Pikachu",
-      "score": 141.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Thunder",
-        "Brick Break",
-        "Thunder Wave"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder Wave",
-            "Iron Tail",
-            "Return"
-          ],
-          "score": 141.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Brick Break",
-            "Iron Tail",
-            "Return"
-          ],
-          "score": 105.7
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Thunderbolt",
-          "score": 141.0
+          "best_move": "Earthquake",
+          "score": 163.9
         },
         "Glalie_Lv50": {
           "best_move": "",
@@ -5599,99 +5263,43 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Safari Zone",
+      "first_route": "Route 119",
       "tier": "F"
     },
     {
-      "species": "Cascoon",
-      "evolved": "Dustox",
-      "score": 134.8,
+      "species": "Nincada",
+      "evolved": "Ninjask",
+      "score": 163.0,
       "best_moveset": [
-        "Giga Drain",
-        "Sludge Bomb",
-        "Return",
-        "Psychic"
+        "Swords Dance",
+        "Metal Claw",
+        "Aerial Ace",
+        "Shadow Ball"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Return",
-            "Silver Wind"
+            "Swords Dance",
+            "Metal Claw",
+            "Aerial Ace",
+            "Secret Power"
           ],
-          "score": 134.8
+          "score": 143.9
         },
         {
           "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Frustration",
-            "Psychic"
+            "Swords Dance",
+            "Metal Claw",
+            "Aerial Ace",
+            "Slash"
           ],
-          "score": 134.8
+          "score": 143.9
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
-          "best_move": "Sludge Bomb",
-          "score": 134.8
-        },
-        "Glalie_Lv50": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Sealeo_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Glalie_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Walrein_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Petalburg Woods",
-      "tier": "F"
-    },
-    {
-      "species": "Skitty",
-      "evolved": "Skitty",
-      "score": 129.3,
-      "best_moveset": [
-        "Thunderbolt",
-        "Return",
-        "Iron Tail",
-        "Calm Mind"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Frustration",
-            "Iron Tail",
-            "Calm Mind"
-          ],
-          "score": 129.3
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Return",
-            "Frustration",
-            "Iron Tail"
-          ],
-          "score": 86.2
-        }
-      ],
-      "per_boss_mon": {
-        "Sealeo_Lv50": {
-          "best_move": "Thunderbolt",
-          "score": 129.3
+          "best_move": "Shadow Ball",
+          "score": 163.0
         },
         "Glalie_Lv50": {
           "best_move": "",
@@ -5715,31 +5323,143 @@
       "tier": "F"
     },
     {
+      "species": "Spinda",
+      "evolved": "Spinda",
+      "score": 161.6,
+      "best_moveset": [
+        "Brick Break",
+        "Shock Wave",
+        "Rock Tomb",
+        "Double-Edge"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Brick Break",
+            "Shock Wave",
+            "Strength",
+            "Rock Tomb"
+          ],
+          "score": 141.1
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Shock Wave",
+            "Rock Tomb",
+            "Secret Power"
+          ],
+          "score": 141.1
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Double-Edge",
+          "score": 161.6
+        },
+        "Glalie_Lv50": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 113",
+      "tier": "F"
+    },
+    {
+      "species": "Pikachu",
+      "evolved": "Pikachu",
+      "score": 128.7,
+      "best_moveset": [
+        "Thunderbolt",
+        "Brick Break",
+        "Iron Tail",
+        "Thunder Wave"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Brick Break",
+            "Thunder Wave"
+          ],
+          "score": 128.7
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Brick Break",
+            "Iron Tail"
+          ],
+          "score": 96.5
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Thunderbolt",
+          "score": 128.7
+        },
+        "Glalie_Lv50": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "F"
+    },
+    {
       "species": "Gligar",
       "evolved": "Gligar",
       "score": 127.4,
       "best_moveset": [
         "Earthquake",
         "Iron Tail",
-        "Toxic",
-        "Return"
+        "Rock Tomb",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
             "Iron Tail",
-            "Rock Tomb",
-            "Return"
+            "Toxic",
+            "Sludge Bomb"
           ],
-          "score": 84.6
+          "score": 127.4
         },
         {
           "moves": [
             "Earthquake",
             "Iron Tail",
             "Rock Tomb",
-            "Frustration"
+            "Sludge Bomb"
           ],
           "score": 84.6
         }
@@ -5771,31 +5491,87 @@
       "tier": "F"
     },
     {
+      "species": "Cascoon",
+      "evolved": "Dustox",
+      "score": 122.8,
+      "best_moveset": [
+        "Solar Beam",
+        "Sludge Bomb",
+        "Silver Wind",
+        "Psychic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Silver Wind",
+            "Psychic"
+          ],
+          "score": 122.8
+        },
+        {
+          "moves": [
+            "Solar Beam",
+            "Sludge Bomb",
+            "Silver Wind",
+            "Light Screen"
+          ],
+          "score": 122.8
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Sludge Bomb",
+          "score": 122.8
+        },
+        "Glalie_Lv50": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Petalburg Woods",
+      "tier": "F"
+    },
+    {
       "species": "Swablu",
       "evolved": "Altaria",
       "score": 111.5,
       "best_moveset": [
         "Flamethrower",
+        "Solar Beam",
         "Iron Tail",
-        "Dragon Claw",
-        "Ice Beam"
+        "Dragon Claw"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Flamethrower",
             "Fire Blast",
-            "Iron Tail",
+            "Solar Beam",
             "Dragon Claw"
           ],
           "score": 111.5
         },
         {
           "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Dragon Claw",
-            "Steel Wing"
+            "Dragon Dance",
+            "Solar Beam",
+            "Iron Tail",
+            "Dragon Claw"
           ],
           "score": 111.5
         }
@@ -5827,39 +5603,95 @@
       "tier": "F"
     },
     {
+      "species": "Skitty",
+      "evolved": "Skitty",
+      "score": 88.0,
+      "best_moveset": [
+        "Thunderbolt",
+        "Iron Tail",
+        "Double-Edge",
+        "Solar Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Iron Tail",
+            "Double-Edge"
+          ],
+          "score": 88.0
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Iron Tail",
+            "Double-Edge",
+            "Calm Mind"
+          ],
+          "score": 88.0
+        }
+      ],
+      "per_boss_mon": {
+        "Sealeo_Lv50": {
+          "best_move": "Double-Edge",
+          "score": 88.0
+        },
+        "Glalie_Lv50": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Sealeo_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Glalie_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Walrein_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 116",
+      "tier": "F"
+    },
+    {
       "species": "Jigglypuff",
       "evolved": "Jigglypuff",
-      "score": 84.3,
+      "score": 77.2,
       "best_moveset": [
         "Thunderbolt",
         "Brick Break",
         "Flamethrower",
-        "Return"
+        "Solar Beam"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunderbolt",
             "Brick Break",
-            "Flamethrower",
-            "Frustration"
+            "Fire Blast",
+            "Solar Beam"
           ],
-          "score": 84.3
+          "score": 77.2
         },
         {
           "moves": [
             "Thunderbolt",
             "Brick Break",
-            "Fire Blast",
-            "Return"
+            "Flamethrower",
+            "Fire Blast"
           ],
-          "score": 84.3
+          "score": 77.2
         }
       ],
       "per_boss_mon": {
         "Sealeo_Lv50": {
           "best_move": "Thunderbolt",
-          "score": 84.3
+          "score": 77.2
         },
         "Glalie_Lv50": {
           "best_move": "",
@@ -5888,28 +5720,28 @@
       "score": 70.3,
       "best_moveset": [
         "Giga Drain",
-        "Return",
         "Sludge Bomb",
-        "Toxic"
+        "Toxic",
+        "Secret Power"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
-            "Frustration",
+            "Solar Beam",
             "Sludge Bomb",
+            "Light Screen",
             "Toxic"
           ],
-          "score": 70.3
+          "score": 70.2
         },
         {
           "moves": [
-            "Giga Drain",
-            "Return",
+            "Solar Beam",
             "Sludge Bomb",
-            "Light Screen"
+            "Toxic",
+            "Secret Power"
           ],
-          "score": 43.1
+          "score": 67.4
         }
       ],
       "per_boss_mon": {
@@ -5942,58 +5774,74 @@
   "team_cores": [
     {
       "species": [
-        "Slugma",
+        "Relicanth",
         "Heracross"
       ],
       "evolved": [
-        "Magcargo",
+        "Relicanth",
         "Heracross"
       ],
-      "core_score": 671.9,
-      "combined_coverage": 663.9,
-      "switch_safety": 8,
+      "core_score": 690.8,
+      "combined_coverage": 680.8,
+      "switch_safety": 10,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Slugma",
+        "Relicanth",
         "Machamp"
       ],
       "evolved": [
-        "Magcargo",
+        "Relicanth",
         "Machamp"
       ],
-      "core_score": 667.9,
-      "combined_coverage": 663.9,
-      "switch_safety": 4,
+      "core_score": 682.8,
+      "combined_coverage": 680.8,
+      "switch_safety": 2,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Slugma",
-        "Ralts"
+        "Relicanth",
+        "Makuhita"
       ],
       "evolved": [
-        "Magcargo",
-        "Gardevoir"
+        "Relicanth",
+        "Hariyama"
       ],
-      "core_score": 667.9,
-      "combined_coverage": 663.9,
-      "switch_safety": 4,
+      "core_score": 682.8,
+      "combined_coverage": 680.8,
+      "switch_safety": 2,
       "shared_weaknesses": []
     },
     {
       "species": [
-        "Slugma",
+        "Relicanth",
+        "Torchic"
+      ],
+      "evolved": [
+        "Relicanth",
+        "Blaziken"
+      ],
+      "core_score": 681.8,
+      "combined_coverage": 680.8,
+      "switch_safety": 4,
+      "shared_weaknesses": [
+        "Ground"
+      ]
+    },
+    {
+      "species": [
+        "Relicanth",
         "Magnemite"
       ],
       "evolved": [
-        "Magcargo",
+        "Relicanth",
         "Magneton"
       ],
-      "core_score": 661.9,
-      "combined_coverage": 663.9,
-      "switch_safety": 4,
+      "core_score": 680.8,
+      "combined_coverage": 680.8,
+      "switch_safety": 6,
       "shared_weaknesses": [
         "Fighting",
         "Ground"
@@ -6001,31 +5849,63 @@
     },
     {
       "species": [
-        "Slugma",
-        "Mareep"
+        "Relicanth",
+        "Ninetales"
       ],
       "evolved": [
-        "Magcargo",
-        "Ampharos"
+        "Relicanth",
+        "Ninetales"
       ],
-      "core_score": 660.9,
-      "combined_coverage": 663.9,
-      "switch_safety": 0,
+      "core_score": 679.8,
+      "combined_coverage": 680.8,
+      "switch_safety": 2,
       "shared_weaknesses": [
         "Ground"
       ]
     },
     {
       "species": [
-        "Slugma",
+        "Relicanth",
+        "Torkoal"
+      ],
+      "evolved": [
+        "Relicanth",
+        "Torkoal"
+      ],
+      "core_score": 679.8,
+      "combined_coverage": 680.8,
+      "switch_safety": 2,
+      "shared_weaknesses": [
+        "Ground"
+      ]
+    },
+    {
+      "species": [
+        "Relicanth",
+        "Mareep"
+      ],
+      "evolved": [
+        "Relicanth",
+        "Ampharos"
+      ],
+      "core_score": 679.8,
+      "combined_coverage": 680.8,
+      "switch_safety": 2,
+      "shared_weaknesses": [
+        "Ground"
+      ]
+    },
+    {
+      "species": [
+        "Relicanth",
         "Slakoth"
       ],
       "evolved": [
-        "Magcargo",
+        "Relicanth",
         "Slaking"
       ],
-      "core_score": 660.9,
-      "combined_coverage": 663.9,
+      "core_score": 677.8,
+      "combined_coverage": 680.8,
       "switch_safety": 0,
       "shared_weaknesses": [
         "Fighting"
@@ -6033,69 +5913,24 @@
     },
     {
       "species": [
-        "Slugma",
-        "Torchic"
+        "Relicanth",
+        "Slugma"
       ],
       "evolved": [
-        "Magcargo",
-        "Blaziken"
+        "Relicanth",
+        "Magcargo"
       ],
-      "core_score": 659.9,
-      "combined_coverage": 663.9,
-      "switch_safety": 2,
-      "shared_weaknesses": [
-        "Ground",
-        "Water"
-      ]
-    },
-    {
-      "species": [
-        "Slugma",
-        "Spheal"
-      ],
-      "evolved": [
-        "Magcargo",
-        "Walrein"
-      ],
-      "core_score": 659.9,
-      "combined_coverage": 663.9,
-      "switch_safety": 2,
+      "core_score": 674.8,
+      "combined_coverage": 680.8,
+      "switch_safety": 0,
       "shared_weaknesses": [
         "Fighting",
-        "Rock"
+        "Ground"
       ]
-    },
-    {
-      "species": [
-        "Torchic",
-        "Ralts"
-      ],
-      "evolved": [
-        "Blaziken",
-        "Gardevoir"
-      ],
-      "core_score": 658.5,
-      "combined_coverage": 652.5,
-      "switch_safety": 6,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Torchic",
-        "Spheal"
-      ],
-      "evolved": [
-        "Blaziken",
-        "Walrein"
-      ],
-      "core_score": 656.5,
-      "combined_coverage": 652.5,
-      "switch_safety": 4,
-      "shared_weaknesses": []
     }
   ],
   "future_values": {
-    "Magnemite": {
+    "Magneton": {
       "total": 40.5,
       "bosses": {
         "Drake": 6.0,
@@ -6103,7 +5938,7 @@
         "Steven": 19.0
       }
     },
-    "Magneton": {
+    "Magnemite": {
       "total": 40.5,
       "bosses": {
         "Drake": 6.0,
@@ -6151,12 +5986,12 @@
         "Steven": 16.0
       }
     },
-    "Spheal": {
+    "Seedot": {
       "total": 19.5,
       "bosses": {
-        "Drake": 14.5,
-        "Wallace": 1.0,
-        "Steven": 4.0
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
       }
     },
     "Shiftry": {
@@ -6167,7 +6002,15 @@
         "Steven": 7.5
       }
     },
-    "Seedot": {
+    "Spheal": {
+      "total": 19.5,
+      "bosses": {
+        "Drake": 14.5,
+        "Wallace": 1.0,
+        "Steven": 4.0
+      }
+    },
+    "Cacnea": {
       "total": 19.5,
       "bosses": {
         "Drake": -3.0,
@@ -6176,14 +6019,6 @@
       }
     },
     "Nuzleaf": {
-      "total": 19.5,
-      "bosses": {
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
-    "Cacnea": {
       "total": 19.5,
       "bosses": {
         "Drake": -3.0,
@@ -6247,14 +6082,6 @@
         "Steven": 9.5
       }
     },
-    "Shroomish": {
-      "total": 16.5,
-      "bosses": {
-        "Drake": -5.5,
-        "Wallace": 15.0,
-        "Steven": 7.0
-      }
-    },
     "Lileep": {
       "total": 16.5,
       "bosses": {
@@ -6263,12 +6090,12 @@
         "Steven": -4.5
       }
     },
-    "Tropius": {
-      "total": 15.5,
+    "Shroomish": {
+      "total": 16.5,
       "bosses": {
-        "Drake": -1.0,
-        "Wallace": 20.0,
-        "Steven": -3.5
+        "Drake": -5.5,
+        "Wallace": 15.0,
+        "Steven": 7.0
       }
     },
     "Mudkip": {
@@ -6279,12 +6106,12 @@
         "Steven": 18.0
       }
     },
-    "Relicanth": {
-      "total": 15.0,
+    "Tropius": {
+      "total": 15.5,
       "bosses": {
-        "Drake": 8.0,
-        "Wallace": 1.0,
-        "Steven": 6.0
+        "Drake": -1.0,
+        "Wallace": 20.0,
+        "Steven": -3.5
       }
     },
     "Mawile": {
@@ -6293,6 +6120,14 @@
         "Drake": 5.0,
         "Wallace": -3.5,
         "Steven": 13.5
+      }
+    },
+    "Relicanth": {
+      "total": 15.0,
+      "bosses": {
+        "Drake": 8.0,
+        "Wallace": 1.0,
+        "Steven": 6.0
       }
     },
     "Tentacruel": {
@@ -6311,14 +6146,6 @@
         "Steven": 6.5
       }
     },
-    "Aron": {
-      "total": 12.5,
-      "bosses": {
-        "Drake": 11.5,
-        "Wallace": -9.0,
-        "Steven": 10.0
-      }
-    },
     "Lairon": {
       "total": 12.5,
       "bosses": {
@@ -6327,7 +6154,15 @@
         "Steven": 10.0
       }
     },
-    "Minun": {
+    "Aron": {
+      "total": 12.5,
+      "bosses": {
+        "Drake": 11.5,
+        "Wallace": -9.0,
+        "Steven": 10.0
+      }
+    },
+    "Electrike": {
       "total": 10.5,
       "bosses": {
         "Drake": -2.5,

@@ -27,6 +27,7 @@ from analysis.battle.ai_scripts import (
     AI_FLAG_CHECK_BAD_MOVE,
 )
 from analysis.battle.player_ai import select_player_move, should_switch
+from core.boss_team import mon_key
 from core.gen_mechanics import GEN
 
 # Multi-hit effect set (moves that hit 2+ times)
@@ -457,7 +458,7 @@ def _simulate_one_battle(
 
         bm = boss_mons[boss_queue[boss_idx]]
         pm = player_mons[player_order[player_idx]]
-        boss_key = f"{bm['species']}_Lv{bm['level']}"
+        boss_key = mon_key(bm)
         mu = matchups.get(pm["species"], {}).get(boss_key)
 
         if not mu:

@@ -10,7 +10,7 @@
         "Psychic",
         "Light Screen",
         "Reflect",
-        "Thief"
+        "Shock Wave"
       ],
       "alt_movesets": [
         {
@@ -18,7 +18,7 @@
             "Psychic",
             "Light Screen",
             "Reflect",
-            "Return"
+            "Thief"
           ],
           "score": 232.0
         },
@@ -26,10 +26,10 @@
           "moves": [
             "Psychic",
             "Reflect",
-            "Thief",
-            "Return"
+            "Shock Wave",
+            "Thief"
           ],
-          "score": 200.8
+          "score": 205.5
         }
       ],
       "per_boss_mon": {
@@ -58,24 +58,24 @@
         "Psychic",
         "Light Screen",
         "Reflect",
-        "Thief"
+        "Shock Wave"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psychic",
             "Light Screen",
-            "Reflect",
-            "Return"
+            "Shock Wave",
+            "Thief"
           ],
           "score": 232.0
         },
         {
           "moves": [
             "Psychic",
-            "Light Screen",
             "Reflect",
-            "Frustration"
+            "Shock Wave",
+            "Thief"
           ],
           "score": 232.0
         }
@@ -104,26 +104,26 @@
       "score": 232.0,
       "best_moveset": [
         "Flamethrower",
-        "Frustration",
-        "Iron Tail",
-        "Bite"
+        "Aerial Ace",
+        "Return",
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Flamethrower",
-            "Return",
-            "Iron Tail",
-            "Bite"
+            "Aerial Ace",
+            "Frustration",
+            "Iron Tail"
           ],
           "score": 232.0
         },
         {
           "moves": [
             "Flamethrower",
-            "Frustration",
+            "Aerial Ace",
             "Return",
-            "Iron Tail"
+            "Bite"
           ],
           "score": 232.0
         }
@@ -142,7 +142,7 @@
           "score": 82.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Route 7 (stone)",
       "tier": "S"
     },
@@ -152,7 +152,7 @@
       "score": 232.0,
       "best_moveset": [
         "Psychic",
-        "Gust",
+        "Aerial Ace",
         "Sleep Powder",
         "Stun Spore"
       ],
@@ -160,16 +160,16 @@
         {
           "moves": [
             "Psychic",
+            "Aerial Ace",
             "Gust",
-            "Sleep Powder",
-            "Return"
+            "Sleep Powder"
           ],
           "score": 232.0
         },
         {
           "moves": [
             "Psychic",
-            "Gust",
+            "Aerial Ace",
             "Sleep Powder",
             "Frustration"
           ],
@@ -200,26 +200,26 @@
       "score": 232.0,
       "best_moveset": [
         "Flamethrower",
+        "Aerial Ace",
         "Frustration",
-        "Brick Break",
-        "Iron Tail"
+        "Brick Break"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Flamethrower",
+            "Aerial Ace",
             "Return",
-            "Brick Break",
-            "Iron Tail"
+            "Brick Break"
           ],
           "score": 232.0
         },
         {
           "moves": [
             "Flamethrower",
+            "Aerial Ace",
             "Frustration",
-            "Brick Break",
-            "Growl"
+            "Iron Tail"
           ],
           "score": 232.0
         }
@@ -247,16 +247,16 @@
       "evolved": "Clefable",
       "score": 232.0,
       "best_moveset": [
-        "Flamethrower",
         "Ice Beam",
+        "Flamethrower",
         "Psychic",
         "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
             "Ice Beam",
+            "Flamethrower",
             "Psychic",
             "Return"
           ],
@@ -264,8 +264,8 @@
         },
         {
           "moves": [
-            "Flamethrower",
             "Ice Beam",
+            "Flamethrower",
             "Psychic",
             "Thunderbolt"
           ],
@@ -274,20 +274,68 @@
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
-          "best_move": "Flamethrower",
+          "best_move": "Ice Beam",
           "score": 85.0
         },
         "Tangela_Lv24": {
-          "best_move": "Flamethrower",
+          "best_move": "Ice Beam",
           "score": 65.0
         },
         "Vileplume_Lv29": {
-          "best_move": "Flamethrower",
+          "best_move": "Ice Beam",
           "score": 82.0
         }
       },
       "variants_tested": 6,
       "first_route": "Mt. Moon (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Dragonair",
+      "evolved": "Dragonair",
+      "score": 232.0,
+      "best_moveset": [
+        "Ice Beam",
+        "Flamethrower",
+        "Frustration",
+        "Thunder Wave"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Return",
+            "Thunder Wave"
+          ],
+          "score": 232.0
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Thunder Wave",
+            "Thunderbolt"
+          ],
+          "score": 232.0
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Ice Beam",
+          "score": 65.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 82.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone (super_rod)",
       "tier": "S"
     },
     {
@@ -345,16 +393,16 @@
       "best_moveset": [
         "Psychic",
         "Light Screen",
-        "Reflect",
-        "Leech Seed"
+        "Leech Seed",
+        "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psychic",
             "Light Screen",
-            "Reflect",
-            "Return"
+            "Leech Seed",
+            "Frustration"
           ],
           "score": 232.0
         },
@@ -362,8 +410,8 @@
           "moves": [
             "Psychic",
             "Light Screen",
-            "Reflect",
-            "Frustration"
+            "Leech Seed",
+            "Return"
           ],
           "score": 232.0
         }
@@ -450,7 +498,7 @@
             "Psychic",
             "Thunderbolt",
             "Hypnosis",
-            "Return"
+            "Frustration"
           ],
           "score": 232.0
         },
@@ -459,7 +507,7 @@
             "Psychic",
             "Thunderbolt",
             "Hypnosis",
-            "Frustration"
+            "Return"
           ],
           "score": 232.0
         }
@@ -498,7 +546,7 @@
             "Psychic",
             "Thunderbolt",
             "Hypnosis",
-            "Return"
+            "Frustration"
           ],
           "score": 232.0
         },
@@ -507,7 +555,7 @@
             "Psychic",
             "Thunderbolt",
             "Hypnosis",
-            "Frustration"
+            "Return"
           ],
           "score": 232.0
         }
@@ -594,7 +642,7 @@
             "Psychic",
             "Thunderbolt",
             "Encore",
-            "Reflect"
+            "Magical Leaf"
           ],
           "score": 232.0
         },
@@ -602,8 +650,8 @@
           "moves": [
             "Psychic",
             "Thunderbolt",
-            "Encore",
-            "Frustration"
+            "Light Screen",
+            "Magical Leaf"
           ],
           "score": 232.0
         }
@@ -623,7 +671,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 2 Gate (trade Abra) (gift)",
+      "first_route": "Route 2 (house, trade Abra) (gift)",
       "tier": "S"
     },
     {
@@ -633,16 +681,16 @@
       "best_moveset": [
         "Flamethrower",
         "Return",
-        "Iron Tail",
-        "Confuse Ray"
+        "Will-O-Wisp",
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Flamethrower",
             "Frustration",
-            "Iron Tail",
-            "Confuse Ray"
+            "Will-O-Wisp",
+            "Iron Tail"
           ],
           "score": 232.0
         },
@@ -651,7 +699,7 @@
             "Flamethrower",
             "Return",
             "Frustration",
-            "Iron Tail"
+            "Will-O-Wisp"
           ],
           "score": 232.0
         }
@@ -696,10 +744,10 @@
         },
         {
           "moves": [
-            "Wing Attack",
+            "Aerial Ace",
             "Return",
             "Frustration",
-            "Focus Energy"
+            "Leer"
           ],
           "score": 232.0
         }
@@ -727,16 +775,16 @@
       "evolved": "Snorlax",
       "score": 232.0,
       "best_moveset": [
-        "Flamethrower",
         "Ice Beam",
+        "Flamethrower",
         "Frustration",
         "Psychic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
             "Ice Beam",
+            "Flamethrower",
             "Frustration",
             "Return"
           ],
@@ -744,8 +792,8 @@
         },
         {
           "moves": [
-            "Flamethrower",
             "Ice Beam",
+            "Flamethrower",
             "Return",
             "Psychic"
           ],
@@ -758,7 +806,7 @@
           "score": 85.0
         },
         "Tangela_Lv24": {
-          "best_move": "Flamethrower",
+          "best_move": "Ice Beam",
           "score": 65.0
         },
         "Vileplume_Lv29": {
@@ -776,16 +824,16 @@
       "score": 232.0,
       "best_moveset": [
         "Psychic",
-        "Return",
-        "Stun Spore",
-        "Poisonpowder"
+        "Aerial Ace",
+        "Frustration",
+        "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psychic",
+            "Aerial Ace",
             "Return",
-            "Frustration",
             "Stun Spore"
           ],
           "score": 232.0
@@ -793,9 +841,9 @@
         {
           "moves": [
             "Psychic",
-            "Return",
-            "Stun Spore",
-            "Thief"
+            "Aerial Ace",
+            "Frustration",
+            "Poison Powder"
           ],
           "score": 232.0
         }
@@ -824,7 +872,7 @@
       "score": 232.0,
       "best_moveset": [
         "Wing Attack",
-        "Return",
+        "Frustration",
         "Shadow Ball",
         "Screech"
       ],
@@ -832,7 +880,7 @@
         {
           "moves": [
             "Wing Attack",
-            "Frustration",
+            "Return",
             "Shadow Ball",
             "Screech"
           ],
@@ -841,8 +889,8 @@
         {
           "moves": [
             "Wing Attack",
-            "Return",
             "Frustration",
+            "Return",
             "Shadow Ball"
           ],
           "score": 232.0
@@ -867,81 +915,33 @@
       "tier": "S"
     },
     {
-      "species": "Dragonair",
-      "evolved": "Dragonair",
-      "score": 226.7,
-      "best_moveset": [
-        "Flamethrower",
-        "Ice Beam",
-        "Frustration",
-        "Thunder Wave"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Ice Beam",
-            "Return",
-            "Thunder Wave"
-          ],
-          "score": 226.7
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Ice Beam",
-            "Thunder Wave",
-            "Thunderbolt"
-          ],
-          "score": 226.7
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Flamethrower",
-          "score": 65.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 76.7
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone (super_rod)",
-      "tier": "S"
-    },
-    {
       "species": "Growlithe",
       "evolved": "Growlithe",
-      "score": 217.8,
+      "score": 223.2,
       "best_moveset": [
         "Flamethrower",
-        "Frustration",
-        "Iron Tail",
-        "Bite"
+        "Aerial Ace",
+        "Return",
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Flamethrower",
-            "Return",
-            "Iron Tail",
-            "Bite"
+            "Aerial Ace",
+            "Frustration",
+            "Iron Tail"
           ],
-          "score": 217.8
+          "score": 223.2
         },
         {
           "moves": [
             "Flamethrower",
-            "Frustration",
+            "Aerial Ace",
             "Return",
-            "Iron Tail"
+            "Bite"
           ],
-          "score": 217.8
+          "score": 223.2
         }
       ],
       "per_boss_mon": {
@@ -955,7 +955,7 @@
         },
         "Vileplume_Lv29": {
           "best_move": "Flamethrower",
-          "score": 67.8
+          "score": 73.2
         }
       },
       "variants_tested": 6,
@@ -963,120 +963,24 @@
       "tier": "S"
     },
     {
-      "species": "Kangaskhan",
-      "evolved": "Kangaskhan",
-      "score": 216.5,
-      "best_moveset": [
-        "Frustration",
-        "Flamethrower",
-        "Ice Beam",
-        "Tail Whip"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Flamethrower",
-            "Ice Beam",
-            "Shadow Ball"
-          ],
-          "score": 194.3
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Flamethrower",
-            "Ice Beam"
-          ],
-          "score": 194.3
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Frustration",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Flamethrower",
-          "score": 65.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "Frustration",
-          "score": 66.5
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Safari Zone",
-      "tier": "S"
-    },
-    {
-      "species": "Machamp",
-      "evolved": "Machamp",
-      "score": 212.9,
-      "best_moveset": [
-        "Flamethrower",
-        "Brick Break",
-        "Return",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Brick Break",
-            "Frustration",
-            "Leer"
-          ],
-          "score": 212.9
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Brick Break",
-            "Return",
-            "Frustration"
-          ],
-          "score": 191.9
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Flamethrower",
-          "score": 65.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "Return",
-          "score": 62.9
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Rock Tunnel (trade)",
-      "tier": "S"
-    },
-    {
       "species": "Ekans",
       "evolved": "Arbok",
-      "score": 211.3,
+      "score": 211.0,
       "best_moveset": [
         "Return",
-        "Frustration",
         "Iron Tail",
-        "Screech"
+        "Screech",
+        "Bite"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Return",
+            "Frustration",
             "Iron Tail",
-            "Screech",
-            "Bite"
+            "Screech"
           ],
-          "score": 209.9
+          "score": 211.0
         },
         {
           "moves": [
@@ -1085,7 +989,7 @@
             "Screech",
             "Bite"
           ],
-          "score": 209.9
+          "score": 211.0
         }
       ],
       "per_boss_mon": {
@@ -1099,7 +1003,7 @@
         },
         "Vileplume_Lv29": {
           "best_move": "Return",
-          "score": 61.3
+          "score": 61.0
         }
       },
       "variants_tested": 5,
@@ -1107,33 +1011,33 @@
       "tier": "S"
     },
     {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 210.9,
+      "species": "Machamp",
+      "evolved": "Machamp",
+      "score": 209.8,
       "best_moveset": [
         "Flamethrower",
-        "Ice Beam",
-        "Psychic",
-        "Light Screen"
+        "Brick Break",
+        "Frustration",
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Flamethrower",
-            "Ice Beam",
-            "Light Screen",
-            "Frustration"
+            "Brick Break",
+            "Return",
+            "Leer"
           ],
-          "score": 210.9
+          "score": 209.8
         },
         {
           "moves": [
             "Flamethrower",
-            "Ice Beam",
-            "Psychic",
-            "Frustration"
+            "Brick Break",
+            "Frustration",
+            "Return"
           ],
-          "score": 188.2
+          "score": 189.9
         }
       ],
       "per_boss_mon": {
@@ -1146,118 +1050,22 @@
           "score": 65.0
         },
         "Vileplume_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 60.9
+          "best_move": "Frustration",
+          "score": 59.8
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 3 (stone)",
+      "variants_tested": 5,
+      "first_route": "Rock Tunnel (trade)",
       "tier": "S"
     },
     {
       "species": "Magikarp",
       "evolved": "Gyarados",
-      "score": 210.4,
+      "score": 208.7,
       "best_moveset": [
-        "Ice Beam",
         "Flamethrower",
-        "Frustration",
-        "Thunderbolt"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Flamethrower",
-            "Frustration",
-            "Return"
-          ],
-          "score": 210.4
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Flamethrower",
-            "Return",
-            "Thunderbolt"
-          ],
-          "score": 210.4
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Ice Beam",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Ice Beam",
-          "score": 65.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "Frustration",
-          "score": 60.4
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Moon Center ($500) (gift)",
-      "tier": "S"
-    },
-    {
-      "species": "Victreebel",
-      "evolved": "Victreebel",
-      "score": 207.9,
-      "best_moveset": [
+        "Ice Beam",
         "Return",
-        "Acid",
-        "Sleep Powder",
-        "Stun Spore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Frustration",
-            "Acid",
-            "Sleep Powder"
-          ],
-          "score": 207.9
-        },
-        {
-          "moves": [
-            "Return",
-            "Acid",
-            "Sleep Powder",
-            "Vine Whip"
-          ],
-          "score": 207.9
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Return",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Acid",
-          "score": 65.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "Return",
-          "score": 57.9
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 24 (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Nidoqueen",
-      "evolved": "Nidoqueen",
-      "score": 206.3,
-      "best_moveset": [
-        "Flamethrower",
-        "Ice Beam",
-        "Frustration",
         "Thunderbolt"
       ],
       "alt_movesets": [
@@ -1266,18 +1074,18 @@
             "Flamethrower",
             "Ice Beam",
             "Return",
-            "Thunderbolt"
+            "Frustration"
           ],
-          "score": 206.3
+          "score": 208.7
         },
         {
           "moves": [
             "Flamethrower",
             "Ice Beam",
             "Frustration",
-            "Shadow Ball"
+            "Thunderbolt"
           ],
-          "score": 206.3
+          "score": 208.7
         }
       ],
       "per_boss_mon": {
@@ -1290,18 +1098,18 @@
           "score": 65.0
         },
         "Vileplume_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 56.3
+          "best_move": "Return",
+          "score": 58.7
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 2 Gate (trade Abra) (gift) (stone)",
+      "first_route": "Route 4 Pokemon Center (500) (gift)",
       "tier": "A"
     },
     {
       "species": "Pinsir",
       "evolved": "Pinsir",
-      "score": 205.4,
+      "score": 208.4,
       "best_moveset": [
         "Return",
         "Brick Break",
@@ -1316,7 +1124,7 @@
             "Brick Break",
             "Dig"
           ],
-          "score": 205.4
+          "score": 208.4
         },
         {
           "moves": [
@@ -1325,7 +1133,7 @@
             "Brick Break",
             "Focus Energy"
           ],
-          "score": 205.4
+          "score": 208.4
         }
       ],
       "per_boss_mon": {
@@ -1339,7 +1147,7 @@
         },
         "Vileplume_Lv29": {
           "best_move": "Return",
-          "score": 55.4
+          "score": 58.4
         }
       },
       "variants_tested": 5,
@@ -1347,33 +1155,81 @@
       "tier": "A"
     },
     {
-      "species": "Vaporeon",
-      "evolved": "Vaporeon",
-      "score": 202.3,
+      "species": "Victreebel",
+      "evolved": "Victreebel",
+      "score": 208.3,
+      "best_moveset": [
+        "Return",
+        "Acid",
+        "Sleep Powder",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Frustration",
+            "Acid",
+            "Sleep Powder"
+          ],
+          "score": 208.3
+        },
+        {
+          "moves": [
+            "Return",
+            "Acid",
+            "Sleep Powder",
+            "Vine Whip"
+          ],
+          "score": 208.3
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Return",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Acid",
+          "score": 65.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "Return",
+          "score": 58.3
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 24 (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 208.1,
       "best_moveset": [
         "Ice Beam",
-        "Water Pulse",
-        "Return",
-        "Shadow Ball"
+        "Flamethrower",
+        "Psychic",
+        "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ice Beam",
-            "Water Pulse",
-            "Frustration",
-            "Shadow Ball"
+            "Flamethrower",
+            "Light Screen",
+            "Frustration"
           ],
-          "score": 202.3
+          "score": 208.1
         },
         {
           "moves": [
             "Ice Beam",
-            "Water Pulse",
-            "Return",
-            "Growl"
+            "Flamethrower",
+            "Psychic",
+            "Frustration"
           ],
-          "score": 202.3
+          "score": 186.4
         }
       ],
       "per_boss_mon": {
@@ -1387,17 +1243,161 @@
         },
         "Vileplume_Lv29": {
           "best_move": "Ice Beam",
-          "score": 52.3
+          "score": 58.1
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 3 (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Vulpix",
+      "evolved": "Vulpix",
+      "score": 207.7,
+      "best_moveset": [
+        "Flamethrower",
+        "Return",
+        "Will-O-Wisp",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Flamethrower",
+            "Frustration",
+            "Will-O-Wisp",
+            "Iron Tail"
+          ],
+          "score": 207.7
+        },
+        {
+          "moves": [
+            "Flamethrower",
+            "Will-O-Wisp",
+            "Secret Power",
+            "Iron Tail"
+          ],
+          "score": 207.7
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Flamethrower",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Flamethrower",
+          "score": 65.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "Flamethrower",
+          "score": 57.7
         }
       },
       "variants_tested": 5,
-      "first_route": "Celadon Mansion (stone)",
+      "first_route": "Route 7",
+      "tier": "A"
+    },
+    {
+      "species": "Nidoqueen",
+      "evolved": "Nidoqueen",
+      "score": 204.6,
+      "best_moveset": [
+        "Ice Beam",
+        "Flamethrower",
+        "Aerial Ace",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Aerial Ace",
+            "Return"
+          ],
+          "score": 204.6
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Aerial Ace",
+            "Thunderbolt"
+          ],
+          "score": 204.6
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Ice Beam",
+          "score": 65.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 54.6
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 3 (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Kangaskhan",
+      "evolved": "Kangaskhan",
+      "score": 204.1,
+      "best_moveset": [
+        "Frustration",
+        "Tail Whip",
+        "Ice Beam",
+        "Flamethrower"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Aerial Ace",
+            "Ice Beam",
+            "Flamethrower"
+          ],
+          "score": 186.1
+        },
+        {
+          "moves": [
+            "Return",
+            "Aerial Ace",
+            "Ice Beam",
+            "Flamethrower"
+          ],
+          "score": 186.1
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Ice Beam",
+          "score": 65.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "Frustration",
+          "score": 54.1
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Safari Zone",
       "tier": "A"
     },
     {
       "species": "Vileplume",
       "evolved": "Vileplume",
-      "score": 200.7,
+      "score": 201.0,
       "best_moveset": [
         "Sleep Powder",
         "Return",
@@ -1412,7 +1412,7 @@
             "Frustration",
             "Acid"
           ],
-          "score": 200.7
+          "score": 201.0
         },
         {
           "moves": [
@@ -1421,7 +1421,7 @@
             "Acid",
             "Stun Spore"
           ],
-          "score": 200.7
+          "score": 201.0
         }
       ],
       "per_boss_mon": {
@@ -1435,7 +1435,7 @@
         },
         "Vileplume_Lv29": {
           "best_move": "Return",
-          "score": 50.7
+          "score": 51.0
         }
       },
       "variants_tested": 5,
@@ -1443,62 +1443,110 @@
       "tier": "A"
     },
     {
-      "species": "Nidoking",
-      "evolved": "Nidoking",
-      "score": 198.9,
+      "species": "Vaporeon",
+      "evolved": "Vaporeon",
+      "score": 200.8,
       "best_moveset": [
-        "Flamethrower",
         "Ice Beam",
+        "Water Pulse",
         "Frustration",
-        "Thunderbolt"
+        "Shadow Ball"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
             "Ice Beam",
+            "Water Pulse",
             "Return",
-            "Thunderbolt"
+            "Shadow Ball"
           ],
-          "score": 198.9
+          "score": 200.8
         },
         {
           "moves": [
-            "Flamethrower",
             "Ice Beam",
+            "Water Pulse",
             "Frustration",
-            "Peck"
+            "Growl"
           ],
-          "score": 198.9
+          "score": 200.8
         }
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
-          "best_move": "Flamethrower",
+          "best_move": "Ice Beam",
           "score": 85.0
         },
         "Tangela_Lv24": {
-          "best_move": "Flamethrower",
+          "best_move": "Ice Beam",
           "score": 65.0
         },
         "Vileplume_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 48.9
+          "best_move": "Ice Beam",
+          "score": 50.8
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 2 Gate (trade Abra) (gift) (stone)",
+      "variants_tested": 5,
+      "first_route": "Celadon Mansion (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Spearow",
+      "evolved": "Fearow",
+      "score": 200.2,
+      "best_moveset": [
+        "Aerial Ace",
+        "Return",
+        "Growl",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Aerial Ace",
+            "Return",
+            "Frustration",
+            "Leer"
+          ],
+          "score": 196.2
+        },
+        {
+          "moves": [
+            "Aerial Ace",
+            "Return",
+            "Frustration",
+            "Growl"
+          ],
+          "score": 183.5
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Return",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Return",
+          "score": 65.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "Return",
+          "score": 50.2
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 22",
       "tier": "A"
     },
     {
       "species": "Venonat",
       "evolved": "Venonat",
-      "score": 195.8,
+      "score": 198.6,
       "best_moveset": [
         "Psychic",
         "Return",
         "Stun Spore",
-        "Poisonpowder"
+        "Poison Powder"
       ],
       "alt_movesets": [
         {
@@ -1508,16 +1556,16 @@
             "Frustration",
             "Stun Spore"
           ],
-          "score": 195.8
+          "score": 198.6
         },
         {
           "moves": [
             "Psychic",
             "Return",
             "Frustration",
-            "Poisonpowder"
+            "Poison Powder"
           ],
-          "score": 195.8
+          "score": 198.6
         }
       ],
       "per_boss_mon": {
@@ -1531,7 +1579,7 @@
         },
         "Vileplume_Lv29": {
           "best_move": "Psychic",
-          "score": 45.8
+          "score": 48.6
         }
       },
       "variants_tested": 5,
@@ -1539,33 +1587,33 @@
       "tier": "A"
     },
     {
-      "species": "Nidoran\\sf",
-      "evolved": "Nidorina",
-      "score": 195.6,
+      "species": "Nidoking",
+      "evolved": "Nidoking",
+      "score": 197.4,
       "best_moveset": [
         "Ice Beam",
+        "Flamethrower",
         "Frustration",
-        "Thunderbolt",
-        "Iron Tail"
+        "Thunderbolt"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ice Beam",
-            "Return",
-            "Thunderbolt",
-            "Iron Tail"
-          ],
-          "score": 195.6
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Frustration",
+            "Flamethrower",
             "Return",
             "Thunderbolt"
           ],
-          "score": 195.6
+          "score": 197.4
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Frustration",
+            "Peck"
+          ],
+          "score": 197.4
         }
       ],
       "per_boss_mon": {
@@ -1579,65 +1627,65 @@
         },
         "Vileplume_Lv29": {
           "best_move": "Ice Beam",
-          "score": 45.6
+          "score": 47.4
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 2 Gate (trade Abra) (gift)",
+      "first_route": "Route 3 (stone)",
       "tier": "A"
     },
     {
-      "species": "Spearow",
-      "evolved": "Fearow",
-      "score": 191.7,
+      "species": "Nidoran F",
+      "evolved": "Nidorina",
+      "score": 193.9,
       "best_moveset": [
-        "Fly",
-        "Return",
-        "Growl",
-        "Leer"
+        "Ice Beam",
+        "Aerial Ace",
+        "Frustration",
+        "Thunderbolt"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Fly",
+            "Ice Beam",
+            "Aerial Ace",
             "Return",
-            "Frustration",
-            "Leer"
+            "Thunderbolt"
           ],
-          "score": 188.4
+          "score": 193.9
         },
         {
           "moves": [
-            "Fly",
-            "Return",
+            "Ice Beam",
+            "Aerial Ace",
             "Frustration",
-            "Growl"
+            "Iron Tail"
           ],
-          "score": 177.8
+          "score": 193.9
         }
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
-          "best_move": "Return",
+          "best_move": "Ice Beam",
           "score": 85.0
         },
         "Tangela_Lv24": {
-          "best_move": "Return",
+          "best_move": "Ice Beam",
           "score": 65.0
         },
         "Vileplume_Lv29": {
-          "best_move": "Return",
-          "score": 41.7
+          "best_move": "Ice Beam",
+          "score": 43.9
         }
       },
-      "variants_tested": 5,
-      "first_route": "Route 22",
+      "variants_tested": 6,
+      "first_route": "Route 3",
       "tier": "A"
     },
     {
-      "species": "Nidoran\\sm",
+      "species": "Nidoran M",
       "evolved": "Nidorino",
-      "score": 187.7,
+      "score": 186.0,
       "best_moveset": [
         "Ice Beam",
         "Frustration",
@@ -1652,7 +1700,7 @@
             "Peck",
             "Thunderbolt"
           ],
-          "score": 187.7
+          "score": 186.0
         },
         {
           "moves": [
@@ -1661,7 +1709,7 @@
             "Peck",
             "Iron Tail"
           ],
-          "score": 187.7
+          "score": 186.0
         }
       ],
       "per_boss_mon": {
@@ -1675,17 +1723,17 @@
         },
         "Vileplume_Lv29": {
           "best_move": "Ice Beam",
-          "score": 37.7
+          "score": 36.0
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 2 Gate (trade Abra) (gift)",
+      "first_route": "Route 3",
       "tier": "A"
     },
     {
       "species": "Porygon",
       "evolved": "Porygon",
-      "score": 185.3,
+      "score": 183.8,
       "best_moveset": [
         "Ice Beam",
         "Psychic",
@@ -1700,16 +1748,16 @@
             "Return",
             "Thunderbolt"
           ],
-          "score": 185.3
+          "score": 183.8
         },
         {
           "moves": [
             "Ice Beam",
             "Psychic",
-            "Thunderbolt",
-            "Secret Power"
+            "Frustration",
+            "Aerial Ace"
           ],
-          "score": 185.3
+          "score": 183.8
         }
       ],
       "per_boss_mon": {
@@ -1723,7 +1771,7 @@
         },
         "Vileplume_Lv29": {
           "best_move": "Ice Beam",
-          "score": 35.3
+          "score": 33.8
         }
       },
       "variants_tested": 6,
@@ -1733,31 +1781,31 @@
     {
       "species": "Weedle",
       "evolved": "Beedrill",
-      "score": 176.7,
+      "score": 182.4,
       "best_moveset": [
+        "Aerial Ace",
         "Return",
         "Brick Break",
-        "Twineedle",
-        "Focus Energy"
+        "Twineedle"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Aerial Ace",
             "Return",
+            "Frustration",
+            "Brick Break"
+          ],
+          "score": 182.4
+        },
+        {
+          "moves": [
+            "Aerial Ace",
             "Frustration",
             "Brick Break",
             "Twineedle"
           ],
-          "score": 176.7
-        },
-        {
-          "moves": [
-            "Return",
-            "Frustration",
-            "Brick Break",
-            "Focus Energy"
-          ],
-          "score": 176.7
+          "score": 182.4
         }
       ],
       "per_boss_mon": {
@@ -1771,209 +1819,17 @@
         },
         "Vileplume_Lv29": {
           "best_move": "Return",
-          "score": 26.7
+          "score": 32.4
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Route 2",
-      "tier": "A"
-    },
-    {
-      "species": "Clefairy",
-      "evolved": "Clefairy",
-      "score": 172.0,
-      "best_moveset": [
-        "Flamethrower",
-        "Ice Beam",
-        "Psychic",
-        "Encore"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Ice Beam",
-            "Encore",
-            "Frustration"
-          ],
-          "score": 172.0
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Ice Beam",
-            "Psychic",
-            "Light Screen"
-          ],
-          "score": 150.0
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Flamethrower",
-          "score": 65.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 22.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Moon",
-      "tier": "A"
-    },
-    {
-      "species": "Tauros",
-      "evolved": "Tauros",
-      "score": 160.7,
-      "best_moveset": [
-        "Frustration",
-        "Flamethrower",
-        "Ice Beam",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Flamethrower",
-            "Ice Beam"
-          ],
-          "score": 160.7
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Flamethrower",
-            "Iron Tail"
-          ],
-          "score": 160.7
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Frustration",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Flamethrower",
-          "score": 65.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "Frustration",
-          "score": 10.7
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Safari Zone",
-      "tier": "A"
-    },
-    {
-      "species": "Paras",
-      "evolved": "Parasect",
-      "score": 158.2,
-      "best_moveset": [
-        "Return",
-        "Spore",
-        "Stun Spore",
-        "Poisonpowder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Frustration",
-            "Spore",
-            "Leech Life"
-          ],
-          "score": 158.2
-        },
-        {
-          "moves": [
-            "Return",
-            "Frustration",
-            "Spore",
-            "Stun Spore"
-          ],
-          "score": 158.2
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Return",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Return",
-          "score": 65.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "Return",
-          "score": 8.2
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Mt. Moon",
-      "tier": "A"
-    },
-    {
-      "species": "Vulpix",
-      "evolved": "Vulpix",
-      "score": 158.0,
-      "best_moveset": [
-        "Flamethrower",
-        "Return",
-        "Iron Tail",
-        "Confuse Ray"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Frustration",
-            "Iron Tail",
-            "Confuse Ray"
-          ],
-          "score": 158.0
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Return",
-            "Iron Tail",
-            "Tail Whip"
-          ],
-          "score": 158.0
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Flamethrower",
-          "score": 65.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 8.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 7",
       "tier": "A"
     },
     {
       "species": "Exeggcute",
       "evolved": "Exeggcute",
-      "score": 157.7,
+      "score": 172.9,
       "best_moveset": [
         "Psychic",
         "Light Screen",
@@ -1988,7 +1844,7 @@
             "Reflect",
             "Return"
           ],
-          "score": 157.7
+          "score": 172.9
         },
         {
           "moves": [
@@ -1997,7 +1853,7 @@
             "Reflect",
             "Frustration"
           ],
-          "score": 157.7
+          "score": 172.9
         }
       ],
       "per_boss_mon": {
@@ -2011,11 +1867,155 @@
         },
         "Vileplume_Lv29": {
           "best_move": "Psychic",
-          "score": 7.7
+          "score": 22.9
         }
       },
       "variants_tested": 5,
       "first_route": "Safari Zone",
+      "tier": "A"
+    },
+    {
+      "species": "Clefairy",
+      "evolved": "Clefairy",
+      "score": 169.0,
+      "best_moveset": [
+        "Ice Beam",
+        "Flamethrower",
+        "Psychic",
+        "Encore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Encore",
+            "Frustration"
+          ],
+          "score": 169.0
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Psychic",
+            "Light Screen"
+          ],
+          "score": 150.0
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Ice Beam",
+          "score": 65.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 19.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Mt. Moon",
+      "tier": "A"
+    },
+    {
+      "species": "Lickitung",
+      "evolved": "Lickitung",
+      "score": 168.5,
+      "best_moveset": [
+        "Ice Beam",
+        "Flamethrower",
+        "Frustration",
+        "Thunderbolt"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Return",
+            "Thunderbolt"
+          ],
+          "score": 168.5
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Frustration",
+            "Shadow Ball"
+          ],
+          "score": 168.5
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Ice Beam",
+          "score": 65.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 18.5
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 18 Gate 2F (trade Golduck FR / Slowbro LG) (gift)",
+      "tier": "A"
+    },
+    {
+      "species": "Paras",
+      "evolved": "Parasect",
+      "score": 159.1,
+      "best_moveset": [
+        "Aerial Ace",
+        "Return",
+        "Spore",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Aerial Ace",
+            "Return",
+            "Frustration",
+            "Spore"
+          ],
+          "score": 159.1
+        },
+        {
+          "moves": [
+            "Aerial Ace",
+            "Return",
+            "Spore",
+            "Leech Life"
+          ],
+          "score": 159.1
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Return",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Return",
+          "score": 65.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "Return",
+          "score": 9.1
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Mt. Moon",
       "tier": "A"
     },
     {
@@ -2067,38 +2067,38 @@
       "tier": "A"
     },
     {
-      "species": "Poliwrath",
-      "evolved": "Poliwrath",
-      "score": 150.4,
+      "species": "Tauros",
+      "evolved": "Tauros",
+      "score": 152.8,
       "best_moveset": [
+        "Frustration",
         "Ice Beam",
-        "Psychic",
-        "Brick Break",
-        "Hypnosis"
+        "Flamethrower",
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Frustration",
+            "Return",
             "Ice Beam",
-            "Hypnosis",
-            "Brick Break",
-            "Return"
+            "Flamethrower"
           ],
-          "score": 150.4
+          "score": 152.8
         },
         {
           "moves": [
+            "Frustration",
+            "Return",
             "Ice Beam",
-            "Psychic",
-            "Brick Break",
-            "Return"
+            "Iron Tail"
           ],
-          "score": 109.4
+          "score": 152.8
         }
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
-          "best_move": "Ice Beam",
+          "best_move": "Frustration",
           "score": 85.0
         },
         "Tangela_Lv24": {
@@ -2106,210 +2106,18 @@
           "score": 65.0
         },
         "Vileplume_Lv29": {
-          "best_move": "Ice Beam",
-          "score": 0.4
+          "best_move": "Frustration",
+          "score": 2.8
         }
       },
       "variants_tested": 6,
-      "first_route": "Viridian City (good_rod) (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Tentacool",
-      "evolved": "Tentacool",
-      "score": 145.8,
-      "best_moveset": [
-        "Ice Beam",
-        "Bubblebeam",
-        "Frustration",
-        "Acid"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Bubblebeam",
-            "Return",
-            "Acid"
-          ],
-          "score": 145.8
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Water Pulse",
-            "Frustration",
-            "Acid"
-          ],
-          "score": 145.8
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Ice Beam",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Ice Beam",
-          "score": 60.8
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 19",
-      "tier": "B"
-    },
-    {
-      "species": "Hitmonchan",
-      "evolved": "Hitmonchan",
-      "score": 135.7,
-      "best_moveset": [
-        "Brick Break",
-        "Return",
-        "Ice Punch",
-        "Fire Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Return",
-            "Frustration",
-            "Ice Punch"
-          ],
-          "score": 135.7
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Return",
-            "Frustration",
-            "Fire Punch"
-          ],
-          "score": 135.7
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Return",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Ice Punch",
-          "score": 50.7
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Saffron Dojo (pick 1) (gift)",
-      "tier": "B"
-    },
-    {
-      "species": "Pidgey",
-      "evolved": "Pidgeotto",
-      "score": 133.1,
-      "best_moveset": [
-        "Wing Attack",
-        "Return",
-        "Sand-attack",
-        "Attract"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Wing Attack",
-            "Fly",
-            "Return",
-            "Frustration"
-          ],
-          "score": 133.1
-        },
-        {
-          "moves": [
-            "Wing Attack",
-            "Fly",
-            "Return",
-            "Sand-attack"
-          ],
-          "score": 133.1
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Wing Attack",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Wing Attack",
-          "score": 48.1
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 1",
-      "tier": "B"
-    },
-    {
-      "species": "Rattata",
-      "evolved": "Raticate",
-      "score": 122.7,
-      "best_moveset": [
-        "Ice Beam",
-        "Return",
-        "Shadow Ball",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Return",
-            "Frustration",
-            "Shadow Ball"
-          ],
-          "score": 122.7
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Return",
-            "Frustration",
-            "Iron Tail"
-          ],
-          "score": 122.7
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Return",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Ice Beam",
-          "score": 37.7
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 1",
-      "tier": "B"
+      "first_route": "Safari Zone",
+      "tier": "A"
     },
     {
       "species": "Oddish",
       "evolved": "Gloom",
-      "score": 119.9,
+      "score": 150.5,
       "best_moveset": [
         "Sleep Powder",
         "Return",
@@ -2324,7 +2132,7 @@
             "Frustration",
             "Acid"
           ],
-          "score": 119.9
+          "score": 150.5
         },
         {
           "moves": [
@@ -2333,7 +2141,7 @@
             "Acid",
             "Stun Spore"
           ],
-          "score": 119.9
+          "score": 150.5
         }
       ],
       "per_boss_mon": {
@@ -2343,11 +2151,11 @@
         },
         "Tangela_Lv24": {
           "best_move": "Acid",
-          "score": 34.9
+          "score": 65.0
         },
         "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Return",
+          "score": 0.5
         }
       },
       "variants_tested": 5,
@@ -2355,9 +2163,153 @@
       "tier": "B"
     },
     {
-      "species": "Hitmonlee",
-      "evolved": "Hitmonlee",
-      "score": 116.8,
+      "species": "Pidgey",
+      "evolved": "Pidgeotto",
+      "score": 144.6,
+      "best_moveset": [
+        "Wing Attack",
+        "Return",
+        "Sand Attack",
+        "Attract"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Wing Attack",
+            "Fly",
+            "Return",
+            "Frustration"
+          ],
+          "score": 144.6
+        },
+        {
+          "moves": [
+            "Wing Attack",
+            "Fly",
+            "Return",
+            "Sand Attack"
+          ],
+          "score": 144.6
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Wing Attack",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Wing Attack",
+          "score": 59.6
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 1",
+      "tier": "B"
+    },
+    {
+      "species": "Tentacool",
+      "evolved": "Tentacool",
+      "score": 142.1,
+      "best_moveset": [
+        "Ice Beam",
+        "Bubble Beam",
+        "Return",
+        "Acid"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Bubble Beam",
+            "Frustration",
+            "Acid"
+          ],
+          "score": 142.1
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Water Pulse",
+            "Return",
+            "Acid"
+          ],
+          "score": 142.1
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Ice Beam",
+          "score": 57.1
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 19",
+      "tier": "B"
+    },
+    {
+      "species": "Poliwrath",
+      "evolved": "Poliwrath",
+      "score": 129.4,
+      "best_moveset": [
+        "Ice Beam",
+        "Psychic",
+        "Brick Break",
+        "Hypnosis"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Hypnosis",
+            "Brick Break",
+            "Frustration"
+          ],
+          "score": 129.4
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Psychic",
+            "Brick Break",
+            "Frustration"
+          ],
+          "score": 107.3
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Ice Beam",
+          "score": 44.4
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Viridian City (good_rod) (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Hitmonchan",
+      "evolved": "Hitmonchan",
+      "score": 121.0,
       "best_moveset": [
         "Brick Break",
         "Return",
@@ -2372,7 +2324,7 @@
             "Frustration",
             "Ice Punch"
           ],
-          "score": 116.8
+          "score": 121.0
         },
         {
           "moves": [
@@ -2381,7 +2333,7 @@
             "Frustration",
             "Fire Punch"
           ],
-          "score": 116.8
+          "score": 121.0
         }
       ],
       "per_boss_mon": {
@@ -2391,7 +2343,7 @@
         },
         "Tangela_Lv24": {
           "best_move": "Ice Punch",
-          "score": 31.8
+          "score": 36.0
         },
         "Vileplume_Lv29": {
           "best_move": "",
@@ -2403,13 +2355,109 @@
       "tier": "B"
     },
     {
+      "species": "Hitmonlee",
+      "evolved": "Hitmonlee",
+      "score": 116.3,
+      "best_moveset": [
+        "Brick Break",
+        "Return",
+        "Ice Punch",
+        "Fire Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Brick Break",
+            "Return",
+            "Frustration",
+            "Ice Punch"
+          ],
+          "score": 116.3
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Return",
+            "Frustration",
+            "Fire Punch"
+          ],
+          "score": 116.3
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Return",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Brick Break",
+          "score": 31.3
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Saffron Dojo (pick 1) (gift)",
+      "tier": "B"
+    },
+    {
+      "species": "Dratini",
+      "evolved": "Dratini",
+      "score": 112.8,
+      "best_moveset": [
+        "Ice Beam",
+        "Flamethrower",
+        "Frustration",
+        "Thunder Wave"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Return",
+            "Thunder Wave"
+          ],
+          "score": 112.8
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Thunder Wave",
+            "Thunderbolt"
+          ],
+          "score": 112.8
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Ice Beam",
+          "score": 27.8
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Celadon Game Corner (2800 coins FR / 4600 coins LG) (gift)",
+      "tier": "B"
+    },
+    {
       "species": "Machop",
       "evolved": "Machoke",
-      "score": 113.1,
+      "score": 111.4,
       "best_moveset": [
         "Flamethrower",
         "Brick Break",
-        "Frustration",
+        "Return",
         "Leer"
       ],
       "alt_movesets": [
@@ -2417,19 +2465,19 @@
           "moves": [
             "Flamethrower",
             "Brick Break",
-            "Frustration",
-            "Return"
+            "Return",
+            "Frustration"
           ],
-          "score": 113.1
+          "score": 111.4
         },
         {
           "moves": [
             "Flamethrower",
-            "Frustration",
             "Return",
+            "Frustration",
             "Revenge"
           ],
-          "score": 113.1
+          "score": 111.4
         }
       ],
       "per_boss_mon": {
@@ -2439,7 +2487,7 @@
         },
         "Tangela_Lv24": {
           "best_move": "Flamethrower",
-          "score": 28.1
+          "score": 26.4
         },
         "Vileplume_Lv29": {
           "best_move": "",
@@ -2453,31 +2501,31 @@
     {
       "species": "Farfetch'd",
       "evolved": "Farfetch'd",
-      "score": 102.5,
+      "score": 111.2,
       "best_moveset": [
-        "Fly",
+        "Aerial Ace",
         "Return",
         "Iron Tail",
-        "Sand-attack"
+        "Sand Attack"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Fly",
+            "Aerial Ace",
             "Return",
             "Frustration",
             "Peck"
           ],
-          "score": 102.5
+          "score": 111.2
         },
         {
           "moves": [
-            "Fly",
+            "Aerial Ace",
             "Return",
             "Frustration",
             "Iron Tail"
           ],
-          "score": 102.5
+          "score": 111.2
         }
       ],
       "per_boss_mon": {
@@ -2487,7 +2535,7 @@
         },
         "Tangela_Lv24": {
           "best_move": "Return",
-          "score": 17.5
+          "score": 26.2
         },
         "Vileplume_Lv29": {
           "best_move": "",
@@ -2499,60 +2547,12 @@
       "tier": "B"
     },
     {
-      "species": "Mankey",
-      "evolved": "Primeape",
-      "score": 101.9,
-      "best_moveset": [
-        "Brick Break",
-        "Frustration",
-        "Return",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Frustration",
-            "Iron Tail",
-            "Leer"
-          ],
-          "score": 101.9
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Frustration",
-            "Iron Tail",
-            "Thunderbolt"
-          ],
-          "score": 96.3
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Frustration",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Brick Break",
-          "score": 16.9
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 22",
-      "tier": "B"
-    },
-    {
       "species": "Jolteon",
       "evolved": "Jolteon",
-      "score": 94.9,
+      "score": 105.1,
       "best_moveset": [
         "Thunderbolt",
-        "Return",
+        "Frustration",
         "Shadow Ball",
         "Growl"
       ],
@@ -2560,20 +2560,20 @@
         {
           "moves": [
             "Thunderbolt",
-            "Frustration",
+            "Return",
             "Shadow Ball",
             "Growl"
           ],
-          "score": 94.9
+          "score": 105.1
         },
         {
           "moves": [
             "Thunderbolt",
-            "Return",
+            "Frustration",
             "Shadow Ball",
-            "Sand-attack"
+            "Tail Whip"
           ],
-          "score": 94.9
+          "score": 105.1
         }
       ],
       "per_boss_mon": {
@@ -2583,7 +2583,7 @@
         },
         "Tangela_Lv24": {
           "best_move": "Thunderbolt",
-          "score": 9.9
+          "score": 20.1
         },
         "Vileplume_Lv29": {
           "best_move": "",
@@ -2595,139 +2595,43 @@
       "tier": "B"
     },
     {
-      "species": "Raichu",
-      "evolved": "Raichu",
-      "score": 94.4,
+      "species": "Rattata",
+      "evolved": "Raticate",
+      "score": 104.0,
       "best_moveset": [
-        "Thunderbolt",
-        "Return",
-        "Thunder Wave",
-        "Light Screen"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Return",
-            "Thunder Wave",
-            "Brick Break"
-          ],
-          "score": 89.7
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Frustration",
-            "Thunder Wave",
-            "Brick Break"
-          ],
-          "score": 89.7
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Return",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Thunderbolt",
-          "score": 9.4
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Viridian Forest (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Doduo",
-      "evolved": "Doduo",
-      "score": 93.6,
-      "best_moveset": [
-        "Fly",
-        "Return",
-        "Growl",
-        "Attract"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Fly",
-            "Return",
-            "Frustration",
-            "Peck"
-          ],
-          "score": 93.6
-        },
-        {
-          "moves": [
-            "Fly",
-            "Return",
-            "Frustration",
-            "Growl"
-          ],
-          "score": 93.6
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Return",
-          "score": 85.0
-        },
-        "Tangela_Lv24": {
-          "best_move": "Return",
-          "score": 8.6
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 16",
-      "tier": "B"
-    },
-    {
-      "species": "Meowth",
-      "evolved": "Persian",
-      "score": 92.4,
-      "best_moveset": [
-        "Return",
-        "Thunderbolt",
+        "Ice Beam",
+        "Frustration",
         "Shadow Ball",
         "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
+            "Ice Beam",
             "Frustration",
-            "Thunderbolt",
+            "Return",
             "Shadow Ball"
           ],
-          "score": 92.4
+          "score": 104.0
         },
         {
           "moves": [
-            "Return",
+            "Ice Beam",
             "Frustration",
-            "Thunderbolt",
+            "Return",
             "Iron Tail"
           ],
-          "score": 92.4
+          "score": 104.0
         }
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
-          "best_move": "Return",
+          "best_move": "Ice Beam",
           "score": 85.0
         },
         "Tangela_Lv24": {
-          "best_move": "Return",
-          "score": 7.4
+          "best_move": "Ice Beam",
+          "score": 19.0
         },
         "Vileplume_Lv29": {
           "best_move": "",
@@ -2735,13 +2639,13 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 5",
-      "tier": "C"
+      "first_route": "Route 1",
+      "tier": "B"
     },
     {
       "species": "Bulbasaur",
       "evolved": "Ivysaur",
-      "score": 86.2,
+      "score": 96.7,
       "best_moveset": [
         "Leech Seed",
         "Razor Leaf",
@@ -2756,7 +2660,7 @@
             "Sleep Powder",
             "Frustration"
           ],
-          "score": 86.2
+          "score": 96.7
         },
         {
           "moves": [
@@ -2765,7 +2669,7 @@
             "Return",
             "Frustration"
           ],
-          "score": 86.2
+          "score": 96.7
         }
       ],
       "per_boss_mon": {
@@ -2775,7 +2679,7 @@
         },
         "Tangela_Lv24": {
           "best_move": "Razor Leaf",
-          "score": 1.2
+          "score": 11.7
         },
         "Vileplume_Lv29": {
           "best_move": "",
@@ -2784,46 +2688,46 @@
       },
       "variants_tested": 5,
       "first_route": "Starter",
-      "tier": "C"
+      "tier": "B"
     },
     {
-      "species": "Dratini",
-      "evolved": "Dratini",
-      "score": 85.0,
+      "species": "Doduo",
+      "evolved": "Doduo",
+      "score": 96.4,
       "best_moveset": [
-        "Flamethrower",
-        "Ice Beam",
-        "Frustration",
-        "Thunder Wave"
+        "Aerial Ace",
+        "Return",
+        "Growl",
+        "Attract"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
-            "Ice Beam",
+            "Aerial Ace",
             "Return",
-            "Thunder Wave"
+            "Frustration",
+            "Peck"
           ],
-          "score": 85.0
+          "score": 96.4
         },
         {
           "moves": [
-            "Flamethrower",
-            "Ice Beam",
-            "Thunder Wave",
-            "Thunderbolt"
+            "Aerial Ace",
+            "Return",
+            "Frustration",
+            "Growl"
           ],
-          "score": 85.0
+          "score": 96.4
         }
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
-          "best_move": "Flamethrower",
+          "best_move": "Return",
           "score": 85.0
         },
         "Tangela_Lv24": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Return",
+          "score": 11.4
         },
         "Vileplume_Lv29": {
           "best_move": "",
@@ -2831,7 +2735,55 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Celadon Game Corner (2800 coins FR / 4600 coins LG) (gift)",
+      "first_route": "Route 16",
+      "tier": "B"
+    },
+    {
+      "species": "Mankey",
+      "evolved": "Primeape",
+      "score": 88.6,
+      "best_moveset": [
+        "Leer",
+        "Brick Break",
+        "Frustration",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Aerial Ace",
+            "Brick Break",
+            "Frustration",
+            "Iron Tail"
+          ],
+          "score": 87.4
+        },
+        {
+          "moves": [
+            "Aerial Ace",
+            "Brick Break",
+            "Return",
+            "Iron Tail"
+          ],
+          "score": 87.4
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "Brick Break",
+          "score": 3.6
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 22",
       "tier": "C"
     },
     {
@@ -2852,7 +2804,7 @@
             "Iron Tail",
             "Growl"
           ],
-          "score": 67.9
+          "score": 62.8
         },
         {
           "moves": [
@@ -2861,7 +2813,7 @@
             "Shadow Ball",
             "Iron Tail"
           ],
-          "score": 67.9
+          "score": 62.8
         }
       ],
       "per_boss_mon": {
@@ -2883,12 +2835,156 @@
       "tier": "C"
     },
     {
+      "species": "Raichu",
+      "evolved": "Raichu",
+      "score": 85.0,
+      "best_moveset": [
+        "Thunderbolt",
+        "Frustration",
+        "Thunder Wave",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Frustration",
+            "Thunder Wave",
+            "Brick Break"
+          ],
+          "score": 85.0
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Return",
+            "Thunder Wave",
+            "Brick Break"
+          ],
+          "score": 85.0
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Frustration",
+          "score": 85.0
+        },
+        "Tangela_Lv24": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Viridian Forest (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Meowth",
+      "evolved": "Persian",
+      "score": 82.7,
+      "best_moveset": [
+        "Frustration",
+        "Aerial Ace",
+        "Thunderbolt",
+        "Shadow Ball"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Aerial Ace",
+            "Thunderbolt"
+          ],
+          "score": 82.7
+        },
+        {
+          "moves": [
+            "Frustration",
+            "Return",
+            "Aerial Ace",
+            "Shadow Ball"
+          ],
+          "score": 82.7
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Frustration",
+          "score": 82.7
+        },
+        "Tangela_Lv24": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 5",
+      "tier": "C"
+    },
+    {
+      "species": "Jigglypuff",
+      "evolved": "Jigglypuff",
+      "score": 75.6,
+      "best_moveset": [
+        "Ice Beam",
+        "Flamethrower",
+        "Light Screen",
+        "Frustration"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Psychic",
+            "Frustration"
+          ],
+          "score": 55.4
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Psychic",
+            "Return"
+          ],
+          "score": 55.4
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 75.6
+        },
+        "Tangela_Lv24": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 3",
+      "tier": "C"
+    },
+    {
       "species": "Seaking",
       "evolved": "Seaking",
       "score": 75.5,
       "best_moveset": [
         "Ice Beam",
-        "Frustration",
+        "Return",
         "Peck",
         "Water Pulse"
       ],
@@ -2896,8 +2992,8 @@
         {
           "moves": [
             "Ice Beam",
-            "Frustration",
             "Return",
+            "Frustration",
             "Peck"
           ],
           "score": 75.5
@@ -2905,7 +3001,7 @@
         {
           "moves": [
             "Ice Beam",
-            "Return",
+            "Frustration",
             "Peck",
             "Water Pulse"
           ],
@@ -2931,60 +3027,12 @@
       "tier": "C"
     },
     {
-      "species": "Jigglypuff",
-      "evolved": "Jigglypuff",
-      "score": 66.3,
-      "best_moveset": [
-        "Flamethrower",
-        "Ice Beam",
-        "Light Screen",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Ice Beam",
-            "Psychic",
-            "Frustration"
-          ],
-          "score": 55.4
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Ice Beam",
-            "Psychic",
-            "Return"
-          ],
-          "score": 55.4
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 66.3
-        },
-        "Tangela_Lv24": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 3",
-      "tier": "C"
-    },
-    {
       "species": "Squirtle",
       "evolved": "Wartortle",
       "score": 64.8,
       "best_moveset": [
         "Ice Beam",
-        "Return",
+        "Frustration",
         "Water Pulse",
         "Brick Break"
       ],
@@ -2992,7 +3040,7 @@
         {
           "moves": [
             "Ice Beam",
-            "Frustration",
+            "Return",
             "Water Pulse",
             "Brick Break"
           ],
@@ -3001,7 +3049,7 @@
         {
           "moves": [
             "Ice Beam",
-            "Return",
+            "Frustration",
             "Water Pulse",
             "Iron Tail"
           ],
@@ -3027,57 +3075,9 @@
       "tier": "C"
     },
     {
-      "species": "Chansey",
-      "evolved": "Chansey",
-      "score": 63.1,
-      "best_moveset": [
-        "Flamethrower",
-        "Ice Beam",
-        "Psychic",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Ice Beam",
-            "Psychic",
-            "Thunderbolt"
-          ],
-          "score": 42.1
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Ice Beam",
-            "Psychic",
-            "Light Screen"
-          ],
-          "score": 42.1
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 63.1
-        },
-        "Tangela_Lv24": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Safari Zone",
-      "tier": "C"
-    },
-    {
       "species": "Krabby",
       "evolved": "Kingler",
-      "score": 60.7,
+      "score": 55.7,
       "best_moveset": [
         "Ice Beam",
         "Frustration",
@@ -3092,7 +3092,7 @@
             "Mud Shot",
             "Metal Claw"
           ],
-          "score": 40.5
+          "score": 37.1
         },
         {
           "moves": [
@@ -3101,13 +3101,13 @@
             "Return",
             "Mud Shot"
           ],
-          "score": 40.5
+          "score": 37.1
         }
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
           "best_move": "Frustration",
-          "score": 60.7
+          "score": 55.7
         },
         "Tangela_Lv24": {
           "best_move": "",
@@ -3123,86 +3123,38 @@
       "tier": "C"
     },
     {
-      "species": "Tangela",
-      "evolved": "Tangela",
-      "score": 54.8,
-      "best_moveset": [
-        "Sleep Powder",
-        "Poisonpowder",
-        "Vine Whip",
-        "Return"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sleep Powder",
-            "Poisonpowder",
-            "Vine Whip",
-            "Frustration"
-          ],
-          "score": 54.8
-        },
-        {
-          "moves": [
-            "Sleep Powder",
-            "Vine Whip",
-            "Return",
-            "Thief"
-          ],
-          "score": 54.8
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Return",
-          "score": 54.8
-        },
-        "Tangela_Lv24": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 18 Gate (trade Venonat) (gift)",
-      "tier": "C"
-    },
-    {
       "species": "Cubone",
       "evolved": "Marowak",
       "score": 53.5,
       "best_moveset": [
-        "Flamethrower",
         "Ice Beam",
-        "Frustration",
-        "Bone Club"
+        "Flamethrower",
+        "Aerial Ace",
+        "Frustration"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
             "Ice Beam",
-            "Return",
-            "Bone Club"
+            "Flamethrower",
+            "Aerial Ace",
+            "Return"
           ],
           "score": 53.5
         },
         {
           "moves": [
-            "Flamethrower",
             "Ice Beam",
-            "Frustration",
-            "Brick Break"
+            "Flamethrower",
+            "Aerial Ace",
+            "Bone Club"
           ],
           "score": 53.5
         }
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
-          "best_move": "Flamethrower",
+          "best_move": "Ice Beam",
           "score": 53.5
         },
         "Tangela_Lv24": {
@@ -3219,9 +3171,57 @@
       "tier": "C"
     },
     {
+      "species": "Chansey",
+      "evolved": "Chansey",
+      "score": 46.8,
+      "best_moveset": [
+        "Ice Beam",
+        "Flamethrower",
+        "Psychic",
+        "Thunderbolt"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Psychic",
+            "Light Screen"
+          ],
+          "score": 46.8
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Flamethrower",
+            "Psychic",
+            "Sing"
+          ],
+          "score": 46.8
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 46.8
+        },
+        "Tangela_Lv24": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Safari Zone",
+      "tier": "C"
+    },
+    {
       "species": "Pikachu",
       "evolved": "Pikachu",
-      "score": 39.3,
+      "score": 39.8,
       "best_moveset": [
         "Thunderbolt",
         "Return",
@@ -3236,7 +3236,7 @@
             "Thunder Wave",
             "Brick Break"
           ],
-          "score": 33.9
+          "score": 30.8
         },
         {
           "moves": [
@@ -3245,13 +3245,13 @@
             "Thunder Wave",
             "Brick Break"
           ],
-          "score": 33.9
+          "score": 30.8
         }
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
           "best_move": "Return",
-          "score": 39.3
+          "score": 39.8
         },
         "Tangela_Lv24": {
           "best_move": "",
@@ -3267,13 +3267,61 @@
       "tier": "F"
     },
     {
+      "species": "Voltorb",
+      "evolved": "Voltorb",
+      "score": 39.3,
+      "best_moveset": [
+        "Thunderbolt",
+        "Light Screen",
+        "Screech",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Light Screen",
+            "Screech",
+            "Frustration"
+          ],
+          "score": 39.3
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Light Screen",
+            "Return",
+            "Thief"
+          ],
+          "score": 39.3
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Thunderbolt",
+          "score": 39.3
+        },
+        "Tangela_Lv24": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 10",
+      "tier": "F"
+    },
+    {
       "species": "Poliwag",
       "evolved": "Poliwhirl",
       "score": 38.9,
       "best_moveset": [
         "Ice Beam",
         "Psychic",
-        "Frustration",
+        "Return",
         "Brick Break"
       ],
       "alt_movesets": [
@@ -3281,7 +3329,7 @@
           "moves": [
             "Ice Beam",
             "Psychic",
-            "Return",
+            "Frustration",
             "Brick Break"
           ],
           "score": 38.9
@@ -3290,7 +3338,7 @@
           "moves": [
             "Ice Beam",
             "Psychic",
-            "Frustration",
+            "Return",
             "Hypnosis"
           ],
           "score": 38.9
@@ -3317,37 +3365,37 @@
     {
       "species": "Sandshrew",
       "evolved": "Sandslash",
-      "score": 38.4,
+      "score": 35.9,
       "best_moveset": [
-        "Return",
+        "Aerial Ace",
+        "Frustration",
         "Brick Break",
-        "Iron Tail",
-        "Dig"
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
+            "Aerial Ace",
             "Return",
-            "Frustration",
             "Brick Break",
             "Iron Tail"
           ],
-          "score": 38.4
+          "score": 35.9
         },
         {
           "moves": [
-            "Return",
+            "Aerial Ace",
             "Frustration",
-            "Brick Break",
-            "Dig"
+            "Return",
+            "Brick Break"
           ],
-          "score": 38.4
+          "score": 35.9
         }
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
-          "best_move": "Return",
-          "score": 38.4
+          "best_move": "Frustration",
+          "score": 35.9
         },
         "Tangela_Lv24": {
           "best_move": "",
@@ -3363,108 +3411,12 @@
       "tier": "F"
     },
     {
-      "species": "Voltorb",
-      "evolved": "Voltorb",
-      "score": 35.9,
-      "best_moveset": [
-        "Thunderbolt",
-        "Light Screen",
-        "Screech",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Light Screen",
-            "Screech",
-            "Return"
-          ],
-          "score": 35.9
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Light Screen",
-            "Frustration",
-            "Thief"
-          ],
-          "score": 35.9
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Thunderbolt",
-          "score": 35.9
-        },
-        "Tangela_Lv24": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 10",
-      "tier": "F"
-    },
-    {
-      "species": "Diglett",
-      "evolved": "Dugtrio",
-      "score": 28.8,
-      "best_moveset": [
-        "Return",
-        "Dig",
-        "Growl",
-        "Sand-attack"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Return",
-            "Frustration",
-            "Dig",
-            "Growl"
-          ],
-          "score": 28.8
-        },
-        {
-          "moves": [
-            "Return",
-            "Frustration",
-            "Dig",
-            "Sand-attack"
-          ],
-          "score": 28.8
-        }
-      ],
-      "per_boss_mon": {
-        "Victreebel_Lv29": {
-          "best_move": "Return",
-          "score": 28.8
-        },
-        "Tangela_Lv24": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Vileplume_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Diglett's Cave",
-      "tier": "F"
-    },
-    {
       "species": "Golem",
       "evolved": "Golem",
       "score": 27.0,
       "best_moveset": [
         "Flamethrower",
-        "Return",
+        "Frustration",
         "Brick Break",
         "Rock Throw"
       ],
@@ -3472,8 +3424,8 @@
         {
           "moves": [
             "Flamethrower",
-            "Return",
             "Frustration",
+            "Return",
             "Brick Break"
           ],
           "score": 27.0
@@ -3481,7 +3433,7 @@
         {
           "moves": [
             "Flamethrower",
-            "Frustration",
+            "Return",
             "Brick Break",
             "Rock Throw"
           ],
@@ -3504,6 +3456,54 @@
       },
       "variants_tested": 6,
       "first_route": "Mt. Moon (trade)",
+      "tier": "F"
+    },
+    {
+      "species": "Diglett",
+      "evolved": "Dugtrio",
+      "score": 26.5,
+      "best_moveset": [
+        "Aerial Ace",
+        "Frustration",
+        "Dig",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Aerial Ace",
+            "Frustration",
+            "Return",
+            "Dig"
+          ],
+          "score": 26.5
+        },
+        {
+          "moves": [
+            "Aerial Ace",
+            "Frustration",
+            "Return",
+            "Growl"
+          ],
+          "score": 26.5
+        }
+      ],
+      "per_boss_mon": {
+        "Victreebel_Lv29": {
+          "best_move": "Frustration",
+          "score": 26.5
+        },
+        "Tangela_Lv24": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Vileplume_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Diglett's Cave",
       "tier": "F"
     },
     {
@@ -3561,7 +3561,7 @@
       "best_moveset": [
         "Ice Beam",
         "Water Pulse",
-        "Frustration",
+        "Return",
         "Twister"
       ],
       "alt_movesets": [
@@ -3569,7 +3569,7 @@
           "moves": [
             "Ice Beam",
             "Water Pulse",
-            "Return",
+            "Frustration",
             "Twister"
           ],
           "score": 21.1
@@ -3578,7 +3578,7 @@
           "moves": [
             "Ice Beam",
             "Water Pulse",
-            "Frustration",
+            "Return",
             "Leer"
           ],
           "score": 21.1
@@ -3653,9 +3653,9 @@
     {
       "species": "Onix",
       "evolved": "Onix",
-      "score": 12.3,
+      "score": 11.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Screech",
         "Rock Throw"
@@ -3663,27 +3663,27 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Frustration",
             "Iron Tail",
             "Screech"
           ],
-          "score": 12.3
+          "score": 11.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Frustration",
             "Screech",
             "Rock Throw"
           ],
-          "score": 12.3
+          "score": 11.3
         }
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
-          "best_move": "Frustration",
-          "score": 12.3
+          "best_move": "Return",
+          "score": 11.3
         },
         "Tangela_Lv24": {
           "best_move": "",
@@ -3701,11 +3701,11 @@
     {
       "species": "Rhyhorn",
       "evolved": "Rhyhorn",
-      "score": 11.0,
+      "score": 10.2,
       "best_moveset": [
         "Frustration",
-        "Flamethrower",
         "Ice Beam",
+        "Flamethrower",
         "Iron Tail"
       ],
       "alt_movesets": [
@@ -3713,25 +3713,25 @@
           "moves": [
             "Frustration",
             "Return",
-            "Flamethrower",
-            "Ice Beam"
+            "Ice Beam",
+            "Flamethrower"
           ],
-          "score": 11.0
+          "score": 10.2
         },
         {
           "moves": [
             "Return",
-            "Flamethrower",
             "Ice Beam",
+            "Flamethrower",
             "Iron Tail"
           ],
-          "score": 11.0
+          "score": 10.2
         }
       ],
       "per_boss_mon": {
         "Victreebel_Lv29": {
           "best_move": "Frustration",
-          "score": 11.0
+          "score": 10.2
         },
         "Tangela_Lv24": {
           "best_move": "",
@@ -3820,6 +3820,34 @@
     },
     {
       "species": [
+        "Arcanine",
+        "Dragonair"
+      ],
+      "evolved": [
+        "Arcanine",
+        "Dragonair"
+      ],
+      "core_score": 236.0,
+      "combined_coverage": 232.0,
+      "switch_safety": 4,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Charmander",
+        "Dragonair"
+      ],
+      "evolved": [
+        "Charmeleon",
+        "Dragonair"
+      ],
+      "core_score": 236.0,
+      "combined_coverage": 232.0,
+      "switch_safety": 4,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
         "Clefable",
         "Drowzee"
       ],
@@ -3859,36 +3887,6 @@
       "combined_coverage": 232.0,
       "switch_safety": 4,
       "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Clefable",
-        "Gengar"
-      ],
-      "evolved": [
-        "Clefable",
-        "Gengar"
-      ],
-      "core_score": 236.0,
-      "combined_coverage": 232.0,
-      "switch_safety": 4,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Arcanine",
-        "Caterpie"
-      ],
-      "evolved": [
-        "Arcanine",
-        "Butterfree"
-      ],
-      "core_score": 235.0,
-      "combined_coverage": 232.0,
-      "switch_safety": 6,
-      "shared_weaknesses": [
-        "Rock"
-      ]
     }
   ],
   "future_values": {
@@ -3960,7 +3958,7 @@
         "Champion": 18.0
       }
     },
-    "Golem": {
+    "Rhyhorn": {
       "total": 138.0,
       "bosses": {
         "Rival - Silph Co.": 16.0,
@@ -3977,7 +3975,7 @@
         "Champion": 18.0
       }
     },
-    "Rhyhorn": {
+    "Golem": {
       "total": 138.0,
       "bosses": {
         "Rival - Silph Co.": 16.0,
@@ -4028,92 +4026,7 @@
         "Champion": 20.0
       }
     },
-    "Poliwag": {
-      "total": 69.0,
-      "bosses": {
-        "Rival - Silph Co.": 3.5,
-        "Giovanni - Silph Co.": 7.5,
-        "Koga": 0.0,
-        "Sabrina": 0.0,
-        "Blaine": 18.0,
-        "Giovanni - Viridian Gym": 16.5,
-        "Rival - Route 22 Rematch": 6.5,
-        "Lorelei": 5.0,
-        "Bruno": 6.0,
-        "Agatha": 0.0,
-        "Lance": -0.5,
-        "Champion": 6.5
-      }
-    },
-    "Vaporeon": {
-      "total": 69.0,
-      "bosses": {
-        "Rival - Silph Co.": 3.5,
-        "Giovanni - Silph Co.": 7.5,
-        "Koga": 0.0,
-        "Sabrina": 0.0,
-        "Blaine": 18.0,
-        "Giovanni - Viridian Gym": 16.5,
-        "Rival - Route 22 Rematch": 6.5,
-        "Lorelei": 5.0,
-        "Bruno": 6.0,
-        "Agatha": 0.0,
-        "Lance": -0.5,
-        "Champion": 6.5
-      }
-    },
-    "Krabby": {
-      "total": 69.0,
-      "bosses": {
-        "Rival - Silph Co.": 3.5,
-        "Giovanni - Silph Co.": 7.5,
-        "Koga": 0.0,
-        "Sabrina": 0.0,
-        "Blaine": 18.0,
-        "Giovanni - Viridian Gym": 16.5,
-        "Rival - Route 22 Rematch": 6.5,
-        "Lorelei": 5.0,
-        "Bruno": 6.0,
-        "Agatha": 0.0,
-        "Lance": -0.5,
-        "Champion": 6.5
-      }
-    },
-    "Goldeen": {
-      "total": 69.0,
-      "bosses": {
-        "Rival - Silph Co.": 3.5,
-        "Giovanni - Silph Co.": 7.5,
-        "Koga": 0.0,
-        "Sabrina": 0.0,
-        "Blaine": 18.0,
-        "Giovanni - Viridian Gym": 16.5,
-        "Rival - Route 22 Rematch": 6.5,
-        "Lorelei": 5.0,
-        "Bruno": 6.0,
-        "Agatha": 0.0,
-        "Lance": -0.5,
-        "Champion": 6.5
-      }
-    },
-    "Squirtle": {
-      "total": 69.0,
-      "bosses": {
-        "Rival - Silph Co.": 3.5,
-        "Giovanni - Silph Co.": 7.5,
-        "Koga": 0.0,
-        "Sabrina": 0.0,
-        "Blaine": 18.0,
-        "Giovanni - Viridian Gym": 16.5,
-        "Rival - Route 22 Rematch": 6.5,
-        "Lorelei": 5.0,
-        "Bruno": 6.0,
-        "Agatha": 0.0,
-        "Lance": -0.5,
-        "Champion": 6.5
-      }
-    },
-    "Poliwhirl": {
+    "Horsea": {
       "total": 69.0,
       "bosses": {
         "Rival - Silph Co.": 3.5,
@@ -4147,7 +4060,7 @@
         "Champion": 6.5
       }
     },
-    "Horsea": {
+    "Squirtle": {
       "total": 69.0,
       "bosses": {
         "Rival - Silph Co.": 3.5,
@@ -4164,24 +4077,92 @@
         "Champion": 6.5
       }
     },
-    "Fearow": {
-      "total": 67.5,
+    "Vaporeon": {
+      "total": 69.0,
       "bosses": {
-        "Rival - Silph Co.": 14.0,
-        "Giovanni - Silph Co.": 4.5,
+        "Rival - Silph Co.": 3.5,
+        "Giovanni - Silph Co.": 7.5,
         "Koga": 0.0,
-        "Sabrina": 4.0,
-        "Blaine": 0.0,
-        "Giovanni - Viridian Gym": 9.0,
-        "Rival - Route 22 Rematch": 14.0,
-        "Lorelei": -10.0,
-        "Bruno": 10.5,
-        "Agatha": 10.5,
-        "Lance": -3.0,
-        "Champion": 14.0
+        "Sabrina": 0.0,
+        "Blaine": 18.0,
+        "Giovanni - Viridian Gym": 16.5,
+        "Rival - Route 22 Rematch": 6.5,
+        "Lorelei": 5.0,
+        "Bruno": 6.0,
+        "Agatha": 0.0,
+        "Lance": -0.5,
+        "Champion": 6.5
       }
     },
-    "Spearow": {
+    "Poliwag": {
+      "total": 69.0,
+      "bosses": {
+        "Rival - Silph Co.": 3.5,
+        "Giovanni - Silph Co.": 7.5,
+        "Koga": 0.0,
+        "Sabrina": 0.0,
+        "Blaine": 18.0,
+        "Giovanni - Viridian Gym": 16.5,
+        "Rival - Route 22 Rematch": 6.5,
+        "Lorelei": 5.0,
+        "Bruno": 6.0,
+        "Agatha": 0.0,
+        "Lance": -0.5,
+        "Champion": 6.5
+      }
+    },
+    "Krabby": {
+      "total": 69.0,
+      "bosses": {
+        "Rival - Silph Co.": 3.5,
+        "Giovanni - Silph Co.": 7.5,
+        "Koga": 0.0,
+        "Sabrina": 0.0,
+        "Blaine": 18.0,
+        "Giovanni - Viridian Gym": 16.5,
+        "Rival - Route 22 Rematch": 6.5,
+        "Lorelei": 5.0,
+        "Bruno": 6.0,
+        "Agatha": 0.0,
+        "Lance": -0.5,
+        "Champion": 6.5
+      }
+    },
+    "Poliwhirl": {
+      "total": 69.0,
+      "bosses": {
+        "Rival - Silph Co.": 3.5,
+        "Giovanni - Silph Co.": 7.5,
+        "Koga": 0.0,
+        "Sabrina": 0.0,
+        "Blaine": 18.0,
+        "Giovanni - Viridian Gym": 16.5,
+        "Rival - Route 22 Rematch": 6.5,
+        "Lorelei": 5.0,
+        "Bruno": 6.0,
+        "Agatha": 0.0,
+        "Lance": -0.5,
+        "Champion": 6.5
+      }
+    },
+    "Goldeen": {
+      "total": 69.0,
+      "bosses": {
+        "Rival - Silph Co.": 3.5,
+        "Giovanni - Silph Co.": 7.5,
+        "Koga": 0.0,
+        "Sabrina": 0.0,
+        "Blaine": 18.0,
+        "Giovanni - Viridian Gym": 16.5,
+        "Rival - Route 22 Rematch": 6.5,
+        "Lorelei": 5.0,
+        "Bruno": 6.0,
+        "Agatha": 0.0,
+        "Lance": -0.5,
+        "Champion": 6.5
+      }
+    },
+    "Farfetch'd": {
       "total": 67.5,
       "bosses": {
         "Rival - Silph Co.": 14.0,
@@ -4215,7 +4196,41 @@
         "Champion": 14.0
       }
     },
-    "Farfetch'd": {
+    "Pidgey": {
+      "total": 67.5,
+      "bosses": {
+        "Rival - Silph Co.": 14.0,
+        "Giovanni - Silph Co.": 4.5,
+        "Koga": 0.0,
+        "Sabrina": 4.0,
+        "Blaine": 0.0,
+        "Giovanni - Viridian Gym": 9.0,
+        "Rival - Route 22 Rematch": 14.0,
+        "Lorelei": -10.0,
+        "Bruno": 10.5,
+        "Agatha": 10.5,
+        "Lance": -3.0,
+        "Champion": 14.0
+      }
+    },
+    "Spearow": {
+      "total": 67.5,
+      "bosses": {
+        "Rival - Silph Co.": 14.0,
+        "Giovanni - Silph Co.": 4.5,
+        "Koga": 0.0,
+        "Sabrina": 4.0,
+        "Blaine": 0.0,
+        "Giovanni - Viridian Gym": 9.0,
+        "Rival - Route 22 Rematch": 14.0,
+        "Lorelei": -10.0,
+        "Bruno": 10.5,
+        "Agatha": 10.5,
+        "Lance": -3.0,
+        "Champion": 14.0
+      }
+    },
+    "Fearow": {
       "total": 67.5,
       "bosses": {
         "Rival - Silph Co.": 14.0,
@@ -4249,24 +4264,7 @@
         "Champion": 14.0
       }
     },
-    "Pidgey": {
-      "total": 67.5,
-      "bosses": {
-        "Rival - Silph Co.": 14.0,
-        "Giovanni - Silph Co.": 4.5,
-        "Koga": 0.0,
-        "Sabrina": 4.0,
-        "Blaine": 0.0,
-        "Giovanni - Viridian Gym": 9.0,
-        "Rival - Route 22 Rematch": 14.0,
-        "Lorelei": -10.0,
-        "Bruno": 10.5,
-        "Agatha": 10.5,
-        "Lance": -3.0,
-        "Champion": 14.0
-      }
-    },
-    "Alakazam": {
+    "Mr. Mime": {
       "total": 65.0,
       "bosses": {
         "Rival - Silph Co.": 4.5,
@@ -4283,7 +4281,7 @@
         "Champion": 4.5
       }
     },
-    "Mr. Mime": {
+    "Abra": {
       "total": 65.0,
       "bosses": {
         "Rival - Silph Co.": 4.5,
@@ -4317,7 +4315,7 @@
         "Champion": 4.5
       }
     },
-    "Abra": {
+    "Alakazam": {
       "total": 65.0,
       "bosses": {
         "Rival - Silph Co.": 4.5,
