@@ -20,7 +20,7 @@ from typing import Optional
 
 from analysis.battle.battle_state import (
     BattleState, FieldSide, FighterState, Status, Weather,
-    _SEMI_INVULN_MOVES, _RECHARGE_MOVES, _CHARGING_MOVES,
+    _SEMI_INVULN_MOVES, _RECHARGE_MOVES, _CHARGING_MOVES, _RAMPAGE_MOVES,
 )
 from analysis.battle.ai_scripts import (
     predict_move, type_effectiveness, move_category,
@@ -50,7 +50,7 @@ def _ensure_move_db():
     if _MOVE_DB:
         return
     import os
-    path = os.path.join(os.path.dirname(__file__), "..", "..", "data", "move_effects.json")
+    path = os.path.join(os.path.dirname(__file__), "..", "..", "..", "data", "move_effects.json")
     path = os.path.normpath(path)
     if os.path.exists(path):
         with open(path) as f:
@@ -184,6 +184,13 @@ def _apply_damage_with_hits(
         state.apply_damage(defender, dmg, move.get("type", ""), attacker=attacker)
         total_dmg += dmg
 
+        # Track damage by category for Counter/Mirror Coat
+        cat = move.get("category", "Physical")
+        if cat == "Physical":
+            defender.last_physical_damage_taken = dmg
+        else:
+            defender.last_special_damage_taken = dmg
+
         # Apply secondary effects only on the last hit (or first for non-multi)
         if hit_i == n_hits - 1 or n_hits == 1:
             state.apply_move_effects(attacker, defender, move, total_dmg)
@@ -266,6 +273,47 @@ def _build_all_player_moves(matchup: dict) -> list[dict]:
             "accuracy": mdata.get("accuracy", 100),
         })
     return moves
+
+
+# -------------------------------------------------------------------------
+#  Mid-battle level-up
+# -------------------------------------------------------------------------
+
+def _apply_mid_battle_levelup(player: FighterState, boss_mon: dict):
+    """After defeating a boss mon, award XP and handle level-up effects.
+
+    Uses the edging assumption: player mon is at 1 XP below its current level.
+    If XP from the defeated boss causes a level-up, scale damage_mult and HP.
+    """
+    from analysis.battle.planner.plan_helpers import (
+        xp_from_defeat as _xp,
+        would_level_up as _wlu,
+    )
+
+    sp = player.species
+    current_level = player.level
+    boss_sp = boss_mon.get("species", "")
+    boss_lv = boss_mon.get("level", 1)
+
+    xp = _xp(boss_sp, boss_lv)
+    if xp <= 0:
+        return
+
+    did_level, new_level, new_moves = _wlu(sp, current_level, xp)
+    if not did_level:
+        return
+
+    # Scale damage output by level ratio (approximation for stat increase)
+    level_ratio = new_level / max(1, current_level)
+    player.damage_mult *= level_ratio
+    player.level = new_level
+
+    # Scale max_hp and current HP proportionally
+    old_max = player.max_hp
+    new_max = max(old_max + 1, int(old_max * level_ratio))
+    hp_pct = player.hp / old_max if old_max > 0 else 1.0
+    player.max_hp = new_max
+    player.hp = max(1, int(new_max * hp_pct))
 
 
 # -------------------------------------------------------------------------
@@ -577,6 +625,9 @@ def _simulate_one_battle(
 
                 # Resolve the actual move for this turn
                 p_act = player_move
+                # Rampage lock: override chosen move with the locked rampage move
+                if state.player.rampage_turns > 0 and state.player.rampage_move:
+                    p_act = state.player.rampage_move
                 if state.player.charging_move:
                     # Completing charge: execute the stored move
                     p_act = state.player.charging_move
@@ -587,6 +638,15 @@ def _simulate_one_battle(
                 p_name = p_act.get("name", "")
                 if state.boss.protect:
                     pass  # Blocked by Protect
+                elif p_act.get("effect") == "EFFECT_OHKO":
+                    # Player OHKO: special accuracy (30% base, fails if boss is faster)
+                    a_spd = state._effective_speed(state.player)
+                    d_spd = state._effective_speed(state.boss)
+                    if d_spd < a_spd:
+                        lv_diff = state.player.level - state.boss.level
+                        ohko_acc = max(0, min(100, lv_diff + 30))
+                        if random.randint(1, 100) <= ohko_acc:
+                            state.boss.hp = 0
                 elif state.check_hit(state.player, state.boss,
                                      p_act.get("accuracy", 100) or 100,
                                      p_name):
@@ -611,6 +671,10 @@ def _simulate_one_battle(
                             p_act, is_crit, is_boss=False,
                         )
                 state.player.last_move = p_act.get("name", "")
+                # Rampage start: lock into this move for 2-3 turns
+                if p_name in _RAMPAGE_MOVES and state.player.rampage_turns == 0:
+                    state.player.rampage_turns = random.randint(*GEN.rampage_turns)
+                    state.player.rampage_move = p_act
                 # Decrement PP for the used move
                 p_act["pp"] = max(0, p_act.get("pp", 1) - 1)
 
@@ -630,6 +694,9 @@ def _simulate_one_battle(
 
                 # Resolve the actual move for this turn
                 b_act = boss_move
+                # Rampage lock: override chosen move with the locked rampage move
+                if state.boss.rampage_turns > 0 and state.boss.rampage_move:
+                    b_act = state.boss.rampage_move
                 if state.boss.charging_move:
                     b_act = state.boss.charging_move
                     state.boss.charging_move = None
@@ -639,6 +706,16 @@ def _simulate_one_battle(
                 b_name = b_act.get("name", "")
                 if state.player.protect:
                     pass  # Blocked
+                elif b_act.get("effect") == "EFFECT_OHKO":
+                    # OHKO: special accuracy (30% base, fails if target is faster)
+                    a_spd = state._effective_speed(state.boss)
+                    d_spd = state._effective_speed(state.player)
+                    if d_spd < a_spd:
+                        # Level-based accuracy in Gen 3: (atk_lv - def_lv + 30)%
+                        lv_diff = state.boss.level - state.player.level
+                        ohko_acc = max(0, min(100, lv_diff + 30))
+                        if random.randint(1, 100) <= ohko_acc:
+                            state.player.hp = 0
                 elif state.check_hit(state.boss, state.player,
                                      b_act.get("accuracy", 100) or 100,
                                      b_name):
@@ -661,6 +738,10 @@ def _simulate_one_battle(
                             b_act, is_crit, is_boss=True,
                         )
                 state.boss.last_move = b_act.get("name", "")
+                # Rampage start: lock into this move for 2-3 turns
+                if b_name in _RAMPAGE_MOVES and state.boss.rampage_turns == 0:
+                    state.boss.rampage_turns = random.randint(*GEN.rampage_turns)
+                    state.boss.rampage_move = b_act
                 # Decrement PP for the used boss move (update tracker)
                 _used_bn = b_act.get("name", "")
                 if _used_bn in boss_pp:
@@ -688,6 +769,9 @@ def _simulate_one_battle(
 
         # --- Check KOs ---
         if not state.boss.alive:
+            # Mid-battle level-up: award XP, check if player mon levels up
+            _apply_mid_battle_levelup(state.player, bm)
+
             boss_idx += 1
             if boss_idx < len(boss_queue):
                 _load_boss(boss_queue[boss_idx])

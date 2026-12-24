@@ -6,6 +6,19 @@ import { api, showToast } from "../api.js";
 import { $, spriteUrl, typeBadges, speciesNameToSprite, formatAction, hpClass, showSkeleton } from "../utils.js";
 import { state } from "../state.js";
 import { monCard, restoreCollapsible, switchTab } from "../ui/index.js";
+import { TYPE_COLORS } from "../config.js";
+
+// ── Deferred timeline state ──────────────────────────────────────────────────
+let _pendingTimeline = null;
+
+// Listen for advanced section open to re-render deferred timeline
+document.addEventListener("advanced-opened", () => {
+  if (_pendingTimeline) {
+    const canvas = document.getElementById("mc-timeline-canvas");
+    if (canvas) _drawTimelineCanvas(canvas, _pendingTimeline);
+    _pendingTimeline = null;
+  }
+});
 
 // ── Plan Export ──────────────────────────────────────────────────────────────
 
@@ -23,6 +36,10 @@ function exportPlanAsText(plan, idx) {
     if (move && move !== "?") line += ` — ${move}${turns > 1 ? ` (${turns}t KO)` : ""}`;
     if (step.death) line += " 💀";
     if (step.crit_kills) line += " ⚡CRIT";
+    if (step.recovery_vulnerable) line += " 🔄STALL";
+    if (step.confusion_warning) line += " 💫CONFUSE";
+    if (step.berry_protection) line += ` 🫐${step.berry_protection}`;
+    if (step.free_turn_prediction && step.free_turn_prediction.free_turn_prob >= 0.3) line += ` ⏳FREE TURN`;
     text += line + "\n";
   });
 
@@ -41,6 +58,9 @@ function exportPlanAsDiscord(plan, idx) {
     let line = `\`${i + 1}.\` ${formatAction(action)}`;
     if (move && move !== "?") line += ` — **${move}**${turns > 1 ? ` (${turns}t)` : ""}`;
     if (step.death) line += " 💀";
+    if (step.recovery_vulnerable) line += " 🔄STALL";
+    if (step.berry_protection) line += ` 🫐${step.berry_protection}`;
+    if (step.free_turn_prediction && step.free_turn_prediction.free_turn_prob >= 0.3) line += " ⏳FREE";
     text += line + "\n";
   });
 
@@ -155,6 +175,8 @@ export async function runBossAnalysis(bossName) {
   renderBossSynergy(data.boss_synergy || null);
 
   renderResourceTradeoffs(data.resource_tradeoffs || []);
+
+  renderStoneEvos(data.stone_evos || []);
 
   const advToggle = $("#advanced-toggle");
   if (advToggle) advToggle.style.display = "block";
@@ -421,9 +443,9 @@ function renderMonteCarlo(mc) {
   });
 
   if (Object.keys(moves).length) {
-    const predSection = document.createElement("div");
+    const predSection = document.createElement("details");
     predSection.className = "mc-prediction-section";
-    predSection.innerHTML = '<div class="mc-prediction-title">🧠 Boss AI Move Prediction</div>';
+    predSection.innerHTML = '<summary class="mc-prediction-title">🧠 Boss AI Move Prediction (click to expand)</summary>';
     const barWrap = document.createElement("div");
     barWrap.className = "mc-prediction-bar-wrap";
     const maxCnt = Math.max(...Object.values(moves), 1);
@@ -452,9 +474,30 @@ function renderMonteCarlo(mc) {
 function renderTimeline(timeline) {
   const canvas = document.getElementById("mc-timeline-canvas");
   if (!canvas || !timeline.length) return;
+
+  // If the advanced section is hidden, defer rendering until it opens
+  const advSections = document.getElementById("advanced-sections");
+  if (!advSections || advSections.style.display === "none") {
+    _pendingTimeline = timeline;
+    return;
+  }
+  _pendingTimeline = null;
+  _drawTimelineCanvas(canvas, timeline);
+}
+
+function _drawTimelineCanvas(canvas, timeline) {
   const ctx = canvas.getContext("2d");
 
   const rect = canvas.getBoundingClientRect();
+  if (rect.width === 0 || rect.height === 0) {
+    // Canvas still not visible, retry on next frame
+    _pendingTimeline = timeline;
+    requestAnimationFrame(() => {
+      if (_pendingTimeline === timeline) renderTimeline(timeline);
+    });
+    return;
+  }
+
   const dpr = window.devicePixelRatio || 1;
   canvas.width = rect.width * dpr;
   canvas.height = rect.height * dpr;
@@ -617,6 +660,13 @@ export function renderPlanCards(container, plans) {
       if (step.crit_kills) markers += '<span class="step-marker crit">CRIT KO</span>';
       if (step.immune_pivot) markers += '<span class="step-marker immune">IMMUNE</span>';
       if (step.death) markers += '<span class="step-marker death">DEATH</span>';
+      if (step.recovery_vulnerable) markers += '<span class="step-marker recovery">RECOVER</span>';
+      if (step.confusion_warning) markers += `<span class="step-marker confusion" title="${step.confusion_warning}">CONFUSE</span>`;
+      if (step.berry_protection) markers += `<span class="step-marker berry" title="Confusion cured by ${step.berry_protection}">BERRY</span>`;
+      if (step.free_turn_prediction && step.free_turn_prediction.free_turn_prob >= 0.3) {
+        const ft = step.free_turn_prediction;
+        markers += `<span class="step-marker free-turn" title="${ft.reason}">FREE TURN ${Math.round(ft.free_turn_prob * 100)}%</span>`;
+      }
 
       let hpText = "";
       if (step.hp_after != null) {
@@ -764,7 +814,27 @@ function renderPlans(plans) {
   section.style.display = "block";
   const container = $("#plans-container");
   container.innerHTML = "";
-  renderPlanCards(container, plans);
+
+  // Plan 1 goes in main section
+  if (plans.length >= 1) {
+    renderPlanCards(container, [plans[0]]);
+  }
+
+  // Plans 2+ go into advanced section
+  if (plans.length > 1) {
+    const advancedContainer = document.createElement("div");
+    advancedContainer.className = "advanced-plans-section";
+    // Add a header with count
+    const note = document.createElement("div");
+    note.className = "advanced-plans-note";
+    note.innerHTML = `<span class="text-dim" style="font-size:12px;margin-bottom:8px;display:block">
+      ${plans.length - 1} more plan${plans.length > 2 ? "s" : ""} available — expand Advanced Analysis above to see them.
+    </span>`;
+    container.append(note);
+    renderPlanCards(advancedContainer, plans.slice(1));
+    const advSections = $("#advanced-sections");
+    if (advSections) advSections.prepend(advancedContainer);
+  }
 }
 
 function renderRoster(roster) {
@@ -901,44 +971,49 @@ function renderBossSynergy(synergy) {
   const content = $("#synergy-content");
   content.innerHTML = "";
 
+  // Shared weaknesses — always prominent
   if (synergy.shared_weaknesses && synergy.shared_weaknesses.length) {
     const div = document.createElement("div");
-    div.className = "synergy-block";
-    div.innerHTML = `<h3>Shared Weaknesses</h3><div class="synergy-tags">
-      ${synergy.shared_weaknesses.map(w => `<span class="synergy-tag synergy-weakness">${w}</span>`).join("")}
+    div.className = "synergy-block synergy-main-block";
+    const tc = (typeof TYPE_COLORS !== "undefined") ? TYPE_COLORS : {};
+    div.innerHTML = `<h3 class="synergy-section-title">Shared Weaknesses</h3><div class="synergy-tags">
+      ${synergy.shared_weaknesses.map(w => {
+        const color = tc[w] || "#888";
+        return `<span class="synergy-tag synergy-weakness" style="border-color:${color};color:${color}">${w}</span>`;
+      }).join("")}
     </div>`;
     content.append(div);
   }
 
+  // Extras in a collapsible sub-section
+  const extras = [];
   if (synergy.uncovered_types && synergy.uncovered_types.length) {
-    const div = document.createElement("div");
-    div.className = "synergy-block";
-    div.innerHTML = `<h3>Uncovered Types <small>(boss can't hit effectively)</small></h3><div class="synergy-tags">
+    extras.push(`<h4>Uncovered Types</h4><div class="synergy-tags">
       ${synergy.uncovered_types.map(t => `<span class="synergy-tag synergy-uncovered">${t}</span>`).join("")}
-    </div>`;
-    content.append(div);
+    </div>`);
   }
-
-  if (synergy.doubles_combos && synergy.doubles_combos.length) {
-    const div = document.createElement("div");
-    div.className = "synergy-block";
-    div.innerHTML = `<h3>Doubles Combos</h3><div class="synergy-combos">
-      ${synergy.doubles_combos.map(c => `<div class="synergy-combo">${typeof c === "string" ? c : c.desc || JSON.stringify(c)}</div>`).join("")}
-    </div>`;
-    content.append(div);
-  }
-
   if (synergy.defensive_score != null) {
-    const div = document.createElement("div");
-    div.className = "synergy-block";
     const scorePct = Math.round(synergy.defensive_score);
     const barColor = scorePct >= 70 ? "var(--safe)" : scorePct >= 40 ? "var(--risky)" : "var(--danger)";
-    div.innerHTML = `<h3>Defensive Synergy</h3>
+    extras.push(`<h4>Defensive Synergy Score</h4>
       <div class="synergy-score-bar">
         <div class="synergy-score-fill" style="width:${scorePct}%;background:${barColor}"></div>
         <span class="synergy-score-label">${scorePct}/100</span>
-      </div>`;
-    content.append(div);
+      </div>`);
+  }
+  // Only show doubles combos for actual doubles fights
+  if (synergy.doubles_combos && synergy.doubles_combos.length && synergy.is_doubles) {
+    extras.push(`<h4>Doubles Combos</h4><div class="synergy-combos">
+      ${synergy.doubles_combos.map(c => `<div class="synergy-combo">${typeof c === "string" ? c : c.desc || JSON.stringify(c)}</div>`).join("")}
+    </div>`);
+  }
+
+  if (extras.length) {
+    const details = document.createElement("details");
+    details.className = "synergy-extras";
+    details.innerHTML = `<summary class="synergy-extras-toggle">More details</summary>
+      <div class="synergy-extras-body">${extras.join("")}</div>`;
+    content.append(details);
   }
 
   if (!content.innerHTML) section.style.display = "none";
@@ -1123,6 +1198,65 @@ async function renderBossComparison() {
   } catch {
     card.style.display = "none";
   }
+}
+
+// ── Stone Evolution Suggestions ──────────────────────────────────────────────
+
+function renderStoneEvos(stoneEvos) {
+  const section = $("#stone-evo-section");
+  if (!section) return;
+  if (!stoneEvos || !stoneEvos.length) { section.style.display = "none"; return; }
+  section.style.display = "block";
+  const container = $("#stone-evo-cards");
+  container.innerHTML = "";
+
+  stoneEvos.forEach(evo => {
+    const card = document.createElement("div");
+    card.className = "tradeoff-card";
+    card.style.borderLeftColor = "var(--gold)";
+
+    const fromSprite = spriteUrl(speciesNameToSprite(evo.mon_species) + ".png");
+    const toSprite = spriteUrl(speciesNameToSprite(evo.evolved_species) + ".png");
+
+    let statText = "";
+    if (evo.stat_gains) {
+      const gains = Object.entries(evo.stat_gains)
+        .filter(([_, [old, nw]]) => nw > old)
+        .map(([stat, [old, nw]]) => `+${nw - old} ${stat}`);
+      statText = gains.join(", ");
+    }
+
+    let lostText = "";
+    if (evo.moves_lost && evo.moves_lost.length) {
+      const moves = evo.moves_lost.map(([mv, lvl]) => `${mv}(Lv${lvl})`);
+      lostText = `<div class="tradeoff-option accept-sack" style="margin-top:4px">
+        <span class="tradeoff-verdict" style="background:#641220;color:#e5383b">LOST</span>
+        <span style="color:var(--text-dim);font-size:11px">${moves.join(", ")}</span>
+      </div>`;
+    }
+
+    const safeTag = evo.safe
+      ? '<span class="tm-badge renewable">SAFE EVO</span>'
+      : '<span class="tm-badge use-now">CHECK MOVES</span>';
+
+    card.innerHTML = `
+      <div class="tradeoff-header">
+        <div style="display:flex;align-items:center;gap:8px">
+          <img class="tradeoff-sprite" src="${fromSprite}" alt="${evo.mon_species}"
+               onerror="this.src='${spriteUrl("substitute.png")}'">
+          <span style="font-size:18px;color:var(--text-dim)">→</span>
+          <img class="tradeoff-sprite" src="${toSprite}" alt="${evo.evolved_species}"
+               onerror="this.src='${spriteUrl("substitute.png")}'">
+        </div>
+        <div class="tradeoff-info">
+          <div class="tradeoff-species">${evo.mon_species} → ${evo.evolved_species} ${safeTag}</div>
+          <div class="tradeoff-advice">${evo.stone} · ${statText}</div>
+        </div>
+      </div>
+      ${lostText}
+    `;
+    container.append(card);
+  });
 }
 
 // ── Button event listeners ──────────────────────────────────────────────────

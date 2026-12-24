@@ -1,13 +1,12 @@
 {
   "boss_name": "Lt. Surge",
-  "boss_index": 6,
+  "boss_index": 0,
   "level_cap": 24,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "below_average",
   "team_id": 4,
   "seed": 44444,
-  "include_starter": false,
   "boss_team": [
     {
       "name": "Voltorb",
@@ -50,18 +49,21 @@
     }
   ],
   "trainer_items": [],
+  "ai_flags": 7,
   "party": [
     {
-      "species": "Meowth",
+      "species": "Diglett",
       "level": 24,
-      "nature": "Hardy",
+      "nature": "Jolly",
+      "ability": "Sand Veil",
+      "item": "",
       "ivs": {
-        "HP": 6,
-        "Atk": 14,
-        "Def": 4,
-        "Spd": 12,
-        "SpA": 16,
-        "SpD": 9
+        "HP": 9,
+        "Atk": 12,
+        "Def": 9,
+        "Spd": 7,
+        "SpA": 10,
+        "SpD": 10
       },
       "evs": {
         "HP": 32,
@@ -71,101 +73,85 @@
         "SpA": 32,
         "SpD": 32
       },
+      "types": [
+        "Ground"
+      ],
+      "moves": [
+        "Dig",
+        "Secret Power",
+        "Growl",
+        "Sand Attack"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Pikachu",
+      "level": 24,
+      "nature": "Hasty",
+      "ability": "Static",
+      "item": "",
+      "ivs": {
+        "HP": 12,
+        "Atk": 5,
+        "Def": 11,
+        "Spd": 15,
+        "SpA": 10,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Electric"
+      ],
+      "moves": [
+        "Dig",
+        "Brick Break",
+        "Secret Power",
+        "Charm"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Meowth",
+      "level": 24,
+      "nature": "Hardy",
+      "ability": "Pickup",
+      "item": "",
+      "ivs": {
+        "HP": 14,
+        "Atk": 16,
+        "Def": 4,
+        "Spd": 8,
+        "SpA": 16,
+        "SpD": 16
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Normal"
+      ],
       "moves": [
         "Secret Power",
         "Dig",
         "Bite",
         "Growl"
       ],
-      "ability": "Pickup",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "01_Meowth.pk3"
-    },
-    {
-      "species": "Diglett",
-      "level": 24,
-      "nature": "Jolly",
-      "ivs": {
-        "HP": 8,
-        "Atk": 12,
-        "Def": 11,
-        "Spd": 7,
-        "SpA": 14,
-        "SpD": 12
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Dig",
-        "Secret Power",
-        "Growl",
-        "Sand-attack"
-      ],
-      "ability": "Sand Veil",
-      "types": [
-        "Ground"
-      ],
-      "item": null,
-      "filename": "02_Diglett.pk3"
-    },
-    {
-      "species": "Pikachu",
-      "level": 24,
-      "nature": "Docile",
-      "ivs": {
-        "HP": 10,
-        "Atk": 9,
-        "Def": 4,
-        "Spd": 12,
-        "SpA": 11,
-        "SpD": 5
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Brick Break",
-        "Dig",
-        "Secret Power",
-        "Charm"
-      ],
-      "ability": "Static",
-      "types": [
-        "Electric"
-      ],
-      "item": null,
-      "filename": "03_Pikachu.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Mankey",
-    "Route 2": "Caterpie",
-    "Viridian Forest": "Weedle",
-    "Route 3": "Spearow",
-    "Mt. Moon": "Clefairy",
-    "Route 4": "Rattata",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Kakuna",
-    "Route 25": "Metapod",
-    "Route 5": "Oddish",
-    "Route 6": "Meowth",
-    "Route 11": "Ekans",
-    "Diglett's Cave": "Diglett"
-  }
+  ]
 }

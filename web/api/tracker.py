@@ -10,7 +10,9 @@ from core.game_data import (
 )
 from analysis.encounter_tracker import (
     build_encounter_tracker, suggest_route_order,
+    enrich_route_boss_relevance, enrich_coverage_gaps,
 )
+from analysis.context import build_context
 from web.helpers import load_state_full, species_to_sprite, api_error
 
 bp = Blueprint("tracker", __name__)
@@ -19,18 +21,15 @@ bp = Blueprint("tracker", __name__)
 @bp.route("/api/tracker")
 def api_tracker():
     """Encounter tracker with route status and routing suggestions."""
-    state, run_state, _, boss_name, boss_data, _ = load_state_full()
+    ctx = build_context()
+    state, run_state = ctx.state, ctx.run_state
+    boss_name, boss_data = ctx.boss_name, ctx.boss_data
     tracker = build_encounter_tracker(state)
+    ctx._tracker_data = tracker  # prime cache so enrichment reuses it
 
     route_status = {}
-    from analysis.encounter_tracker import _build_evo_families
-    family_map = _build_evo_families()
-    all_mons = state["party"] + state.get("pc", [])
-    owned_families = set()
-    for m in all_mons:
-        if not m.get("is_egg"):
-            root = family_map.get(m["species"], m["species"])
-            owned_families.add(root)
+    family_map = ctx.family_map
+    owned_families = ctx.owned_families
 
     available_items_set = set(
         get_available_key_items(boss_name)
@@ -125,6 +124,27 @@ def api_tracker():
         if tm:
             route_status[route]["trainer_count"] = tm["count"]
 
+    # Cross-section enrichment (I1: boss relevance, I2: coverage gaps)
+    boss_tags_map = {}
+    coverage_enrichment = {}
+    try:
+        if boss_name:
+            boss_tags_map = enrich_route_boss_relevance(route_status, ctx)
+            coverage_enrichment = enrich_coverage_gaps(route_status, ctx)
+    except Exception:
+        import logging
+        logging.getLogger(__name__).debug("Enrichment failed", exc_info=True)
+
+    for route, tags in boss_tags_map.items():
+        if route in route_status:
+            route_status[route]["boss_tags"] = tags.get("boss_tags", [])
+            route_status[route]["best_boss"] = tags.get("best_boss")
+            route_status[route]["best_relevance"] = tags.get("best_relevance", "neutral")
+    for route, cov in coverage_enrichment.items():
+        if route in route_status:
+            route_status[route]["fills_gaps"] = cov.get("fills_gaps", [])
+            route_status[route]["gap_filling_species"] = cov.get("gap_filling_species", [])
+
     from analysis.encounter_tracker import compute_best_encounters
 
     suggestions = []
@@ -179,6 +199,7 @@ def api_tracker():
         "best_encounters": best_encounters,
         "gift_mons": gift_mons,
         "trade_mons": trade_mons,
+        "coverage_gaps": sorted(ctx.coverage_gap_types) if ctx.coverage_gap_types else [],
     })
 
 
@@ -229,7 +250,9 @@ def api_best_encounters():
     """Deep encounter analysis — bridge-backed evaluation of all open catches."""
     from analysis.encounter_evaluator import compute_deep_encounters
 
-    state, run_state, _, boss_name, boss_data, player_starter = load_state_full()
+    ctx = build_context()
+    state, run_state = ctx.state, ctx.run_state
+    boss_name, boss_data, player_starter = ctx.boss_name, ctx.boss_data, ctx.player_starter
     if not boss_name or not boss_data:
         return api_error("No boss data", 404)
 
@@ -276,5 +299,20 @@ def api_best_encounters():
                     "type": minfo[0] if minfo else "Normal",
                 })
             pick["moveset_typed"] = typed_moves
+
+            # Cross-section: coverage gap fill info (I2)
+            try:
+                gap_types = ctx.coverage_gap_types
+                sp_data = SPECIES_DATA.get(sp)
+                if sp_data and gap_types:
+                    pick["fills_coverage_gaps"] = sorted(
+                        t for t in sp_data[0] if t in gap_types
+                    )
+                else:
+                    pick["fills_coverage_gaps"] = []
+            except Exception:
+                import logging as _log
+                _log.getLogger(__name__).debug("Coverage gap enrichment failed", exc_info=True)
+                pick["fills_coverage_gaps"] = []
 
     return jsonify(result)

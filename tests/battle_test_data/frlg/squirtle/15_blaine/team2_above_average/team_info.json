@@ -1,13 +1,12 @@
 {
   "boss_name": "Blaine",
-  "boss_index": 14,
+  "boss_index": 0,
   "level_cap": 47,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "above_average",
   "team_id": 2,
   "seed": 22222,
-  "include_starter": true,
   "boss_team": [
     {
       "name": "Growlithe",
@@ -66,18 +65,21 @@
     "Hyper Potion",
     "Hyper Potion"
   ],
+  "ai_flags": 7,
   "party": [
     {
       "species": "Blastoise",
       "level": 47,
-      "nature": "Hardy",
+      "nature": "Docile",
+      "ability": "Torrent",
+      "item": "",
       "ivs": {
         "HP": 13,
-        "Atk": 18,
-        "Def": 19,
-        "Spd": 19,
-        "SpA": 19,
-        "SpD": 19
+        "Atk": 19,
+        "Def": 13,
+        "Spd": 15,
+        "SpA": 12,
+        "SpD": 17
       },
       "evs": {
         "HP": 63,
@@ -87,29 +89,100 @@
         "SpA": 62,
         "SpD": 62
       },
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Surf",
+        "Dig",
+        "Ice Beam",
+        "Frustration"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Kabutops",
+      "level": 47,
+      "nature": "Jolly",
+      "ability": "Swift Swim",
+      "item": "",
+      "ivs": {
+        "HP": 13,
+        "Atk": 22,
+        "Def": 22,
+        "Spd": 25,
+        "SpA": 14,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 63,
+        "Atk": 63,
+        "Def": 63,
+        "Spd": 63,
+        "SpA": 62,
+        "SpD": 62
+      },
+      "types": [
+        "Rock",
+        "Water"
+      ],
+      "moves": [
+        "Surf",
+        "Mud Shot",
+        "Rock Tomb",
+        "Frustration"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Tentacruel",
+      "level": 47,
+      "nature": "Docile",
+      "ability": "Clear Body",
+      "item": "",
+      "ivs": {
+        "HP": 21,
+        "Atk": 13,
+        "Def": 19,
+        "Spd": 22,
+        "SpA": 15,
+        "SpD": 22
+      },
+      "evs": {
+        "HP": 63,
+        "Atk": 63,
+        "Def": 63,
+        "Spd": 63,
+        "SpA": 62,
+        "SpD": 62
+      },
+      "types": [
+        "Water",
+        "Poison"
+      ],
       "moves": [
         "Surf",
         "Ice Beam",
         "Frustration",
-        "Dig"
+        "Toxic"
       ],
-      "ability": "Torrent",
-      "types": [
-        "Water"
-      ],
-      "item": null,
-      "filename": "01_Blastoise.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Starmie",
+      "species": "Golem",
       "level": 47,
-      "nature": "Modest",
+      "nature": "Brave",
+      "ability": "Rock Head",
+      "item": "",
       "ivs": {
-        "HP": 13,
-        "Atk": 15,
+        "HP": 23,
+        "Atk": 30,
         "Def": 13,
-        "Spd": 19,
-        "SpA": 23,
+        "Spd": 20,
+        "SpA": 11,
         "SpD": 14
       },
       "evs": {
@@ -120,205 +193,87 @@
         "SpA": 62,
         "SpD": 62
       },
-      "moves": [
-        "Surf",
-        "Psychic",
-        "Thunderbolt",
-        "Ice Beam"
+      "types": [
+        "Rock",
+        "Ground"
       ],
-      "ability": "Illuminate",
+      "moves": [
+        "Earthquake",
+        "Rock Throw",
+        "Double-Edge",
+        "Brick Break"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Slowbro",
+      "level": 47,
+      "nature": "Timid",
+      "ability": "Oblivious",
+      "item": "",
+      "ivs": {
+        "HP": 21,
+        "Atk": 13,
+        "Def": 21,
+        "Spd": 15,
+        "SpA": 20,
+        "SpD": 22
+      },
+      "evs": {
+        "HP": 63,
+        "Atk": 63,
+        "Def": 63,
+        "Spd": 63,
+        "SpA": 62,
+        "SpD": 62
+      },
       "types": [
         "Water",
         "Psychic"
       ],
-      "item": null,
-      "filename": "02_Starmie.pk3"
-    },
-    {
-      "species": "Poliwrath",
-      "level": 47,
-      "nature": "Naive",
-      "ivs": {
-        "HP": 24,
-        "Atk": 27,
-        "Def": 15,
-        "Spd": 22,
-        "SpA": 17,
-        "SpD": 15
-      },
-      "evs": {
-        "HP": 63,
-        "Atk": 63,
-        "Def": 63,
-        "Spd": 63,
-        "SpA": 62,
-        "SpD": 62
-      },
       "moves": [
         "Surf",
-        "Brick Break",
-        "Rock Tomb",
-        "Frustration"
+        "Psychic",
+        "Flamethrower",
+        "Ice Beam"
       ],
-      "ability": "Water Absorb",
-      "types": [
-        "Water",
-        "Fighting"
-      ],
-      "item": null,
-      "filename": "03_Poliwrath.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Kabutops",
+      "species": "Seaking",
       "level": 47,
-      "nature": "Adamant",
-      "ivs": {
-        "HP": 13,
-        "Atk": 19,
-        "Def": 20,
-        "Spd": 23,
-        "SpA": 12,
-        "SpD": 15
-      },
-      "evs": {
-        "HP": 63,
-        "Atk": 63,
-        "Def": 63,
-        "Spd": 63,
-        "SpA": 62,
-        "SpD": 62
-      },
-      "moves": [
-        "Surf",
-        "Mud Shot",
-        "Rock Tomb",
-        "Frustration"
-      ],
+      "nature": "Jolly",
       "ability": "Swift Swim",
+      "item": "",
+      "ivs": {
+        "HP": 18,
+        "Atk": 21,
+        "Def": 13,
+        "Spd": 25,
+        "SpA": 11,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 63,
+        "Atk": 63,
+        "Def": 63,
+        "Spd": 63,
+        "SpA": 62,
+        "SpD": 62
+      },
       "types": [
-        "Rock",
         "Water"
       ],
-      "item": null,
-      "filename": "04_Kabutops.pk3"
-    },
-    {
-      "species": "Snorlax",
-      "level": 47,
-      "nature": "Brave",
-      "ivs": {
-        "HP": 20,
-        "Atk": 26,
-        "Def": 13,
-        "Spd": 15,
-        "SpA": 12,
-        "SpD": 13
-      },
-      "evs": {
-        "HP": 63,
-        "Atk": 63,
-        "Def": 63,
-        "Spd": 63,
-        "SpA": 62,
-        "SpD": 62
-      },
-      "moves": [
-        "Surf",
-        "Frustration",
-        "Rock Tomb",
-        "Yawn"
-      ],
-      "ability": "Immunity",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "05_Snorlax.pk3"
-    },
-    {
-      "species": "Gyarados",
-      "level": 47,
-      "nature": "Brave",
-      "ivs": {
-        "HP": 17,
-        "Atk": 30,
-        "Def": 17,
-        "Spd": 23,
-        "SpA": 20,
-        "SpD": 12
-      },
-      "evs": {
-        "HP": 63,
-        "Atk": 63,
-        "Def": 63,
-        "Spd": 63,
-        "SpA": 62,
-        "SpD": 62
-      },
       "moves": [
         "Surf",
         "Frustration",
         "Toxic",
-        "Double Team"
+        "Ice Beam"
       ],
-      "ability": "Intimidate",
-      "types": [
-        "Water",
-        "Flying"
-      ],
-      "item": null,
-      "filename": "06_Gyarados.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Rattata",
-    "Route 2": "Caterpie",
-    "Viridian Forest": "Caterpie",
-    "Route 3": "Spearow",
-    "Mt. Moon": "Geodude",
-    "Route 4": "Spearow",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Oddish",
-    "Route 25": "Weedle",
-    "Route 5": "Pidgey",
-    "Route 6": "Meowth",
-    "Route 11": "Ekans",
-    "Diglett's Cave": "Diglett",
-    "Route 9": "Rattata",
-    "Route 10": "Spearow",
-    "Rock Tunnel": "Geodude",
-    "Route 7": "Meowth",
-    "Route 8": "Growlithe",
-    "Celadon Mansion": "Eevee",
-    "Route 16": "Rattata",
-    "Route 16 (static)": "Snorlax",
-    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
-    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
-    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
-    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
-    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
-    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
-    "Pokemon Tower": "Gastly",
-    "Route 12": "Oddish",
-    "Route 12 (static)": "Snorlax",
-    "Route 13": "Venonat",
-    "Route 14": "Gloom",
-    "Route 15": "Pidgeotto",
-    "Safari Zone": "Venonat",
-    "Route 17": "Doduo",
-    "Route 18": "Rattata",
-    "Route 19": "Tentacool",
-    "Gift: Silph Co. 7F (gift)": "Lapras",
-    "Route 20": "Tentacool",
-    "Seafoam Islands": "Golduck",
-    "Seafoam Islands (static)": "Articuno",
-    "Route 21": "Tangela",
-    "Power Plant": "Voltorb",
-    "Power Plant (static)": "Zapdos",
-    "Pokemon Mansion": "Koffing",
-    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
-    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl"
-  }
+  ]
 }

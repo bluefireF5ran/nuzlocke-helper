@@ -28,6 +28,8 @@ from bridge.smogon_bridge_client import (
 from analysis.battle.monte_carlo import simulate_battle
 from analysis.battle.roster import _get_hp_from_matchups
 from analysis.battle.planner import find_best_plan
+from analysis.battle.planner.plan_helpers import get_available_stone_evolutions
+from core.pokemon_data import SPECIES_DATA
 
 
 # ── Constants ────────────────────────────────────────────────────────────────
@@ -52,6 +54,17 @@ def find_boss_dir(starter: str, boss_name: str) -> Path | None:
     starter_dir = TEST_DATA_DIR / starter.lower()
     if not starter_dir.exists():
         return None
+    # Boss name to directory slug mapping (for names that don't fuzzy-match)
+    _BOSS_DIR_MAP = {
+        "Rival - Oak's Lab": "01_rival_oaks_lab",
+        "Rival - Route 22": "02_pre-22",
+    }
+    # Try exact mapped directory first
+    mapped = _BOSS_DIR_MAP.get(boss_name)
+    if mapped:
+        target = starter_dir / mapped
+        if target.is_dir():
+            return target
     for d in sorted(starter_dir.iterdir()):
         if not d.is_dir():
             continue
@@ -136,6 +149,36 @@ def run_simulation(team_info: dict, n_trials: int = 1000, verbose: bool = False)
     if not smogon_boss:
         return {"error": "No boss Pokemon determined"}
 
+    # ── Virtual evolved mons from available evolution stones ──────────────
+    badge_count = team_info.get("badge_count", 0)
+    stone_evos = []
+    try:
+        stone_evos = get_available_stone_evolutions(party, badge_count=badge_count)
+    except Exception:
+        pass
+    for evo in stone_evos:
+        if not evo.get("safe"):
+            continue
+        base_sp = evo["mon_species"]
+        evolved_sp = evo["evolved_species"]
+        if any(p["species"] == evolved_sp for p in smogon_party):
+            continue
+        base_mon = next((p for p in smogon_party if p["species"] == base_sp), None)
+        if not base_mon:
+            continue
+        sp_data = SPECIES_DATA.get(evolved_sp)
+        if not sp_data:
+            continue
+        types = sp_data[0] if isinstance(sp_data[0], (list, tuple)) else [sp_data[0]]
+        virtual_mon = dict(base_mon)
+        virtual_mon["species"] = evolved_sp
+        virtual_mon["original"] = base_sp
+        virtual_mon["types"] = types
+        virtual_mon["evolved"] = True
+        virtual_mon["_stone_evo_from"] = base_sp
+        virtual_mon["_stone_name"] = evo["stone"]
+        smogon_party.append(virtual_mon)
+
     # Call Smogon bridge for matchup data
     bridge_result = call_smogon_bridge({
         "mode": "batch",
@@ -184,7 +227,8 @@ def run_simulation(team_info: dict, n_trials: int = 1000, verbose: bool = False)
     plan_order = None
     best_plan = None
     try:
-        plans = find_best_plan(smogon_party, smogon_boss, bridge_result)
+        plans = find_best_plan(smogon_party, smogon_boss, bridge_result,
+                               badge_count=badge_count, stone_evos=stone_evos)
         if plans:
             best_plan = plans[0]
             # Extract species order from plan steps
@@ -352,6 +396,16 @@ def display_plan(result: dict):
     if strategy:
         strat_label = strategy.replace("_", " ").title()
         print(f"  Strategy: {strat_label}")
+
+    # Preparations (evolve stones, equip berries)
+    preparations = plan.get("preparations", [])
+    if preparations:
+        print(f"  Preparations:")
+        for prep in preparations:
+            if prep["type"] == "evolve":
+                print(f"    * Evolve {prep['from']} -> {prep['to']} with {prep['stone']}")
+            elif prep["type"] == "equip_berry":
+                print(f"    * Equip {prep['berry']} to {prep['species']}")
 
     # Lead
     lead = plan.get("lead", plan_order[0] if plan_order else "?")
@@ -763,6 +817,7 @@ def main():
     parser.add_argument("--quick", action="store_true", help="100 trials instead of 1000")
     parser.add_argument("--verbose", action="store_true", help="Show detailed matchup data")
     parser.add_argument("--list", action="store_true", help="List available bosses")
+    parser.add_argument("--badges", type=int, default=None, help="Override badge count (e.g. 0 for pre-badges)")
     args = parser.parse_args()
 
     # Initialize game registry
@@ -798,6 +853,9 @@ def main():
             continue
 
         team_info = load_team(team_dir)
+        # Apply CLI badge override
+        if args.badges is not None:
+            team_info["badge_count"] = args.badges
         display_header(team_info)
 
         result = run_simulation(team_info, n_trials=n_trials, verbose=args.verbose)

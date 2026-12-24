@@ -1,13 +1,12 @@
 {
   "boss_name": "Lt. Surge",
-  "boss_index": 6,
+  "boss_index": 0,
   "level_cap": 24,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "average",
   "team_id": 3,
   "seed": 33333,
-  "include_starter": true,
   "boss_team": [
     {
       "name": "Voltorb",
@@ -50,149 +49,20 @@
     }
   ],
   "trainer_items": [],
+  "ai_flags": 7,
   "party": [
     {
-      "species": "Wartortle",
+      "species": "Nidorina",
       "level": 24,
       "nature": "Serious",
+      "ability": "Poison Point",
+      "item": "",
       "ivs": {
-        "HP": 22,
-        "Atk": 17,
-        "Def": 16,
-        "Spd": 15,
-        "SpA": 15,
-        "SpD": 14
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Water Pulse",
-        "Brick Break",
-        "Dig",
-        "Secret Power"
-      ],
-      "ability": "Torrent",
-      "types": [
-        "Water"
-      ],
-      "item": null,
-      "filename": "01_Wartortle.pk3"
-    },
-    {
-      "species": "Clefable",
-      "level": 24,
-      "nature": "Hasty",
-      "ivs": {
-        "HP": 21,
-        "Atk": 12,
-        "Def": 8,
-        "Spd": 19,
-        "SpA": 12,
-        "SpD": 10
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Secret Power",
-        "Encore",
-        "Reflect",
-        "Brick Break"
-      ],
-      "ability": "Cute Charm",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "02_Clefable.pk3"
-    },
-    {
-      "species": "Sandslash",
-      "level": 24,
-      "nature": "Jolly",
-      "ivs": {
-        "HP": 19,
-        "Atk": 21,
+        "HP": 9,
+        "Atk": 13,
         "Def": 15,
         "Spd": 9,
-        "SpA": 9,
-        "SpD": 16
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Dig",
-        "Brick Break",
-        "Slash",
-        "Sand-attack"
-      ],
-      "ability": "Sand Veil",
-      "types": [
-        "Ground"
-      ],
-      "item": null,
-      "filename": "03_Sandslash.pk3"
-    },
-    {
-      "species": "Dugtrio",
-      "level": 24,
-      "nature": "Jolly",
-      "ivs": {
-        "HP": 13,
-        "Atk": 21,
-        "Def": 19,
-        "Spd": 10,
-        "SpA": 7,
-        "SpD": 8
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Dig",
-        "Secret Power",
-        "Growl",
-        "Sand-attack"
-      ],
-      "ability": "Sand Veil",
-      "types": [
-        "Ground"
-      ],
-      "item": null,
-      "filename": "04_Dugtrio.pk3"
-    },
-    {
-      "species": "Drowzee",
-      "level": 24,
-      "nature": "Docile",
-      "ivs": {
-        "HP": 22,
-        "Atk": 15,
-        "Def": 17,
-        "Spd": 10,
-        "SpA": 11,
+        "SpA": 18,
         "SpD": 19
       },
       "evs": {
@@ -203,30 +73,31 @@
         "SpA": 32,
         "SpD": 32
       },
-      "moves": [
-        "Reflect",
-        "Brick Break",
-        "Hypnosis",
-        "Secret Power"
-      ],
-      "ability": "Insomnia",
       "types": [
-        "Psychic"
+        "Poison"
       ],
-      "item": null,
-      "filename": "05_Drowzee.pk3"
+      "moves": [
+        "Dig",
+        "Secret Power",
+        "Bite",
+        "Water Pulse"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Ivysaur",
+      "species": "Alakazam",
       "level": 24,
-      "nature": "Modest",
+      "nature": "Timid",
+      "ability": "Synchronize",
+      "item": "",
       "ivs": {
-        "HP": 15,
-        "Atk": 9,
-        "Def": 19,
-        "Spd": 14,
-        "SpA": 24,
-        "SpD": 10
+        "HP": 11,
+        "Atk": 16,
+        "Def": 13,
+        "Spd": 23,
+        "SpA": 19,
+        "SpD": 12
       },
       "evs": {
         "HP": 32,
@@ -236,36 +107,154 @@
         "SpA": 32,
         "SpD": 32
       },
-      "moves": [
-        "Leech Seed",
-        "Razor Leaf",
-        "Sleep Powder",
-        "Poisonpowder"
-      ],
-      "ability": "Overgrow",
       "types": [
-        "Grass",
+        "Psychic"
+      ],
+      "moves": [
+        "Psybeam",
+        "Reflect",
+        "Thief",
+        "Flash"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Butterfree",
+      "level": 24,
+      "nature": "Timid",
+      "ability": "Compoundeyes",
+      "item": "",
+      "ivs": {
+        "HP": 16,
+        "Atk": 19,
+        "Def": 12,
+        "Spd": 11,
+        "SpA": 25,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "moves": [
+        "Sleep Powder",
+        "Poison Powder",
+        "Confusion",
+        "Secret Power"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Nidorino",
+      "level": 24,
+      "nature": "Brave",
+      "ability": "Poison Point",
+      "item": "",
+      "ivs": {
+        "HP": 14,
+        "Atk": 11,
+        "Def": 15,
+        "Spd": 17,
+        "SpA": 14,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
         "Poison"
       ],
-      "item": null,
-      "filename": "06_Ivysaur.pk3"
+      "moves": [
+        "Dig",
+        "Secret Power",
+        "Water Pulse",
+        "Leer"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Wigglytuff",
+      "level": 24,
+      "nature": "Hardy",
+      "ability": "Cute Charm",
+      "item": "",
+      "ivs": {
+        "HP": 22,
+        "Atk": 14,
+        "Def": 15,
+        "Spd": 14,
+        "SpA": 14,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Normal"
+      ],
+      "moves": [
+        "Secret Power",
+        "Dig",
+        "Reflect",
+        "Brick Break"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Dugtrio",
+      "level": 24,
+      "nature": "Lonely",
+      "ability": "Sand Veil",
+      "item": "",
+      "ivs": {
+        "HP": 13,
+        "Atk": 15,
+        "Def": 19,
+        "Spd": 20,
+        "SpA": 6,
+        "SpD": 9
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Ground"
+      ],
+      "moves": [
+        "Dig",
+        "Secret Power",
+        "Growl",
+        "Sand Attack"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Mankey",
-    "Route 2": "Pidgey",
-    "Viridian Forest": "Pikachu",
-    "Route 3": "Pidgey",
-    "Mt. Moon": "Paras",
-    "Route 4": "Ekans",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Oddish",
-    "Route 25": "Oddish",
-    "Route 5": "Pidgey",
-    "Route 6": "Meowth",
-    "Route 11": "Spearow",
-    "Diglett's Cave": "Diglett"
-  }
+  ]
 }

@@ -650,3 +650,233 @@ def format_route_suggestions(suggestions, boss_name):
     lines.append(f"\n  Tip: Visit PRIORITY routes first. Save filler routes for later boss needs.")
     lines.append("")
     return "\n".join(lines)
+
+
+# ── Cross-section enrichment (boss relevance + coverage gaps) ────────────────
+
+def _get_remaining_bosses(boss_name):
+    """Return ordered list of bosses from current boss onward."""
+    from core.game_data import BOSSES
+    if not boss_name:
+        return list(BOSSES.keys())
+    boss_order = list(BOSSES.keys())
+    try:
+        start = boss_order.index(boss_name)
+        return boss_order[start:]
+    except ValueError:
+        return boss_order
+
+
+def _get_boss_weak_types(boss_team):
+    """Return set of types that are super-effective against boss team members."""
+    from core.pokemon_data import get_effectiveness
+    weak = set()
+    for bmon in boss_team:
+        btypes = bmon.get("types", [])
+        for atk_type in ["Normal", "Fire", "Water", "Electric", "Grass", "Ice",
+                         "Fighting", "Poison", "Ground", "Flying", "Psychic",
+                         "Bug", "Rock", "Ghost", "Dragon", "Dark", "Steel"]:
+            if get_effectiveness(atk_type, btypes) >= 2.0:
+                weak.add(atk_type)
+    return weak
+
+
+def enrich_route_boss_relevance(route_status, ctx):
+    """Tag each open route's encounter pool with boss relevance data.
+
+    For every open route, checks each non-dupe species in the pool against
+    all remaining bosses and tags the route with relevance levels:
+      "counter" — species typing is SE against 2+ of a boss's Pokemon
+      "resist"  — species typing fills an offensive coverage gap
+      "neutral" — no direct boss relevance
+
+    Parameters
+    ----------
+    route_status : dict
+        Route entries from api_tracker (must have "status", "pool" keys).
+    ctx : AnalysisContext
+        Shared context with boss data and coverage gaps.
+
+    Returns
+    -------
+    dict
+        {route: {boss_tags, best_boss, best_relevance}}
+    """
+    from core.game_data import BOSSES
+    from core.pokemon_data import SPECIES_DATA, project_evolution, get_effectiveness
+
+    if not ctx.boss_name:
+        return {}
+
+    family_map = ctx.family_map
+    owned_families = ctx.owned_families
+
+    remaining = _get_remaining_bosses(ctx.boss_name)
+    if not remaining:
+        return {}
+
+    # Pre-compute boss weak types
+    boss_weak = {}
+    boss_teams = {}
+    for bn in remaining:
+        bd = BOSSES.get(bn)
+        if bd:
+            boss_teams[bn] = bd.get("pokemon", [])
+            boss_weak[bn] = _get_boss_weak_types(boss_teams[bn])
+
+    gap_types = ctx.coverage_gap_types
+    result = {}
+
+    for route, entry in route_status.items():
+        if entry.get("status") not in ("open", "duped"):
+            continue
+
+        pool = entry.get("pool", [])
+        non_dupe = [sp for sp in pool
+                    if family_map.get(sp, sp) not in owned_families]
+        if not non_dupe:
+            continue
+
+        # Project species types (account for evolution)
+        species_types = {}
+        for sp in non_dupe:
+            for bn in remaining:
+                level_cap = BOSSES.get(bn, {}).get("level_cap", 50)
+                projected = project_evolution(sp, level_cap)
+                sd = SPECIES_DATA.get(projected) or SPECIES_DATA.get(sp)
+                if sd:
+                    species_types[sp] = sd[0]
+                    break
+            if sp not in species_types:
+                sd = SPECIES_DATA.get(sp)
+                if sd:
+                    species_types[sp] = sd[0]
+
+        boss_tags = []
+        for bn in remaining:
+            weak = boss_weak.get(bn, set())
+            team = boss_teams.get(bn, [])
+            level_cap = BOSSES.get(bn, {}).get("level_cap", 50)
+
+            is_counter = False
+            is_gap_fill = False
+
+            for sp in non_dupe:
+                projected = project_evolution(sp, level_cap)
+                sd = SPECIES_DATA.get(projected) or SPECIES_DATA.get(sp)
+                if not sd:
+                    continue
+                sp_types = sd[0]
+
+                # Counter: SE against 2+ boss mons
+                se_count = sum(
+                    1 for bmon in team
+                    if any(get_effectiveness(t, bmon.get("types", [])) >= 2.0
+                           for t in sp_types)
+                ) if team else 0
+                if se_count >= 2:
+                    is_counter = True
+
+                # Gap fill: species type matches an uncovered offensive type
+                if gap_types:
+                    for t in sp_types:
+                        if t in gap_types:
+                            is_gap_fill = True
+                            break
+
+                if is_counter and is_gap_fill:
+                    break
+
+            relevance = "counter" if is_counter else ("resist" if is_gap_fill else "neutral")
+            if relevance != "neutral":
+                boss_tags.append({
+                    "boss": bn,
+                    "relevance": relevance,
+                    "fills_coverage_gap": is_gap_fill,
+                })
+
+        # Filter neutral tags — only keep counter and resist
+        relevant_tags = [t for t in boss_tags if t["relevance"] != "neutral"]
+
+        best_boss = None
+        best_relevance = "neutral"
+        if relevant_tags:
+            # Pick the best relevance (counter > resist)
+            best = max(relevant_tags,
+                       key=lambda t: (t["relevance"] == "counter", t["relevance"] == "resist"))
+            best_boss = best["boss"]
+            best_relevance = best["relevance"]
+
+        result[route] = {
+            "boss_tags": relevant_tags,
+            "best_boss": best_boss,
+            "best_relevance": best_relevance,
+        }
+
+    return result
+
+
+def enrich_coverage_gaps(route_status, ctx):
+    """Tag each open route with coverage gap filling information.
+
+    For every open route, checks which non-dupe species can provide
+    STAB coverage for offensive types the team currently cannot hit
+    super-effectively.
+
+    Parameters
+    ----------
+    route_status : dict
+        Route entries from api_tracker (must have "status", "pool" keys).
+    ctx : AnalysisContext
+        Shared context with coverage_gap_types populated.
+
+    Returns
+    -------
+    dict
+        {route: {fills_gaps, gap_filling_species}}
+    """
+    from core.pokemon_data import SPECIES_DATA, get_effectiveness
+
+    gap_types = ctx.coverage_gap_types
+    if not gap_types:
+        return {}
+
+    family_map = ctx.family_map
+    owned_families = ctx.owned_families
+
+    result = {}
+
+    for route, entry in route_status.items():
+        if entry.get("status") not in ("open", "duped"):
+            continue
+
+        pool = entry.get("pool", [])
+        non_dupe = [sp for sp in pool
+                    if family_map.get(sp, sp) not in owned_families]
+        if not non_dupe:
+            continue
+
+        fills = set()
+        gap_filling_species = []
+
+        for sp in non_dupe:
+            sd = SPECIES_DATA.get(sp)
+            if not sd:
+                continue
+            sp_types = sd[0]
+            sp_fills = [t for t in sp_types if t in gap_types]
+            if sp_fills:
+                fills.update(sp_fills)
+                gap_filling_species.append({
+                    "species": sp,
+                    "types": list(sp_types),
+                    "fills": sp_fills,
+                })
+
+        if fills:
+            result[route] = {
+                "fills_gaps": sorted(fills),
+                "gap_filling_species": gap_filling_species,
+            }
+
+    return result

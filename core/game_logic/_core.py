@@ -59,6 +59,7 @@ SHOPS = registry.shops()
 TRAINER_MAP = registry.trainer_map()
 WATER_GATES = registry.water_gates()
 BASE_EXP = registry.base_exp()
+BERRY_LOCATIONS = registry.berry_locations()
 
 
 # ─── Pre-computed boss matchup cache ─────────────────────────────────────────
@@ -167,6 +168,7 @@ def reload_game(game_id):
     HM_MOVES.update({v["move"] for k, v in TMS.items() if k.startswith("HM")})
     _refresh_dict(HELD_ITEMS, registry.items())
     _refresh_dict(EVOLUTION_STONES, registry.evolution_stones())
+    _refresh_dict(BERRY_LOCATIONS, registry.berry_locations())
 
     _mt = registry.move_tutors()
     if isinstance(_mt, list):

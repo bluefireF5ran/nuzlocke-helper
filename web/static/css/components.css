@@ -56,17 +56,27 @@
   text-align: center;
   position: relative;
   overflow: hidden;
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.25s;
+}
+.grave-card:hover {
+  border-color: #6a4040;
+  box-shadow: 0 4px 20px rgba(230,57,70,0.15);
+  transform: translateY(-2px);
 }
 .grave-card::before {
   content: '';
   position: absolute; inset: 0;
-  background: linear-gradient(to bottom, transparent 60%, rgba(230,57,70,0.1));
+  background: linear-gradient(to bottom, transparent 40%, rgba(230,57,70,0.08));
   pointer-events: none;
 }
 .grave-card .sprite {
   width: 64px; height: 64px; image-rendering: pixelated;
   margin: 0 auto 8px; display: block;
   filter: grayscale(80%) brightness(0.6) drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+  transition: filter 0.3s;
+}
+.grave-card:hover .sprite {
+  filter: grayscale(60%) brightness(0.7) drop-shadow(0 2px 8px rgba(230,57,70,0.3));
 }
 .grave-card .species { font-weight: 700; color: var(--danger); }
 .grave-card .cause {
@@ -374,12 +384,13 @@
   background: var(--bg-card-alt);
   border: 1px solid var(--border);
   box-shadow: 0 4px 16px rgba(0,0,0,0.4);
-  animation: toastSlideIn 0.3s ease-out;
+  animation: toastSlideIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
   cursor: pointer;
   max-width: 360px;
   display: flex;
   align-items: center;
   gap: 8px;
+  backdrop-filter: blur(8px);
 }
 .toast.success { background: #1a4a3a; border-color: var(--safe); }
 .toast.success::before { content: "✓"; font-weight: 700; }
@@ -434,7 +445,7 @@
 .level-cap-bar-fill {
   height: 100%;
   border-radius: 5px;
-  transition: width 0.4s ease;
+  transition: width 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
   min-width: 2px;
 }
 .level-cap-bar-fill.under { background: var(--safe); }
@@ -622,24 +633,40 @@
 /* ── Run Summary Card ───────────────────────────────────────────── */
 .run-summary-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 8px;
 }
 .run-summary-stat {
   background: var(--bg-card-alt);
   border-radius: 8px;
-  padding: 10px 14px;
+  padding: 10px 12px;
   text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid transparent;
+}
+.run-summary-stat:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+.run-summary-stat.stat-good:hover { border-color: rgba(42,157,143,0.3); }
+.run-summary-stat.stat-warn:hover { border-color: rgba(244,162,97,0.3); }
+.run-summary-stat.stat-bad:hover  { border-color: rgba(230,57,70,0.3); }
+.run-summary-stat .stat-icon {
+  font-size: 14px;
+  margin-bottom: 2px;
 }
 .run-summary-stat .stat-value {
-  font-size: 22px;
+  font-size: 18px;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
 }
 .run-summary-stat .stat-label {
-  font-size: 11px;
+  font-size: 10px;
   color: var(--text-dim);
   margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .run-summary-stat.stat-good .stat-value { color: var(--safe); }
 .run-summary-stat.stat-warn .stat-value { color: var(--risky); }
@@ -657,6 +684,13 @@
   border-radius: 8px;
   padding: 10px 14px;
   text-align: center;
+  border: 1px solid transparent;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+.death-stat:hover {
+  transform: translateY(-1px);
+  border-color: rgba(230,57,70,0.25);
+  box-shadow: 0 2px 10px rgba(230,57,70,0.1);
 }
 .death-stat .death-stat-value {
   font-size: 20px;
@@ -695,12 +729,17 @@
 /* ── Loading Skeletons (7.1) ────────────────────────────────────── */
 @keyframes skeletonPulse {
   0%, 100% { opacity: 0.4; }
-  50% { opacity: 0.8; }
+  50% { opacity: 0.75; }
 }
 .skeleton {
-  background: var(--border);
+  background: linear-gradient(90deg, var(--border) 25%, rgba(255,255,255,0.06) 50%, var(--border) 75%);
+  background-size: 200% 100%;
   border-radius: 6px;
-  animation: skeletonPulse 1.5s ease-in-out infinite;
+  animation: skeletonPulse 1.5s ease-in-out infinite, skeletonShimmer 2s linear infinite;
+}
+@keyframes skeletonShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
 }
 .skeleton-card {
   height: 80px;
@@ -730,11 +769,12 @@
 .tab-content {
   opacity: 0;
   transform: translateY(4px);
-  transition: opacity 0.2s ease-out, transform 0.2s ease-out;
+  transition: opacity 0.25s ease-out, transform 0.25s ease-out;
 }
 .tab-content.active {
   opacity: 1;
   transform: none;
+  animation: tabFadeIn 0.25s ease-out;
 }
 
 /* ═══════════════════════════════════════════════════════════════════
@@ -758,6 +798,7 @@
   border-radius: 50%;
   background: #2ecc71;
   animation: saveWatchPulse 2s ease-in-out infinite;
+  box-shadow: 0 0 4px rgba(46,204,113,0.4);
 }
 @keyframes saveWatchPulse {
   0%, 100% { opacity: 1; }

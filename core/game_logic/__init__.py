@@ -1,6 +1,7 @@
 """Game data facade — loads all data from JSON via the game registry."""
 
 from core.game_logic._core import BASE_EXP
+from core.game_logic._core import BERRY_LOCATIONS
 from core.game_logic._core import BOSSES
 from core.game_logic._core import BOSS_MATCHUP_CACHE
 from core.game_logic._core import ENCOUNTERS
@@ -42,6 +43,7 @@ from core.game_logic._core import reload_game
 
 __all__ = [
     "BASE_EXP",
+    "BERRY_LOCATIONS",
     "BOSSES",
     "BOSS_MATCHUP_CACHE",
     "ENCOUNTERS",

@@ -1,13 +1,12 @@
 {
   "boss_name": "Rival - S.S. Anne",
-  "boss_index": 5,
+  "boss_index": 0,
   "level_cap": 24,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "unlucky",
   "team_id": 5,
   "seed": 55555,
-  "include_starter": true,
   "boss_team": [
     {
       "name": "Pidgeotto",
@@ -65,18 +64,21 @@
     }
   ],
   "trainer_items": [],
+  "ai_flags": 7,
   "party": [
     {
       "species": "Wartortle",
       "level": 24,
-      "nature": "Hasty",
+      "nature": "Docile",
+      "ability": "Torrent",
+      "item": "",
       "ivs": {
-        "HP": 5,
-        "Atk": 4,
-        "Def": 12,
-        "Spd": 3,
-        "SpA": 2,
-        "SpD": 5
+        "HP": 4,
+        "Atk": 11,
+        "Def": 3,
+        "Spd": 6,
+        "SpA": 9,
+        "SpD": 7
       },
       "evs": {
         "HP": 32,
@@ -86,95 +88,30 @@
         "SpA": 32,
         "SpD": 32
       },
+      "types": [
+        "Water"
+      ],
       "moves": [
         "Water Pulse",
         "Brick Break",
         "Tail Whip",
         "Secret Power"
       ],
-      "ability": "Torrent",
-      "types": [
-        "Water"
-      ],
-      "item": null,
-      "filename": "01_Wartortle.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Meowth",
+      "species": "Butterfree",
       "level": 24,
-      "nature": "Hasty",
+      "nature": "Timid",
+      "ability": "Compoundeyes",
+      "item": "",
       "ivs": {
-        "HP": 8,
-        "Atk": 12,
-        "Def": 7,
-        "Spd": 6,
-        "SpA": 2,
-        "SpD": 5
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Secret Power",
-        "Bite",
-        "Water Pulse",
-        "Growl"
-      ],
-      "ability": "Pickup",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "02_Meowth.pk3"
-    },
-    {
-      "species": "Diglett",
-      "level": 24,
-      "nature": "Jolly",
-      "ivs": {
-        "HP": 4,
-        "Atk": 8,
-        "Def": 10,
-        "Spd": 10,
-        "SpA": 7,
-        "SpD": 9
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Secret Power",
-        "Dig",
-        "Rock Tomb",
-        "Growl"
-      ],
-      "ability": "Sand Veil",
-      "types": [
-        "Ground"
-      ],
-      "item": null,
-      "filename": "03_Diglett.pk3"
-    },
-    {
-      "species": "Mankey",
-      "level": 24,
-      "nature": "Lonely",
-      "ivs": {
-        "HP": 2,
-        "Atk": 12,
+        "HP": 13,
+        "Atk": 9,
         "Def": 8,
-        "Spd": 12,
-        "SpA": 8,
+        "Spd": 2,
+        "SpA": 7,
         "SpD": 4
       },
       "evs": {
@@ -185,29 +122,100 @@
         "SpA": 32,
         "SpD": 32
       },
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "moves": [
+        "Confusion",
+        "Sleep Powder",
+        "Stun Spore",
+        "Poison Powder"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Parasect",
+      "level": 24,
+      "nature": "Lonely",
+      "ability": "Effect Spore",
+      "item": "",
+      "ivs": {
+        "HP": 12,
+        "Atk": 13,
+        "Def": 10,
+        "Spd": 11,
+        "SpA": 0,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Bug",
+        "Grass"
+      ],
+      "moves": [
+        "Secret Power",
+        "Stun Spore",
+        "Poison Powder",
+        "Dig"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Mankey",
+      "level": 24,
+      "nature": "Lonely",
+      "ability": "Vital Spirit",
+      "item": "",
+      "ivs": {
+        "HP": 6,
+        "Atk": 11,
+        "Def": 2,
+        "Spd": 11,
+        "SpA": 0,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Fighting"
+      ],
       "moves": [
         "Brick Break",
         "Secret Power",
         "Rock Tomb",
         "Leer"
       ],
-      "ability": "Vital Spirit",
-      "types": [
-        "Fighting"
-      ],
-      "item": null,
-      "filename": "04_Mankey.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Butterfree",
+      "species": "Diglett",
       "level": 24,
-      "nature": "Modest",
+      "nature": "Brave",
+      "ability": "Sand Veil",
+      "item": "",
       "ivs": {
-        "HP": 10,
-        "Atk": 0,
-        "Def": 2,
-        "Spd": 3,
-        "SpA": 4,
+        "HP": 12,
+        "Atk": 4,
+        "Def": 7,
+        "Spd": 10,
+        "SpA": 6,
         "SpD": 7
       },
       "evs": {
@@ -218,70 +226,52 @@
         "SpA": 32,
         "SpD": 32
       },
+      "types": [
+        "Ground"
+      ],
       "moves": [
-        "Confusion",
+        "Dig",
+        "Secret Power",
+        "Rock Tomb",
+        "Growl"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Gloom",
+      "level": 24,
+      "nature": "Quiet",
+      "ability": "Chlorophyll",
+      "item": "",
+      "ivs": {
+        "HP": 13,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 7,
+        "SpA": 12,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "moves": [
         "Sleep Powder",
         "Stun Spore",
-        "Poisonpowder"
+        "Poison Powder",
+        "Secret Power"
       ],
-      "ability": "Compoundeyes",
-      "types": [
-        "Bug",
-        "Flying"
-      ],
-      "item": null,
-      "filename": "05_Butterfree.pk3"
-    },
-    {
-      "species": "Pidgeotto",
-      "level": 24,
-      "nature": "Hasty",
-      "ivs": {
-        "HP": 8,
-        "Atk": 14,
-        "Def": 11,
-        "Spd": 2,
-        "SpA": 3,
-        "SpD": 7
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Secret Power",
-        "Gust",
-        "Thief",
-        "Sand-attack"
-      ],
-      "ability": "Keen Eye",
-      "types": [
-        "Normal",
-        "Flying"
-      ],
-      "item": null,
-      "filename": "06_Pidgeotto.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Spearow",
-    "Route 2": "Weedle",
-    "Viridian Forest": "Kakuna",
-    "Route 3": "Nidoran M",
-    "Mt. Moon": "Zubat",
-    "Route 4": "Mankey",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Caterpie",
-    "Route 25": "Weedle",
-    "Route 5": "Pidgey",
-    "Route 6": "Meowth",
-    "Route 11": "Spearow",
-    "Diglett's Cave": "Dugtrio"
-  }
+  ]
 }

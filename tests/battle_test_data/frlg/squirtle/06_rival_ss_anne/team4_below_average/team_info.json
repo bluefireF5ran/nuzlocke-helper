@@ -1,13 +1,12 @@
 {
   "boss_name": "Rival - S.S. Anne",
-  "boss_index": 5,
+  "boss_index": 0,
   "level_cap": 24,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "below_average",
   "team_id": 4,
   "seed": 44444,
-  "include_starter": false,
   "boss_team": [
     {
       "name": "Pidgeotto",
@@ -65,50 +64,20 @@
     }
   ],
   "trainer_items": [],
+  "ai_flags": 7,
   "party": [
     {
-      "species": "Raticate",
+      "species": "Clefairy",
       "level": 24,
-      "nature": "Lonely",
+      "nature": "Naive",
+      "ability": "Cute Charm",
+      "item": "",
       "ivs": {
-        "HP": 8,
-        "Atk": 20,
-        "Def": 12,
-        "Spd": 14,
-        "SpA": 4,
-        "SpD": 11
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Secret Power",
-        "Hyper Fang",
-        "Dig",
-        "Tail Whip"
-      ],
-      "ability": "Run Away",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "01_Raticate.pk3"
-    },
-    {
-      "species": "Nidoking",
-      "level": 24,
-      "nature": "Hasty",
-      "ivs": {
-        "HP": 13,
-        "Atk": 15,
-        "Def": 15,
-        "Spd": 8,
-        "SpA": 11,
+        "HP": 11,
+        "Atk": 10,
+        "Def": 11,
+        "Spd": 9,
+        "SpA": 7,
         "SpD": 14
       },
       "evs": {
@@ -119,97 +88,135 @@
         "SpA": 32,
         "SpD": 32
       },
+      "types": [
+        "Normal"
+      ],
       "moves": [
+        "Encore",
         "Brick Break",
-        "Leer",
-        "Secret Power",
-        "Dig"
+        "Reflect",
+        "Secret Power"
       ],
-      "ability": "Poison Point",
-      "types": [
-        "Poison",
-        "Ground"
-      ],
-      "item": null,
-      "filename": "02_Nidoking.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Fearow",
+      "species": "Gloom",
       "level": 24,
-      "nature": "Jolly",
-      "ivs": {
-        "HP": 13,
-        "Atk": 13,
-        "Def": 9,
-        "Spd": 15,
-        "SpA": 6,
-        "SpD": 10
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Secret Power",
-        "Peck",
-        "Pursuit",
-        "Leer"
-      ],
-      "ability": "Keen Eye",
-      "types": [
-        "Normal",
-        "Flying"
-      ],
-      "item": null,
-      "filename": "03_Fearow.pk3"
-    },
-    {
-      "species": "Pikachu",
-      "level": 24,
-      "nature": "Serious",
-      "ivs": {
-        "HP": 6,
-        "Atk": 15,
-        "Def": 11,
-        "Spd": 12,
-        "SpA": 6,
-        "SpD": 4
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Brick Break",
-        "Thundershock",
-        "Thunder Wave",
-        "Charm"
-      ],
-      "ability": "Static",
-      "types": [
-        "Electric"
-      ],
-      "item": null,
-      "filename": "04_Pikachu.pk3"
-    },
-    {
-      "species": "Alakazam",
-      "level": 24,
-      "nature": "Mild",
+      "nature": "Modest",
+      "ability": "Chlorophyll",
+      "item": "",
       "ivs": {
         "HP": 10,
-        "Atk": 3,
-        "Def": 11,
-        "Spd": 14,
-        "SpA": 14,
+        "Atk": 2,
+        "Def": 10,
+        "Spd": 11,
+        "SpA": 7,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "moves": [
+        "Sleep Powder",
+        "Stun Spore",
+        "Poison Powder",
+        "Secret Power"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Weepinbell",
+      "level": 24,
+      "nature": "Hardy",
+      "ability": "Chlorophyll",
+      "item": "",
+      "ivs": {
+        "HP": 7,
+        "Atk": 13,
+        "Def": 13,
+        "Spd": 11,
+        "SpA": 11,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "moves": [
+        "Sleep Powder",
+        "Vine Whip",
+        "Secret Power",
+        "Acid"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Geodude",
+      "level": 24,
+      "nature": "Lonely",
+      "ability": "Rock Head",
+      "item": "",
+      "ivs": {
+        "HP": 6,
+        "Atk": 16,
+        "Def": 5,
+        "Spd": 8,
+        "SpA": 7,
+        "SpD": 7
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Rock",
+        "Ground"
+      ],
+      "moves": [
+        "Rock Throw",
+        "Brick Break",
+        "Dig",
+        "Secret Power"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Kadabra",
+      "level": 24,
+      "nature": "Quiet",
+      "ability": "Synchronize",
+      "item": "",
+      "ivs": {
+        "HP": 12,
+        "Atk": 16,
+        "Def": 12,
+        "Spd": 8,
+        "SpA": 16,
         "SpD": 13
       },
       "evs": {
@@ -220,30 +227,31 @@
         "SpA": 32,
         "SpD": 32
       },
+      "types": [
+        "Psychic"
+      ],
       "moves": [
         "Psybeam",
         "Reflect",
         "Thief",
-        "Attract"
+        "Flash"
       ],
-      "ability": "Synchronize",
-      "types": [
-        "Psychic"
-      ],
-      "item": null,
-      "filename": "05_Alakazam.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Gloom",
+      "species": "Dugtrio",
       "level": 24,
-      "nature": "Modest",
+      "nature": "Adamant",
+      "ability": "Sand Veil",
+      "item": "",
       "ivs": {
-        "HP": 4,
-        "Atk": 6,
-        "Def": 14,
-        "Spd": 13,
-        "SpA": 19,
-        "SpD": 11
+        "HP": 14,
+        "Atk": 11,
+        "Def": 5,
+        "Spd": 16,
+        "SpA": 6,
+        "SpD": 7
       },
       "evs": {
         "HP": 32,
@@ -253,36 +261,17 @@
         "SpA": 32,
         "SpD": 32
       },
-      "moves": [
-        "Sleep Powder",
-        "Stun Spore",
-        "Poisonpowder",
-        "Secret Power"
-      ],
-      "ability": "Chlorophyll",
       "types": [
-        "Grass",
-        "Poison"
+        "Ground"
       ],
-      "item": null,
-      "filename": "06_Gloom.pk3"
+      "moves": [
+        "Dig",
+        "Secret Power",
+        "Rock Tomb",
+        "Growl"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Mankey",
-    "Route 2": "Caterpie",
-    "Viridian Forest": "Weedle",
-    "Route 3": "Spearow",
-    "Mt. Moon": "Clefairy",
-    "Route 4": "Rattata",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Kakuna",
-    "Route 25": "Metapod",
-    "Route 5": "Oddish",
-    "Route 6": "Meowth",
-    "Route 11": "Ekans",
-    "Diglett's Cave": "Diglett"
-  }
+  ]
 }

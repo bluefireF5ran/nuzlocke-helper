@@ -2,6 +2,7 @@
 
 from core.run_state._core import DEFAULT_STATE
 from core.run_state._core import claim_encounter
+from core.run_state._core import detect_changes
 from core.run_state._core import detect_tm_usage
 from core.run_state._core import format_run_state
 from core.run_state._core import get_boss_notes
@@ -22,6 +23,7 @@ from core.run_state._core import undo_last
 __all__ = [
     "DEFAULT_STATE",
     "claim_encounter",
+    "detect_changes",
     "detect_tm_usage",
     "format_run_state",
     "get_boss_notes",

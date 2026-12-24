@@ -1,0 +1,365 @@
+{
+  "_comment": "Berry locations in FRLG: hidden items, NPC gifts, and Berry Forest spots. Badge requirements based on route progression. Data extracted from pret decompilation (hma_map_items.json).",
+
+  "Persim Berry": {
+    "effect": "Cures confusion (consumed)",
+    "hold_effect": {
+      "category": "status_cure",
+      "cures": "confusion"
+    },
+    "locations": [
+      {
+        "source": "Route 4 (hidden item)",
+        "badge_req": 1,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Route 10 (hidden item)",
+        "badge_req": 3,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      }
+    ]
+  },
+
+  "Lum Berry": {
+    "effect": "Cures any status condition + confusion (consumed)",
+    "hold_effect": {
+      "category": "status_cure",
+      "cures": "any"
+    },
+    "locations": [
+      {
+        "source": "Route 8 (hidden item)",
+        "badge_req": 2,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      },
+      {
+        "source": "Route 23 (hidden item)",
+        "badge_req": 8,
+        "type": "hidden_item"
+      }
+    ]
+  },
+
+  "Chesto Berry": {
+    "effect": "Cures sleep (consumed)",
+    "hold_effect": {
+      "category": "status_cure",
+      "cures": "sleep"
+    },
+    "locations": [
+      {
+        "source": "S.S. Anne (hidden item)",
+        "badge_req": 1,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Route 9 (hidden item)",
+        "badge_req": 3,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      }
+    ]
+  },
+
+  "Pecha Berry": {
+    "effect": "Cures poison (consumed)",
+    "hold_effect": {
+      "category": "status_cure",
+      "cures": "poison"
+    },
+    "locations": [
+      {
+        "source": "S.S. Anne (hidden item)",
+        "badge_req": 1,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Route 24 (hidden item)",
+        "badge_req": 1,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      }
+    ]
+  },
+
+  "Cheri Berry": {
+    "effect": "Cures paralysis (consumed)",
+    "hold_effect": {
+      "category": "status_cure",
+      "cures": "paralysis"
+    },
+    "locations": [
+      {
+        "source": "S.S. Anne (hidden item)",
+        "badge_req": 1,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Route 10 (hidden item)",
+        "badge_req": 3,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      },
+      {
+        "source": "Sevault Canyon (hidden item)",
+        "badge_req": 7,
+        "type": "hidden_item"
+      }
+    ]
+  },
+
+  "Rawst Berry": {
+    "effect": "Cures burn (consumed)",
+    "hold_effect": {
+      "category": "status_cure",
+      "cures": "burn"
+    },
+    "locations": [
+      {
+        "source": "Route 8 (hidden item)",
+        "badge_req": 2,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      },
+      {
+        "source": "Canyon Entrance (hidden item, Sevii)",
+        "badge_req": 7,
+        "type": "hidden_item"
+      }
+    ]
+  },
+
+  "Aspear Berry": {
+    "effect": "Cures freeze (consumed)",
+    "hold_effect": {
+      "category": "status_cure",
+      "cures": "freeze"
+    },
+    "locations": [
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      },
+      {
+        "source": "Route 23 (hidden item)",
+        "badge_req": 8,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Water Path (hidden item, Sevii)",
+        "badge_req": 7,
+        "type": "hidden_item"
+      }
+    ]
+  },
+
+  "Leppa Berry": {
+    "effect": "Restores 10 PP (consumed)",
+    "hold_effect": {
+      "category": "pp_restore",
+      "amount": 10
+    },
+    "locations": [
+      {
+        "source": "Route 8 (hidden item)",
+        "badge_req": 2,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Six Island (hidden item)",
+        "badge_req": 7,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Route 23 (hidden item)",
+        "badge_req": 8,
+        "type": "hidden_item"
+      }
+    ]
+  },
+
+  "Oran Berry": {
+    "effect": "Restores 10 HP when HP < 50% (consumed)",
+    "hold_effect": {
+      "category": "hp_restore",
+      "amount": 10,
+      "threshold": 0.5
+    },
+    "locations": [
+      {
+        "source": "Route 3 (hidden item)",
+        "badge_req": 1,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Route 25 (hidden item)",
+        "badge_req": 1,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      },
+      {
+        "source": "Water Path (hidden item, Sevii)",
+        "badge_req": 7,
+        "type": "hidden_item"
+      }
+    ]
+  },
+
+  "Sitrus Berry": {
+    "effect": "Restores 30 HP when HP < 50% (consumed)",
+    "hold_effect": {
+      "category": "hp_restore",
+      "amount": 30,
+      "threshold": 0.5
+    },
+    "locations": [
+      {
+        "source": "Route 6 (hidden item)",
+        "badge_req": 2,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Route 23 (hidden item)",
+        "badge_req": 8,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Memorial Pillar (hidden item, Sevii)",
+        "badge_req": 7,
+        "type": "hidden_item"
+      }
+    ]
+  },
+
+  "Razz Berry": {
+    "effect": "No battle effect (pokeblock ingredient)",
+    "locations": [
+      {
+        "source": "Route 4 (hidden item)",
+        "badge_req": 1,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      },
+      {
+        "source": "Memorial Pillar (hidden item, Sevii)",
+        "badge_req": 7,
+        "type": "hidden_item"
+      }
+    ]
+  },
+
+  "Bluk Berry": {
+    "effect": "No battle effect (pokeblock ingredient)",
+    "locations": [
+      {
+        "source": "Route 25 (hidden item)",
+        "badge_req": 1,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      },
+      {
+        "source": "Memorial Pillar (hidden item, Sevii)",
+        "badge_req": 7,
+        "type": "hidden_item"
+      }
+    ]
+  },
+
+  "Nanab Berry": {
+    "effect": "No battle effect (pokeblock ingredient)",
+    "locations": [
+      {
+        "source": "Route 10 (hidden item)",
+        "badge_req": 3,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      },
+      {
+        "source": "Trainer Tower (hidden item, Sevii)",
+        "badge_req": 7,
+        "type": "hidden_item"
+      }
+    ]
+  },
+
+  "Wepear Berry": {
+    "effect": "No battle effect (pokeblock ingredient)",
+    "locations": [
+      {
+        "source": "Route 7 (hidden item)",
+        "badge_req": 3,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      }
+    ]
+  },
+
+  "Pinap Berry": {
+    "effect": "No battle effect (pokeblock ingredient)",
+    "locations": [
+      {
+        "source": "Berry Forest (ground, Three Island)",
+        "badge_req": 7,
+        "type": "ground_pickup"
+      },
+      {
+        "source": "Route 14 (hidden item)",
+        "badge_req": 4,
+        "type": "hidden_item"
+      },
+      {
+        "source": "Water Path (hidden item, Sevii)",
+        "badge_req": 7,
+        "type": "hidden_item"
+      }
+    ]
+  }
+}

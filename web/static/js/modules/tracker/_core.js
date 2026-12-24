@@ -85,6 +85,10 @@ function buildTrackerCard(route, info, status) {
           rateSection.append(row);
         });
         body.append(rateSection);
+        const note = document.createElement("div");
+        note.className = "encounter-rate-note";
+        note.textContent = "Per-slot rates — individual probabilities, not a distribution";
+        body.append(note);
       } else {
         // No rates: original sprite-only mode
         const grassGroup = document.createElement("div");
@@ -114,10 +118,15 @@ function buildTrackerCard(route, info, status) {
     }
 
     // Water sprites by method + optional rate bars
+    // Fixed order: old_rod → good_rod → super_rod → surf (matches in-game progression)
+    const METHOD_ORDER = { old_rod: 0, good_rod: 1, super_rod: 2, surf: 3 };
     const water = info.water || {};
     const waterRates = info.water_rates || {};
     const methodLabels = { surf: "🌊", old_rod: "🎣", good_rod: "🎣", super_rod: "🎣" };
-    for (const [method, species] of Object.entries(water)) {
+    const sortedWaterEntries = Object.entries(water).sort(
+      (a, b) => (METHOD_ORDER[a[0]] ?? 99) - (METHOD_ORDER[b[0]] ?? 99)
+    );
+    for (const [method, species] of sortedWaterEntries) {
       const methodRates = waterRates[method] || null;
       if (methodRates) {
         // Rate bar mode for this water method
@@ -171,6 +180,51 @@ function buildTrackerCard(route, info, status) {
         }
         body.append(wGroup);
       }
+    }
+
+    // Boss relevance tags (I1: boss-driven prioritization)
+    const bossTags = info.boss_tags || [];
+    if (bossTags.length) {
+      const relevant = bossTags
+        .filter(t => t.relevance !== "neutral")
+        .sort((a, b) => (a.relevance === "counter" ? 0 : 1) - (b.relevance === "counter" ? 0 : 1))
+        .slice(0, 3);
+      if (relevant.length) {
+        const tagDiv = document.createElement("div");
+        tagDiv.className = "boss-relevance-tags";
+        relevant.forEach(t => {
+          const tag = document.createElement("span");
+          const cls = t.relevance === "counter" ? "boss-tag-counter" : "boss-tag-resist";
+          const gapIcon = t.fills_coverage_gap ? " ◆" : "";
+          tag.className = `boss-relevance-tag ${cls}`;
+          const shortName = t.boss.split(" - ").pop().split(" ").slice(0, 2).join(" ");
+          tag.textContent = `${shortName}${gapIcon}`;
+          tag.title = `${t.relevance} vs ${t.boss}${t.fills_coverage_gap ? " (fills coverage gap)" : ""}`;
+          tagDiv.append(tag);
+        });
+        body.append(tagDiv);
+      }
+    }
+
+    // Coverage gap fills (I2: coverage-driven strategy)
+    const gapFills = info.fills_gaps || [];
+    if (gapFills.length) {
+      const gapDiv = document.createElement("div");
+      gapDiv.className = "coverage-gap-tags";
+      gapFills.forEach(t => {
+        const chip = document.createElement("span");
+        chip.className = "coverage-gap-chip";
+        chip.setAttribute("data-type", t);
+        chip.textContent = `+${t}`;
+        chip.title = `Catches here can cover your team's ${t} weakness`;
+        gapDiv.append(chip);
+      });
+      body.append(gapDiv);
+    }
+
+    // Set card data-relevance for CSS border glow
+    if (info.best_relevance && info.best_relevance !== "neutral") {
+      card.dataset.relevance = info.best_relevance;
     }
 
     if (info.notes) {
@@ -252,6 +306,8 @@ export async function loadTracker() {
           <div class="suggestion-route">${s.route || "?"} ${methodBadges}</div>
           <div class="suggestion-best">${best}</div>
           <div class="suggestion-why">${Array.isArray(s.reason) ? s.reason.join(", ") : (s.reason || "")}</div>
+          ${s.best_boss ? `<div class="suggestion-enrichment"><span class="suggestion-boss-tag suggestion-boss-${s.best_relevance || 'neutral'}">${s.best_boss.split(" - ").pop()}</span></div>` : ""}
+          ${(s.fills_gaps || []).length ? `<div class="suggestion-enrichment">${s.fills_gaps.map(t => `<span class="suggestion-gap-badge">+${t}</span>`).join("")}</div>` : ""}
         </div>
       `;
       sugGrid.append(row);

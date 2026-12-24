@@ -1,13 +1,12 @@
 {
   "boss_name": "Blaine",
-  "boss_index": 14,
+  "boss_index": 0,
   "level_cap": 47,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "unlucky",
   "team_id": 5,
   "seed": 55555,
-  "include_starter": false,
   "boss_team": [
     {
       "name": "Growlithe",
@@ -66,16 +65,53 @@
     "Hyper Potion",
     "Hyper Potion"
   ],
+  "ai_flags": 7,
   "party": [
     {
       "species": "Tangela",
       "level": 47,
-      "nature": "Mild",
+      "nature": "Modest",
+      "ability": "Chlorophyll",
+      "item": "",
       "ivs": {
-        "HP": 12,
-        "Atk": 4,
-        "Def": 12,
-        "Spd": 7,
+        "HP": 11,
+        "Atk": 5,
+        "Def": 10,
+        "Spd": 11,
+        "SpA": 15,
+        "SpD": 7
+      },
+      "evs": {
+        "HP": 63,
+        "Atk": 63,
+        "Def": 63,
+        "Spd": 63,
+        "SpA": 62,
+        "SpD": 62
+      },
+      "types": [
+        "Grass"
+      ],
+      "moves": [
+        "Giga Drain",
+        "Toxic",
+        "Stun Spore",
+        "Return"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Exeggcute",
+      "level": 47,
+      "nature": "Quiet",
+      "ability": "Chlorophyll",
+      "item": "",
+      "ivs": {
+        "HP": 9,
+        "Atk": 3,
+        "Def": 11,
+        "Spd": 11,
         "SpA": 3,
         "SpD": 2
       },
@@ -87,30 +123,32 @@
         "SpA": 62,
         "SpD": 62
       },
-      "moves": [
-        "Giga Drain",
-        "Sleep Powder",
-        "Toxic",
-        "Stun Spore"
-      ],
-      "ability": "Chlorophyll",
       "types": [
-        "Grass"
+        "Grass",
+        "Psychic"
       ],
-      "item": null,
-      "filename": "01_Tangela.pk3"
+      "moves": [
+        "Solar Beam",
+        "Psychic",
+        "Light Screen",
+        "Reflect"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Butterfree",
+      "species": "Chansey",
       "level": 47,
       "nature": "Quiet",
+      "ability": "Natural Cure",
+      "item": "",
       "ivs": {
-        "HP": 12,
-        "Atk": 7,
-        "Def": 12,
+        "HP": 5,
+        "Atk": 8,
+        "Def": 11,
         "Spd": 12,
-        "SpA": 13,
-        "SpD": 10
+        "SpA": 4,
+        "SpD": 5
       },
       "evs": {
         "HP": 63,
@@ -120,31 +158,100 @@
         "SpA": 62,
         "SpD": 62
       },
-      "moves": [
-        "Psychic",
-        "Sleep Powder",
-        "Giga Drain",
-        "Frustration"
-      ],
-      "ability": "Compoundeyes",
       "types": [
-        "Bug",
-        "Flying"
+        "Normal"
       ],
-      "item": null,
-      "filename": "02_Butterfree.pk3"
+      "moves": [
+        "Water Pulse",
+        "Flamethrower",
+        "Ice Beam",
+        "Calm Mind"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Haunter",
+      "level": 47,
+      "nature": "Quiet",
+      "ability": "Levitate",
+      "item": "",
+      "ivs": {
+        "HP": 11,
+        "Atk": 0,
+        "Def": 8,
+        "Spd": 4,
+        "SpA": 3,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 63,
+        "Atk": 63,
+        "Def": 63,
+        "Spd": 63,
+        "SpA": 62,
+        "SpD": 62
+      },
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "moves": [
+        "Thunderbolt",
+        "Psychic",
+        "Hypnosis",
+        "Giga Drain"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Pikachu",
+      "level": 47,
+      "nature": "Serious",
+      "ability": "Static",
+      "item": "",
+      "ivs": {
+        "HP": 8,
+        "Atk": 7,
+        "Def": 10,
+        "Spd": 3,
+        "SpA": 9,
+        "SpD": 5
+      },
+      "evs": {
+        "HP": 63,
+        "Atk": 63,
+        "Def": 63,
+        "Spd": 63,
+        "SpA": 62,
+        "SpD": 62
+      },
+      "types": [
+        "Electric"
+      ],
+      "moves": [
+        "Thunderbolt",
+        "Dig",
+        "Return",
+        "Light Screen"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Nidorino",
       "level": 47,
-      "nature": "Adamant",
+      "nature": "Lonely",
+      "ability": "Poison Point",
+      "item": "",
       "ivs": {
         "HP": 13,
-        "Atk": 5,
-        "Def": 11,
-        "Spd": 8,
-        "SpA": 5,
-        "SpD": 12
+        "Atk": 9,
+        "Def": 8,
+        "Spd": 9,
+        "SpA": 8,
+        "SpD": 8
       },
       "evs": {
         "HP": 63,
@@ -154,170 +261,17 @@
         "SpA": 62,
         "SpD": 62
       },
+      "types": [
+        "Poison"
+      ],
       "moves": [
         "Water Pulse",
-        "Frustration",
         "Dig",
+        "Return",
         "Toxic"
       ],
-      "ability": "Poison Point",
-      "types": [
-        "Poison"
-      ],
-      "item": null,
-      "filename": "03_Nidorino.pk3"
-    },
-    {
-      "species": "Shellder",
-      "level": 47,
-      "nature": "Jolly",
-      "ivs": {
-        "HP": 8,
-        "Atk": 10,
-        "Def": 7,
-        "Spd": 13,
-        "SpA": 2,
-        "SpD": 10
-      },
-      "evs": {
-        "HP": 63,
-        "Atk": 63,
-        "Def": 63,
-        "Spd": 63,
-        "SpA": 62,
-        "SpD": 62
-      },
-      "moves": [
-        "Surf",
-        "Frustration",
-        "Toxic",
-        "Ice Beam"
-      ],
-      "ability": "Shell Armor",
-      "types": [
-        "Water"
-      ],
-      "item": null,
-      "filename": "04_Shellder.pk3"
-    },
-    {
-      "species": "Vileplume",
-      "level": 47,
-      "nature": "Quiet",
-      "ivs": {
-        "HP": 5,
-        "Atk": 9,
-        "Def": 3,
-        "Spd": 12,
-        "SpA": 11,
-        "SpD": 4
-      },
-      "evs": {
-        "HP": 63,
-        "Atk": 63,
-        "Def": 63,
-        "Spd": 63,
-        "SpA": 62,
-        "SpD": 62
-      },
-      "moves": [
-        "Petal Dance",
-        "Sleep Powder",
-        "Frustration",
-        "Return"
-      ],
-      "ability": "Chlorophyll",
-      "types": [
-        "Grass",
-        "Poison"
-      ],
-      "item": null,
-      "filename": "05_Vileplume.pk3"
-    },
-    {
-      "species": "Venomoth",
-      "level": 47,
-      "nature": "Timid",
-      "ivs": {
-        "HP": 9,
-        "Atk": 6,
-        "Def": 4,
-        "Spd": 3,
-        "SpA": 14,
-        "SpD": 12
-      },
-      "evs": {
-        "HP": 63,
-        "Atk": 63,
-        "Def": 63,
-        "Spd": 63,
-        "SpA": 62,
-        "SpD": 62
-      },
-      "moves": [
-        "Psychic",
-        "Sleep Powder",
-        "Frustration",
-        "Silver Wind"
-      ],
-      "ability": "Shield Dust",
-      "types": [
-        "Bug",
-        "Poison"
-      ],
-      "item": null,
-      "filename": "06_Venomoth.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Spearow",
-    "Route 2": "Weedle",
-    "Viridian Forest": "Kakuna",
-    "Route 3": "Nidoran M",
-    "Mt. Moon": "Zubat",
-    "Route 4": "Mankey",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Caterpie",
-    "Route 25": "Weedle",
-    "Route 5": "Pidgey",
-    "Route 6": "Meowth",
-    "Route 11": "Spearow",
-    "Diglett's Cave": "Dugtrio",
-    "Route 9": "Ekans",
-    "Route 10": "Voltorb",
-    "Rock Tunnel": "Zubat",
-    "Route 7": "Pidgey",
-    "Route 8": "Growlithe",
-    "Celadon Mansion": "Eevee",
-    "Route 16": "Raticate",
-    "Route 16 (static)": "Snorlax",
-    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
-    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
-    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
-    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
-    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
-    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
-    "Pokemon Tower": "Gastly",
-    "Route 12": "Oddish",
-    "Route 12 (static)": "Snorlax",
-    "Route 13": "Pidgey",
-    "Route 14": "Pidgey",
-    "Route 15": "Pidgey",
-    "Safari Zone": "Exeggcute",
-    "Route 17": "Fearow",
-    "Route 18": "Rattata",
-    "Route 19": "Tentacool",
-    "Gift: Silph Co. 7F (gift)": "Lapras",
-    "Route 20": "Tentacool",
-    "Seafoam Islands": "Zubat",
-    "Seafoam Islands (static)": "Articuno",
-    "Route 21": "Tangela",
-    "Power Plant": "Pikachu",
-    "Power Plant (static)": "Zapdos",
-    "Pokemon Mansion": "Rattata",
-    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
-    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl"
-  }
+  ]
 }

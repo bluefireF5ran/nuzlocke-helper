@@ -1,6 +1,6 @@
 {
   "level_cap": 54,
-  "species_count": 95,
+  "species_count": 92,
   "rankings": [
     {
       "species": "Lapras",
@@ -8,8 +8,8 @@
       "score": 796.2,
       "best_moveset": [
         "Thunderbolt",
-        "Surf",
         "Ice Beam",
+        "Surf",
         "Iron Tail"
       ],
       "alt_movesets": [
@@ -17,7 +17,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Surf",
+            "Ice Beam",
             "Iron Tail"
           ],
           "score": 796.2
@@ -26,7 +26,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Ice Beam",
+            "Surf",
             "Iron Tail"
           ],
           "score": 796.2
@@ -177,7 +177,7 @@
       "best_moveset": [
         "Solarbeam",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
@@ -185,10 +185,10 @@
           "moves": [
             "Solarbeam",
             "Sludge Bomb",
-            "Return",
-            "Sleep Powder"
+            "Leech Seed",
+            "Return"
           ],
-          "score": 501.6
+          "score": 401.9
         },
         {
           "moves": [
@@ -227,51 +227,51 @@
       "tier": "S"
     },
     {
-      "species": "Exeggutor",
-      "evolved": "Exeggutor",
-      "score": 501.3,
+      "species": "Chansey",
+      "evolved": "Chansey",
+      "score": 474.0,
       "best_moveset": [
-        "Solarbeam",
-        "Psychic",
-        "Sleep Powder",
-        "Thief"
+        "Thunderbolt",
+        "Flamethrower",
+        "Ice Beam",
+        "Calm Mind"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Solarbeam",
-            "Psychic",
-            "Light Screen",
-            "Leech Seed"
+            "Thunderbolt",
+            "Thunder",
+            "Flamethrower",
+            "Calm Mind"
           ],
-          "score": 453.2
+          "score": 474.0
         },
         {
           "moves": [
-            "Solarbeam",
-            "Psychic",
-            "Light Screen",
-            "Thief"
+            "Thunderbolt",
+            "Thunder",
+            "Flamethrower",
+            "Ice Beam"
           ],
-          "score": 373.7
+          "score": 317.0
         }
       ],
       "per_boss_mon": {
         "Dewgong_Lv52": {
-          "best_move": "Solarbeam",
+          "best_move": "Thunderbolt",
           "score": 171.0
         },
         "Cloyster_Lv51": {
-          "best_move": "Solarbeam",
+          "best_move": "Thunderbolt",
           "score": 127.0
         },
         "Slowbro_Lv52": {
-          "best_move": "Solarbeam",
+          "best_move": "Thunderbolt",
           "score": 176.0
         },
         "Jynx_Lv54": {
-          "best_move": "Solarbeam",
-          "score": 27.3
+          "best_move": "",
+          "score": 0.0
         },
         "Lapras_Lv54": {
           "best_move": "",
@@ -279,7 +279,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Safari Zone (stone)",
+      "first_route": "Safari Zone",
       "tier": "S"
     },
     {
@@ -455,16 +455,16 @@
       "evolved": "Slowbro",
       "score": 466.9,
       "best_moveset": [
-        "Surf",
         "Flamethrower",
+        "Surf",
         "Calm Mind",
         "Psychic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Surf",
             "Flamethrower",
+            "Surf",
             "Psychic",
             "Shadow Ball"
           ],
@@ -503,7 +503,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Pallet Town (super_rod)",
+      "first_route": "Seafoam Islands",
       "tier": "S"
     },
     {
@@ -673,62 +673,6 @@
       "variants_tested": 6,
       "first_route": "Starter",
       "tier": "S"
-    },
-    {
-      "species": "Starmie",
-      "evolved": "Starmie",
-      "score": 432.5,
-      "best_moveset": [
-        "Thunderbolt",
-        "Surf",
-        "Psychic",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Surf",
-            "Psychic"
-          ],
-          "score": 432.5
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Hydro Pump",
-            "Psychic"
-          ],
-          "score": 432.5
-        }
-      ],
-      "per_boss_mon": {
-        "Dewgong_Lv52": {
-          "best_move": "Thunderbolt",
-          "score": 171.0
-        },
-        "Cloyster_Lv51": {
-          "best_move": "Thunderbolt",
-          "score": 127.0
-        },
-        "Slowbro_Lv52": {
-          "best_move": "Thunderbolt",
-          "score": 134.5
-        },
-        "Jynx_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Pallet Town (super_rod) (stone)",
-      "tier": "A"
     },
     {
       "species": "Clefable",
@@ -904,16 +848,16 @@
       "score": 398.8,
       "best_moveset": [
         "Signal Beam",
-        "Surf",
         "Ice Beam",
+        "Surf",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Toxic",
-            "Surf",
             "Ice Beam",
+            "Surf",
             "Frustration"
           ],
           "score": 395.2
@@ -921,8 +865,8 @@
         {
           "moves": [
             "Signal Beam",
-            "Surf",
             "Ice Beam",
+            "Surf",
             "Frustration"
           ],
           "score": 299.6
@@ -1007,7 +951,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Pallet Town (super_rod)",
+      "first_route": "Seafoam Islands",
       "tier": "A"
     },
     {
@@ -1035,7 +979,7 @@
             "Thunderbolt",
             "Thunder",
             "Light Screen",
-            "Frustration"
+            "Return"
           ],
           "score": 371.4
         }
@@ -1064,6 +1008,62 @@
       },
       "variants_tested": 5,
       "first_route": "Route 10",
+      "tier": "A"
+    },
+    {
+      "species": "Exeggutor",
+      "evolved": "Exeggutor",
+      "score": 373.7,
+      "best_moveset": [
+        "Solarbeam",
+        "Psychic",
+        "Light Screen",
+        "Reflect"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Solarbeam",
+            "Psychic",
+            "Light Screen",
+            "Thief"
+          ],
+          "score": 373.7
+        },
+        {
+          "moves": [
+            "Solarbeam",
+            "Psychic",
+            "Leech Seed",
+            "Thief"
+          ],
+          "score": 359.1
+        }
+      ],
+      "per_boss_mon": {
+        "Dewgong_Lv52": {
+          "best_move": "Solarbeam",
+          "score": 171.0
+        },
+        "Cloyster_Lv51": {
+          "best_move": "Solarbeam",
+          "score": 127.0
+        },
+        "Slowbro_Lv52": {
+          "best_move": "Solarbeam",
+          "score": 75.7
+        },
+        "Jynx_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lapras_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone (stone)",
       "tier": "A"
     },
     {
@@ -1250,7 +1250,7 @@
             "Brick Break",
             "Thunderbolt",
             "Sludge Bomb",
-            "Giga Drain"
+            "Rock Tomb"
           ],
           "score": 335.2
         },
@@ -1259,7 +1259,7 @@
             "Brick Break",
             "Thunderbolt",
             "Sludge Bomb",
-            "Rock Tomb"
+            "Giga Drain"
           ],
           "score": 335.2
         }
@@ -1418,7 +1418,7 @@
             "Thunderbolt",
             "Thunder Wave",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 330.5
         },
@@ -1427,7 +1427,7 @@
             "Thunderbolt",
             "Brick Break",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 322.4
         }
@@ -1624,7 +1624,7 @@
       },
       "variants_tested": 6,
       "first_route": "Saffron Dojo (pick 1) (gift)",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Gengar",
@@ -1851,118 +1851,6 @@
       "tier": "B"
     },
     {
-      "species": "Dunsparce",
-      "evolved": "Dunsparce",
-      "score": 298.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Calm Mind",
-        "Frustration",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Frustration",
-            "Flamethrower"
-          ],
-          "score": 126.1
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Return",
-            "Flamethrower"
-          ],
-          "score": 126.1
-        }
-      ],
-      "per_boss_mon": {
-        "Dewgong_Lv52": {
-          "best_move": "Thunderbolt",
-          "score": 171.0
-        },
-        "Cloyster_Lv51": {
-          "best_move": "Thunderbolt",
-          "score": 127.0
-        },
-        "Slowbro_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Jynx_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Three Isle Port",
-      "tier": "B"
-    },
-    {
-      "species": "Staryu",
-      "evolved": "Staryu",
-      "score": 298.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Thunder",
-        "Surf",
-        "Light Screen"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Surf",
-            "Ice Beam",
-            "Light Screen"
-          ],
-          "score": 298.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Surf",
-            "Ice Beam",
-            "Psychic"
-          ],
-          "score": 128.8
-        }
-      ],
-      "per_boss_mon": {
-        "Dewgong_Lv52": {
-          "best_move": "Thunderbolt",
-          "score": 171.0
-        },
-        "Cloyster_Lv51": {
-          "best_move": "Thunderbolt",
-          "score": 127.0
-        },
-        "Slowbro_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Jynx_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Pallet Town (super_rod)",
-      "tier": "B"
-    },
-    {
       "species": "Mankey",
       "evolved": "Primeape",
       "score": 290.9,
@@ -1970,7 +1858,7 @@
         "Brick Break",
         "Cross Chop",
         "Thunderbolt",
-        "Iron Tail"
+        "Rock Tomb"
       ],
       "alt_movesets": [
         {
@@ -1978,7 +1866,7 @@
             "Brick Break",
             "Cross Chop",
             "Thunderbolt",
-            "Rock Tomb"
+            "Iron Tail"
           ],
           "score": 290.9
         },
@@ -2355,118 +2243,6 @@
       "tier": "B"
     },
     {
-      "species": "Cloyster",
-      "evolved": "Cloyster",
-      "score": 171.0,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Frustration",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Return",
-            "Toxic"
-          ],
-          "score": 171.0
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Frustration",
-            "Return"
-          ],
-          "score": 105.4
-        }
-      ],
-      "per_boss_mon": {
-        "Dewgong_Lv52": {
-          "best_move": "Frustration",
-          "score": 171.0
-        },
-        "Cloyster_Lv51": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Jynx_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Pallet Town (super_rod) (stone)",
-      "tier": "B"
-    },
-    {
-      "species": "Exeggcute",
-      "evolved": "Exeggcute",
-      "score": 171.0,
-      "best_moveset": [
-        "Solarbeam",
-        "Psychic",
-        "Light Screen",
-        "Leech Seed"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Solarbeam",
-            "Psychic",
-            "Light Screen",
-            "Thief"
-          ],
-          "score": 115.7
-        },
-        {
-          "moves": [
-            "Solarbeam",
-            "Psychic",
-            "Leech Seed",
-            "Thief"
-          ],
-          "score": 79.1
-        }
-      ],
-      "per_boss_mon": {
-        "Dewgong_Lv52": {
-          "best_move": "Solarbeam",
-          "score": 171.0
-        },
-        "Cloyster_Lv51": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Jynx_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "B"
-    },
-    {
       "species": "Kabuto",
       "evolved": "Kabutops",
       "score": 171.0,
@@ -2529,7 +2305,7 @@
       "best_moveset": [
         "Brick Break",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -2537,7 +2313,7 @@
           "moves": [
             "Brick Break",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Giga Drain"
           ],
           "score": 129.6
@@ -2546,7 +2322,7 @@
           "moves": [
             "Brick Break",
             "Sludge Bomb",
-            "Return",
+            "Frustration",
             "Giga Drain"
           ],
           "score": 129.6
@@ -2641,7 +2417,7 @@
       "best_moveset": [
         "Overheat",
         "Toxic",
-        "Frustration",
+        "Return",
         "Wing Attack"
       ],
       "alt_movesets": [
@@ -2650,7 +2426,7 @@
             "Overheat",
             "Flamethrower",
             "Toxic",
-            "Frustration"
+            "Return"
           ],
           "score": 171.0
         },
@@ -2659,7 +2435,7 @@
             "Overheat",
             "Flamethrower",
             "Toxic",
-            "Return"
+            "Frustration"
           ],
           "score": 171.0
         }
@@ -2809,7 +2585,7 @@
       "best_moveset": [
         "Thunderbolt",
         "Toxic",
-        "Frustration",
+        "Return",
         "Ice Beam"
       ],
       "alt_movesets": [
@@ -2817,7 +2593,7 @@
           "moves": [
             "Thunderbolt",
             "Shadow Ball",
-            "Frustration",
+            "Return",
             "Ice Beam"
           ],
           "score": 141.3
@@ -2827,7 +2603,7 @@
             "Thunderbolt",
             "Thunder",
             "Shadow Ball",
-            "Frustration"
+            "Return"
           ],
           "score": 141.3
         }
@@ -2863,34 +2639,34 @@
       "evolved": "Tauros",
       "score": 171.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thunderbolt",
-        "Iron Tail",
-        "Toxic"
+        "Toxic",
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Thunderbolt",
-            "Iron Tail",
-            "Rock Tomb"
+            "Rock Tomb",
+            "Iron Tail"
           ],
           "score": 151.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Frustration",
             "Thunderbolt",
-            "Iron Tail"
+            "Rock Tomb"
           ],
           "score": 151.3
         }
       ],
       "per_boss_mon": {
         "Dewgong_Lv52": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 171.0
         },
         "Cloyster_Lv51": {
@@ -2929,19 +2705,19 @@
           "moves": [
             "Giga Drain",
             "Silver Wind",
-            "Sludge Bomb",
-            "Psychic"
+            "Psychic",
+            "Toxic"
           ],
-          "score": 99.1
+          "score": 168.2
         },
         {
           "moves": [
-            "Giga Drain",
+            "Toxic",
             "Silver Wind",
             "Sludge Bomb",
-            "Sleep Powder"
+            "Psychic"
           ],
-          "score": 99.1
+          "score": 160.7
         }
       ],
       "per_boss_mon": {
@@ -2977,19 +2753,10 @@
       "best_moveset": [
         "Thunderbolt",
         "Toxic",
-        "Frustration",
+        "Return",
         "Iron Tail"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Shadow Ball",
-            "Frustration",
-            "Iron Tail"
-          ],
-          "score": 105.2
-        },
         {
           "moves": [
             "Thunderbolt",
@@ -2998,11 +2765,20 @@
             "Iron Tail"
           ],
           "score": 105.2
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Shadow Ball",
+            "Frustration",
+            "Iron Tail"
+          ],
+          "score": 105.2
         }
       ],
       "per_boss_mon": {
         "Dewgong_Lv52": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 162.3
         },
         "Cloyster_Lv51": {
@@ -3024,7 +2800,7 @@
       },
       "variants_tested": 6,
       "first_route": "Route 1",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "species": "Gastly",
@@ -3080,7 +2856,7 @@
       },
       "variants_tested": 6,
       "first_route": "Pokemon Tower",
-      "tier": "C"
+      "tier": "B"
     },
     {
       "species": "Vileplume",
@@ -3089,8 +2865,8 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Sleep Powder",
-        "Toxic"
+        "Toxic",
+        "Sleep Powder"
       ],
       "alt_movesets": [
         {
@@ -3098,7 +2874,7 @@
             "Petal Dance",
             "Sludge Bomb",
             "Toxic",
-            "Frustration"
+            "Return"
           ],
           "score": 157.5
         },
@@ -3107,7 +2883,7 @@
             "Petal Dance",
             "Sludge Bomb",
             "Toxic",
-            "Return"
+            "Frustration"
           ],
           "score": 157.5
         }
@@ -3145,7 +2921,7 @@
       "best_moveset": [
         "Thunderbolt",
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -3153,7 +2929,7 @@
           "moves": [
             "Thunderbolt",
             "Shadow Ball",
-            "Frustration",
+            "Return",
             "Bite"
           ],
           "score": 98.2
@@ -3163,7 +2939,7 @@
             "Thunderbolt",
             "Thunder",
             "Shadow Ball",
-            "Frustration"
+            "Return"
           ],
           "score": 98.2
         }
@@ -3202,7 +2978,7 @@
         "Overheat",
         "Toxic",
         "Iron Tail",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3210,7 +2986,7 @@
             "Overheat",
             "Shadow Ball",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 107.4
         },
@@ -3314,7 +3090,7 @@
         "Overheat",
         "Toxic",
         "Iron Tail",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3322,7 +3098,7 @@
             "Overheat",
             "Bite",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 103.3
         },
@@ -3368,8 +3144,8 @@
       "score": 143.5,
       "best_moveset": [
         "Surf",
-        "Dragon Dance",
         "Ice Beam",
+        "Dragon Dance",
         "Toxic"
       ],
       "alt_movesets": [
@@ -3386,10 +3162,10 @@
           "moves": [
             "Surf",
             "Hydro Pump",
-            "Dragon Dance",
+            "Ice Beam",
             "Frustration"
           ],
-          "score": 114.6
+          "score": 76.4
         }
       ],
       "per_boss_mon": {
@@ -3425,7 +3201,7 @@
       "best_moveset": [
         "Overheat",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -3442,7 +3218,7 @@
           "moves": [
             "Overheat",
             "Flamethrower",
-            "Frustration",
+            "Return",
             "Toxic"
           ],
           "score": 136.3
@@ -3527,7 +3303,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 3 (stone)",
+      "first_route": "Route 2 Gate (trade Abra) (gift) (stone)",
       "tier": "C"
     },
     {
@@ -3583,7 +3359,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 3",
+      "first_route": "Route 2 Gate (trade Abra) (gift)",
       "tier": "C"
     },
     {
@@ -3592,15 +3368,15 @@
       "score": 123.9,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
         "Return",
+        "Frustration",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
+            "Return",
             "Toxic",
             "Iron Tail"
           ],
@@ -3609,7 +3385,7 @@
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
+            "Return",
             "Bite",
             "Iron Tail"
           ],
@@ -3618,7 +3394,7 @@
       ],
       "per_boss_mon": {
         "Dewgong_Lv52": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 123.9
         },
         "Cloyster_Lv51": {
@@ -3648,7 +3424,7 @@
       "score": 119.6,
       "best_moveset": [
         "Swords Dance",
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Steel Wing"
       ],
@@ -3656,7 +3432,7 @@
         {
           "moves": [
             "Swords Dance",
-            "Return",
+            "Frustration",
             "Wing Attack",
             "Steel Wing"
           ],
@@ -3665,8 +3441,8 @@
         {
           "moves": [
             "Swords Dance",
-            "Frustration",
             "Return",
+            "Frustration",
             "Wing Attack"
           ],
           "score": 119.6
@@ -3674,7 +3450,7 @@
       ],
       "per_boss_mon": {
         "Dewgong_Lv52": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 119.6
         },
         "Cloyster_Lv51": {
@@ -3706,7 +3482,7 @@
         "Toxic",
         "Sludge Bomb",
         "Iron Tail",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3714,7 +3490,7 @@
             "Thunderbolt",
             "Sludge Bomb",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 70.5
         },
@@ -3751,7 +3527,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 3",
+      "first_route": "Route 2 Gate (trade Abra) (gift)",
       "tier": "C"
     },
     {
@@ -3807,7 +3583,63 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 3 (stone)",
+      "first_route": "Route 2 Gate (trade Abra) (gift) (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Exeggcute",
+      "evolved": "Exeggcute",
+      "score": 115.7,
+      "best_moveset": [
+        "Solarbeam",
+        "Psychic",
+        "Light Screen",
+        "Reflect"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Solarbeam",
+            "Psychic",
+            "Light Screen",
+            "Thief"
+          ],
+          "score": 115.7
+        },
+        {
+          "moves": [
+            "Solarbeam",
+            "Psychic",
+            "Leech Seed",
+            "Thief"
+          ],
+          "score": 79.1
+        }
+      ],
+      "per_boss_mon": {
+        "Dewgong_Lv52": {
+          "best_move": "Solarbeam",
+          "score": 115.7
+        },
+        "Cloyster_Lv51": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Jynx_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lapras_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
       "tier": "C"
     },
     {
@@ -3817,16 +3649,16 @@
       "best_moveset": [
         "Ancientpower",
         "Iron Tail",
-        "Frustration",
-        "Wing Attack"
+        "Return",
+        "Earthquake"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ancientpower",
             "Iron Tail",
-            "Frustration",
-            "Earthquake"
+            "Return",
+            "Wing Attack"
           ],
           "score": 105.6
         },
@@ -3834,8 +3666,8 @@
           "moves": [
             "Ancientpower",
             "Iron Tail",
-            "Return",
-            "Wing Attack"
+            "Frustration",
+            "Earthquake"
           ],
           "score": 105.6
         }
@@ -3873,8 +3705,8 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Sleep Powder",
-        "Toxic"
+        "Toxic",
+        "Sleep Powder"
       ],
       "alt_movesets": [
         {
@@ -3882,7 +3714,7 @@
             "Petal Dance",
             "Sludge Bomb",
             "Toxic",
-            "Frustration"
+            "Return"
           ],
           "score": 104.9
         },
@@ -3891,7 +3723,7 @@
             "Petal Dance",
             "Sludge Bomb",
             "Toxic",
-            "Return"
+            "Frustration"
           ],
           "score": 104.9
         }
@@ -3929,7 +3761,7 @@
       "best_moveset": [
         "Overheat",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -3947,7 +3779,7 @@
             "Overheat",
             "Flamethrower",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 69.7
         }
@@ -3986,7 +3818,7 @@
         "Flamethrower",
         "Toxic",
         "Iron Tail",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3994,7 +3826,7 @@
             "Flamethrower",
             "Brick Break",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 78.2
         },
@@ -4035,11 +3867,67 @@
       "tier": "C"
     },
     {
+      "species": "Victreebel",
+      "evolved": "Victreebel",
+      "score": 102.4,
+      "best_moveset": [
+        "Giga Drain",
+        "Sludge Bomb",
+        "Return",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Razor Leaf",
+            "Vine Whip",
+            "Sludge Bomb",
+            "Toxic"
+          ],
+          "score": 93.9
+        },
+        {
+          "moves": [
+            "Razor Leaf",
+            "Vine Whip",
+            "Sludge Bomb",
+            "Return"
+          ],
+          "score": 63.9
+        }
+      ],
+      "per_boss_mon": {
+        "Dewgong_Lv52": {
+          "best_move": "Giga Drain",
+          "score": 102.4
+        },
+        "Cloyster_Lv51": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Jynx_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lapras_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 24 (stone)",
+      "tier": "C"
+    },
+    {
       "species": "Pidgey",
       "evolved": "Pidgeot",
       "score": 100.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Steel Wing",
         "Toxic"
@@ -4047,8 +3935,8 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Frustration",
             "Wing Attack",
             "Toxic"
           ],
@@ -4056,8 +3944,8 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Frustration",
             "Steel Wing",
             "Toxic"
           ],
@@ -4066,7 +3954,7 @@
       ],
       "per_boss_mon": {
         "Dewgong_Lv52": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 100.6
         },
         "Cloyster_Lv51": {
@@ -4095,7 +3983,7 @@
       "evolved": "Farfetch'd",
       "score": 99.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Swords Dance",
         "Toxic"
@@ -4103,8 +3991,8 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Frustration",
             "Iron Tail",
             "Swords Dance"
           ],
@@ -4112,8 +4000,8 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Frustration",
             "Swords Dance",
             "Steel Wing"
           ],
@@ -4122,7 +4010,7 @@
       ],
       "per_boss_mon": {
         "Dewgong_Lv52": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 99.1
         },
         "Cloyster_Lv51": {
@@ -4149,23 +4037,14 @@
     {
       "species": "Cubone",
       "evolved": "Marowak",
-      "score": 94.5,
+      "score": 95.5,
       "best_moveset": [
-        "Toxic",
+        "Brick Break",
         "Earthquake",
         "Double-edge",
-        "Iron Tail"
+        "Toxic"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Brick Break",
-            "Earthquake",
-            "Double-edge",
-            "Iron Tail"
-          ],
-          "score": 61.9
-        },
         {
           "moves": [
             "Brick Break",
@@ -4174,12 +4053,21 @@
             "Rock Tomb"
           ],
           "score": 61.9
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Earthquake",
+            "Double-edge",
+            "Iron Tail"
+          ],
+          "score": 61.9
         }
       ],
       "per_boss_mon": {
         "Dewgong_Lv52": {
-          "best_move": "Earthquake",
-          "score": 94.5
+          "best_move": "Brick Break",
+          "score": 95.5
         },
         "Cloyster_Lv51": {
           "best_move": "",
@@ -4227,7 +4115,7 @@
             "Shadow Ball",
             "Giga Drain",
             "Sludge Bomb",
-            "Frustration"
+            "Return"
           ],
           "score": 58.6
         }
@@ -4259,67 +4147,11 @@
       "tier": "C"
     },
     {
-      "species": "Victreebel",
-      "evolved": "Victreebel",
-      "score": 93.9,
-      "best_moveset": [
-        "Razor Leaf",
-        "Vine Whip",
-        "Sludge Bomb",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Frustration",
-            "Sleep Powder"
-          ],
-          "score": 72.4
-        },
-        {
-          "moves": [
-            "Razor Leaf",
-            "Vine Whip",
-            "Sludge Bomb",
-            "Frustration"
-          ],
-          "score": 63.9
-        }
-      ],
-      "per_boss_mon": {
-        "Dewgong_Lv52": {
-          "best_move": "Razor Leaf",
-          "score": 93.9
-        },
-        "Cloyster_Lv51": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Jynx_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 24 (stone)",
-      "tier": "F"
-    },
-    {
       "species": "Doduo",
       "evolved": "Dodrio",
       "score": 88.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Drill Peck",
         "Steel Wing",
         "Toxic"
@@ -4327,8 +4159,8 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Frustration",
             "Drill Peck",
             "Toxic"
           ],
@@ -4336,7 +4168,7 @@
         },
         {
           "moves": [
-            "Return",
+            "Frustration",
             "Drill Peck",
             "Steel Wing",
             "Toxic"
@@ -4346,7 +4178,7 @@
       ],
       "per_boss_mon": {
         "Dewgong_Lv52": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 88.2
         },
         "Cloyster_Lv51": {
@@ -4377,16 +4209,16 @@
       "best_moveset": [
         "Brick Break",
         "Earthquake",
-        "Iron Tail",
-        "Toxic"
+        "Toxic",
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Brick Break",
             "Earthquake",
-            "Iron Tail",
-            "Rock Tomb"
+            "Rock Tomb",
+            "Iron Tail"
           ],
           "score": 60.7
         },
@@ -4394,8 +4226,8 @@
           "moves": [
             "Brick Break",
             "Earthquake",
-            "Iron Tail",
-            "Frustration"
+            "Rock Tomb",
+            "Return"
           ],
           "score": 60.7
         }
@@ -4432,7 +4264,7 @@
       "score": 85.6,
       "best_moveset": [
         "Giga Drain",
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Toxic"
       ],
@@ -4440,7 +4272,7 @@
         {
           "moves": [
             "Giga Drain",
-            "Return",
+            "Frustration",
             "Sludge Bomb",
             "Toxic"
           ],
@@ -4449,7 +4281,7 @@
         {
           "moves": [
             "Giga Drain",
-            "Frustration",
+            "Return",
             "Spore",
             "Sludge Bomb"
           ],
@@ -4543,7 +4375,7 @@
       "evolved": "Fearow",
       "score": 83.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Drill Peck",
         "Steel Wing",
         "Toxic"
@@ -4551,8 +4383,8 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Frustration",
             "Drill Peck",
             "Toxic"
           ],
@@ -4560,7 +4392,7 @@
         },
         {
           "moves": [
-            "Return",
+            "Frustration",
             "Drill Peck",
             "Steel Wing",
             "Toxic"
@@ -4570,7 +4402,7 @@
       ],
       "per_boss_mon": {
         "Dewgong_Lv52": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 83.6
         },
         "Cloyster_Lv51": {
@@ -4609,19 +4441,19 @@
           "moves": [
             "Giga Drain",
             "Silver Wind",
-            "Shadow Ball",
-            "Psychic"
+            "Psychic",
+            "Toxic"
           ],
-          "score": 44.6
+          "score": 78.2
         },
         {
           "moves": [
-            "Giga Drain",
+            "Toxic",
             "Silver Wind",
             "Shadow Ball",
-            "Sleep Powder"
+            "Psychic"
           ],
-          "score": 44.6
+          "score": 65.6
         }
       ],
       "per_boss_mon": {
@@ -4666,7 +4498,7 @@
             "Thunderbolt",
             "Thunder Wave",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 75.3
         },
@@ -4675,7 +4507,7 @@
             "Thunderbolt",
             "Brick Break",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 56.5
         }
@@ -4707,69 +4539,13 @@
       "tier": "F"
     },
     {
-      "species": "Shellder",
-      "evolved": "Shellder",
-      "score": 72.4,
-      "best_moveset": [
-        "Surf",
-        "Frustration",
-        "Toxic",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Toxic"
-          ],
-          "score": 72.4
-        },
-        {
-          "moves": [
-            "Surf",
-            "Return",
-            "Toxic",
-            "Ice Beam"
-          ],
-          "score": 72.4
-        }
-      ],
-      "per_boss_mon": {
-        "Dewgong_Lv52": {
-          "best_move": "Frustration",
-          "score": 72.4
-        },
-        "Cloyster_Lv51": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Jynx_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Pallet Town (super_rod)",
-      "tier": "F"
-    },
-    {
       "species": "Diglett",
       "evolved": "Dugtrio",
       "score": 65.7,
       "best_moveset": [
         "Earthquake",
         "Rock Tomb",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -4777,7 +4553,7 @@
           "moves": [
             "Earthquake",
             "Rock Tomb",
-            "Return",
+            "Frustration",
             "Toxic"
           ],
           "score": 65.7
@@ -4786,7 +4562,7 @@
           "moves": [
             "Earthquake",
             "Toxic",
-            "Frustration",
+            "Return",
             "Sludge Bomb"
           ],
           "score": 65.7
@@ -4824,8 +4600,8 @@
       "score": 64.5,
       "best_moveset": [
         "Giga Drain",
-        "Sleep Powder",
         "Toxic",
+        "Sleep Powder",
         "Thief"
       ],
       "alt_movesets": [
@@ -4834,7 +4610,7 @@
             "Giga Drain",
             "Toxic",
             "Thief",
-            "Frustration"
+            "Return"
           ],
           "score": 64.5
         },
@@ -4843,7 +4619,7 @@
             "Giga Drain",
             "Thief",
             "Stun Spore",
-            "Frustration"
+            "Return"
           ],
           "score": 60.9
         }
@@ -4872,6 +4648,62 @@
       },
       "variants_tested": 5,
       "first_route": "Route 18 Gate (trade Venonat) (gift)",
+      "tier": "F"
+    },
+    {
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 63.5,
+      "best_moveset": [
+        "Giga Drain",
+        "Sludge Bomb",
+        "Return",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Razor Leaf",
+            "Vine Whip",
+            "Sludge Bomb",
+            "Toxic"
+          ],
+          "score": 58.0
+        },
+        {
+          "moves": [
+            "Razor Leaf",
+            "Vine Whip",
+            "Sludge Bomb",
+            "Return"
+          ],
+          "score": 37.4
+        }
+      ],
+      "per_boss_mon": {
+        "Dewgong_Lv52": {
+          "best_move": "Giga Drain",
+          "score": 63.5
+        },
+        "Cloyster_Lv51": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Jynx_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lapras_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 24",
       "tier": "F"
     },
     {
@@ -4938,7 +4770,7 @@
         "Overheat",
         "Toxic",
         "Iron Tail",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -4946,7 +4778,7 @@
             "Overheat",
             "Bite",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 37.0
         },
@@ -4987,62 +4819,6 @@
       "tier": "F"
     },
     {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 58.0,
-      "best_moveset": [
-        "Razor Leaf",
-        "Vine Whip",
-        "Sludge Bomb",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Frustration",
-            "Sleep Powder"
-          ],
-          "score": 42.8
-        },
-        {
-          "moves": [
-            "Razor Leaf",
-            "Vine Whip",
-            "Sludge Bomb",
-            "Frustration"
-          ],
-          "score": 37.4
-        }
-      ],
-      "per_boss_mon": {
-        "Dewgong_Lv52": {
-          "best_move": "Sludge Bomb",
-          "score": 58.0
-        },
-        "Cloyster_Lv51": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv52": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Jynx_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 24",
-      "tier": "F"
-    },
-    {
       "species": "Golem",
       "evolved": "Golem",
       "score": 55.9,
@@ -5067,7 +4843,7 @@
             "Rock Throw",
             "Brick Break",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 39.5
         }
@@ -5155,13 +4931,69 @@
       "tier": "F"
     },
     {
+      "species": "Rhyhorn",
+      "evolved": "Rhydon",
+      "score": 52.6,
+      "best_moveset": [
+        "Toxic",
+        "Rock Tomb",
+        "Earthquake",
+        "Thunderbolt"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Brick Break",
+            "Rock Tomb",
+            "Earthquake",
+            "Thunderbolt"
+          ],
+          "score": 39.4
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Rock Tomb",
+            "Earthquake",
+            "Iron Tail"
+          ],
+          "score": 39.4
+        }
+      ],
+      "per_boss_mon": {
+        "Dewgong_Lv52": {
+          "best_move": "Earthquake",
+          "score": 52.6
+        },
+        "Cloyster_Lv51": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv52": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Jynx_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lapras_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Safari Zone",
+      "tier": "F"
+    },
+    {
       "species": "Vulpix",
       "evolved": "Vulpix",
       "score": 52.2,
       "best_moveset": [
         "Overheat",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -5178,7 +5010,7 @@
           "moves": [
             "Overheat",
             "Flamethrower",
-            "Frustration",
+            "Return",
             "Toxic"
           ],
           "score": 52.2
@@ -5235,7 +5067,7 @@
             "Rock Throw",
             "Brick Break",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 20.1
         }
@@ -5282,7 +5114,7 @@
             "Toxic",
             "Earthquake",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 16.0
         },
@@ -5291,7 +5123,7 @@
             "Rock Throw",
             "Earthquake",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 8.3
         }
@@ -5332,20 +5164,6 @@
       "evolved": [
         "Lapras",
         "Venusaur"
-      ],
-      "core_score": 804.2,
-      "combined_coverage": 796.2,
-      "switch_safety": 8,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Lapras",
-        "Exeggutor"
-      ],
-      "evolved": [
-        "Lapras",
-        "Exeggutor"
       ],
       "core_score": 804.2,
       "combined_coverage": 796.2,
@@ -5429,6 +5247,22 @@
     {
       "species": [
         "Lapras",
+        "Chansey"
+      ],
+      "evolved": [
+        "Lapras",
+        "Chansey"
+      ],
+      "core_score": 793.2,
+      "combined_coverage": 796.2,
+      "switch_safety": 0,
+      "shared_weaknesses": [
+        "Fighting"
+      ]
+    },
+    {
+      "species": [
+        "Lapras",
         "Poliwrath"
       ],
       "evolved": [
@@ -5479,7 +5313,7 @@
     }
   ],
   "future_values": {
-    "Magneton": {
+    "Magnemite": {
       "total": 64.5,
       "bosses": {
         "Bruno": -3.0,
@@ -5488,7 +5322,7 @@
         "Champion": 29.5
       }
     },
-    "Magnemite": {
+    "Magneton": {
       "total": 64.5,
       "bosses": {
         "Bruno": -3.0,
@@ -5542,15 +5376,6 @@
         "Champion": 19.0
       }
     },
-    "Starmie": {
-      "total": 52.5,
-      "bosses": {
-        "Bruno": 20.0,
-        "Agatha": 9.5,
-        "Lance": 4.0,
-        "Champion": 19.0
-      }
-    },
     "Slowbro": {
       "total": 52.5,
       "bosses": {
@@ -5558,15 +5383,6 @@
         "Agatha": 9.5,
         "Lance": 4.0,
         "Champion": 19.0
-      }
-    },
-    "Onix": {
-      "total": 51.0,
-      "bosses": {
-        "Bruno": -3.0,
-        "Agatha": 23.0,
-        "Lance": 13.0,
-        "Champion": 18.0
       }
     },
     "Geodude": {
@@ -5578,7 +5394,25 @@
         "Champion": 18.0
       }
     },
+    "Onix": {
+      "total": 51.0,
+      "bosses": {
+        "Bruno": -3.0,
+        "Agatha": 23.0,
+        "Lance": 13.0,
+        "Champion": 18.0
+      }
+    },
     "Golem": {
+      "total": 51.0,
+      "bosses": {
+        "Bruno": -3.0,
+        "Agatha": 23.0,
+        "Lance": 13.0,
+        "Champion": 18.0
+      }
+    },
+    "Rhyhorn": {
       "total": 51.0,
       "bosses": {
         "Bruno": -3.0,
@@ -5623,15 +5457,6 @@
         "Champion": 24.0
       }
     },
-    "Tentacruel": {
-      "total": 35.0,
-      "bosses": {
-        "Bruno": 5.5,
-        "Agatha": 5.5,
-        "Lance": 4.0,
-        "Champion": 20.0
-      }
-    },
     "Tentacool": {
       "total": 35.0,
       "bosses": {
@@ -5641,7 +5466,16 @@
         "Champion": 20.0
       }
     },
-    "Pidgeotto": {
+    "Tentacruel": {
+      "total": 35.0,
+      "bosses": {
+        "Bruno": 5.5,
+        "Agatha": 5.5,
+        "Lance": 4.0,
+        "Champion": 20.0
+      }
+    },
+    "Fearow": {
       "total": 32.0,
       "bosses": {
         "Bruno": 10.5,
@@ -5668,7 +5502,7 @@
         "Champion": 14.0
       }
     },
-    "Fearow": {
+    "Farfetch'd": {
       "total": 32.0,
       "bosses": {
         "Bruno": 10.5,
@@ -5677,7 +5511,7 @@
         "Champion": 14.0
       }
     },
-    "Farfetch'd": {
+    "Pidgeotto": {
       "total": 32.0,
       "bosses": {
         "Bruno": 10.5,
@@ -5704,7 +5538,7 @@
         "Champion": 28.5
       }
     },
-    "Cloyster": {
+    "Seel": {
       "total": 30.5,
       "bosses": {
         "Bruno": -5.0,
@@ -5731,16 +5565,16 @@
         "Champion": 20.0
       }
     },
-    "Seel": {
-      "total": 30.5,
+    "Alakazam": {
+      "total": 28.0,
       "bosses": {
-        "Bruno": -5.0,
-        "Agatha": 3.0,
-        "Lance": 12.5,
-        "Champion": 20.0
+        "Bruno": 14.0,
+        "Agatha": 9.5,
+        "Lance": 0.0,
+        "Champion": 4.5
       }
     },
-    "Drowzee": {
+    "Mr. Mime": {
       "total": 28.0,
       "bosses": {
         "Bruno": 14.0,

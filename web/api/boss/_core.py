@@ -340,7 +340,8 @@ def api_boss_analysis():
         return api_error("No boss or no party", 404)
 
     analysis = analyze_boss_fight(
-        state["party"], boss_name, boss_data, starter, pc=state.get("pc")
+        state["party"], boss_name, boss_data, starter, pc=state.get("pc"),
+        badge_count=state.get("badges", 0),
     )
 
     if "error" in analysis:
@@ -550,6 +551,16 @@ def api_boss_analysis():
     # ── Feature 2.4: Boss Team Synergy Analysis ─────────────────────────
     boss_synergy = _analyze_boss_synergy(boss_team)
 
+    # ── Stone Evolution Suggestions ────────────────────────────────────
+    stone_evos = []
+    try:
+        from analysis.battle.planner.plan_helpers import get_available_stone_evolutions
+        badge_count = state.get("badges", 0)
+        stone_evos = get_available_stone_evolutions(
+            state.get("party", []), badge_count=badge_count)
+    except Exception:
+        pass
+
     return jsonify({
         "boss_name": boss_name,
         "game_id": ACTIVE_GAME,
@@ -575,6 +586,7 @@ def api_boss_analysis():
         "counter_picks": counter_picks,
         "party_tiers": party_tiers,
         "boss_synergy": boss_synergy,
+        "stone_evos": stone_evos,
     })
 
 

@@ -222,6 +222,10 @@ export function toggleAdvancedAnalysis() {
   sections.style.display = isOpen ? "none" : "block";
   if (icon) icon.textContent = isOpen ? "▸" : "▾";
   if (toggle) toggle.classList.toggle("expanded", !isOpen);
+  // Dispatch event so modules can re-render deferred content
+  if (!isOpen) {
+    document.dispatchEvent(new CustomEvent("advanced-opened"));
+  }
 }
 
 // ── Empty State Helper ──────────────────────────────────────────────────────

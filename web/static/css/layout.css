@@ -82,15 +82,20 @@
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 18px 20px;
-  margin-bottom: 16px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
   box-shadow: var(--shadow);
+  transition: border-color 0.25s, box-shadow 0.25s, transform 0.2s;
+}
+.card:hover {
+  border-color: rgba(255,255,255,0.1);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
 }
 .card h2 {
   font-family: var(--font-pixel);
   font-size: 11px;
   color: var(--gold);
-  margin-bottom: 14px;
+  margin-bottom: 10px;
   text-transform: uppercase;
   letter-spacing: 1.5px;
 }
@@ -105,12 +110,20 @@
   background: var(--bg-card-alt);
   border: 2px solid var(--border);
   display: flex; align-items: center; justify-content: center;
-  transition: all 0.3s;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
   position: relative;
+}
+.badge-slot:hover {
+  transform: scale(1.08);
 }
 .badge-slot.earned {
   border-color: var(--gold);
   box-shadow: 0 0 10px rgba(244, 162, 97, 0.3);
+  animation: badge-glow 2s ease-in-out infinite alternate;
+}
+@keyframes badge-glow {
+  from { box-shadow: 0 0 6px rgba(244, 162, 97, 0.2); }
+  to   { box-shadow: 0 0 14px rgba(244, 162, 97, 0.45); }
 }
 .badge-slot.earned img { filter: none; }
 .badge-slot img {
@@ -137,20 +150,25 @@
   border-radius: var(--radius);
   padding: 12px;
   text-align: center;
-  transition: all 0.2s;
+  transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
   cursor: default;
   position: relative;
 }
 .mon-card:hover {
   border-color: var(--accent2);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.35);
+}
+.mon-card:hover .sprite {
+  filter: drop-shadow(0 2px 8px rgba(69,123,157,0.4));
+  transform: scale(1.05);
 }
 .mon-card .sprite {
   width: 64px; height: 64px; image-rendering: pixelated;
   margin: 0 auto 6px;
   display: block;
   filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.2s;
 }
 .mon-grid.small .mon-card .sprite { width: 48px; height: 48px; }
 .mon-card .species {
@@ -167,6 +185,13 @@
   font-size: 9px; font-weight: 700; padding: 2px 8px;
   border-radius: 4px; color: #fff;
   text-transform: uppercase; letter-spacing: 0.5px;
+  border: 1px solid rgba(255,255,255,0.15);
+  text-shadow: 0 1px 1px rgba(0,0,0,0.3);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.type-badge:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
 }
 .type-Normal   { background: var(--type-normal); }
 .type-Fire     { background: var(--type-fire); }

@@ -202,6 +202,24 @@ class BattleState:
     def calc_damage(self, attacker: FighterState, defender: FighterState,
                     move: dict, is_crit: bool = False) -> int:
         """Calculate damage for a single move hit."""
+        effect = move.get("effect", "")
+
+        # OHKO moves: instant KO if slower
+        if effect == "EFFECT_OHKO":
+            a_speed = self._effective_speed(attacker)
+            d_speed = self._effective_speed(defender)
+            if d_speed >= a_speed:
+                return 0  # Target is same speed or faster — OHKO fails
+            return defender.hp  # Instant KO
+
+        # Counter: reflects 2x last physical damage taken
+        if effect == "EFFECT_COUNTER":
+            return min(defender.hp, getattr(attacker, "last_physical_damage_taken", 0) * 2)
+
+        # Mirror Coat: reflects 2x last special damage taken
+        if effect == "EFFECT_MIRROR_COAT":
+            return min(defender.hp, getattr(attacker, "last_special_damage_taken", 0) * 2)
+
         base_min = move.get("damage_min", 0)
         base_max = move.get("damage_max", 0)
         if base_max <= 0:
@@ -309,6 +327,10 @@ class BattleState:
             boost_type = _STAB_BOOST_ABILITIES.get(attacker.ability)
             if boost_type and move_type == boost_type:
                 dmg = int(dmg * 1.5)
+
+        # ---- Mid-battle level-up damage multiplier ----
+        if attacker.damage_mult != 1.0:
+            dmg = int(dmg * attacker.damage_mult)
 
         return max(1, dmg) if base_max > 0 else 0
 

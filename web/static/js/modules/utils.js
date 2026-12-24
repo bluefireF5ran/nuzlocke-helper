@@ -47,6 +47,11 @@ export function formatAction(action) {
   if (action.startsWith("screen_lead"))  return action.replace(/^screen_lead /, "");
   if (action.startsWith("fight (after")) return action;
   if (action.startsWith("fight (with"))  return action;
+  if (action.includes("Berry protects")) return "Fight 🫐";
+  if (action.includes("para fish")) {
+    const m = action.match(/(\d+)% para/);
+    return m ? `Para Fish (${m[1]}%)` : "Para Fish";
+  }
   return action;
 }
 

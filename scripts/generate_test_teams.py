@@ -318,8 +318,8 @@ def build_pk3(
         move_ids.append(0)
     pp_vals = [_move_pp(mid) for mid in move_ids]
 
-    # EXP for this level
-    exp = calc_exp(level, growth_rate)
+    # EXP: 1 point below next level (level-edging)
+    exp = calc_exp(level + 1, growth_rate) - 1
 
     # ── Build substructs (unencrypted) ───────────────────────────────────
 
@@ -1423,6 +1423,73 @@ def validate():
     else:
         print("\u2713  All validation checks passed!")
     return len(errors)
+
+
+# ── Reusable API ──────────────────────────────────────────────────────────────
+
+def generate_teams_for_boss(boss_name, starter_name="Squirtle"):
+    """Generate 5 test teams for a specific boss. Returns list of team dicts.
+
+    Each team dict: {quality, team_id, party, boss_name, level_cap, starter, rival_starter}
+    Each party member: {species, level, moves, ivs, evs, nature, growth_rate, base_stats, ...}
+
+    Reuses the existing simulation pipeline but filters to one boss.
+    """
+    data = load_all()
+    all_teams = []
+    rival = STARTERS[starter_name]["rival"]
+
+    for profile in SEED_PROFILES:
+        rng = random.Random(profile["seed"])
+        quality = profile["quality"]
+        prog = data["progression"]
+        catches = {"Starter": starter_name}
+
+        for boss_idx, entry in enumerate(prog):
+            bn = entry[0]
+            new_routes = entry[1]
+
+            # Roll encounters for new routes
+            for route in new_routes:
+                if route in catches:
+                    continue
+                mon, statics = roll_route(route, rng, data["encounters"], quality, data)
+                if mon:
+                    catches[route] = mon
+                for s in statics:
+                    key = f"{route} (static)"
+                    if key not in catches:
+                        catches[key] = s
+
+            # Add available gifts
+            for key, pokemon in gather_gifts(boss_idx, data.get("gifts", []), catches):
+                if key not in catches:
+                    catches[key] = pokemon
+
+            if bn != boss_name:
+                continue
+
+            include_starter = rng.random() < STARTER_INCLUDE_PROB.get(quality, 0.8)
+            level_cap = data["bosses"][boss_name].get("level_cap", 50)
+            team = select_team(
+                catches, level_cap, boss_idx, data, quality, rng,
+                starter_name, include_starter, boss_name=boss_name,
+            )
+            party = build_party(team, level_cap, rng, data, quality, boss_name=boss_name)
+
+            all_teams.append({
+                "quality": quality,
+                "team_id": profile["id"],
+                "party": party,
+                "boss_name": boss_name,
+                "boss_index": boss_idx,
+                "level_cap": level_cap,
+                "starter": starter_name,
+                "rival_starter": rival,
+                "include_starter": include_starter,
+            })
+
+    return all_teams
 
 
 # ── Entry Point ──────────────────────────────────────────────────────────────

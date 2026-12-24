@@ -24,6 +24,7 @@ from analysis.battle.battle_state.types import (  # noqa: F401
     SEMI_INVULN_MOVES,
     RECHARGE_MOVES,
     CHARGING_MOVES,
+    RAMPAGE_MOVES,
     MULTI_HIT_EFFECTS,
     HITS_FLYING,
     HITS_UNDERGROUND,
@@ -36,6 +37,7 @@ from analysis.battle.battle_state.types import (  # noqa: F401
 _SEMI_INVULN_MOVES = SEMI_INVULN_MOVES  # noqa: F401
 _RECHARGE_MOVES = RECHARGE_MOVES  # noqa: F401
 _CHARGING_MOVES = CHARGING_MOVES  # noqa: F401
+_RAMPAGE_MOVES = RAMPAGE_MOVES  # noqa: F401
 _MULTI_HIT_EFFECTS = MULTI_HIT_EFFECTS  # noqa: F401
 _HITS_FLYING = HITS_FLYING  # noqa: F401
 _HITS_UNDERGROUND = HITS_UNDERGROUND  # noqa: F401

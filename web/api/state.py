@@ -10,7 +10,7 @@ from core.game_registry import registry
 from core.run_state import (
     claim_encounter, record_death, mark_item_collected,
     set_boss_note, get_boss_notes, undo_last, get_undo_count,
-    snapshot_team,
+    snapshot_team, detect_changes,
 )
 
 import config
@@ -91,12 +91,24 @@ def api_set_version():
 
 @bp.route("/api/reload", methods=["POST"])
 def api_reload():
-    """Force reload save data and snapshot team history."""
+    """Force reload save data, detect changes, and snapshot team history."""
+    sav_path = get_sav_path()
     state, run_state, max_level, boss_name, boss_data, starter = load_state_full()
+    badges = state.get("badges", 0)
+
+    # Detect changes before updating snapshot
+    suggestions = {}
+    history = run_state.get("team_history", [])
+    if history and history[-1].get("party"):
+        # Reconstruct old state from last snapshot's PID data
+        old_state = {"party": history[-1].get("party", []), "pc": []}
+        new_state = {"party": state.get("party", []), "pc": state.get("pc", [])}
+        try:
+            suggestions = detect_changes(old_state, new_state, run_state)
+        except Exception:
+            pass  # Non-critical: detection is best-effort
 
     # Snapshot team composition for history tracking
-    sav_path = get_sav_path()
-    badges = state.get("badges", 0)
     snapshot_team(run_state, state["party"], badges=badges, sav_path=sav_path)
 
     return jsonify({
@@ -104,7 +116,42 @@ def api_reload():
         "trainer": state.get("trainer"),
         "party_count": len(state["party"]),
         "boss": boss_name,
+        "suggestions": suggestions,
     })
+
+
+@bp.route("/api/auto_detect", methods=["POST"])
+def api_auto_detect():
+    """Detect changes between current and previous save state.
+
+    Compares current party/PC against last snapshot's PIDs.
+    Returns suggestions for potential deaths and new encounters.
+    """
+    sav_path = get_sav_path()
+    if not sav_path or not os.path.exists(sav_path):
+        return api_error("No save file configured")
+
+    state, run_state, *_ = load_state_full()
+    history = run_state.get("team_history", [])
+
+    if not history or not history[-1].get("party"):
+        return jsonify({
+            "suggestions": {
+                "potential_deaths": [],
+                "potential_encounters": [],
+            },
+        })
+
+    # Compare current save against last snapshot
+    old_state = {"party": history[-1].get("party", []), "pc": []}
+    new_state = {"party": state.get("party", []), "pc": state.get("pc", [])}
+
+    try:
+        suggestions = detect_changes(old_state, new_state, run_state)
+    except Exception as e:
+        return api_error(f"Detection failed: {e}", 500)
+
+    return jsonify({"suggestions": suggestions})
 
 
 @bp.route("/api/death", methods=["POST"])

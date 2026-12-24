@@ -71,6 +71,7 @@ class GameRegistry:
             "shops": load_game_file(d, game_id, "shops.json"),
             "trainer_map": load_game_file(d, game_id, "trainer_map.json"),
             "base_exp": load_game_file(d, game_id, "base_exp.json"),
+            "berry_locations": load_game_file(d, game_id, "berry_locations.json"),
         }
 
     @property
@@ -214,6 +215,10 @@ class GameRegistry:
     def trainer_map(self):
         """Returns dict: {location: {count, trainers}}. Empty dict if no data."""
         return self._game_data.get("trainer_map") or {}
+
+    def berry_locations(self):
+        """Returns dict: {berry_name: {locations: [{source, badge_req}], ...}}. Empty dict if no data."""
+        return self._game_data.get("berry_locations") or {}
 
     def e4_sequence(self):
         """Returns ordered list of E4 boss names for this game."""

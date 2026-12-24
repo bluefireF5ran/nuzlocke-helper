@@ -189,6 +189,20 @@ def _confusion_damage(state, fighter: FighterState) -> int:
 
 
 # ---------------------------------------------------------------------------
+#  Confusion berry cure
+# ---------------------------------------------------------------------------
+
+_CONFUSE_CURE_ITEMS = {"Persim Berry", "Lum Berry"}
+
+
+def _try_cure_confusion_berry(fighter: FighterState):
+    """Check if the fighter's held item cures confusion, and consume it if so."""
+    if fighter.item in _CONFUSE_CURE_ITEMS and fighter.confusion_turns > 0:
+        fighter.confusion_turns = 0
+        fighter.item = ""
+
+
+# ---------------------------------------------------------------------------
 #  Move effect application
 # ---------------------------------------------------------------------------
 
@@ -292,6 +306,13 @@ def apply_move_effects(state, attacker: FighterState,
         recoil = max(1, damage_dealt // 3)
         attacker.hp = max(0, attacker.hp - recoil)
 
+    # ---- Rampage end: apply confusion ----
+    if attacker.rampage_turns > 0:
+        attacker.rampage_turns -= 1
+        if attacker.rampage_turns <= 0:
+            attacker.confusion_turns = random.randint(*GEN.confusion_turns)
+            attacker.rampage_move = None
+
     # ---- Reflect / Light Screen / Safeguard ----
     attacker_side = (state.player_side if attacker is state.player
                      else state.boss_side)
@@ -374,16 +395,19 @@ def apply_move_effects(state, attacker: FighterState,
         if defender.confusion_turns <= 0:
             if not GEN.has_abilities or defender.ability != "Own Tempo":
                 defender.confusion_turns = random.randint(*GEN.confusion_turns)
+                _try_cure_confusion_berry(defender)
     if effect == "EFFECT_SWAGGER":
         state.apply_stat_change(defender, "atk", 2)
         if defender.confusion_turns <= 0:
             if not GEN.has_abilities or defender.ability != "Own Tempo":
                 defender.confusion_turns = random.randint(*GEN.confusion_turns)
+                _try_cure_confusion_berry(defender)
     if effect == "EFFECT_FLATTER":
         state.apply_stat_change(defender, "spa", 1)
         if defender.confusion_turns <= 0:
             if not GEN.has_abilities or defender.ability != "Own Tempo":
                 defender.confusion_turns = random.randint(*GEN.confusion_turns)
+                _try_cure_confusion_berry(defender)
 
     # ---- Spikes ----
     if effect == "EFFECT_SPIKES":

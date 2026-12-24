@@ -19,8 +19,16 @@ export async function loadMovePlanner() {
   if (!container) return;
 
   // Fetch party data to build species selector
-  const partyData = await api("/api/state");
-  const party = (partyData.party || []).filter(m => !m.is_egg);
+  let party = [];
+  try {
+    const dashData = await api("/api/dashboard");
+    if (dashData && !dashData.error && dashData.party) {
+      party = dashData.party.filter(m => !m.is_egg);
+    }
+  } catch (e) {
+    container.innerHTML = `<p class="text-dim">Error loading party: ${e.message}</p>`;
+    return;
+  }
   if (!party.length) {
     container.innerHTML = '<p class="text-dim">No party data available.</p>';
     return;

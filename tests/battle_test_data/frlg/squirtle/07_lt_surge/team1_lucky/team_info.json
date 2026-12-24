@@ -1,13 +1,12 @@
 {
   "boss_name": "Lt. Surge",
-  "boss_index": 6,
+  "boss_index": 0,
   "level_cap": 24,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "lucky",
   "team_id": 1,
   "seed": 11111,
-  "include_starter": true,
   "boss_team": [
     {
       "name": "Voltorb",
@@ -50,18 +49,21 @@
     }
   ],
   "trainer_items": [],
+  "ai_flags": 7,
   "party": [
     {
       "species": "Wartortle",
       "level": 24,
-      "nature": "Hasty",
+      "nature": "Serious",
+      "ability": "Torrent",
+      "item": "",
       "ivs": {
-        "HP": 24,
-        "Atk": 18,
-        "Def": 21,
-        "Spd": 20,
-        "SpA": 19,
-        "SpD": 15
+        "HP": 17,
+        "Atk": 22,
+        "Def": 19,
+        "Spd": 21,
+        "SpA": 16,
+        "SpD": 21
       },
       "evs": {
         "HP": 32,
@@ -71,28 +73,97 @@
         "SpA": 32,
         "SpD": 32
       },
-      "moves": [
-        "Water Pulse",
-        "Brick Break",
-        "Dig",
-        "Secret Power"
-      ],
-      "ability": "Torrent",
       "types": [
         "Water"
       ],
-      "item": null,
-      "filename": "01_Wartortle.pk3"
+      "moves": [
+        "Dig",
+        "Water Pulse",
+        "Brick Break",
+        "Secret Power"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Kadabra",
       "level": 24,
-      "nature": "Modest",
+      "nature": "Quiet",
+      "ability": "Synchronize",
+      "item": "",
+      "ivs": {
+        "HP": 22,
+        "Atk": 20,
+        "Def": 20,
+        "Spd": 22,
+        "SpA": 26,
+        "SpD": 25
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Psybeam",
+        "Reflect",
+        "Thief",
+        "Flash"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Alakazam",
+      "level": 24,
+      "nature": "Quiet",
+      "ability": "Synchronize",
+      "item": "",
       "ivs": {
         "HP": 19,
-        "Atk": 24,
-        "Def": 22,
-        "Spd": 26,
+        "Atk": 21,
+        "Def": 17,
+        "Spd": 22,
+        "SpA": 25,
+        "SpD": 25
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Psybeam",
+        "Reflect",
+        "Thief",
+        "Flash"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Weepinbell",
+      "level": 24,
+      "nature": "Serious",
+      "ability": "Chlorophyll",
+      "item": "",
+      "ivs": {
+        "HP": 16,
+        "Atk": 25,
+        "Def": 24,
+        "Spd": 23,
         "SpA": 25,
         "SpD": 21
       },
@@ -104,97 +175,32 @@
         "SpA": 32,
         "SpD": 32
       },
-      "moves": [
-        "Psybeam",
-        "Reflect",
-        "Thief",
-        "Attract"
-      ],
-      "ability": "Synchronize",
       "types": [
-        "Psychic"
+        "Grass",
+        "Poison"
       ],
-      "item": null,
-      "filename": "02_Kadabra.pk3"
-    },
-    {
-      "species": "Alakazam",
-      "level": 24,
-      "nature": "Modest",
-      "ivs": {
-        "HP": 25,
-        "Atk": 19,
-        "Def": 24,
-        "Spd": 26,
-        "SpA": 24,
-        "SpD": 18
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Psybeam",
-        "Reflect",
-        "Thief",
-        "Attract"
-      ],
-      "ability": "Synchronize",
-      "types": [
-        "Psychic"
-      ],
-      "item": null,
-      "filename": "03_Alakazam.pk3"
-    },
-    {
-      "species": "Weepinbell",
-      "level": 24,
-      "nature": "Serious",
-      "ivs": {
-        "HP": 20,
-        "Atk": 25,
-        "Def": 19,
-        "Spd": 27,
-        "SpA": 15,
-        "SpD": 20
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
       "moves": [
         "Sleep Powder",
         "Secret Power",
         "Stun Spore",
         "Acid"
       ],
-      "ability": "Chlorophyll",
-      "types": [
-        "Grass",
-        "Poison"
-      ],
-      "item": null,
-      "filename": "04_Weepinbell.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Ivysaur",
       "level": 24,
-      "nature": "Quiet",
+      "nature": "Timid",
+      "ability": "Overgrow",
+      "item": "",
       "ivs": {
-        "HP": 26,
-        "Atk": 15,
+        "HP": 25,
+        "Atk": 23,
         "Def": 19,
-        "Spd": 22,
-        "SpA": 29,
-        "SpD": 23
+        "Spd": 24,
+        "SpA": 20,
+        "SpD": 25
       },
       "evs": {
         "HP": 32,
@@ -204,31 +210,32 @@
         "SpA": 32,
         "SpD": 32
       },
-      "moves": [
-        "Leech Seed",
-        "Razor Leaf",
-        "Sleep Powder",
-        "Poisonpowder"
-      ],
-      "ability": "Overgrow",
       "types": [
         "Grass",
         "Poison"
       ],
-      "item": null,
-      "filename": "05_Ivysaur.pk3"
+      "moves": [
+        "Leech Seed",
+        "Razor Leaf",
+        "Sleep Powder",
+        "Poison Powder"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Charmeleon",
       "level": 24,
-      "nature": "Quiet",
+      "nature": "Modest",
+      "ability": "Blaze",
+      "item": "",
       "ivs": {
-        "HP": 16,
-        "Atk": 16,
-        "Def": 15,
-        "Spd": 27,
-        "SpA": 25,
-        "SpD": 24
+        "HP": 23,
+        "Atk": 21,
+        "Def": 16,
+        "Spd": 28,
+        "SpA": 30,
+        "SpD": 15
       },
       "evs": {
         "HP": 32,
@@ -238,35 +245,17 @@
         "SpA": 32,
         "SpD": 32
       },
-      "moves": [
-        "Brick Break",
-        "Ember",
-        "Dig",
-        "Secret Power"
-      ],
-      "ability": "Blaze",
       "types": [
         "Fire"
       ],
-      "item": null,
-      "filename": "06_Charmeleon.pk3"
+      "moves": [
+        "Dig",
+        "Ember",
+        "Brick Break",
+        "Secret Power"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Mankey",
-    "Route 2": "Pidgey",
-    "Viridian Forest": "Kakuna",
-    "Route 3": "Jigglypuff",
-    "Mt. Moon": "Paras",
-    "Route 4": "Mankey",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Abra",
-    "Route 25": "Abra",
-    "Route 5": "Pidgey",
-    "Route 6": "Pidgey",
-    "Route 11": "Ekans",
-    "Diglett's Cave": "Diglett"
-  }
+  ]
 }

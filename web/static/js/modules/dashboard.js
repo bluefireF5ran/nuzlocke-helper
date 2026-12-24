@@ -112,7 +112,7 @@ export async function loadDashboard() {
   renderLevelCap(data);
 
   // Run Summary
-  renderRunSummary(data);
+  await renderRunSummary(data);
 }
 
 function renderReadiness(checks) {
@@ -265,10 +265,10 @@ async function renderRunSummary(dashboardData) {
   grid.innerHTML = "";
 
   const party = dashboardData.party || [];
-  const pc = dashboardData.pc_box || [];
+  const pc = dashboardData.pc || [];
   const allMons = [...party, ...pc];
   const deaths = dashboardData.graveyard || [];
-  const badges = dashboardData.badge_count || 0;
+  const badges = dashboardData.badge_count || dashboardData.badges || 0;
 
   const avgLevel = allMons.length
     ? Math.round(allMons.reduce((s, m) => s + (m.level || 0), 0) / allMons.length)
@@ -277,25 +277,53 @@ async function renderRunSummary(dashboardData) {
     ? Math.round(deaths.reduce((s, d) => s + (d.level || 0), 0) / deaths.length)
     : 0;
 
-  const typeCounts = {};
-  allMons.forEach(m => {
-    (m.types || []).forEach(t => { typeCounts[t] = (typeCounts[t] || 0) + 1; });
-  });
-  const topType = Object.entries(typeCounts).sort((a, b) => b[1] - a[1])[0];
+  // Hardcore level cap compliance
+  const hardcore = dashboardData.hardcore || {};
+  const cap = dashboardData.boss_level_cap || hardcore.level_cap;
+  const overCap = hardcore.over_level_cap || [];
+  const capCompliance = overCap.length === 0;
+
+  // Route completion from tracker data
+  let routeInfo = null;
+  try {
+    const trackerData = await api("/api/tracker");
+    if (trackerData && !trackerData.error) {
+      const rs = trackerData.route_status || {};
+      const total = Object.keys(rs).length;
+      const caught = Object.values(rs).filter(r => r.status === "caught" || r.status === "claimed").length;
+      routeInfo = { caught, total };
+    }
+  } catch (e) { /* ignore */ }
+
+  // Team BST (average base stat total)
+  let avgBST = 0;
+  if (allMons.length) {
+    // Use party BST if available (from species data)
+    const bsts = party.map(m => m.bst || 0).filter(b => b > 0);
+    if (bsts.length) avgBST = Math.round(bsts.reduce((a, b) => a + b, 0) / bsts.length);
+  }
+
+  // Cycle deaths (deaths since last boss — from hardcore data)
+  const cycleDeaths = hardcore.boss_cycle_deaths ?? deaths.length;
 
   const stats = [
-    { label: "Badges", value: badges, cls: badges >= 8 ? "stat-good" : "" },
-    { label: "Alive Pokémon", value: allMons.length, cls: allMons.length >= 6 ? "stat-good" : allMons.length < 4 ? "stat-bad" : "stat-warn" },
-    { label: "Deaths", value: deaths.length, cls: deaths.length === 0 ? "stat-good" : deaths.length > 4 ? "stat-bad" : "stat-warn" },
-    { label: "Avg Level", value: avgLevel, cls: "" },
-    { label: "Avg Death Lv", value: deaths.length ? avgDeathLevel : "—", cls: "" },
-    { label: "Top Type", value: topType ? `${topType[0]} (${topType[1]})` : "—", cls: "" },
+    { label: "Badges", value: badges, icon: "🏅", cls: badges >= 8 ? "stat-good" : "" },
+    { label: "Current Boss", value: dashboardData.boss_name || "—", icon: "⚔", cls: "" },
+    { label: "Level Cap", value: cap || "—", icon: "📈", cls: "" },
+    { label: "Alive Pokémon", value: allMons.length, icon: "💚", cls: allMons.length >= 6 ? "stat-good" : allMons.length < 4 ? "stat-bad" : "stat-warn" },
+    { label: "Deaths", value: deaths.length, icon: "☠", cls: deaths.length === 0 ? "stat-good" : deaths.length > 4 ? "stat-bad" : "stat-warn" },
+    { label: "Cycle Deaths", value: cycleDeaths, icon: "💀", cls: cycleDeaths === 0 ? "stat-good" : cycleDeaths > 2 ? "stat-bad" : "stat-warn" },
+    { label: "HC Compliant", value: capCompliance ? "✅" : `⚠ ${overCap.length} over`, icon: "📏", cls: capCompliance ? "stat-good" : "stat-bad" },
+    { label: "Routes Caught", value: routeInfo ? `${routeInfo.caught}/${routeInfo.total}` : "—", icon: "🗺", cls: "" },
+    { label: "Avg Level", value: avgLevel, icon: "⬆", cls: "" },
+    { label: "Avg Death Lv", value: deaths.length ? avgDeathLevel : "—", icon: "📉", cls: "" },
+    { label: "Avg BST", value: avgBST || "—", icon: "📊", cls: "" },
   ];
 
   stats.forEach(s => {
     const el = document.createElement("div");
     el.className = `run-summary-stat ${s.cls}`;
-    el.innerHTML = `<div class="stat-value">${s.value}</div><div class="stat-label">${s.label}</div>`;
+    el.innerHTML = `<div class="stat-icon">${s.icon}</div><div class="stat-value">${s.value}</div><div class="stat-label">${s.label}</div>`;
     grid.append(el);
   });
 

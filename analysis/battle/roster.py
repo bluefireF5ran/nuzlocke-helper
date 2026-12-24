@@ -9,9 +9,11 @@ from bridge.smogon_bridge_client import (
     build_smogon_party, build_smogon_boss_team, call_smogon_bridge,
 )
 from analysis.battle.planner import find_best_plan
+from analysis.battle.planner.plan_helpers import get_available_stone_evolutions
 from analysis.battle.matchup import get_matchup, is_immune_to_boss, get_hp
 from analysis.battle.simulator import BattleSimulator
 from core.gen_mechanics import GEN
+from core.pokemon_data import SPECIES_DATA
 
 
 def _filter_pc_by_tier(pc_projected: list, boss_name: str) -> list:
@@ -31,8 +33,11 @@ def _filter_pc_by_tier(pc_projected: list, boss_name: str) -> list:
 
 
 def analyze_boss_fight(party: list, boss_name: str, boss_data: dict,
-                       player_starter: str = "", pc: list = None) -> BossFightResult:
-    """Full analysis of a boss fight using Smogon calc."""
+                       player_starter: str = "", pc: list = None,
+                       badge_count: int = 99) -> BossFightResult:
+    """Full analysis of a boss fight using Smogon calc.
+    badge_count: current badge count for gating item/strategy availability.
+    """
     level_cap = boss_data["level_cap"]
 
     smogon_party = build_smogon_party(party, level_cap)
@@ -49,6 +54,37 @@ def analyze_boss_fight(party: list, boss_name: str, boss_data: dict,
         return {"error": "No valid party Pokemon found"}
     if not smogon_boss:
         return {"error": "No boss Pokemon determined"}
+
+    # ── Virtual evolved mons from available evolution stones ──────────────
+    stone_evos = []
+    try:
+        stone_evos = get_available_stone_evolutions(party, badge_count=badge_count)
+    except Exception:
+        pass
+    for evo in stone_evos:
+        if not evo.get("safe"):
+            continue
+        base_sp = evo["mon_species"]
+        evolved_sp = evo["evolved_species"]
+        # Skip if the evolved form is already in the party
+        if any(p["species"] == evolved_sp for p in smogon_party):
+            continue
+        # Find the base mon in smogon_party to clone its stats
+        base_mon = next((p for p in smogon_party if p["species"] == base_sp), None)
+        if not base_mon:
+            continue
+        sp_data = SPECIES_DATA.get(evolved_sp)
+        if not sp_data:
+            continue
+        types = sp_data[0] if isinstance(sp_data[0], (list, tuple)) else [sp_data[0]]
+        virtual_mon = dict(base_mon)
+        virtual_mon["species"] = evolved_sp
+        virtual_mon["original"] = base_sp
+        virtual_mon["types"] = types
+        virtual_mon["evolved"] = True
+        virtual_mon["_stone_evo_from"] = base_sp
+        virtual_mon["_stone_name"] = evo["stone"]
+        smogon_party.append(virtual_mon)
 
     result = call_smogon_bridge({
         "mode": "batch",
@@ -72,8 +108,9 @@ def analyze_boss_fight(party: list, boss_name: str, boss_data: dict,
 
     is_doubles = bool(boss_data.get("doubles"))
     plan = find_best_plan(roster_party, smogon_boss, result,
-                          all_mons=smogon_party, doubles=is_doubles)
-    threats = find_status_threats(smogon_boss)
+                          all_mons=smogon_party, doubles=is_doubles,
+                          badge_count=badge_count, stone_evos=stone_evos)
+    threats = find_status_threats(smogon_boss, result.get("matchups"))
 
     # Reorder roster using best plan: lead first, then fight order, sacks last
     if plan:
@@ -267,8 +304,14 @@ def get_dangerous_status():
     sleep_range = f"{GEN.sleep_turns[0]}-{GEN.sleep_turns[1]} turns"
     para_pct = int(GEN.paralysis_skip_chance * 100)
     return {
-        "Self-Destruct": ("HIGH", "OHKO potential - suicide move"),
-        "Explosion": ("HIGH", "OHKO potential - suicide move, 2x Self-Destruct"),
+        "Self-Destruct": ("CRITICAL", "OHKO potential — suicide move"),
+        "Explosion": ("CRITICAL", "OHKO potential — suicide move, 2x damage of Self-Destruct"),
+        "Horn Drill": ("CRITICAL", "OHKO move (30% acc) — instant kill if target is slower"),
+        "Fissure": ("CRITICAL", "OHKO move (30% acc) — instant kill if target is slower"),
+        "Guillotine": ("CRITICAL", "OHKO move (30% acc) — instant kill if target is slower"),
+        "Sheer Cold": ("CRITICAL", "OHKO move (30% acc) — instant kill if target is slower"),
+        "Counter": ("HIGH", "Reflects 2x physical damage — use Special moves instead"),
+        "Mirror Coat": ("HIGH", "Reflects 2x special damage — use Physical moves instead"),
         "Hypnosis": ("HIGH", f"Sleep (60% acc, {sleep_range})"),
         "Sleep Powder": ("HIGH", f"Sleep (75% acc, {sleep_range})"),
         "Lovely Kiss": ("HIGH", f"Sleep (75% acc, {sleep_range})"),
@@ -291,17 +334,62 @@ def get_dangerous_status():
     }
 
 
-def find_status_threats(boss_team):
+def find_status_threats(boss_team, matchups=None):
     threats = []
     dangerous = get_dangerous_status()
     for boss in boss_team:
-        for move in boss.get("moves", []):
+        boss_moves = boss.get("moves", [])
+        for move in boss_moves:
             if move in dangerous:
                 priority, desc = dangerous[move]
-                threats.append({
+                entry = {
                     "boss": boss["species"],
                     "move": move,
                     "priority": priority,
                     "desc": desc,
-                })
+                }
+                # Explosion/Self-Destruct: check if it actually OHKOs any party mon
+                if move in ("Self-Destruct", "Explosion") and matchups:
+                    ohko_mons = _check_explosion_ohko(
+                        boss, move, matchups)
+                    if ohko_mons:
+                        entry["priority"] = "CRITICAL"
+                        entry["ohko_targets"] = ohko_mons
+                        entry["desc"] = (
+                            f"OHKO potential — can kill "
+                            f"{', '.join(ohko_mons[:3])}"
+                            f"{' and others' if len(ohko_mons) > 3 else ''}"
+                            f" in one hit"
+                        )
+                threats.append(entry)
     return threats
+
+
+def _check_explosion_ohko(boss, move_name, matchups):
+    """Check which party mons get OHKO'd by boss's Explosion/Self-Destruct.
+
+    Returns list of species names that would die from the move.
+    """
+    boss_species = boss["species"]
+    boss_level = boss.get("level", 50)
+    boss_key = f"{boss_species}_Lv{boss_level}"
+    ohko_targets = []
+
+    for player_species, player_matchups in matchups.items():
+        mu = player_matchups.get(boss_key)
+        if not mu:
+            continue
+        player_hp = mu.get("player_hp", 0)
+        if player_hp <= 0:
+            continue
+        # Find the Explosion/Self-Destruct damage in incoming moves
+        for inc in mu.get("incoming", []):
+            if inc.get("error"):
+                continue
+            if inc.get("move") == move_name:
+                dmg_max = inc.get("damage_range", [0, 0])[1]
+                if dmg_max >= player_hp:
+                    ohko_targets.append(player_species)
+                break  # Only one entry per move
+
+    return ohko_targets

@@ -1,6 +1,7 @@
 /* ── Boss Preview ────────────────────────────────────────────────── */
 .boss-preview-card {
   border-left: 4px solid var(--accent);
+  background: linear-gradient(135deg, var(--bg-card) 0%, rgba(230,57,70,0.05) 100%);
 }
 .boss-preview-card h2 { color: var(--accent); }
 
@@ -66,6 +67,11 @@
   font-family: var(--font-pixel); font-size: 12px;
   padding: 4px 10px; border-radius: 6px; white-space: nowrap;
   text-align: center;
+  animation: verdictPulse 2.5s ease-in-out infinite;
+}
+@keyframes verdictPulse {
+  0%, 100% { box-shadow: 0 0 0 0 transparent; }
+  50% { box-shadow: 0 0 12px 2px rgba(255,255,255,0.1); }
 }
 .verdict-text.deathless { background: var(--safe); color: #fff; }
 .verdict-text.winnable  { background: var(--risky); color: #1a1a2e; }
@@ -145,6 +151,11 @@
   border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.plan-card:hover {
+  border-color: rgba(255,255,255,0.08);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
 }
 .plan-header {
   display: flex; align-items: center; justify-content: space-between;
@@ -164,11 +175,12 @@
 .plan-safety {
   font-size: 11px; font-weight: 700; padding: 3px 10px;
   border-radius: 4px;
+  transition: box-shadow 0.2s;
 }
-.plan-safety.safe    { background: var(--safe); color: #fff; }
-.plan-safety.risky   { background: var(--risky); color: #1a1a2e; }
-.plan-safety.deaths  { background: var(--danger); color: #fff; }
-.plan-safety.crit    { background: var(--crit); color: #1a1a2e; }
+.plan-safety.safe    { background: var(--safe); color: #fff; box-shadow: 0 0 8px rgba(42,157,143,0.3); }
+.plan-safety.risky   { background: var(--risky); color: #1a1a2e; box-shadow: 0 0 8px rgba(244,162,97,0.3); }
+.plan-safety.deaths  { background: var(--danger); color: #fff; box-shadow: 0 0 8px rgba(230,57,70,0.3); }
+.plan-safety.crit    { background: var(--crit); color: #1a1a2e; box-shadow: 0 0 8px rgba(233,196,106,0.3); }
 .plan-steps {
   padding: 12px 16px;
 }
@@ -223,6 +235,10 @@
 .step-marker.crit { background: var(--crit); color: #1a1a2e; }
 .step-marker.death { background: var(--danger); color: #fff; }
 .step-marker.immune { background: var(--safe); color: #fff; }
+.step-marker.recovery { background: #e67e22; color: #fff; }
+.step-marker.confusion { background: #9b59b6; color: #fff; }
+.step-marker.berry { background: #2d6a4f; color: #95d5b2; }
+.step-marker.free-turn { background: #1b4332; color: #74c69d; }
 
 /* Transition rows (defeat / send-out) */
 .step-transition {
@@ -342,6 +358,10 @@
   border-radius: 4px;
   font-size: 11px;
   font-weight: 600;
+  transition: transform 0.15s;
+}
+.mini-cov-chip:hover {
+  transform: scale(1.05);
 }
 .mini-cov-chip.covered { background: rgba(42,157,143,0.15); color: var(--safe); }
 .mini-cov-chip.gap     { background: rgba(230,57,70,0.15); color: var(--danger); }
@@ -557,6 +577,10 @@
   border-radius: 12px;
   font-size: 12px;
   line-height: 1.4;
+  transition: transform 0.15s;
+}
+.key-factor:hover {
+  transform: translateY(-1px);
 }
 .key-factor.positive {
   background: rgba(42,157,143,0.15);
@@ -829,10 +853,12 @@
   display: flex;
   gap: 10px;
   align-items: flex-start;
-  transition: border-color 0.2s;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
 }
 .counter-pick-card:hover {
   border-color: var(--accent);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+  transform: translateY(-1px);
 }
 .counter-pick-sprite {
   width: 48px;
@@ -994,4 +1020,96 @@
   height: 10px;
   border-radius: 5px;
   background: linear-gradient(to right, #2a9d8f, #98d8d8, #f5f5f5, #f4a261, #e63946);
+}
+
+/* ── Boss Synergy — Simplified ─────────────────────────────────── */
+.synergy-main-block {
+  padding: 12px;
+  background: rgba(230,57,70,0.08);
+  border-radius: 8px;
+  border: 1px solid rgba(230,57,70,0.2);
+}
+.synergy-section-title {
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: var(--text-dim);
+}
+.synergy-tag.synergy-weakness {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid;
+  margin: 2px;
+  background: rgba(230,57,70,0.1);
+}
+.synergy-extras {
+  margin-top: 8px;
+}
+.synergy-extras-toggle {
+  cursor: pointer;
+  font-size: 11px;
+  color: var(--accent);
+  padding: 4px 0;
+  user-select: none;
+}
+.synergy-extras-toggle:hover {
+  color: var(--text);
+}
+.synergy-extras-body {
+  padding-top: 8px;
+}
+.synergy-score-bar {
+  position: relative;
+  height: 24px;
+  background: var(--bg);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.synergy-score-fill {
+  height: 100%;
+  border-radius: 12px;
+  transition: width 0.5s ease;
+}
+.synergy-score-label {
+  position: absolute;
+  right: 10px;
+  top: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* ── AI Prediction Collapsible ──────────────────────────────────── */
+.mc-prediction-section {
+  margin-top: 12px;
+}
+.mc-prediction-section summary.mc-prediction-title {
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-dim);
+  padding: 6px 0;
+  list-style: none;
+  user-select: none;
+}
+.mc-prediction-section summary.mc-prediction-title::-webkit-details-marker { display: none; }
+.mc-prediction-section summary.mc-prediction-title::before {
+  content: "▸ ";
+  transition: transform 0.2s;
+}
+.mc-prediction-section[open] summary.mc-prediction-title::before {
+  content: "▾ ";
+}
+.mc-prediction-bar-wrap {
+  padding-top: 4px;
+}
+
+/* ── Advanced Plans Note ─────────────────────────────────────────── */
+.advanced-plans-note {
+  padding: 8px 12px;
+  background: var(--bg-card-alt);
+  border-radius: 6px;
+  margin-top: 8px;
 }

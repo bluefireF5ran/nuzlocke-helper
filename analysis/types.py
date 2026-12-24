@@ -134,3 +134,19 @@ class CaptureResult(TypedDict):
     status_options: list[dict]
     catch_table: list[dict]
     speed_tiers: list[dict]
+
+
+# ── context.py (cross-section enrichment) ────────────────────────
+
+class BossRelevanceTag(TypedDict):
+    boss: str
+    relevance: str          # "counter" | "resist" | "neutral"
+    fills_coverage_gap: bool
+
+
+class RouteEnrichment(TypedDict):
+    boss_tags: list[BossRelevanceTag]
+    best_boss: NotRequired[str]
+    best_relevance: str
+    fills_gaps: list[str]
+    gap_filling_species: list[dict]

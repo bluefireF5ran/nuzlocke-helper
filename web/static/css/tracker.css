@@ -53,12 +53,13 @@
   border-radius: 8px;
   border-left: 4px solid var(--border);
   display: flex; flex-direction: column;
-  transition: border-color 0.15s, box-shadow 0.15s;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
   overflow: hidden;
 }
 .tracker-card:hover {
   border-color: var(--accent);
-  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+  transform: translateY(-1px);
 }
 .tracker-card-open    { border-left-color: var(--accent2); }
 .tracker-card-caught  { border-left-color: var(--safe); }
@@ -175,11 +176,12 @@
   border-left: 4px solid var(--accent2);
   padding: 10px 14px;
   display: flex; gap: 10px;
-  transition: border-color 0.15s, box-shadow 0.15s;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
 }
 .suggestion-card:hover {
   border-color: var(--accent);
-  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+  transform: translateY(-1px);
 }
 .suggestion-card.high { border-left-color: var(--safe); }
 .suggestion-card.locked {
@@ -563,4 +565,135 @@
   min-width: 30px;
   text-align: right;
   font-weight: 600;
+}
+
+/* ── Cross-section enrichment: Boss relevance tags (I1) ─────────── */
+.boss-relevance-tags {
+  display: flex; flex-wrap: wrap; gap: 3px;
+  margin-top: 5px;
+}
+.boss-relevance-tag {
+  display: inline-flex; align-items: center; gap: 3px;
+  font-size: 9px; padding: 2px 7px;
+  border-radius: 6px; font-weight: 700;
+  letter-spacing: 0.3px;
+  transition: all 0.15s;
+}
+.boss-relevance-tag:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.15);
+}
+.boss-relevance-tag.boss-tag-counter {
+  background: linear-gradient(135deg, rgba(244, 67, 54, 0.2), rgba(244, 67, 54, 0.1));
+  color: #ff6b6b;
+  border: 1px solid rgba(244, 67, 54, 0.45);
+  text-shadow: 0 0 8px rgba(244, 67, 54, 0.3);
+}
+.boss-relevance-tag.boss-tag-counter::before {
+  content: "⚔";
+  font-size: 8px;
+}
+.boss-relevance-tag.boss-tag-resist {
+  background: linear-gradient(135deg, rgba(255, 152, 0, 0.18), rgba(255, 152, 0, 0.08));
+  color: #ffb74d;
+  border: 1px solid rgba(255, 152, 0, 0.35);
+}
+.boss-relevance-tag.boss-tag-resist::before {
+  content: "🛡";
+  font-size: 8px;
+}
+
+/* Counter pulse for the highest-relevance card in each boss group */
+.tracker-card-open .boss-relevance-tag.boss-tag-counter:first-child {
+  animation: counter-pulse 3s ease-in-out infinite;
+}
+@keyframes counter-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(244, 67, 54, 0); }
+  50%      { box-shadow: 0 0 8px 2px rgba(244, 67, 54, 0.2); }
+}
+
+/* Tracker cards with boss relevance get a subtle left-border glow */
+.tracker-card-open[data-relevance="counter"] {
+  border-left-color: #f44336;
+  box-shadow: inset 3px 0 8px -4px rgba(244, 67, 54, 0.2);
+}
+.tracker-card-open[data-relevance="resist"] {
+  border-left-color: #ff9800;
+  box-shadow: inset 3px 0 8px -4px rgba(255, 152, 0, 0.15);
+}
+
+/* ── Cross-section enrichment: Coverage gap chips (I2) ──────────── */
+.coverage-gap-tags {
+  display: flex; flex-wrap: wrap; gap: 3px;
+  margin-top: 4px;
+}
+.coverage-gap-chip {
+  display: inline-block; font-size: 9px; padding: 2px 8px;
+  border-radius: 10px; font-weight: 700;
+  background: var(--gap-bg, rgba(78, 205, 196, 0.12));
+  color: var(--gap-color, #4ecdc4);
+  border: 1px solid var(--gap-border, rgba(78, 205, 196, 0.3));
+  transition: all 0.15s;
+}
+.coverage-gap-chip:hover {
+  filter: brightness(1.2);
+  transform: translateY(-1px);
+}
+
+/* Type-colored coverage gap chips — override the default teal */
+.coverage-gap-chip[data-type="Fire"]     { --gap-bg: rgba(240,128,48,0.15); --gap-color: #f08030; --gap-border: rgba(240,128,48,0.4); }
+.coverage-gap-chip[data-type="Water"]    { --gap-bg: rgba(104,144,240,0.15); --gap-color: #6890f0; --gap-border: rgba(104,144,240,0.4); }
+.coverage-gap-chip[data-type="Electric"] { --gap-bg: rgba(248,208,48,0.18); --gap-color: #f8d030; --gap-border: rgba(248,208,48,0.4); }
+.coverage-gap-chip[data-type="Grass"]    { --gap-bg: rgba(120,200,80,0.15); --gap-color: #78c850; --gap-border: rgba(120,200,80,0.4); }
+.coverage-gap-chip[data-type="Ice"]      { --gap-bg: rgba(152,216,216,0.18); --gap-color: #98d8d8; --gap-border: rgba(152,216,216,0.4); }
+.coverage-gap-chip[data-type="Fighting"] { --gap-bg: rgba(192,48,40,0.15); --gap-color: #e05550; --gap-border: rgba(192,48,40,0.4); }
+.coverage-gap-chip[data-type="Poison"]   { --gap-bg: rgba(160,64,160,0.15); --gap-color: #c070c0; --gap-border: rgba(160,64,160,0.4); }
+.coverage-gap-chip[data-type="Ground"]   { --gap-bg: rgba(224,192,104,0.18); --gap-color: #e0c068; --gap-border: rgba(224,192,104,0.4); }
+.coverage-gap-chip[data-type="Flying"]   { --gap-bg: rgba(168,144,240,0.15); --gap-color: #a890f0; --gap-border: rgba(168,144,240,0.4); }
+.coverage-gap-chip[data-type="Psychic"]  { --gap-bg: rgba(248,88,136,0.15); --gap-color: #f85888; --gap-border: rgba(248,88,136,0.4); }
+.coverage-gap-chip[data-type="Bug"]      { --gap-bg: rgba(168,184,32,0.15); --gap-color: #a8b820; --gap-border: rgba(168,184,32,0.4); }
+.coverage-gap-chip[data-type="Rock"]     { --gap-bg: rgba(184,160,56,0.18); --gap-color: #b8a038; --gap-border: rgba(184,160,56,0.4); }
+.coverage-gap-chip[data-type="Ghost"]    { --gap-bg: rgba(112,88,152,0.18); --gap-color: #9880c0; --gap-border: rgba(112,88,152,0.4); }
+.coverage-gap-chip[data-type="Dragon"]   { --gap-bg: rgba(112,56,248,0.15); --gap-color: #8868f8; --gap-border: rgba(112,56,248,0.4); }
+.coverage-gap-chip[data-type="Dark"]     { --gap-bg: rgba(112,88,72,0.18); --gap-color: #a08070; --gap-border: rgba(112,88,72,0.4); }
+.coverage-gap-chip[data-type="Steel"]    { --gap-bg: rgba(184,184,208,0.18); --gap-color: #b8b8d0; --gap-border: rgba(184,184,208,0.4); }
+.coverage-gap-chip[data-type="Normal"]   { --gap-bg: rgba(168,168,120,0.15); --gap-color: #c8c890; --gap-border: rgba(168,168,120,0.4); }
+
+/* ── Suggestion card enrichment ─────────────────────────────────── */
+.suggestion-enrichment {
+  display: flex; flex-wrap: wrap; gap: 4px;
+  margin-top: 4px;
+}
+.suggestion-boss-tag {
+  display: inline-flex; align-items: center; gap: 2px;
+  font-size: 9px; padding: 2px 6px;
+  border-radius: 6px; font-weight: 700;
+}
+.suggestion-boss-counter {
+  background: linear-gradient(135deg, rgba(244, 67, 54, 0.2), rgba(244, 67, 54, 0.08));
+  color: #ff6b6b;
+  border: 1px solid rgba(244, 67, 54, 0.3);
+}
+.suggestion-boss-resist {
+  background: linear-gradient(135deg, rgba(255, 152, 0, 0.18), rgba(255, 152, 0, 0.06));
+  color: #ffb74d;
+  border: 1px solid rgba(255, 152, 0, 0.25);
+}
+.suggestion-gap-badge {
+  display: inline-block; font-size: 9px; padding: 2px 6px;
+  border-radius: 6px; font-weight: 700;
+  background: rgba(78, 205, 196, 0.15); color: #4ecdc4;
+  border: 1px solid rgba(78, 205, 196, 0.3);
+}
+
+/* ── Deep encounter coverage gap pills ──────────────────────────── */
+.coverage-gap-pill {
+  display: inline-block; font-size: 9px; padding: 2px 7px;
+  border-radius: 10px; font-weight: 700;
+  background: rgba(78, 205, 196, 0.18); color: #4ecdc4;
+  border: 1px solid rgba(78, 205, 196, 0.35);
+  transition: all 0.15s;
+}
+.coverage-gap-pill:hover {
+  filter: brightness(1.2);
 }

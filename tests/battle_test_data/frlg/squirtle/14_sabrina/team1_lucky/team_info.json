@@ -1,13 +1,12 @@
 {
   "boss_name": "Sabrina",
-  "boss_index": 13,
+  "boss_index": 0,
   "level_cap": 43,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "lucky",
   "team_id": 1,
   "seed": 11111,
-  "include_starter": true,
   "boss_team": [
     {
       "name": "Kadabra",
@@ -67,18 +66,21 @@
     "Hyper Potion",
     "Hyper Potion"
   ],
+  "ai_flags": 7,
   "party": [
     {
       "species": "Blastoise",
       "level": 43,
-      "nature": "Docile",
+      "nature": "Hasty",
+      "ability": "Torrent",
+      "item": "",
       "ivs": {
-        "HP": 19,
-        "Atk": 19,
-        "Def": 25,
-        "Spd": 28,
-        "SpA": 20,
-        "SpD": 16
+        "HP": 16,
+        "Atk": 25,
+        "Def": 24,
+        "Spd": 30,
+        "SpA": 25,
+        "SpD": 24
       },
       "evs": {
         "HP": 58,
@@ -88,62 +90,30 @@
         "SpA": 57,
         "SpD": 57
       },
+      "types": [
+        "Water"
+      ],
       "moves": [
         "Toxic",
         "Surf",
         "Ice Beam",
         "Frustration"
       ],
-      "ability": "Torrent",
-      "types": [
-        "Water"
-      ],
-      "item": null,
-      "filename": "01_Blastoise.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Clefable",
       "level": 43,
-      "nature": "Docile",
+      "nature": "Hardy",
+      "ability": "Cute Charm",
+      "item": "",
       "ivs": {
         "HP": 23,
-        "Atk": 18,
-        "Def": 23,
-        "Spd": 26,
-        "SpA": 22,
-        "SpD": 18
-      },
-      "evs": {
-        "HP": 58,
-        "Atk": 58,
-        "Def": 57,
-        "Spd": 57,
-        "SpA": 57,
-        "SpD": 57
-      },
-      "moves": [
-        "Encore",
-        "Flamethrower",
-        "Psychic",
-        "Frustration"
-      ],
-      "ability": "Cute Charm",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "02_Clefable.pk3"
-    },
-    {
-      "species": "Hypno",
-      "level": 43,
-      "nature": "Serious",
-      "ivs": {
-        "HP": 26,
         "Atk": 23,
-        "Def": 21,
+        "Def": 16,
         "Spd": 28,
-        "SpA": 23,
+        "SpA": 25,
         "SpD": 15
       },
       "evs": {
@@ -154,30 +124,65 @@
         "SpA": 57,
         "SpD": 57
       },
+      "types": [
+        "Normal"
+      ],
+      "moves": [
+        "Encore",
+        "Flamethrower",
+        "Psychic",
+        "Frustration"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Hypno",
+      "level": 43,
+      "nature": "Docile",
+      "ability": "Insomnia",
+      "item": "",
+      "ivs": {
+        "HP": 22,
+        "Atk": 15,
+        "Def": 18,
+        "Spd": 22,
+        "SpA": 20,
+        "SpD": 21
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "types": [
+        "Psychic"
+      ],
       "moves": [
         "Shadow Ball",
         "Psychic",
         "Frustration",
         "Thief"
       ],
-      "ability": "Insomnia",
-      "types": [
-        "Psychic"
-      ],
-      "item": null,
-      "filename": "03_Hypno.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Exeggutor",
       "level": 43,
-      "nature": "Timid",
+      "nature": "Modest",
+      "ability": "Chlorophyll",
+      "item": "",
       "ivs": {
-        "HP": 27,
-        "Atk": 19,
-        "Def": 19,
-        "Spd": 17,
-        "SpA": 25,
-        "SpD": 20
+        "HP": 22,
+        "Atk": 18,
+        "Def": 15,
+        "Spd": 25,
+        "SpA": 27,
+        "SpD": 19
       },
       "evs": {
         "HP": 58,
@@ -187,31 +192,32 @@
         "SpA": 57,
         "SpD": 57
       },
-      "moves": [
-        "Psychic",
-        "Solarbeam",
-        "Thief",
-        "Light Screen"
-      ],
-      "ability": "Chlorophyll",
       "types": [
         "Grass",
         "Psychic"
       ],
-      "item": null,
-      "filename": "04_Exeggutor.pk3"
+      "moves": [
+        "Psychic",
+        "Solar Beam",
+        "Thief",
+        "Light Screen"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Flareon",
       "level": 43,
-      "nature": "Adamant",
+      "nature": "Lonely",
+      "ability": "Flash Fire",
+      "item": "",
       "ivs": {
-        "HP": 26,
+        "HP": 23,
         "Atk": 23,
-        "Def": 17,
-        "Spd": 17,
-        "SpA": 22,
-        "SpD": 20
+        "Def": 24,
+        "Spd": 27,
+        "SpA": 23,
+        "SpD": 24
       },
       "evs": {
         "HP": 58,
@@ -221,30 +227,31 @@
         "SpA": 57,
         "SpD": 57
       },
+      "types": [
+        "Fire"
+      ],
       "moves": [
         "Shadow Ball",
         "Flamethrower",
         "Bite",
-        "Frustration"
+        "Return"
       ],
-      "ability": "Flash Fire",
-      "types": [
-        "Fire"
-      ],
-      "item": null,
-      "filename": "05_Flareon.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Gyarados",
       "level": 43,
       "nature": "Jolly",
+      "ability": "Intimidate",
+      "item": "",
       "ivs": {
-        "HP": 27,
-        "Atk": 25,
-        "Def": 24,
-        "Spd": 22,
-        "SpA": 19,
-        "SpD": 20
+        "HP": 26,
+        "Atk": 29,
+        "Def": 25,
+        "Spd": 29,
+        "SpA": 24,
+        "SpD": 24
       },
       "evs": {
         "HP": 58,
@@ -254,69 +261,18 @@
         "SpA": 57,
         "SpD": 57
       },
+      "types": [
+        "Water",
+        "Flying"
+      ],
       "moves": [
         "Frustration",
         "Toxic",
         "Bite",
         "Flamethrower"
       ],
-      "ability": "Intimidate",
-      "types": [
-        "Water",
-        "Flying"
-      ],
-      "item": null,
-      "filename": "06_Gyarados.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Mankey",
-    "Route 2": "Pidgey",
-    "Viridian Forest": "Kakuna",
-    "Route 3": "Jigglypuff",
-    "Mt. Moon": "Paras",
-    "Route 4": "Mankey",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Abra",
-    "Route 25": "Abra",
-    "Route 5": "Pidgey",
-    "Route 6": "Pidgey",
-    "Route 11": "Ekans",
-    "Diglett's Cave": "Diglett",
-    "Route 9": "Rattata",
-    "Route 10": "Voltorb",
-    "Rock Tunnel": "Mankey",
-    "Route 7": "Growlithe",
-    "Route 8": "Pidgey",
-    "Celadon Mansion": "Eevee",
-    "Route 16": "Raticate",
-    "Route 16 (static)": "Snorlax",
-    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
-    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
-    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
-    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
-    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
-    "Pokemon Tower": "Gastly",
-    "Route 12": "Gloom",
-    "Route 12 (static)": "Snorlax",
-    "Route 13": "Pidgey",
-    "Route 14": "Oddish",
-    "Route 15": "Pidgeotto",
-    "Safari Zone": "Paras",
-    "Route 17": "Raticate",
-    "Route 18": "Raticate",
-    "Route 19": "Tentacool",
-    "Gift: Silph Co. 7F (gift)": "Lapras",
-    "Route 20": "Tentacool",
-    "Seafoam Islands": "Golbat",
-    "Seafoam Islands (static)": "Articuno",
-    "Route 21": "Tangela",
-    "Power Plant": "Voltorb",
-    "Power Plant (static)": "Zapdos",
-    "Pokemon Mansion": "Growlithe",
-    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
-    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl"
-  }
+  ]
 }

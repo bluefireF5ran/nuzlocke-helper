@@ -2,7 +2,7 @@
 
 Prefers PKHeX.Bridge (published .exe on Windows, .dll via dotnet on Linux)
 for accuracy (correct item names, met locations, badge names per game).
-Supports Gen 2 (Crystal) and Gen 3 (FRLG/RSE).
+Supports Gen 2-5 (Crystal, FRLG/RSE, DP/Pt/HGSS, BW/B2W2).
 Falls back to the Python parser (Gen 2 or Gen 3) if PKHeX bridge unavailable.
 """
 import logging
@@ -13,6 +13,9 @@ log = logging.getLogger(__name__)
 
 _gen3_parser = Gen3SaveParser()
 
+_GEN4_GAMES = ("dp", "platinum", "hgss")
+_GEN5_GAMES = ("bw", "b2w2")
+
 
 def read_save(sav_path, game_id=None):
     """Read and parse the save file, returning structured game state.
@@ -20,7 +23,7 @@ def read_save(sav_path, game_id=None):
     game_id: optional game identifier (e.g. 'crystal', 'frlg') to help
              route to the correct parser when PKHeX bridge is unavailable.
     """
-    # Try PKHeX bridge first (handles Gen 2 + Gen 3 with proper string tables)
+    # Try PKHeX bridge first (handles Gen 2-5 with proper string tables)
     try:
         from bridge.pkhex_bridge import read_save_pkhex
         return read_save_pkhex(sav_path)
@@ -34,6 +37,14 @@ def read_save(sav_path, game_id=None):
         from core.save.gen2 import Gen2SaveParser
         gen2_parser = Gen2SaveParser()
         return gen2_parser.read_save(sav_path)
+
+    # Gen 4/5 require PKHeX bridge (no Python parser available)
+    if game_id and (game_id in _GEN4_GAMES or game_id in _GEN5_GAMES):
+        raise RuntimeError(
+            f"Gen {'4' if game_id in _GEN4_GAMES else '5'} save parsing requires "
+            f"PKHeX Bridge. Build it: cd repos/PKHeX-source/PKHeX.Bridge && "
+            f"dotnet publish -c Release"
+        )
 
     # Fallback: Python Gen3 binary parser
     return _gen3_parser.read_save(sav_path)

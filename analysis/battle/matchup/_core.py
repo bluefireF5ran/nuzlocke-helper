@@ -4,13 +4,59 @@ Core combat math: AI simulation, damage prediction, and readiness checks.
 All functions operate on Smogon bridge matchup dicts.
 """
 
+import json
 import math
+import os
 
 from core.game_data import (
     MOVE_EFFECTS, MULTI_TURN_MOVES,
     get_move_info, get_move_category, stat_stage_mult,
 )
 from core.gen_mechanics import GEN
+
+
+# ── Move effects DB (lazy-loaded from data/move_effects.json) ────────────────
+_MOVE_EFFECTS_DB: dict = {}
+
+
+def _ensure_effects_db():
+    global _MOVE_EFFECTS_DB
+    if _MOVE_EFFECTS_DB:
+        return
+    path = os.path.join(os.path.dirname(__file__), "..", "..", "..", "data", "move_effects.json")
+    path = os.path.normpath(path)
+    if os.path.exists(path):
+        with open(path) as f:
+            _MOVE_EFFECTS_DB.update(json.load(f).get("moves", {}))
+
+
+def _move_secondary_stat_drop(move_name: str):
+    """Return (stat, probability) if a damaging move has a stat-lowering secondary.
+
+    Returns None if the move has no stat-lowering secondary.
+    stat is one of: 'def', 'spd', 'atk', 'spa', 'spe'.
+    """
+    _ensure_effects_db()
+    entry = _MOVE_EFFECTS_DB.get(move_name)
+    if not entry:
+        return None
+    effect = entry.get("effect", "")
+    sec = entry.get("secondary_chance", 0)
+    if sec <= 0:
+        return None
+    # Map effect constants to stat names
+    _STAT_DROP_EFFECTS = {
+        "EFFECT_ATTACK_DOWN_HIT": "atk",
+        "EFFECT_DEFENSE_DOWN_HIT": "def",
+        "EFFECT_SPECIAL_ATTACK_DOWN_HIT": "spa",
+        "EFFECT_SPECIAL_DEFENSE_DOWN_HIT": "spd",
+        "EFFECT_SPECIAL_DEFENSE_DOWN_HIT_2": "spd",
+        "EFFECT_SPEED_DOWN_HIT": "spe",
+    }
+    stat = _STAT_DROP_EFFECTS.get(effect)
+    if stat:
+        return (stat, sec / 100.0)
+    return None
 
 
 def get_matchup(matchups, player_species, boss_species, boss_level):
@@ -32,13 +78,24 @@ def is_immune_to_boss(matchup):
     return True
 
 
-def adjusted_boss_dmg(base_dmg, is_physical, boss_stages, has_screen):
+def adjusted_boss_dmg(base_dmg, is_physical, boss_stages, has_screen,
+                      player_def_stage=0):
+    """Calculate boss damage adjusted for boss atk stages, screens, and player def drops.
+
+    player_def_stage: player's defense stat stage (0 = neutral, negative = dropped).
+    Damage scales inversely with defense: lower def = more damage.
+    """
     boost_key = "atk" if is_physical else "spa"
     mult = stat_stage_mult(boss_stages.get(boost_key, 0))
     dmg = int(base_dmg * mult)
     scr_key = "physical" if is_physical else "special"
     if has_screen.get(scr_key, False):
         dmg = max(1, dmg // 2)
+    # Player defense drop: damage increases as defense drops
+    if player_def_stage != 0:
+        def_mult = stat_stage_mult(player_def_stage)
+        if def_mult > 0:
+            dmg = max(1, int(dmg / def_mult))
     return max(1, dmg) if base_dmg > 0 else 0
 
 
@@ -100,11 +157,16 @@ def ai_simulate(m, incoming, combat_hp, worst_case, boss_types=None):
             is_phys = True
             if minfo:
                 is_phys = (get_move_category(minfo[0], mname) == "Physical")
-            dmg_moves.append({
+            dm_entry = {
                 "name": mname, "min": dmg[0], "max": dmg[1],
                 "physical": is_phys,
                 "multi_turn": mname in MULTI_TURN_MOVES,
-            })
+            }
+            # Annotate with stat-lowering secondary (e.g., Crunch lowers Sp.Def)
+            stat_drop = _move_secondary_stat_drop(mname)
+            if stat_drop:
+                dm_entry["stat_drop"] = stat_drop  # (stat_name, probability)
+            dmg_moves.append(dm_entry)
         else:
             effect = MOVE_EFFECTS.get(mname)
             if effect:
@@ -135,13 +197,28 @@ def ai_simulate(m, incoming, combat_hp, worst_case, boss_types=None):
     p_hp = combat_hp
     b_hp = boss_hp_max
     boss_stages = {"atk": 0, "spa": 0, "def": 0, "spd": 0}
+    player_stages = {"def": 0.0, "spd": 0.0, "atk": 0.0, "spa": 0.0}
     has_screen_state = {"physical": False, "special": False}
     total_dmg = 0
     status_inflicted = False
     heal_count = 0
-    max_heals = 1
+    max_heals = 2 if heals else 0
     turn = 0
     seeded = False
+
+    def _player_def_stage(is_phys):
+        """Get current player defense stage for boss damage calc."""
+        if is_phys:
+            return int(player_stages["def"])
+        return int(player_stages["spd"])
+
+    def _apply_stat_drops(dm):
+        """Apply expected stat drops from a boss damaging move."""
+        stat_drop = dm.get("stat_drop")
+        if not stat_drop:
+            return
+        stat, prob = stat_drop
+        player_stages[stat] = max(-6, player_stages[stat] - prob)
 
     while b_hp > 0 and p_hp > 0 and turn < 50:
         turn += 1
@@ -152,7 +229,8 @@ def ai_simulate(m, incoming, combat_hp, worst_case, boss_types=None):
             for dm in dmg_moves:
                 boosted = adjusted_boss_dmg(
                     dm[("max" if worst_case else "min")],
-                    dm["physical"], boss_stages, has_screen_state)
+                    dm["physical"], boss_stages, has_screen_state,
+                    _player_def_stage(dm["physical"]))
                 if boosted > best_atk:
                     best_atk = boosted
             total_dmg += best_atk
@@ -173,7 +251,8 @@ def ai_simulate(m, incoming, combat_hp, worst_case, boss_types=None):
         non_multi_ko = False
         for dm in dmg_moves:
             boosted_max = adjusted_boss_dmg(dm["max" if worst_case else "min"],
-                                            dm["physical"], boss_stages, has_screen_state)
+                                            dm["physical"], boss_stages, has_screen_state,
+                                            _player_def_stage(dm["physical"]))
             if boosted_max >= p_hp:
                 if dm["multi_turn"]:
                     if boosted_max > best_ko_dmg and not non_multi_ko:
@@ -204,9 +283,11 @@ def ai_simulate(m, incoming, combat_hp, worst_case, boss_types=None):
                     for dm in dmg_moves:
                         boosted = adjusted_boss_dmg(
                             dm[("max" if worst_case else "min")],
-                            dm["physical"], boss_stages, has_screen_state)
+                            dm["physical"], boss_stages, has_screen_state,
+                            _player_def_stage(dm["physical"]))
                         if boosted > best_atk:
                             best_atk = boosted
+                        _apply_stat_drops(dm)
                     total_dmg += best_atk
                     p_hp -= best_atk
 
@@ -249,14 +330,19 @@ def ai_simulate(m, incoming, combat_hp, worst_case, boss_types=None):
 
             if not used_non_attack:
                 best_atk = 0
+                best_dm = None
                 for dm in dmg_moves:
                     boosted = adjusted_boss_dmg(
                         dm[("max" if worst_case else "min")],
-                        dm["physical"], boss_stages, has_screen_state)
+                        dm["physical"], boss_stages, has_screen_state,
+                        _player_def_stage(dm["physical"]))
                     if boosted > best_atk:
                         best_atk = boosted
+                        best_dm = dm
                 total_dmg += best_atk
                 p_hp -= best_atk
+                if best_dm:
+                    _apply_stat_drops(best_dm)
 
         if not player_faster:
             if p_hp <= 0:
@@ -313,7 +399,42 @@ def combat_damage(m, worst_case=True, combat_hp=None, boss_types=None):
     turns = math.ceil(boss_hp / max(1, effective_out)) if effective_out > 0 else m["turns_to_ko_boss"][idx]
     dmg_per_hit = m["worst_incoming"]["damage_range"][idx]
     hits = max(0, turns - 1) if m["player_faster"] else turns
-    return hits * dmg_per_hit
+
+    # Charge moves: first turn is charge (no damage taken by player)
+    if move_name in ("Dig", "Fly", "Dive", "Bounce", "Solar Beam",
+                     "Sky Attack", "Skull Bash", "Razor Wind"):
+        hits = max(0, hits - 1)
+    # Recharge moves: user can't act next turn (extra free hit for boss)
+    if move_name in ("Hyper Beam", "Blast Burn", "Frenzy Plant", "Hydro Cannon"):
+        hits += 1
+
+    total_damage = hits * dmg_per_hit
+
+    # Recoil self-damage
+    _RECOIL_FRACTIONS = {
+        "Double-Edge": 1/3, "Head Smash": 1/2,
+    }
+    _RECOIL_MOVES = {"Double-Edge", "Take Down", "Submission", "Brave Bird",
+                     "Flare Blitz", "Volt Tackle", "Wood Hammer", "Head Smash"}
+    if move_name in _RECOIL_MOVES:
+        out_dmg = m["best_outgoing"]["damage_range"][out_idx]
+        frac = _RECOIL_FRACTIONS.get(move_name, 0.25)
+        recoil_per_hit = max(1, int(out_dmg * frac))
+        total_damage += recoil_per_hit * turns
+
+    # Rampage confusion cost (Thrash/Outrage/Petal Dance lock then confuse)
+    if move_name in ("Thrash", "Outrage", "Petal Dance"):
+        # After 2-3 turn rampage, user is confused for 2-5 turns
+        # During confusion: 50% skip + self-damage each turn
+        worst_in = m.get("worst_incoming", {})
+        boss_dmg_max = worst_in.get("damage_range", [0, 0])[1] if worst_in else 0
+        if boss_dmg_max > 0:
+            # Average confusion: 3.5 turns, ~50% of turns wasted (boss hits freely)
+            avg_conf_turns = 3.5
+            confusion_cost = int(boss_dmg_max * avg_conf_turns * 0.5)
+            total_damage += confusion_cost
+
+    return total_damage
 
 
 def can_handle(m, current_hp, is_switch=False, vol_switch_dmg=None):

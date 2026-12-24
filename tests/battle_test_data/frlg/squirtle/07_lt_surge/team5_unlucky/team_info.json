@@ -1,13 +1,12 @@
 {
   "boss_name": "Lt. Surge",
-  "boss_index": 6,
+  "boss_index": 0,
   "level_cap": 24,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "unlucky",
   "team_id": 5,
   "seed": 55555,
-  "include_starter": true,
   "boss_team": [
     {
       "name": "Voltorb",
@@ -50,18 +49,21 @@
     }
   ],
   "trainer_items": [],
+  "ai_flags": 7,
   "party": [
     {
       "species": "Wartortle",
       "level": 24,
-      "nature": "Hardy",
+      "nature": "Hasty",
+      "ability": "Torrent",
+      "item": "",
       "ivs": {
-        "HP": 13,
-        "Atk": 10,
-        "Def": 2,
-        "Spd": 2,
-        "SpA": 10,
-        "SpD": 12
+        "HP": 2,
+        "Atk": 7,
+        "Def": 4,
+        "Spd": 7,
+        "SpA": 12,
+        "SpD": 10
       },
       "evs": {
         "HP": 32,
@@ -71,62 +73,64 @@
         "SpA": 32,
         "SpD": 32
       },
-      "moves": [
-        "Water Pulse",
-        "Brick Break",
-        "Dig",
-        "Secret Power"
-      ],
-      "ability": "Torrent",
       "types": [
         "Water"
       ],
-      "item": null,
-      "filename": "01_Wartortle.pk3"
+      "moves": [
+        "Dig",
+        "Water Pulse",
+        "Brick Break",
+        "Secret Power"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Diglett",
+      "level": 24,
+      "nature": "Adamant",
+      "ability": "Sand Veil",
+      "item": "",
+      "ivs": {
+        "HP": 13,
+        "Atk": 11,
+        "Def": 7,
+        "Spd": 6,
+        "SpA": 9,
+        "SpD": 2
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Ground"
+      ],
+      "moves": [
+        "Dig",
+        "Secret Power",
+        "Growl",
+        "Sand Attack"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Pikachu",
       "level": 24,
-      "nature": "Serious",
-      "ivs": {
-        "HP": 9,
-        "Atk": 2,
-        "Def": 6,
-        "Spd": 6,
-        "SpA": 5,
-        "SpD": 3
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Brick Break",
-        "Dig",
-        "Secret Power",
-        "Charm"
-      ],
+      "nature": "Naive",
       "ability": "Static",
-      "types": [
-        "Electric"
-      ],
-      "item": null,
-      "filename": "02_Pikachu.pk3"
-    },
-    {
-      "species": "Charmeleon",
-      "level": 24,
-      "nature": "Quiet",
+      "item": "",
       "ivs": {
-        "HP": 13,
-        "Atk": 1,
-        "Def": 2,
-        "Spd": 5,
-        "SpA": 7,
+        "HP": 2,
+        "Atk": 12,
+        "Def": 8,
+        "Spd": 12,
+        "SpA": 4,
         "SpD": 7
       },
       "evs": {
@@ -137,30 +141,31 @@
         "SpA": 32,
         "SpD": 32
       },
-      "moves": [
-        "Brick Break",
-        "Ember",
-        "Dig",
-        "Secret Power"
-      ],
-      "ability": "Blaze",
       "types": [
-        "Fire"
+        "Electric"
       ],
-      "item": null,
-      "filename": "03_Charmeleon.pk3"
+      "moves": [
+        "Dig",
+        "Brick Break",
+        "Secret Power",
+        "Charm"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Sandslash",
+      "species": "Beedrill",
       "level": 24,
-      "nature": "Jolly",
+      "nature": "Brave",
+      "ability": "Swarm",
+      "item": "",
       "ivs": {
-        "HP": 13,
-        "Atk": 7,
-        "Def": 6,
-        "Spd": 4,
-        "SpA": 8,
-        "SpD": 4
+        "HP": 7,
+        "Atk": 8,
+        "Def": 12,
+        "Spd": 7,
+        "SpA": 10,
+        "SpD": 8
       },
       "evs": {
         "HP": 32,
@@ -170,102 +175,86 @@
         "SpA": 32,
         "SpD": 32
       },
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "moves": [
+        "Brick Break",
+        "Secret Power",
+        "Twineedle",
+        "Focus Energy"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Arbok",
+      "level": 24,
+      "nature": "Brave",
+      "ability": "Intimidate",
+      "item": "",
+      "ivs": {
+        "HP": 8,
+        "Atk": 10,
+        "Def": 12,
+        "Spd": 13,
+        "SpA": 12,
+        "SpD": 2
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Poison"
+      ],
       "moves": [
         "Dig",
-        "Brick Break",
-        "Slash",
-        "Sand-attack"
+        "Secret Power",
+        "Bite",
+        "Leer"
       ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Dugtrio",
+      "level": 24,
+      "nature": "Brave",
       "ability": "Sand Veil",
+      "item": "",
+      "ivs": {
+        "HP": 11,
+        "Atk": 14,
+        "Def": 7,
+        "Spd": 8,
+        "SpA": 2,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
       "types": [
         "Ground"
       ],
-      "item": null,
-      "filename": "04_Sandslash.pk3"
-    },
-    {
-      "species": "Farfetch'd",
-      "level": 24,
-      "nature": "Naive",
-      "ivs": {
-        "HP": 5,
-        "Atk": 11,
-        "Def": 12,
-        "Spd": 11,
-        "SpA": 3,
-        "SpD": 8
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
       "moves": [
+        "Dig",
         "Secret Power",
-        "Peck",
-        "Sand-attack",
-        "Leer"
+        "Growl",
+        "Sand Attack"
       ],
-      "ability": "Keen Eye",
-      "types": [
-        "Normal",
-        "Flying"
-      ],
-      "item": null,
-      "filename": "05_Farfetchd.pk3"
-    },
-    {
-      "species": "Mr. Mime",
-      "level": 24,
-      "nature": "Timid",
-      "ivs": {
-        "HP": 11,
-        "Atk": 5,
-        "Def": 2,
-        "Spd": 12,
-        "SpA": 4,
-        "SpD": 8
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Light Screen",
-        "Reflect",
-        "Confusion",
-        "Substitute"
-      ],
-      "ability": "Soundproof",
-      "types": [
-        "Psychic"
-      ],
-      "item": null,
-      "filename": "06_Mr_Mime.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Spearow",
-    "Route 2": "Weedle",
-    "Viridian Forest": "Kakuna",
-    "Route 3": "Nidoran M",
-    "Mt. Moon": "Zubat",
-    "Route 4": "Mankey",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Caterpie",
-    "Route 25": "Weedle",
-    "Route 5": "Pidgey",
-    "Route 6": "Meowth",
-    "Route 11": "Spearow",
-    "Diglett's Cave": "Dugtrio"
-  }
+  ]
 }

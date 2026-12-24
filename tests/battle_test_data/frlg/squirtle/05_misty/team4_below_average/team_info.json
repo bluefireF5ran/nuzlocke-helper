@@ -1,13 +1,12 @@
 {
   "boss_name": "Misty",
-  "boss_index": 4,
+  "boss_index": 0,
   "level_cap": 21,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "below_average",
   "team_id": 4,
   "seed": 44444,
-  "include_starter": true,
   "boss_team": [
     {
       "name": "Staryu",
@@ -38,18 +37,21 @@
     }
   ],
   "trainer_items": [],
+  "ai_flags": 7,
   "party": [
     {
       "species": "Wartortle",
       "level": 21,
-      "nature": "Hardy",
+      "nature": "Hasty",
+      "ability": "Torrent",
+      "item": "",
       "ivs": {
-        "HP": 16,
-        "Atk": 7,
-        "Def": 5,
+        "HP": 12,
+        "Atk": 5,
+        "Def": 11,
         "Spd": 15,
-        "SpA": 16,
-        "SpD": 14
+        "SpA": 10,
+        "SpD": 16
       },
       "evs": {
         "HP": 28,
@@ -59,30 +61,31 @@
         "SpA": 28,
         "SpD": 28
       },
+      "types": [
+        "Water"
+      ],
       "moves": [
         "Bite",
         "Secret Power",
         "Water Gun",
         "Tail Whip"
       ],
-      "ability": "Torrent",
-      "types": [
-        "Water"
-      ],
-      "item": null,
-      "filename": "01_Wartortle.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Wigglytuff",
+      "species": "Beedrill",
       "level": 21,
-      "nature": "Hasty",
+      "nature": "Adamant",
+      "ability": "Swarm",
+      "item": "",
       "ivs": {
-        "HP": 4,
-        "Atk": 12,
-        "Def": 7,
-        "Spd": 6,
-        "SpA": 11,
-        "SpD": 4
+        "HP": 14,
+        "Atk": 18,
+        "Def": 4,
+        "Spd": 8,
+        "SpA": 14,
+        "SpD": 16
       },
       "evs": {
         "HP": 28,
@@ -92,163 +95,155 @@
         "SpA": 28,
         "SpD": 28
       },
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "moves": [
+        "Secret Power",
+        "Twineedle",
+        "Focus Energy",
+        "Attract"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Pikachu",
+      "level": 21,
+      "nature": "Hardy",
+      "ability": "Static",
+      "item": "",
+      "ivs": {
+        "HP": 6,
+        "Atk": 4,
+        "Def": 9,
+        "Spd": 5,
+        "SpA": 15,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "types": [
+        "Electric"
+      ],
+      "moves": [
+        "Thunder Shock",
+        "Thunder Wave",
+        "Secret Power",
+        "Charm"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Clefairy",
+      "level": 21,
+      "nature": "Hasty",
+      "ability": "Cute Charm",
+      "item": "",
+      "ivs": {
+        "HP": 12,
+        "Atk": 9,
+        "Def": 8,
+        "Spd": 6,
+        "SpA": 16,
+        "SpD": 13
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "types": [
+        "Normal"
+      ],
+      "moves": [
+        "Encore",
+        "Secret Power",
+        "Sing",
+        "Magical Leaf"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Pidgeotto",
+      "level": 21,
+      "nature": "Hardy",
+      "ability": "Keen Eye",
+      "item": "",
+      "ivs": {
+        "HP": 10,
+        "Atk": 6,
+        "Def": 10,
+        "Spd": 11,
+        "SpA": 3,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "moves": [
+        "Secret Power",
+        "Gust",
+        "Thief",
+        "Sand Attack"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Jigglypuff",
+      "level": 21,
+      "nature": "Hardy",
+      "ability": "Cute Charm",
+      "item": "",
+      "ivs": {
+        "HP": 7,
+        "Atk": 13,
+        "Def": 13,
+        "Spd": 11,
+        "SpA": 11,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 28,
+        "Atk": 28,
+        "Def": 28,
+        "Spd": 28,
+        "SpA": 28,
+        "SpD": 28
+      },
+      "types": [
+        "Normal"
+      ],
       "moves": [
         "Secret Power",
         "Charm",
         "Sing",
         "Attract"
       ],
-      "ability": "Cute Charm",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "02_Wigglytuff.pk3"
-    },
-    {
-      "species": "Nidorina",
-      "level": 21,
-      "nature": "Serious",
-      "ivs": {
-        "HP": 13,
-        "Atk": 5,
-        "Def": 6,
-        "Spd": 8,
-        "SpA": 14,
-        "SpD": 6
-      },
-      "evs": {
-        "HP": 28,
-        "Atk": 28,
-        "Def": 28,
-        "Spd": 28,
-        "SpA": 28,
-        "SpD": 28
-      },
-      "moves": [
-        "Bite",
-        "Secret Power",
-        "Growl",
-        "Tail Whip"
-      ],
-      "ability": "Poison Point",
-      "types": [
-        "Poison"
-      ],
-      "item": null,
-      "filename": "03_Nidorina.pk3"
-    },
-    {
-      "species": "Sandshrew",
-      "level": 21,
-      "nature": "Lonely",
-      "ivs": {
-        "HP": 12,
-        "Atk": 8,
-        "Def": 14,
-        "Spd": 7,
-        "SpA": 6,
-        "SpD": 7
-      },
-      "evs": {
-        "HP": 28,
-        "Atk": 28,
-        "Def": 28,
-        "Spd": 28,
-        "SpA": 28,
-        "SpD": 28
-      },
-      "moves": [
-        "Secret Power",
-        "Sand-attack",
-        "Attract",
-        "Rock Tomb"
-      ],
-      "ability": "Sand Veil",
-      "types": [
-        "Ground"
-      ],
-      "item": null,
-      "filename": "04_Sandshrew.pk3"
-    },
-    {
-      "species": "Mankey",
-      "level": 21,
-      "nature": "Lonely",
-      "ivs": {
-        "HP": 5,
-        "Atk": 10,
-        "Def": 14,
-        "Spd": 15,
-        "SpA": 4,
-        "SpD": 15
-      },
-      "evs": {
-        "HP": 28,
-        "Atk": 28,
-        "Def": 28,
-        "Spd": 28,
-        "SpA": 28,
-        "SpD": 28
-      },
-      "moves": [
-        "Karate Chop",
-        "Secret Power",
-        "Leer",
-        "Focus Energy"
-      ],
-      "ability": "Vital Spirit",
-      "types": [
-        "Fighting"
-      ],
-      "item": null,
-      "filename": "05_Mankey.pk3"
-    },
-    {
-      "species": "Charmeleon",
-      "level": 21,
-      "nature": "Mild",
-      "ivs": {
-        "HP": 10,
-        "Atk": 12,
-        "Def": 8,
-        "Spd": 5,
-        "SpA": 11,
-        "SpD": 6
-      },
-      "evs": {
-        "HP": 28,
-        "Atk": 28,
-        "Def": 28,
-        "Spd": 28,
-        "SpA": 28,
-        "SpD": 28
-      },
-      "moves": [
-        "Ember",
-        "Secret Power",
-        "Growl",
-        "Metal Claw"
-      ],
-      "ability": "Blaze",
-      "types": [
-        "Fire"
-      ],
-      "item": null,
-      "filename": "06_Charmeleon.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Mankey",
-    "Route 2": "Caterpie",
-    "Viridian Forest": "Weedle",
-    "Route 3": "Spearow",
-    "Mt. Moon": "Clefairy",
-    "Route 4": "Rattata",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Kakuna",
-    "Route 25": "Metapod"
-  }
+  ]
 }

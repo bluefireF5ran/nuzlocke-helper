@@ -159,6 +159,10 @@ function buildDeepPickCard(pick, gapsList, maxPerBoss) {
     ? '<span class="exclusive-badge">EXCLUSIVE</span>' : '';
   const routeCountBadge = !pick.is_exclusive && pick.route_count > 1
     ? `<span class="route-count-badge">${pick.route_count} routes</span>` : '';
+  const gapFills = pick.fills_coverage_gaps || [];
+  const gapBadgesHtml = gapFills.length
+    ? gapFills.map(t => `<span class="coverage-gap-pill">+${t}</span>`).join('')
+    : '';
 
   // Moveset pills (use typed data from API if available)
   const movesetHtml = (pick.moveset_typed || []).map(m => {
@@ -200,7 +204,7 @@ function buildDeepPickCard(pick, gapsList, maxPerBoss) {
       <img class="tracker-sprite" src="${spriteUrl(pick.sprite || speciesNameToSprite(base)+'.png')}"
            alt="" onerror="this.style.display='none'">
       <div class="deep-pick-info">
-        <div class="deep-pick-name">${name} ${exclusiveBadge}${routeCountBadge}</div>
+        <div class="deep-pick-name">${name} ${exclusiveBadge}${routeCountBadge}${gapBadgesHtml}</div>
         <div class="deep-pick-route">${pick.route || "?"} ${methodBadges}</div>
         <div class="deep-pick-moveset">${movesetHtml}</div>
         ${pick.routing_note ? `<div class="deep-pick-routing">${pick.routing_note}</div>` : ''}

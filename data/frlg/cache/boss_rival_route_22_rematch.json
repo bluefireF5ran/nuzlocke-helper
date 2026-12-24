@@ -1,6 +1,6 @@
 {
   "level_cap": 53,
-  "species_count": 95,
+  "species_count": 92,
   "rankings": [
     {
       "species": "Snorlax",
@@ -9,8 +9,8 @@
       "best_moveset": [
         "Yawn",
         "Earthquake",
-        "Thunderbolt",
-        "Ice Beam"
+        "Ice Beam",
+        "Thunderbolt"
       ],
       "alt_movesets": [
         {
@@ -25,16 +25,16 @@
         {
           "moves": [
             "Shadow Ball",
-            "Earthquake",
+            "Ice Beam",
             "Thunderbolt",
-            "Ice Beam"
+            "Surf"
           ],
-          "score": 688.8
+          "score": 704.3
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
+          "best_move": "Ice Beam",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -143,7 +143,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Pallet Town (super_rod)",
+      "first_route": "Seafoam Islands",
       "tier": "S"
     },
     {
@@ -170,8 +170,8 @@
           "moves": [
             "Ice Beam",
             "Hydro Pump",
-            "Thunderbolt",
-            "Blizzard"
+            "Blizzard",
+            "Thunderbolt"
           ],
           "score": 681.2
         }
@@ -288,78 +288,6 @@
       },
       "variants_tested": 5,
       "first_route": "Power Plant",
-      "tier": "S"
-    },
-    {
-      "species": "Starmie",
-      "evolved": "Starmie",
-      "score": 688.0,
-      "best_moveset": [
-        "Surf",
-        "Light Screen",
-        "Ice Beam",
-        "Psychic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Hydro Pump",
-            "Thunderbolt",
-            "Ice Beam"
-          ],
-          "score": 661.2
-        },
-        {
-          "moves": [
-            "Surf",
-            "Hydro Pump",
-            "Thunderbolt",
-            "Blizzard"
-          ],
-          "score": 661.2
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeot_Lv47": {
-          "best_move": "Ice Beam",
-          "score": 149.0
-        },
-        "Rhyhorn_Lv45": {
-          "best_move": "Surf",
-          "score": 140.0
-        },
-        "Exeggcute_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Alakazam_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charizard_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Blastoise_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Venusaur_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Pallet Town (super_rod) (stone)",
       "tier": "S"
     },
     {
@@ -507,6 +435,78 @@
       "tier": "S"
     },
     {
+      "species": "Magikarp",
+      "evolved": "Gyarados",
+      "score": 656.6,
+      "best_moveset": [
+        "Earthquake",
+        "Surf",
+        "Dragon Dance",
+        "Thunderbolt"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Hydro Pump",
+            "Ice Beam",
+            "Thunderbolt"
+          ],
+          "score": 626.1
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Surf",
+            "Hydro Pump",
+            "Thunderbolt"
+          ],
+          "score": 626.1
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeot_Lv47": {
+          "best_move": "Thunderbolt",
+          "score": 149.0
+        },
+        "Rhyhorn_Lv45": {
+          "best_move": "Surf",
+          "score": 140.0
+        },
+        "Exeggcute_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gyarados_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charizard_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Blastoise_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Venusaur_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Mt. Moon Center ($500) (gift)",
+      "tier": "S"
+    },
+    {
       "species": "Seel",
       "evolved": "Dewgong",
       "score": 641.8,
@@ -579,78 +579,6 @@
       "tier": "S"
     },
     {
-      "species": "Magikarp",
-      "evolved": "Gyarados",
-      "score": 626.1,
-      "best_moveset": [
-        "Earthquake",
-        "Hydro Pump",
-        "Thunderbolt",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Surf",
-            "Hydro Pump",
-            "Thunderbolt"
-          ],
-          "score": 626.1
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Surf",
-            "Thunderbolt",
-            "Ice Beam"
-          ],
-          "score": 626.1
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
-          "score": 149.0
-        },
-        "Rhyhorn_Lv45": {
-          "best_move": "Hydro Pump",
-          "score": 140.0
-        },
-        "Exeggcute_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Alakazam_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charizard_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Blastoise_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Venusaur_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Moon Center ($500) (gift)",
-      "tier": "S"
-    },
-    {
       "species": "Psyduck",
       "evolved": "Golduck",
       "score": 624.0,
@@ -719,7 +647,7 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Pallet Town (super_rod)",
+      "first_route": "Seafoam Islands",
       "tier": "S"
     },
     {
@@ -799,16 +727,16 @@
       "evolved": "Clefable",
       "score": 609.9,
       "best_moveset": [
-        "Thunderbolt",
         "Ice Beam",
+        "Thunderbolt",
         "Shadow Ball",
         "Water Pulse"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Flamethrower",
             "Shadow Ball"
           ],
@@ -816,8 +744,8 @@
         },
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Shadow Ball",
             "Fire Blast"
           ],
@@ -826,7 +754,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
+          "best_move": "Ice Beam",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -873,7 +801,7 @@
       "best_moveset": [
         "Ice Beam",
         "Water Pulse",
-        "Gust",
+        "Fly",
         "Frustration"
       ],
       "alt_movesets": [
@@ -936,7 +864,7 @@
       },
       "variants_tested": 6,
       "first_route": "Seafoam Islands (static Lv50) (gift)",
-      "tier": "A"
+      "tier": "S"
     },
     {
       "species": "Zapdos",
@@ -1024,20 +952,20 @@
         {
           "moves": [
             "Thunderbolt",
+            "Thunder",
             "Shadow Ball",
-            "Toxic",
             "Psychic"
           ],
-          "score": 583.8
+          "score": 580.9
         },
         {
           "moves": [
             "Thunderbolt",
             "Shadow Ball",
             "Thief",
-            "Psychic"
+            "Sludge Bomb"
           ],
-          "score": 580.9
+          "score": 563.4
         }
       ],
       "per_boss_mon": {
@@ -1371,150 +1299,6 @@
       "tier": "A"
     },
     {
-      "species": "Cloyster",
-      "evolved": "Cloyster",
-      "score": 565.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Toxic"
-          ],
-          "score": 565.0
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Blizzard",
-            "Frustration"
-          ],
-          "score": 548.5
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeot_Lv47": {
-          "best_move": "Ice Beam",
-          "score": 149.0
-        },
-        "Rhyhorn_Lv45": {
-          "best_move": "Surf",
-          "score": 140.0
-        },
-        "Exeggcute_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Alakazam_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charizard_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Blastoise_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Venusaur_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Pallet Town (super_rod) (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Dunsparce",
-      "evolved": "Dunsparce",
-      "score": 565.0,
-      "best_moveset": [
-        "Thunderbolt",
-        "Ice Beam",
-        "Calm Mind",
-        "Earthquake"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Shadow Ball",
-            "Water Pulse"
-          ],
-          "score": 525.6
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Shadow Ball",
-            "Earthquake"
-          ],
-          "score": 508.5
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
-          "score": 149.0
-        },
-        "Rhyhorn_Lv45": {
-          "best_move": "Ice Beam",
-          "score": 140.0
-        },
-        "Exeggcute_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Alakazam_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charizard_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Blastoise_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Venusaur_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Three Isle Port",
-      "tier": "A"
-    },
-    {
       "species": "Goldeen",
       "evolved": "Seaking",
       "score": 565.0,
@@ -1735,16 +1519,16 @@
       "evolved": "Wigglytuff",
       "score": 565.0,
       "best_moveset": [
-        "Thunderbolt",
         "Ice Beam",
+        "Thunderbolt",
         "Light Screen",
         "Flamethrower"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Shadow Ball",
             "Water Pulse"
           ],
@@ -1752,8 +1536,8 @@
         },
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Shadow Ball",
             "Flamethrower"
           ],
@@ -1762,7 +1546,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
+          "best_move": "Ice Beam",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -1803,20 +1587,92 @@
       "tier": "A"
     },
     {
+      "species": "Dratini",
+      "evolved": "Dragonair",
+      "score": 544.8,
+      "best_moveset": [
+        "Thunder Wave",
+        "Thunderbolt",
+        "Surf",
+        "Flamethrower"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Surf",
+            "Flamethrower"
+          ],
+          "score": 511.3
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Surf",
+            "Fire Blast"
+          ],
+          "score": 511.3
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeot_Lv47": {
+          "best_move": "Thunderbolt",
+          "score": 149.0
+        },
+        "Rhyhorn_Lv45": {
+          "best_move": "Surf",
+          "score": 140.0
+        },
+        "Exeggcute_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gyarados_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charizard_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Blastoise_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Venusaur_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Celadon Game Corner (2800 coins FR / 4600 coins LG) (gift)",
+      "tier": "A"
+    },
+    {
       "species": "Porygon",
       "evolved": "Porygon",
       "score": 544.7,
       "best_moveset": [
-        "Thunderbolt",
         "Ice Beam",
+        "Thunderbolt",
         "Shadow Ball",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Shadow Ball",
             "Thief"
           ],
@@ -1824,8 +1680,8 @@
         },
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Blizzard",
             "Shadow Ball"
           ],
@@ -1834,7 +1690,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
+          "best_move": "Ice Beam",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -1880,16 +1736,16 @@
       "score": 544.1,
       "best_moveset": [
         "Earthquake",
-        "Thunderbolt",
         "Ice Beam",
+        "Thunderbolt",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Surf"
           ],
           "score": 540.2
@@ -1897,16 +1753,16 @@
         {
           "moves": [
             "Earthquake",
+            "Ice Beam",
             "Thunderbolt",
-            "Shadow Ball",
-            "Surf"
+            "Shadow Ball"
           ],
-          "score": 540.2
+          "score": 519.9
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
+          "best_move": "Ice Beam",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -1943,7 +1799,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 3 (stone)",
+      "first_route": "Route 2 Gate (trade Abra) (gift) (stone)",
       "tier": "A"
     },
     {
@@ -2097,7 +1953,7 @@
       "best_moveset": [
         "Surf",
         "Rock Tomb",
-        "Ice Beam",
+        "Mud Shot",
         "Frustration"
       ],
       "alt_movesets": [
@@ -2105,7 +1961,7 @@
           "moves": [
             "Surf",
             "Rock Tomb",
-            "Ice Beam",
+            "Mud Shot",
             "Return"
           ],
           "score": 528.8
@@ -2114,7 +1970,7 @@
           "moves": [
             "Surf",
             "Rock Tomb",
-            "Mud Shot",
+            "Ice Beam",
             "Frustration"
           ],
           "score": 528.8
@@ -2160,7 +2016,7 @@
       },
       "variants_tested": 6,
       "first_route": "Pallet Town (good_rod)",
-      "tier": "B"
+      "tier": "A"
     },
     {
       "species": "Grimer",
@@ -2177,7 +2033,7 @@
           "moves": [
             "Sludge Bomb",
             "Thunderbolt",
-            "Fire Blast",
+            "Rock Tomb",
             "Brick Break"
           ],
           "score": 526.2
@@ -2186,10 +2042,10 @@
           "moves": [
             "Sludge Bomb",
             "Thunderbolt",
-            "Rock Tomb",
-            "Brick Break"
+            "Flamethrower",
+            "Toxic"
           ],
-          "score": 526.2
+          "score": 422.7
         }
       ],
       "per_boss_mon": {
@@ -2240,8 +2096,8 @@
       "score": 524.7,
       "best_moveset": [
         "Earthquake",
-        "Thunderbolt",
         "Ice Beam",
+        "Thunderbolt",
         "Surf"
       ],
       "alt_movesets": [
@@ -2257,8 +2113,8 @@
         {
           "moves": [
             "Earthquake",
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Toxic"
           ],
           "score": 523.0
@@ -2266,7 +2122,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
+          "best_move": "Ice Beam",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -2303,7 +2159,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 3 (stone)",
+      "first_route": "Route 2 Gate (trade Abra) (gift) (stone)",
       "tier": "B"
     },
     {
@@ -2312,26 +2168,26 @@
       "score": 516.5,
       "best_moveset": [
         "Thunderbolt",
-        "Thunder",
         "Psychic",
-        "Calm Mind"
+        "Calm Mind",
+        "Shadow Ball"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunderbolt",
             "Psychic",
-            "Calm Mind",
+            "Thief",
             "Shadow Ball"
           ],
-          "score": 516.5
+          "score": 457.9
         },
         {
           "moves": [
             "Thunderbolt",
+            "Thunder",
             "Psychic",
-            "Thief",
-            "Shadow Ball"
+            "Thief"
           ],
           "score": 457.9
         }
@@ -2385,8 +2241,8 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Sleep Powder",
-        "Toxic"
+        "Toxic",
+        "Sleep Powder"
       ],
       "alt_movesets": [
         {
@@ -2394,7 +2250,7 @@
             "Petal Dance",
             "Sludge Bomb",
             "Toxic",
-            "Frustration"
+            "Return"
           ],
           "score": 149.0
         },
@@ -2403,7 +2259,7 @@
             "Petal Dance",
             "Sludge Bomb",
             "Toxic",
-            "Return"
+            "Frustration"
           ],
           "score": 149.0
         }
@@ -2456,7 +2312,7 @@
       "score": 511.5,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Toxic",
         "Ice Beam"
       ],
@@ -2464,8 +2320,8 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Thunderbolt",
+            "Return",
+            "Rock Tomb",
             "Ice Beam"
           ],
           "score": 485.2
@@ -2473,8 +2329,8 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
-            "Thunderbolt",
+            "Frustration",
+            "Rock Tomb",
             "Ice Beam"
           ],
           "score": 485.2
@@ -2482,7 +2338,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -2523,85 +2379,13 @@
       "tier": "B"
     },
     {
-      "species": "Dratini",
-      "evolved": "Dragonair",
-      "score": 511.3,
-      "best_moveset": [
-        "Thunderbolt",
-        "Ice Beam",
-        "Surf",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Surf",
-            "Fire Blast"
-          ],
-          "score": 511.3
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Surf",
-            "Blizzard"
-          ],
-          "score": 511.3
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
-          "score": 149.0
-        },
-        "Rhyhorn_Lv45": {
-          "best_move": "Surf",
-          "score": 140.0
-        },
-        "Exeggcute_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Alakazam_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charizard_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Blastoise_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Venusaur_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Celadon Game Corner (2800 coins FR / 4600 coins LG) (gift)",
-      "tier": "B"
-    },
-    {
       "species": "Kangaskhan",
       "evolved": "Kangaskhan",
       "score": 503.7,
       "best_moveset": [
         "Shadow Ball",
         "Earthquake",
-        "Thunderbolt",
+        "Ice Beam",
         "Frustration"
       ],
       "alt_movesets": [
@@ -2609,7 +2393,7 @@
           "moves": [
             "Shadow Ball",
             "Earthquake",
-            "Thunderbolt",
+            "Ice Beam",
             "Return"
           ],
           "score": 503.7
@@ -2618,7 +2402,7 @@
           "moves": [
             "Shadow Ball",
             "Earthquake",
-            "Ice Beam",
+            "Thunderbolt",
             "Frustration"
           ],
           "score": 503.7
@@ -2816,26 +2600,26 @@
       "score": 483.8,
       "best_moveset": [
         "Ancientpower",
-        "Wing Attack",
         "Earthquake",
+        "Wing Attack",
         "Flamethrower"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ancientpower",
-            "Wing Attack",
             "Earthquake",
-            "Fire Blast"
+            "Wing Attack",
+            "Bite"
           ],
           "score": 483.8
         },
         {
           "moves": [
             "Ancientpower",
-            "Wing Attack",
             "Earthquake",
-            "Bite"
+            "Wing Attack",
+            "Fire Blast"
           ],
           "score": 483.8
         }
@@ -2890,7 +2674,7 @@
         "Overheat",
         "Wing Attack",
         "Toxic",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2907,7 +2691,7 @@
             "Overheat",
             "Flamethrower",
             "Wing Attack",
-            "Frustration"
+            "Return"
           ],
           "score": 453.1
         }
@@ -2955,94 +2739,22 @@
       "tier": "B"
     },
     {
-      "species": "Arcanine",
-      "evolved": "Arcanine",
-      "score": 473.5,
-      "best_moveset": [
-        "Overheat",
-        "Toxic",
-        "Iron Tail",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Bite",
-            "Iron Tail",
-            "Frustration"
-          ],
-          "score": 453.2
-        },
-        {
-          "moves": [
-            "Overheat",
-            "Flamethrower",
-            "Bite",
-            "Frustration"
-          ],
-          "score": 453.2
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeot_Lv47": {
-          "best_move": "Overheat",
-          "score": 149.0
-        },
-        "Rhyhorn_Lv45": {
-          "best_move": "Overheat",
-          "score": 140.0
-        },
-        "Exeggcute_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Alakazam_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charizard_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Blastoise_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Venusaur_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 7 (stone)",
-      "tier": "B"
-    },
-    {
       "species": "Golem",
       "evolved": "Golem",
       "score": 463.0,
       "best_moveset": [
         "Earthquake",
         "Toxic",
-        "Double-edge",
-        "Flamethrower"
+        "Flamethrower",
+        "Double-edge"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Double-edge",
-            "Flamethrower"
+            "Flamethrower",
+            "Double-edge"
           ],
           "score": 453.9
         },
@@ -3050,7 +2762,7 @@
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Double-edge",
+            "Flamethrower",
             "Brick Break"
           ],
           "score": 453.9
@@ -3099,42 +2811,42 @@
       "tier": "B"
     },
     {
-      "species": "Victreebel",
-      "evolved": "Victreebel",
-      "score": 457.8,
+      "species": "Rhyhorn",
+      "evolved": "Rhydon",
+      "score": 461.3,
       "best_moveset": [
-        "Sludge Bomb",
-        "Giga Drain",
-        "Thief",
-        "Sleep Powder"
+        "Earthquake",
+        "Toxic",
+        "Ice Beam",
+        "Thunderbolt"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sludge Bomb",
-            "Giga Drain",
-            "Sleep Powder",
-            "Frustration"
+            "Earthquake",
+            "Rock Tomb",
+            "Ice Beam",
+            "Thunderbolt"
           ],
-          "score": 457.8
+          "score": 451.3
         },
         {
           "moves": [
-            "Sludge Bomb",
-            "Giga Drain",
-            "Thief",
-            "Frustration"
+            "Earthquake",
+            "Rock Tomb",
+            "Thunderbolt",
+            "Brick Break"
           ],
-          "score": 126.2
+          "score": 451.3
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Sludge Bomb",
+          "best_move": "Ice Beam",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
-          "best_move": "Giga Drain",
+          "best_move": "Earthquake",
           "score": 140.0
         },
         "Exeggcute_Lv45": {
@@ -3167,7 +2879,79 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 24 (stone)",
+      "first_route": "Safari Zone",
+      "tier": "B"
+    },
+    {
+      "species": "Arcanine",
+      "evolved": "Arcanine",
+      "score": 461.1,
+      "best_moveset": [
+        "Overheat",
+        "Toxic",
+        "Iron Tail",
+        "Dig"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Bite",
+            "Return"
+          ],
+          "score": 453.2
+        },
+        {
+          "moves": [
+            "Overheat",
+            "Bite",
+            "Iron Tail",
+            "Dig"
+          ],
+          "score": 440.7
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeot_Lv47": {
+          "best_move": "Overheat",
+          "score": 149.0
+        },
+        "Rhyhorn_Lv45": {
+          "best_move": "Overheat",
+          "score": 140.0
+        },
+        "Exeggcute_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gyarados_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charizard_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Blastoise_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Venusaur_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 7 (stone)",
       "tier": "B"
     },
     {
@@ -3248,16 +3032,16 @@
       "score": 435.4,
       "best_moveset": [
         "Overheat",
-        "Wing Attack",
         "Earthquake",
+        "Wing Attack",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Overheat",
-            "Wing Attack",
             "Earthquake",
+            "Wing Attack",
             "Brick Break"
           ],
           "score": 425.8
@@ -3266,8 +3050,8 @@
           "moves": [
             "Overheat",
             "Flamethrower",
-            "Wing Attack",
-            "Earthquake"
+            "Earthquake",
+            "Wing Attack"
           ],
           "score": 425.8
         }
@@ -3322,7 +3106,7 @@
         "Earthquake",
         "Toxic",
         "Double-edge",
-        "Brick Break"
+        "Flamethrower"
       ],
       "alt_movesets": [
         {
@@ -3330,7 +3114,7 @@
             "Earthquake",
             "Rock Throw",
             "Double-edge",
-            "Brick Break"
+            "Flamethrower"
           ],
           "score": 429.9
         },
@@ -3339,7 +3123,7 @@
             "Earthquake",
             "Rock Throw",
             "Double-edge",
-            "Flamethrower"
+            "Brick Break"
           ],
           "score": 429.9
         }
@@ -3466,7 +3250,7 @@
         "Earthquake",
         "Rock Tomb",
         "Brick Break",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3474,7 +3258,7 @@
             "Earthquake",
             "Rock Tomb",
             "Brick Break",
-            "Return"
+            "Frustration"
           ],
           "score": 430.2
         },
@@ -3483,14 +3267,14 @@
             "Earthquake",
             "Rock Tomb",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 430.2
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -3554,7 +3338,7 @@
           "moves": [
             "Earthquake",
             "Ice Beam",
-            "Fire Blast",
+            "Rock Tomb",
             "Double-edge"
           ],
           "score": 425.7
@@ -3609,25 +3393,25 @@
       "best_moveset": [
         "Overheat",
         "Iron Tail",
-        "Frustration",
-        "Toxic"
+        "Toxic",
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Overheat",
-            "Flamethrower",
             "Iron Tail",
-            "Toxic"
+            "Dig",
+            "Return"
           ],
-          "score": 426.0
+          "score": 421.1
         },
         {
           "moves": [
             "Overheat",
             "Flamethrower",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 421.1
         }
@@ -3670,7 +3454,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Route 7 (stone)",
       "tier": "B"
     },
@@ -3688,18 +3472,18 @@
         {
           "moves": [
             "Earthquake",
-            "Brick Break",
             "Cross Chop",
-            "Rock Tomb"
+            "Rock Tomb",
+            "Flamethrower"
           ],
           "score": 251.2
         },
         {
           "moves": [
             "Earthquake",
+            "Brick Break",
             "Cross Chop",
-            "Rock Tomb",
-            "Flamethrower"
+            "Rock Tomb"
           ],
           "score": 251.2
         }
@@ -3762,7 +3546,7 @@
             "Earthquake",
             "Toxic",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 421.2
         },
@@ -3771,7 +3555,7 @@
             "Earthquake",
             "Rock Throw",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 417.0
         }
@@ -3888,25 +3672,97 @@
       },
       "variants_tested": 5,
       "first_route": "Route 24 (trade)",
+      "tier": "B"
+    },
+    {
+      "species": "Nidoran\\sf",
+      "evolved": "Nidorina",
+      "score": 412.8,
+      "best_moveset": [
+        "Ice Beam",
+        "Thunderbolt",
+        "Crunch",
+        "Water Pulse"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Toxic",
+            "Sludge Bomb"
+          ],
+          "score": 289.0
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Crunch",
+            "Sludge Bomb"
+          ],
+          "score": 262.7
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeot_Lv47": {
+          "best_move": "Ice Beam",
+          "score": 149.0
+        },
+        "Rhyhorn_Lv45": {
+          "best_move": "Water Pulse",
+          "score": 140.0
+        },
+        "Exeggcute_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gyarados_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charizard_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Blastoise_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Venusaur_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 2 Gate (trade Abra) (gift)",
       "tier": "C"
     },
     {
       "species": "Bulbasaur",
       "evolved": "Venusaur",
-      "score": 416.2,
+      "score": 289.0,
       "best_moveset": [
         "Solarbeam",
         "Sludge Bomb",
         "Earthquake",
-        "Sleep Powder"
+        "Leech Seed"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Solarbeam",
             "Sludge Bomb",
-            "Earthquake",
-            "Leech Seed"
+            "Leech Seed",
+            "Return"
           ],
           "score": 289.0
         },
@@ -3914,10 +3770,10 @@
           "moves": [
             "Solarbeam",
             "Sludge Bomb",
-            "Leech Seed",
-            "Frustration"
+            "Earthquake",
+            "Toxic"
           ],
-          "score": 289.0
+          "score": 149.0
         }
       ],
       "per_boss_mon": {
@@ -3963,156 +3819,12 @@
       "tier": "C"
     },
     {
-      "species": "Shellder",
-      "evolved": "Shellder",
-      "score": 416.1,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Frustration",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Blizzard",
-            "Toxic"
-          ],
-          "score": 414.9
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Blizzard",
-            "Frustration"
-          ],
-          "score": 215.2
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeot_Lv47": {
-          "best_move": "Ice Beam",
-          "score": 149.0
-        },
-        "Rhyhorn_Lv45": {
-          "best_move": "Surf",
-          "score": 140.0
-        },
-        "Exeggcute_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Alakazam_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charizard_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Blastoise_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Venusaur_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Pallet Town (super_rod)",
-      "tier": "C"
-    },
-    {
-      "species": "Nidoran\\sf",
-      "evolved": "Nidorina",
-      "score": 412.8,
-      "best_moveset": [
-        "Thunderbolt",
-        "Ice Beam",
-        "Crunch",
-        "Water Pulse"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Toxic",
-            "Sludge Bomb"
-          ],
-          "score": 289.0
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Ice Beam",
-            "Crunch",
-            "Sludge Bomb"
-          ],
-          "score": 262.7
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
-          "score": 149.0
-        },
-        "Rhyhorn_Lv45": {
-          "best_move": "Water Pulse",
-          "score": 140.0
-        },
-        "Exeggcute_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Alakazam_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charizard_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Blastoise_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Venusaur_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 3",
-      "tier": "C"
-    },
-    {
       "species": "Doduo",
       "evolved": "Dodrio",
       "score": 289.0,
       "best_moveset": [
         "Drill Peck",
-        "Frustration",
+        "Return",
         "Steel Wing",
         "Toxic"
       ],
@@ -4120,7 +3832,7 @@
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
+            "Return",
             "Steel Wing",
             "Pursuit"
           ],
@@ -4129,8 +3841,8 @@
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
             "Return",
+            "Frustration",
             "Steel Wing"
           ],
           "score": 253.5
@@ -4138,7 +3850,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -4419,7 +4131,7 @@
             "Thunderbolt",
             "Shadow Ball",
             "Bite",
-            "Frustration"
+            "Return"
           ],
           "score": 182.0
         }
@@ -4472,20 +4184,11 @@
       "score": 289.0,
       "best_moveset": [
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Toxic",
         "Steel Wing"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Wing Attack",
-            "Frustration",
-            "Thief",
-            "Steel Wing"
-          ],
-          "score": 242.8
-        },
         {
           "moves": [
             "Wing Attack",
@@ -4494,11 +4197,20 @@
             "Steel Wing"
           ],
           "score": 242.8
+        },
+        {
+          "moves": [
+            "Wing Attack",
+            "Fly",
+            "Return",
+            "Thief"
+          ],
+          "score": 209.4
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -4616,17 +4328,17 @@
       "score": 289.0,
       "best_moveset": [
         "Overheat",
+        "Toxic",
         "Iron Tail",
-        "Frustration",
-        "Toxic"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Overheat",
+            "Bounce",
             "Iron Tail",
-            "Frustration",
-            "Bounce"
+            "Return"
           ],
           "score": 282.2
         },
@@ -4634,8 +4346,8 @@
           "moves": [
             "Overheat",
             "Flamethrower",
-            "Iron Tail",
-            "Frustration"
+            "Bounce",
+            "Iron Tail"
           ],
           "score": 282.2
         }
@@ -4755,78 +4467,6 @@
       "tier": "C"
     },
     {
-      "species": "Ekans",
-      "evolved": "Arbok",
-      "score": 275.6,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Earthquake",
-        "Bite",
-        "Giga Drain"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Earthquake",
-            "Toxic",
-            "Spit Up"
-          ],
-          "score": 236.1
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Earthquake",
-            "Bite",
-            "Spit Up"
-          ],
-          "score": 209.3
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeot_Lv47": {
-          "best_move": "Sludge Bomb",
-          "score": 149.0
-        },
-        "Rhyhorn_Lv45": {
-          "best_move": "Giga Drain",
-          "score": 126.6
-        },
-        "Exeggcute_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Alakazam_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charizard_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Blastoise_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Venusaur_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 4",
-      "tier": "C"
-    },
-    {
       "species": "Magmar",
       "evolved": "Magmar",
       "score": 266.7,
@@ -4904,7 +4544,7 @@
       "score": 240.2,
       "best_moveset": [
         "Drill Peck",
-        "Frustration",
+        "Return",
         "Toxic",
         "Steel Wing"
       ],
@@ -4912,7 +4552,7 @@
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
+            "Return",
             "Pursuit",
             "Steel Wing"
           ],
@@ -4922,15 +4562,15 @@
           "moves": [
             "Drill Peck",
             "Frustration",
-            "Return",
-            "Pursuit"
+            "Pursuit",
+            "Steel Wing"
           ],
-          "score": 185.8
+          "score": 210.1
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -4968,6 +4608,78 @@
       },
       "variants_tested": 6,
       "first_route": "Route 22",
+      "tier": "C"
+    },
+    {
+      "species": "Ekans",
+      "evolved": "Arbok",
+      "score": 236.1,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Earthquake",
+        "Toxic",
+        "Spit Up"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Earthquake",
+            "Bite",
+            "Spit Up"
+          ],
+          "score": 209.3
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Earthquake",
+            "Bite",
+            "Iron Tail"
+          ],
+          "score": 209.3
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeot_Lv47": {
+          "best_move": "Sludge Bomb",
+          "score": 149.0
+        },
+        "Rhyhorn_Lv45": {
+          "best_move": "Earthquake",
+          "score": 87.1
+        },
+        "Exeggcute_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gyarados_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charizard_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Blastoise_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Venusaur_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 4",
       "tier": "C"
     },
     {
@@ -5048,33 +4760,33 @@
       "score": 192.9,
       "best_moveset": [
         "Toxic",
-        "Thunderbolt",
         "Ice Beam",
-        "Frustration"
+        "Thunderbolt",
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
-            "Thunderbolt",
             "Ice Beam",
-            "Frustration"
+            "Thunderbolt",
+            "Return"
           ],
           "score": 184.3
         },
         {
           "moves": [
             "Shadow Ball",
-            "Thunderbolt",
             "Ice Beam",
-            "Return"
+            "Thunderbolt",
+            "Frustration"
           ],
           "score": 184.3
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -5119,16 +4831,16 @@
       "evolved": "Nidorino",
       "score": 187.1,
       "best_moveset": [
-        "Thunderbolt",
         "Ice Beam",
+        "Thunderbolt",
         "Sludge Bomb",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Sludge Bomb",
             "Water Pulse"
           ],
@@ -5136,8 +4848,8 @@
         },
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Sludge Bomb",
             "Blizzard"
           ],
@@ -5146,7 +4858,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
+          "best_move": "Ice Beam",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -5183,7 +4895,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 3",
+      "first_route": "Route 2 Gate (trade Abra) (gift)",
       "tier": "C"
     },
     {
@@ -5191,16 +4903,16 @@
       "evolved": "Clefairy",
       "score": 167.0,
       "best_moveset": [
-        "Thunderbolt",
         "Ice Beam",
+        "Thunderbolt",
         "Flamethrower",
         "Calm Mind"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Flamethrower",
             "Water Pulse"
           ],
@@ -5208,8 +4920,8 @@
         },
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Flamethrower",
             "Shadow Ball"
           ],
@@ -5218,7 +4930,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
+          "best_move": "Ice Beam",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -5272,18 +4984,18 @@
         {
           "moves": [
             "Earthquake",
-            "Brick Break",
             "Cross Chop",
-            "Rock Tomb"
+            "Rock Tomb",
+            "Flamethrower"
           ],
           "score": 113.3
         },
         {
           "moves": [
             "Earthquake",
+            "Brick Break",
             "Cross Chop",
-            "Rock Tomb",
-            "Flamethrower"
+            "Rock Tomb"
           ],
           "score": 113.3
         }
@@ -5408,19 +5120,19 @@
       "score": 149.0,
       "best_moveset": [
         "Shadow Ball",
-        "Bite",
-        "Frustration",
-        "Toxic"
+        "Toxic",
+        "Return",
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
-            "Toxic",
-            "Frustration",
+            "Bite",
+            "Return",
             "Iron Tail"
           ],
-          "score": 149.0
+          "score": 102.5
         },
         {
           "moves": [
@@ -5434,7 +5146,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -5482,7 +5194,7 @@
         "Solarbeam",
         "Psychic",
         "Thief",
-        "Leech Seed"
+        "Reflect"
       ],
       "alt_movesets": [
         {
@@ -5490,7 +5202,7 @@
             "Solarbeam",
             "Psychic",
             "Thief",
-            "Reflect"
+            "Leech Seed"
           ],
           "score": 149.0
         },
@@ -5499,9 +5211,9 @@
             "Solarbeam",
             "Psychic",
             "Thief",
-            "Sludge Bomb"
+            "Toxic"
           ],
-          "score": 81.2
+          "score": 128.4
         }
       ],
       "per_boss_mon": {
@@ -5551,16 +5263,16 @@
       "evolved": "Farfetch'd",
       "score": 149.0,
       "best_moveset": [
-        "Frustration",
-        "Peck",
+        "Fly",
+        "Return",
         "Thief",
         "Swords Dance"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Return",
-            "Peck",
+            "Fly",
+            "Frustration",
             "Thief",
             "Swords Dance"
           ],
@@ -5568,8 +5280,8 @@
         },
         {
           "moves": [
-            "Frustration",
-            "Peck",
+            "Fly",
+            "Return",
             "Swords Dance",
             "Iron Tail"
           ],
@@ -5578,7 +5290,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -5626,7 +5338,7 @@
         "Overheat",
         "Toxic",
         "Iron Tail",
-        "Frustration"
+        "Dig"
       ],
       "alt_movesets": [
         {
@@ -5634,7 +5346,7 @@
             "Overheat",
             "Bite",
             "Iron Tail",
-            "Frustration"
+            "Dig"
           ],
           "score": 147.5
         },
@@ -5912,26 +5624,26 @@
       "score": 149.0,
       "best_moveset": [
         "Thunderbolt",
-        "Thunder",
         "Brick Break",
+        "Iron Tail",
         "Thunder Wave"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunderbolt",
-            "Thunder Wave",
+            "Brick Break",
             "Iron Tail",
-            "Frustration"
+            "Dig"
           ],
-          "score": 149.0
+          "score": 145.8
         },
         {
           "moves": [
             "Thunderbolt",
+            "Thunder",
             "Brick Break",
-            "Iron Tail",
-            "Frustration"
+            "Iron Tail"
           ],
           "score": 145.8
         }
@@ -5985,7 +5697,7 @@
       "best_moveset": [
         "Wing Attack",
         "Swords Dance",
-        "Frustration",
+        "Return",
         "Steel Wing"
       ],
       "alt_movesets": [
@@ -5993,7 +5705,7 @@
           "moves": [
             "Wing Attack",
             "Swords Dance",
-            "Return",
+            "Frustration",
             "Steel Wing"
           ],
           "score": 149.0
@@ -6002,7 +5714,7 @@
           "moves": [
             "Wing Attack",
             "Swords Dance",
-            "Frustration",
+            "Return",
             "Pursuit"
           ],
           "score": 149.0
@@ -6010,7 +5722,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 149.0
         },
         "Rhyhorn_Lv45": {
@@ -6051,39 +5763,39 @@
       "tier": "C"
     },
     {
-      "species": "Staryu",
-      "evolved": "Staryu",
-      "score": 142.8,
+      "species": "Victreebel",
+      "evolved": "Victreebel",
+      "score": 149.0,
       "best_moveset": [
-        "Surf",
-        "Thunderbolt",
-        "Ice Beam",
-        "Psychic"
+        "Sludge Bomb",
+        "Giga Drain",
+        "Thief",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Surf",
-            "Hydro Pump",
-            "Thunderbolt",
-            "Ice Beam"
+            "Sludge Bomb",
+            "Giga Drain",
+            "Toxic",
+            "Return"
           ],
-          "score": 142.8
+          "score": 149.0
         },
         {
           "moves": [
-            "Surf",
-            "Hydro Pump",
-            "Thunderbolt",
-            "Blizzard"
+            "Sludge Bomb",
+            "Giga Drain",
+            "Thief",
+            "Return"
           ],
-          "score": 142.8
+          "score": 126.2
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
-          "score": 142.8
+          "best_move": "Sludge Bomb",
+          "score": 149.0
         },
         "Rhyhorn_Lv45": {
           "best_move": "",
@@ -6119,8 +5831,8 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Pallet Town (super_rod)",
-      "tier": "F"
+      "first_route": "Route 24 (stone)",
+      "tier": "C"
     },
     {
       "species": "Tangela",
@@ -6135,21 +5847,21 @@
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
             "Thief",
+            "Mega Drain",
             "Sludge Bomb",
-            "Poisonpowder"
+            "Toxic"
           ],
-          "score": 103.5
+          "score": 138.3
         },
         {
           "moves": [
             "Giga Drain",
             "Thief",
             "Sludge Bomb",
-            "Stun Spore"
+            "Poisonpowder"
           ],
-          "score": 91.5
+          "score": 103.5
         }
       ],
       "per_boss_mon": {
@@ -6202,7 +5914,7 @@
         "Earthquake",
         "Sludge Bomb",
         "Toxic",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -6219,14 +5931,14 @@
             "Earthquake",
             "Sludge Bomb",
             "Rock Tomb",
-            "Frustration"
+            "Return"
           ],
           "score": 79.3
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 129.6
         },
         "Rhyhorn_Lv45": {
@@ -6272,28 +5984,28 @@
       "score": 125.0,
       "best_moveset": [
         "Overheat",
+        "Flamethrower",
         "Iron Tail",
-        "Frustration",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Overheat",
-            "Flamethrower",
             "Iron Tail",
-            "Toxic"
+            "Toxic",
+            "Return"
           ],
           "score": 125.0
         },
         {
           "moves": [
             "Overheat",
-            "Flamethrower",
-            "Frustration",
-            "Toxic"
+            "Iron Tail",
+            "Dig",
+            "Return"
           ],
-          "score": 125.0
+          "score": 83.3
         }
       ],
       "per_boss_mon": {
@@ -6334,7 +6046,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Route 7",
       "tier": "F"
     },
@@ -6345,8 +6057,8 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Sleep Powder",
-        "Toxic"
+        "Toxic",
+        "Sleep Powder"
       ],
       "alt_movesets": [
         {
@@ -6354,7 +6066,7 @@
             "Petal Dance",
             "Sludge Bomb",
             "Toxic",
-            "Frustration"
+            "Return"
           ],
           "score": 115.3
         },
@@ -6363,7 +6075,7 @@
             "Petal Dance",
             "Sludge Bomb",
             "Toxic",
-            "Return"
+            "Frustration"
           ],
           "score": 115.3
         }
@@ -6411,6 +6123,150 @@
       "tier": "F"
     },
     {
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 111.5,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Giga Drain",
+        "Thief",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Giga Drain",
+            "Toxic",
+            "Return"
+          ],
+          "score": 111.5
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Giga Drain",
+            "Thief",
+            "Return"
+          ],
+          "score": 78.5
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeot_Lv47": {
+          "best_move": "Sludge Bomb",
+          "score": 111.5
+        },
+        "Rhyhorn_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gyarados_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charizard_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Blastoise_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Venusaur_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 24",
+      "tier": "F"
+    },
+    {
+      "species": "Venonat",
+      "evolved": "Venomoth",
+      "score": 107.3,
+      "best_moveset": [
+        "Silver Wind",
+        "Sludge Bomb",
+        "Toxic",
+        "Psychic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Silver Wind",
+            "Sludge Bomb",
+            "Thief",
+            "Psychic"
+          ],
+          "score": 67.8
+        },
+        {
+          "moves": [
+            "Silver Wind",
+            "Sludge Bomb",
+            "Thief",
+            "Giga Drain"
+          ],
+          "score": 67.8
+        }
+      ],
+      "per_boss_mon": {
+        "Pidgeot_Lv47": {
+          "best_move": "Sludge Bomb",
+          "score": 107.3
+        },
+        "Rhyhorn_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggcute_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gyarados_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Charizard_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Growlithe_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Blastoise_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Venusaur_Lv53": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 12",
+      "tier": "F"
+    },
+    {
       "species": "Weedle",
       "evolved": "Beedrill",
       "score": 81.3,
@@ -6426,7 +6282,7 @@
             "Sludge Bomb",
             "Toxic",
             "Brick Break",
-            "Frustration"
+            "Return"
           ],
           "score": 81.3
         },
@@ -6435,7 +6291,7 @@
             "Sludge Bomb",
             "Twineedle",
             "Brick Break",
-            "Frustration"
+            "Return"
           ],
           "score": 54.9
         }
@@ -6483,39 +6339,39 @@
       "tier": "F"
     },
     {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 78.5,
+      "species": "Caterpie",
+      "evolved": "Butterfree",
+      "score": 78.8,
       "best_moveset": [
-        "Sludge Bomb",
-        "Giga Drain",
-        "Thief",
-        "Frustration"
+        "Silver Wind",
+        "Shadow Ball",
+        "Toxic",
+        "Psychic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sludge Bomb",
-            "Giga Drain",
+            "Silver Wind",
+            "Shadow Ball",
             "Thief",
-            "Return"
+            "Psychic"
           ],
-          "score": 78.5
+          "score": 47.1
         },
         {
           "moves": [
-            "Sludge Bomb",
-            "Razor Leaf",
-            "Thief",
-            "Frustration"
+            "Silver Wind",
+            "Shadow Ball",
+            "Psychic",
+            "Giga Drain"
           ],
-          "score": 78.5
+          "score": 47.1
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Sludge Bomb",
-          "score": 78.5
+          "best_move": "Psychic",
+          "score": 78.8
         },
         "Rhyhorn_Lv45": {
           "best_move": "",
@@ -6551,7 +6407,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 24",
+      "first_route": "Route 2",
       "tier": "F"
     },
     {
@@ -6559,16 +6415,16 @@
       "evolved": "Jigglypuff",
       "score": 77.7,
       "best_moveset": [
-        "Thunderbolt",
         "Ice Beam",
+        "Thunderbolt",
         "Shadow Ball",
         "Flamethrower"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Shadow Ball",
             "Fire Blast"
           ],
@@ -6576,8 +6432,8 @@
         },
         {
           "moves": [
-            "Thunderbolt",
             "Ice Beam",
+            "Thunderbolt",
             "Shadow Ball",
             "Water Pulse"
           ],
@@ -6586,7 +6442,7 @@
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Thunderbolt",
+          "best_move": "Ice Beam",
           "score": 77.7
         },
         "Rhyhorn_Lv45": {
@@ -6627,39 +6483,39 @@
       "tier": "F"
     },
     {
-      "species": "Venonat",
-      "evolved": "Venomoth",
-      "score": 67.8,
+      "species": "Chansey",
+      "evolved": "Chansey",
+      "score": 66.5,
       "best_moveset": [
-        "Silver Wind",
-        "Sludge Bomb",
-        "Thief",
-        "Psychic"
+        "Ice Beam",
+        "Thunderbolt",
+        "Flamethrower",
+        "Calm Mind"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Silver Wind",
-            "Sludge Bomb",
-            "Thief",
-            "Giga Drain"
+            "Ice Beam",
+            "Thunderbolt",
+            "Flamethrower",
+            "Water Pulse"
           ],
-          "score": 67.8
+          "score": 44.3
         },
         {
           "moves": [
-            "Silver Wind",
-            "Sludge Bomb",
-            "Psychic",
-            "Giga Drain"
+            "Ice Beam",
+            "Thunderbolt",
+            "Flamethrower",
+            "Blizzard"
           ],
-          "score": 67.8
+          "score": 44.3
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Sludge Bomb",
-          "score": 67.8
+          "best_move": "Ice Beam",
+          "score": 66.5
         },
         "Rhyhorn_Lv45": {
           "best_move": "",
@@ -6695,79 +6551,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 12",
-      "tier": "F"
-    },
-    {
-      "species": "Caterpie",
-      "evolved": "Butterfree",
-      "score": 47.1,
-      "best_moveset": [
-        "Silver Wind",
-        "Shadow Ball",
-        "Thief",
-        "Psychic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Silver Wind",
-            "Shadow Ball",
-            "Psychic",
-            "Giga Drain"
-          ],
-          "score": 47.1
-        },
-        {
-          "moves": [
-            "Silver Wind",
-            "Shadow Ball",
-            "Sleep Powder",
-            "Psychic"
-          ],
-          "score": 47.1
-        }
-      ],
-      "per_boss_mon": {
-        "Pidgeot_Lv47": {
-          "best_move": "Psychic",
-          "score": 47.1
-        },
-        "Rhyhorn_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggcute_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gyarados_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Alakazam_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Charizard_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Growlithe_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Blastoise_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Venusaur_Lv53": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 2",
+      "first_route": "Safari Zone",
       "tier": "F"
     },
     {
@@ -6778,7 +6562,7 @@
         "Sludge Bomb",
         "Leech Life",
         "Giga Drain",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -6786,7 +6570,7 @@
             "Sludge Bomb",
             "Leech Life",
             "Giga Drain",
-            "Return"
+            "Frustration"
           ],
           "score": 43.4
         },
@@ -6794,15 +6578,15 @@
           "moves": [
             "Sludge Bomb",
             "Leech Life",
-            "Frustration",
-            "Spore"
+            "Dig",
+            "Return"
           ],
           "score": 43.4
         }
       ],
       "per_boss_mon": {
         "Pidgeot_Lv47": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 43.4
         },
         "Rhyhorn_Lv45": {
@@ -6852,20 +6636,6 @@
       "evolved": [
         "Snorlax",
         "Slowbro"
-      ],
-      "core_score": 488.0,
-      "combined_coverage": 484.0,
-      "switch_safety": 4,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Snorlax",
-        "Starmie"
-      ],
-      "evolved": [
-        "Snorlax",
-        "Starmie"
       ],
       "core_score": 488.0,
       "combined_coverage": 484.0,
@@ -6945,6 +6715,20 @@
     {
       "species": [
         "Snorlax",
+        "Articuno"
+      ],
+      "evolved": [
+        "Snorlax",
+        "Articuno"
+      ],
+      "core_score": 484.0,
+      "combined_coverage": 484.0,
+      "switch_safety": 0,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Snorlax",
         "Lapras"
       ],
       "evolved": [
@@ -6992,7 +6776,7 @@
     }
   ],
   "future_values": {
-    "Magneton": {
+    "Magnemite": {
       "total": 90.0,
       "bosses": {
         "Lorelei": 25.5,
@@ -7002,7 +6786,7 @@
         "Champion": 29.5
       }
     },
-    "Magnemite": {
+    "Magneton": {
       "total": 90.0,
       "bosses": {
         "Lorelei": 25.5,
@@ -7023,16 +6807,6 @@
       }
     },
     "Slowpoke": {
-      "total": 63.5,
-      "bosses": {
-        "Lorelei": 11.0,
-        "Bruno": 20.0,
-        "Agatha": 9.5,
-        "Lance": 4.0,
-        "Champion": 19.0
-      }
-    },
-    "Starmie": {
       "total": 63.5,
       "bosses": {
         "Lorelei": 11.0,
@@ -7122,7 +6896,7 @@
         "Champion": 14.0
       }
     },
-    "Onix": {
+    "Geodude": {
       "total": 47.0,
       "bosses": {
         "Lorelei": -4.0,
@@ -7132,7 +6906,7 @@
         "Champion": 18.0
       }
     },
-    "Geodude": {
+    "Onix": {
       "total": 47.0,
       "bosses": {
         "Lorelei": -4.0,
@@ -7152,6 +6926,16 @@
         "Champion": 18.0
       }
     },
+    "Rhyhorn": {
+      "total": 47.0,
+      "bosses": {
+        "Lorelei": -4.0,
+        "Bruno": -3.0,
+        "Agatha": 23.0,
+        "Lance": 13.0,
+        "Champion": 18.0
+      }
+    },
     "Slugma": {
       "total": 42.0,
       "bosses": {
@@ -7160,16 +6944,6 @@
         "Agatha": 9.5,
         "Lance": 10.0,
         "Champion": 28.5
-      }
-    },
-    "Tentacruel": {
-      "total": 39.5,
-      "bosses": {
-        "Lorelei": 4.5,
-        "Bruno": 5.5,
-        "Agatha": 5.5,
-        "Lance": 4.0,
-        "Champion": 20.0
       }
     },
     "Tentacool": {
@@ -7182,7 +6956,17 @@
         "Champion": 20.0
       }
     },
-    "Cloyster": {
+    "Tentacruel": {
+      "total": 39.5,
+      "bosses": {
+        "Lorelei": 4.5,
+        "Bruno": 5.5,
+        "Agatha": 5.5,
+        "Lance": 4.0,
+        "Champion": 20.0
+      }
+    },
+    "Seel": {
       "total": 35.5,
       "bosses": {
         "Lorelei": 5.0,
@@ -7212,14 +6996,14 @@
         "Champion": 20.0
       }
     },
-    "Seel": {
-      "total": 35.5,
+    "Jolteon": {
+      "total": 32.0,
       "bosses": {
-        "Lorelei": 5.0,
-        "Bruno": -5.0,
-        "Agatha": 3.0,
-        "Lance": 12.5,
-        "Champion": 20.0
+        "Lorelei": 13.5,
+        "Bruno": -8.0,
+        "Agatha": 4.0,
+        "Lance": 7.5,
+        "Champion": 15.0
       }
     },
     "Electrode": {
@@ -7232,27 +7016,7 @@
         "Champion": 15.0
       }
     },
-    "Jolteon": {
-      "total": 32.0,
-      "bosses": {
-        "Lorelei": 13.5,
-        "Bruno": -8.0,
-        "Agatha": 4.0,
-        "Lance": 7.5,
-        "Champion": 15.0
-      }
-    },
     "Voltorb": {
-      "total": 32.0,
-      "bosses": {
-        "Lorelei": 13.5,
-        "Bruno": -8.0,
-        "Agatha": 4.0,
-        "Lance": 7.5,
-        "Champion": 15.0
-      }
-    },
-    "Raichu": {
       "total": 32.0,
       "bosses": {
         "Lorelei": 13.5,
@@ -7282,7 +7046,27 @@
         "Champion": 15.0
       }
     },
-    "Drowzee": {
+    "Raichu": {
+      "total": 32.0,
+      "bosses": {
+        "Lorelei": 13.5,
+        "Bruno": -8.0,
+        "Agatha": 4.0,
+        "Lance": 7.5,
+        "Champion": 15.0
+      }
+    },
+    "Alakazam": {
+      "total": 28.0,
+      "bosses": {
+        "Lorelei": 0.0,
+        "Bruno": 14.0,
+        "Agatha": 9.5,
+        "Lance": 0.0,
+        "Champion": 4.5
+      }
+    },
+    "Mr. Mime": {
       "total": 28.0,
       "bosses": {
         "Lorelei": 0.0,

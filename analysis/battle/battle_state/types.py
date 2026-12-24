@@ -24,6 +24,9 @@ RECHARGE_MOVES = frozenset({"Hyper Beam", "Blast Burn", "Frenzy Plant", "Hydro C
 # Charging: charge turn 1, attack fires turn 2
 CHARGING_MOVES = frozenset({"Solar Beam", "Sky Attack", "Skull Bash", "Razor Wind"})
 
+# Rampage: locks user for 2-3 turns, then confuses them
+RAMPAGE_MOVES = frozenset({"Thrash", "Outrage", "Petal Dance"})
+
 # Multi-hit effect constants and their hit counts
 # Keyed by effect name → (fixed_hits or None for random, min, max)
 MULTI_HIT_EFFECTS: dict[str, tuple[int | None, int, int]] = {
@@ -106,6 +109,17 @@ class FighterState:
     charging_move: dict | None = None          # Move dict being charged
     semi_invulnerable: bool = False             # Dig/Fly/Dive dodge phase
 
+    # Rampage move tracking (Thrash/Outrage/Petal Dance)
+    rampage_turns: int = 0                      # turns remaining in rampage lock
+    rampage_move: dict | None = None            # the locked move dict
+
+    # Counter/Mirror Coat tracking
+    last_physical_damage_taken: int = 0
+    last_special_damage_taken: int = 0
+
+    # Mid-battle level-up tracking
+    damage_mult: float = 1.0       # Multiplier applied to outgoing damage (level-up)
+
     @property
     def alive(self) -> bool:
         return self.hp > 0
@@ -131,6 +145,8 @@ class FighterState:
         self.taunt_turns = 0
         self.charging_move = None
         self.semi_invulnerable = False
+        self.rampage_turns = 0
+        self.rampage_move = None
         self.stages = {k: 0 for k in self.stages}
 
     def reset_on_switch_in(self):

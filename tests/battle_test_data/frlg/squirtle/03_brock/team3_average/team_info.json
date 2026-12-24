@@ -1,13 +1,12 @@
 {
   "boss_name": "Brock",
-  "boss_index": 2,
+  "boss_index": 0,
   "level_cap": 14,
   "starter": "Squirtle",
   "rival_starter": "Bulbasaur",
   "quality": "average",
   "team_id": 3,
   "seed": 33333,
-  "include_starter": true,
   "boss_team": [
     {
       "name": "Geodude",
@@ -36,18 +35,21 @@
     }
   ],
   "trainer_items": [],
+  "ai_flags": 7,
   "party": [
     {
       "species": "Squirtle",
       "level": 14,
-      "nature": "Naive",
+      "nature": "Docile",
+      "ability": "Torrent",
+      "item": "",
       "ivs": {
-        "HP": 19,
-        "Atk": 10,
-        "Def": 19,
-        "Spd": 20,
+        "HP": 13,
+        "Atk": 18,
+        "Def": 20,
+        "Spd": 13,
         "SpA": 8,
-        "SpD": 9
+        "SpD": 20
       },
       "evs": {
         "HP": 19,
@@ -57,161 +59,30 @@
         "SpA": 18,
         "SpD": 18
       },
+      "types": [
+        "Water"
+      ],
       "moves": [
         "Water Gun",
         "Bubble",
         "Tail Whip",
         "Tackle"
       ],
-      "ability": "Torrent",
-      "types": [
-        "Water"
-      ],
-      "item": null,
-      "filename": "01_Squirtle.pk3"
-    },
-    {
-      "species": "Rattata",
-      "level": 14,
-      "nature": "Adamant",
-      "ivs": {
-        "HP": 12,
-        "Atk": 19,
-        "Def": 13,
-        "Spd": 22,
-        "SpA": 12,
-        "SpD": 16
-      },
-      "evs": {
-        "HP": 19,
-        "Atk": 19,
-        "Def": 19,
-        "Spd": 19,
-        "SpA": 18,
-        "SpD": 18
-      },
-      "moves": [
-        "Hyper Fang",
-        "Quick Attack",
-        "Tackle",
-        "Tail Whip"
-      ],
-      "ability": "Run Away",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "02_Rattata.pk3"
-    },
-    {
-      "species": "Beedrill",
-      "level": 14,
-      "nature": "Brave",
-      "ivs": {
-        "HP": 18,
-        "Atk": 20,
-        "Def": 11,
-        "Spd": 15,
-        "SpA": 15,
-        "SpD": 9
-      },
-      "evs": {
-        "HP": 19,
-        "Atk": 19,
-        "Def": 19,
-        "Spd": 19,
-        "SpA": 18,
-        "SpD": 18
-      },
-      "moves": [
-        "Poison Sting",
-        "Fury Attack"
-      ],
-      "ability": "Swarm",
-      "types": [
-        "Bug",
-        "Poison"
-      ],
-      "item": null,
-      "filename": "03_Beedrill.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Bulbasaur",
       "level": 14,
       "nature": "Mild",
-      "ivs": {
-        "HP": 18,
-        "Atk": 19,
-        "Def": 16,
-        "Spd": 16,
-        "SpA": 26,
-        "SpD": 17
-      },
-      "evs": {
-        "HP": 19,
-        "Atk": 19,
-        "Def": 19,
-        "Spd": 19,
-        "SpA": 18,
-        "SpD": 18
-      },
-      "moves": [
-        "Vine Whip",
-        "Leech Seed",
-        "Growl",
-        "Tackle"
-      ],
       "ability": "Overgrow",
-      "types": [
-        "Grass",
-        "Poison"
-      ],
-      "item": null,
-      "filename": "04_Bulbasaur.pk3"
-    },
-    {
-      "species": "Mankey",
-      "level": 14,
-      "nature": "Jolly",
+      "item": "",
       "ivs": {
-        "HP": 15,
-        "Atk": 13,
-        "Def": 8,
-        "Spd": 21,
-        "SpA": 13,
-        "SpD": 10
-      },
-      "evs": {
-        "HP": 19,
-        "Atk": 19,
-        "Def": 19,
-        "Spd": 19,
-        "SpA": 18,
-        "SpD": 18
-      },
-      "moves": [
-        "Karate Chop",
-        "Scratch",
-        "Leer",
-        "Low Kick"
-      ],
-      "ability": "Vital Spirit",
-      "types": [
-        "Fighting"
-      ],
-      "item": null,
-      "filename": "05_Mankey.pk3"
-    },
-    {
-      "species": "Spearow",
-      "level": 14,
-      "nature": "Lonely",
-      "ivs": {
-        "HP": 10,
-        "Atk": 12,
-        "Def": 17,
-        "Spd": 18,
-        "SpA": 18,
+        "HP": 14,
+        "Atk": 10,
+        "Def": 9,
+        "Spd": 20,
+        "SpA": 11,
         "SpD": 13
       },
       "evs": {
@@ -222,26 +93,153 @@
         "SpA": 18,
         "SpD": 18
       },
+      "types": [
+        "Grass",
+        "Poison"
+      ],
       "moves": [
-        "Peck",
+        "Vine Whip",
+        "Leech Seed",
         "Growl",
-        "Leer",
+        "Tackle"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Rattata",
+      "level": 14,
+      "nature": "Brave",
+      "ability": "Run Away",
+      "item": "",
+      "ivs": {
+        "HP": 18,
+        "Atk": 18,
+        "Def": 18,
+        "Spd": 17,
+        "SpA": 19,
+        "SpD": 11
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "types": [
+        "Normal"
+      ],
+      "moves": [
+        "Hyper Fang",
+        "Quick Attack",
+        "Tackle",
+        "Tail Whip"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Beedrill",
+      "level": 14,
+      "nature": "Lonely",
+      "ability": "Swarm",
+      "item": "",
+      "ivs": {
+        "HP": 16,
+        "Atk": 12,
+        "Def": 15,
+        "Spd": 13,
+        "SpA": 9,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "moves": [
+        "Poison Sting",
         "Fury Attack"
       ],
-      "ability": "Keen Eye",
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Mankey",
+      "level": 14,
+      "nature": "Brave",
+      "ability": "Vital Spirit",
+      "item": "",
+      "ivs": {
+        "HP": 15,
+        "Atk": 11,
+        "Def": 18,
+        "Spd": 23,
+        "SpA": 17,
+        "SpD": 8
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
       "types": [
-        "Normal",
-        "Flying"
+        "Fighting"
       ],
-      "item": null,
-      "filename": "06_Spearow.pk3"
+      "moves": [
+        "Karate Chop",
+        "Scratch",
+        "Leer",
+        "Low Kick"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Charmander",
+      "level": 14,
+      "nature": "Serious",
+      "ability": "Blaze",
+      "item": "",
+      "ivs": {
+        "HP": 19,
+        "Atk": 14,
+        "Def": 18,
+        "Spd": 20,
+        "SpA": 20,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 19,
+        "Atk": 19,
+        "Def": 19,
+        "Spd": 19,
+        "SpA": 18,
+        "SpD": 18
+      },
+      "types": [
+        "Fire"
+      ],
+      "moves": [
+        "Metal Claw",
+        "Ember",
+        "Growl",
+        "Scratch"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Mankey",
-    "Route 2": "Pidgey",
-    "Viridian Forest": "Pikachu"
-  }
+  ]
 }

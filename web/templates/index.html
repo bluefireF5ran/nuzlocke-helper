@@ -64,12 +64,6 @@
       <div id="party-grid" class="mon-grid"></div>
     </div>
 
-    <!-- Level Cap Progress Bar -->
-    <div id="level-cap-card" class="card level-cap-card" style="display:none">
-      <h2>Level Cap</h2>
-      <div id="level-cap-bar-container" class="level-cap-bar-container"></div>
-    </div>
-
     <!-- Next Boss -->
     <div class="card boss-preview-card">
       <h2 id="boss-header">Next Boss</h2>
@@ -91,6 +85,12 @@
       <div class="collapsible-body">
         <div id="pc-grid" class="mon-grid small"></div>
       </div>
+    </div>
+
+    <!-- Level Cap Progress Bar (moved to bottom) -->
+    <div id="level-cap-card" class="card level-cap-card" style="display:none">
+      <h2>Level Cap</h2>
+      <div id="level-cap-bar-container" class="level-cap-bar-container"></div>
     </div>
   </section>
 
@@ -251,6 +251,12 @@
       <div id="synergy-section" class="card" style="display:none">
         <h2 class="section-title">Boss Team Synergy</h2>
         <div id="synergy-content" class="synergy-content"></div>
+      </div>
+
+      <!-- Stone Evolution Suggestions -->
+      <div id="stone-evo-section" class="card" style="display:none">
+        <h2 class="section-title">Stone Evolution Prep</h2>
+        <div id="stone-evo-cards" style="display:flex;flex-direction:column;gap:8px"></div>
       </div>
     </div>
   </section>
@@ -467,8 +473,8 @@
     </div>
 
     <!-- Shopping List -->
-    <div id="shopping-list-card" class="card" style="display:none">
-      <h2 class="collapsible-header" data-collapse-id="shopping-list" onclick="toggleCollapse('shopping-list', this.parentElement)">
+    <div id="shopping-list-card" class="card collapsible-card collapsed" style="display:none">
+      <h2 class="collapsible-header" onclick="this.parentElement.classList.toggle('collapsed')">
         🛒 Shopping List <span class="collapse-icon">▾</span>
       </h2>
       <div class="collapsible-body">
@@ -545,8 +551,8 @@
     </div>
 
     <!-- Shop Inventories -->
-    <div class="card" id="shops-card" style="display:none">
-      <h2 class="collapsible-header" data-collapse-id="shops" onclick="toggleCollapse('shops', this.parentElement)">
+    <div class="card collapsible-card collapsed" id="shops-card" style="display:none">
+      <h2 class="collapsible-header" onclick="this.parentElement.classList.toggle('collapsed')">
         Shop Inventories <span class="collapse-icon">▾</span>
       </h2>
       <div class="collapsible-body">

@@ -39,6 +39,11 @@
   border-radius: 6px; padding: 8px; text-align: center;
   font-size: 11px; font-weight: 600;
   border: 1px solid rgba(255,255,255,0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.cov-cell:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
 }
 .cov-cell .cov-type {
   font-size: 9px; text-transform: uppercase; letter-spacing: 0.5px;
@@ -46,22 +51,54 @@
 }
 .cov-cell .cov-detail { font-size: 10px; color: var(--text-dim); }
 .cov-cell.gap      { background: rgba(230,57,70,0.2); border-color: var(--danger); }
+.cov-cell.gap:hover { box-shadow: 0 2px 8px rgba(230,57,70,0.2); }
 .cov-cell.covered  { background: rgba(42,157,143,0.15); }
+.cov-cell.covered:hover { box-shadow: 0 2px 8px rgba(42,157,143,0.2); }
 .cov-cell.neutral  { background: var(--bg-card-alt); }
 .cov-mon-row {
-  display: flex; align-items: center; gap: 10px;
-  padding: 8px 0; border-bottom: 1px solid rgba(58,58,92,0.4);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  padding: 10px 0; border-bottom: 1px solid rgba(58,58,92,0.4);
   font-size: 12px;
 }
 .cov-mon-row:last-child { border-bottom: none; }
 .cov-mon-sprite { width: 32px; height: 32px; image-rendering: pixelated; }
-.cov-mon-name { font-weight: 600; min-width: 100px; }
+.cov-mon-name { font-weight: 600; min-width: 90px; }
+.cov-mon-section {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px;
+  width: 100%; padding-left: 42px;
+}
+.cov-mon-label {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.5px; min-width: 65px;
+}
+.cov-label-resist { color: var(--safe); }
+.cov-label-attack { color: var(--accent); }
+.cov-label-weak { color: var(--danger); }
+.type-badge-weak { opacity: 0.85; }
+.cov-mon-types { display: flex; flex-wrap: wrap; gap: 3px; }
+.cov-mon-evo-delta { width: 100%; padding-left: 42px; }
+
+/* ── Double Weaknesses ──────────────────────────────────────────────── */
+.dw-row {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 10px; margin-bottom: 4px;
+  background: rgba(230,57,70,0.1); border-radius: 6px;
+  border-left: 3px solid var(--danger);
+}
+.dw-type-badge { font-weight: 700; font-size: 12px; }
+.dw-count { font-size: 11px; color: var(--danger); font-weight: 600; }
+.dw-mons { font-size: 11px; color: var(--text-dim); flex: 1; }
 
 /* ── EXP Advisor ─────────────────────────────────────────────────── */
 .exp-list { display: flex; flex-direction: column; gap: 10px; }
 .exp-row {
   display: flex; align-items: center; gap: 12px;
   background: var(--bg-card-alt); border-radius: 6px; padding: 10px 14px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.exp-row:hover {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  transform: translateX(2px);
 }
 .exp-sprite { width: 40px; height: 40px; image-rendering: pixelated; }
 .exp-info { flex: 1; }
@@ -88,9 +125,13 @@
 .value-row {
   display: flex; align-items: center; gap: 12px;
   background: var(--bg-card-alt); border-radius: 6px; padding: 10px 14px;
-  cursor: pointer; transition: all 0.15s;
+  cursor: pointer; transition: all 0.2s;
 }
-.value-row:hover { background: rgba(69,123,157,0.15); }
+.value-row:hover {
+  background: rgba(69,123,157,0.15);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  transform: translateX(2px);
+}
 .value-sprite { width: 40px; height: 40px; image-rendering: pixelated; }
 .value-info { flex: 1; }
 .value-name { font-weight: 600; font-size: 13px; }
@@ -165,6 +206,11 @@
   background: var(--bg-card-alt);
   border-radius: 8px;
   border-left: 3px solid var(--accent);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.grinding-row:hover {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  transform: translateX(2px);
 }
 .grinding-route-name {
   font-weight: 700;

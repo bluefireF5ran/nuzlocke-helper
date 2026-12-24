@@ -65,6 +65,11 @@ class GenMechanics:
             return (2, 4)
         return (2, 5)
 
+    @property
+    def rampage_turns(self) -> tuple[int, int]:
+        """(min, max) inclusive random rampage lock turns (Gen 3: 2-3)."""
+        return (2, 3)
+
     # ------------------------------------------------------------------
     #  Status effect rates
     # ------------------------------------------------------------------

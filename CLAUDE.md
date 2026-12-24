@@ -1,23 +1,20 @@
-# CLAUDE.md — AI Context for Nuzlocke Helper
+# CLAUDE.md — Nuzlocke Helper
 
-> This file provides dense, actionable context for AI coding assistants working on this project.
-> For full details see `docs/ARCHITECTURE.md`, `docs/API_REFERENCE.md`, `docs/DATA_FORMAT.md`.
+> Dense, actionable context for AI coding assistants.
+> Full details: `docs/ARCHITECTURE.md`, `docs/API_REFERENCE.md`, `docs/DATA_FORMAT.md`.
 
 ## Quick Start
 
 ```bash
-cd Nuzlocke_Helper
-python3 app.py              # Web dashboard on :5000
-python3 app.py --cli        # CLI REPL
-python3 -m pytest tests/ -x # Run tests
+python app.py              # Web dashboard on :5000
+python app.py --cli        # CLI REPL
+python -m pytest tests/ -x # Run tests
 ```
 
-**Dependencies**: `flask>=2.0` (only Python dependency). Node.js + `@smogon/calc` for damage bridge. .NET 10.0 for PKHeX bridge.
-
-## Architecture in 30 Seconds
+## Architecture
 
 ```
-Save File (.sav) → PKHeX Bridge (C#) → core/save_parser.py → state dict
+Save File (.sav) → PKHeX Bridge (C#, Gen 2-5) → core/save_parser.py → state dict
 JSON Data Files  → core/data_loader.py → GameRegistry singleton
                                                     ↓
 State + Data → analysis/ (battle plans, coverage, E4 prep, encounters)
@@ -25,10 +22,9 @@ State + Data → analysis/ (battle plans, coverage, E4 prep, encounters)
 Flask Web API (6 blueprints) → vanilla JS dashboard (9 tabs)
 ```
 
-## Critical Singletons & Imports
+## Critical Imports
 
 ```python
-# ALWAYS use these — never import game-specific modules directly
 from core.game_data import BOSSES, ENCOUNTERS, SPECIES_DATA, MOVE_DATA, TYPE_CHART
 from core.game_registry import registry          # GameRegistry singleton
 from core.gen_mechanics import GEN               # Generation-varying battle constants
@@ -44,59 +40,32 @@ from config import ACTIVE_GAME, SAVE_PATHS       # Runtime configuration
 | Core | `core/game_data.py` | Module-level aliases (BOSSES, ENCOUNTERS, etc.) |
 | Core | `core/game_logic.py` | reload_game(), boss resolution, route access |
 | Core | `core/gen_mechanics.py` | GEN singleton: gen-varying battle constants |
-| Core | `core/run_state.py` | Nuzlocke state: TMs, deaths, encounters, undo |
-| Core | `core/mechanics.py` | Pure functions: effectiveness, stats, damage |
-| Core | `core/save_parser.py` | Routes to PKHeX bridge or Python gen2/gen3 |
+| Core | `core/run_state/` | Nuzlocke state: TMs, deaths, encounters, undo, auto-detection |
+| Core | `core/save_parser.py` | Routes to PKHeX bridge (Gen 2-5) or Python gen2/gen3 fallback |
+| Core | `core/save/save_writer.py` | Save injection with rolling backups |
 | Analysis | `analysis/battle/` | Battle engine: state, planner, Monte Carlo, AI |
-| Analysis | `analysis/encounter_evaluator.py` | Deep bridge-backed encounter scoring |
-| Analysis | `analysis/encounter_tracker.py` | Route encounter tracking |
 | Analysis | `analysis/e4_prep.py` | E4 team builder with moveset optimization |
-| Analysis | `analysis/coverage.py` | Type coverage analysis |
-| Analysis | `analysis/recommender.py` | Item/TM recommendations |
-| Analysis | `analysis/capture_helper.py` | Catch probability calculations |
+| Analysis | `analysis/encounter_tracker.py` | Route encounter tracking |
+| Bridge | `bridge/pkhex_bridge.py` | C# PKHeX save parser (Gen 2-5) |
 | Bridge | `bridge/smogon_bridge_client.py` | Node.js @smogon/calc wrapper |
-| Bridge | `bridge/pkhex_bridge.py` | C# PKHeX save parser wrapper |
-| Web | `web/api/dashboard.py` | `/`, `/api/dashboard`, `/api/export_report` |
-| Web | `web/api/boss.py` | `/api/boss_analysis`, `/api/bosses`, `/api/boss_tiers` |
-| Web | `web/api/tracker.py` | `/api/tracker`, `/api/progression`, `/api/best_encounters` |
-| Web | `web/api/analysis.py` | `/api/coverage`, `/api/e4_prep`, `/api/boss_prep_stream` (SSE) |
-| Web | `web/api/items.py` | `/api/items`, `/api/catch` |
-| Web | `web/api/state.py` | `/api/games`, `/api/switch_game`, `/api/death`, `/api/undo` |
-| Web | `web/helpers.py` | `api_error()`, `load_state_full()`, `enrich_mon()` |
+| Web | `web/api/` | 6 blueprints: dashboard, boss, tracker, analysis, items, state |
 
-## Data Locations
+## Key Patterns
 
-- **Game data**: `data/{game_id}/` — 25+ JSON files per game
-- **Shared data**: `data/shared/` — type chart, move effects, abilities, natures
-- **Run state**: Sidecar `.nuzlocke_state.json` next to the `.sav` file
-- **Sprites**: `sprites/` directory (PNG files named by lowercase species)
-- **Save files**: `Emulator/ROMs/` (configured in `config.py` SAVE_PATHS)
-
-## Supported Games
-
-| Game ID | Name | Gen | Status |
-|---------|------|-----|--------|
-| `frlg` | FireRed/LeafGreen | 3 | Full support + version exclusives |
-| `emerald` | Emerald | 3 | Full support |
-| `crystal` | Crystal | 2 | Full support (gen2 save parser) |
-| `rs` | Ruby/Sapphire | 3 | Data only |
-| `rse` | RSE shared | 3 | Shared data |
-| `dp`, `platinum`, `hgss`, `bw`, `b2w2` | Gen 4-5 | 4-5 | Data only |
-
-## Key Patterns to Follow
-
-1. **Data-driven**: All game-specific behavior comes from JSON files. No hardcoded game logic.
+1. **Data-driven**: All game-specific behavior from JSON files. No hardcoded game logic.
 2. **Generic aliases**: Use `BOSSES`, `ENCOUNTERS`, `SPECIES_DATA` — never `FRLG_BOSSES` etc.
-3. **GEN singleton**: Use `GEN.abilities_enabled`, `GEN.crit_damage_mult` etc. for gen-aware mechanics.
-4. **Game switching**: All features must work after `reload_game()`. Module-level dicts are mutated in-place.
+3. **GEN singleton**: `GEN.abilities_enabled`, `GEN.crit_damage_mult` for gen-aware mechanics.
+4. **Game switching**: All features must work after `reload_game()`. Module-level dicts mutated in-place.
 5. **Graceful degradation**: Wrap optional features in try/except for games without full data.
 6. **Error responses**: Always use `api_error()` from `web/helpers.py`.
+7. **Atomic state writes**: `save_state()` writes temp + `os.replace()`. `load_state()` recovers from `.bak`.
+8. **Save backups**: `backup_save()` creates rolling `.sav.bak` before any injection.
 
 ## Common Tasks
 
 ### Add a new analysis feature
 1. Add logic in `analysis/` module
-2. Add API endpoint in `web/api/` (pick the right blueprint file)
+2. Add API endpoint in `web/api/` (pick the right blueprint)
 3. Add JS handler in `web/static/js/app.js`
 4. Test with multiple games
 
@@ -115,8 +84,19 @@ from config import ACTIVE_GAME, SAVE_PATHS       # Runtime configuration
 ### Add support for a new game
 1. Create `data/{game_id}/` with JSON files (see `docs/DATA_FORMAT.md`)
 2. Add to `config.py` SAVE_PATHS
-3. Add to `_ENABLED_GAMES` in `web/routes.py`
+3. Add to `_ENABLED_GAMES` in `web/helpers.py`
 4. Validate with `scripts/_validate_registry.py`
+
+## Supported Games
+
+| Game ID | Name | Gen | Status |
+|---------|------|-----|--------|
+| `frlg` | FireRed/LeafGreen | 3 | Full support + version exclusives |
+| `emerald` | Emerald | 3 | Full support |
+| `crystal` | Crystal | 2 | Full support (gen2 save parser) |
+| `rs` | Ruby/Sapphire | 3 | Data only |
+| `dp`, `platinum`, `hgss` | Gen 4 | 4 | Data only + PKHeX save parsing |
+| `bw`, `b2w2` | Gen 5 | 5 | Data only + PKHeX save parsing |
 
 ## Generation Differences
 
@@ -129,22 +109,13 @@ from config import ACTIVE_GAME, SAVE_PATHS       # Runtime configuration
 | DVs vs IVs | DVs (0-15) | IVs (0-31) | IVs (0-31) |
 | Sleep turns | 1-7 | 2-4 | 2-4 |
 
-## File Naming Conventions
-
-- Python: `snake_case.py`
-- JSON data: `snake_case.json`
-- Constants: `UPPER_SNAKE_CASE`
-- Private helpers: `_leading_underscore`
-- API endpoints: `/api/{resource}`
-- Game IDs: lowercase (`frlg`, `emerald`, `crystal`)
-
-## Documentation Index
+## Documentation
 
 | File | Content |
 |------|---------|
 | `docs/ARCHITECTURE.md` | Full system architecture, all layers, design patterns |
 | `docs/API_REFERENCE.md` | All ~25 API endpoints with params and response schemas |
 | `docs/DATA_FORMAT.md` | All 30+ JSON data file schemas |
-| `TASKS.md` | Feature roadmap (phases 0-7) |
 | `PROGRESS.md` | Current status, supported games, data gaps |
-| `.clinerules` | Cline-specific project rules |
+| `TASKS.md` | Feature roadmap with remaining work |
+| `plans/ROADMAP.md` | 8-sprint decision-utility roadmap |

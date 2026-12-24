@@ -1,13 +1,12 @@
 {
   "boss_name": "Sabrina",
-  "boss_index": 13,
+  "boss_index": 0,
   "level_cap": 43,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "above_average",
   "team_id": 2,
   "seed": 22222,
-  "include_starter": true,
   "boss_team": [
     {
       "name": "Kadabra",
@@ -67,17 +66,54 @@
     "Hyper Potion",
     "Hyper Potion"
   ],
+  "ai_flags": 7,
   "party": [
     {
       "species": "Blastoise",
       "level": 43,
-      "nature": "Serious",
+      "nature": "Docile",
+      "ability": "Torrent",
+      "item": "",
       "ivs": {
-        "HP": 15,
-        "Atk": 21,
-        "Def": 12,
+        "HP": 13,
+        "Atk": 19,
+        "Def": 13,
         "Spd": 15,
-        "SpA": 21,
+        "SpA": 12,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "types": [
+        "Water"
+      ],
+      "moves": [
+        "Toxic",
+        "Surf",
+        "Ice Beam",
+        "Frustration"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Kangaskhan",
+      "level": 43,
+      "nature": "Jolly",
+      "ability": "Early Bird",
+      "item": "",
+      "ivs": {
+        "HP": 13,
+        "Atk": 22,
+        "Def": 22,
+        "Spd": 25,
+        "SpA": 14,
         "SpD": 20
       },
       "evs": {
@@ -88,95 +124,30 @@
         "SpA": 57,
         "SpD": 57
       },
-      "moves": [
-        "Toxic",
-        "Surf",
-        "Ice Beam",
-        "Frustration"
-      ],
-      "ability": "Torrent",
       "types": [
-        "Water"
+        "Normal"
       ],
-      "item": null,
-      "filename": "01_Blastoise.pk3"
-    },
-    {
-      "species": "Kangaskhan",
-      "level": 43,
-      "nature": "Brave",
-      "ivs": {
-        "HP": 21,
-        "Atk": 21,
-        "Def": 13,
-        "Spd": 24,
-        "SpA": 13,
-        "SpD": 12
-      },
-      "evs": {
-        "HP": 58,
-        "Atk": 58,
-        "Def": 57,
-        "Spd": 57,
-        "SpA": 57,
-        "SpD": 57
-      },
       "moves": [
         "Shadow Ball",
         "Frustration",
         "Brick Break",
         "Toxic"
       ],
-      "ability": "Early Bird",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "02_Kangaskhan.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Clefable",
+      "species": "Vaporeon",
       "level": 43,
-      "nature": "Serious",
-      "ivs": {
-        "HP": 14,
-        "Atk": 14,
-        "Def": 18,
-        "Spd": 15,
-        "SpA": 14,
-        "SpD": 12
-      },
-      "evs": {
-        "HP": 58,
-        "Atk": 58,
-        "Def": 57,
-        "Spd": 57,
-        "SpA": 57,
-        "SpD": 57
-      },
-      "moves": [
-        "Encore",
-        "Flamethrower",
-        "Psychic",
-        "Frustration"
-      ],
-      "ability": "Cute Charm",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "03_Clefable.pk3"
-    },
-    {
-      "species": "Magneton",
-      "level": 43,
-      "nature": "Mild",
+      "nature": "Timid",
+      "ability": "Water Absorb",
+      "item": "",
       "ivs": {
         "HP": 21,
-        "Atk": 19,
+        "Atk": 11,
         "Def": 19,
-        "Spd": 15,
-        "SpA": 24,
+        "Spd": 22,
+        "SpA": 28,
         "SpD": 15
       },
       "evs": {
@@ -187,30 +158,30 @@
         "SpA": 57,
         "SpD": 57
       },
+      "types": [
+        "Water"
+      ],
       "moves": [
-        "Thunderbolt",
-        "Thunder Wave",
-        "Reflect",
+        "Bite",
+        "Surf",
+        "Shadow Ball",
         "Toxic"
       ],
-      "ability": "Magnet Pull",
-      "types": [
-        "Electric",
-        "Steel"
-      ],
-      "item": null,
-      "filename": "04_Magneton.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Snorlax",
+      "species": "Gyarados",
       "level": 43,
       "nature": "Brave",
+      "ability": "Intimidate",
+      "item": "",
       "ivs": {
-        "HP": 21,
-        "Atk": 27,
-        "Def": 15,
-        "Spd": 24,
-        "SpA": 16,
+        "HP": 23,
+        "Atk": 30,
+        "Def": 13,
+        "Spd": 20,
+        "SpA": 11,
         "SpD": 14
       },
       "evs": {
@@ -221,30 +192,32 @@
         "SpA": 57,
         "SpD": 57
       },
+      "types": [
+        "Water",
+        "Flying"
+      ],
       "moves": [
-        "Shadow Ball",
         "Frustration",
-        "Yawn",
+        "Toxic",
+        "Bite",
         "Flamethrower"
       ],
-      "ability": "Immunity",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "05_Snorlax.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Hypno",
+      "species": "Slowbro",
       "level": 43,
-      "nature": "Hasty",
+      "nature": "Timid",
+      "ability": "Oblivious",
+      "item": "",
       "ivs": {
-        "HP": 18,
-        "Atk": 16,
-        "Def": 17,
-        "Spd": 22,
+        "HP": 21,
+        "Atk": 13,
+        "Def": 21,
+        "Spd": 15,
         "SpA": 20,
-        "SpD": 16
+        "SpD": 22
       },
       "evs": {
         "HP": 58,
@@ -254,69 +227,53 @@
         "SpA": 57,
         "SpD": 57
       },
-      "moves": [
-        "Shadow Ball",
-        "Psychic",
-        "Frustration",
-        "Thief"
-      ],
-      "ability": "Insomnia",
       "types": [
+        "Water",
         "Psychic"
       ],
-      "item": null,
-      "filename": "06_Hypno.pk3"
+      "moves": [
+        "Psychic",
+        "Shadow Ball",
+        "Flamethrower",
+        "Surf"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Exeggutor",
+      "level": 43,
+      "nature": "Timid",
+      "ability": "Chlorophyll",
+      "item": "",
+      "ivs": {
+        "HP": 18,
+        "Atk": 15,
+        "Def": 13,
+        "Spd": 25,
+        "SpA": 17,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "types": [
+        "Grass",
+        "Psychic"
+      ],
+      "moves": [
+        "Psychic",
+        "Solar Beam",
+        "Thief",
+        "Light Screen"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Rattata",
-    "Route 2": "Caterpie",
-    "Viridian Forest": "Caterpie",
-    "Route 3": "Spearow",
-    "Mt. Moon": "Geodude",
-    "Route 4": "Spearow",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Oddish",
-    "Route 25": "Weedle",
-    "Route 5": "Pidgey",
-    "Route 6": "Meowth",
-    "Route 11": "Ekans",
-    "Diglett's Cave": "Diglett",
-    "Route 9": "Rattata",
-    "Route 10": "Spearow",
-    "Rock Tunnel": "Geodude",
-    "Route 7": "Meowth",
-    "Route 8": "Growlithe",
-    "Celadon Mansion": "Eevee",
-    "Route 16": "Rattata",
-    "Route 16 (static)": "Snorlax",
-    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
-    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
-    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
-    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
-    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
-    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
-    "Pokemon Tower": "Gastly",
-    "Route 12": "Oddish",
-    "Route 12 (static)": "Snorlax",
-    "Route 13": "Venonat",
-    "Route 14": "Gloom",
-    "Route 15": "Pidgeotto",
-    "Safari Zone": "Venonat",
-    "Route 17": "Doduo",
-    "Route 18": "Rattata",
-    "Route 19": "Tentacool",
-    "Gift: Silph Co. 7F (gift)": "Lapras",
-    "Route 20": "Tentacool",
-    "Seafoam Islands": "Golduck",
-    "Seafoam Islands (static)": "Articuno",
-    "Route 21": "Tangela",
-    "Power Plant": "Voltorb",
-    "Power Plant (static)": "Zapdos",
-    "Pokemon Mansion": "Koffing",
-    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
-    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl"
-  }
+  ]
 }

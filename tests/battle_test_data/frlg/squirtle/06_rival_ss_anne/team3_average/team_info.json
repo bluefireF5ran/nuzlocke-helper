@@ -1,13 +1,12 @@
 {
   "boss_name": "Rival - S.S. Anne",
-  "boss_index": 5,
+  "boss_index": 0,
   "level_cap": 24,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "average",
   "team_id": 3,
   "seed": 33333,
-  "include_starter": true,
   "boss_team": [
     {
       "name": "Pidgeotto",
@@ -65,18 +64,21 @@
     }
   ],
   "trainer_items": [],
+  "ai_flags": 7,
   "party": [
     {
-      "species": "Wartortle",
+      "species": "Charmeleon",
       "level": 24,
-      "nature": "Naive",
+      "nature": "Quiet",
+      "ability": "Blaze",
+      "item": "",
       "ivs": {
-        "HP": 15,
-        "Atk": 18,
-        "Def": 20,
-        "Spd": 21,
-        "SpA": 9,
-        "SpD": 9
+        "HP": 18,
+        "Atk": 12,
+        "Def": 12,
+        "Spd": 20,
+        "SpA": 20,
+        "SpD": 8
       },
       "evs": {
         "HP": 32,
@@ -86,29 +88,167 @@
         "SpA": 32,
         "SpD": 32
       },
-      "moves": [
-        "Water Pulse",
-        "Brick Break",
-        "Tail Whip",
-        "Secret Power"
-      ],
-      "ability": "Torrent",
       "types": [
-        "Water"
+        "Fire"
       ],
-      "item": null,
-      "filename": "01_Wartortle.pk3"
+      "moves": [
+        "Ember",
+        "Brick Break",
+        "Secret Power",
+        "Growl"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Nidorino",
+      "species": "Pikachu",
+      "level": 24,
+      "nature": "Serious",
+      "ability": "Static",
+      "item": "",
+      "ivs": {
+        "HP": 16,
+        "Atk": 8,
+        "Def": 18,
+        "Spd": 20,
+        "SpA": 10,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Electric"
+      ],
+      "moves": [
+        "Brick Break",
+        "Thunder Shock",
+        "Thunder Wave",
+        "Charm"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Clefairy",
+      "level": 24,
+      "nature": "Serious",
+      "ability": "Cute Charm",
+      "item": "",
+      "ivs": {
+        "HP": 13,
+        "Atk": 10,
+        "Def": 17,
+        "Spd": 12,
+        "SpA": 26,
+        "SpD": 12
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Normal"
+      ],
+      "moves": [
+        "Encore",
+        "Brick Break",
+        "Reflect",
+        "Secret Power"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Dugtrio",
+      "level": 24,
+      "nature": "Jolly",
+      "ability": "Sand Veil",
+      "item": "",
+      "ivs": {
+        "HP": 22,
+        "Atk": 25,
+        "Def": 11,
+        "Spd": 17,
+        "SpA": 17,
+        "SpD": 20
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Ground"
+      ],
+      "moves": [
+        "Dig",
+        "Secret Power",
+        "Rock Tomb",
+        "Growl"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Gyarados",
       "level": 24,
       "nature": "Brave",
+      "ability": "Intimidate",
+      "item": "",
       "ivs": {
-        "HP": 17,
-        "Atk": 15,
-        "Def": 14,
-        "Spd": 21,
-        "SpA": 19,
+        "HP": 14,
+        "Atk": 11,
+        "Def": 15,
+        "Spd": 17,
+        "SpA": 14,
+        "SpD": 17
+      },
+      "evs": {
+        "HP": 32,
+        "Atk": 32,
+        "Def": 32,
+        "Spd": 32,
+        "SpA": 32,
+        "SpD": 32
+      },
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "moves": [
+        "Thrash",
+        "Water Pulse",
+        "Bite",
+        "Attract"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Meowth",
+      "level": 24,
+      "nature": "Hardy",
+      "ability": "Pickup",
+      "item": "",
+      "ivs": {
+        "HP": 22,
+        "Atk": 14,
+        "Def": 15,
+        "Spd": 14,
+        "SpA": 14,
         "SpD": 19
       },
       "evs": {
@@ -119,169 +259,17 @@
         "SpA": 32,
         "SpD": 32
       },
+      "types": [
+        "Normal"
+      ],
       "moves": [
         "Secret Power",
-        "Water Pulse",
-        "Peck",
-        "Leer"
-      ],
-      "ability": "Poison Point",
-      "types": [
-        "Poison"
-      ],
-      "item": null,
-      "filename": "02_Nidorino.pk3"
-    },
-    {
-      "species": "Nidoking",
-      "level": 24,
-      "nature": "Naive",
-      "ivs": {
-        "HP": 14,
-        "Atk": 17,
-        "Def": 10,
-        "Spd": 18,
-        "SpA": 17,
-        "SpD": 14
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Brick Break",
-        "Leer",
-        "Secret Power",
-        "Dig"
-      ],
-      "ability": "Poison Point",
-      "types": [
-        "Poison",
-        "Ground"
-      ],
-      "item": null,
-      "filename": "03_Nidoking.pk3"
-    },
-    {
-      "species": "Farfetch'd",
-      "level": 24,
-      "nature": "Hardy",
-      "ivs": {
-        "HP": 12,
-        "Atk": 20,
-        "Def": 17,
-        "Spd": 13,
-        "SpA": 10,
-        "SpD": 14
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Secret Power",
-        "Peck",
-        "Thief",
-        "Leer"
-      ],
-      "ability": "Keen Eye",
-      "types": [
-        "Normal",
-        "Flying"
-      ],
-      "item": null,
-      "filename": "04_Farfetchd.pk3"
-    },
-    {
-      "species": "Pikachu",
-      "level": 24,
-      "nature": "Hasty",
-      "ivs": {
-        "HP": 20,
-        "Atk": 13,
-        "Def": 8,
-        "Spd": 16,
-        "SpA": 10,
-        "SpD": 18
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
-        "Brick Break",
-        "Thundershock",
-        "Thunder Wave",
-        "Charm"
-      ],
-      "ability": "Static",
-      "types": [
-        "Electric"
-      ],
-      "item": null,
-      "filename": "05_Pikachu.pk3"
-    },
-    {
-      "species": "Nidorina",
-      "level": 24,
-      "nature": "Hardy",
-      "ivs": {
-        "HP": 19,
-        "Atk": 9,
-        "Def": 8,
-        "Spd": 20,
-        "SpA": 18,
-        "SpD": 16
-      },
-      "evs": {
-        "HP": 32,
-        "Atk": 32,
-        "Def": 32,
-        "Spd": 32,
-        "SpA": 32,
-        "SpD": 32
-      },
-      "moves": [
         "Bite",
         "Water Pulse",
-        "Secret Power",
         "Growl"
       ],
-      "ability": "Poison Point",
-      "types": [
-        "Poison"
-      ],
-      "item": null,
-      "filename": "06_Nidorina.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Mankey",
-    "Route 2": "Pidgey",
-    "Viridian Forest": "Pikachu",
-    "Route 3": "Pidgey",
-    "Mt. Moon": "Paras",
-    "Route 4": "Ekans",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Oddish",
-    "Route 25": "Oddish",
-    "Route 5": "Pidgey",
-    "Route 6": "Meowth",
-    "Route 11": "Spearow",
-    "Diglett's Cave": "Diglett"
-  }
+  ]
 }

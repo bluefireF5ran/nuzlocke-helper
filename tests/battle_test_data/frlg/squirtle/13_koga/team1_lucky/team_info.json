@@ -1,13 +1,12 @@
 {
   "boss_name": "Koga",
-  "boss_index": 12,
+  "boss_index": 0,
   "level_cap": 43,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "lucky",
   "team_id": 1,
   "seed": 11111,
-  "include_starter": true,
   "boss_team": [
     {
       "name": "Koffing",
@@ -65,18 +64,21 @@
   "trainer_items": [
     "Hyper Potion"
   ],
+  "ai_flags": 7,
   "party": [
     {
       "species": "Blastoise",
       "level": 43,
-      "nature": "Hardy",
+      "nature": "Naive",
+      "ability": "Torrent",
+      "item": "",
       "ivs": {
-        "HP": 24,
-        "Atk": 24,
+        "HP": 22,
+        "Atk": 25,
         "Def": 21,
-        "Spd": 23,
-        "SpA": 23,
-        "SpD": 18
+        "Spd": 30,
+        "SpA": 18,
+        "SpD": 24
       },
       "evs": {
         "HP": 58,
@@ -86,30 +88,31 @@
         "SpA": 57,
         "SpD": 57
       },
-      "moves": [
-        "Surf",
-        "Ice Beam",
-        "Frustration",
-        "Dig"
-      ],
-      "ability": "Torrent",
       "types": [
         "Water"
       ],
-      "item": null,
-      "filename": "01_Blastoise.pk3"
+      "moves": [
+        "Surf",
+        "Dig",
+        "Ice Beam",
+        "Frustration"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Alakazam",
       "level": 43,
       "nature": "Mild",
+      "ability": "Synchronize",
+      "item": "",
       "ivs": {
-        "HP": 25,
-        "Atk": 16,
-        "Def": 21,
-        "Spd": 21,
-        "SpA": 25,
-        "SpD": 16
+        "HP": 23,
+        "Atk": 13,
+        "Def": 25,
+        "Spd": 26,
+        "SpA": 30,
+        "SpD": 24
       },
       "evs": {
         "HP": 58,
@@ -119,97 +122,30 @@
         "SpA": 57,
         "SpD": 57
       },
+      "types": [
+        "Psychic"
+      ],
       "moves": [
         "Psychic",
         "Light Screen",
         "Reflect",
         "Double Team"
       ],
-      "ability": "Synchronize",
-      "types": [
-        "Psychic"
-      ],
-      "item": null,
-      "filename": "02_Alakazam.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
       "species": "Venusaur",
       "level": 43,
-      "nature": "Mild",
-      "ivs": {
-        "HP": 18,
-        "Atk": 14,
-        "Def": 24,
-        "Spd": 20,
-        "SpA": 28,
-        "SpD": 23
-      },
-      "evs": {
-        "HP": 58,
-        "Atk": 58,
-        "Def": 57,
-        "Spd": 57,
-        "SpA": 57,
-        "SpD": 57
-      },
-      "moves": [
-        "Giga Drain",
-        "Leech Seed",
-        "Frustration",
-        "Sleep Powder"
-      ],
+      "nature": "Modest",
       "ability": "Overgrow",
-      "types": [
-        "Grass",
-        "Poison"
-      ],
-      "item": null,
-      "filename": "03_Venusaur.pk3"
-    },
-    {
-      "species": "Cloyster",
-      "level": 43,
-      "nature": "Hardy",
+      "item": "",
       "ivs": {
-        "HP": 17,
-        "Atk": 18,
-        "Def": 20,
-        "Spd": 20,
-        "SpA": 20,
-        "SpD": 25
-      },
-      "evs": {
-        "HP": 58,
-        "Atk": 58,
-        "Def": 57,
-        "Spd": 57,
-        "SpA": 57,
-        "SpD": 57
-      },
-      "moves": [
-        "Surf",
-        "Ice Beam",
-        "Frustration",
-        "Double Team"
-      ],
-      "ability": "Shell Armor",
-      "types": [
-        "Water",
-        "Ice"
-      ],
-      "item": null,
-      "filename": "04_Cloyster.pk3"
-    },
-    {
-      "species": "Hypno",
-      "level": 43,
-      "nature": "Naive",
-      "ivs": {
-        "HP": 28,
-        "Atk": 15,
+        "HP": 23,
+        "Atk": 21,
         "Def": 16,
-        "Spd": 17,
-        "SpA": 23,
+        "Spd": 28,
+        "SpA": 30,
         "SpD": 15
       },
       "evs": {
@@ -220,30 +156,32 @@
         "SpA": 57,
         "SpD": 57
       },
-      "moves": [
-        "Psychic",
-        "Frustration",
-        "Light Screen",
-        "Reflect"
-      ],
-      "ability": "Insomnia",
       "types": [
-        "Psychic"
+        "Grass",
+        "Poison"
       ],
-      "item": null,
-      "filename": "05_Hypno.pk3"
+      "moves": [
+        "Giga Drain",
+        "Leech Seed",
+        "Return",
+        "Sleep Powder"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Exeggutor",
+      "species": "Clefable",
       "level": 43,
-      "nature": "Mild",
+      "nature": "Docile",
+      "ability": "Cute Charm",
+      "item": "",
       "ivs": {
-        "HP": 23,
-        "Atk": 16,
-        "Def": 16,
+        "HP": 22,
+        "Atk": 15,
+        "Def": 18,
         "Spd": 22,
-        "SpA": 28,
-        "SpD": 25
+        "SpA": 20,
+        "SpD": 21
       },
       "evs": {
         "HP": 58,
@@ -253,60 +191,86 @@
         "SpA": 57,
         "SpD": 57
       },
+      "types": [
+        "Normal"
+      ],
       "moves": [
         "Psychic",
-        "Solarbeam",
-        "Light Screen",
-        "Leech Seed"
+        "Frustration",
+        "Encore",
+        "Flamethrower"
       ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Hypno",
+      "level": 43,
+      "nature": "Hardy",
+      "ability": "Insomnia",
+      "item": "",
+      "ivs": {
+        "HP": 22,
+        "Atk": 20,
+        "Def": 15,
+        "Spd": 25,
+        "SpA": 22,
+        "SpD": 19
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
+      "types": [
+        "Psychic"
+      ],
+      "moves": [
+        "Psychic",
+        "Frustration",
+        "Shadow Ball",
+        "Reflect"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Exeggutor",
+      "level": 43,
+      "nature": "Mild",
       "ability": "Chlorophyll",
+      "item": "",
+      "ivs": {
+        "HP": 23,
+        "Atk": 16,
+        "Def": 24,
+        "Spd": 27,
+        "SpA": 30,
+        "SpD": 24
+      },
+      "evs": {
+        "HP": 58,
+        "Atk": 58,
+        "Def": 57,
+        "Spd": 57,
+        "SpA": 57,
+        "SpD": 57
+      },
       "types": [
         "Grass",
         "Psychic"
       ],
-      "item": null,
-      "filename": "06_Exeggutor.pk3"
+      "moves": [
+        "Psychic",
+        "Solar Beam",
+        "Light Screen",
+        "Reflect"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Mankey",
-    "Route 2": "Pidgey",
-    "Viridian Forest": "Kakuna",
-    "Route 3": "Jigglypuff",
-    "Mt. Moon": "Paras",
-    "Route 4": "Mankey",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Abra",
-    "Route 25": "Abra",
-    "Route 5": "Pidgey",
-    "Route 6": "Pidgey",
-    "Route 11": "Ekans",
-    "Diglett's Cave": "Diglett",
-    "Route 9": "Rattata",
-    "Route 10": "Voltorb",
-    "Rock Tunnel": "Mankey",
-    "Route 7": "Growlithe",
-    "Route 8": "Pidgey",
-    "Celadon Mansion": "Eevee",
-    "Route 16": "Raticate",
-    "Route 16 (static)": "Snorlax",
-    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
-    "Gift: Celadon Game Corner (500 coins FR / 750 coins LG)": "Clefairy",
-    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
-    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
-    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
-    "Pokemon Tower": "Gastly",
-    "Route 12": "Gloom",
-    "Route 12 (static)": "Snorlax",
-    "Route 13": "Pidgey",
-    "Route 14": "Oddish",
-    "Route 15": "Pidgeotto",
-    "Safari Zone": "Paras",
-    "Route 17": "Raticate",
-    "Route 18": "Raticate",
-    "Route 19": "Tentacool",
-    "Gift: Silph Co. 7F (gift)": "Lapras"
-  }
+  ]
 }

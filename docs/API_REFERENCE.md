@@ -900,7 +900,7 @@ Set the active game version (e.g. `firered`/`leafgreen` for FRLG).
 
 ### `POST /api/reload`
 
-Force reload save data and snapshot team history.
+Force reload save data, detect changes, and snapshot team history.
 
 **Request Body**: None
 
@@ -911,9 +911,44 @@ Force reload save data and snapshot team history.
   "ok": true,
   "trainer": "FRAN",
   "party_count": 5,
-  "boss": "Flannery"
+  "boss": "Flannery",
+  "suggestions": {
+    "potential_deaths": [
+      {"species": "Zigzagoon", "level": 8, "met_location": "Route 101", "met_level": 5}
+    ],
+    "potential_encounters": [
+      {"species": "Ralts", "level": 4, "met_location": "Route 102"}
+    ]
+  }
 }
 ```
+
+The `suggestions` field contains auto-detected changes between the last team history snapshot and the current save state. Empty arrays if no changes detected or no prior snapshot exists.
+
+---
+
+### `POST /api/auto_detect`
+
+Detect changes between current and previous save state. Returns suggestions for potential deaths and new encounters.
+
+**Request Body**: None
+
+**Response** (JSON):
+
+```json
+{
+  "suggestions": {
+    "potential_deaths": [
+      {"species": "Zigzagoon", "level": 8, "met_location": "Route 101", "met_level": 5}
+    ],
+    "potential_encounters": [
+      {"species": "Ralts", "level": 4, "met_location": "Route 102"}
+    ]
+  }
+}
+```
+
+Returns 400 if no save file is configured. Uses PID-based diffing for unique Pokemon identification. Only suggests encounters where the OT matches the player (filters traded Pokemon).
 
 ---
 
@@ -1104,6 +1139,9 @@ Common HTTP status codes:
 Run state is persisted as a sidecar JSON file alongside the save file:
 - Save: `Emulator/ROMs/Pokemon - Emerald Version (USA, Europe).sav`
 - State: `Emulator/ROMs/Pokemon - Emerald Version (USA, Europe).nuzlocke_state.json`
+- Backup: `Emulator/ROMs/Pokemon - Emerald Version (USA, Europe).nuzlocke_state.json.bak`
+
+State writes are atomic (temp file + `os.replace()`). If the main state file is corrupt, `load_state()` automatically recovers from the `.bak` file.
 
 The state file is managed by [`core/run_state.py`](../core/run_state.py) and tracks:
 - `used_tms` — TM usage records
@@ -1112,4 +1150,4 @@ The state file is managed by [`core/run_state.py`](../core/run_state.py) and tra
 - `graveyard` — Death records with species, level, cause, types
 - `boss_notes` — Boss → free-text notes
 - `undo_stack` — Stack of undo-able mutations
-- `team_history` — Snapshots of team composition over time
+- `team_history` — Snapshots of team composition over time (includes PID, OT, OTID per mon)

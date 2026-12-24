@@ -1,0 +1,1076 @@
+
+========================================================================
+  Rival - Route 22  |  Starter: Squirtle  |  Quality: lucky  |  Level Cap: 9
+========================================================================
+
+  BOSS TEAM:
+    Pidgey          Lv9  ['Normal', 'Flying']  moves=['Tackle', 'Sand Attack']
+    Bulbasaur       Lv9  ['Grass', 'Poison']  moves=['Tackle', 'Growl']
+
+  PLAYER PARTY:
+    Squirtle        Lv9  ['Water']  moves=['Bubble', 'Tail Whip', 'Tackle']  Hardy  IVs={'HP': 24, 'Atk': 25, 'Def': 17, 'Spd': 19, 'SpA': 25, 'SpD': 20}
+    Bulbasaur       Lv9  ['Grass', 'Poison']  moves=['Leech Seed', 'Growl', 'Tackle']  Mild  IVs={'HP': 27, 'Atk': 25, 'Def': 20, 'Spd': 18, 'SpA': 27, 'SpD': 25}
+    Pikachu         Lv9  ['Electric']  moves=['Thunder Shock', 'Thunder Wave', 'Charm', 'Tail Whip']  Naive  IVs={'HP': 20, 'Atk': 24, 'Def': 19, 'Spd': 18, 'SpA': 22, 'SpD': 19}
+    Charmander      Lv9  ['Fire']  moves=['Ember', 'Growl', 'Scratch']  Serious  IVs={'HP': 17, 'Atk': 21, 'Def': 21, 'Spd': 23, 'SpA': 22, 'SpD': 20}
+    Mankey          Lv9  ['Fighting']  moves=['Scratch', 'Leer', 'Low Kick']  Lonely  IVs={'HP': 22, 'Atk': 30, 'Def': 25, 'Spd': 26, 'SpA': 20, 'SpD': 18}
+    Rattata         Lv9  ['Normal']  moves=['Quick Attack', 'Tackle', 'Tail Whip']  Jolly  IVs={'HP': 21, 'Atk': 25, 'Def': 25, 'Spd': 21, 'SpA': 13, 'SpD': 25}
+
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║                       BATTLE PLAN                              ║
+  ╚══════════════════════════════════════════════════════════════════╝
+  Strategy: Debuff Pivot:Charm
+  Lead:    Pikachu  [██████████] 27/27 (100%)
+  Order:   Pikachu → Charmander
+
+  📍 BOSS #1: Pidgey Lv9
+  ┌─ Step 1: ⚔️  FIGHT
+  │
+  │  Pikachu   vs   Pidgey Lv9
+  │  Use: Thunder Shock
+  │  Est. turns: ~2
+  │  HP: 27 → 18-20  (lose 9-7, 67-74% left)
+  │  → Lvl 9 12 SpA 22 IVs Pikachu Thunder Shock vs. Lvl 9 0 HP / 0 SpD Pidgey: 15-18 (53.5 - 64.2%) -- guaranteed 2HKO
+  │  ← Boss: Lvl 9 0 Atk Pidgey Tackle vs. Lvl 9 12 HP 20 IVs / 12 Def 19 IVs Pikachu: 7-9 (25.9 - 33.3%) -- 0.1% chance to 3HKO
+  └─────────────────────────────────────────────────────────────────
+  ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ 
+  📍 BOSS #2: Bulbasaur Lv9
+  ┌─ Step 2: 📉 DEBUFF PIVOT
+  │
+  │  Pikachu   vs   Bulbasaur Lv9
+  │  Use: Charm
+  │  Est. turns: ~1
+  │  HP: 18 → 12-12  (lose 6-6, 44-44% left)
+  │  → Debuff boss (atk -2) with Charm
+  │  ← Boss: Lvl 9 0 Atk Bulbasaur Tackle vs. Lvl 9 12 HP 20 IVs / 12 Def 19 IVs Pikachu: 5-6 (18.5 - 22.2%) -- possible 5HKO
+  └─────────────────────────────────────────────────────────────────
+  ┌─ Step 3: 🔄 SWITCH IN
+  │
+  │  Pikachu → Charmander   (vs Bulbasaur Lv9)
+  │  Switch-in dmg: 5-6
+  └─────────────────────────────────────────────────────────────────
+  ┌─ Step 4: ⚔️  FIGHT (post-status)
+  │
+  │  Charmander   vs   Bulbasaur Lv9
+  │  Use: Ember
+  │  Est. turns: ~3
+  │  HP: 27 → 14-16  (lose 13-11, 52-59% left)
+  │  → Lvl 9 12 SpA 22 IVs Charmander Ember vs. Lvl 9 0 HP / 0 SpD Bulbasaur: 11-14 (37.9 - 48.2%) -- guaranteed 3HKO
+  │  ← Boss: Lvl 9 0 Atk Bulbasaur Tackle vs. Lvl 9 12 HP 17 IVs / 12 Def 21 IVs Charmander: 5-6 (18.5 - 22.2%) -- possible 5HKO
+  └─────────────────────────────────────────────────────────────────
+
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  PLAN SUMMARY                                              ║
+  ╠══════════════════════════════════════════════════════════════╣
+  ║  Deaths: 0   HP Lost: 28   Max Risk: 0%          ║
+  ╠══════════════════════════════════════════════════════════════╣
+  ║  Team HP after battle:                                      ║
+  ║     Squirtle         29/29 (100%)  Healthy                   ║
+  ║     Bulbasaur        29/29 (100%)  Healthy                   ║
+  ║     Pikachu           12/27 (44%)  Low                       ║
+  ║     Charmander        14/27 (52%)  Moderate                  ║
+  ║     Mankey           28/28 (100%)  Healthy                   ║
+  ║     Rattata          26/26 (100%)  Healthy                   ║
+  ╚══════════════════════════════════════════════════════════════╝
+
+  MATCHUP SUMMARY:
+  --------------------------------------------------------------------
+
+    Squirtle:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 14 vs 17) [CAN SOLO RISKY]
+          (HP: 29 vs 28)  KO in 5-6t, die in 5-6t  HP left: 0-4
+        → Bubble                 5-   6 dmg  [] (18-21% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        → Tackle                 5-   6 dmg  [] (18-21% HP)
+        ← Tackle                 5-   6 dmg  [] (17-21% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 14 vs 15) [CAN SOLO RISKY]
+          (HP: 29 vs 29)  KO in 6-8t, die in 6-8t  HP left: 0-5
+        → Bubble                 1-   2 dmg  [] (3-7% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-17% HP)
+        ← Tackle                 4-   5 dmg  [] (14-17% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Bulbasaur:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 14 vs 17)
+          (HP: 29 vs 28)  KO in 5-6t, die in 4-5t  HP left: 0-0
+        → Leech Seed             0-   0 dmg  [] (0-0% HP)
+        → Growl                  0-   0 dmg  [] (0-0% HP)
+        → Tackle                 5-   6 dmg  [] (18-21% HP)
+        ← Tackle                 7-   9 dmg  [] (24-31% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 14 vs 15)
+          (HP: 29 vs 29)  KO in 6-8t, die in 5-6t  HP left: 0-0
+        → Leech Seed             0-   0 dmg  [] (0-0% HP)
+        → Growl                  0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-17% HP)
+        ← Tackle                 5-   6 dmg  [] (17-21% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Pikachu:
+      vs Pidgey_Lv9: OUTSPEED (Spd 25 vs 17) [CAN SOLO SAFE]
+          (HP: 27 vs 28)  KO in 2-2t, die in 3-4t  HP left: 18-20
+        → Thunder Shock         15-  18 dmg  [] (54-64% HP)
+        → Thunder Wave           0-   0 dmg  [] (0-0% HP)
+        → Charm                  0-   0 dmg  [] (0-0% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 7-   9 dmg  [] (26-33% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 25 vs 15)
+          (HP: 27 vs 29)  KO in 10-15t, die in 5-6t  HP left: 0-0
+        → Thunder Shock          2-   3 dmg  [] (7-10% HP)
+        → Thunder Wave           0-   0 dmg  [] (0-0% HP)
+        → Charm                  0-   0 dmg  [] (0-0% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   6 dmg  [] (19-22% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Charmander:
+      vs Pidgey_Lv9: OUTSPEED (Spd 19 vs 17) [CAN SOLO SAFE]
+          (HP: 27 vs 28)  KO in 3-4t, die in 4-6t  HP left: 6-17
+        → Ember                  8-  10 dmg  [] (29-36% HP)
+        → Growl                  0-   0 dmg  [] (0-0% HP)
+        → Scratch                5-   6 dmg  [] (18-21% HP)
+        ← Tackle                 5-   7 dmg  [] (19-26% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 19 vs 15) [CAN SOLO SAFE]
+          (HP: 27 vs 29)  KO in 3-3t, die in 5-6t  HP left: 15-17
+        → Ember                 11-  14 dmg  [] (38-48% HP)
+        → Growl                  0-   0 dmg  [] (0-0% HP)
+        → Scratch                5-   6 dmg  [] (17-21% HP)
+        ← Tackle                 5-   6 dmg  [] (19-22% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Mankey:
+      vs Pidgey_Lv9: OUTSPEED (Spd 20 vs 17) [CAN SOLO RISKY]
+          (HP: 28 vs 28)  KO in 4-5t, die in 4-4t  HP left: 0-7
+        → Scratch                6-   8 dmg  [] (21-29% HP)
+        → Leer                   0-   0 dmg  [] (0-0% HP)
+        → Low Kick               5-   7 dmg  [] (18-25% HP)
+        ← Tackle                 7-   9 dmg  [] (25-32% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 20 vs 15) [CAN SOLO RISKY]
+          (HP: 28 vs 29)  KO in 4-5t, die in 4-6t  HP left: 0-13
+        → Scratch                6-   8 dmg  [] (21-28% HP)
+        → Leer                   0-   0 dmg  [] (0-0% HP)
+        → Low Kick               2-   3 dmg  [] (7-10% HP)
+        ← Tackle                 5-   7 dmg  [] (18-25% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Rattata:
+      vs Pidgey_Lv9: OUTSPEED (Spd 22 vs 17) [CAN SOLO RISKY]
+          (HP: 26 vs 28)  KO in 4-4t, die in 3-4t  HP left: 0-5
+        → Quick Attack           7-   9 dmg  [] (25-32% HP)
+        → Tackle                 7-   9 dmg  [] (25-32% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 7-   9 dmg  [] (27-35% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 22 vs 15) [CAN SOLO SAFE]
+          (HP: 26 vs 29)  KO in 4-5t, die in 5-6t  HP left: 2-11
+        → Quick Attack           7-   9 dmg  [] (24-31% HP)
+        → Tackle                 5-   7 dmg  [] (17-24% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   6 dmg  [] (19-23% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+  MONTE CARLO RESULTS:
+  --------------------------------------------------------------------
+    Trials:          1000
+    Win Rate:         100.0%
+    Expected Deaths:  0.00
+    Avg Turns:        5.8
+    Death Distribution:
+      0 deaths: 99.9%
+      1 deaths: 0.1%
+    Who Dies:
+      Charmander          1/1000  (0.1%)
+    Switch Targets:
+      → Charmander       1000 switches  (100.0%/trial)  [Bulbasaur:1000]
+    Boss Move Frequency:
+      Tackle                      2353 uses
+      Growl                       1464 uses
+      Sand Attack                 1012 uses
+    Revealed Boss Moves:
+      Pidgey: Sand Attack 52%, Tackle 48%
+      Bulbasaur: Growl 51%, Tackle 49%
+    Turn Timeline (first 10 turns):
+      Turn                       Player HP                         Boss HP
+         1  avg=    23  p10=    18  p90=    27  avg=    11  p10=    10  p90=    13
+         2  avg=    23  p10=    18  p90=    27  avg=     2  p10=     0  p90=     0
+         3  avg=    21  p10=    21  p90=    22  avg=    28  p10=    29  p90=    29
+         4  avg=    18  p10=    15  p90=    22  avg=    15  p10=     7  p90=    18
+         5  avg=    16  p10=    10  p90=    22  avg=     3  p10=     0  p90=     6
+         6  avg=    16  p10=    10  p90=    22  avg=     0  p10=     0  p90=     0
+         7  avg=    21  p10=    21  p90=    21  avg=     0  p10=     0  p90=     0
+
+  EXPERT EXPECTATIONS (fill in):
+  --------------------------------------------------------------------
+    Expected outcome:      ___________ (win/loss)
+    Expected deaths:       ___________
+    Best lead:             ___________
+    Key strategy notes:    ___________
+    Simulator accuracy:    ___________ (good/overestimates/underestimates)
+
+========================================================================
+  Rival - Route 22  |  Starter: Squirtle  |  Quality: above_average  |  Level Cap: 9
+========================================================================
+
+  BOSS TEAM:
+    Pidgey          Lv9  ['Normal', 'Flying']  moves=['Tackle', 'Sand Attack']
+    Bulbasaur       Lv9  ['Grass', 'Poison']  moves=['Tackle', 'Growl']
+
+  PLAYER PARTY:
+    Squirtle        Lv9  ['Water']  moves=['Bubble', 'Tail Whip', 'Tackle']  Naive  IVs={'HP': 23, 'Atk': 16, 'Def': 14, 'Spd': 22, 'SpA': 15, 'SpD': 22}
+    Bulbasaur       Lv9  ['Grass', 'Poison']  moves=['Leech Seed', 'Growl', 'Tackle']  Mild  IVs={'HP': 23, 'Atk': 19, 'Def': 12, 'Spd': 26, 'SpA': 30, 'SpD': 19}
+    Pikachu         Lv9  ['Electric']  moves=['Thunder Shock', 'Thunder Wave', 'Charm', 'Tail Whip']  Hasty  IVs={'HP': 14, 'Atk': 16, 'Def': 20, 'Spd': 23, 'SpA': 14, 'SpD': 21}
+    Rattata         Lv9  ['Normal']  moves=['Quick Attack', 'Tackle', 'Tail Whip']  Adamant  IVs={'HP': 24, 'Atk': 24, 'Def': 14, 'Spd': 26, 'SpA': 12, 'SpD': 18}
+    Mankey          Lv9  ['Fighting']  moves=['Scratch', 'Leer', 'Low Kick']  Lonely  IVs={'HP': 13, 'Atk': 20, 'Def': 22, 'Spd': 26, 'SpA': 10, 'SpD': 14}
+    Charmander      Lv9  ['Fire']  moves=['Ember', 'Growl', 'Scratch']  Naive  IVs={'HP': 17, 'Atk': 20, 'Def': 16, 'Spd': 22, 'SpA': 14, 'SpD': 22}
+
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║                       BATTLE PLAN                              ║
+  ╚══════════════════════════════════════════════════════════════════╝
+  Strategy: Debuff Pivot:Charm
+  Lead:    Pikachu  [██████████] 26/26 (100%)
+  Order:   Pikachu → Charmander
+
+  📍 BOSS #1: Pidgey Lv9
+  ┌─ Step 1: ⚔️  FIGHT
+  │
+  │  Pikachu   vs   Pidgey Lv9
+  │  Use: Thunder Shock
+  │  Est. turns: ~2
+  │  HP: 26 → 16-18  (lose 10-8, 62-69% left)
+  │  → Lvl 9 12 SpA 14 IVs Pikachu Thunder Shock vs. Lvl 9 0 HP / 0 SpD Pidgey: 15-18 (53.5 - 64.2%) -- guaranteed 2HKO
+  │  ← Boss: Lvl 9 0 Atk Pidgey Tackle vs. Lvl 9 12 HP 14 IVs / 12- Def 20 IVs Pikachu: 8-10 (30.7 - 38.4%) -- 78.6% chance to 3HKO
+  └─────────────────────────────────────────────────────────────────
+  ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ 
+  📍 BOSS #2: Bulbasaur Lv9
+  ┌─ Step 2: 📉 DEBUFF PIVOT
+  │
+  │  Pikachu   vs   Bulbasaur Lv9
+  │  Use: Charm
+  │  Est. turns: ~1
+  │  HP: 16 → 9-9  (lose 7-7, 35-35% left)
+  │  → Debuff boss (atk -2) with Charm
+  │  ← Boss: Lvl 9 0 Atk Bulbasaur Tackle vs. Lvl 9 12 HP 14 IVs / 12- Def 20 IVs Pikachu: 5-7 (19.2 - 26.9%) -- 1.9% chance to 4HKO
+  └─────────────────────────────────────────────────────────────────
+  ┌─ Step 3: 🔄 SWITCH IN
+  │
+  │  Pikachu → Charmander   (vs Bulbasaur Lv9)
+  │  Switch-in dmg: 5-6
+  └─────────────────────────────────────────────────────────────────
+  ┌─ Step 4: ⚔️  FIGHT (post-status)
+  │
+  │  Charmander   vs   Bulbasaur Lv9
+  │  Use: Ember
+  │  Est. turns: ~3
+  │  HP: 27 → 14-16  (lose 13-11, 52-59% left)
+  │  → Lvl 9 12 SpA 14 IVs Charmander Ember vs. Lvl 9 0 HP / 0 SpD Bulbasaur: 11-14 (37.9 - 48.2%) -- guaranteed 3HKO
+  │  ← Boss: Lvl 9 0 Atk Bulbasaur Tackle vs. Lvl 9 12 HP 17 IVs / 12 Def 16 IVs Charmander: 5-6 (18.5 - 22.2%) -- possible 5HKO
+  └─────────────────────────────────────────────────────────────────
+
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  PLAN SUMMARY                                              ║
+  ╠══════════════════════════════════════════════════════════════╣
+  ║  Deaths: 0   HP Lost: 30   Max Risk: 0%          ║
+  ╠══════════════════════════════════════════════════════════════╣
+  ║  Team HP after battle:                                      ║
+  ║     Squirtle         29/29 (100%)  Healthy                   ║
+  ║     Bulbasaur        29/29 (100%)  Healthy                   ║
+  ║     Pikachu            9/26 (35%)  Low                       ║
+  ║     Rattata          26/26 (100%)  Healthy                   ║
+  ║     Mankey           27/27 (100%)  Healthy                   ║
+  ║     Charmander        14/27 (52%)  Moderate                  ║
+  ╚══════════════════════════════════════════════════════════════╝
+
+  MATCHUP SUMMARY:
+  --------------------------------------------------------------------
+
+    Squirtle:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 15 vs 17) [CAN SOLO RISKY]
+          (HP: 29 vs 28)  KO in 5-6t, die in 5-6t  HP left: 0-4
+        → Bubble                 5-   6 dmg  [] (18-21% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-18% HP)
+        ← Tackle                 5-   6 dmg  [] (17-21% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 15 vs 15) [CAN SOLO RISKY]
+          (HP: 29 vs 29)  KO in 6-8t, die in 6-8t  HP left: 0-5
+        → Bubble                 1-   2 dmg  [] (3-7% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-17% HP)
+        ← Tackle                 4-   5 dmg  [] (14-17% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Bulbasaur:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 15 vs 17)
+          (HP: 29 vs 28)  KO in 6-7t, die in 4-5t  HP left: 0-0
+        → Leech Seed             0-   0 dmg  [] (0-0% HP)
+        → Growl                  0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-18% HP)
+        ← Tackle                 7-   9 dmg  [] (24-31% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 15 vs 15)
+          (HP: 29 vs 29)  KO in 6-8t, die in 5-6t  HP left: 0-0
+        → Leech Seed             0-   0 dmg  [] (0-0% HP)
+        → Growl                  0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-17% HP)
+        ← Tackle                 5-   6 dmg  [] (17-21% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Pikachu:
+      vs Pidgey_Lv9: OUTSPEED (Spd 25 vs 17) [CAN SOLO SAFE]
+          (HP: 26 vs 28)  KO in 2-2t, die in 3-4t  HP left: 16-18
+        → Thunder Shock         15-  18 dmg  [] (54-64% HP)
+        → Thunder Wave           0-   0 dmg  [] (0-0% HP)
+        → Charm                  0-   0 dmg  [] (0-0% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 8-  10 dmg  [] (31-38% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 25 vs 15)
+          (HP: 26 vs 29)  KO in 10-15t, die in 4-6t  HP left: 0-0
+        → Thunder Shock          2-   3 dmg  [] (7-10% HP)
+        → Thunder Wave           0-   0 dmg  [] (0-0% HP)
+        → Charm                  0-   0 dmg  [] (0-0% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   7 dmg  [] (19-27% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Rattata:
+      vs Pidgey_Lv9: OUTSPEED (Spd 20 vs 17) [CAN SOLO RISKY]
+          (HP: 26 vs 28)  KO in 3-4t, die in 3-4t  HP left: 0-12
+        → Quick Attack           8-  10 dmg  [] (29-36% HP)
+        → Tackle                 7-   9 dmg  [] (25-32% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 7-   9 dmg  [] (27-35% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 20 vs 15) [CAN SOLO SAFE]
+          (HP: 26 vs 29)  KO in 4-5t, die in 5-6t  HP left: 2-11
+        → Quick Attack           7-   9 dmg  [] (24-31% HP)
+        → Tackle                 5-   7 dmg  [] (17-24% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   6 dmg  [] (19-23% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Mankey:
+      vs Pidgey_Lv9: OUTSPEED (Spd 20 vs 17) [CAN SOLO RISKY]
+          (HP: 27 vs 28)  KO in 4-5t, die in 3-4t  HP left: 0-6
+        → Scratch                6-   8 dmg  [] (21-29% HP)
+        → Leer                   0-   0 dmg  [] (0-0% HP)
+        → Low Kick               5-   7 dmg  [] (18-25% HP)
+        ← Tackle                 7-   9 dmg  [] (26-33% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 20 vs 15) [CAN SOLO RISKY]
+          (HP: 27 vs 29)  KO in 5-6t, die in 4-6t  HP left: 0-7
+        → Scratch                5-   7 dmg  [] (17-24% HP)
+        → Leer                   0-   0 dmg  [] (0-0% HP)
+        → Low Kick               2-   3 dmg  [] (7-10% HP)
+        ← Tackle                 5-   7 dmg  [] (19-26% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Charmander:
+      vs Pidgey_Lv9: OUTSPEED (Spd 19 vs 17) [CAN SOLO SAFE]
+          (HP: 27 vs 28)  KO in 4-4t, die in 4-6t  HP left: 6-12
+        → Ember                  7-   9 dmg  [] (25-32% HP)
+        → Growl                  0-   0 dmg  [] (0-0% HP)
+        → Scratch                5-   6 dmg  [] (18-21% HP)
+        ← Tackle                 5-   7 dmg  [] (19-26% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 19 vs 15) [CAN SOLO SAFE]
+          (HP: 27 vs 29)  KO in 3-3t, die in 5-6t  HP left: 15-17
+        → Ember                 11-  14 dmg  [] (38-48% HP)
+        → Growl                  0-   0 dmg  [] (0-0% HP)
+        → Scratch                5-   6 dmg  [] (17-21% HP)
+        ← Tackle                 5-   6 dmg  [] (19-22% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+  MONTE CARLO RESULTS:
+  --------------------------------------------------------------------
+    Trials:          1000
+    Win Rate:         100.0%
+    Expected Deaths:  0.00
+    Avg Turns:        5.8
+    Death Distribution:
+      0 deaths: 100.0%
+    Switch Targets:
+      → Charmander       1000 switches  (100.0%/trial)  [Bulbasaur:1000]
+    Boss Move Frequency:
+      Tackle                      2408 uses
+      Growl                       1472 uses
+      Sand Attack                  946 uses
+    Revealed Boss Moves:
+      Pidgey: Tackle 51%, Sand Attack 49%
+      Bulbasaur: Growl 51%, Tackle 49%
+    Turn Timeline (first 10 turns):
+      Turn                       Player HP                         Boss HP
+         1  avg=    21  p10=    16  p90=    26  avg=    11  p10=    10  p90=    13
+         2  avg=    21  p10=    16  p90=    26  avg=     2  p10=     0  p90=     0
+         3  avg=    21  p10=    21  p90=    22  avg=    28  p10=    29  p90=    29
+         4  avg=    19  p10=    15  p90=    22  avg=    15  p10=     6  p90=    18
+         5  avg=    16  p10=    10  p90=    22  avg=     3  p10=     0  p90=     6
+         6  avg=    16  p10=    10  p90=    22  avg=     0  p10=     0  p90=     0
+
+  EXPERT EXPECTATIONS (fill in):
+  --------------------------------------------------------------------
+    Expected outcome:      ___________ (win/loss)
+    Expected deaths:       ___________
+    Best lead:             ___________
+    Key strategy notes:    ___________
+    Simulator accuracy:    ___________ (good/overestimates/underestimates)
+
+========================================================================
+  Rival - Route 22  |  Starter: Squirtle  |  Quality: average  |  Level Cap: 9
+========================================================================
+
+  BOSS TEAM:
+    Pidgey          Lv9  ['Normal', 'Flying']  moves=['Tackle', 'Sand Attack']
+    Bulbasaur       Lv9  ['Grass', 'Poison']  moves=['Tackle', 'Growl']
+
+  PLAYER PARTY:
+    Squirtle        Lv9  ['Water']  moves=['Bubble', 'Tail Whip', 'Tackle']  Docile  IVs={'HP': 13, 'Atk': 18, 'Def': 20, 'Spd': 13, 'SpA': 8, 'SpD': 20}
+    Kakuna          Lv9  ['Bug', 'Poison']  moves=['Harden', 'Poison Sting', 'String Shot']  Naive  IVs={'HP': 14, 'Atk': 13, 'Def': 12, 'Spd': 10, 'SpA': 19, 'SpD': 20}
+    Rattata         Lv9  ['Normal']  moves=['Quick Attack', 'Tackle', 'Tail Whip']  Adamant  IVs={'HP': 14, 'Atk': 25, 'Def': 17, 'Spd': 22, 'SpA': 9, 'SpD': 18}
+    Pikachu         Lv9  ['Electric']  moves=['Thunder Shock', 'Thunder Wave', 'Charm', 'Tail Whip']  Naive  IVs={'HP': 22, 'Atk': 11, 'Def': 13, 'Spd': 16, 'SpA': 8, 'SpD': 15}
+    Metapod         Lv9  ['Bug']  moves=['Harden', 'Tackle', 'String Shot']  Serious  IVs={'HP': 12, 'Atk': 18, 'Def': 19, 'Spd': 16, 'SpA': 24, 'SpD': 20}
+    Mankey          Lv9  ['Fighting']  moves=['Scratch', 'Leer', 'Low Kick']  Adamant  IVs={'HP': 19, 'Atk': 11, 'Def': 13, 'Spd': 19, 'SpA': 12, 'SpD': 18}
+
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║                       BATTLE PLAN                              ║
+  ╚══════════════════════════════════════════════════════════════════╝
+  Strategy: Debuff Pivot:Charm
+  Lead:    Pikachu  [██████████] 27/27 (100%)
+  Order:   Pikachu → Rattata
+
+  📍 BOSS #1: Pidgey Lv9
+  ┌─ Step 1: ⚔️  FIGHT
+  │
+  │  Pikachu   vs   Pidgey Lv9
+  │  Use: Thunder Shock
+  │  Est. turns: ~2
+  │  HP: 27 → 18-20  (lose 9-7, 67-74% left)
+  │  → Lvl 9 12 SpA 8 IVs Pikachu Thunder Shock vs. Lvl 9 0 HP / 0 SpD Pidgey: 15-18 (53.5 - 64.2%) -- guaranteed 2HKO
+  │  ← Boss: Lvl 9 0 Atk Pidgey Tackle vs. Lvl 9 12 HP 22 IVs / 12 Def 13 IVs Pikachu: 7-9 (25.9 - 33.3%) -- 0.1% chance to 3HKO
+  └─────────────────────────────────────────────────────────────────
+  ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ 
+  📍 BOSS #2: Bulbasaur Lv9
+  ┌─ Step 2: 📉 DEBUFF PIVOT
+  │
+  │  Pikachu   vs   Bulbasaur Lv9
+  │  Use: Charm
+  │  Est. turns: ~1
+  │  HP: 18 → 11-11  (lose 7-7, 41-41% left)
+  │  → Debuff boss (atk -2) with Charm
+  │  ← Boss: Lvl 9 0 Atk Bulbasaur Tackle vs. Lvl 9 12 HP 22 IVs / 12 Def 13 IVs Pikachu: 5-7 (18.5 - 25.9%) -- 0.1% chance to 4HKO
+  └─────────────────────────────────────────────────────────────────
+  ┌─ Step 3: 🔄 SWITCH IN
+  │
+  │  Pikachu → Rattata   (vs Bulbasaur Lv9)
+  │  Switch-in dmg: 5-6
+  └─────────────────────────────────────────────────────────────────
+  ┌─ Step 4: ⚔️  FIGHT (post-status)
+  │
+  │  Rattata   vs   Bulbasaur Lv9
+  │  Use: Quick Attack
+  │  Est. turns: ~5
+  │  HP: 25 → 9-12  (lose 16-13, 36-48% left)
+  │  → Lvl 9 12+ Atk 25 IVs Rattata Quick Attack vs. Lvl 9 0 HP / 0 Def Bulbasaur: 7-9 (24.1 - 31%) -- 99.6% chance to 4HKO
+  │  ← Boss: Lvl 9 0 Atk Bulbasaur Tackle vs. Lvl 9 12 HP 14 IVs / 12 Def 17 IVs Rattata: 5-6 (20 - 24%) -- guaranteed 5HKO
+  └─────────────────────────────────────────────────────────────────
+
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  PLAN SUMMARY                                              ║
+  ╠══════════════════════════════════════════════════════════════╣
+  ║  Deaths: 0   HP Lost: 32   Max Risk: 0%          ║
+  ╠══════════════════════════════════════════════════════════════╣
+  ║  Team HP after battle:                                      ║
+  ║     Squirtle         28/28 (100%)  Healthy                   ║
+  ║     Kakuna           28/28 (100%)  Healthy                   ║
+  ║     Rattata            9/25 (36%)  Low                       ║
+  ║     Pikachu           11/27 (41%)  Low                       ║
+  ║     Metapod          29/29 (100%)  Healthy                   ║
+  ║     Mankey           28/28 (100%)  Healthy                   ║
+  ╚══════════════════════════════════════════════════════════════╝
+
+  MATCHUP SUMMARY:
+  --------------------------------------------------------------------
+
+    Squirtle:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 14 vs 17) [CAN SOLO RISKY]
+          (HP: 28 vs 28)  KO in 5-6t, die in 5-6t  HP left: 0-3
+        → Bubble                 5-   6 dmg  [] (18-21% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-18% HP)
+        ← Tackle                 5-   6 dmg  [] (18-21% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 14 vs 15) [CAN SOLO RISKY]
+          (HP: 28 vs 29)  KO in 6-8t, die in 6-7t  HP left: 0-4
+        → Bubble                 1-   2 dmg  [] (3-7% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-17% HP)
+        ← Tackle                 4-   5 dmg  [] (14-18% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Kakuna:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 13 vs 17)
+          (HP: 28 vs 28)  KO in 7-10t, die in 4-6t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Poison Sting           3-   4 dmg  [] (11-14% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   7 dmg  [] (18-25% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 13 vs 15)
+          (HP: 28 vs 29)  KO in 8-10t, die in 6-7t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Poison Sting           3-   4 dmg  [] (10-14% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 4-   5 dmg  [] (14-18% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Rattata:
+      vs Pidgey_Lv9: OUTSPEED (Spd 20 vs 17) [CAN SOLO RISKY]
+          (HP: 25 vs 28)  KO in 3-4t, die in 3-4t  HP left: 0-11
+        → Quick Attack           8-  10 dmg  [] (29-36% HP)
+        → Tackle                 7-   9 dmg  [] (25-32% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 7-   9 dmg  [] (28-36% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 20 vs 15) [CAN SOLO SAFE]
+          (HP: 25 vs 29)  KO in 4-5t, die in 5-5t  HP left: 1-10
+        → Quick Attack           7-   9 dmg  [] (24-31% HP)
+        → Tackle                 5-   7 dmg  [] (17-24% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   6 dmg  [] (20-24% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Pikachu:
+      vs Pidgey_Lv9: OUTSPEED (Spd 24 vs 17) [CAN SOLO SAFE]
+          (HP: 27 vs 28)  KO in 2-2t, die in 3-4t  HP left: 18-20
+        → Thunder Shock         15-  18 dmg  [] (54-64% HP)
+        → Thunder Wave           0-   0 dmg  [] (0-0% HP)
+        → Charm                  0-   0 dmg  [] (0-0% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 7-   9 dmg  [] (26-33% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 24 vs 15)
+          (HP: 27 vs 29)  KO in 10-15t, die in 4-6t  HP left: 0-0
+        → Thunder Shock          2-   3 dmg  [] (7-10% HP)
+        → Thunder Wave           0-   0 dmg  [] (0-0% HP)
+        → Charm                  0-   0 dmg  [] (0-0% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   7 dmg  [] (19-26% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Metapod:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 12 vs 17)
+          (HP: 29 vs 28)  KO in 7-10t, die in 5-6t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Tackle                 3-   4 dmg  [] (11-14% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   7 dmg  [] (17-24% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 12 vs 15)
+          (HP: 29 vs 29)  KO in 8-10t, die in 6-8t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Tackle                 3-   4 dmg  [] (10-14% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 4-   5 dmg  [] (14-17% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Mankey:
+      vs Pidgey_Lv9: OUTSPEED (Spd 19 vs 17) [CAN SOLO RISKY]
+          (HP: 28 vs 28)  KO in 4-5t, die in 4-4t  HP left: 0-7
+        → Scratch                6-   8 dmg  [] (21-29% HP)
+        → Leer                   0-   0 dmg  [] (0-0% HP)
+        → Low Kick               5-   7 dmg  [] (18-25% HP)
+        ← Tackle                 7-   9 dmg  [] (25-32% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 19 vs 15) [CAN SOLO RISKY]
+          (HP: 28 vs 29)  KO in 5-6t, die in 5-6t  HP left: 0-8
+        → Scratch                5-   7 dmg  [] (17-24% HP)
+        → Leer                   0-   0 dmg  [] (0-0% HP)
+        → Low Kick               2-   3 dmg  [] (7-10% HP)
+        ← Tackle                 5-   6 dmg  [] (18-21% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+  MONTE CARLO RESULTS:
+  --------------------------------------------------------------------
+    Trials:          1000
+    Win Rate:         100.0%
+    Expected Deaths:  0.01
+    Avg Turns:        6.9
+    Death Distribution:
+      0 deaths: 99.2%
+      1 deaths: 0.8%
+    Who Dies:
+      Rattata             8/1000  (0.8%)
+    Switch Targets:
+      → Mankey             47 switches  (4.7%/trial)  [Bulbasaur:47]
+      → Rattata          1003 switches  (100.3%/trial)  [Bulbasaur:1003]
+      → Squirtle            4 switches  (0.4%/trial)  [Bulbasaur:4]
+    Boss Move Frequency:
+      Tackle                      2946 uses
+      Growl                       1919 uses
+      Sand Attack                  948 uses
+    Revealed Boss Moves:
+      Pidgey: Tackle 51%, Sand Attack 49%
+      Bulbasaur: Tackle 51%, Growl 49%
+    Turn Timeline (first 10 turns):
+      Turn                       Player HP                         Boss HP
+         1  avg=    23  p10=    18  p90=    27  avg=    11  p10=    10  p90=    13
+         2  avg=    22  p10=    18  p90=    27  avg=     2  p10=     0  p90=     0
+         3  avg=    19  p10=    19  p90=    20  avg=    28  p10=    29  p90=    29
+         4  avg=    16  p10=    13  p90=    20  avg=    20  p10=    15  p90=    22
+         5  avg=    14  p10=     8  p90=    20  avg=    12  p10=     5  p90=    15
+         6  avg=    12  p10=     4  p90=    20  avg=     4  p10=     0  p90=     7
+         7  avg=    12  p10=     4  p90=    19  avg=     1  p10=     0  p90=     0
+         8  avg=    16  p10=     5  p90=    24  avg=     2  p10=     0  p90=     4
+         9  avg=    17  p10=    11  p90=    23  avg=     1  p10=     0  p90=     3
+        10  avg=    22  p10=    20  p90=    24  avg=     3  p10=     0  p90=     8
+
+  EXPERT EXPECTATIONS (fill in):
+  --------------------------------------------------------------------
+    Expected outcome:      ___________ (win/loss)
+    Expected deaths:       ___________
+    Best lead:             ___________
+    Key strategy notes:    ___________
+    Simulator accuracy:    ___________ (good/overestimates/underestimates)
+
+========================================================================
+  Rival - Route 22  |  Starter: Squirtle  |  Quality: below_average  |  Level Cap: 9
+========================================================================
+
+  BOSS TEAM:
+    Pidgey          Lv9  ['Normal', 'Flying']  moves=['Tackle', 'Sand Attack']
+    Bulbasaur       Lv9  ['Grass', 'Poison']  moves=['Tackle', 'Growl']
+
+  PLAYER PARTY:
+    Squirtle        Lv9  ['Water']  moves=['Bubble', 'Tail Whip', 'Tackle']  Hardy  IVs={'HP': 16, 'Atk': 6, 'Def': 5, 'Spd': 14, 'SpA': 7, 'SpD': 11}
+    Kakuna          Lv9  ['Bug', 'Poison']  moves=['Harden', 'Poison Sting', 'String Shot']  Docile  IVs={'HP': 9, 'Atk': 10, 'Def': 9, 'Spd': 7, 'SpA': 12, 'SpD': 10}
+    Rattata         Lv9  ['Normal']  moves=['Quick Attack', 'Tackle', 'Tail Whip']  Brave  IVs={'HP': 12, 'Atk': 7, 'Def': 11, 'Spd': 15, 'SpA': 8, 'SpD': 16}
+    Charmander      Lv9  ['Fire']  moves=['Ember', 'Growl', 'Scratch']  Hardy  IVs={'HP': 14, 'Atk': 16, 'Def': 4, 'Spd': 8, 'SpA': 16, 'SpD': 16}
+    Metapod         Lv9  ['Bug']  moves=['Harden', 'Tackle', 'String Shot']  Hardy  IVs={'HP': 6, 'Atk': 2, 'Def': 9, 'Spd': 5, 'SpA': 17, 'SpD': 12}
+    Mankey          Lv9  ['Fighting']  moves=['Scratch', 'Leer', 'Low Kick']  Brave  IVs={'HP': 12, 'Atk': 13, 'Def': 8, 'Spd': 6, 'SpA': 12, 'SpD': 13}
+
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║                       BATTLE PLAN                              ║
+  ╚══════════════════════════════════════════════════════════════════╝
+  Lead:    Rattata  [██████████] 25/25 (100%)
+  Order:   Rattata → Charmander
+
+  📍 BOSS #1: Pidgey Lv9
+  ┌─ Step 1: 💀 FIGHT TO THE DEATH
+  │
+  │  Rattata   vs   Pidgey Lv9
+  │  Use: Quick Attack
+  │  Est. turns: ~4
+  │  HP: 25 → 0-0  (lose 25-25, 0-0% left)
+  │  💀 Rattata FAINTS!
+  │  → Lvl 9 12+ Atk 7 IVs Rattata Quick Attack vs. Lvl 9 0 HP / 0 Def Pidgey: 7-9 (25 - 32.1%) -- guaranteed 4HKO
+  │  ← Boss: Lvl 9 0 Atk Pidgey Tackle vs. Lvl 9 12 HP 12 IVs / 12 Def 11 IVs Rattata: 7-9 (28 - 36%) -- 10% chance to 3HKO
+  └─────────────────────────────────────────────────────────────────
+  ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ 
+  📍 BOSS #2: Bulbasaur Lv9
+  ┌─ Step 2: 🔄 SWITCH IN
+  │
+  │  Rattata → Charmander   (vs Bulbasaur Lv9)
+  │  Switch-in dmg: 5-6
+  └─────────────────────────────────────────────────────────────────
+  ┌─ Step 3: ⚔️  FIGHT
+  │
+  │  Charmander   vs   Bulbasaur Lv9
+  │  Use: Ember
+  │  Est. turns: ~3
+  │  HP: 27 → 9-12  (lose 18-15, 33-44% left)
+  │  → Lvl 9 12 SpA 16 IVs Charmander Ember vs. Lvl 9 0 HP / 0 SpD Bulbasaur: 11-14 (37.9 - 48.2%) -- guaranteed 3HKO
+  │  ← Boss: Lvl 9 0 Atk Bulbasaur Tackle vs. Lvl 9 12 HP 14 IVs / 12 Def 4 IVs Charmander: 5-6 (18.5 - 22.2%) -- possible 5HKO
+  └─────────────────────────────────────────────────────────────────
+
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  PLAN SUMMARY                                              ║
+  ╠══════════════════════════════════════════════════════════════╣
+  ║  Deaths: 1   HP Lost: 43   Max Risk: 100%          ║
+  ║  Fatalities: Rattata                                       ║
+  ╠══════════════════════════════════════════════════════════════╣
+  ║  Team HP after battle:                                      ║
+  ║     Squirtle         28/28 (100%)  Healthy                   ║
+  ║     Kakuna           28/28 (100%)  Healthy                   ║
+  ║     Rattata             0/25 (0%)  FAINTED                   ║
+  ║     Charmander         9/27 (33%)  Low                       ║
+  ║     Metapod          28/28 (100%)  Healthy                   ║
+  ║     Mankey           27/27 (100%)  Healthy                   ║
+  ╚══════════════════════════════════════════════════════════════╝
+
+  MATCHUP SUMMARY:
+  --------------------------------------------------------------------
+
+    Squirtle:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 14 vs 17) [CAN SOLO RISKY]
+          (HP: 28 vs 28)  KO in 5-6t, die in 4-6t  HP left: 0-3
+        → Bubble                 5-   6 dmg  [] (18-21% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-18% HP)
+        ← Tackle                 5-   7 dmg  [] (18-25% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 14 vs 15) [CAN SOLO RISKY]
+          (HP: 28 vs 29)  KO in 6-8t, die in 6-7t  HP left: 0-4
+        → Bubble                 1-   2 dmg  [] (3-7% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-17% HP)
+        ← Tackle                 4-   5 dmg  [] (14-18% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Kakuna:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 12 vs 17)
+          (HP: 28 vs 28)  KO in 7-10t, die in 4-6t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Poison Sting           3-   4 dmg  [] (11-14% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   7 dmg  [] (18-25% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 12 vs 15)
+          (HP: 28 vs 29)  KO in 8-10t, die in 6-7t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Poison Sting           3-   4 dmg  [] (10-14% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 4-   5 dmg  [] (14-18% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Rattata:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 17 vs 17)
+          (HP: 25 vs 28)  KO in 4-4t, die in 3-4t  HP left: 0-0
+        → Quick Attack           7-   9 dmg  [] (25-32% HP)
+        → Tackle                 7-   9 dmg  [] (25-32% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 7-   9 dmg  [] (28-36% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 17 vs 15) [CAN SOLO SAFE]
+          (HP: 25 vs 29)  KO in 4-5t, die in 5-5t  HP left: 1-10
+        → Quick Attack           7-   9 dmg  [] (24-31% HP)
+        → Tackle                 5-   7 dmg  [] (17-24% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   6 dmg  [] (20-24% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Charmander:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 17 vs 17)
+          (HP: 27 vs 28)  KO in 4-4t, die in 3-4t  HP left: 0-0
+        → Ember                  7-   9 dmg  [] (25-32% HP)
+        → Growl                  0-   0 dmg  [] (0-0% HP)
+        → Scratch                5-   6 dmg  [] (18-21% HP)
+        ← Tackle                 7-   9 dmg  [] (26-33% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 17 vs 15) [CAN SOLO SAFE]
+          (HP: 27 vs 29)  KO in 3-3t, die in 5-6t  HP left: 15-17
+        → Ember                 11-  14 dmg  [] (38-48% HP)
+        → Growl                  0-   0 dmg  [] (0-0% HP)
+        → Scratch                5-   6 dmg  [] (17-21% HP)
+        ← Tackle                 5-   6 dmg  [] (19-22% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Metapod:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 11 vs 17)
+          (HP: 28 vs 28)  KO in 7-10t, die in 4-6t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Tackle                 3-   4 dmg  [] (11-14% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   7 dmg  [] (18-25% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 11 vs 15)
+          (HP: 28 vs 29)  KO in 10-15t, die in 6-7t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Tackle                 2-   3 dmg  [] (7-10% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 4-   5 dmg  [] (14-18% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Mankey:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 16 vs 17)
+          (HP: 27 vs 28)  KO in 4-5t, die in 3-4t  HP left: 0-0
+        → Scratch                6-   8 dmg  [] (21-29% HP)
+        → Leer                   0-   0 dmg  [] (0-0% HP)
+        → Low Kick               5-   7 dmg  [] (18-25% HP)
+        ← Tackle                 7-   9 dmg  [] (26-33% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 16 vs 15) [CAN SOLO RISKY]
+          (HP: 27 vs 29)  KO in 5-6t, die in 5-6t  HP left: 0-7
+        → Scratch                5-   7 dmg  [] (17-24% HP)
+        → Leer                   0-   0 dmg  [] (0-0% HP)
+        → Low Kick               2-   3 dmg  [] (7-10% HP)
+        ← Tackle                 5-   6 dmg  [] (19-22% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+  MONTE CARLO RESULTS:
+  --------------------------------------------------------------------
+    Trials:          1000
+    Win Rate:         100.0%
+    Expected Deaths:  0.05
+    Avg Turns:        9.0
+    Death Distribution:
+      0 deaths: 95.4%
+      1 deaths: 4.6%
+    Who Dies:
+      Squirtle           37/1000  (3.7%)
+      Rattata             6/1000  (0.6%)
+      Kakuna              2/1000  (0.2%)
+      Charmander          1/1000  (0.1%)
+    Switch Targets:
+      → Charmander        596 switches  (59.6%/trial)  [Bulbasaur:565, Pidgey:31]
+      → Kakuna             22 switches  (2.2%/trial)  [Pidgey:22]
+      → Mankey             12 switches  (1.2%/trial)  [Bulbasaur:12]
+      → Metapod             7 switches  (0.7%/trial)  [Pidgey:7]
+      → Rattata            11 switches  (1.1%/trial)  [Bulbasaur:11]
+      → Squirtle          436 switches  (43.6%/trial)  [Pidgey:432, Bulbasaur:4]
+    Boss Move Frequency:
+      Tackle                      3918 uses
+      Sand Attack                 2184 uses
+      Growl                       1840 uses
+    Revealed Boss Moves:
+      Pidgey: Sand Attack 51%, Tackle 49%
+      Bulbasaur: Growl 50%, Tackle 50%
+    Turn Timeline (first 10 turns):
+      Turn                       Player HP                         Boss HP
+         1  avg=    21  p10=    16  p90=    25  avg=    19  p10=    19  p90=    21
+         2  avg=    21  p10=    16  p90=    25  avg=    15  p10=    10  p90=    21
+         3  avg=    18  p10=     9  p90=    25  avg=     8  p10=     0  p90=    15
+         4  avg=    17  p10=     9  p90=    25  avg=     7  p10=     0  p90=    20
+         5  avg=    16  p10=     9  p90=    22  avg=    13  p10=     2  p90=    29
+         6  avg=    15  p10=     6  p90=    22  avg=     9  p10=     0  p90=    21
+         7  avg=    16  p10=     8  p90=    22  avg=    12  p10=     0  p90=    29
+         8  avg=    16  p10=     8  p90=    22  avg=     9  p10=     0  p90=    20
+         9  avg=    16  p10=     9  p90=    22  avg=     9  p10=     0  p90=    19
+        10  avg=    16  p10=    10  p90=    22  avg=     6  p10=     0  p90=    15
+
+  EXPERT EXPECTATIONS (fill in):
+  --------------------------------------------------------------------
+    Expected outcome:      ___________ (win/loss)
+    Expected deaths:       ___________
+    Best lead:             ___________
+    Key strategy notes:    ___________
+    Simulator accuracy:    ___________ (good/overestimates/underestimates)
+
+========================================================================
+  Rival - Route 22  |  Starter: Squirtle  |  Quality: unlucky  |  Level Cap: 9
+========================================================================
+
+  BOSS TEAM:
+    Pidgey          Lv9  ['Normal', 'Flying']  moves=['Tackle', 'Sand Attack']
+    Bulbasaur       Lv9  ['Grass', 'Poison']  moves=['Tackle', 'Growl']
+
+  PLAYER PARTY:
+    Squirtle        Lv9  ['Water']  moves=['Bubble', 'Tail Whip', 'Tackle']  Hardy  IVs={'HP': 11, 'Atk': 10, 'Def': 2, 'Spd': 10, 'SpA': 9, 'SpD': 2}
+    Metapod         Lv9  ['Bug']  moves=['Harden', 'Tackle', 'String Shot']  Serious  IVs={'HP': 9, 'Atk': 8, 'Def': 7, 'Spd': 11, 'SpA': 12, 'SpD': 8}
+    Kakuna          Lv9  ['Bug', 'Poison']  moves=['Harden', 'Poison Sting', 'String Shot']  Serious  IVs={'HP': 13, 'Atk': 9, 'Def': 6, 'Spd': 4, 'SpA': 9, 'SpD': 12}
+    Rattata         Lv9  ['Normal']  moves=['Quick Attack', 'Tackle', 'Tail Whip']  Brave  IVs={'HP': 10, 'Atk': 3, 'Def': 8, 'Spd': 13, 'SpA': 5, 'SpD': 8}
+    Pidgey          Lv9  ['Normal', 'Flying']  moves=['Gust', 'Tackle', 'Sand Attack']  Hardy  IVs={'HP': 5, 'Atk': 3, 'Def': 11, 'Spd': 12, 'SpA': 6, 'SpD': 11}
+    Mankey          Lv9  ['Fighting']  moves=['Scratch', 'Leer', 'Low Kick']  Jolly  IVs={'HP': 4, 'Atk': 3, 'Def': 12, 'Spd': 13, 'SpA': 5, 'SpD': 6}
+
+  ╔══════════════════════════════════════════════════════════════════╗
+  ║                       BATTLE PLAN                              ║
+  ╚══════════════════════════════════════════════════════════════════╝
+  Lead:    Rattata  [██████████] 25/25 (100%)
+  Order:   Rattata → Pidgey
+
+  📍 BOSS #1: Pidgey Lv9
+  ┌─ Step 1: 💀 FIGHT TO THE DEATH
+  │
+  │  Rattata   vs   Pidgey Lv9
+  │  Use: Quick Attack
+  │  Est. turns: ~4
+  │  HP: 25 → 0-0  (lose 25-25, 0-0% left)
+  │  💀 Rattata FAINTS!
+  │  → Lvl 9 12+ Atk 3 IVs Rattata Quick Attack vs. Lvl 9 0 HP / 0 Def Pidgey: 7-9 (25 - 32.1%) -- guaranteed 4HKO
+  │  ← Boss: Lvl 9 0 Atk Pidgey Tackle vs. Lvl 9 12 HP 10 IVs / 12 Def 8 IVs Rattata: 7-9 (28 - 36%) -- 10% chance to 3HKO
+  └─────────────────────────────────────────────────────────────────
+  ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ 
+  📍 BOSS #2: Bulbasaur Lv9
+  ┌─ Step 2: 🔄 SWITCH IN
+  │
+  │  Rattata → Pidgey   (vs Bulbasaur Lv9)
+  │  Switch-in dmg: 5-6
+  └─────────────────────────────────────────────────────────────────
+  ┌─ Step 3: ⚔️  FIGHT
+  │
+  │  Pidgey   vs   Bulbasaur Lv9
+  │  Use: Gust
+  │  Est. turns: ~3
+  │  HP: 26 → 8-11  (lose 18-15, 31-42% left)
+  │  → Lvl 9 12 Atk 3 IVs Pidgey Gust vs. Lvl 9 0 HP / 0 Def Bulbasaur: 11-14 (37.9 - 48.2%) -- guaranteed 3HKO
+  │  ← Boss: Lvl 9 0 Atk Bulbasaur Tackle vs. Lvl 9 12 HP 5 IVs / 12 Def 11 IVs Pidgey: 5-6 (19.2 - 23%) -- possible 5HKO
+  └─────────────────────────────────────────────────────────────────
+
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  PLAN SUMMARY                                              ║
+  ╠══════════════════════════════════════════════════════════════╣
+  ║  Deaths: 1   HP Lost: 43   Max Risk: 100%          ║
+  ║  Fatalities: Rattata                                       ║
+  ╠══════════════════════════════════════════════════════════════╣
+  ║  Team HP after battle:                                      ║
+  ║     Squirtle         28/28 (100%)  Healthy                   ║
+  ║     Metapod          29/29 (100%)  Healthy                   ║
+  ║     Kakuna           28/28 (100%)  Healthy                   ║
+  ║     Rattata             0/25 (0%)  FAINTED                   ║
+  ║     Pidgey             8/26 (31%)  Low                       ║
+  ║     Mankey           26/26 (100%)  Healthy                   ║
+  ╚══════════════════════════════════════════════════════════════╝
+
+  MATCHUP SUMMARY:
+  --------------------------------------------------------------------
+
+    Squirtle:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 13 vs 17) [CAN SOLO RISKY]
+          (HP: 28 vs 28)  KO in 5-6t, die in 4-6t  HP left: 0-3
+        → Bubble                 5-   6 dmg  [] (18-21% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-18% HP)
+        ← Tackle                 5-   7 dmg  [] (18-25% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 13 vs 15) [CAN SOLO RISKY]
+          (HP: 28 vs 29)  KO in 6-8t, die in 6-7t  HP left: 0-4
+        → Bubble                 1-   2 dmg  [] (3-7% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        → Tackle                 4-   5 dmg  [] (14-17% HP)
+        ← Tackle                 4-   5 dmg  [] (14-18% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Metapod:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 11 vs 17)
+          (HP: 29 vs 28)  KO in 7-10t, die in 5-6t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Tackle                 3-   4 dmg  [] (11-14% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   7 dmg  [] (17-24% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 11 vs 15)
+          (HP: 29 vs 29)  KO in 10-15t, die in 6-8t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Tackle                 2-   3 dmg  [] (7-10% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 4-   5 dmg  [] (14-17% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Kakuna:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 11 vs 17)
+          (HP: 28 vs 28)  KO in 7-10t, die in 4-6t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Poison Sting           3-   4 dmg  [] (11-14% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   7 dmg  [] (18-25% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: UNDERSPEED (Spd 11 vs 15)
+          (HP: 28 vs 29)  KO in 8-10t, die in 5-6t  HP left: 0-0
+        → Harden                 0-   0 dmg  [] (0-0% HP)
+        → Poison Sting           3-   4 dmg  [] (10-14% HP)
+        → String Shot            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   6 dmg  [] (18-21% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Rattata:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 17 vs 17)
+          (HP: 25 vs 28)  KO in 4-4t, die in 3-4t  HP left: 0-0
+        → Quick Attack           7-   9 dmg  [] (25-32% HP)
+        → Tackle                 7-   9 dmg  [] (25-32% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 7-   9 dmg  [] (28-36% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 17 vs 15) [CAN SOLO SAFE]
+          (HP: 25 vs 29)  KO in 4-5t, die in 5-5t  HP left: 1-10
+        → Quick Attack           7-   9 dmg  [] (24-31% HP)
+        → Tackle                 5-   7 dmg  [] (17-24% HP)
+        → Tail Whip              0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   6 dmg  [] (20-24% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Pidgey:
+      vs Pidgey_Lv9: UNDERSPEED (Spd 16 vs 17)
+          (HP: 26 vs 28)  KO in 4-6t, die in 3-4t  HP left: 0-0
+        → Gust                   5-   7 dmg  [] (18-25% HP)
+        → Tackle                 5-   7 dmg  [] (18-25% HP)
+        → Sand Attack            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 7-   9 dmg  [] (27-35% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 16 vs 15) [CAN SOLO SAFE]
+          (HP: 26 vs 29)  KO in 3-3t, die in 5-6t  HP left: 14-16
+        → Gust                  11-  14 dmg  [] (38-48% HP)
+        → Tackle                 5-   6 dmg  [] (17-21% HP)
+        → Sand Attack            0-   0 dmg  [] (0-0% HP)
+        ← Tackle                 5-   6 dmg  [] (19-23% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+    Mankey:
+      vs Pidgey_Lv9: OUTSPEED (Spd 20 vs 17) [CAN SOLO RISKY]
+          (HP: 26 vs 28)  KO in 4-6t, die in 3-4t  HP left: 0-5
+        → Scratch                5-   7 dmg  [] (18-25% HP)
+        → Leer                   0-   0 dmg  [] (0-0% HP)
+        → Low Kick               5-   6 dmg  [] (18-21% HP)
+        ← Tackle                 7-   9 dmg  [] (27-35% HP)
+        ← Sand Attack            0-   0 dmg  [] (0-0% HP)
+      vs Bulbasaur_Lv9: OUTSPEED (Spd 20 vs 15) [CAN SOLO RISKY]
+          (HP: 26 vs 29)  KO in 5-6t, die in 5-6t  HP left: 0-6
+        → Scratch                5-   6 dmg  [] (17-21% HP)
+        → Leer                   0-   0 dmg  [] (0-0% HP)
+        → Low Kick               2-   3 dmg  [] (7-10% HP)
+        ← Tackle                 5-   6 dmg  [] (19-23% HP)
+        ← Growl                  0-   0 dmg  [] (0-0% HP)
+
+  MONTE CARLO RESULTS:
+  --------------------------------------------------------------------
+    Trials:          1000
+    Win Rate:         100.0%
+    Expected Deaths:  0.05
+    Avg Turns:        9.2
+    Death Distribution:
+      0 deaths: 95.1%
+      1 deaths: 4.8%
+      2 deaths: 0.1%
+    Who Dies:
+      Squirtle           37/1000  (3.7%)
+      Rattata             9/1000  (0.9%)
+      Metapod             3/1000  (0.3%)
+      Kakuna              1/1000  (0.1%)
+    Switch Targets:
+      → Kakuna             11 switches  (1.1%/trial)  [Bulbasaur:7, Pidgey:4]
+      → Mankey             76 switches  (7.6%/trial)  [Pidgey:71, Bulbasaur:5]
+      → Metapod            35 switches  (3.5%/trial)  [Pidgey:33, Bulbasaur:2]
+      → Pidgey            639 switches  (63.9%/trial)  [Bulbasaur:625, Pidgey:14]
+      → Rattata            10 switches  (1.0%/trial)  [Bulbasaur:9, Pidgey:1]
+      → Squirtle          511 switches  (51.1%/trial)  [Pidgey:507, Bulbasaur:4]
+    Boss Move Frequency:
+      Tackle                      4068 uses
+      Sand Attack                 2116 uses
+      Growl                       1763 uses
+    Revealed Boss Moves:
+      Pidgey: Tackle 52%, Sand Attack 48%
+      Bulbasaur: Tackle 51%, Growl 49%
+    Turn Timeline (first 10 turns):
+      Turn                       Player HP                         Boss HP
+         1  avg=    21  p10=    16  p90=    25  avg=    20  p10=    19  p90=    21
+         2  avg=    21  p10=    16  p90=    25  avg=    15  p10=    10  p90=    21
+         3  avg=    18  p10=    10  p90=    25  avg=     9  p10=     0  p90=    15
+         4  avg=    16  p10=     9  p90=    25  avg=     7  p10=     0  p90=    20
+         5  avg=    15  p10=     8  p90=    21  avg=    13  p10=     2  p90=    29
+         6  avg=    14  p10=     5  p90=    21  avg=     9  p10=     0  p90=    21
+         7  avg=    16  p10=     9  p90=    21  avg=    13  p10=     0  p90=    29
+         8  avg=    15  p10=     9  p90=    21  avg=    10  p10=     0  p90=    21
+         9  avg=    15  p10=     8  p90=    21  avg=     9  p10=     0  p90=    18
+        10  avg=    15  p10=     8  p90=    21  avg=     4  p10=     0  p90=    12
+
+  EXPERT EXPECTATIONS (fill in):
+  --------------------------------------------------------------------
+    Expected outcome:      ___________ (win/loss)
+    Expected deaths:       ___________
+    Best lead:             ___________
+    Key strategy notes:    ___________
+    Simulator accuracy:    ___________ (good/overestimates/underestimates)
+
+========================================================================
+  CROSS-TEAM SUMMARY
+========================================================================
+  Team                        Win Rate   Exp Deaths  Avg Turns
+  ------------------------------------------------------------
+  team1_lucky                  100.0%        0.00        5.8
+  team2_above_average          100.0%        0.00        5.8
+  team3_average                100.0%        0.01        6.9
+  team4_below_average          100.0%        0.05        9.0
+  team5_unlucky                100.0%        0.05        9.2
+

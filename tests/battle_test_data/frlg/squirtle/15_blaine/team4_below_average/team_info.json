@@ -1,13 +1,12 @@
 {
   "boss_name": "Blaine",
-  "boss_index": 14,
+  "boss_index": 0,
   "level_cap": 47,
-  "starter": "Squirtle",
+  "starter": null,
   "rival_starter": "Bulbasaur",
   "quality": "below_average",
   "team_id": 4,
   "seed": 44444,
-  "include_starter": false,
   "boss_team": [
     {
       "name": "Growlithe",
@@ -66,17 +65,20 @@
     "Hyper Potion",
     "Hyper Potion"
   ],
+  "ai_flags": 7,
   "party": [
     {
-      "species": "Alakazam",
+      "species": "Blastoise",
       "level": 47,
-      "nature": "Timid",
+      "nature": "Naive",
+      "ability": "Torrent",
+      "item": "",
       "ivs": {
-        "HP": 17,
-        "Atk": 3,
-        "Def": 10,
-        "Spd": 16,
-        "SpA": 13,
+        "HP": 14,
+        "Atk": 5,
+        "Def": 15,
+        "Spd": 15,
+        "SpA": 14,
         "SpD": 5
       },
       "evs": {
@@ -87,29 +89,132 @@
         "SpA": 62,
         "SpD": 62
       },
-      "moves": [
-        "Psychic",
-        "Calm Mind",
-        "Light Screen",
-        "Reflect"
-      ],
-      "ability": "Synchronize",
       "types": [
-        "Psychic"
+        "Water"
       ],
-      "item": null,
-      "filename": "01_Alakazam.pk3"
+      "moves": [
+        "Surf",
+        "Dig",
+        "Ice Beam",
+        "Frustration"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Raticate",
+      "species": "Dragonair",
       "level": 47,
-      "nature": "Brave",
+      "nature": "Naive",
+      "ability": "Shed Skin",
+      "item": "",
       "ivs": {
-        "HP": 7,
-        "Atk": 14,
-        "Def": 15,
-        "Spd": 6,
-        "SpA": 15,
+        "HP": 4,
+        "Atk": 10,
+        "Def": 11,
+        "Spd": 11,
+        "SpA": 8,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 63,
+        "Atk": 63,
+        "Def": 63,
+        "Spd": 63,
+        "SpA": 62,
+        "SpD": 62
+      },
+      "types": [
+        "Dragon"
+      ],
+      "moves": [
+        "Surf",
+        "Return",
+        "Thunder Wave",
+        "Flamethrower"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Dugtrio",
+      "level": 47,
+      "nature": "Jolly",
+      "ability": "Sand Veil",
+      "item": "",
+      "ivs": {
+        "HP": 4,
+        "Atk": 11,
+        "Def": 7,
+        "Spd": 15,
+        "SpA": 10,
+        "SpD": 10
+      },
+      "evs": {
+        "HP": 63,
+        "Atk": 63,
+        "Def": 63,
+        "Spd": 63,
+        "SpA": 62,
+        "SpD": 62
+      },
+      "types": [
+        "Ground"
+      ],
+      "moves": [
+        "Earthquake",
+        "Rock Tomb",
+        "Return",
+        "Toxic"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Arbok",
+      "level": 47,
+      "nature": "Lonely",
+      "ability": "Intimidate",
+      "item": "",
+      "ivs": {
+        "HP": 14,
+        "Atk": 17,
+        "Def": 4,
+        "Spd": 10,
+        "SpA": 2,
+        "SpD": 4
+      },
+      "evs": {
+        "HP": 63,
+        "Atk": 63,
+        "Def": 63,
+        "Spd": 63,
+        "SpA": 62,
+        "SpD": 62
+      },
+      "types": [
+        "Poison"
+      ],
+      "moves": [
+        "Dig",
+        "Frustration",
+        "Toxic",
+        "Iron Tail"
+      ],
+      "growth_rate": "Medium Fast",
+      "friendship": 70
+    },
+    {
+      "species": "Growlithe",
+      "level": 47,
+      "nature": "Docile",
+      "ability": "Intimidate",
+      "item": "",
+      "ivs": {
+        "HP": 11,
+        "Atk": 6,
+        "Def": 8,
+        "Spd": 8,
+        "SpA": 5,
         "SpD": 15
       },
       "evs": {
@@ -120,30 +225,31 @@
         "SpA": 62,
         "SpD": 62
       },
+      "types": [
+        "Fire"
+      ],
       "moves": [
-        "Frustration",
+        "Flamethrower",
         "Dig",
-        "Shadow Ball",
+        "Return",
         "Toxic"
       ],
-      "ability": "Run Away",
-      "types": [
-        "Normal"
-      ],
-      "item": null,
-      "filename": "02_Raticate.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     },
     {
-      "species": "Hypno",
+      "species": "Jolteon",
       "level": 47,
-      "nature": "Docile",
+      "nature": "Quiet",
+      "ability": "Volt Absorb",
+      "item": "",
       "ivs": {
-        "HP": 6,
-        "Atk": 9,
-        "Def": 13,
-        "Spd": 10,
-        "SpA": 16,
-        "SpD": 7
+        "HP": 7,
+        "Atk": 5,
+        "Def": 12,
+        "Spd": 13,
+        "SpA": 18,
+        "SpD": 10
       },
       "evs": {
         "HP": 63,
@@ -153,168 +259,17 @@
         "SpA": 62,
         "SpD": 62
       },
-      "moves": [
-        "Psychic",
-        "Frustration",
-        "Calm Mind",
-        "Light Screen"
-      ],
-      "ability": "Insomnia",
       "types": [
-        "Psychic"
+        "Electric"
       ],
-      "item": null,
-      "filename": "03_Hypno.pk3"
-    },
-    {
-      "species": "Haunter",
-      "level": 47,
-      "nature": "Timid",
-      "ivs": {
-        "HP": 5,
-        "Atk": 10,
-        "Def": 6,
-        "Spd": 16,
-        "SpA": 10,
-        "SpD": 13
-      },
-      "evs": {
-        "HP": 63,
-        "Atk": 63,
-        "Def": 63,
-        "Spd": 63,
-        "SpA": 62,
-        "SpD": 62
-      },
       "moves": [
         "Thunderbolt",
-        "Psychic",
-        "Hypnosis",
-        "Giga Drain"
+        "Toxic",
+        "Dig",
+        "Bite"
       ],
-      "ability": "Levitate",
-      "types": [
-        "Ghost",
-        "Poison"
-      ],
-      "item": null,
-      "filename": "04_Haunter.pk3"
-    },
-    {
-      "species": "Machamp",
-      "level": 47,
-      "nature": "Jolly",
-      "ivs": {
-        "HP": 13,
-        "Atk": 15,
-        "Def": 7,
-        "Spd": 9,
-        "SpA": 12,
-        "SpD": 13
-      },
-      "evs": {
-        "HP": 63,
-        "Atk": 63,
-        "Def": 63,
-        "Spd": 63,
-        "SpA": 62,
-        "SpD": 62
-      },
-      "moves": [
-        "Brick Break",
-        "Rock Tomb",
-        "Frustration",
-        "Bulk Up"
-      ],
-      "ability": "Guts",
-      "types": [
-        "Fighting"
-      ],
-      "item": null,
-      "filename": "05_Machamp.pk3"
-    },
-    {
-      "species": "Kadabra",
-      "level": 47,
-      "nature": "Modest",
-      "ivs": {
-        "HP": 10,
-        "Atk": 15,
-        "Def": 5,
-        "Spd": 10,
-        "SpA": 12,
-        "SpD": 7
-      },
-      "evs": {
-        "HP": 63,
-        "Atk": 63,
-        "Def": 63,
-        "Spd": 63,
-        "SpA": 62,
-        "SpD": 62
-      },
-      "moves": [
-        "Psychic",
-        "Calm Mind",
-        "Light Screen",
-        "Reflect"
-      ],
-      "ability": "Synchronize",
-      "types": [
-        "Psychic"
-      ],
-      "item": null,
-      "filename": "06_Kadabra.pk3"
+      "growth_rate": "Medium Fast",
+      "friendship": 70
     }
-  ],
-  "encounters_claimed": {
-    "Starter": "Squirtle",
-    "Route 1": "Rattata",
-    "Route 22": "Mankey",
-    "Route 2": "Caterpie",
-    "Viridian Forest": "Weedle",
-    "Route 3": "Spearow",
-    "Mt. Moon": "Clefairy",
-    "Route 4": "Rattata",
-    "Gift: Mt. Moon Center ($500)": "Magikarp",
-    "Route 24": "Kakuna",
-    "Route 25": "Metapod",
-    "Route 5": "Oddish",
-    "Route 6": "Meowth",
-    "Route 11": "Ekans",
-    "Diglett's Cave": "Diglett",
-    "Route 9": "Spearow",
-    "Route 10": "Spearow",
-    "Rock Tunnel": "Geodude",
-    "Route 7": "Meowth",
-    "Route 8": "Meowth",
-    "Celadon Mansion": "Eevee",
-    "Route 16": "Rattata",
-    "Route 16 (static)": "Snorlax",
-    "Gift: Saffron Dojo (pick 1)": "Hitmonlee",
-    "Gift: Celadon Game Corner (180 coins FR / 120 coins LG)": "Abra",
-    "Gift: Celadon Game Corner (5500 coins FR / 2500 coins LG)": "Scyther",
-    "Gift: Celadon Game Corner (2800 coins FR / 4600 coins LG)": "Dratini",
-    "Gift: Celadon Game Corner (9999 coins FR / 6500 coins LG)": "Porygon",
-    "Pokemon Tower": "Gastly",
-    "Route 12": "Oddish",
-    "Route 12 (static)": "Snorlax",
-    "Route 13": "Pidgey",
-    "Route 14": "Ditto",
-    "Route 15": "Pidgey",
-    "Safari Zone": "Nidorino",
-    "Route 17": "Rattata",
-    "Route 18": "Raticate",
-    "Route 19": "Tentacool",
-    "Gift: Silph Co. 7F (gift)": "Lapras",
-    "Route 20": "Tentacool",
-    "Seafoam Islands": "Golbat",
-    "Seafoam Islands (static)": "Articuno",
-    "Route 21": "Tangela",
-    "Power Plant": "Pikachu",
-    "Power Plant (static)": "Zapdos",
-    "Pokemon Mansion": "Growlithe",
-    "Gift: Cinnabar Lab (Dome Fossil)": "Kabuto",
-    "Gift: Cinnabar Lab (Old Amber)": "Aerodactyl"
-  }
+  ]
 }

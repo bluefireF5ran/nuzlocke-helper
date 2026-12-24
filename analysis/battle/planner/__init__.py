@@ -42,13 +42,17 @@ from analysis.battle.planner.plan_helpers import (  # noqa: F401
 # ── Main entry point ─────────────────────────────────────────────────────────
 
 def find_best_plan(party: list, boss_team: list, matchup_data: dict,
-                   all_mons: list = None, doubles: bool = False) -> list:
+                   all_mons: list = None, doubles: bool = False,
+                   badge_count: int = 99, stone_evos: list = None) -> list:
     """Find the safest sequence of mons to fight each boss mon.
 
     Combines greedy simulation with DFS optimal search.
     all_mons: if provided, DFS searches across all available mons (party+PC),
               each plan limited to 6 mons (standard party size).
     doubles: if True, use doubles planning (lead pair selection).
+    badge_count: current badge count, used to gate item availability.
+    stone_evos: list of available stone evolutions from plan_helpers, used to
+                add preparation suggestions when a plan uses an evolved mon.
     """
     matchups = matchup_data["matchups"]
     pivot_damage = matchup_data.get("pivot_damage", {})
@@ -77,16 +81,39 @@ def find_best_plan(party: list, boss_team: list, matchup_data: dict,
     plans.extend(dfs_plans)
 
     # ── Strategic plan variants: status lead, screen lead, setup sweeps ──
-    strategic = _generate_strategic_plans(party, boss_team, matchups, pivot_damage)
+    strategic = _generate_strategic_plans(party, boss_team, matchups, pivot_damage,
+                                            badge_count=badge_count)
     plans.extend(strategic)
 
     # Filter out None plans (can happen when simulation is impossible)
     plans = [p for p in plans if p is not None]
 
+    # ── Add preparation suggestions for evolved mons ────────────────────
+    if stone_evos:
+        evo_map = {evo["evolved_species"]: evo for evo in stone_evos}
+        for plan in plans:
+            for step in plan.get("steps", []):
+                player = step.get("player", "")
+                if player in evo_map:
+                    evo = evo_map[player]
+                    plan.setdefault("preparations", [])
+                    # Only add if not already present
+                    existing = {(p.get("type"), p.get("to")) for p in plan["preparations"]}
+                    key = ("evolve", evo["evolved_species"])
+                    if key not in existing:
+                        plan["preparations"].append({
+                            "type": "evolve",
+                            "from": evo["mon_species"],
+                            "to": evo["evolved_species"],
+                            "stone": evo["stone"],
+                        })
+
     # Score: (deaths, max_death_risk, total_hp_lost, -strategy_bonus)
     # Strategic plans with the same death count get a small bonus
+    # Plans with recovery/confusion risk get a penalty
     def _plan_sort_key(p):
         bonus = 0
+        penalty = 0
         strat = p.get("strategy", "")
         if strat.startswith("status_lead:"):
             bonus = 5  # Status lead is a meaningful advantage
@@ -100,7 +127,17 @@ def find_best_plan(party: list, boss_team: list, matchup_data: dict,
             bonus = 6  # Level-up edge unlocks new moves mid-fight
         elif strat.startswith("screen_lead:"):
             bonus = 3
-        return (p["deaths"], p["max_death_risk"], p["total_hp_lost"] - bonus)
+        elif strat.startswith("berry_aware:"):
+            bonus = 3  # Berry protection is a tangible safety advantage
+        elif strat.startswith("para_fish:"):
+            bonus = 3  # Para fishing reduces boss DPS with secondary effect
+        # Penalize plans vulnerable to boss Recover/stalling
+        if p.get("has_recovery_risk"):
+            penalty += 15
+        # Slight penalty for confusion risk
+        if p.get("has_confusion_risk"):
+            penalty += 5
+        return (p["deaths"], p["max_death_risk"], p["total_hp_lost"] - bonus + penalty)
 
     plans.sort(key=_plan_sort_key)
 
@@ -116,7 +153,8 @@ def find_best_plan(party: list, boss_team: list, matchup_data: dict,
                 or "debuff_pivot" in s.get("action", "")
                 or "chip_lead" in s.get("action", "")
                 or "status_loop" in s.get("action", "")
-                or "level_up" in s.get("action", ""))
+                or "level_up" in s.get("action", "")
+                or "berry" in s.get("action", ""))
         if key not in seen:
             seen.add(key)
             unique.append(p)
