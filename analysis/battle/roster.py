@@ -10,11 +10,12 @@ from analysis.types import BossFightResult
 from bridge.smogon_bridge_client import (
     build_smogon_party, build_smogon_boss_team, call_smogon_bridge,
 )
+from analysis.battle.partner import add_partner, set_owners
 from analysis.battle.planner import find_best_plan
 from analysis.battle.planner.plan_helpers import get_available_stone_evolutions
 from analysis.battle.matchup import get_matchup, is_immune_to_boss, get_hp
 from analysis.battle.simulator import BattleSimulator
-from core.boss_team import boss_key as make_boss_key, mon_key
+from core.boss_team import ai_flags, boss_key as make_boss_key, mon_key
 from core.gen_mechanics import GEN
 from core.pokemon_data import SPECIES_DATA
 
@@ -124,7 +125,7 @@ def analyze_boss_fight(party: list, boss_name: str, boss_data: dict,
     # Monte Carlo simulation
     mc_results = _run_monte_carlo(
         roster_party, smogon_boss, result["matchups"], boss_data, plan,
-        doubles=is_doubles,
+        doubles=is_doubles, starter=player_starter,
     )
 
     return {
@@ -154,9 +155,9 @@ def _extract_plan_order(plan):
 
 
 def _run_monte_carlo(roster_party, smogon_boss, matchups, boss_data, plans,
-                     doubles=False):
+                     doubles=False, starter=""):
     """Run Monte Carlo simulation for the top plans."""
-    ai_flags = boss_data.get("ai_layers") or boss_data.get("ai_flags", 7)
+    flags = ai_flags(boss_data, starter)
     trainer_items = boss_data.get("trainer_items", [])
 
     # Extract HP from matchup data for each mon
@@ -186,21 +187,31 @@ def _run_monte_carlo(roster_party, smogon_boss, matchups, boss_data, plans,
             "moves": bm.get("moves", []),
         })
 
+    set_owners(boss_mons, boss_data)
+    if "partner_ai_flags" in boss_data:
+        flags |= boss_data["partner_ai_flags"]
+
     # Validate the best plan (and attach MC results to each plan)
-    best_result = None
+    best_result, done = None, {}
     for plan in (plans or [])[:3]:
         plan_order = _extract_plan_order(plan)
+        same = done.get(tuple(plan_order or ()))
+        if same:
+            plan.update(same)
+            continue
         try:
+            side, side_matchups = add_partner(player_mons, smogon_boss, matchups, boss_data, plan_order)
             mc = BattleSimulator.monte_carlo(
-                player_mons, boss_mons, matchups,
-                ai_flags=ai_flags,
+                side, boss_mons, side_matchups,
+                ai_flags=flags,
                 trainer_items=trainer_items,
                 plan_order=plan_order,
-                n_trials=1000,
+                n_trials=500 if doubles else 1000,  # double battles take twice as long
                 doubles=doubles,
             )
-            plan["mc_win_rate"] = round(mc.win_rate, 4)
-            plan["mc_expected_deaths"] = round(mc.expected_deaths, 2)
+            result = {"mc_win_rate": round(mc.win_rate, 4), "mc_expected_deaths": round(mc.expected_deaths, 2)}
+            plan.update(result)
+            done[tuple(plan_order or ())] = result
             if best_result is None:
                 best_result = mc.to_dict()
         except Exception:

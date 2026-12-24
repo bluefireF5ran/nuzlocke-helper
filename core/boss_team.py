@@ -54,6 +54,12 @@ def applies(mon, starter, rival_starter):
     return True
 
 
+def ai_flags(boss_data, starter=""):
+    """AI flags of a Gen 3 boss, or the AI layers of a Gen 2 one."""
+    usual = boss_data.get("ai_layers") or boss_data.get("ai_flags", 7)
+    return boss_data.get("ai_flags_by_starter", {}).get(starter, usual)
+
+
 def mon_ivs(mon, boss_data=None):
     """Real IVs on the 0-31 scale (Gen 2: DV * 2)."""
     dvs = mon.get("dvs") or (boss_data or {}).get("dvs")

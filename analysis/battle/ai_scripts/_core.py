@@ -60,7 +60,7 @@ def cannot_leave(state, fighter) -> bool:
         return True
     if not GEN.has_abilities:
         return False
-    foe = state.opponent(fighter)
     grounded = "Flying" not in fighter.types and fighter.ability != "Levitate"
-    return (foe.ability == "Shadow Tag" or foe.ability == "Arena Trap" and grounded
-            or foe.ability == "Magnet Pull" and "Steel" in fighter.types)
+    abilities = {foe.ability for foe in state.foes(fighter)}
+    return ("Shadow Tag" in abilities or "Arena Trap" in abilities and grounded
+            or "Magnet Pull" in abilities and "Steel" in fighter.types)

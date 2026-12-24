@@ -22,16 +22,17 @@ def _one_in(n: int) -> bool:
 
 
 def wants_to_switch(state):
-    user, target = state.boss, state.player
+    user, target = state.ai_user, state.ai_target
     others = state.others(user)
     if not others or cannot_leave(state, user):
         return None
-    strong = hits_hard(state, user, target)
+    foes = [f for f in state.foes(user) if f.alive] or [target]
+    strong = any(hits_hard(state, user, foe) for foe in foes)
 
     if user.perish_count == 1:
         return next_mon(state, others)
 
-    if target.ability == "Wonder Guard" and not strong:
+    if target.ability == "Wonder Guard" and not strong and not state.doubles:
         for mon in others:
             for move in state.moves_of(mon):
                 if is_super_effective(move, target) and not _one_in(3):
@@ -54,9 +55,10 @@ def wants_to_switch(state):
         if _one_in(2):
             return next_mon(state, others)
 
-    for move in state.moves_of(user):
-        if is_super_effective(move, target) and not _one_in(10):
-            return None
+    for foe in foes:
+        for move in state.moves_of(user):
+            if is_super_effective(move, foe) and not _one_in(10):
+                return None
     if sum(n for n in user.stages.values() if n > 0) > 3:
         return None
     return _that_takes(state, others, landed, 0, 2) or _that_takes(state, others, landed, 0.5, 3)
@@ -66,13 +68,14 @@ def _that_takes(state, others, landed, most: float, odds: int):
     """A mon immune (or resistant) to the last move that landed, able to hit back hard."""
     if not landed:
         return None
+    target = state.ai_user.hit_by or state.ai_target
     for mon in others:
         rate = type_effectiveness(landed["type"], mon.types)
         if landed["type"] == "Ground" and mon.ability == "Levitate":
             rate = 0
         if (rate == 0) if most == 0 else (0 < rate < 1):
             for move in state.moves_of(mon):
-                if is_super_effective(move, state.player) and _one_in(odds):
+                if is_super_effective(move, target) and _one_in(odds):
                     return mon
     return None
 
@@ -83,7 +86,7 @@ def next_mon(state, others):
     It looks for the mon that takes the *most* damage from the opponent's
     types, a mistake of the game, as long as it knows a super effective move.
     """
-    target, left = state.player, list(others)
+    target, left = state.ai_target, list(others)
     while left:
         taken = []
         for mon in left:
@@ -106,14 +109,14 @@ def next_mon(state, others):
         for move in state.moves_of(mon):
             if move["power"] > 1:
                 rate = type_effectiveness(move["type"], target.types)
-                damage = formula_damage(state, state.boss, target, move, rate) % 256 if rate else 0
+                damage = formula_damage(state, state.ai_user, target, move, rate) % 256 if rate else 0
                 if damage > best_damage:
                     best, best_damage = mon, damage
     return best
 
 
 def pick_item(state, items):
-    user = state.boss
+    user = state.ai_user
     alive = 1 + len(state.others(user))
     missing, low = user.max_hp - user.hp, user.hp < user.max_hp // 4
     for i, name in enumerate(items):
@@ -129,7 +132,7 @@ def pick_item(state, items):
         else:
             use = item in FIRST_TURN and user.first_turn
             if item == "guardspec":
-                use = use and not state.boss_side.mist_turns
+                use = use and not state.side_of(user).mist_turns
         if use:
             return i
     return None

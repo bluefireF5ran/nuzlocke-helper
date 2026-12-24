@@ -11,7 +11,8 @@ from __future__ import annotations
 import random
 
 from analysis.battle.ai_scripts._core import expected_damage
-from analysis.battle.battle_state import Status, Weather
+from analysis.battle.battle_state import FighterState, Status, Weather
+from analysis.battle.battle_state.moves import known_moves
 from analysis.battle.battle_state.types import item_id
 from core.game_registry import registry
 
@@ -48,19 +49,26 @@ NOT_RANKED = frozenset("EFFECT_" + e for e in (
 TRAPPING_ABILITIES = ("Shadow Tag", "Magnet Pull", "Arena Trap")
 
 
+NOBODY = FighterState(hp=0)  # the partner in a single battle
+
+
 class Turn:
     """What the AI knows while it scores its moves."""
 
     def __init__(self, state, moves, script):
         self.state, self.moves, self.script = state, moves, script
-        self.user, self.target = state.boss, state.player
+        self.user, self.target = state.ai_user, state.ai_target
         self.rolls = [100 - random.randrange(16) for _ in moves]
         self.damages = [None] * len(moves)
         self.result = 0
         self.move, self.slot, self.score = None, 0, 0
 
     def who(self, token):
-        return self.user if token == "AI_USER" else self.target
+        if token == "AI_USER":
+            return self.user
+        if token.endswith("PARTNER"):
+            return self.state.ally(self.user if token == "AI_USER_PARTNER" else self.target) or NOBODY
+        return self.target
 
     def damage(self, slot):
         if self.damages[slot] is None:
@@ -70,7 +78,7 @@ class Turn:
 
     def ability(self, fighter):
         """Its own ability, or what it knows or guesses of the target's."""
-        if fighter is self.user or fighter.ability_known or fighter.ability in TRAPPING_ABILITIES:
+        if fighter.is_boss == self.user.is_boss or fighter.ability_known or fighter.ability in TRAPPING_ABILITIES:
             return fighter.ability
         return random.choice(possible_abilities(fighter.species) or [fighter.ability])
 
@@ -151,6 +159,9 @@ def _op_lacks_effect(t, who, effect):
 
 
 def _op_has_move(t, who, name):
+    if who == "AI_USER_PARTNER":
+        ally = t.who(who)
+        return ally.alive and name in known_moves(t.state, ally)
     return any(m["name"] == name for m in (t.moves if who == "AI_USER" else t.target.used_moves.values()))
 
 
@@ -180,7 +191,18 @@ def _op_faster(user_first):
 
 
 def _op_ability_is(t, who, ability):
-    return t.ability(t.who(who)) == ability
+    return _ability_check(t, who, ability) is True
+
+
+def _ability_check(t, who, ability):
+    """True, False or None when the AI cannot tell. It does not guess here."""
+    fighter = t.who(who)
+    known = (fighter.is_boss == t.user.is_boss or fighter.ability_known
+             or fighter.ability in TRAPPING_ABILITIES)
+    options = [fighter.ability] if known else possible_abilities(fighter.species) or [fighter.ability]
+    if ability not in options:
+        return False
+    return True if len(options) == 1 else None
 
 
 def _op_holds(t, who, item):
@@ -236,10 +258,13 @@ OPS = {
     "if_any_move_disabled": lambda t, who: bool(t.who(who).disabled_move),
     "if_any_move_encored": lambda t, who: t.who(who).encored_move is not None,
     "if_target_not_taunted": lambda t: not t.target.taunt_turns,
-    "if_target_is_ally": lambda t: False,
+    "if_target_is_ally": lambda t: t.target.is_boss == t.user.is_boss,
     "if_not_double_battle": lambda t: not t.state.doubles,
     "if_flash_fired": lambda t, who: t.who(who).flash_fire,
     "if_ability": _op_ability_is,
+    "if_no_ability": lambda t, who, ability: _ability_check(t, who, ability) is False,
+    "if_type": lambda t, who, kind: kind in t.who(who).types,
+    "if_no_type": lambda t, who, kind: kind not in t.who(who).types,
     "if_holds_item": _op_holds,
     "get_ability": _value(lambda t, who: t.ability(t.who(who))),
     "get_hold_effect": _op_hold_effect,
@@ -337,11 +362,12 @@ class Scripts:
             at = self.labels[args[-1]] if taken() else at + 1
 
     def scores(self, flags, moves, state, usable):
-        """Points of each move. Double battles are played as single ones."""
+        """Points of each move against the current target."""
         turn = Turn(state, moves, self)
         scores = [START_SCORE if ok else 0 for ok in usable]
         for bit, entry in enumerate(self.entries):
-            if not flags >> bit & 1 or entry not in self.labels or entry == "AI_DoubleBattle":
+            on = state.doubles if entry == "AI_DoubleBattle" else flags >> bit & 1
+            if not on or entry not in self.labels:
                 continue
             for slot, move in enumerate(moves):
                 if not usable[slot]:
@@ -358,13 +384,39 @@ class Scripts:
 _scripts: dict = {}
 
 
-def choose(flags, moves, state, usable) -> list[int]:
-    """Slots tied for the best score, one of which the game picks at random."""
+def choose_with_target(flags, state, user):
+    """(move, target) of *user* in a double battle.
+
+    The game scores the moves against every other mon, its ally included, and
+    keeps the best move for the best target.
+    """
+    scripts, options = _load(), []
+    for target in state.on_field():
+        if target is user or not target.alive:
+            continue
+        state.focus(user, target)
+        moves = state.moves_against(user, target)
+        scores = scripts.scores(flags, moves, state, [state.can_choose(user, m) for m in moves])
+        best = max(scores)
+        if target.is_boss == user.is_boss and best < START_SCORE:
+            continue
+        options.append((best, moves[random.choice([i for i, s in enumerate(scores) if s == best])], target))
+    top = max(o[0] for o in options)
+    return random.choice([o[1:] for o in options if o[0] == top])
+
+
+def _load():
     data = registry.battle_ai()
     scripts = _scripts.get(id(data))
     if scripts is None or scripts.data is not data:
         _scripts.clear()
         scripts = _scripts[id(data)] = Scripts(registry.game_id, data)
+    return scripts
+
+
+def choose(flags, moves, state, usable) -> list[int]:
+    """Slots tied for the best score, one of which the game picks at random."""
+    scripts = _load()
     scores = scripts.scores(flags, moves, state, usable)
     if scripts.game != "frlg":
         best = max(scores)

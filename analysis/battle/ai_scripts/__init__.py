@@ -11,10 +11,11 @@ import random
 
 from core.gen_mechanics import GEN
 from analysis.battle.ai_scripts import crystal, gen3, trainer_crystal, trainer_gen3
+from analysis.battle.ai_scripts.gen3 import choose_with_target
 from analysis.battle.ai_scripts._core import move_category, type_effectiveness
 
 __all__ = ["predict_move", "wants_to_switch", "next_mon", "pick_item",
-           "sample", "move_category", "type_effectiveness"]
+           "sample", "choose_with_target", "move_category", "type_effectiveness"]
 
 
 def _trainer():
@@ -43,7 +44,7 @@ def wants_to_switch(state):
 
 def next_mon(state):
     """The mon the enemy trainer sends out after losing one, or None."""
-    others = state.others(state.boss)
+    others = state.others(state.ai_user)
     return _trainer().next_mon(state, others) if others else None
 
 

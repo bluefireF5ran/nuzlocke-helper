@@ -423,3 +423,198 @@ def test_move_pool_offers_return_instead_of_frustration(load_game):
     assert "Frustration" not in candidate_moves("Mankey", [], 24, tms, {}, {})
     assert "Return" in candidate_moves("Mankey", [], 24, tms, {}, {})
     assert "Frustration" in candidate_moves("Mankey", ["Frustration"], 24, tms, {}, {})
+
+
+# ── Moves that copy or call others ───────────────────────────────────────
+
+def known(state, fighter, *names):
+    fighter.moveset = list(names)
+
+
+def test_transform_copies_and_is_undone_on_leaving(load_game):
+    load_game("emerald")
+    state = battle(mon("Ditto", ("Normal",)), mon("Machamp", ("Fighting",), boss=True, ability="Guts",
+                                                  stats={**STATS, "atk": 250}))
+    state.boss.stages["atk"] = 2
+    known(state, state.player, "Transform")
+    known(state, state.boss, "Cross Chop", "Bulk Up")
+    use(state, "Transform")
+    ditto = state.player
+    assert (ditto.types, ditto.ability, ditto.stats["atk"], ditto.stages["atk"]) == (["Fighting"], "Guts", 250, 2)
+    assert [m["name"] for m in state.moves_of(ditto)] == ["Cross Chop", "Bulk Up"]
+    assert all(ditto.pp[n] == 5 for n in ditto.moveset) and ditto.hp == 200
+    ditto.reset_volatile()
+    assert ditto.stats["atk"] == 100 and ditto.types == ["Normal"] and not ditto.transformed
+
+
+def test_mimic_learns_the_last_move(load_game):
+    load_game("emerald")
+    state = battle()
+    known(state, state.player, "Mimic", "Tackle")
+    use(state, "Mimic")
+    assert state.player.moveset == ["Mimic", "Tackle"]  # nothing to copy yet
+    use(state, "Surf", by="boss", damage=10)
+    use(state, "Mimic")
+    assert state.player.moveset == ["Surf", "Tackle"] and state.player.pp["Surf"] == 5
+
+
+@pytest.mark.parametrize("game", ["frlg", "crystal"])
+def test_metronome_uses_other_moves(load_game, game):
+    load_game(game)
+    dealt = set()
+    for _ in range(80):
+        state = battle()
+        state.take_turn(state.player, move("Metronome"))
+        dealt.add(state.boss.hp)
+    assert len(dealt) > 10
+
+
+def test_grudge_takes_all_the_pp(load_game):
+    load_game("emerald")
+    state = battle(boss=mon("Banette", ("Ghost",), hp=10, boss=True))
+    use(state, "Grudge", by="boss")
+    use(state, "Crunch", damage=50)
+    assert not state.boss.alive and state.player.pp["Crunch"] == 0
+
+
+def test_snatch_and_magic_coat(load_game):
+    load_game("emerald")
+    state = battle()
+    use(state, "Snatch")
+    use(state, "Swords Dance", by="boss")
+    assert state.player.stages["atk"] == 2 and state.boss.stages["atk"] == 0
+    use(state, "Magic Coat")
+    use(state, "Thunder Wave", by="boss")
+    assert state.boss.status == Status.PARALYSIS and state.player.status == Status.NONE
+
+
+def test_uproar_keeps_everybody_awake(load_game):
+    load_game("emerald")
+    state = battle()
+    effects.try_inflict_status(state, state.boss, Status.SLEEP)
+    use(state, "Uproar", damage=10)
+    assert state.boss.status == Status.NONE and state.player.locked_move
+    assert not effects.try_inflict_status(state, state.boss, Status.SLEEP)
+
+
+# ── Double battles ───────────────────────────────────────────────────────
+
+def double(ours=(), theirs=(), bench=(), moves=()):
+    from analysis.battle.battle_state.doubles import DoublesState
+    ours = list(ours) or [mon(), mon()]
+    theirs = list(theirs) or [mon(boss=True), mon(boss=True)]
+    for m in (*theirs, *bench):
+        m.is_boss = True
+    state = DoublesState(player_party=ours, boss_party=[*theirs, *bench], turn=1,
+                         slots={False: ours[:2], True: theirs[:2]},
+                         find_moves=lambda user, target: [dict(m) for m in user.moves or moves])
+    state.check_crit = lambda *_: False
+    return state
+
+
+def hit(state, user, target, name, damage=0):
+    state.focus(user, target)
+    state.take_turn(user, move(name, damage, accuracy=0))
+
+
+def test_surf_hits_both_foes_and_earthquake_also_the_ally(load_game):
+    load_game("emerald")
+    for name, ally_hp in (("Surf", 200), ("Earthquake", 150)):
+        attack = move(name, 50, accuracy=0, calculated=True)
+        user = mon(moves=[attack])
+        state = double([user, mon()])
+        hit(state, user, state.slots[True][0], name, 50)
+        assert [m.hp for m in state.slots[True]] == [150, 150]
+        assert (state.slots[False][1].hp < 200) == (ally_hp < 200) and user.hp == 200
+
+
+def test_spread_moves_are_only_halved_while_there_are_two_foes(load_game):
+    load_game("emerald")
+    state = double()
+    user, foe = state.slots[False][0], state.slots[True][0]
+    surf = move("Surf", 50, calculated=True)
+    assert state.calc_damage(user, foe, surf) == 50
+    state.slots[True][1].hp = 0
+    assert state.calc_damage(user, foe, surf) == 50  # it is counted at the start of the turn
+    state.count_standing()
+    assert state.calc_damage(user, foe, surf) == 100
+
+
+def test_redirection_and_fallen_targets(load_game):
+    load_game("emerald")
+    state = double()
+    user, (left, right) = state.slots[False][0], state.slots[True]
+    assert state._reached(user, left, move("Tackle")) == [left]
+    right.ability = "Lightning Rod"
+    assert state._reached(user, left, move("Thunderbolt")) == [right]
+    right.follow_me = True
+    assert state._reached(user, left, move("Tackle")) == [right]
+    right.hp = 0
+    assert state._reached(user, right, move("Tackle")) == [left]
+
+
+def test_intimidate_lowers_both_foes_and_helping_hand_lasts_a_turn(load_game):
+    load_game("emerald")
+    state = double(theirs=[mon("Mightyena", boss=True, ability="Intimidate"), mon(boss=True)])
+    state.entry_abilities(*state.on_field())
+    assert [m.stages["atk"] for m in state.slots[False]] == [-1, -1]
+    user, ally = state.slots[False]
+    hit(state, user, state.slots[True][0], "Helping Hand")
+    assert ally.helped and state.calc_damage(ally, state.slots[True][0], move("Seismic Toss", 50)) == 50
+    state.process_end_of_turn()
+    assert not ally.helped
+
+
+def test_ai_does_not_attack_its_ally_and_picks_the_weak_foe(load_game):
+    load_game("emerald")
+    weak = mon("Magikarp", ("Water",), hp=20)
+    tackle = move("Tackle", 30)
+    state = double([mon(hp=400), weak], [mon(boss=True, moves=[tackle]), mon(boss=True)])
+    picks = Counter(gen3.choose_with_target(7, state, state.slots[True][0])[1].species for _ in range(60))
+    assert picks == {"Magikarp": 60}
+
+
+def test_each_trainer_only_sends_their_own_mons(load_game):
+    load_game("emerald")
+    first, second = mon("Mightyena", boss=True), mon("Camerupt", boss=True, owner=1)
+    bench = [mon("Crobat"), mon("Golbat", owner=1)]
+    state = double(theirs=[first, second], bench=bench)
+    assert state.others(first) == [bench[0]] and state.others(second) == [bench[1]]
+    state.entering = [bench[0]]
+    assert state.others(first) == []
+
+
+# ── Emerald data ─────────────────────────────────────────────────────────
+
+def test_rival_team_depends_on_the_player(load_game):
+    load_game("emerald")
+    from core.boss_team import ai_flags
+    from core.game_logic import BOSSES, set_player_gender
+
+    def names():
+        team = [m for m in BOSSES["May - Rustboro city"]["pokemon"] if "Torchic" in m["notes"]]
+        return [m["name"] for m in team]
+    set_player_gender("Girl")
+    assert names() == ["Slugma", "Mudkip"] and BOSSES["May - Rustboro city"]["rival"] == "Brendan"
+    assert ai_flags(BOSSES["May - Rustboro city"], "Treecko") == 1
+    set_player_gender("Boy")
+    assert names() == ["Torkoal", "Mudkip"] and "rival" not in BOSSES["May - Rustboro city"]
+    assert ai_flags(BOSSES["May - Rustboro city"], "Mudkip") == 11
+
+
+def test_the_space_center_fight_is_fought_beside_steven(load_game):
+    load_game("emerald")
+    from analysis.battle.partner import partner_party, set_owners
+    boss = registry.bosses()["Maxie & Tabitha"]
+    assert [m["species"] for m in partner_party(boss)] == ["Metang", "Skarmory", "Aggron"]
+    mons = [{} for _ in boss["pokemon"]]
+    set_owners(mons, boss)
+    assert [m["owner"] for m in mons] == [0, 0, 0, 1, 1, 1] and boss["team_size"] == 3
+    assert partner_party(registry.bosses()["Tate & Liza"]) == []
+
+
+def test_player_without_attacks_borrows_one(load_game):
+    load_game("emerald")
+    from analysis.battle.player_ai import select_player_move
+    options = [move("Splash"), move("Transform")]
+    assert select_player_move(battle(), options, [])["name"] == "Transform"

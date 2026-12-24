@@ -138,15 +138,17 @@ def crystal_moves(root):
     return {"moves": out}
 
 
-def contact(root):
-    """Mark in move_effects.json the Gen 3 moves that touch the target."""
+def add_flags(root):
+    """Add to move_effects.json whom each Gen 3 move targets, and the flags the simulator uses."""
     text = load(root, "emerald").text("battle_moves.h")
-    touching = {norm(name) for name, body in re.findall(r"\[MOVE_(\w+)\] =\s*\{(.*?)\}", text, re.S)
-                if "FLAG_MAKES_CONTACT" in body}
+    found = {norm(name): body for name, body in re.findall(r"\[MOVE_(\w+)\] =\s*\{(.*?)\}", text, re.S)}
     path = DATA / "move_effects.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     for name, move in data["moves"].items():
-        move["contact"] = norm(name) in touching
+        body = found[norm(name)]
+        move["contact"] = "FLAG_MAKES_CONTACT" in body
+        move["target"] = re.search(r"MOVE_TARGET_(\w+)", body)[1]
+        move["flags"] = [f for f in ("SNATCH", "MAGIC_COAT") if f"FLAG_{f}_AFFECTED" in body]
     path.write_text(json.dumps(data, indent=2), encoding="utf-8", newline="\n")
 
 
@@ -157,7 +159,7 @@ def main():
         if game == "crystal":
             write(game, "battle_moves", crystal_moves(root))
         if game == "emerald":
-            contact(root)
+            add_flags(root)
 
 
 def write(game, name, data):

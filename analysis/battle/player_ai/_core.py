@@ -224,12 +224,13 @@ _LAST_RESORT = frozenset(["EFFECT_EXPLOSION", "EFFECT_MEMENTO", "EFFECT_DESTINY_
 _SLOW = CHARGE_EFFECTS | {"EFFECT_RECHARGE", "EFFECT_SEMI_INVULNERABLE"}
 
 
-def _current_damage(state: BattleState, move: dict) -> tuple[int, int]:
+def _current_damage(state: BattleState, move: dict, user: FighterState | None = None,
+                    target: FighterState | None = None) -> tuple[int, int]:
     """Damage range of a player move now: stat stages, weather, screens, burn...
 
     The calculator's ranges count none of that. Moves that would fail do 0.
     """
-    user, target, effect = state.player, state.boss, move["effect"]
+    user, target, effect = user or state.player, target or state.boss, move["effect"]
     if (effect == "EFFECT_DREAM_EATER" and target.status != Status.SLEEP
             or effect == "EFFECT_SNORE" and user.status != Status.SLEEP
             or effect == "EFFECT_FAKE_OUT" and not user.first_turn
@@ -243,6 +244,11 @@ def _current_damage(state: BattleState, move: dict) -> tuple[int, int]:
     if effect in _SLOW and not (effect == "EFFECT_SOLAR_BEAM" and state.active_weather == Weather.SUN):
         low, high = low // 2, high // 2
     return low, high
+
+
+# Moves that give the mon an attack it does not have
+BORROWING = frozenset(["EFFECT_TRANSFORM", "EFFECT_METRONOME", "EFFECT_ASSIST", "EFFECT_NATURE_POWER",
+                       "EFFECT_MIRROR_MOVE", "EFFECT_MIMIC", "EFFECT_SKETCH"])
 
 
 # ── Main move selection ──────────────────────────────────────────────────────
@@ -307,7 +313,7 @@ def select_player_move(
             return max(priority_hits, key=lambda m: m["damage_max"])
         if dmg_moves:
             return max(dmg_moves, key=lambda m: m["damage_max"])
-        return player_moves[0]  # Any move is better than nothing
+        return _something(player_moves)
 
     # ── Quick-KO check: skip status/setup if we can KO before dying ───
     # Relative check: if our hits_to_ko ≤ effective_turns, we win the race.
@@ -366,8 +372,12 @@ def select_player_move(
         # Pick the move with highest average damage
         return max(dmg_moves, key=lambda m: (m["damage_min"] + m["damage_max"]) / 2)
 
-    # ── Fallback: any move ───────────────────────────────────────────
-    return player_moves[0]
+    return _something(player_moves)
+
+
+def _something(moves: list[dict]) -> dict:
+    """With nothing that does damage, a move that may turn into one that does."""
+    return next((m for m in moves if m["effect"] in BORROWING), moves[0])
 
 
 # ── Status move selection ────────────────────────────────────────────────────

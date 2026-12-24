@@ -1,7 +1,7 @@
 """What moves do besides damage, and what can stop a mon from using them.
 
-Follows the move scripts of pokefirered/pokeemerald and pokecrystal. Effects
-with no entry in EFFECTS (Metronome, Transform, Sketch...) do nothing.
+Follows the move scripts of pokefirered/pokeemerald and pokecrystal. The moves
+that call others (Metronome, Assist...) are in moves.py.
 """
 
 from __future__ import annotations
@@ -11,8 +11,12 @@ import random
 from analysis.battle.battle_state.types import (
     CURING_ITEMS, STAT_NAMES, FighterState, Status, Weather, item_id,
 )
+from analysis.battle.battle_state.moves import can_be_copied, known_moves
 from core.gen_mechanics import GEN
+from core.mechanics import get_effectiveness
 
+TYPES = ("Normal", "Fighting", "Flying", "Poison", "Ground", "Rock", "Bug", "Ghost", "Steel", "Fire",
+         "Water", "Grass", "Electric", "Psychic", "Ice", "Dragon", "Dark")
 LONG_NAMES = {"ATTACK": "atk", "DEFENSE": "def", "SPEED": "spe", "SPECIAL_ATTACK": "spa",
               "SPECIAL_DEFENSE": "spd", "ACCURACY": "accuracy", "EVASION": "evasion"}
 
@@ -31,6 +35,9 @@ def try_inflict_status(state, target: FighterState, status: Status, by_self: boo
     if GEN.immune_to_status(status.name.lower(), target.types, ability):
         target.ability_known |= ability in ("Immunity", "Water Veil", "Limber", "Magma Armor",
                                             "Insomnia", "Vital Spirit")
+        return False
+    if status == Status.SLEEP and target.ability != "Soundproof" and any(
+            f.uproar_turns for f in state.on_field()):
         return False
     if status == Status.FREEZE and state.active_weather == Weather.SUN:
         return False
@@ -80,6 +87,7 @@ def cure_with_item(fighter: FighterState):
 
 
 def use_up_item(fighter: FighterState):
+    fighter.used_item = fighter.item
     fighter.item = ""
     fighter.item_used = True
 
@@ -291,6 +299,7 @@ def _rapid_spin(state, user, target, dealt):
 
 def _trap(state, user, target, dealt):
     if not target.trap_turns and not target.substitute_hp:
+        target.held_by = user
         target.trap_turns = random.randint(3, 6)
 
 
@@ -299,11 +308,15 @@ def _attract(state, user, target, dealt):
     if known and (user.gender == target.gender or "N" in (user.gender, target.gender)):
         return
     if not (GEN.has_abilities and target.ability == "Oblivious"):
-        target.infatuated = True
+        target.infatuated, target.held_by = True, user
+
+
+def _mean_look(state, user, target, dealt):
+    target.trapped, target.held_by = True, user
 
 
 def _haze(state, user, target, dealt):
-    for fighter in (user, target):
+    for fighter in state.on_field():
         fighter.stages = dict.fromkeys(STAT_NAMES, 0)
 
 
@@ -332,7 +345,7 @@ def _spite(state, user, target, dealt):
 
 
 def _perish_song(state, user, target, dealt):
-    for fighter in (user, target):
+    for fighter in state.on_field():
         if fighter.perish_count < 0 and not (GEN.has_abilities and fighter.ability == "Soundproof"):
             fighter.perish_count = 4  # goes down at the end of this turn too
 
@@ -343,8 +356,7 @@ def _protect(kind):
         last = user.last_move or {}
         if last.get("effect") not in ("EFFECT_PROTECT", "EFFECT_ENDURE"):
             user.protect_uses = 0
-        moves_last = state.acted_first is not None and state.acted_first is not user
-        if not moves_last and random.random() < 0.5 ** min(user.protect_uses, 3 if GEN.has_abilities else 8):
+        if not state.is_last(user) and random.random() < 0.5 ** min(user.protect_uses, 3 if GEN.has_abilities else 8):
             setattr(user, kind, True)
             user.protect_uses += 1
         else:
@@ -360,7 +372,7 @@ def _yawn(state, user, target, dealt):
 
 
 def _wish(state, user, target, dealt):
-    side = state.side_of(user)
+    side = state.slot_of(user)
     if not side.wish[0]:
         side.wish = (2, max(1, user.max_hp // 2))
 
@@ -444,7 +456,118 @@ def _brick_break(state, user, target, dealt):
     side.reflect_turns = side.light_screen_turns = 0
 
 
+# ---------------------------------------------------------------------------
+#  Copying moves, types and abilities
+# ---------------------------------------------------------------------------
+
+def _learn(state, user, name, pp):
+    """Put a move in the place of Mimic or Sketch."""
+    known = known_moves(state, user)
+    slot = next((i for i, m in enumerate(known) if m in ("Mimic", "Sketch")), None)
+    if slot is not None and name not in known:
+        user.moveset = [*known[:slot], name, *known[slot + 1:]]
+        user.pp[name] = pp
+
+
+def _mimic(state, user, target, dealt):
+    move = target.last_move
+    if can_be_copied(move) and not user.transformed and not (GEN.has_abilities and target.substitute_hp):
+        _learn(state, user, move["name"], min(5, move["pp"]) if GEN.has_abilities else 5)
+
+
+def _sketch(state, user, target, dealt):
+    move = target.last_move
+    if move and move["name"] not in ("Struggle", "Sketch") and not user.transformed:
+        _learn(state, user, move["name"], move["pp"])
+
+
+def _transform(state, user, target, dealt):
+    if target.transformed or target.semi_invulnerable or not target.alive:
+        return
+    names = list(known_moves(state, target))
+    for stat in ("atk", "def"):
+        state.stat(target, stat), state.stat(user, stat)  # work them out if they are missing
+    user.own = user.own or (user.stats, user.pp)
+    user.stats, user.types, user.ability = dict(target.stats), list(target.types), target.ability
+    user.stages, user.moveset = dict(target.stages), names
+    user.pp = {name: 5 for name in names}
+    user.transformed = user.altered = True
+    user.disabled_move, user.disable_turns = "", 0
+
+
+def _change_type(fighter, kind):
+    fighter.types, fighter.altered = [kind], True
+
+
+def _conversion(state, user, target, dealt):
+    from core.game_registry import registry
+    moves = registry.battle_moves()
+    kinds = ["Normal" if moves[n]["type"] == "Mystery" else moves[n]["type"]
+             for n in known_moves(state, user) if n in moves]
+    kinds = [k for k in kinds if k not in user.types]
+    if kinds:
+        _change_type(user, random.choice(kinds))
+
+
+def _conversion_2(state, user, target, dealt):
+    hit = user.last_landed if GEN.has_abilities else target.last_move
+    if not hit or hit["type"] in ("", "Mystery"):
+        return
+    kinds = [k for k in TYPES if get_effectiveness(hit["type"], [k]) < 1 and not (GEN.has_abilities and k in user.types)]
+    if kinds:
+        _change_type(user, random.choice(kinds))
+
+
+def _camouflage(state, user, target, dealt):
+    if "Normal" not in user.types:
+        _change_type(user, "Normal")  # indoors and on plain ground
+
+
+def _role_play(state, user, target, dealt):
+    if target.ability and target.ability != "Wonder Guard":
+        user.ability, user.altered = target.ability, True
+        target.ability_known = user.ability_known = True
+
+
+def _skill_swap(state, user, target, dealt):
+    if "Wonder Guard" not in (user.ability, target.ability):
+        user.ability, target.ability = target.ability, user.ability
+        user.altered = target.altered = user.ability_known = target.ability_known = True
+
+
+def _recycle(state, user, target, dealt):
+    if user.used_item and not user.item:
+        user.item, user.used_item = user.used_item, ""
+
+
+def _imprison(state, user, target, dealt):
+    mine = set(known_moves(state, user))
+    if any(mine & set(known_moves(state, foe)) for foe in state.foes(user) if foe.alive):
+        user.imprisoning = True
+
+
+def _before_others(flag):
+    """Snatch and Magic Coat: nothing to wait for if the opponent already moved."""
+    def apply(state, user, target, dealt):
+        if not state.is_last(user):
+            setattr(user, flag, True)
+    return apply
+
+
+def _helping_hand(state, user, target, dealt):
+    ally = state.ally(user)
+    if ally and ally.alive and not user.helped:
+        ally.helped = True
+
+
 EFFECTS = {
+    "EFFECT_MIMIC": _mimic, "EFFECT_SKETCH": _sketch, "EFFECT_TRANSFORM": _transform,
+    "EFFECT_CONVERSION": _conversion, "EFFECT_CONVERSION_2": _conversion_2, "EFFECT_CAMOUFLAGE": _camouflage,
+    "EFFECT_ROLE_PLAY": _role_play, "EFFECT_SKILL_SWAP": _skill_swap, "EFFECT_RECYCLE": _recycle,
+    "EFFECT_GRUDGE": _set("user", grudge=True), "EFFECT_IMPRISON": _imprison,
+    "EFFECT_SNATCH": _before_others("snatching"), "EFFECT_MAGIC_COAT": _before_others("bouncing"),
+    "EFFECT_FOLLOW_ME": _set("user", follow_me=True), "EFFECT_HELPING_HAND": _helping_hand,
+    "EFFECT_SECRET_POWER": _status(Status.PARALYSIS),  # indoors and on plain ground
     "EFFECT_PARALYZE_HIT": _status(Status.PARALYSIS), "EFFECT_THUNDER": _status(Status.PARALYSIS),
     "EFFECT_POISON_HIT": _status(Status.POISON), "EFFECT_POISON_TAIL": _status(Status.POISON),
     "EFFECT_TWINEEDLE": _status(Status.POISON), "EFFECT_POISON_FANG": _status(Status.TOXIC),
@@ -476,7 +599,7 @@ EFFECTS = {
     "EFFECT_INGRAIN": _set("user", rooted=True), "EFFECT_CHARGE": _set("user", charged=2),
     "EFFECT_MUD_SPORT": _set("user", mud_sport=True), "EFFECT_WATER_SPORT": _set("user", water_sport=True),
     "EFFECT_DESTINY_BOND": _set("user", destiny_bond=True), "EFFECT_TORMENT": _set("target", tormented=True),
-    "EFFECT_TAUNT": _set("target", taunt_turns=2), "EFFECT_MEAN_LOOK": _set("target", trapped=True),
+    "EFFECT_TAUNT": _set("target", taunt_turns=2), "EFFECT_MEAN_LOOK": _mean_look,
     "EFFECT_RAGE": _rage, "EFFECT_BATON_PASS": _baton_pass,
     "EFFECT_TRAP": _trap,
     "EFFECT_ENCORE": _encore, "EFFECT_DISABLE": _disable, "EFFECT_SPITE": _spite,
@@ -524,7 +647,7 @@ SELF_EFFECTS = frozenset(
         "MUD_SPORT WATER_SPORT DESTINY_BOND PERISH_SONG SPIKES REFLECT LIGHT_SCREEN SAFEGUARD MIST RAIN_DANCE "
         "SUNNY_DAY SANDSTORM HAIL PROTECT ENDURE RESTORE_HP SOFTBOILED MOONLIGHT MORNING_SUN SYNTHESIS REST "
         "WISH SUBSTITUTE HEAL_BELL REFRESH STOCKPILE SWALLOW DEFENSE_CURL MINIMIZE SPLASH TELEPORT BATON_PASS "
-        "CONVERSION CAMOUFLAGE RECYCLE GRUDGE SNATCH IMPRISON MAGIC_COAT FOLLOW_ME HELPING_HAND").split()])
+        "CONVERSION CONVERSION_2 CAMOUFLAGE RECYCLE GRUDGE SNATCH IMPRISON MAGIC_COAT FOLLOW_ME HELPING_HAND").split()])
 
 # Secondary effects that change the user: Shield Dust does not stop them
 _ON_USER = frozenset("EFFECT_" + e for e in (
@@ -561,7 +684,11 @@ def apply_move_effects(state, attacker: FighterState, defender: FighterState, mo
 _STAT_INDEX = {"hp": 0, "atk": 1, "def": 2, "spa": 3, "spd": 4, "spe": 5}
 
 
-def stats_from_species(species: str, level: int) -> dict[str, int]:
+def base_stats(species: str) -> list[int]:
     from core.pokemon_data import SPECIES_DATA
-    base = SPECIES_DATA[species][1] if species in SPECIES_DATA else [80] * 6
+    return SPECIES_DATA[species][1] if species in SPECIES_DATA else [80] * 6
+
+
+def stats_from_species(species: str, level: int) -> dict[str, int]:
+    base = base_stats(species)
     return {s: GEN.calc_stat(base[i], 15, 0, level) for s, i in _STAT_INDEX.items() if s != "hp"}

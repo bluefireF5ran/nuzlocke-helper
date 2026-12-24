@@ -9,6 +9,7 @@ from dataclasses import dataclass, field
 
 from analysis.battle.battle_state import effects
 from analysis.battle.battle_state import field as field_effects
+from analysis.battle.battle_state import moves as move_data
 from analysis.battle.battle_state.types import (
     HITS_FLYING, HITS_UNDERGROUND, HITS_UNDERWATER, FieldSide, FighterState, Status, Weather, item_id,
 )
@@ -57,7 +58,36 @@ class BattleState:
     # -- Who is who ---------------------------------------------------------
 
     def opponent(self, fighter: FighterState) -> FighterState:
-        return self.boss if fighter is self.player else self.player
+        if fighter is self.player or fighter is self.boss:
+            return self.boss if fighter is self.player else self.player
+        return self.player if fighter.is_boss else self.boss
+
+    def on_field(self) -> list[FighterState]:
+        return [self.player, self.boss]
+
+    def foes(self, fighter: FighterState) -> list[FighterState]:
+        """Every mon on the other side of the field."""
+        return [self.opponent(fighter)]
+
+    def ally(self, fighter: FighterState) -> FighterState | None:
+        return None
+
+    def is_last(self, fighter: FighterState) -> bool:
+        """Whether everybody else has already moved this turn."""
+        return self.acted_first is not None and self.acted_first is not fighter
+
+    def slot_of(self, fighter: FighterState) -> FieldSide:
+        """Where Wish and Future Sight wait: one place per mon on the field."""
+        return self.side_of(fighter)
+
+    # Who decides now, for the trainer AIs
+    @property
+    def ai_user(self) -> FighterState:
+        return self.boss
+
+    @property
+    def ai_target(self) -> FighterState:
+        return self.player
 
     def side_of(self, fighter: FighterState) -> FieldSide:
         return self.player_side if fighter is self.player else self.boss_side
@@ -71,7 +101,16 @@ class BattleState:
 
     def moves_of(self, mon: FighterState) -> list[dict]:
         """Moves of a mon, active or not, with their damage to the opponent on the field."""
-        return self.find_moves(mon, self.player if mon.is_boss else self.boss)
+        return self.moves_against(mon, self.player if mon.is_boss else self.boss)
+
+    def moves_against(self, mon: FighterState, foe: FighterState) -> list[dict]:
+        moves = self.find_moves(mon, foe)
+        if not (mon.altered or foe.altered or mon.moveset):
+            return moves
+        own = {m["name"]: m for m in moves}
+        redo = mon.altered or foe.altered
+        return [own[name] if name in own and not redo else move_data.make_move(self, name, mon, foe)
+                for name in mon.moveset or own]
 
     def can_choose(self, fighter: FighterState, move: dict) -> bool:
         """Whether the game lets the mon select the move."""
@@ -79,6 +118,8 @@ class BattleState:
         if fighter.encored_move and fighter.encored_move["name"] != name:
             return False
         if fighter.choice_move and fighter.choice_move != name:
+            return False
+        if any(foe.imprisoning and name in move_data.known_moves(self, foe) for foe in self.foes(fighter)):
             return False
         if fighter.tormented and fighter.last_move and fighter.last_move["name"] == name:
             return False
@@ -91,12 +132,13 @@ class BattleState:
         low, high = GEN.calc_damage(fighter.level, 50, self.stat(fighter, "atk"), self.stat(foe, "def"))
         return {"name": "Struggle", "effect": "EFFECT_RECOIL", "ai_effect": "EFFECT_RECOIL_HIT", "power": 50,
                 "type": "", "category": "Physical", "damage_min": low, "damage_max": high, "pp": 1,
-                "accuracy": 0, "priority": 0, "secondary_chance": 0, "hits": 1, "contact": True}
+                "accuracy": 0, "priority": 0, "secondary_chance": 0, "hits": 1, "contact": True,
+                "target": "SELECTED", "flags": ()}
 
     @property
     def active_weather(self) -> Weather:
         if self.weather != Weather.NONE and GEN.has_abilities and any(
-                f.alive and f.ability in ("Cloud Nine", "Air Lock") for f in (self.player, self.boss)):
+                f.alive and f.ability in ("Cloud Nine", "Air Lock") for f in self.on_field()):
             return Weather.NONE
         return self.weather
 
@@ -109,7 +151,7 @@ class BattleState:
 
         *mid_turn* when it replaces another instead of moving.
         """
-        previous = self.boss if fighter.is_boss else self.player
+        previous = self._leaving(fighter)
         if previous is not fighter and previous.alive:
             if GEN.has_abilities and previous.ability == "Natural Cure":
                 effects.cure_status(previous)
@@ -119,16 +161,24 @@ class BattleState:
         fighter.reset_volatile()
         fighter.__dict__.update(passed)
         fighter.just_arrived = mid_turn
+        self._place(fighter, previous)
+        for foe in self.foes(fighter):
+            if foe.held_by in (None, previous):
+                foe.trap_turns, foe.held_by = 0, None
+                foe.trapped = foe.infatuated = False
+        if not passed:
+            fighter.trapped = False
+        field_effects.apply_spikes(self, fighter)
+
+    def _leaving(self, fighter: FighterState) -> FighterState:
+        """The mon whose place *fighter* takes."""
+        return self.boss if fighter.is_boss else self.player
+
+    def _place(self, fighter: FighterState, previous: FighterState):
         if fighter.is_boss:
             self.boss = fighter
         else:
             self.player = fighter
-        foe = self.opponent(fighter)
-        foe.trap_turns = 0
-        foe.trapped = foe.infatuated = False
-        if not passed:
-            fighter.trapped = False
-        field_effects.apply_spikes(self, fighter)
 
     def entry_abilities(self, *fighters: FighterState):
         for fighter in sorted(fighters, key=self.speed_of, reverse=True):
@@ -216,7 +266,7 @@ class BattleState:
         if is_crit:
             damage *= GEN.crit_damage_mult
         if screen:
-            damage *= 2 / 3 if self.doubles else 0.5
+            damage *= self._screen_factor(defender)
 
         abilities = GEN.has_abilities
         if physical and attacker.status == Status.BURN and not (abilities and attacker.ability == "Guts"):
@@ -240,7 +290,15 @@ class BattleState:
                 damage *= (2 if attacker.charged else 1) * (0.5 if attacker.mud_sport or defender.mud_sport else 1)
             elif move_type == "Fire" and (attacker.water_sport or defender.water_sport):
                 damage *= 0.5
+        if self.doubles:
+            damage *= self._spread_factor(defender, move) * (1.5 if attacker.helped else 1)
         return max(1, int(damage * attacker.damage_mult))
+
+    def _screen_factor(self, defender: FighterState) -> float:
+        return 0.5
+
+    def _spread_factor(self, defender: FighterState, move: dict) -> float:
+        return 1.0
 
     def power_factor(self, attacker: FighterState, defender: FighterState, move: dict,
                      roll: bool = True) -> float:
@@ -260,6 +318,8 @@ class BattleState:
             factor = 2 ** (attacker.chain + attacker.defense_curl)
         elif effect == "EFFECT_FURY_CUTTER":
             factor = 2 ** min(attacker.chain, 4)
+        elif effect == "EFFECT_SPIT_UP":
+            factor = attacker.stockpile
         elif effect == "EFFECT_MAGNITUDE" and roll:
             factor = random.choices((10, 30, 50, 70, 90, 110, 150), (5, 10, 20, 30, 20, 10, 5))[0] / 71
         elif effect == "EFFECT_PRESENT" and roll:
@@ -341,8 +401,8 @@ class BattleState:
             stage += held == "scopelens"
         return GEN.crit_rate(stage)
 
-    def check_crit(self, attacker: FighterState, move: dict) -> bool:
-        return random.random() < self.crit_chance(attacker, self.opponent(attacker), move)
+    def check_crit(self, attacker: FighterState, move: dict, defender: FighterState) -> bool:
+        return random.random() < self.crit_chance(attacker, defender, move)
 
     @staticmethod
     def roll_hits(move: dict) -> int:
@@ -402,7 +462,7 @@ class BattleState:
     def take_turn(self, attacker: FighterState, move: dict) -> bool:
         """*attacker* uses *move*. False if it could not act."""
         defender = self.opponent(attacker)
-        attacker.destiny_bond = False
+        attacker.destiny_bond = attacker.grudge = False
         attacker.first_turn, first_turn = False, attacker.first_turn
         attacker.turns_out += 1
         locked = attacker.charging_move or attacker.locked_move
@@ -424,10 +484,26 @@ class BattleState:
         if effect != "EFFECT_RAGE":
             attacker.rage = 0
 
-        if not self._starts_charge(attacker, move, released):
-            self._carry_out(attacker, defender, move, first_turn)
+        called = None if released else move_data.called_move(self, move, attacker, defender)
+        if called is None and not released:
+            attacker.interrupt()
+        elif not self._starts_charge(attacker, called or move, released):
+            self._use(attacker, defender, called or move, first_turn)
         attacker.last_move = move
         return True
+
+    def _use(self, attacker: FighterState, defender: FighterState, move: dict, first_turn: bool):
+        """Carry out the move against every mon it reaches."""
+        flags = move.get("flags", ())
+        if "SNATCH" in flags:
+            thief = next((f for f in self.on_field() if f.snatching and f.alive and f is not attacker), None)
+            if thief:
+                thief.snatching = False
+                attacker, defender = thief, self.opponent(thief)
+        elif "MAGIC_COAT" in flags and defender.bouncing:
+            defender.bouncing = False
+            attacker, defender = defender, attacker
+        self._carry_out(attacker, defender, move, first_turn)
 
     def _against_current(self, attacker: FighterState, move: dict) -> dict:
         """The same move with its damage to whoever is on the field now."""
@@ -450,6 +526,7 @@ class BattleState:
         effect = move.get("effect", "")
         return (effect == "EFFECT_DREAM_EATER" and defender.status != Status.SLEEP
                 or effect == "EFFECT_SNORE" and attacker.status != Status.SLEEP
+                or effect == "EFFECT_SPIT_UP" and not attacker.stockpile
                 or effect == "EFFECT_FAKE_OUT" and not first_turn
                 or effect == "EFFECT_FOCUS_PUNCH" and attacker.physical_taken + attacker.special_taken > 0
                 or effect == "EFFECT_EXPLOSION" and GEN.has_abilities
@@ -484,7 +561,8 @@ class BattleState:
         if effect == "EFFECT_BIDE":
             self._bide(attacker, defender, move)
             return
-        defender_blocks = defender.protect and effect not in ("EFFECT_FORESIGHT", "EFFECT_FUTURE_SIGHT")
+        defender_blocks = defender.protect and effect not in (
+            "EFFECT_FORESIGHT", "EFFECT_FUTURE_SIGHT", "EFFECT_TRANSFORM", "EFFECT_ROLE_PLAY")
         if defender_blocks or not self._lands(attacker, defender, move):
             if effect == "EFFECT_RECOIL_IF_MISS" and move.get("damage_max"):
                 crash = self.calc_damage(attacker, defender, move) // (2 if GEN.has_abilities else 8)
@@ -493,11 +571,11 @@ class BattleState:
             return
         if self._blocked_by_ability(defender, move):
             return
-        defender.last_landed = move
+        defender.last_landed, defender.hit_by = move, attacker
         if effect == "EFFECT_OHKO":
             self.hit(defender, defender.max_hp)
         elif effect == "EFFECT_FUTURE_SIGHT":
-            side = self.side_of(defender)
+            side = self.slot_of(defender)
             if not side.future_sight[0]:
                 side.future_sight = (3, self.calc_damage(attacker, defender, move))
         elif move.get("power"):
@@ -541,8 +619,10 @@ class BattleState:
         if effect == "EFFECT_BRICK_BREAK":  # the screens fall before the damage
             effects.apply_move_effects(self, attacker, defender, move, 0)
         total = 0
-        for _ in range(self.roll_hits(move)):
-            damage = self.calc_damage(attacker, defender, move, self.check_crit(attacker, move))
+        beat_up = self._beat_up(attacker, defender, move) if effect == "EFFECT_BEAT_UP" else None
+        for i in range(self.roll_hits(move) if beat_up is None else len(beat_up)):
+            crit = self.check_crit(attacker, move, defender)
+            damage = beat_up[i] * (1 + crit) if beat_up else self.calc_damage(attacker, defender, move, crit)
             if not damage:
                 break
             had_substitute = defender.substitute_hp > 0
@@ -560,10 +640,19 @@ class BattleState:
             effects.apply_move_effects(self, attacker, defender, move, total)
         if not defender.alive and defender.destiny_bond:
             attacker.hp = 0
+        if not defender.alive and defender.grudge:
+            attacker.pp[move["name"]] = 0
         self._after_hitting(attacker, move)
         if total and attacker.alive and defender.alive and item_id(attacker.item) == "kingsrock" \
                 and effect == "EFFECT_HIT" and random.random() < (0.12 if GEN.generation <= 2 else 0.1):
             defender.flinch = True
+
+    def _beat_up(self, attacker: FighterState, defender: FighterState, move: dict) -> list[int]:
+        """A hit from every healthy mon of the party, with its base Attack and no type."""
+        base = effects.base_stats
+        return [int(move["power"] * (m.level * 2 // 5 + 2) * base(m.species)[1]
+                    / base(defender.species)[2] / 50) + 2
+                for m in self.party_of(attacker) if m.alive and m.status == Status.NONE]
 
     def _on_damage(self, attacker: FighterState, defender: FighterState, move: dict, taken: int):
         if move.get("category", "Physical") == "Physical":
@@ -592,14 +681,21 @@ class BattleState:
         elif ability == "Cute Charm" and random.random() < 1 / 3:
             effects.EFFECTS["EFFECT_ATTRACT"](self, defender, attacker, 0)
 
-    @staticmethod
-    def _after_hitting(attacker: FighterState, move: dict):
+    def _after_hitting(self, attacker: FighterState, move: dict):
         effect = move.get("effect", "")
         if effect == "EFFECT_RECHARGE":
             attacker.recharging = True
         elif effect == "EFFECT_RAMPAGE" and not attacker.rampage_turns:
             attacker.locked_move = move
             attacker.rampage_turns = random.randint(*GEN.rampage_turns)
+        elif effect == "EFFECT_UPROAR" and not attacker.uproar_turns:
+            attacker.locked_move = move
+            attacker.uproar_turns = random.randint(2, 5)
+            for fighter in self.on_field():
+                if fighter.status == Status.SLEEP and fighter.ability != "Soundproof":
+                    effects.cure_status(fighter)
+        elif effect == "EFFECT_SPIT_UP":
+            attacker.stockpile = 0
         elif effect == "EFFECT_FURY_CUTTER":
             attacker.chain += 1
         elif effect == "EFFECT_ROLLOUT":
@@ -628,7 +724,7 @@ class BattleState:
 
     def process_end_of_turn(self):
         field_effects.end_of_turn(self)
-        for fighter in (self.player, self.boss):
+        for fighter in self.on_field():
             fighter.first_turn = fighter.first_turn and fighter.just_arrived
             fighter.just_arrived = False
         self.acted_first = self.fleeing = None

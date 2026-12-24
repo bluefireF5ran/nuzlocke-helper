@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from audit_game_data import AI_BITS, BOSSES  # noqa: E402
+from audit_game_data import BOSSES, ai_fields, brendan  # noqa: E402
 from pret_sources import load, norm  # noqa: E402
 from rebuild_base_data import read, write  # noqa: E402
 
@@ -50,8 +50,9 @@ def main(root, game):
     species, moves, items = read(game, "species"), read(game, "moves"), read(game, "items")
     names, move_names = {norm(k): k for k in species}, {norm(k): k for k in moves}
     held = {norm(p["item"]): p["item"] for b in bosses.values() for p in b["pokemon"] if p.get("item")}
-    for boss, ids in BOSSES[game].items():
-        data, teams = bosses[boss], [trainers[t]["party"] for t in ids]
+
+    def fill(boss, ids, data):
+        teams = [trainers[t]["party"] for t in ids]
         together = boss in ("Maxie & Tabitha",)
         merged = [(m, None) for t in teams for m in t] if together else merge(teams)
         team = []
@@ -76,8 +77,16 @@ def main(root, game):
             data["dvs"], data["ai_layers"] = first["dvs"], first["flags"]
             data["ai_behaviour"] = first["behaviour"]
         else:
-            data["ai_flags"] = sum(1 << AI_BITS.index(f) for f in first["flags"])
+            data.pop("ai_flags_by_starter", None)
+            data.update(ai_fields([trainers[t] for t in ids]))
             data["doubles"] = first["double"] or together
+        return data
+
+    for boss, ids in BOSSES[game].items():
+        fill(boss, ids, bosses[boss])
+        if boss.startswith("May"):
+            team = fill(boss, [brendan(t) for t in ids], {})
+            bosses[boss]["if_girl"] = {k: team[k] for k in team if k.startswith("ai_") or k == "pokemon"}
     write(game, "bosses", bosses)
 
 

@@ -50,7 +50,60 @@
     "level_cap": 5,
     "ai_flags": 7,
     "trainer_items": [],
-    "doubles": false
+    "doubles": false,
+    "if_girl": {
+      "pokemon": [
+        {
+          "name": "Torchic",
+          "level": 5,
+          "types": [
+            "Fire"
+          ],
+          "moves": [
+            "Scratch",
+            "Growl"
+          ],
+          "ability": "Blaze",
+          "nature": "Naive",
+          "iv": 0,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Mudkip",
+          "level": 5,
+          "types": [
+            "Water"
+          ],
+          "moves": [
+            "Tackle",
+            "Growl"
+          ],
+          "ability": "Torrent",
+          "nature": "Hasty",
+          "iv": 0,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Treecko",
+          "level": 5,
+          "types": [
+            "Grass"
+          ],
+          "moves": [
+            "Pound",
+            "Leer"
+          ],
+          "ability": "Overgrow",
+          "nature": "Calm",
+          "iv": 0,
+          "notes": "If player chose Mudkip"
+        }
+      ],
+      "ai_flags": 7,
+      "ai_flags_by_starter": {
+        "Treecko": 11
+      }
+    }
   },
   "Roxanne": {
     "pokemon": [
@@ -223,7 +276,121 @@
     "level_cap": 15,
     "ai_flags": 7,
     "trainer_items": [],
-    "doubles": false
+    "doubles": false,
+    "ai_flags_by_starter": {
+      "Mudkip": 11
+    },
+    "if_girl": {
+      "pokemon": [
+        {
+          "name": "Lotad",
+          "level": 13,
+          "types": [
+            "Water",
+            "Grass"
+          ],
+          "moves": [
+            "Astonish",
+            "Growl",
+            "Absorb",
+            "Nature Power"
+          ],
+          "ability": "Swift Swim",
+          "nature": "Jolly",
+          "iv": 25,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Torchic",
+          "level": 15,
+          "types": [
+            "Fire"
+          ],
+          "moves": [
+            "Scratch",
+            "Growl",
+            "Focus Energy",
+            "Ember"
+          ],
+          "ability": "Blaze",
+          "nature": "Mild",
+          "iv": 50,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Slugma",
+          "level": 13,
+          "types": [
+            "Fire"
+          ],
+          "moves": [
+            "Yawn",
+            "Smog",
+            "Ember"
+          ],
+          "ability": "Magma Armor",
+          "nature": "Bold",
+          "iv": 25,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Mudkip",
+          "level": 15,
+          "types": [
+            "Water"
+          ],
+          "moves": [
+            "Growl",
+            "Mud-Slap",
+            "Water Gun",
+            "Bide"
+          ],
+          "ability": "Torrent",
+          "nature": "Bold",
+          "iv": 50,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Wingull",
+          "level": 13,
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "moves": [
+            "Growl",
+            "Water Gun",
+            "Supersonic",
+            "Wing Attack"
+          ],
+          "ability": "Keen Eye",
+          "nature": "Gentle",
+          "iv": 25,
+          "notes": "If player chose Mudkip"
+        },
+        {
+          "name": "Treecko",
+          "level": 15,
+          "types": [
+            "Grass"
+          ],
+          "moves": [
+            "Pound",
+            "Leer",
+            "Absorb",
+            "Quick Attack"
+          ],
+          "ability": "Overgrow",
+          "nature": "Bold",
+          "iv": 50,
+          "notes": "If player chose Mudkip"
+        }
+      ],
+      "ai_flags": 1,
+      "ai_flags_by_starter": {
+        "Torchic": 7
+      }
+    }
   },
   "Brawly": {
     "pokemon": [
@@ -451,7 +618,171 @@
     "level_cap": 20,
     "ai_flags": 7,
     "trainer_items": [],
-    "doubles": false
+    "doubles": false,
+    "if_girl": {
+      "pokemon": [
+        {
+          "name": "Wingull",
+          "level": 18,
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "moves": [
+            "Growl",
+            "Water Gun",
+            "Supersonic",
+            "Wing Attack"
+          ],
+          "ability": "Keen Eye",
+          "nature": "Gentle",
+          "iv": 50,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Lombre",
+          "level": 18,
+          "types": [
+            "Water",
+            "Grass"
+          ],
+          "moves": [
+            "Astonish",
+            "Growl",
+            "Absorb",
+            "Nature Power"
+          ],
+          "ability": "Swift Swim",
+          "nature": "Quiet",
+          "iv": 50,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Combusken",
+          "level": 20,
+          "types": [
+            "Fire",
+            "Fighting"
+          ],
+          "moves": [
+            "Focus Energy",
+            "Ember",
+            "Double Kick",
+            "Peck"
+          ],
+          "ability": "Blaze",
+          "nature": "Naive",
+          "iv": 100,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Lombre",
+          "level": 18,
+          "types": [
+            "Water",
+            "Grass"
+          ],
+          "moves": [
+            "Astonish",
+            "Growl",
+            "Absorb",
+            "Nature Power"
+          ],
+          "ability": "Swift Swim",
+          "nature": "Relaxed",
+          "iv": 50,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Slugma",
+          "level": 18,
+          "types": [
+            "Fire"
+          ],
+          "moves": [
+            "Yawn",
+            "Smog",
+            "Ember",
+            "Rock Throw"
+          ],
+          "ability": "Magma Armor",
+          "nature": "Lonely",
+          "iv": 50,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Marshtomp",
+          "level": 20,
+          "types": [
+            "Water",
+            "Ground"
+          ],
+          "moves": [
+            "Water Gun",
+            "Bide",
+            "Mud Shot",
+            "Foresight"
+          ],
+          "ability": "Torrent",
+          "nature": "Bashful",
+          "iv": 100,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Slugma",
+          "level": 18,
+          "types": [
+            "Fire"
+          ],
+          "moves": [
+            "Yawn",
+            "Smog",
+            "Ember",
+            "Rock Throw"
+          ],
+          "ability": "Magma Armor",
+          "nature": "Bold",
+          "iv": 50,
+          "notes": "If player chose Mudkip"
+        },
+        {
+          "name": "Wingull",
+          "level": 18,
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "moves": [
+            "Growl",
+            "Water Gun",
+            "Supersonic",
+            "Wing Attack"
+          ],
+          "ability": "Keen Eye",
+          "nature": "Modest",
+          "iv": 50,
+          "notes": "If player chose Mudkip"
+        },
+        {
+          "name": "Grovyle",
+          "level": 20,
+          "types": [
+            "Grass"
+          ],
+          "moves": [
+            "Absorb",
+            "Quick Attack",
+            "Fury Cutter",
+            "Pursuit"
+          ],
+          "ability": "Overgrow",
+          "nature": "Hasty",
+          "iv": 100,
+          "notes": "If player chose Mudkip"
+        }
+      ],
+      "ai_flags": 7
+    }
   },
   "Wally - Mauville City": {
     "pokemon": [
@@ -626,6 +957,67 @@
     "level_cap": 22,
     "ai_flags": 7,
     "trainer_items": [],
+    "doubles": false
+  },
+  "Maxie - Mt. Chimney": {
+    "level_cap": 25,
+    "pokemon": [
+      {
+        "name": "Mightyena",
+        "level": 24,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Sand Attack",
+          "Bite",
+          "Odor Sleuth",
+          "Roar"
+        ],
+        "ability": "Intimidate",
+        "nature": "Lax",
+        "iv": 150
+      },
+      {
+        "name": "Zubat",
+        "level": 24,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Supersonic",
+          "Astonish",
+          "Bite",
+          "Wing Attack"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Lonely",
+        "iv": 150
+      },
+      {
+        "name": "Camerupt",
+        "level": 25,
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "moves": [
+          "Tackle",
+          "Ember",
+          "Magnitude",
+          "Focus Energy"
+        ],
+        "ability": "Magma Armor",
+        "nature": "Adamant",
+        "iv": 150
+      }
+    ],
+    "trainer_items": [
+      "Super Potion",
+      "Super Potion"
+    ],
+    "ai_flags": 7,
     "doubles": false
   },
   "Flannery": {
@@ -988,7 +1380,171 @@
     "level_cap": 31,
     "ai_flags": 7,
     "trainer_items": [],
-    "doubles": false
+    "doubles": false,
+    "if_girl": {
+      "pokemon": [
+        {
+          "name": "Pelipper",
+          "level": 29,
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "moves": [
+            "Wing Attack",
+            "Supersonic",
+            "Mist",
+            "Protect"
+          ],
+          "ability": "Keen Eye",
+          "nature": "Docile",
+          "iv": 100,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Lombre",
+          "level": 29,
+          "types": [
+            "Water",
+            "Grass"
+          ],
+          "moves": [
+            "Absorb",
+            "Nature Power",
+            "Fake Out",
+            "Fury Swipes"
+          ],
+          "ability": "Swift Swim",
+          "nature": "Brave",
+          "iv": 100,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Combusken",
+          "level": 31,
+          "types": [
+            "Fire",
+            "Fighting"
+          ],
+          "moves": [
+            "Double Kick",
+            "Peck",
+            "Sand Attack",
+            "Bulk Up"
+          ],
+          "ability": "Blaze",
+          "nature": "Quirky",
+          "iv": 150,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Lombre",
+          "level": 29,
+          "types": [
+            "Water",
+            "Grass"
+          ],
+          "moves": [
+            "Absorb",
+            "Nature Power",
+            "Fake Out",
+            "Fury Swipes"
+          ],
+          "ability": "Swift Swim",
+          "nature": "Relaxed",
+          "iv": 100,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Slugma",
+          "level": 29,
+          "types": [
+            "Fire"
+          ],
+          "moves": [
+            "Ember",
+            "Rock Throw",
+            "Harden",
+            "Amnesia"
+          ],
+          "ability": "Magma Armor",
+          "nature": "Lonely",
+          "iv": 100,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Marshtomp",
+          "level": 31,
+          "types": [
+            "Water",
+            "Ground"
+          ],
+          "moves": [
+            "Mud Shot",
+            "Foresight",
+            "Mud Sport",
+            "Take Down"
+          ],
+          "ability": "Torrent",
+          "nature": "Bashful",
+          "iv": 150,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Slugma",
+          "level": 29,
+          "types": [
+            "Fire"
+          ],
+          "moves": [
+            "Ember",
+            "Rock Throw",
+            "Harden",
+            "Amnesia"
+          ],
+          "ability": "Magma Armor",
+          "nature": "Bold",
+          "iv": 100,
+          "notes": "If player chose Mudkip"
+        },
+        {
+          "name": "Pelipper",
+          "level": 29,
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "moves": [
+            "Wing Attack",
+            "Supersonic",
+            "Mist",
+            "Protect"
+          ],
+          "ability": "Keen Eye",
+          "nature": "Hardy",
+          "iv": 100,
+          "notes": "If player chose Mudkip"
+        },
+        {
+          "name": "Grovyle",
+          "level": 31,
+          "types": [
+            "Grass"
+          ],
+          "moves": [
+            "Fury Cutter",
+            "Pursuit",
+            "Screech",
+            "Leaf Blade"
+          ],
+          "ability": "Overgrow",
+          "nature": "Gentle",
+          "iv": 150,
+          "notes": "If player chose Mudkip"
+        }
+      ],
+      "ai_flags": 7
+    }
   },
   "Winona": {
     "pokemon": [
@@ -1405,7 +1961,188 @@
     "level_cap": 34,
     "ai_flags": 7,
     "trainer_items": [],
-    "doubles": false
+    "doubles": false,
+    "if_girl": {
+      "pokemon": [
+        {
+          "name": "Tropius",
+          "level": 31,
+          "types": [
+            "Grass",
+            "Flying"
+          ],
+          "moves": [
+            "Stomp",
+            "Sweet Scent",
+            "Whirlwind",
+            "Magical Leaf"
+          ],
+          "ability": "Chlorophyll",
+          "nature": "Mild",
+          "iv": 150
+        },
+        {
+          "name": "Pelipper",
+          "level": 32,
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "moves": [
+            "Wing Attack",
+            "Supersonic",
+            "Mist",
+            "Protect"
+          ],
+          "ability": "Keen Eye",
+          "nature": "Hasty",
+          "iv": 150,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Ludicolo",
+          "level": 32,
+          "types": [
+            "Water",
+            "Grass"
+          ],
+          "moves": [
+            "Astonish",
+            "Growl",
+            "Absorb",
+            "Nature Power"
+          ],
+          "ability": "Swift Swim",
+          "nature": "Calm",
+          "iv": 150,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Combusken",
+          "level": 34,
+          "types": [
+            "Fire",
+            "Fighting"
+          ],
+          "moves": [
+            "Peck",
+            "Sand Attack",
+            "Bulk Up",
+            "Quick Attack"
+          ],
+          "ability": "Blaze",
+          "nature": "Quiet",
+          "iv": 200,
+          "notes": "If player chose Treecko"
+        },
+        {
+          "name": "Ludicolo",
+          "level": 32,
+          "types": [
+            "Water",
+            "Grass"
+          ],
+          "moves": [
+            "Astonish",
+            "Growl",
+            "Absorb",
+            "Nature Power"
+          ],
+          "ability": "Swift Swim",
+          "nature": "Hardy",
+          "iv": 150,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Slugma",
+          "level": 32,
+          "types": [
+            "Fire"
+          ],
+          "moves": [
+            "Ember",
+            "Rock Throw",
+            "Harden",
+            "Amnesia"
+          ],
+          "ability": "Magma Armor",
+          "nature": "Rash",
+          "iv": 150,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Marshtomp",
+          "level": 34,
+          "types": [
+            "Water",
+            "Ground"
+          ],
+          "moves": [
+            "Mud Shot",
+            "Foresight",
+            "Mud Sport",
+            "Take Down"
+          ],
+          "ability": "Torrent",
+          "nature": "Hasty",
+          "iv": 200,
+          "notes": "If player chose Torchic"
+        },
+        {
+          "name": "Slugma",
+          "level": 32,
+          "types": [
+            "Fire"
+          ],
+          "moves": [
+            "Ember",
+            "Rock Throw",
+            "Harden",
+            "Amnesia"
+          ],
+          "ability": "Magma Armor",
+          "nature": "Timid",
+          "iv": 150,
+          "notes": "If player chose Mudkip"
+        },
+        {
+          "name": "Pelipper",
+          "level": 32,
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "moves": [
+            "Wing Attack",
+            "Supersonic",
+            "Mist",
+            "Protect"
+          ],
+          "ability": "Keen Eye",
+          "nature": "Bold",
+          "iv": 150,
+          "notes": "If player chose Mudkip"
+        },
+        {
+          "name": "Grovyle",
+          "level": 34,
+          "types": [
+            "Grass"
+          ],
+          "moves": [
+            "Fury Cutter",
+            "Pursuit",
+            "Screech",
+            "Leaf Blade"
+          ],
+          "ability": "Overgrow",
+          "nature": "Lonely",
+          "iv": 200,
+          "notes": "If player chose Mudkip"
+        }
+      ],
+      "ai_flags": 7
+    }
   },
   "Matt": {
     "pokemon": [
@@ -1640,7 +2377,65 @@
     "doubles": true,
     "ai_flags": 7,
     "trainer_items": [],
-    "partner_ai_flags": 1
+    "partner_ai_flags": 1,
+    "first_trainer_mons": 3,
+    "team_size": 3,
+    "partner": {
+      "name": "Steven",
+      "pokemon": [
+        {
+          "name": "Metang",
+          "level": 42,
+          "ability": "Clear Body",
+          "nature": "Hardy",
+          "evs": {
+            "Atk": 252,
+            "Def": 252,
+            "SpA": 6
+          },
+          "moves": [
+            "Light Screen",
+            "Psychic",
+            "Reflect",
+            "Metal Claw"
+          ]
+        },
+        {
+          "name": "Skarmory",
+          "level": 43,
+          "ability": "Sturdy",
+          "nature": "Lonely",
+          "evs": {
+            "HP": 252,
+            "SpA": 6,
+            "SpD": 252
+          },
+          "moves": [
+            "Toxic",
+            "Aerial Ace",
+            "Protect",
+            "Steel Wing"
+          ]
+        },
+        {
+          "name": "Aggron",
+          "level": 44,
+          "ability": "Sturdy",
+          "nature": "Brave",
+          "evs": {
+            "Atk": 252,
+            "SpA": 252,
+            "SpD": 6
+          },
+          "moves": [
+            "Thunder",
+            "Protect",
+            "Solar Beam",
+            "Dragon Claw"
+          ]
+        }
+      ]
+    }
   },
   "Shelly - Seafloor Cavern": {
     "pokemon": [

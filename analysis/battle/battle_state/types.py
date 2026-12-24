@@ -82,6 +82,13 @@ _VOLATILE = {
     "physical_taken": 0, "special_taken": 0,   # this turn, for Counter and Mirror Coat
     "last_move": None,          # last move used since it came in
     "last_landed": None,        # last move that hit it
+    "hit_by": None,             # who used it
+    "held_by": None,            # who trapped or charmed it
+    "moveset": None,            # names of its moves after Mimic, Sketch or Transform
+    "altered": False,           # its types, ability or stats are not its own: see moves.py
+    "transformed": False, "grudge": False, "imprisoning": False, "uproar_turns": 0,
+    "snatching": False, "bouncing": False,     # Snatch and Magic Coat, this turn
+    "follow_me": False, "helped": False,       # this turn, in double battles
     "first_turn": True,         # has not had a turn since it came in
     "turns_out": 0,             # turns it has tried to move
     "just_arrived": False,      # came in this turn instead of moving
@@ -108,12 +115,15 @@ class FighterState:
     pp: dict[str, int] = field(default_factory=dict)     # by move name, once used
     used_moves: dict[str, dict] = field(default_factory=dict)  # what the opponent has seen
     item_used: bool = False
+    used_item: str = ""           # last item it used up, for Recycle
+    owner: int = 0                # trainer it belongs to, when two fight side by side
     ability_known: bool = False
     item_known: bool = False
     damage_mult: float = 1.0      # outgoing damage after a mid-battle level-up
 
     def __post_init__(self):
         self.innate = (self.ability, list(self.types))
+        self.own = None               # stats and PP put aside by Transform
         self.reset_volatile()
 
     @property
@@ -131,6 +141,8 @@ class FighterState:
     def reset_volatile(self):
         """Clear everything that ends when the mon leaves the field."""
         self.__dict__.update(_VOLATILE)
+        if self.own:
+            (self.stats, self.pp), self.own = self.own, None
         self.ability, self.types = self.innate[0], list(self.innate[1])
         self.stages = dict.fromkeys(STAT_NAMES, 0)
         if self.status == Status.TOXIC:
@@ -142,7 +154,7 @@ class FighterState:
         """The mon could not act: whatever it was in the middle of ends."""
         self.charging_move = self.locked_move = None
         self.semi_invulnerable = False
-        self.rampage_turns = self.chain = self.bide_turns = 0
+        self.uproar_turns = self.rampage_turns = self.chain = self.bide_turns = 0
 
 
 @dataclass

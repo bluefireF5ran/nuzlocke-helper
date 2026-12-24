@@ -96,6 +96,10 @@ def _timers(state, fighter: FighterState):
         if not fighter.rampage_turns:
             fighter.locked_move = None
             confuse(state, fighter, by_self=True)
+    if fighter.uproar_turns:
+        fighter.uproar_turns -= 1
+        if not fighter.uproar_turns:
+            fighter.locked_move = None
     if fighter.disable_turns:
         fighter.disable_turns -= 1
         if not fighter.disable_turns:
@@ -114,7 +118,7 @@ def _timers(state, fighter: FighterState):
 
 
 def _future_sight(state, fighter: FighterState):
-    side = state.side_of(fighter)
+    side = state.slot_of(fighter)
     turns, damage = side.future_sight
     if turns:
         side.future_sight = (turns - 1, damage)
@@ -147,13 +151,14 @@ def _weather_turn(state, order):
 
 
 def end_of_turn(state):
-    order = sorted((state.player, state.boss), key=state.speed_of, reverse=True)
+    order = sorted(state.on_field(), key=state.speed_of, reverse=True)
     if GEN.generation <= 2:
         _end_of_turn_gen2(state, order)
     else:
         _end_of_turn_gen3(state, order)
     for fighter in order:
         fighter.protect = fighter.endure = fighter.flinch = False
+        fighter.snatching = fighter.bouncing = fighter.follow_me = fighter.helped = False
         fighter.physical_taken = fighter.special_taken = 0
 
 
@@ -175,7 +180,7 @@ def _end_of_turn_gen2(state, order):
 def _end_of_turn_gen3(state, order):
     _side_timers(state)
     for fighter in order:
-        side = state.side_of(fighter)
+        side = state.slot_of(fighter)
         turns, amount = side.wish
         if turns:
             side.wish = (turns - 1, amount)
@@ -224,14 +229,16 @@ def apply_spikes(state, fighter: FighterState):
 def entry_ability(state, fighter: FighterState):
     if not GEN.has_abilities or not fighter.alive:
         return
-    foe = state.opponent(fighter)
-    if fighter.ability == "Trace" and foe.alive and foe.ability:
+    foes = [f for f in state.foes(fighter) if f.alive]
+    if fighter.ability == "Trace" and foes and any(f.ability for f in foes):
+        foe = random.choice([f for f in foes if f.ability])
         fighter.ability = foe.ability
         foe.ability_known = fighter.ability_known = True
     if fighter.ability in ENTRY_WEATHER:
         state.weather, state.weather_turns = ENTRY_WEATHER[fighter.ability], 0
         fighter.ability_known = True
-    elif fighter.ability == "Intimidate" and foe.alive:
+    elif fighter.ability == "Intimidate" and foes:
         fighter.ability_known = True
-        if not foe.substitute_hp:
-            state.apply_stat_change(foe, "atk", -1, source=fighter)
+        for foe in foes:
+            if not foe.substitute_hp:
+                state.apply_stat_change(foe, "atk", -1, source=fighter)

@@ -188,7 +188,7 @@ Maps boss name to their team and fight parameters. This is the largest and most 
     "level_cap": 42,
     "doubles": true,
     "ai_flags": 7,
-    "trainer_items": ["Full Restore", "Full Restore"]
+    "trainer_items": ["Hyper Potion", "Hyper Potion", "Hyper Potion", "Hyper Potion"]
   }
 }
 ```
@@ -198,6 +198,12 @@ Maps boss name to their team and fight parameters. This is the largest and most 
 | `pokemon` | array | Array of boss Pokemon (see below) |
 | `level_cap` | int | Recommended level cap for this fight |
 | `doubles` | bool | Optional. `true` for double battles |
+| `first_trainer_mons` | int | Optional. Against two trainers, how many of the mons belong to the first |
+| `partner_ai_flags` | int | Optional. AI flags of the second trainer, added to `ai_flags` |
+| `partner` | object | Optional. Trainer who fights beside the player: `name` and `pokemon` (with `nature` and `evs`) |
+| `team_size` | int | Optional. How many mons the player can bring to the fight |
+| `if_girl` | object | Optional. Fields that replace these when the player is the girl (Emerald: Brendan instead of May) |
+| `ai_flags_by_starter` | object | Optional. AI flags of the rival by the player's starter, when they differ |
 | `ai_flags` | int | Optional. AI script flags from pret disassembly (controls move selection) |
 | `trainer_items` | string[] | Optional. Items the trainer can use during battle |
 

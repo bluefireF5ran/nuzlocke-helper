@@ -24,8 +24,25 @@ def may(place):
     return by_starter(f"MAY_{place}", ("TREECKO", "TORCHIC", "MUDKIP"))
 
 
+def brendan(trainer):
+    """Same fight when the player is the girl."""
+    return trainer.replace("MAY_", "BRENDAN_")
+
+
 AI_BITS = ("CHECK_BAD_MOVE", "TRY_TO_FAINT", "CHECK_VIABILITY", "SETUP_FIRST_TURN", "RISKY",
            "PREFER_POWER_EXTREMES", "PREFER_BATON_PASS", "DOUBLE_BATTLE", "HP_AWARE")
+
+
+def ai_fields(trainers):
+    """The AI flags of a boss; the rival's can change with the starter."""
+    flags = [sum(1 << AI_BITS.index(f) for f in t["flags"]) for t in trainers]
+    if len(trainers) != 3 or len(set(flags)) == 1:
+        return {"ai_flags": flags[0]}
+    usual = max(flags, key=flags.count)
+    return {"ai_flags": usual, "ai_flags_by_starter": {
+        s: f for s, f in zip(("Treecko", "Torchic", "Mudkip"), flags) if f != usual}}
+
+
 BOSSES = {
     "frlg": {
         "Rival - Oak's Lab": by_starter("RIVAL_OAKS_LAB"), "Rival - Route 22": by_starter("RIVAL_ROUTE22_EARLY"),
@@ -43,7 +60,8 @@ BOSSES = {
     "emerald": {
         "May - Route 103": may("ROUTE_103"), "Roxanne": ["ROXANNE_1"], "May - Rustboro city": may("RUSTBORO"),
         "Brawly": ["BRAWLY_1"], "May - Rout 110": may("ROUTE_110"), "Wally - Mauville City": ["WALLY_MAUVILLE"],
-        "Wattson": ["WATTSON_1"], "Tabitha - Mt. Chimney": ["TABITHA_MT_CHIMNEY"], "Flannery": ["FLANNERY_1"],
+        "Wattson": ["WATTSON_1"], "Tabitha - Mt. Chimney": ["TABITHA_MT_CHIMNEY"],
+        "Maxie - Mt. Chimney": ["MAXIE_MT_CHIMNEY"], "Flannery": ["FLANNERY_1"],
         "Norman": ["NORMAN_1"], "Shelly - Weather Institute": ["SHELLY_WEATHER_INSTITUTE"],
         "May - Rout 119": may("ROUTE_119"), "Winona": ["WINONA_1"],
         "Tabitha - Team Magma Hideout": ["TABITHA_MAGMA_HIDEOUT"], "Maxie": ["MAXIE_MAGMA_HIDEOUT"],
@@ -177,34 +195,40 @@ class Audit:
         trainers = self.src.trainers()
         mine = self.data("bosses")
         for boss in self.keys("bosses", mine, BOSSES[self.game]):
-            data, real = mine[boss], [trainers[t] for t in BOSSES[self.game][boss]]
-            fields = ["species", "level", "moves", "item"] + (["iv", "nature"] if self.game != "crystal" else [])
-            theirs = {tuple(self.cell(p, f) for f in fields) for t in real for p in t["party"]}
-            ours = {tuple(self.cell({**p, "species": norm(p["name"])}, f) for f in fields) for p in data["pokemon"]}
-            for mon in sorted(ours - theirs, key=str):
-                close = [t for t in theirs - ours if t[0] == mon[0]]
-                self.say("bosses", boss, "|", *mon, "->", close or "not in this team")
-            for mon in sorted(theirs - ours, key=str):
-                if not any(o[0] == mon[0] for o in ours - theirs):
-                    self.say("bosses", boss, "| missing", *mon)
-            types = self.src.species()
-            for p in data["pokemon"]:
-                if sorted(map(norm, p.get("types", []))) != types[norm(p["name"])]["types"]:
-                    self.say("bosses", boss, p["name"], "types", p.get("types"))
-            items = sorted(i for t in real for i in t.get("items", [])) if len({str(t.get("items")) for t in real}) > 1 \
-                else sorted(real[0].get("items", []))
-            if sorted(map(norm, data.get("trainer_items", []))) != items:
-                self.say("bosses", boss, "bag", data.get("trainer_items"), "->", items)
-            if self.game != "crystal":
-                flags = sum(1 << AI_BITS.index(f) for f in real[0]["flags"])
-                if data.get("ai_flags") != flags:
-                    self.say("bosses", boss, "ai_flags", data.get("ai_flags"), "->", flags, real[0]["flags"])
-            elif data.get("dvs") != real[0]["dvs"] or data.get("ai_layers") != real[0]["flags"]:
-                self.say("bosses", boss, "dvs or AI", data.get("dvs"), "->", real[0]["dvs"], real[0]["flags"])
-            top = max(p["level"] for t in real for p in t["party"])
-            # S.S. Anne keeps Lt. Surge's cap: he is the next fight
-            if data["level_cap"] != top and boss != "Rival - S.S. Anne":
-                self.say("bosses", boss, "level_cap", data["level_cap"], "->", top)
+            ids = BOSSES[self.game][boss]
+            self.boss(boss, mine[boss], [trainers[t] for t in ids])
+            if "if_girl" in mine[boss]:
+                self.boss(f"{boss} (Brendan)", {**mine[boss], **mine[boss]["if_girl"]},
+                          [trainers[brendan(t)] for t in ids])
+
+    def boss(self, boss, data, real):
+        fields = ["species", "level", "moves", "item"] + (["iv", "nature"] if self.game != "crystal" else [])
+        theirs = {tuple(self.cell(p, f) for f in fields) for t in real for p in t["party"]}
+        ours = {tuple(self.cell({**p, "species": norm(p["name"])}, f) for f in fields) for p in data["pokemon"]}
+        for mon in sorted(ours - theirs, key=str):
+            close = [t for t in theirs - ours if t[0] == mon[0]]
+            self.say("bosses", boss, "|", *mon, "->", close or "not in this team")
+        for mon in sorted(theirs - ours, key=str):
+            if not any(o[0] == mon[0] for o in ours - theirs):
+                self.say("bosses", boss, "| missing", *mon)
+        types = self.src.species()
+        for p in data["pokemon"]:
+            if sorted(map(norm, p.get("types", []))) != types[norm(p["name"])]["types"]:
+                self.say("bosses", boss, p["name"], "types", p.get("types"))
+        items = sorted(i for t in real for i in t.get("items", [])) if len({str(t.get("items")) for t in real}) > 1 \
+            else sorted(real[0].get("items", []))
+        if sorted(map(norm, data.get("trainer_items", []))) != items:
+            self.say("bosses", boss, "bag", data.get("trainer_items"), "->", items)
+        if self.game != "crystal":
+            flags = ai_fields(real)
+            if flags != {k: data[k] for k in ("ai_flags", "ai_flags_by_starter") if k in data}:
+                self.say("bosses", boss, "ai_flags", data.get("ai_flags"), "->", flags)
+        elif data.get("dvs") != real[0]["dvs"] or data.get("ai_layers") != real[0]["flags"]:
+            self.say("bosses", boss, "dvs or AI", data.get("dvs"), "->", real[0]["dvs"], real[0]["flags"])
+        top = max(p["level"] for t in real for p in t["party"])
+        # S.S. Anne keeps Lt. Surge's cap: he is the next fight
+        if data["level_cap"] != top and boss != "Rival - S.S. Anne":
+            self.say("bosses", boss, "level_cap", data["level_cap"], "->", top)
 
     @staticmethod
     def cell(mon, field):

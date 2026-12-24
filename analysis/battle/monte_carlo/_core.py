@@ -15,12 +15,13 @@ from dataclasses import dataclass, field
 from typing import Optional
 
 from analysis.battle.ai_scripts import (
-    move_category, next_mon, pick_item, predict_move, sample, type_effectiveness, wants_to_switch,
+    next_mon, pick_item, predict_move, sample, type_effectiveness, wants_to_switch,
 )
 from analysis.battle.ai_scripts._core import cannot_leave
 from analysis.battle.ai_scripts.trainer_gen3 import FIRST_TURN, HEALS
 from analysis.battle.battle_state import BattleState, FighterState
 from analysis.battle.battle_state.effects import cure_status
+from analysis.battle.battle_state.moves import base_move
 from analysis.battle.battle_state.types import item_id
 from analysis.battle.player_ai import select_player_move, should_switch
 from core.boss_team import mon_key
@@ -94,23 +95,14 @@ def _build_moves(entries: list[dict], target: FighterState) -> list[dict]:
         name = canonical_move(entry["move"])
         data = known.get(name, {})
         low, high = entry.get("damage_range", [0, 0])
-        effect, move_type = data.get("effect", "EFFECT_HIT"), data.get("type", "Normal")
         moves.append({
-            "name": name,
-            "effect": effect,
-            "ai_effect": data.get("ai_effect", effect),
+            **base_move(name),
             "power": data.get("power") or int(high > 0),
-            "type": move_type,
-            "category": move_category(move_type, registry.moves().get(name)),
             "damage_min": low,
             "damage_max": high,
             "hits": entry.get("hits", 1),
-            "priority": data.get("priority", 0),
-            "pp": data.get("pp", 10),
-            "accuracy": data.get("accuracy", 100),
-            "secondary_chance": data.get("secondary_chance", 0),
-            "contact": data.get("contact", False),
-            "immune": type_effectiveness(move_type, target.types) == 0,
+            "calculated": True,
+            "immune": type_effectiveness(data.get("type", "Normal"), target.types) == 0,
         })
     return moves
 
@@ -121,7 +113,7 @@ def _fighter(mon: dict, index: int, is_boss: bool, matchup: dict) -> FighterStat
         species=mon["species"], types=list(mon.get("types") or ["Normal"]),
         max_hp=mon["hp"], hp=mon["hp"], level=mon.get("level", 50),
         ability=mon.get("ability") or "", item=mon.get("item") or "", gender=mon.get("gender") or "",
-        stats=stats, index=index, is_boss=is_boss,
+        stats=stats, index=index, is_boss=is_boss, owner=mon.get("owner", 0),
     )
 
 
@@ -162,17 +154,18 @@ class _Battle:
 
     MAX_TURNS = 200
 
-    def __init__(self, player_mons, boss_mons, matchups, ai, trainer_items, plan_order, doubles, templates):
+    def __init__(self, player_mons, boss_mons, matchups, ai, trainer_items, plan_order, templates):
         self.player_mons, self.boss_mons, self.matchups = player_mons, boss_mons, matchups
         self.ai, self.items = ai, list(trainer_items)
         self.boss_keys = [mon_key(m) for m in boss_mons]
+        self.player_keys = [mon_key(m) if m.get("key") else m["species"] for m in player_mons]
         self.templates = templates
         self.order = self._send_order(plan_order)
-        self.state = state = BattleState(doubles=doubles, find_moves=self._find_moves)
-        state.player_party = [_fighter(m, i, False, self._any_matchup(m, self.boss_keys))
-                              for i, m in enumerate(player_mons)]
-        state.boss_party = [_fighter(m, i, True, self._any_boss_matchup(key))
-                            for i, (m, key) in enumerate(zip(boss_mons, self.boss_keys))]
+        self.state = self._new_state(
+            [_fighter(m, i, False, self._any_matchup(self.player_keys[i])) for i, m in enumerate(player_mons)],
+            [_fighter(m, i, True, self._any_boss_matchup(key))
+             for i, (m, key) in enumerate(zip(boss_mons, self.boss_keys))])
+        self.replaced: dict = {}
         self.dead_mons: list[str] = []
         self.move_log: dict[str, int] = {}
         self.boss_move_log: dict[str, dict[str, int]] = {}
@@ -180,6 +173,12 @@ class _Battle:
         self.turn_data: list[dict] = []
 
     # -- Setting up ---------------------------------------------------------
+
+    def _new_state(self, player_party, boss_party):
+        return BattleState(find_moves=self._find_moves, player_party=player_party, boss_party=boss_party)
+
+    def _start(self):
+        self._send_out(self.state.boss_party[0], self.state.player_party[self.order[0]])
 
     def _send_order(self, plan_order) -> list[int]:
         """Player mons in the order of the plan, then the ones it leaves out."""
@@ -192,9 +191,9 @@ class _Battle:
                 left.remove(index)
         return order + left
 
-    def _any_matchup(self, mon, keys) -> dict:
-        found = self.matchups.get(mon["species"], {})
-        return next((found[k] for k in keys if k in found), {})
+    def _any_matchup(self, player_key) -> dict:
+        found = self.matchups.get(player_key, {})
+        return next((found[k] for k in self.boss_keys if k in found), {})
 
     def _any_boss_matchup(self, key) -> dict:
         return next((m[key] for m in self.matchups.values() if key in m), {})
@@ -203,7 +202,7 @@ class _Battle:
         ours, theirs = (foe, fighter) if fighter.is_boss else (fighter, foe)
         key = (fighter.is_boss, ours.index, theirs.index)
         if key not in self.templates:
-            matchup = self.matchups.get(ours.species, {}).get(self.boss_keys[theirs.index], {})
+            matchup = self.matchups.get(self.player_keys[ours.index], {}).get(self.boss_keys[theirs.index], {})
             self.templates[key] = _build_moves(matchup.get("incoming" if fighter.is_boss else "outgoing", []), foe)
         return self.templates[key]
 
@@ -292,7 +291,7 @@ class _Battle:
 
     def run(self) -> dict:
         state = self.state
-        self._send_out(state.boss_party[0], state.player_party[self.order[0]])
+        self._start()
         fighting = True
         while fighting and state.turn < self.MAX_TURNS:
             state.turn += 1
@@ -379,7 +378,7 @@ _RECHARGE = {"name": "(recharging)", "effect": "", "power": 0, "type": "", "prio
 
 
 def _use_trainer_item(state: BattleState, name: str):
-    boss, item = state.boss, item_id(name)
+    boss, item = state.ai_user, item_id(name)
     if item in ("fullheal", "fullrestore"):
         cure_status(boss)
         boss.confusion_turns = 0
@@ -387,7 +386,7 @@ def _use_trainer_item(state: BattleState, name: str):
         amount = boss.max_hp if item in ("fullrestore", "maxpotion") else HEALS[item]
         boss.hp = min(boss.max_hp, boss.hp + amount)
     elif item == "guardspec":
-        state.boss_side.mist_turns = 5
+        state.side_of(boss).mist_turns = 5
     elif item == "direhit":
         boss.focus_energy = True
     elif FIRST_TURN.get(item):
@@ -399,8 +398,11 @@ def _simulate_one_battle(player_mons: list[dict], boss_mons: list[dict], matchup
                          trainer_items: list[str], plan_order: Optional[list[str]] = None,
                          doubles: bool = False, move_templates: Optional[dict] = None) -> dict:
     """Run one complete battle. *move_templates* is shared by the trials of a fight."""
-    return _Battle(player_mons, boss_mons, matchups, ai_flags, trainer_items, plan_order, doubles,
-                   {} if move_templates is None else move_templates).run()
+    battle = _Battle
+    if doubles and GEN.generation > 2:
+        from analysis.battle.monte_carlo.doubles import _DoubleBattle as battle
+    return battle(player_mons, boss_mons, matchups, ai_flags, trainer_items, plan_order,
+                  {} if move_templates is None else move_templates).run()
 
 
 # -------------------------------------------------------------------------
