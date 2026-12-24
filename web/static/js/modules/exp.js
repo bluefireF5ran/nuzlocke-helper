@@ -23,7 +23,7 @@ export async function loadExp() {
   (data.data || []).forEach(m => {
     const headroom = m.headroom != null ? m.headroom : (cap - m.level);
     const colorClass = headroom >= 3 ? "green" : headroom >= 1 ? "yellow" : "red";
-    const pct = Math.min(100, Math.round((m.pct_to_next || 0) * 100));
+    const pct = Math.min(100, Math.round(m.pct_to_next || 0));
     const sprite = speciesNameToSprite(m.species || "");
 
     const row = document.createElement("div");
@@ -49,76 +49,4 @@ export async function loadExp() {
   });
 
   // ── Grinding Route Recommendations
-  renderGrindingRoutes(data);
-}
-
-async function renderGrindingRoutes(expData) {
-  const card = $("#grinding-card");
-  const list = $("#grinding-list");
-  if (!card || !list) return;
-
-  // Use tracker data to find accessible routes with encounter info
-  const trackerData = state.trackerRawData;
-  if (!trackerData) { card.style.display = "none"; return; }
-
-  const routes = trackerData.route_status || {};
-  const progression = trackerData.route_progression || [];
-  const currentBoss = trackerData.boss_name || "";
-
-  // Find routes that are accessible and have encounters
-  const grindingSpots = [];
-  let passedBoss = false;
-  for (const prog of progression) {
-    if (prog.boss === currentBoss) { passedBoss = true; continue; }
-    if (passedBoss) continue; // Only current and past sections
-
-    for (const r of (prog.routes || [])) {
-      const info = routes[r];
-      if (!info || info.locked || info.status === "skipped") continue;
-
-      const species = [...(info.grass || []), ...Object.values(info.water || {}).flat()];
-      if (!species.length) continue;
-
-      // Estimate EXP yield based on average level of encounters
-      const avgLevel = info.level || Math.round((expData.level_cap || 50) * 0.7);
-      const baseExp = Math.round(avgLevel * 3 + 10); // rough Gen 3 formula
-      const safety = (info.trainer_count || 0) > 0 ? "risky" : "safe";
-
-      grindingSpots.push({
-        route: r,
-        species: [...new Set(species)],
-        avgLevel,
-        estExp: baseExp,
-        safety,
-        trainerCount: info.trainer_count || 0,
-      });
-    }
-  }
-
-  // Sort by estimated EXP descending
-  grindingSpots.sort((a, b) => b.estExp - a.estExp);
-
-  if (!grindingSpots.length) { card.style.display = "none"; return; }
-
-  card.style.display = "";
-  list.innerHTML = "";
-
-  grindingSpots.slice(0, 8).forEach(spot => {
-    const row = document.createElement("div");
-    row.className = "grinding-row";
-    const topSpecies = spot.species.slice(0, 4).map(sp => {
-      return `<img class="tracker-mini-sprite" src="${spriteUrl(speciesNameToSprite(sp)+'.png')}" alt="${sp}" title="${sp}" onerror="this.style.display='none'">`;
-    }).join("");
-
-    row.innerHTML = `
-      <span class="grinding-route-name">${spot.route}</span>
-      <div class="grinding-detail">
-        ${topSpecies}
-        ${spot.species.length > 4 ? `<span style="font-size:10px;color:var(--text-dim)"> +${spot.species.length - 4} more</span>` : ""}
-      </div>
-      <span class="grinding-exp">~${spot.estExp} EXP</span>
-      <span class="grinding-safety ${spot.safety}">${spot.safety === "safe" ? "✓ Safe" : "⚔ Trainers"}</span>
-    `;
-    list.append(row);
-  });
 }

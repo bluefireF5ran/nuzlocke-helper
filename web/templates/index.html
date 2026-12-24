@@ -356,6 +356,7 @@
       <button class="sub-tab active" data-sub="team-composition">Composition</button>
       <button class="sub-tab" data-sub="team-coverage">Coverage</button>
       <button class="sub-tab" data-sub="team-evolution">Evolution</button>
+      <button class="sub-tab" data-sub="team-hm">HMs</button>
       <button class="sub-tab" data-sub="team-exp">EXP & Value</button>
       <button class="sub-tab" data-sub="team-e4prep">E4 Prep</button>
       <button class="sub-tab" data-sub="team-planner">Move Planner</button>
@@ -410,9 +411,10 @@
         <h2 id="exp-header">EXP Advisor</h2>
         <div id="exp-list" class="exp-list"></div>
       </div>
-      <div id="grinding-card" class="card" style="display:none">
-        <h2>🔥 Best Grinding Spots</h2>
-        <div id="grinding-list" class="grinding-list"></div>
+      <div class="card">
+        <h2>Grinding Plan</h2>
+        <div class="prep-toggles"><label><input type="checkbox" id="grinding-pc"> Include box</label></div>
+        <div id="grinding-plan"></div>
       </div>
       <div class="card">
         <h2 id="value-header">Future Value</h2>
@@ -476,6 +478,17 @@
     <!-- ── Evolution Sub-tab ── -->
     <div id="sub-team-evolution" class="sub-content">
       <div id="evolution-container"></div>
+    </div>
+
+    <!-- ── HM Sub-tab ── -->
+    <div id="sub-team-hm" class="sub-content">
+      <div class="card">
+        <h2>HM Planner</h2>
+        <div class="prep-toggles"><label>Bosses ahead
+          <select id="hm-ahead"><option>1</option><option selected>3</option><option>5</option><option>10</option></select>
+        </label></div>
+        <div id="hm-content"></div>
+      </div>
     </div>
 
     <!-- ── Move Planner Sub-tab ── -->

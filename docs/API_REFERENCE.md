@@ -1121,6 +1121,22 @@ Return alphabetically sorted list of all species names for autocomplete.
 
 ---
 
+## 7. Decision Tools
+
+All of them use the next boss unless `boss=<name>` is given, and answer 404 without a save or boss and 503 if the damage calculator fails.
+
+| Endpoint | File | Purpose |
+|----------|------|---------|
+| `GET /api/boss_queue?boss=` | `web/api/prep.py` | Ordered to-do list before a boss, with the score before and after |
+| `GET /api/switch_in?boss=&levels=current&pc=1` | `web/api/prep.py` | Who can switch into each boss mon |
+| `GET /api/evolution` | `web/api/evolution.py` | Evolve now or wait, per mon |
+| `GET /api/recovery/options`, `GET /api/recovery?grave=` or `?species=&level=&pid=` | `web/api/recovery.py` | What a death leaves uncovered and who can cover it |
+| `GET /api/routes/plan?boss=` | `web/api/routes_plan.py` | Which encounters to claim now, save or skip |
+| `GET /api/hm_planner?boss=&ahead=3` | `web/api/training.py` | HMs needed ahead and who should carry them |
+| `GET /api/grinding?boss=&pc=1` | `web/api/training.py` | EXP to the cap and where to get it |
+| `GET /api/viability` | `web/api/viability.py` | Score of the run against every boss left (no `boss` parameter) |
+| `GET /api/runs`, `POST /api/runs` `{outcome, note}` | `web/api/viability.py` | List past runs or archive the current one |
+
 ## Error Handling
 
 All endpoints use [`api_error()`](../web/helpers.py:17) which returns:

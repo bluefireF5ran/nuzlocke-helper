@@ -328,6 +328,7 @@ def _simulate_one_battle(
     trainer_items: list[str],
     plan_order: Optional[list[str]] = None,
     doubles: bool = False,
+    move_templates: Optional[dict] = None,
 ) -> dict:
     """Run one complete battle.  Returns dict with results.
 
@@ -340,6 +341,15 @@ def _simulate_one_battle(
     trainer_items: list of item names the trainer has
     plan_order :  optional ordered list of player species to send in
     """
+    templates = {} if move_templates is None else move_templates
+
+    def _moves_for(build, mu, *args):
+        """Fresh copies (PP is mutated) of the move dicts for one matchup."""
+        key = (build, id(mu))  # matchups outlives the cache, so ids are stable
+        if key not in templates:
+            templates[key] = build(mu, *args)
+        return [dict(m) for m in templates[key]]
+
     state = BattleState(doubles=doubles)
     items_remaining = list(trainer_items)
     deaths = 0
@@ -502,7 +512,7 @@ def _simulate_one_battle(
             continue
 
         # --- AI move selection ---
-        boss_moves = _build_boss_moves(mu, bm)
+        boss_moves = _moves_for(_build_boss_moves, mu, bm)
         # Apply persistent PP tracking (moves are rebuilt each turn)
         for _bm in boss_moves:
             _bn = _bm["name"]
@@ -520,7 +530,7 @@ def _simulate_one_battle(
         boss_move = _sample_move(move_probs)
 
         # --- Smart player move selection ---
-        all_player_moves = _build_all_player_moves(mu)
+        all_player_moves = _moves_for(_build_all_player_moves, mu)
         player_move = None
         if all_player_moves:
             player_move = select_player_move(
@@ -873,10 +883,12 @@ def simulate_battle(
     # Accumulate per-boss-mon move usage across all trials
     all_boss_move_freq: dict[str, dict[str, int]] = {}
 
+    move_templates: dict = {}
     for trial in range(n_trials):
         result = _simulate_one_battle(
             player_mons, boss_mons, matchups, ai_flags,
             trainer_items, plan_order, doubles=doubles,
+            move_templates=move_templates,
         )
 
         d = result["deaths"]

@@ -31,6 +31,7 @@ from web.api.state import bp as state_bp
 from web.api.prep import bp as prep_bp
 from web.api.recovery import bp as recovery_bp
 from web.api.routes_plan import bp as routes_plan_bp
+from web.api.training import bp as training_bp
 from web.api.viability import bp as viability_bp
 from web.api.evolution import bp as evolution_bp
 
@@ -43,6 +44,7 @@ app.register_blueprint(state_bp)
 app.register_blueprint(prep_bp)
 app.register_blueprint(recovery_bp)
 app.register_blueprint(routes_plan_bp)
+app.register_blueprint(training_bp)
 app.register_blueprint(viability_bp)
 app.register_blueprint(evolution_bp)
 

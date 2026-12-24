@@ -413,13 +413,44 @@ def _run_e4_monte_carlo(smogon_party, boss_team, matchups, boss_data,
 # — MC moveset optimisation ——————————————————————————————————————————————————
 
 
+SCREENING_TRIALS = 40
+SCORING_TRIALS = 200
+MIN_FINALISTS = 4
+FULL_TRIALS_BOSSES = 5  # an Elite Four; longer lists share the same total of trials
+
+
+def _trials(per_boss, n_bosses, floor):
+    """Trials per boss, so that a long list of bosses costs the same as a short one."""
+    return max(floor, min(per_boss, per_boss * FULL_TRIALS_BOSSES // max(1, n_bosses)))
+
+
 def _mc_optimize_movesets(team, e4_bosses, starter, boss_list,
                           renewable, single, tutors, level_cap, cb):
     """Coordinate descent: for each team member, MC-test moveset candidates.
 
-    Uses 200-trial MC per boss for the comparison step (fast but
-    statistically sufficient to differentiate movesets).
+    Every candidate gets a short screening run; only the best ones are compared
+    again with SCORING_TRIALS per boss.
     """
+    def score_moves(entry, moves, fights, trials):
+        """5 * wins - deaths over the bosses: wins first, deaths as tiebreaker."""
+        entry["optimized_moves"] = moves
+        key = tuple(moves)
+        if key not in fights:
+            fights[key] = []
+            for _bname, bdata in e4_bosses:
+                smogon = [_smogon_entry(e) for e in team]
+                boss_team = build_smogon_boss_team(bdata, starter)
+                res = call_smogon_bridge({
+                    "mode": "batch", "party": smogon, "boss_team": boss_team,
+                })
+                fights[key].append((smogon, boss_team, res.get("matchups", {}), bdata))
+        score = 0.0
+        for smogon, boss_team, matchups, bdata in fights[key]:
+            mc = _run_e4_monte_carlo(smogon, boss_team, matchups, bdata, [], n_trials=trials)
+            if mc:
+                score += mc["win_rate"] * 5.0 - mc["expected_deaths"]
+        return score
+
     shared_moves = set(single.keys()) | {
         t["move"] for t in MOVE_TUTORS if t.get("one_time")
     }
@@ -453,37 +484,15 @@ def _mc_optimize_movesets(team, e4_bosses, starter, boss_list,
 
         cb(f"MC testing {len(candidates)} movesets for {sp}...")
 
-        best_moves = entry["optimized_moves"]
-        best_score = -999.0
-
-        for moves in candidates:
-            entry["optimized_moves"] = moves
-            total_win = 0.0
-            total_deaths = 0.0
-
-            for bname, bdata in e4_bosses:
-                smogon = [_smogon_entry(e) for e in team]
-                boss_team = build_smogon_boss_team(bdata, starter)
-                res = call_smogon_bridge({
-                    "mode": "batch", "party": smogon, "boss_team": boss_team,
-                })
-                matchups = res.get("matchups", {})
-                mc = _run_e4_monte_carlo(
-                    smogon, boss_team, matchups, bdata, [],
-                    n_trials=200,
-                )
-                if mc:
-                    total_win += mc["win_rate"]
-                    total_deaths += mc["expected_deaths"]
-
-            # Composite: maximise wins, minimise deaths as tiebreaker.
-            # win_rate is 0-1 per boss (sum up to 5), deaths are ~0-6 total.
-            # Scaling: 5 * win_rate_sum - expected_deaths
-            score = total_win * 5.0 - total_deaths
-            if score > best_score:
-                best_score = score
-                best_moves = list(moves)
-
+        fights = {}
+        finalists = max(MIN_FINALISTS, len(candidates) // 3)
+        if len(candidates) > finalists:
+            ranked = sorted(candidates, reverse=True,
+                            key=lambda m: score_moves(
+                                entry, m, fights, _trials(SCREENING_TRIALS, len(e4_bosses), 10)))
+            candidates = ranked[:finalists]
+        best_moves = list(max(candidates, key=lambda m: score_moves(
+            entry, m, fights, _trials(SCORING_TRIALS, len(e4_bosses), 40))))
         entry["optimized_moves"] = best_moves
 
 
@@ -802,10 +811,11 @@ def compute_boss_prep(party, pc, starter, run_state, boss_names,
         crit = best.get("has_crit_risk", False) if best else False
 
         # Monte Carlo stress-test
-        cb(f"Simulating {bname} (1000 trials)...")
+        trials = _trials(1000, len(target_bosses), 200)
+        cb(f"Simulating {bname} ({trials} trials)...")
         mc_result = _run_e4_monte_carlo(
             fm["smogon_party"], fm["boss_team"],
-            fm["matchups"], bdata, plans,
+            fm["matchups"], bdata, plans, n_trials=trials,
         )
         gauntlet_mc.append(mc_result)
 

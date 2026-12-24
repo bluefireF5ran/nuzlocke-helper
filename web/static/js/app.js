@@ -28,6 +28,8 @@ import { loadHistory } from "./modules/history.js";
 import { loadTeamBuilder } from "./modules/team-builder.js";
 import { loadRoutePlan } from "./modules/route-plan.js";
 import { loadViability } from "./modules/viability.js";
+import { loadHmPlanner, initHmPlanner } from "./modules/hm-planner.js";
+import { loadGrinding, initGrinding } from "./modules/grinding.js";
 import { loadEvolution } from "./modules/evolution.js";
 import { initPrep } from "./modules/prep.js";
 import { loadMovePlanner } from "./modules/move-planner/index.js";
@@ -50,6 +52,8 @@ Object.assign(TAB_LOADERS, {
   teambuilder: loadTeamBuilder,
   moveplanner: loadMovePlanner,
   evolution: loadEvolution,
+  hmplanner: loadHmPlanner,
+  grinding: loadGrinding,
   resources: loadResourcesTab,
   items: loadItems,
   gauntlet: initGauntlet,
@@ -74,6 +78,13 @@ initPanelButtons();
 initSubTabs();
 initBossButtons();
 initPrep();
+initHmPlanner();
+initGrinding();
+// Both plans follow the boss chosen in the Battle tab
+document.getElementById("boss-select").addEventListener("change", () => {
+  state.loaded.delete("hmplanner");
+  state.loaded.delete("grinding");
+});
 initDeathModal();
 initCatchButton();
 initGauntletButton();

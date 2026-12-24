@@ -323,6 +323,8 @@ export function initSubTabs() {
       $(`#sub-${sub}`).classList.add("active");
       if (sub === "team-coverage" && !state.isLoaded("coverage")) TAB_LOADERS.coverage?.();
       if (sub === "team-evolution" && !state.isLoaded("evolution")) TAB_LOADERS.evolution?.();
+      if (sub === "team-hm" && !state.isLoaded("hmplanner")) TAB_LOADERS.hmplanner?.();
+      if (sub === "team-exp" && !state.isLoaded("grinding")) TAB_LOADERS.grinding?.();
       if (sub === "team-exp" && !state.isLoaded("expvalue")) { TAB_LOADERS.expvalue?.(); TAB_LOADERS.value?.(); }
       if (sub === "team-e4prep" && !state.isLoaded("e4prep")) TAB_LOADERS.e4prep?.();
       if (sub === "team-planner" && !state.isLoaded("moveplanner")) TAB_LOADERS.moveplanner?.();
