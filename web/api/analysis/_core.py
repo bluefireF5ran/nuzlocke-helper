@@ -473,13 +473,13 @@ def api_what_if_move():
     # ── Boss matchup analysis ──
     bosses_improved = []
     if boss_name and boss_data:
-        boss_team = boss_data.get("team", [])
+        boss_team = boss_data["pokemon"]
         from web.helpers import filter_boss_team
         boss_team = filter_boss_team(boss_team, player_starter)
         cap = boss_data["level_cap"]
 
         for bm in boss_team:
-            target = bm.get("species", "")
+            target = bm["name"]
             if not target:
                 continue
             tgt_data = SPECIES_DATA.get(target)
@@ -526,9 +526,9 @@ def api_what_if_move():
             fb_data = BOSSES.get(fb_name)
             if not fb_data:
                 continue
-            fb_team = filter_boss_team(fb_data.get("team", []), player_starter)
+            fb_team = filter_boss_team(fb_data["pokemon"], player_starter)
             for bm in fb_team:
-                target = bm.get("species", "")
+                target = bm["name"]
                 tgt_data = SPECIES_DATA.get(target)
                 if not tgt_data:
                     continue

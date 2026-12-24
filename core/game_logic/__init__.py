@@ -35,6 +35,7 @@ from core.game_logic._core import get_available_key_items
 from core.game_logic._core import get_available_routes
 from core.game_logic._core import get_next_boss
 from core.game_logic._core import get_next_rival_fight
+from core.game_logic._core import set_player_gender
 from core.game_logic._core import get_remaining_bosses
 from core.game_logic._core import get_rival_starter
 from core.game_logic._core import project_upcoming_moves
@@ -77,6 +78,7 @@ __all__ = [
     "get_available_routes",
     "get_next_boss",
     "get_next_rival_fight",
+    "set_player_gender",
     "get_remaining_bosses",
     "get_rival_starter",
     "project_upcoming_moves",

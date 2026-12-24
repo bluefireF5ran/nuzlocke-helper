@@ -251,6 +251,13 @@ def get_rival_starter(player_starter):
     return None
 
 
+def set_player_gender(gender):
+    """Give the rival the team they bring against a boy or a girl (Emerald: May or Brendan)."""
+    for name, data in registry.bosses().items():
+        if "if_girl" in data:
+            BOSSES[name] = {**data, **data["if_girl"], "rival": "Brendan"} if gender == "Girl" else data
+
+
 def get_next_rival_fight(party_max_level, rival_starter):
     """Get the next upcoming rival fight for the given rival starter.
 

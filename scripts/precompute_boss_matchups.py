@@ -488,9 +488,10 @@ def _teams(boss_data: dict) -> list[list[dict]]:
     out = []
     for starter in list(STARTER_FAMILIES) or [""]:
         rival = get_rival_starter(starter) if starter else ""
-        team = [m for m in boss_data.get("pokemon", []) if applies(m, starter, rival)]
-        if team not in out:
-            out.append(team)
+        for data in (boss_data, boss_data.get("if_girl", {})):
+            team = [m for m in data.get("pokemon", []) if applies(m, starter, rival)]
+            if team and team not in out:
+                out.append(team)
     return [number_repeats([dict(m) for m in team], "name") for team in out]
 
 

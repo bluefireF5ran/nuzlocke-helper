@@ -3,69 +3,9 @@
   "species_count": 15,
   "rankings": [
     {
-      "species": "Mudkip",
-      "evolved": "Mudkip",
-      "score": 69.1,
-      "best_moveset": [
-        "Water Gun",
-        "Rock Tomb",
-        "Growl",
-        "Mud-Slap"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Water Gun",
-            "Rock Tomb",
-            "Growl",
-            "Tackle"
-          ],
-          "score": 69.1
-        },
-        {
-          "moves": [
-            "Water Gun",
-            "Rock Tomb",
-            "Mud-Slap",
-            "Tackle"
-          ],
-          "score": 68.9
-        }
-      ],
-      "per_boss_mon": {
-        "Wingull_Lv13": {
-          "best_move": "Rock Tomb",
-          "score": 33.0
-        },
-        "Treecko_Lv15": {
-          "best_move": "Rock Tomb",
-          "score": 21.3
-        },
-        "Torkoal_Lv13": {
-          "best_move": "Water Gun",
-          "score": 41.0
-        },
-        "Mudkip_Lv15": {
-          "best_move": "Rock Tomb",
-          "score": 40.0
-        },
-        "Lotad_Lv13": {
-          "best_move": "Rock Tomb",
-          "score": 33.0
-        },
-        "Torchic_Lv15": {
-          "best_move": "Water Gun",
-          "score": 39.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "S"
-    },
-    {
       "species": "Wingull",
       "evolved": "Wingull",
-      "score": 68.3,
+      "score": 70.0,
       "best_moveset": [
         "Water Gun",
         "Wing Attack",
@@ -82,13 +22,17 @@
           "best_move": "Wing Attack",
           "score": 27.2
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Water Gun",
-          "score": 41.0
+          "score": 33.0
         },
         "Mudkip_Lv15": {
           "best_move": "Wing Attack",
           "score": 31.6
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Water Gun",
+          "score": 41.0
         },
         "Lotad_Lv13": {
           "best_move": "Wing Attack",
@@ -106,7 +50,7 @@
     {
       "species": "Slakoth",
       "evolved": "Slakoth",
-      "score": 63.7,
+      "score": 67.7,
       "best_moveset": [
         "Encore",
         "Yawn",
@@ -123,13 +67,17 @@
           "best_move": "Cut",
           "score": 37.0
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Cut",
-          "score": 41.0
+          "score": 33.0
         },
         "Mudkip_Lv15": {
           "best_move": "Cut",
           "score": 8.2
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Cut",
+          "score": 41.0
         },
         "Lotad_Lv13": {
           "best_move": "Cut",
@@ -142,12 +90,76 @@
       },
       "variants_tested": 1,
       "first_route": "Petalburg Woods",
-      "tier": "A"
+      "tier": "S"
+    },
+    {
+      "species": "Mudkip",
+      "evolved": "Mudkip",
+      "score": 67.2,
+      "best_moveset": [
+        "Water Gun",
+        "Rock Tomb",
+        "Growl",
+        "Mud-Slap"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Water Gun",
+            "Rock Tomb",
+            "Growl",
+            "Tackle"
+          ],
+          "score": 67.2
+        },
+        {
+          "moves": [
+            "Water Gun",
+            "Rock Tomb",
+            "Mud-Slap",
+            "Tackle"
+          ],
+          "score": 67.1
+        }
+      ],
+      "per_boss_mon": {
+        "Wingull_Lv13": {
+          "best_move": "Rock Tomb",
+          "score": 33.0
+        },
+        "Treecko_Lv15": {
+          "best_move": "Rock Tomb",
+          "score": 21.3
+        },
+        "Slugma_Lv13": {
+          "best_move": "Water Gun",
+          "score": 33.0
+        },
+        "Mudkip_Lv15": {
+          "best_move": "Rock Tomb",
+          "score": 40.0
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Water Gun",
+          "score": 41.0
+        },
+        "Lotad_Lv13": {
+          "best_move": "Rock Tomb",
+          "score": 33.0
+        },
+        "Torchic_Lv15": {
+          "best_move": "Water Gun",
+          "score": 39.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "S"
     },
     {
       "species": "Torchic",
       "evolved": "Torchic",
-      "score": 62.9,
+      "score": 62.5,
       "best_moveset": [
         "Ember",
         "Rock Tomb",
@@ -159,19 +171,19 @@
           "moves": [
             "Ember",
             "Rock Tomb",
-            "Growl",
-            "Scratch"
+            "Cut",
+            "Focus Energy"
           ],
-          "score": 62.6
+          "score": 62.1
         },
         {
           "moves": [
             "Ember",
             "Rock Tomb",
             "Growl",
-            "Focus Energy"
+            "Scratch"
           ],
-          "score": 62.6
+          "score": 62.0
         }
       ],
       "per_boss_mon": {
@@ -183,13 +195,17 @@
           "best_move": "Ember",
           "score": 37.0
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Rock Tomb",
-          "score": 41.0
+          "score": 33.0
         },
         "Mudkip_Lv15": {
           "best_move": "Cut",
           "score": 5.7
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Rock Tomb",
+          "score": 41.0
         },
         "Lotad_Lv13": {
           "best_move": "Ember",
@@ -207,7 +223,7 @@
     {
       "species": "Zigzagoon",
       "evolved": "Zigzagoon",
-      "score": 56.0,
+      "score": 59.5,
       "best_moveset": [
         "Headbutt",
         "Growl",
@@ -224,13 +240,17 @@
           "best_move": "Headbutt",
           "score": 37.0
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Headbutt",
-          "score": 28.8
+          "score": 33.0
         },
         "Mudkip_Lv15": {
           "best_move": "",
           "score": 0.0
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Headbutt",
+          "score": 28.8
         },
         "Lotad_Lv13": {
           "best_move": "Headbutt",
@@ -248,7 +268,7 @@
     {
       "species": "Taillow",
       "evolved": "Taillow",
-      "score": 51.4,
+      "score": 56.5,
       "best_moveset": [
         "Wing Attack",
         "Quick Attack",
@@ -263,7 +283,7 @@
             "Growl",
             "Focus Energy"
           ],
-          "score": 45.9
+          "score": 49.7
         }
       ],
       "per_boss_mon": {
@@ -275,13 +295,17 @@
           "best_move": "Wing Attack",
           "score": 37.0
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Wing Attack",
-          "score": 19.0
+          "score": 33.0
         },
         "Mudkip_Lv15": {
           "best_move": "",
           "score": 0.0
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Wing Attack",
+          "score": 19.0
         },
         "Lotad_Lv13": {
           "best_move": "Wing Attack",
@@ -299,7 +323,7 @@
     {
       "species": "Marill",
       "evolved": "Marill",
-      "score": 51.2,
+      "score": 54.3,
       "best_moveset": [
         "Bubble",
         "Charm",
@@ -316,13 +340,17 @@
           "best_move": "Slam",
           "score": 18.8
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Bubble",
-          "score": 41.0
+          "score": 33.0
         },
         "Mudkip_Lv15": {
           "best_move": "Slam",
           "score": 25.4
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Bubble",
+          "score": 41.0
         },
         "Lotad_Lv13": {
           "best_move": "Slam",
@@ -338,69 +366,9 @@
       "tier": "A"
     },
     {
-      "species": "Wurmple",
-      "evolved": "Beautifly",
-      "score": 45.8,
-      "best_moveset": [
-        "Gust",
-        "Flash",
-        "Absorb",
-        "Tackle"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Gust",
-            "Flash",
-            "Absorb",
-            "Poison Sting"
-          ],
-          "score": 45.8
-        },
-        {
-          "moves": [
-            "Gust",
-            "Flash",
-            "Tackle",
-            "Poison Sting"
-          ],
-          "score": 45.8
-        }
-      ],
-      "per_boss_mon": {
-        "Wingull_Lv13": {
-          "best_move": "Gust",
-          "score": 33.0
-        },
-        "Treecko_Lv15": {
-          "best_move": "Gust",
-          "score": 37.0
-        },
-        "Torkoal_Lv13": {
-          "best_move": "Gust",
-          "score": 12.5
-        },
-        "Mudkip_Lv15": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lotad_Lv13": {
-          "best_move": "Gust",
-          "score": 33.0
-        },
-        "Torchic_Lv15": {
-          "best_move": "Gust",
-          "score": 21.8
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 101",
-      "tier": "B"
-    },
-    {
       "species": "Seedot",
       "evolved": "Nuzleaf",
-      "score": 44.6,
+      "score": 52.0,
       "best_moveset": [
         "Rock Tomb",
         "Cut",
@@ -415,7 +383,7 @@
             "Pound",
             "Flash"
           ],
-          "score": 44.6
+          "score": 52.0
         },
         {
           "moves": [
@@ -424,7 +392,7 @@
             "Pound",
             "Bullet Seed"
           ],
-          "score": 44.6
+          "score": 52.0
         }
       ],
       "per_boss_mon": {
@@ -436,13 +404,17 @@
           "best_move": "Cut",
           "score": 27.5
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Rock Tomb",
-          "score": 15.1
+          "score": 33.0
         },
         "Mudkip_Lv15": {
           "best_move": "",
           "score": 0.0
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Rock Tomb",
+          "score": 15.1
         },
         "Lotad_Lv13": {
           "best_move": "Cut",
@@ -455,12 +427,76 @@
       },
       "variants_tested": 5,
       "first_route": "Route 102",
-      "tier": "B"
+      "tier": "A"
+    },
+    {
+      "species": "Wurmple",
+      "evolved": "Beautifly",
+      "score": 49.7,
+      "best_moveset": [
+        "Gust",
+        "Flash",
+        "Absorb",
+        "Tackle"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Gust",
+            "Flash",
+            "Absorb",
+            "Poison Sting"
+          ],
+          "score": 49.7
+        },
+        {
+          "moves": [
+            "Gust",
+            "Flash",
+            "Tackle",
+            "Poison Sting"
+          ],
+          "score": 49.7
+        }
+      ],
+      "per_boss_mon": {
+        "Wingull_Lv13": {
+          "best_move": "Gust",
+          "score": 33.0
+        },
+        "Treecko_Lv15": {
+          "best_move": "Gust",
+          "score": 37.0
+        },
+        "Slugma_Lv13": {
+          "best_move": "Gust",
+          "score": 32.2
+        },
+        "Mudkip_Lv15": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Gust",
+          "score": 12.5
+        },
+        "Lotad_Lv13": {
+          "best_move": "Gust",
+          "score": 33.0
+        },
+        "Torchic_Lv15": {
+          "best_move": "Gust",
+          "score": 21.8
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 101",
+      "tier": "A"
     },
     {
       "species": "Shroomish",
       "evolved": "Shroomish",
-      "score": 39.1,
+      "score": 41.8,
       "best_moveset": [
         "Leech Seed",
         "Stun Spore",
@@ -475,7 +511,7 @@
             "Tackle",
             "Bullet Seed"
           ],
-          "score": 38.8
+          "score": 41.7
         },
         {
           "moves": [
@@ -484,7 +520,7 @@
             "Absorb",
             "Flash"
           ],
-          "score": 35.4
+          "score": 36.6
         }
       ],
       "per_boss_mon": {
@@ -496,13 +532,17 @@
           "best_move": "Tackle",
           "score": 2.0
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Tackle",
-          "score": 27.4
+          "score": 33.0
         },
         "Mudkip_Lv15": {
           "best_move": "",
           "score": 0.0
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Tackle",
+          "score": 27.4
         },
         "Lotad_Lv13": {
           "best_move": "Tackle",
@@ -518,9 +558,64 @@
       "tier": "B"
     },
     {
+      "species": "Lotad",
+      "evolved": "Lombre",
+      "score": 41.3,
+      "best_moveset": [
+        "Absorb",
+        "Growl",
+        "Flash",
+        "Astonish"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Growl",
+            "Flash",
+            "Astonish",
+            "Bullet Seed"
+          ],
+          "score": 38.7
+        }
+      ],
+      "per_boss_mon": {
+        "Wingull_Lv13": {
+          "best_move": "Absorb",
+          "score": 30.6
+        },
+        "Treecko_Lv15": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slugma_Lv13": {
+          "best_move": "Astonish",
+          "score": 33.0
+        },
+        "Mudkip_Lv15": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Astonish",
+          "score": 13.7
+        },
+        "Lotad_Lv13": {
+          "best_move": "Absorb",
+          "score": 33.0
+        },
+        "Torchic_Lv15": {
+          "best_move": "Astonish",
+          "score": 15.6
+        }
+      },
+      "variants_tested": 2,
+      "first_route": "Route 102",
+      "tier": "B"
+    },
+    {
       "species": "Poochyena",
       "evolved": "Poochyena",
-      "score": 36.5,
+      "score": 38.2,
       "best_moveset": [
         "Bite",
         "Sand Attack",
@@ -536,13 +631,17 @@
           "best_move": "Bite",
           "score": 13.4
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Bite",
-          "score": 18.0
+          "score": 31.5
         },
         "Mudkip_Lv15": {
           "best_move": "",
           "score": 0.0
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Bite",
+          "score": 18.0
         },
         "Lotad_Lv13": {
           "best_move": "Bite",
@@ -560,7 +659,7 @@
     {
       "species": "Treecko",
       "evolved": "Treecko",
-      "score": 35.1,
+      "score": 37.6,
       "best_moveset": [
         "Rock Tomb",
         "Absorb",
@@ -575,7 +674,7 @@
             "Leer",
             "Flash"
           ],
-          "score": 34.6
+          "score": 37.1
         },
         {
           "moves": [
@@ -584,7 +683,7 @@
             "Leer",
             "Pound"
           ],
-          "score": 34.6
+          "score": 37.1
         }
       ],
       "per_boss_mon": {
@@ -596,13 +695,17 @@
           "best_move": "",
           "score": 0.0
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Rock Tomb",
-          "score": 19.9
+          "score": 33.0
         },
         "Mudkip_Lv15": {
           "best_move": "",
           "score": 0.0
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Rock Tomb",
+          "score": 19.9
         },
         "Lotad_Lv13": {
           "best_move": "Cut",
@@ -620,7 +723,7 @@
     {
       "species": "Ralts",
       "evolved": "Ralts",
-      "score": 33.9,
+      "score": 35.5,
       "best_moveset": [
         "Confusion",
         "Double Team",
@@ -637,13 +740,17 @@
           "best_move": "Confusion",
           "score": 6.5
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Confusion",
-          "score": 22.0
+          "score": 33.0
         },
         "Mudkip_Lv15": {
           "best_move": "",
           "score": 0.0
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Confusion",
+          "score": 22.0
         },
         "Lotad_Lv13": {
           "best_move": "Confusion",
@@ -659,60 +766,9 @@
       "tier": "B"
     },
     {
-      "species": "Lotad",
-      "evolved": "Lombre",
-      "score": 30.9,
-      "best_moveset": [
-        "Absorb",
-        "Growl",
-        "Flash",
-        "Astonish"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Growl",
-            "Flash",
-            "Astonish",
-            "Bullet Seed"
-          ],
-          "score": 29.8
-        }
-      ],
-      "per_boss_mon": {
-        "Wingull_Lv13": {
-          "best_move": "Absorb",
-          "score": 30.6
-        },
-        "Treecko_Lv15": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Torkoal_Lv13": {
-          "best_move": "Astonish",
-          "score": 13.7
-        },
-        "Mudkip_Lv15": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lotad_Lv13": {
-          "best_move": "Absorb",
-          "score": 33.0
-        },
-        "Torchic_Lv15": {
-          "best_move": "Astonish",
-          "score": 15.6
-        }
-      },
-      "variants_tested": 2,
-      "first_route": "Route 102",
-      "tier": "B"
-    },
-    {
       "species": "Cascoon",
       "evolved": "Dustox",
-      "score": 28.3,
+      "score": 31.7,
       "best_moveset": [
         "Gust",
         "Poison Sting",
@@ -727,7 +783,7 @@
             "Flash",
             "Absorb"
           ],
-          "score": 28.3
+          "score": 31.7
         },
         {
           "moves": [
@@ -736,7 +792,7 @@
             "Tackle",
             "Absorb"
           ],
-          "score": 28.3
+          "score": 31.7
         }
       ],
       "per_boss_mon": {
@@ -748,13 +804,17 @@
           "best_move": "",
           "score": 0.0
         },
-        "Torkoal_Lv13": {
+        "Slugma_Lv13": {
           "best_move": "Gust",
-          "score": 10.2
+          "score": 23.5
         },
         "Mudkip_Lv15": {
           "best_move": "",
           "score": 0.0
+        },
+        "Torkoal_Lv13": {
+          "best_move": "Gust",
+          "score": 10.2
         },
         "Lotad_Lv13": {
           "best_move": "Gust",
@@ -767,7 +827,7 @@
       },
       "variants_tested": 5,
       "first_route": "Petalburg Woods",
-      "tier": "C"
+      "tier": "B"
     }
   ],
   "team_cores": [
@@ -780,8 +840,8 @@
         "Mudkip",
         "Torchic"
       ],
-      "core_score": 227.0,
-      "combined_coverage": 223.0,
+      "core_score": 260.0,
+      "combined_coverage": 256.0,
       "switch_safety": 4,
       "shared_weaknesses": []
     },
@@ -794,8 +854,8 @@
         "Mudkip",
         "Beautifly"
       ],
-      "core_score": 226.0,
-      "combined_coverage": 223.0,
+      "core_score": 259.0,
+      "combined_coverage": 256.0,
       "switch_safety": 6,
       "shared_weaknesses": [
         "Electric"
@@ -810,8 +870,8 @@
         "Mudkip",
         "Taillow"
       ],
-      "core_score": 224.0,
-      "combined_coverage": 223.0,
+      "core_score": 257.0,
+      "combined_coverage": 256.0,
       "switch_safety": 4,
       "shared_weaknesses": [
         "Electric"
@@ -819,15 +879,15 @@
     },
     {
       "species": [
-        "Mudkip",
-        "Slakoth"
+        "Slakoth",
+        "Mudkip"
       ],
       "evolved": [
-        "Mudkip",
-        "Slakoth"
+        "Slakoth",
+        "Mudkip"
       ],
-      "core_score": 223.0,
-      "combined_coverage": 223.0,
+      "core_score": 256.0,
+      "combined_coverage": 256.0,
       "switch_safety": 0,
       "shared_weaknesses": []
     },
@@ -840,8 +900,8 @@
         "Mudkip",
         "Zigzagoon"
       ],
-      "core_score": 223.0,
-      "combined_coverage": 223.0,
+      "core_score": 256.0,
+      "combined_coverage": 256.0,
       "switch_safety": 0,
       "shared_weaknesses": []
     },
@@ -854,8 +914,8 @@
         "Mudkip",
         "Nuzleaf"
       ],
-      "core_score": 221.5,
-      "combined_coverage": 213.5,
+      "core_score": 254.5,
+      "combined_coverage": 246.5,
       "switch_safety": 8,
       "shared_weaknesses": []
     },
@@ -868,8 +928,8 @@
         "Wingull",
         "Slakoth"
       ],
-      "core_score": 216.6,
-      "combined_coverage": 214.6,
+      "core_score": 249.6,
+      "combined_coverage": 247.6,
       "switch_safety": 2,
       "shared_weaknesses": []
     },
@@ -882,8 +942,8 @@
         "Wingull",
         "Zigzagoon"
       ],
-      "core_score": 216.6,
-      "combined_coverage": 214.6,
+      "core_score": 249.6,
+      "combined_coverage": 247.6,
       "switch_safety": 2,
       "shared_weaknesses": []
     },
@@ -896,8 +956,8 @@
         "Wingull",
         "Torchic"
       ],
-      "core_score": 215.6,
-      "combined_coverage": 214.6,
+      "core_score": 248.6,
+      "combined_coverage": 247.6,
       "switch_safety": 4,
       "shared_weaknesses": [
         "Rock"
@@ -912,21 +972,22 @@
         "Mudkip",
         "Shroomish"
       ],
-      "core_score": 215.3,
-      "combined_coverage": 207.3,
+      "core_score": 248.3,
+      "combined_coverage": 240.3,
       "switch_safety": 8,
       "shared_weaknesses": []
     }
   ],
   "future_values": {
     "Wingull": {
-      "total": 273.5,
+      "total": 284.0,
       "bosses": {
         "Brawly": 14.0,
         "May - Rout 110": 36.0,
         "Wally - Mauville City": 0.0,
         "Wattson": -8.0,
         "Tabitha - Mt. Chimney": 17.5,
+        "Maxie - Mt. Chimney": 10.5,
         "Flannery": 24.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": 1.5,
@@ -951,13 +1012,14 @@
       }
     },
     "Lotad": {
-      "total": 133.0,
+      "total": 135.0,
       "bosses": {
         "Brawly": 0.0,
         "May - Rout 110": 16.5,
         "Wally - Mauville City": 0.0,
         "Wattson": 1.0,
         "Tabitha - Mt. Chimney": 4.0,
+        "Maxie - Mt. Chimney": 2.0,
         "Flannery": 15.5,
         "Norman": 0.0,
         "Shelly - Weather Institute": 6.0,
@@ -982,13 +1044,14 @@
       }
     },
     "Taillow": {
-      "total": 128.5,
+      "total": 133.0,
       "bosses": {
         "Brawly": 10.5,
         "May - Rout 110": 23.0,
         "Wally - Mauville City": 0.0,
         "Wattson": -10.0,
         "Tabitha - Mt. Chimney": 7.5,
+        "Maxie - Mt. Chimney": 4.5,
         "Flannery": 6.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": 0.0,
@@ -1013,13 +1076,14 @@
       }
     },
     "Silcoon": {
-      "total": 110.0,
+      "total": 112.5,
       "bosses": {
         "Brawly": 14.0,
         "May - Rout 110": 13.5,
         "Wally - Mauville City": 4.5,
         "Wattson": -10.0,
         "Tabitha - Mt. Chimney": 2.5,
+        "Maxie - Mt. Chimney": 2.5,
         "Flannery": -3.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": 9.0,
@@ -1044,13 +1108,14 @@
       }
     },
     "Wurmple": {
-      "total": 110.0,
+      "total": 112.5,
       "bosses": {
         "Brawly": 14.0,
         "May - Rout 110": 13.5,
         "Wally - Mauville City": 4.5,
         "Wattson": -10.0,
         "Tabitha - Mt. Chimney": 2.5,
+        "Maxie - Mt. Chimney": 2.5,
         "Flannery": -3.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": 9.0,
@@ -1075,13 +1140,14 @@
       }
     },
     "Seedot": {
-      "total": 88.5,
+      "total": 84.0,
       "bosses": {
         "Brawly": -4.0,
         "May - Rout 110": -0.5,
         "Wally - Mauville City": 9.0,
         "Wattson": 3.5,
         "Tabitha - Mt. Chimney": -7.5,
+        "Maxie - Mt. Chimney": -4.5,
         "Flannery": -7.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": 9.0,
@@ -1106,13 +1172,14 @@
       }
     },
     "Marill": {
-      "total": 73.0,
+      "total": 79.0,
       "bosses": {
         "Brawly": 0.0,
         "May - Rout 110": 7.0,
         "Wally - Mauville City": 0.0,
         "Wattson": -8.0,
         "Tabitha - Mt. Chimney": 10.0,
+        "Maxie - Mt. Chimney": 6.0,
         "Flannery": 18.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": 0.0,
@@ -1137,13 +1204,14 @@
       }
     },
     "Mudkip": {
-      "total": 73.0,
+      "total": 79.0,
       "bosses": {
         "Brawly": 0.0,
         "May - Rout 110": 7.0,
         "Wally - Mauville City": 0.0,
         "Wattson": -8.0,
         "Tabitha - Mt. Chimney": 10.0,
+        "Maxie - Mt. Chimney": 6.0,
         "Flannery": 18.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": 0.0,
@@ -1175,6 +1243,7 @@
         "Wally - Mauville City": 9.0,
         "Wattson": -1.0,
         "Tabitha - Mt. Chimney": 0.0,
+        "Maxie - Mt. Chimney": 0.0,
         "Flannery": 0.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": 0.0,
@@ -1199,13 +1268,14 @@
       }
     },
     "Cascoon": {
-      "total": 8.0,
+      "total": 4.5,
       "bosses": {
         "Brawly": 1.5,
         "May - Rout 110": 4.5,
         "Wally - Mauville City": 1.5,
         "Wattson": -1.0,
         "Tabitha - Mt. Chimney": -7.5,
+        "Maxie - Mt. Chimney": -3.5,
         "Flannery": -11.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": 9.0,
@@ -1229,68 +1299,6 @@
         "Steven": -7.0
       }
     },
-    "Shroomish": {
-      "total": -17.0,
-      "bosses": {
-        "Brawly": 0.0,
-        "May - Rout 110": -1.0,
-        "Wally - Mauville City": 0.0,
-        "Wattson": 3.5,
-        "Tabitha - Mt. Chimney": -10.0,
-        "Flannery": -9.5,
-        "Norman": 0.0,
-        "Shelly - Weather Institute": 6.0,
-        "May - Rout 119": 2.0,
-        "Winona": -13.5,
-        "Tabitha - Team Magma Hideout": -7.5,
-        "Maxie": -6.5,
-        "May - Lilycove": -3.0,
-        "Matt": -7.5,
-        "Tate & Liza": 10.0,
-        "Maxie & Tabitha": -12.5,
-        "Shelly - Seafloor Cavern": 6.0,
-        "Archie": 1.0,
-        "Juan": 16.5,
-        "Wally - Victory Road": -5.0,
-        "Sidney": 4.0,
-        "Phoebe": 0.0,
-        "Glacia": 3.0,
-        "Drake": -6.5,
-        "Wallace": 15.0,
-        "Steven": -1.5
-      }
-    },
-    "Treecko": {
-      "total": -17.0,
-      "bosses": {
-        "Brawly": 0.0,
-        "May - Rout 110": -1.0,
-        "Wally - Mauville City": 0.0,
-        "Wattson": 3.5,
-        "Tabitha - Mt. Chimney": -10.0,
-        "Flannery": -9.5,
-        "Norman": 0.0,
-        "Shelly - Weather Institute": 6.0,
-        "May - Rout 119": 2.0,
-        "Winona": -13.5,
-        "Tabitha - Team Magma Hideout": -7.5,
-        "Maxie": -6.5,
-        "May - Lilycove": -3.0,
-        "Matt": -7.5,
-        "Tate & Liza": 10.0,
-        "Maxie & Tabitha": -12.5,
-        "Shelly - Seafloor Cavern": 6.0,
-        "Archie": 1.0,
-        "Juan": 16.5,
-        "Wally - Victory Road": -5.0,
-        "Sidney": 4.0,
-        "Phoebe": 0.0,
-        "Glacia": 3.0,
-        "Drake": -6.5,
-        "Wallace": 15.0,
-        "Steven": -1.5
-      }
-    },
     "Slakoth": {
       "total": -22.0,
       "bosses": {
@@ -1299,6 +1307,7 @@
         "Wally - Mauville City": 0.0,
         "Wattson": -1.0,
         "Tabitha - Mt. Chimney": 0.0,
+        "Maxie - Mt. Chimney": 0.0,
         "Flannery": 0.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": 0.0,
@@ -1330,6 +1339,7 @@
         "Wally - Mauville City": 0.0,
         "Wattson": -1.0,
         "Tabitha - Mt. Chimney": 0.0,
+        "Maxie - Mt. Chimney": 0.0,
         "Flannery": 0.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": 0.0,
@@ -1353,14 +1363,79 @@
         "Steven": -5.5
       }
     },
+    "Shroomish": {
+      "total": -23.5,
+      "bosses": {
+        "Brawly": 0.0,
+        "May - Rout 110": -1.0,
+        "Wally - Mauville City": 0.0,
+        "Wattson": 3.5,
+        "Tabitha - Mt. Chimney": -10.0,
+        "Maxie - Mt. Chimney": -6.5,
+        "Flannery": -9.5,
+        "Norman": 0.0,
+        "Shelly - Weather Institute": 6.0,
+        "May - Rout 119": 2.0,
+        "Winona": -13.5,
+        "Tabitha - Team Magma Hideout": -7.5,
+        "Maxie": -6.5,
+        "May - Lilycove": -3.0,
+        "Matt": -7.5,
+        "Tate & Liza": 10.0,
+        "Maxie & Tabitha": -12.5,
+        "Shelly - Seafloor Cavern": 6.0,
+        "Archie": 1.0,
+        "Juan": 16.5,
+        "Wally - Victory Road": -5.0,
+        "Sidney": 4.0,
+        "Phoebe": 0.0,
+        "Glacia": 3.0,
+        "Drake": -6.5,
+        "Wallace": 15.0,
+        "Steven": -1.5
+      }
+    },
+    "Treecko": {
+      "total": -23.5,
+      "bosses": {
+        "Brawly": 0.0,
+        "May - Rout 110": -1.0,
+        "Wally - Mauville City": 0.0,
+        "Wattson": 3.5,
+        "Tabitha - Mt. Chimney": -10.0,
+        "Maxie - Mt. Chimney": -6.5,
+        "Flannery": -9.5,
+        "Norman": 0.0,
+        "Shelly - Weather Institute": 6.0,
+        "May - Rout 119": 2.0,
+        "Winona": -13.5,
+        "Tabitha - Team Magma Hideout": -7.5,
+        "Maxie": -6.5,
+        "May - Lilycove": -3.0,
+        "Matt": -7.5,
+        "Tate & Liza": 10.0,
+        "Maxie & Tabitha": -12.5,
+        "Shelly - Seafloor Cavern": 6.0,
+        "Archie": 1.0,
+        "Juan": 16.5,
+        "Wally - Victory Road": -5.0,
+        "Sidney": 4.0,
+        "Phoebe": 0.0,
+        "Glacia": 3.0,
+        "Drake": -6.5,
+        "Wallace": 15.0,
+        "Steven": -1.5
+      }
+    },
     "Ralts": {
-      "total": -48.0,
+      "total": -49.0,
       "bosses": {
         "Brawly": 12.0,
         "May - Rout 110": 6.0,
         "Wally - Mauville City": 0.0,
         "Wattson": -1.0,
         "Tabitha - Mt. Chimney": 0.5,
+        "Maxie - Mt. Chimney": -1.0,
         "Flannery": 0.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": -12.0,
@@ -1385,13 +1460,14 @@
       }
     },
     "Torchic": {
-      "total": -85.5,
+      "total": -88.5,
       "bosses": {
         "Brawly": 0.0,
         "May - Rout 110": -9.5,
         "Wally - Mauville City": 0.0,
         "Wattson": 4.0,
         "Tabitha - Mt. Chimney": -5.0,
+        "Maxie - Mt. Chimney": -3.0,
         "Flannery": -4.0,
         "Norman": 0.0,
         "Shelly - Weather Institute": -4.5,

@@ -228,8 +228,11 @@ function renderVerdict(data) {
   $("#verdict-text").className = `verdict-text ${verdictClass}`;
 
   const doublesTag = data.doubles ? " [DOUBLES]" : "";
-  $("#verdict-boss-name").textContent = data.boss_name + doublesTag;
-  $("#verdict-cap").textContent = `Level Cap ${data.level_cap}`;
+  const rivalTag = data.rival ? ` (${data.rival})` : "";
+  $("#verdict-boss-name").textContent = data.boss_name + rivalTag + doublesTag;
+  const partnerNote = data.partner
+    ? ` · You bring ${data.team_size} Pokémon and ${data.partner} fights beside you: the simulation uses the first ${data.team_size} of the plan` : "";
+  $("#verdict-cap").textContent = `Level Cap ${data.level_cap}${partnerNote}`;
 
   const playerRow = $("#verdict-player-team");
   playerRow.innerHTML = "";

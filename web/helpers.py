@@ -4,6 +4,7 @@ import os
 from flask import jsonify
 from core.save_parser import read_save
 from core.game_data import SPECIES_DATA, detect_player_starter, get_next_boss
+from core.game_logic import set_player_gender
 from core.game_registry import registry
 from core.run_state import load_state
 
@@ -115,6 +116,7 @@ def load_state_full():
         return empty, {}, 0, None, None, None
     state = read_save(sav_path, game_id=config.ACTIVE_GAME)
     run_state = load_state(sav_path)
+    set_player_gender(state.get("gender"))
     max_level = max(
         (m["level"] for m in state["party"] if not m.get("is_egg")), default=0
     )
