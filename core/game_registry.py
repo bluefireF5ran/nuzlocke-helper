@@ -9,6 +9,7 @@ Usage:
 """
 import os
 from core.data_loader import load_game_file, load_shared_file, clear_cache
+from core.move_names import canonical_keys, canonical_move, canonical_moves_in
 
 _DEFAULT_DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
@@ -72,6 +73,26 @@ class GameRegistry:
             "trainer_map": load_game_file(d, game_id, "trainer_map.json"),
             "base_exp": load_game_file(d, game_id, "base_exp.json"),
             "berry_locations": load_game_file(d, game_id, "berry_locations.json"),
+        }
+
+        self._normalize_move_names()
+
+    def _normalize_move_names(self):
+        """Give every loaded table the same spelling for each move."""
+        shared, game = self._shared_data, self._game_data
+        shared["move_effects"] = canonical_keys(shared["move_effects"])
+        if isinstance(shared["multi_turn_moves"], list):
+            shared["multi_turn_moves"] = [canonical_move(m) for m in shared["multi_turn_moves"]]
+        game["moves"] = canonical_keys(game["moves"])
+        for table in ("bosses", "gauntlets", "rival_fights", "tms", "move_tutors"):
+            game[table] = canonical_moves_in(game[table])
+        game["learnsets"] = {
+            sp: [[entry[0], canonical_move(entry[1])] for entry in moves]
+            for sp, moves in (game["learnsets"] or {}).items()
+        }
+        game["tm_compat"] = {
+            sp: list(dict.fromkeys(canonical_move(m) for m in moves))
+            for sp, moves in (game["tm_compat"] or {}).items()
         }
 
     @property
@@ -276,7 +297,7 @@ class GameRegistry:
 
     def move_tuple(self, name):
         """Get move data as (type, power, accuracy) for backward compat."""
-        clean = name.split(" (")[0].strip()
+        clean = canonical_move(name.split(" (")[0].strip())
         m = self._game_data["moves"].get(clean)
         if not m:
             return None
@@ -284,9 +305,11 @@ class GameRegistry:
 
     def move_category(self, move_name):
         """Get the category of a move. Gen 4+ reads from moves.json, Gen 3 uses type split."""
-        clean = move_name.split(" (")[0].strip()
+        clean = canonical_move(move_name.split(" (")[0].strip())
         m = self._game_data["moves"].get(clean)
-        if m and "category" in m:
+        # Gen 2-3 split by type; some of their data files still carry a
+        # per-move category taken from later games, which must be ignored.
+        if m and "category" in m and self.generation >= 4:
             return m["category"]
         # Fallback: type-based (Gen 3)
         if m:

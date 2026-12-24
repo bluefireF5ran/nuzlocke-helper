@@ -7,6 +7,7 @@ Falls back to the Python parser (Gen 2 or Gen 3) if PKHeX bridge unavailable.
 """
 import logging
 
+from core.move_names import canonical_move
 from core.save.gen3 import Gen3SaveParser
 
 log = logging.getLogger(__name__)
@@ -18,6 +19,15 @@ _GEN5_GAMES = ("bw", "b2w2")
 
 
 def read_save(sav_path, game_id=None):
+    """Read a save and give its moves the spelling used by the game data."""
+    state = _read_raw_save(sav_path, game_id)
+    for mon in state.get("party", []) + state.get("pc", []):
+        if mon.get("moves"):
+            mon["moves"] = [canonical_move(m) for m in mon["moves"]]
+    return state
+
+
+def _read_raw_save(sav_path, game_id=None):
     """Read and parse the save file, returning structured game state.
 
     game_id: optional game identifier (e.g. 'crystal', 'frlg') to help

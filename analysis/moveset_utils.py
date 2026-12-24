@@ -25,11 +25,11 @@ STATUS_WHITELIST = {
     "Swords Dance", "Dragon Dance", "Calm Mind", "Bulk Up",
     "Will-O-Wisp", "Hypnosis", "Sing", "Lovely Kiss", "Yawn",
     "Reflect", "Light Screen",
-    "Leech Seed", "Poisonpowder", "Growl", "Screech",
+    "Leech Seed", "Poison Powder", "Growl", "Screech",
     "Tail Whip", "Leer", "Charm",
     "Encore", "Substitute",
     "Confuse Ray", "Supersonic",
-    "Sand-attack", "Smokescreen", "Flash", "Kinesis",
+    "Sand Attack", "Smokescreen", "Flash", "Kinesis",
     "Double Team",
     "Attract",
     "Rain Dance", "Sunny Day",
@@ -64,12 +64,12 @@ STATUS_SCORES: dict[str, int] = {
     "Toxic": 75, "Will-O-Wisp": 75,
     "Reflect": 80, "Light Screen": 80,
     "Stun Spore": 65,
-    "Leech Seed": 80, "Poisonpowder": 60,
+    "Leech Seed": 80, "Poison Powder": 60,
     "Growl": 45, "Screech": 65, "Charm": 60,
     "Tail Whip": 40, "Leer": 40,
     "Encore": 85, "Substitute": 70,
     "Confuse Ray": 45, "Supersonic": 25,
-    "Sand-attack": 40, "Smokescreen": 35, "Flash": 35, "Kinesis": 30,
+    "Sand Attack": 40, "Smokescreen": 35, "Flash": 35, "Kinesis": 30,
     "Double Team": 50,
     "Attract": 35,
     "Rain Dance": 40, "Sunny Day": 40,
@@ -85,7 +85,7 @@ TWO_TURN_MOVES = {
 
 UNUSABLE_MOVES = {
     "Focus Punch",
-    "Selfdestruct", "Self-Destruct", "Explosion",
+    "Self-Destruct", "Explosion",
     "Dream Eater",
 }
 

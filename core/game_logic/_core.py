@@ -8,6 +8,7 @@ import json
 import os
 
 from core.game_registry import registry
+from core.move_names import canonical_moves_in
 from core.gen_mechanics import GEN as _GEN_SINGLETON
 from core.pokemon_data import LEVEL_EVOLUTIONS
 
@@ -88,7 +89,7 @@ def _load_boss_matchup_cache(game_id: str) -> dict:
                 continue
             fpath = os.path.join(cache_dir, fname)
             with open(fpath, "r", encoding="utf-8") as f:
-                boss_data = json.load(f)
+                boss_data = canonical_moves_in(json.load(f))
             boss_name = boss_data.get("boss_name", fname[5:-5].replace("_", " "))
             result["bosses"][boss_name] = boss_data
         if result["bosses"]:
@@ -185,6 +186,14 @@ def reload_game(game_id):
     _refresh_dict(TRAINER_MAP, registry.trainer_map())
 
     _refresh_dict(WATER_GATES, registry.water_gates())
+    _refresh_dict(BASE_EXP, registry.base_exp())
+
+    # Species, moves and trainer gauntlets live in sibling modules
+    from core import pokemon_data, trainers
+    pokemon_data.refresh()
+    _refresh_dict(trainers.GAUNTLETS, registry.gauntlets())
+    from analysis.battle.battle_state import effects
+    effects._BASE_STATS_CACHE.clear()
 
     # Boss matchup cache
     _new_cache = _load_boss_matchup_cache(game_id)

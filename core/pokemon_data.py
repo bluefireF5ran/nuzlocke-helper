@@ -56,6 +56,25 @@ def _build_level_evolutions():
 
 LEVEL_EVOLUTIONS = _build_level_evolutions()
 
+
+def refresh():
+    """Reload per-game tables in place after the registry switches games.
+
+    Other modules hold references to these dicts, so they must be mutated
+    rather than replaced.
+    """
+    def _refill(target, source):
+        copy = dict(source)  # source may alias target
+        target.clear()
+        target.update(copy)
+
+    _refill(MOVE_DATA, {name: (m["type"], m["power"], m["accuracy"])
+                        for name, m in registry.moves().items()})
+    _refill(SPECIES_DATA, {name: registry.species_tuple(name)
+                           for name in registry.species()})
+    _refill(CATCH_RATES, registry.catch_rates())
+    _refill(LEVEL_EVOLUTIONS, _build_level_evolutions())
+
 # ─── Functions (delegate to core.mechanics) ──────────────────────────────────
 
 def get_effectiveness(atk_type, def_types):

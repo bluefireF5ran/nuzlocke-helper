@@ -51,8 +51,6 @@ def get_move_category(move_name_or_type, move_name=None):
         # First arg might be a move name, not a type — resolve it
         m = registry.moves().get(move_type) or registry.moves().get(move_type.split(" (")[0].strip())
         if m:
-            if "category" in m:
-                return m["category"]
             move_type = m.get("type", move_type)
     return GEN.get_move_category(move_type)
 

@@ -87,6 +87,12 @@ const TWO_TURN_MOVES = new Set([
   'Hyper Beam', 'Blast Burn', 'Frenzy Plant', 'Hydro Cannon',    // recharge
 ]);
 
+// Game data spells some moves differently ("Solarbeam", "Selfdestruct"), so
+// move sets are matched on a normalized id instead of the display name.
+const moveId = name => String(name).toLowerCase().replace(/[^a-z0-9]/g, '');
+const SELF_KO_IDS = new Set([...SELF_KO_MOVES].map(moveId));
+const TWO_TURN_IDS = new Set([...TWO_TURN_MOVES].map(moveId));
+
 function calcSingle(attacker, defender, moveName, field) {
   // Skip unpredictable moves — return 0 damage
   if (SKIP_MOVES.has(moveName)) {
@@ -191,8 +197,8 @@ function calcSingle(attacker, defender, moveName, field) {
     desc: descStr,
     is_ohko: max >= defHP,
     guaranteed_ohko: min >= defHP,
-    self_ko: SELF_KO_MOVES.has(moveName),
-    two_turn: TWO_TURN_MOVES.has(moveName),
+    self_ko: SELF_KO_IDS.has(moveId(moveName)),
+    two_turn: TWO_TURN_IDS.has(moveId(moveName)),
   };
 }
 
@@ -229,7 +235,7 @@ function processBatch(input) {
 
   // Compute all matchups
   for (const p of party) {
-    const pName = p.data.species;
+    const pName = p.data.key || p.data.species; // key: tells two of a species apart
     results.matchups[pName] = {};
 
     for (const b of bossTeam) {
@@ -373,7 +379,7 @@ function processBatch(input) {
       results.pivot_damage[bKey][moveName] = {};
       for (const p of party) {
         const res = calcSingle(b.mon.clone(), p.mon.clone(), moveName, field);
-        results.pivot_damage[bKey][moveName][p.data.species] = res.damage_range;
+        results.pivot_damage[bKey][moveName][p.data.key || p.data.species] = res.damage_range;
       }
     }
   }
