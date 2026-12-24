@@ -412,7 +412,7 @@ def get_accessible_encounters(route_name, available_items):
             # Version-exclusive water encounters
             ve_pokemon = []
             for suffix in include_suffixes:
-                ve_pokemon += water.get(f"{method}_{suffix}", [])
+                ve_pokemon += water.get(f"{suffix}_{method}", [])
             if pokemon or ve_pokemon:
                 methods.add(method)
                 for p in pokemon:

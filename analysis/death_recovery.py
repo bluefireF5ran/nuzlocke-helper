@@ -661,13 +661,16 @@ def _used_routes(state, run_state):
 
 def _chances(route, grass, water, allowed):
     """{species: (chance, method, exact)} once duped species are re-rolled."""
-    pools = {}
+    pools, vary = {}, set()  # vary: averages over several maps or times of day
     if grass:
         rates = ENCOUNTERS.get(route, {}).get("encounter_rates") or {}
         pools["grass"] = (list(dict.fromkeys(grass)), rates)
+        vary = {"grass"} if ENCOUNTERS[route].get("rates_vary") else set()
     for sp, method in water:
         rates = WATER_ENCOUNTERS.get(route, {}).get(f"{method}_rates") or {}
         pools.setdefault(method, ([], rates))[0].append(sp)
+        if method in WATER_ENCOUNTERS.get(route, {}).get("rates_vary", []):
+            vary.add(method)
     statics = set(ENCOUNTERS.get(route, {}).get("static", []))
     out = {}
     for method, (species, rates) in pools.items():
@@ -675,10 +678,11 @@ def _chances(route, grass, water, allowed):
             if sp in statics and sp in allowed:
                 out[sp] = (1.0, "static", True)
         wild = [s for s in species if s in allowed and s not in statics]
-        exact = bool(wild) and all(s in rates for s in wild)
-        total = sum(rates[s] for s in wild) if exact else len(wild)
+        known = bool(wild) and all(s in rates for s in wild)
+        exact = known and method not in vary
+        total = sum(rates[s] for s in wild) if known else len(wild)
         for sp in wild:
-            chance = (rates[sp] if exact else 1) / total if total else 0
+            chance = (rates[sp] if known else 1) / total if total else 0
             if sp not in out or chance > out[sp][0]:
                 out[sp] = (chance, method, exact)
     return out

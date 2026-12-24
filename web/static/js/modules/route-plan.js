@@ -76,7 +76,7 @@ function renderRoute(r) {
 
 function renderOption(o) {
   const when = o.available ? "" : o.unlocks_before ? ` · opens before ${esc(o.unlocks_before)}` : " · unlock point unknown";
-  const rates = o.choice ? "" : o.rates_known ? "" : " · rates missing, equal odds assumed";
+  const rates = o.choice ? "" : o.rates_known ? (o.rates_vary ? " · average over its floors or times of day" : "") : " · rates missing, equal odds assumed";
   return `<div class="route-plan-option">
     <strong>${esc(o.label)}</strong>${when}${rates}
     ${o.location ? `<div>${esc(o.location)}</div>` : ""}

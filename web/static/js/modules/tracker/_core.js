@@ -88,7 +88,9 @@ function buildTrackerCard(route, info, status) {
         body.append(rateSection);
         const note = document.createElement("div");
         note.className = "encounter-rate-note";
-        note.textContent = "Per-slot rates — individual probabilities, not a distribution";
+        note.textContent = info.rates_vary
+          ? "Average over this area's floors or times of day"
+          : "Chance per encounter";
         body.append(note);
       } else {
         // No rates: original sprite-only mode

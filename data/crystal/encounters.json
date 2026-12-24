@@ -24,7 +24,17 @@
       "Spinarak",
       "Pineco"
     ],
-    "notes": "Sentret/Pidgey. Geodude excellent for early gyms."
+    "notes": "Sentret/Pidgey. Geodude excellent for early gyms.",
+    "encounter_rates": {
+      "Pidgey": 33.3,
+      "Sentret": 26.7,
+      "Rattata": 18.3,
+      "Hoppip": 3.3,
+      "Hoothoot": 18.3
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Route 46": {
     "pokemon": [
@@ -32,6 +42,15 @@
       "Spearow",
       "Rattata",
       "Phanpy"
+    ],
+    "encounter_rates": {
+      "Geodude": 50.0,
+      "Spearow": 20.0,
+      "Rattata": 28.3,
+      "Phanpy": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Cherrygrove City": {
@@ -55,6 +74,20 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Ledyba": 10.0,
+      "Caterpie": 33.3,
+      "Pidgey": 16.7,
+      "Weedle": 3.3,
+      "Hoppip": 3.3,
+      "Spinarak": 10.0,
+      "Hoothoot": 15.0,
+      "Poliwag": 6.7,
+      "Zubat": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 31": {
@@ -77,6 +110,22 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Ledyba": 10.0,
+      "Caterpie": 20.0,
+      "Bellsprout": 20.0,
+      "Pidgey": 16.7,
+      "Weedle": 3.3,
+      "Hoppip": 3.3,
+      "Spinarak": 10.0,
+      "Poliwag": 10.0,
+      "Hoothoot": 3.3,
+      "Zubat": 1.7,
+      "Gastly": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Dark Cave": {
@@ -86,7 +135,16 @@
       "Teddiursa",
       "Dunsparce"
     ],
-    "notes": "Violet entrance only. Geodude excellent for early gyms. Dunsparce rare."
+    "notes": "Violet entrance only. Geodude excellent for early gyms. Dunsparce rare.",
+    "encounter_rates": {
+      "Geodude": 60.0,
+      "Zubat": 37.3,
+      "Teddiursa": 1.7,
+      "Dunsparce": 1.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Violet City": {
     "pokemon": []
@@ -96,13 +154,23 @@
       "Rattata",
       "Gastly"
     ],
-    "notes": "Rattata/Gastly at night. GhostType Gastly useful."
+    "notes": "Rattata/Gastly at night. GhostType Gastly useful.",
+    "encounter_rates": {
+      "Rattata": 71.7,
+      "Gastly": 28.3
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Ruins of Alph": {
     "pokemon": [
       "Unown"
     ],
-    "notes": "Unown puzzle chambers. No Surf needed."
+    "notes": "Unown puzzle chambers. No Surf needed.",
+    "encounter_rates": {
+      "Unown": 100.0
+    }
   },
   "Route 32": {
     "pokemon": [
@@ -123,7 +191,21 @@
       "Spinarak",
       "Pineco"
     ],
-    "notes": "First fishing spot (Old Rod). Mareep available."
+    "notes": "First fishing spot (Old Rod). Mareep available.",
+    "encounter_rates": {
+      "Ekans": 20.0,
+      "Rattata": 30.0,
+      "Bellsprout": 20.0,
+      "Hoppip": 10.0,
+      "Pidgey": 3.3,
+      "Wooper": 10.0,
+      "Zubat": 3.3,
+      "Hoothoot": 1.7,
+      "Gastly": 1.7
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Union Cave": {
     "pokemon": [
@@ -134,7 +216,18 @@
       "Onix",
       "Wooper"
     ],
-    "notes": "1F and B1F. Onix and Geodude."
+    "notes": "1F and B1F. Onix and Geodude.",
+    "encounter_rates": {
+      "Geodude": 30.0,
+      "Sandshrew": 10.0,
+      "Zubat": 30.8,
+      "Rattata": 15.0,
+      "Onix": 7.5,
+      "Wooper": 6.7
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Route 33": {
     "pokemon": [
@@ -153,6 +246,17 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Rattata": 33.3,
+      "Spearow": 20.0,
+      "Geodude": 20.0,
+      "Hoppip": 10.0,
+      "Ekans": 3.3,
+      "Zubat": 13.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Azalea Town": {
@@ -172,6 +276,14 @@
       "Zubat",
       "Slowpoke",
       "Golbat"
+    ],
+    "encounter_rates": {
+      "Zubat": 82.5,
+      "Slowpoke": 15.0,
+      "Golbat": 2.5
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Ilex Forest": {
@@ -184,7 +296,8 @@
       "Paras",
       "Oddish",
       "Venonat",
-      "Hoothoot"
+      "Hoothoot",
+      "Psyduck"
     ],
     "headbutt": [
       "Exeggcute",
@@ -195,7 +308,22 @@
       "Hoothoot",
       "Noctowl"
     ],
-    "notes": "Headbutt trees for Heracross/Pineco."
+    "notes": "Headbutt trees for Heracross/Pineco.",
+    "encounter_rates": {
+      "Caterpie": 20.0,
+      "Weedle": 20.0,
+      "Metapod": 13.3,
+      "Kakuna": 6.7,
+      "Pidgey": 3.3,
+      "Paras": 5.0,
+      "Oddish": 16.7,
+      "Venonat": 10.0,
+      "Hoothoot": 1.7,
+      "Psyduck": 3.3
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Route 34": {
     "pokemon": [
@@ -215,7 +343,20 @@
       "Spinarak",
       "Pineco"
     ],
-    "notes": "Abra (rare) great utility. Drowzee common."
+    "notes": "Abra (rare) great utility. Drowzee common.",
+    "encounter_rates": {
+      "Snubbull": 20.0,
+      "Rattata": 30.0,
+      "Pidgey": 13.3,
+      "Abra": 10.0,
+      "Jigglypuff": 5.0,
+      "Ditto": 5.0,
+      "Drowzee": 10.0,
+      "Hoothoot": 6.7
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Goldenrod City": {
     "pokemon": []
@@ -230,7 +371,8 @@
       "Ditto",
       "Yanma",
       "Drowzee",
-      "Hoothoot"
+      "Hoothoot",
+      "Psyduck"
     ],
     "headbutt": [
       "Exeggcute",
@@ -238,6 +380,21 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Snubbull": 20.0,
+      "Pidgey": 20.0,
+      "Growlithe": 13.3,
+      "Abra": 10.0,
+      "Jigglypuff": 5.0,
+      "Ditto": 4.0,
+      "Yanma": 1.0,
+      "Drowzee": 10.0,
+      "Hoothoot": 10.0,
+      "Psyduck": 6.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "National Park": {
@@ -263,7 +420,23 @@
       "Butterfree",
       "Beedrill"
     ],
-    "notes": "Bug Catching Contest Tuesdays/Thursdays/Saturdays."
+    "notes": "Bug Catching Contest Tuesdays/Thursdays/Saturdays.",
+    "encounter_rates": {
+      "Nidoran♂": 20.0,
+      "Nidoran♀": 20.0,
+      "Ledyba": 6.7,
+      "Pidgey": 6.7,
+      "Caterpie": 3.3,
+      "Weedle": 3.3,
+      "Sunkern": 6.7,
+      "Psyduck": 10.0,
+      "Hoothoot": 13.3,
+      "Spinarak": 6.7,
+      "Venonat": 3.3
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Route 36": {
     "pokemon": [
@@ -281,6 +454,18 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Ledyba": 10.0,
+      "Pidgey": 36.7,
+      "Bellsprout": 20.0,
+      "Growlithe": 6.7,
+      "Spinarak": 10.0,
+      "Hoothoot": 15.0,
+      "Gastly": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 37": {
@@ -302,6 +487,21 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Ledyba": 10.0,
+      "Growlithe": 26.7,
+      "Pidgey": 25.0,
+      "Pidgeotto": 3.3,
+      "Ledian": 1.7,
+      "Spinarak": 10.0,
+      "Stantler": 13.3,
+      "Hoothoot": 6.7,
+      "Noctowl": 1.7,
+      "Ariados": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Ecruteak City": {
@@ -315,12 +515,29 @@
       "Raticate",
       "Weezing"
     ],
-    "notes": "Koffing/Magmar. Releases legendary beasts."
+    "notes": "Koffing/Magmar. Releases legendary beasts.",
+    "encounter_rates": {
+      "Rattata": 42.5,
+      "Koffing": 44.5,
+      "Zubat": 10.0,
+      "Raticate": 2.5,
+      "Weezing": 0.5
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Tin Tower": {
     "pokemon": [
       "Rattata",
       "Gastly"
+    ],
+    "encounter_rates": {
+      "Rattata": 73.3,
+      "Gastly": 26.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 38": {
@@ -340,6 +557,19 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Rattata": 20.0,
+      "Raticate": 30.0,
+      "Magnemite": 20.0,
+      "Pidgeotto": 6.7,
+      "Tauros": 3.3,
+      "Miltank": 3.3,
+      "Meowth": 13.3,
+      "Noctowl": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 39": {
@@ -359,6 +589,19 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Rattata": 20.0,
+      "Raticate": 30.0,
+      "Magnemite": 20.0,
+      "Pidgeotto": 6.7,
+      "Miltank": 3.3,
+      "Tauros": 3.3,
+      "Meowth": 13.3,
+      "Noctowl": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Olivine City": {
@@ -376,6 +619,15 @@
       "Zubat",
       "Seel",
       "Golbat"
+    ],
+    "encounter_rates": {
+      "Krabby": 46.7,
+      "Zubat": 30.0,
+      "Seel": 16.7,
+      "Golbat": 6.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Cianwood City": {
@@ -388,7 +640,16 @@
       "Wooper",
       "Quagsire"
     ],
-    "notes": "Grass area requires Surf to reach."
+    "notes": "Grass area requires Surf to reach.",
+    "encounter_rates": {
+      "Natu": 90.0,
+      "Smeargle": 6.7,
+      "Wooper": 1.7,
+      "Quagsire": 1.7
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Union Cave B2F": {
     "pokemon": [
@@ -399,7 +660,18 @@
       "Onix",
       "Quagsire"
     ],
-    "notes": "Requires Surf. Lapras appears Friday."
+    "notes": "Requires Surf. Lapras appears Friday.",
+    "encounter_rates": {
+      "Zubat": 43.3,
+      "Golbat": 30.0,
+      "Raticate": 10.0,
+      "Geodude": 5.0,
+      "Onix": 5.0,
+      "Quagsire": 6.7
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Route 42": {
     "pokemon": [
@@ -421,6 +693,20 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Ekans": 20.0,
+      "Spearow": 20.0,
+      "Rattata": 23.3,
+      "Raticate": 13.3,
+      "Arbok": 3.3,
+      "Fearow": 3.3,
+      "Zubat": 10.0,
+      "Golbat": 5.0,
+      "Marill": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Mt. Mortar": {
@@ -435,7 +721,21 @@
       "Graveler",
       "Machoke"
     ],
-    "notes": "Tyrogue from Karate King (one-time gift battle)."
+    "notes": "Tyrogue from Karate King (one-time gift battle).",
+    "encounter_rates": {
+      "Rattata": 15.0,
+      "Zubat": 24.2,
+      "Machop": 9.2,
+      "Golbat": 10.8,
+      "Geodude": 15.8,
+      "Raticate": 9.2,
+      "Marill": 3.3,
+      "Graveler": 7.5,
+      "Machoke": 5.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Route 43": {
     "pokemon": [
@@ -454,6 +754,19 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Sentret": 20.0,
+      "Pidgeotto": 20.0,
+      "Farfetch'd": 13.3,
+      "Furret": 10.0,
+      "Raticate": 11.7,
+      "Venonat": 13.3,
+      "Noctowl": 10.0,
+      "Venomoth": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Lake of Rage": {
@@ -484,6 +797,17 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Tangela": 30.0,
+      "Lickitung": 26.7,
+      "Bellsprout": 20.0,
+      "Weepinbell": 10.0,
+      "Poliwag": 10.0,
+      "Poliwhirl": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Ice Path": {
@@ -495,7 +819,18 @@
       "Jynx",
       "Sneasel"
     ],
-    "notes": "Swinub/Jynx available. Strength required."
+    "notes": "Swinub/Jynx available. Strength required.",
+    "encounter_rates": {
+      "Swinub": 26.7,
+      "Zubat": 30.0,
+      "Golbat": 25.8,
+      "Delibird": 13.3,
+      "Jynx": 2.8,
+      "Sneasel": 1.4
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Blackthorn City": {
     "pokemon": []
@@ -513,7 +848,19 @@
       "Golbat",
       "Wobbuffet"
     ],
-    "notes": "Blackthorn entrance. Requires Surf to reach from Violet side."
+    "notes": "Blackthorn entrance. Requires Surf to reach from Violet side.",
+    "encounter_rates": {
+      "Geodude": 30.0,
+      "Zubat": 30.0,
+      "Graveler": 20.0,
+      "Ursaring": 8.3,
+      "Teddiursa": 1.7,
+      "Golbat": 5.0,
+      "Wobbuffet": 5.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Route 45": {
     "pokemon": [
@@ -523,6 +870,17 @@
       "Donphan",
       "Phanpy",
       "Skarmory"
+    ],
+    "encounter_rates": {
+      "Geodude": 30.0,
+      "Graveler": 36.7,
+      "Gligar": 20.0,
+      "Donphan": 8.3,
+      "Phanpy": 1.7,
+      "Skarmory": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 27": {
@@ -541,6 +899,18 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Doduo": 26.7,
+      "Arbok": 20.0,
+      "Raticate": 20.0,
+      "Ponyta": 3.3,
+      "Dodrio": 3.3,
+      "Quagsire": 13.3,
+      "Noctowl": 13.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Tohjo Falls": {
@@ -550,7 +920,14 @@
       "Golbat",
       "Slowpoke",
       "Rattata"
-    ]
+    ],
+    "encounter_rates": {
+      "Zubat": 30.0,
+      "Raticate": 30.0,
+      "Golbat": 20.0,
+      "Slowpoke": 15.0,
+      "Rattata": 5.0
+    }
   },
   "Route 26": {
     "pokemon": [
@@ -568,6 +945,18 @@
       "Ledyba",
       "Spinarak",
       "Pineco"
+    ],
+    "encounter_rates": {
+      "Doduo": 23.3,
+      "Sandslash": 20.0,
+      "Ponyta": 13.3,
+      "Raticate": 20.0,
+      "Arbok": 3.3,
+      "Noctowl": 16.7,
+      "Quagsire": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Victory Road": {
@@ -578,6 +967,17 @@
       "Golbat",
       "Sandslash",
       "Rhydon"
+    ],
+    "encounter_rates": {
+      "Graveler": 36.7,
+      "Rhyhorn": 20.0,
+      "Onix": 20.0,
+      "Golbat": 16.7,
+      "Sandslash": 3.3,
+      "Rhydon": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Vermillion City": {
@@ -592,7 +992,22 @@
       "Jigglypuff",
       "Granbull",
       "Meowth",
-      "Drowzee"
+      "Drowzee",
+      "Psyduck"
+    ],
+    "encounter_rates": {
+      "Rattata": 20.0,
+      "Snubbull": 20.0,
+      "Magnemite": 20.0,
+      "Raticate": 8.3,
+      "Jigglypuff": 5.0,
+      "Granbull": 3.3,
+      "Meowth": 10.0,
+      "Drowzee": 10.0,
+      "Psyduck": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 5": {
@@ -605,6 +1020,19 @@
       "Hoothoot",
       "Meowth",
       "Noctowl"
+    ],
+    "encounter_rates": {
+      "Pidgey": 20.0,
+      "Snubbull": 20.0,
+      "Pidgeotto": 13.3,
+      "Abra": 15.0,
+      "Jigglypuff": 5.0,
+      "Hoothoot": 10.0,
+      "Meowth": 10.0,
+      "Noctowl": 6.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 7": {
@@ -619,6 +1047,21 @@
       "Murkrow",
       "Houndour",
       "Persian"
+    ],
+    "encounter_rates": {
+      "Rattata": 20.0,
+      "Spearow": 20.0,
+      "Snubbull": 13.3,
+      "Raticate": 6.7,
+      "Jigglypuff": 5.0,
+      "Abra": 5.0,
+      "Meowth": 10.0,
+      "Murkrow": 10.0,
+      "Houndour": 6.7,
+      "Persian": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 8": {
@@ -632,6 +1075,20 @@
       "Meowth",
       "Noctowl",
       "Haunter"
+    ],
+    "encounter_rates": {
+      "Snubbull": 20.0,
+      "Pidgeotto": 20.0,
+      "Abra": 20.0,
+      "Growlithe": 6.7,
+      "Jigglypuff": 5.0,
+      "Kadabra": 5.0,
+      "Meowth": 10.0,
+      "Noctowl": 10.0,
+      "Haunter": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 10": {
@@ -645,6 +1102,20 @@
       "Venonat",
       "Venomoth",
       "Zubat"
+    ],
+    "encounter_rates": {
+      "Spearow": 20.0,
+      "Voltorb": 30.0,
+      "Raticate": 20.0,
+      "Fearow": 6.7,
+      "Marowak": 3.3,
+      "Electabuzz": 5.0,
+      "Venonat": 10.0,
+      "Venomoth": 3.3,
+      "Zubat": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Rock Tunnel": {
@@ -659,6 +1130,21 @@
       "Onix",
       "Kangaskhan",
       "Golbat"
+    ],
+    "encounter_rates": {
+      "Cubone": 20.0,
+      "Geodude": 33.3,
+      "Machop": 6.7,
+      "Zubat": 20.0,
+      "Machoke": 1.7,
+      "Marowak": 3.3,
+      "Haunter": 2.5,
+      "Onix": 10.0,
+      "Kangaskhan": 1.7,
+      "Golbat": 0.8
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 9": {
@@ -671,6 +1157,19 @@
       "Venonat",
       "Venomoth",
       "Zubat"
+    ],
+    "encounter_rates": {
+      "Rattata": 30.0,
+      "Spearow": 20.0,
+      "Raticate": 21.7,
+      "Fearow": 10.0,
+      "Marowak": 3.3,
+      "Venonat": 10.0,
+      "Venomoth": 3.3,
+      "Zubat": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Cerulean City": {
@@ -687,6 +1186,20 @@
       "Venonat",
       "Oddish",
       "Gloom"
+    ],
+    "encounter_rates": {
+      "Caterpie": 36.7,
+      "Metapod": 6.7,
+      "Abra": 10.0,
+      "Bellsprout": 5.0,
+      "Butterfree": 3.3,
+      "Sunkern": 10.0,
+      "Venonat": 10.0,
+      "Oddish": 16.7,
+      "Gloom": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 25": {
@@ -701,6 +1214,21 @@
       "Hoothoot",
       "Venonat",
       "Noctowl"
+    ],
+    "encounter_rates": {
+      "Caterpie": 20.0,
+      "Pidgey": 20.0,
+      "Pidgeotto": 13.3,
+      "Metapod": 6.7,
+      "Bellsprout": 5.0,
+      "Butterfree": 3.3,
+      "Oddish": 10.0,
+      "Hoothoot": 10.0,
+      "Venonat": 6.7,
+      "Noctowl": 5.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 4": {
@@ -713,6 +1241,19 @@
       "Sandshrew",
       "Zubat",
       "Clefairy"
+    ],
+    "encounter_rates": {
+      "Spearow": 20.0,
+      "Rattata": 41.7,
+      "Ekans": 13.3,
+      "Raticate": 13.3,
+      "Arbok": 3.3,
+      "Sandshrew": 3.3,
+      "Zubat": 3.3,
+      "Clefairy": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 16": {
@@ -722,6 +1263,16 @@
       "Muk",
       "Slugma",
       "Murkrow"
+    ],
+    "encounter_rates": {
+      "Grimer": 60.0,
+      "Fearow": 28.3,
+      "Muk": 5.0,
+      "Slugma": 1.7,
+      "Murkrow": 5.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 17": {
@@ -730,6 +1281,15 @@
       "Grimer",
       "Muk",
       "Slugma"
+    ],
+    "encounter_rates": {
+      "Fearow": 26.7,
+      "Grimer": 56.7,
+      "Muk": 5.0,
+      "Slugma": 11.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 18": {
@@ -738,6 +1298,15 @@
       "Fearow",
       "Muk",
       "Slugma"
+    ],
+    "encounter_rates": {
+      "Grimer": 65.0,
+      "Fearow": 28.3,
+      "Muk": 5.0,
+      "Slugma": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Fuschia City": {
@@ -754,6 +1323,20 @@
       "Quagsire",
       "Noctowl",
       "Venomoth"
+    ],
+    "encounter_rates": {
+      "Nidorino": 20.0,
+      "Nidorina": 20.0,
+      "Pidgeotto": 13.3,
+      "Hoppip": 12.7,
+      "Chansey": 1.0,
+      "Venonat": 10.0,
+      "Quagsire": 13.0,
+      "Noctowl": 6.7,
+      "Venomoth": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 14": {
@@ -768,6 +1351,21 @@
       "Quagsire",
       "Noctowl",
       "Venomoth"
+    ],
+    "encounter_rates": {
+      "Nidorino": 20.0,
+      "Nidorina": 20.0,
+      "Pidgeotto": 13.3,
+      "Hoppip": 6.7,
+      "Skiploom": 6.0,
+      "Chansey": 1.0,
+      "Venonat": 10.0,
+      "Quagsire": 13.0,
+      "Noctowl": 6.7,
+      "Venomoth": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 13": {
@@ -781,6 +1379,20 @@
       "Quagsire",
       "Noctowl",
       "Venomoth"
+    ],
+    "encounter_rates": {
+      "Nidorino": 20.0,
+      "Nidorina": 20.0,
+      "Pidgeotto": 13.3,
+      "Hoppip": 12.7,
+      "Chansey": 1.0,
+      "Venonat": 10.0,
+      "Quagsire": 13.0,
+      "Noctowl": 6.7,
+      "Venomoth": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 12": {
@@ -799,13 +1411,31 @@
       "Meowth",
       "Noctowl",
       "Hypno"
+    ],
+    "encounter_rates": {
+      "Hoppip": 23.3,
+      "Raticate": 21.7,
+      "Magnemite": 20.0,
+      "Pidgeotto": 6.7,
+      "Rattata": 3.3,
+      "Drowzee": 10.0,
+      "Meowth": 10.0,
+      "Noctowl": 3.3,
+      "Hypno": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Diglett's Cave": {
     "pokemon": [
       "Diglett",
       "Dugtrio"
-    ]
+    ],
+    "encounter_rates": {
+      "Diglett": 90.0,
+      "Dugtrio": 10.0
+    }
   },
   "Route 2": {
     "pokemon": [
@@ -820,6 +1450,22 @@
       "Spinarak",
       "Noctowl",
       "Ariados"
+    ],
+    "encounter_rates": {
+      "Caterpie": 20.0,
+      "Ledyba": 10.0,
+      "Pidgey": 23.3,
+      "Butterfree": 6.7,
+      "Ledian": 1.7,
+      "Pikachu": 3.3,
+      "Pidgeotto": 1.7,
+      "Hoothoot": 16.7,
+      "Spinarak": 10.0,
+      "Noctowl": 5.0,
+      "Ariados": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Pewter City": {
@@ -835,6 +1481,19 @@
       "Sandshrew",
       "Zubat",
       "Clefairy"
+    ],
+    "encounter_rates": {
+      "Spearow": 20.0,
+      "Rattata": 41.7,
+      "Ekans": 13.3,
+      "Raticate": 13.3,
+      "Arbok": 3.3,
+      "Sandshrew": 3.3,
+      "Zubat": 3.3,
+      "Clefairy": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Mt. Moon": {
@@ -844,6 +1503,16 @@
       "Sandshrew",
       "Paras",
       "Clefairy"
+    ],
+    "encounter_rates": {
+      "Zubat": 30.0,
+      "Geodude": 35.0,
+      "Sandshrew": 13.3,
+      "Paras": 10.0,
+      "Clefairy": 11.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Viridian City": {
@@ -857,6 +1526,17 @@
       "Furret",
       "Hoothoot",
       "Raticate"
+    ],
+    "encounter_rates": {
+      "Pidgey": 30.0,
+      "Rattata": 36.7,
+      "Sentret": 13.3,
+      "Furret": 3.3,
+      "Hoothoot": 15.0,
+      "Raticate": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Pallet Town": {
@@ -868,6 +1548,15 @@
       "Rattata",
       "Raticate",
       "Mr. Mime"
+    ],
+    "encounter_rates": {
+      "Tangela": 53.3,
+      "Rattata": 30.0,
+      "Raticate": 10.0,
+      "Mr. Mime": 6.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Cinnabar Island": {
@@ -887,6 +1576,17 @@
       "Ponyta",
       "Fearow",
       "Poliwag"
+    ],
+    "encounter_rates": {
+      "Rattata": 40.0,
+      "Spearow": 33.3,
+      "Doduo": 6.7,
+      "Ponyta": 3.3,
+      "Fearow": 3.3,
+      "Poliwag": 13.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 28": {
@@ -899,6 +1599,19 @@
       "Dodrio",
       "Poliwhirl",
       "Golbat"
+    ],
+    "encounter_rates": {
+      "Tangela": 30.0,
+      "Ponyta": 20.0,
+      "Arbok": 10.0,
+      "Rapidash": 10.0,
+      "Doduo": 3.3,
+      "Dodrio": 3.3,
+      "Poliwhirl": 13.3,
+      "Golbat": 10.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Mt. Silver": {
@@ -914,6 +1627,22 @@
       "Parasect",
       "Misdreavus",
       "Pupitar"
+    ],
+    "encounter_rates": {
+      "Graveler": 12.5,
+      "Ursaring": 10.0,
+      "Onix": 12.5,
+      "Magmar": 1.7,
+      "Golbat": 40.0,
+      "Larvitar": 3.2,
+      "Golduck": 3.3,
+      "Machoke": 5.0,
+      "Parasect": 8.8,
+      "Misdreavus": 2.9,
+      "Pupitar": 0.2
+    },
+    "rates_vary": [
+      "wild"
     ]
   }
 }

@@ -285,17 +285,20 @@ def _method_pools(route, gifts):
     handled = {g["species"] for g in gifts if g["area"] == route}
     pools = []
 
-    def add(method, species, rates):
+    def add(method, species, rates, vary=()):
         species = [sp for sp in species if sp not in handled]
         if species:
-            pools.append({"method": method, "species": species, "rates": rates or {}})
+            pools.append({"method": method, "species": species, "rates": rates or {},
+                          "rates_vary": method in vary})
 
     method = enc.get("method", "wild")
     if not enc.get("gift") and (method == "wild" or not _version_lists(water, method)):
-        add(method, _version_lists(enc, "wild"), enc.get("encounter_rates"))
+        add(method, _version_lists(enc, "wild"), enc.get("encounter_rates"),
+            [method] if enc.get("rates_vary") else ())
     add("headbutt", enc.get("headbutt", []), None)
     for method in WATER_METHODS:
-        add(method, _version_lists(water, method), water.get(f"{method}_rates"))
+        add(method, _version_lists(water, method), water.get(f"{method}_rates"),
+            water.get("rates_vary", []))
     return pools
 
 
@@ -392,6 +395,7 @@ def _describe(option, pools, now):
         "method": option["method"], "label": _label(option),
         "available": option["stage"] <= now, "unlocks_before": _boss_at(option["stage"]),
         "rates_known": option["rates_known"], "choice": option["choice"],
+        "rates_vary": option.get("rates_vary", False),
         "expected": round(pools.value(option), 1) if reached else None, "species": rows,
         "note": option.get("note", ""), "location": option.get("location", ""),
     }
@@ -606,6 +610,7 @@ def _collect_areas(gifts, stage_of, item_stage, used):
         areas[route] = [{
             **table, "choice": False,
             "rates_known": all(sp in table["rates"] for sp in table["species"]),
+            "rates_vary": table["rates_vary"],
             "stage": _method_stage(route, table["method"], route_stage[route],
                                    item_stage, stage_of),
         } for table in tables]

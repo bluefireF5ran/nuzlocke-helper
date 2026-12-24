@@ -9,28 +9,49 @@
   "Altering Cave": {
     "pokemon": [
       "Zubat"
-    ]
+    ],
+    "encounter_rates": {
+      "Zubat": 100.0
+    }
   },
   "Artisan Cave": {
     "pokemon": [
       "Smeargle"
-    ]
+    ],
+    "encounter_rates": {
+      "Smeargle": 100.0
+    }
   },
   "Cave of Origin": {
     "pokemon": [
       "Zubat",
       "Golbat",
-      "Sableye",
-      "Mawile"
+      "Sableye"
     ],
-    "static": ["Kyogre", "Groudon"]
+    "static": [
+      "Kyogre",
+      "Groudon"
+    ],
+    "encounter_rates": {
+      "Zubat": 66.0,
+      "Golbat": 10.0,
+      "Sableye": 24.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Desert Underpass": {
     "pokemon": [
       "Ditto",
       "Whismur",
       "Loudred"
-    ]
+    ],
+    "encounter_rates": {
+      "Ditto": 50.0,
+      "Whismur": 34.0,
+      "Loudred": 16.0
+    }
   },
   "Dewford Town": {
     "pokemon": []
@@ -46,7 +67,15 @@
       "Slugma",
       "Numel",
       "Torkoal"
-    ]
+    ],
+    "encounter_rates": {
+      "Machop": 15.0,
+      "Grimer": 2.0,
+      "Koffing": 25.0,
+      "Slugma": 10.0,
+      "Numel": 30.0,
+      "Torkoal": 18.0
+    }
   },
   "Fortree City": {
     "pokemon": []
@@ -59,6 +88,17 @@
       "Makuhita",
       "Sableye",
       "Aron"
+    ],
+    "encounter_rates": {
+      "Zubat": 30.0,
+      "Abra": 10.0,
+      "Geodude": 2.5,
+      "Makuhita": 27.5,
+      "Sableye": 7.5,
+      "Aron": 22.5
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Jagged Pass": {
@@ -66,7 +106,12 @@
       "Machop",
       "Numel",
       "Spoink"
-    ]
+    ],
+    "encounter_rates": {
+      "Machop": 25.0,
+      "Numel": 55.0,
+      "Spoink": 20.0
+    }
   },
   "Lavaridge Town": {
     "pokemon": [],
@@ -91,6 +136,15 @@
       "Golbat",
       "Solrock",
       "Bagon"
+    ],
+    "encounter_rates": {
+      "Zubat": 16.0,
+      "Golbat": 49.0,
+      "Solrock": 30.0,
+      "Bagon": 5.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Mirage Island": {
@@ -102,7 +156,11 @@
     "pokemon": [
       "Sandshrew",
       "Trapinch"
-    ]
+    ],
+    "encounter_rates": {
+      "Sandshrew": 50.0,
+      "Trapinch": 50.0
+    }
   },
   "Mossdeep City": {
     "pokemon": [],
@@ -117,6 +175,16 @@
       "Shuppet",
       "Duskull",
       "Chimecho"
+    ],
+    "encounter_rates": {
+      "Vulpix": 3.8,
+      "Wingull": 1.2,
+      "Shuppet": 89.4,
+      "Duskull": 5.4,
+      "Chimecho": 0.2
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "New Mauville": {
@@ -125,6 +193,15 @@
       "Magneton",
       "Voltorb",
       "Electrode"
+    ],
+    "encounter_rates": {
+      "Magnemite": 49.5,
+      "Magneton": 0.5,
+      "Voltorb": 49.5,
+      "Electrode": 0.5
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Pacifidlog Town": {
@@ -144,14 +221,28 @@
       "Taillow",
       "Shroomish",
       "Slakoth"
-    ]
+    ],
+    "encounter_rates": {
+      "Poochyena": 30.0,
+      "Wurmple": 25.0,
+      "Silcoon": 10.0,
+      "Cascoon": 10.0,
+      "Taillow": 5.0,
+      "Shroomish": 15.0,
+      "Slakoth": 5.0
+    }
   },
   "Route 101": {
     "pokemon": [
       "Poochyena",
       "Zigzagoon",
       "Wurmple"
-    ]
+    ],
+    "encounter_rates": {
+      "Poochyena": 45.0,
+      "Zigzagoon": 10.0,
+      "Wurmple": 45.0
+    }
   },
   "Route 102": {
     "pokemon": [
@@ -161,14 +252,27 @@
       "Lotad",
       "Seedot",
       "Ralts"
-    ]
+    ],
+    "encounter_rates": {
+      "Poochyena": 30.0,
+      "Zigzagoon": 15.0,
+      "Wurmple": 30.0,
+      "Lotad": 20.0,
+      "Seedot": 1.0,
+      "Ralts": 4.0
+    }
   },
   "Route 103": {
     "pokemon": [
       "Poochyena",
       "Zigzagoon",
       "Wingull"
-    ]
+    ],
+    "encounter_rates": {
+      "Poochyena": 60.0,
+      "Zigzagoon": 20.0,
+      "Wingull": 20.0
+    }
   },
   "Route 104": {
     "pokemon": [
@@ -177,11 +281,20 @@
       "Wurmple",
       "Taillow",
       "Wingull"
-    ]
+    ],
+    "encounter_rates": {
+      "Marill": 20.0,
+      "Poochyena": 40.0,
+      "Wurmple": 20.0,
+      "Taillow": 10.0,
+      "Wingull": 10.0
+    }
   },
   "Route 105": {
     "pokemon": [],
-    "static": ["Regice"]
+    "static": [
+      "Regice"
+    ]
   },
   "Route 106": {
     "pokemon": []
@@ -204,7 +317,16 @@
       "Plusle",
       "Minun",
       "Gulpin"
-    ]
+    ],
+    "encounter_rates": {
+      "Oddish": 10.0,
+      "Poochyena": 20.0,
+      "Wingull": 8.0,
+      "Electrike": 30.0,
+      "Plusle": 2.0,
+      "Minun": 15.0,
+      "Gulpin": 15.0
+    }
   },
   "Route 111": {
     "pokemon": [
@@ -213,20 +335,37 @@
       "Cacnea",
       "Baltoy"
     ],
-    "static": ["Regirock"]
+    "static": [
+      "Regirock"
+    ],
+    "encounter_rates": {
+      "Sandshrew": 35.0,
+      "Trapinch": 35.0,
+      "Cacnea": 6.0,
+      "Baltoy": 24.0
+    }
   },
   "Route 112": {
     "pokemon": [
       "Marill",
       "Numel"
-    ]
+    ],
+    "encounter_rates": {
+      "Marill": 25.0,
+      "Numel": 75.0
+    }
   },
   "Route 113": {
     "pokemon": [
       "Slugma",
       "Skarmory",
       "Spinda"
-    ]
+    ],
+    "encounter_rates": {
+      "Slugma": 25.0,
+      "Skarmory": 5.0,
+      "Spinda": 70.0
+    }
   },
   "Route 114": {
     "pokemon": [
@@ -235,7 +374,14 @@
       "Nuzleaf",
       "Swablu",
       "Seviper"
-    ]
+    ],
+    "encounter_rates": {
+      "Lotad": 30.0,
+      "Lombre": 20.0,
+      "Nuzleaf": 1.0,
+      "Swablu": 40.0,
+      "Seviper": 9.0
+    }
   },
   "Route 115": {
     "pokemon": [
@@ -244,7 +390,14 @@
       "Swellow",
       "Wingull",
       "Swablu"
-    ]
+    ],
+    "encounter_rates": {
+      "Jigglypuff": 10.0,
+      "Taillow": 40.0,
+      "Swellow": 10.0,
+      "Wingull": 10.0,
+      "Swablu": 30.0
+    }
   },
   "Route 116": {
     "pokemon": [
@@ -254,7 +407,15 @@
       "Nincada",
       "Whismur",
       "Skitty"
-    ]
+    ],
+    "encounter_rates": {
+      "Abra": 10.0,
+      "Poochyena": 28.0,
+      "Taillow": 20.0,
+      "Nincada": 20.0,
+      "Whismur": 20.0,
+      "Skitty": 2.0
+    }
   },
   "Route 117": {
     "pokemon": [
@@ -264,7 +425,15 @@
       "Seedot",
       "Volbeat",
       "Illumise"
-    ]
+    ],
+    "encounter_rates": {
+      "Oddish": 40.0,
+      "Marill": 10.0,
+      "Poochyena": 30.0,
+      "Seedot": 1.0,
+      "Volbeat": 1.0,
+      "Illumise": 18.0
+    }
   },
   "Route 118": {
     "pokemon": [
@@ -274,7 +443,15 @@
       "Electrike",
       "Manectric",
       "Kecleon"
-    ]
+    ],
+    "encounter_rates": {
+      "Zigzagoon": 30.0,
+      "Linoone": 10.0,
+      "Wingull": 19.0,
+      "Electrike": 30.0,
+      "Manectric": 10.0,
+      "Kecleon": 1.0
+    }
   },
   "Route 119": {
     "pokemon": [
@@ -286,7 +463,14 @@
     ],
     "static": [
       "Castform"
-    ]
+    ],
+    "encounter_rates": {
+      "Oddish": 30.0,
+      "Zigzagoon": 30.0,
+      "Linoone": 30.0,
+      "Kecleon": 1.0,
+      "Tropius": 9.0
+    }
   },
   "Route 120": {
     "pokemon": [
@@ -298,7 +482,18 @@
       "Kecleon",
       "Absol"
     ],
-    "static": ["Registeel"]
+    "static": [
+      "Registeel"
+    ],
+    "encounter_rates": {
+      "Oddish": 25.0,
+      "Marill": 15.0,
+      "Poochyena": 20.0,
+      "Mightyena": 30.0,
+      "Seedot": 1.0,
+      "Kecleon": 1.0,
+      "Absol": 8.0
+    }
   },
   "Route 121": {
     "pokemon": [
@@ -309,7 +504,16 @@
       "Wingull",
       "Kecleon",
       "Shuppet"
-    ]
+    ],
+    "encounter_rates": {
+      "Oddish": 15.0,
+      "Gloom": 5.0,
+      "Poochyena": 20.0,
+      "Mightyena": 20.0,
+      "Wingull": 9.0,
+      "Kecleon": 1.0,
+      "Shuppet": 30.0
+    }
   },
   "Route 122": {
     "pokemon": []
@@ -323,7 +527,16 @@
       "Wingull",
       "Kecleon",
       "Shuppet"
-    ]
+    ],
+    "encounter_rates": {
+      "Oddish": 15.0,
+      "Gloom": 5.0,
+      "Poochyena": 20.0,
+      "Mightyena": 20.0,
+      "Wingull": 9.0,
+      "Kecleon": 1.0,
+      "Shuppet": 30.0
+    }
   },
   "Route 124": {
     "pokemon": [
@@ -354,7 +567,10 @@
   "Route 130": {
     "pokemon": [
       "Wynaut"
-    ]
+    ],
+    "encounter_rates": {
+      "Wynaut": 100.0
+    }
   },
   "Route 131": {
     "pokemon": []
@@ -378,7 +594,10 @@
   "Rusturf Tunnel": {
     "pokemon": [
       "Whismur"
-    ]
+    ],
+    "encounter_rates": {
+      "Whismur": 100.0
+    }
   },
   "Safari Zone": {
     "pokemon": [
@@ -408,13 +627,48 @@
       "Phanpy",
       "Stantler",
       "Miltank"
+    ],
+    "encounter_rates": {
+      "Pikachu": 1.7,
+      "Oddish": 23.3,
+      "Gloom": 6.7,
+      "Doduo": 5.8,
+      "Dodrio": 0.8,
+      "Rhyhorn": 5.0,
+      "Pinsir": 0.8,
+      "Hoothoot": 1.7,
+      "Ledyba": 1.7,
+      "Spinarak": 1.7,
+      "Natu": 5.8,
+      "Xatu": 0.8,
+      "Mareep": 5.0,
+      "Aipom": 6.7,
+      "Sunkern": 6.7,
+      "Wobbuffet": 3.3,
+      "Girafarig": 6.7,
+      "Pineco": 0.8,
+      "Gligar": 0.8,
+      "Snubbull": 0.8,
+      "Heracross": 0.8,
+      "Teddiursa": 5.0,
+      "Houndour": 0.8,
+      "Phanpy": 5.0,
+      "Stantler": 0.8,
+      "Miltank": 0.8
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Seafloor Cavern": {
     "pokemon": [
       "Zubat",
       "Golbat"
-    ]
+    ],
+    "encounter_rates": {
+      "Zubat": 90.0,
+      "Golbat": 10.0
+    }
   },
   "Shoal Cave": {
     "pokemon": [
@@ -422,6 +676,15 @@
       "Golbat",
       "Snorunt",
       "Spheal"
+    ],
+    "encounter_rates": {
+      "Zubat": 44.0,
+      "Golbat": 5.0,
+      "Snorunt": 2.0,
+      "Spheal": 49.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Sky Pillar": {
@@ -432,7 +695,19 @@
       "Claydol",
       "Banette"
     ],
-    "static": ["Rayquaza"]
+    "static": [
+      "Rayquaza"
+    ],
+    "encounter_rates": {
+      "Golbat": 30.0,
+      "Sableye": 30.0,
+      "Altaria": 2.0,
+      "Claydol": 23.0,
+      "Banette": 15.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Slateport City": {
     "pokemon": []
@@ -451,9 +726,13 @@
     "pokemon": [
       "Geodude",
       "Graveler",
-      "Electrode",
       "Torkoal"
-    ]
+    ],
+    "encounter_rates": {
+      "Geodude": 55.0,
+      "Graveler": 15.0,
+      "Torkoal": 30.0
+    }
   },
   "Victory Road": {
     "pokemon": [
@@ -467,6 +746,21 @@
       "Mawile",
       "Aron",
       "Lairon"
+    ],
+    "encounter_rates": {
+      "Zubat": 3.3,
+      "Golbat": 31.7,
+      "Whismur": 1.7,
+      "Loudred": 3.3,
+      "Makuhita": 3.3,
+      "Hariyama": 20.0,
+      "Sableye": 11.7,
+      "Mawile": 3.3,
+      "Aron": 1.7,
+      "Lairon": 20.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   }
 }

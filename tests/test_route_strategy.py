@@ -150,7 +150,7 @@ def test_areas_from_data(game, load_game):
         names = [sp for o in options if o["choice"] for sp in o["species"]]
         assert len(names) == len(set(names))
     wild = [o for opts in areas.values() for o in opts if o["method"] == "wild"]
-    assert any(o["rates_known"] for o in wild) == (game == "frlg")
+    assert sum(o["rates_known"] for o in wild) > 0.8 * len(wild)  # a few entries only list water mons
 
 
 def test_gift_details(load_game):
@@ -186,7 +186,7 @@ def test_plan(game, mons, load_game, make_mon):
     assert skipped not in {r["route"] for r in plan["queue"]}
     assert any(r["expected"] > 0 for r in plan["queue"])
     assert all(r["reasons"] for r in plan["queue"] if r["advice"] != "locked")
-    assert bool([n for n in plan["notes"] if "no rates" in n]) == (game != "frlg")
+    assert bool([n for n in plan["notes"] if "no rates" in n]) == (game == "crystal")  # headbutt
     last = rs.plan_routes({"party": party, "pc": []}, {}, list(BOSSES)[-1])
     assert len(last["bosses"]) == 1
 

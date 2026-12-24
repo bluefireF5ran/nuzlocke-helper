@@ -10,6 +10,9 @@ produces the two JSON files the Nuzlocke Helper app uses:
 Manual overlay data (static encounters, gifts, notes, method flags)
 is preserved from a separate overlay file.
 
+The percentages written here count slots as if all were equally likely. Run
+scripts/update_encounter_rates.py afterwards: it writes the real ones.
+
 Usage:
     python scripts/generate_encounters_from_decompile.py
 """

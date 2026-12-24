@@ -4,11 +4,11 @@
       "Pidgey",
       "Rattata"
     ],
+    "notes": "Both common. Rattata Guts is serviceable early.",
     "encounter_rates": {
-      "Pidgey": 50,
-      "Rattata": 50
-    },
-    "notes": "Both common. Rattata Guts is serviceable early."
+      "Pidgey": 50.0,
+      "Rattata": 50.0
+    }
   },
   "Route 22": {
     "pokemon": [
@@ -16,12 +16,12 @@
       "Rattata",
       "Spearow"
     ],
+    "notes": "Mankey solves Brock. Spearow for early offense.",
     "encounter_rates": {
-      "Mankey": 42,
-      "Rattata": 42,
-      "Spearow": 17
-    },
-    "notes": "Mankey solves Brock. Spearow for early offense."
+      "Mankey": 45.0,
+      "Rattata": 45.0,
+      "Spearow": 10.0
+    }
   },
   "Route 2": {
     "pokemon": [
@@ -30,13 +30,13 @@
       "Rattata",
       "Weedle"
     ],
+    "notes": "Caterpie→Butterfree w/ Compound Eyes Sleep Powder. Weedle→Beedrill for Poison.",
     "encounter_rates": {
-      "Caterpie": 17,
-      "Pidgey": 33,
-      "Rattata": 33,
-      "Weedle": 17
-    },
-    "notes": "Caterpie→Butterfree w/ Compound Eyes Sleep Powder. Weedle→Beedrill for Poison."
+      "Caterpie": 5.0,
+      "Pidgey": 45.0,
+      "Rattata": 45.0,
+      "Weedle": 5.0
+    }
   },
   "Viridian Forest": {
     "pokemon": [
@@ -46,14 +46,14 @@
       "Pikachu",
       "Weedle"
     ],
+    "notes": "Pikachu is rare (5%) but great for Misty. Butterfree strong through mid-game.",
     "encounter_rates": {
-      "Caterpie": 25,
-      "Kakuna": 25,
-      "Metapod": 8,
-      "Pikachu": 17,
-      "Weedle": 25
-    },
-    "notes": "Pikachu is rare (5%) but great for Misty. Butterfree strong through mid-game."
+      "Caterpie": 40.0,
+      "Kakuna": 10.0,
+      "Metapod": 5.0,
+      "Pikachu": 5.0,
+      "Weedle": 40.0
+    }
   },
   "Route 3": {
     "pokemon": [
@@ -64,15 +64,15 @@
       "Pidgey",
       "Spearow"
     ],
+    "notes": "Last easy Nidoran route. Jigglypuff has decent bulk.",
     "encounter_rates": {
-      "Jigglypuff": 25,
-      "Mankey": 8,
-      "Nidoran F": 8,
-      "Nidoran M": 17,
-      "Pidgey": 17,
-      "Spearow": 25
-    },
-    "notes": "Last easy Nidoran route. Jigglypuff has decent bulk."
+      "Jigglypuff": 10.0,
+      "Mankey": 10.0,
+      "Nidoran F": 1.0,
+      "Nidoran M": 14.0,
+      "Pidgey": 30.0,
+      "Spearow": 35.0
+    }
   },
   "Mt. Moon": {
     "pokemon": [
@@ -81,13 +81,16 @@
       "Paras",
       "Zubat"
     ],
+    "notes": "Geodude walls Misty's physical moves. Paras learns Spore later. Clefairy rare but versatile.",
     "encounter_rates": {
-      "Clefairy": 25,
-      "Geodude": 42,
-      "Paras": 125,
-      "Zubat": 108
+      "Clefairy": 2.3,
+      "Geodude": 18.3,
+      "Paras": 40.0,
+      "Zubat": 39.3
     },
-    "notes": "Geodude walls Misty's physical moves. Paras learns Spore later. Clefairy rare but versatile."
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Route 4": {
     "pokemon": [
@@ -101,14 +104,14 @@
     "lg_only": [
       "Sandshrew"
     ],
+    "notes": "Sandshrew (LG) is a solid Ground type for Surge.",
     "encounter_rates": {
-      "Mankey": 17,
-      "Rattata": 25,
-      "Spearow": 25,
-      "Ekans": 33,
-      "Sandshrew": 33
-    },
-    "notes": "Sandshrew (LG) is a solid Ground type for Surge."
+      "Mankey": 5.0,
+      "Rattata": 35.0,
+      "Spearow": 35.0,
+      "Ekans": 25.0,
+      "Sandshrew": 25.0
+    }
   },
   "Route 24": {
     "pokemon": [
@@ -125,17 +128,17 @@
     "lg_only": [
       "Bellsprout"
     ],
+    "notes": "Abra→Kadabra is one of the best mons in-game. Oddish/Bellsprout help for Misty.",
     "encounter_rates": {
-      "Abra": 25,
-      "Caterpie": 8,
-      "Kakuna": 8,
-      "Metapod": 8,
-      "Pidgey": 17,
-      "Weedle": 8,
-      "Oddish": 25,
-      "Bellsprout": 25
-    },
-    "notes": "Abra→Kadabra is one of the best mons in-game. Oddish/Bellsprout help for Misty."
+      "Abra": 15.0,
+      "Caterpie": 20.0,
+      "Kakuna": 4.0,
+      "Metapod": 1.0,
+      "Pidgey": 15.0,
+      "Weedle": 20.0,
+      "Oddish": 25.0,
+      "Bellsprout": 25.0
+    }
   },
   "Route 25": {
     "pokemon": [
@@ -152,17 +155,17 @@
     "lg_only": [
       "Bellsprout"
     ],
+    "notes": "Second chance at Abra. Similar pool to Rt.24.",
     "encounter_rates": {
-      "Abra": 25,
-      "Caterpie": 8,
-      "Kakuna": 8,
-      "Metapod": 8,
-      "Pidgey": 17,
-      "Weedle": 8,
-      "Oddish": 25,
-      "Bellsprout": 25
-    },
-    "notes": "Second chance at Abra. Similar pool to Rt.24."
+      "Abra": 15.0,
+      "Caterpie": 20.0,
+      "Kakuna": 4.0,
+      "Metapod": 1.0,
+      "Pidgey": 15.0,
+      "Weedle": 20.0,
+      "Oddish": 25.0,
+      "Bellsprout": 25.0
+    }
   },
   "Route 5": {
     "pokemon": [
@@ -175,13 +178,13 @@
     "lg_only": [
       "Bellsprout"
     ],
+    "notes": "Oddish (FR) / Bellsprout (LG) for Grass coverage. Meowth Pay Day for money.",
     "encounter_rates": {
-      "Meowth": 33,
-      "Pidgey": 42,
-      "Oddish": 25,
-      "Bellsprout": 25
-    },
-    "notes": "Oddish (FR) / Bellsprout (LG) for Grass coverage. Meowth Pay Day for money."
+      "Meowth": 35.0,
+      "Pidgey": 40.0,
+      "Oddish": 25.0,
+      "Bellsprout": 25.0
+    }
   },
   "Route 6": {
     "pokemon": [
@@ -194,24 +197,24 @@
     "lg_only": [
       "Bellsprout"
     ],
+    "notes": "Same pool as Rt.5. Oddish (FR) / Bellsprout (LG).",
     "encounter_rates": {
-      "Meowth": 33,
-      "Pidgey": 42,
-      "Oddish": 25,
-      "Bellsprout": 25
-    },
-    "notes": "Same pool as Rt.5. Oddish (FR) / Bellsprout (LG)."
+      "Meowth": 35.0,
+      "Pidgey": 40.0,
+      "Oddish": 25.0,
+      "Bellsprout": 25.0
+    }
   },
   "Diglett's Cave": {
     "pokemon": [
       "Diglett",
       "Dugtrio"
     ],
+    "notes": "THE Surge answer. Ground = immune to Electric. Arena Trap is a bonus. Top encounter.",
     "encounter_rates": {
-      "Diglett": 83,
-      "Dugtrio": 17
-    },
-    "notes": "THE Surge answer. Ground = immune to Electric. Arena Trap is a bonus. Top encounter."
+      "Diglett": 95.0,
+      "Dugtrio": 5.0
+    }
   },
   "Route 11": {
     "pokemon": [
@@ -224,13 +227,13 @@
     "lg_only": [
       "Sandshrew"
     ],
+    "notes": "Drowzee→Hypno is a decent Psychic type. Useful for Koga.",
     "encounter_rates": {
-      "Drowzee": 33,
-      "Spearow": 25,
-      "Ekans": 42,
-      "Sandshrew": 42
-    },
-    "notes": "Drowzee→Hypno is a decent Psychic type. Useful for Koga."
+      "Drowzee": 25.0,
+      "Spearow": 35.0,
+      "Ekans": 40.0,
+      "Sandshrew": 40.0
+    }
   },
   "Route 9": {
     "pokemon": [
@@ -244,10 +247,10 @@
       "Sandshrew"
     ],
     "encounter_rates": {
-      "Rattata": 42,
-      "Spearow": 25,
-      "Ekans": 33,
-      "Sandshrew": 33
+      "Rattata": 40.0,
+      "Spearow": 35.0,
+      "Ekans": 25.0,
+      "Sandshrew": 25.0
     }
   },
   "Route 10": {
@@ -261,13 +264,13 @@
     "lg_only": [
       "Sandshrew"
     ],
+    "notes": "Voltorb is very fast. Good Thunder Wave user.",
     "encounter_rates": {
-      "Spearow": 25,
-      "Voltorb": 42,
-      "Ekans": 33,
-      "Sandshrew": 33
-    },
-    "notes": "Voltorb is very fast. Good Thunder Wave user."
+      "Spearow": 35.0,
+      "Voltorb": 40.0,
+      "Ekans": 25.0,
+      "Sandshrew": 25.0
+    }
   },
   "Rock Tunnel": {
     "pokemon": [
@@ -277,14 +280,17 @@
       "Onix",
       "Zubat"
     ],
+    "notes": "Machop→Machoke is strong physically. Onix for walling.",
     "encounter_rates": {
-      "Geodude": 67,
-      "Machop": 25,
-      "Mankey": 33,
-      "Onix": 42,
-      "Zubat": 33
+      "Geodude": 35.0,
+      "Machop": 12.5,
+      "Mankey": 15.0,
+      "Onix": 7.5,
+      "Zubat": 30.0
     },
-    "notes": "Machop→Machoke is strong physically. Onix for walling."
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Route 7": {
     "pokemon": [
@@ -299,15 +305,15 @@
       "Bellsprout",
       "Vulpix"
     ],
+    "notes": "Growlithe/Vulpix — only Fire encounter. Fire types are weak long-term in FRLG though.",
     "encounter_rates": {
-      "Meowth": 50,
-      "Pidgey": 17,
-      "Growlithe": 17,
-      "Oddish": 17,
-      "Bellsprout": 17,
-      "Vulpix": 17
-    },
-    "notes": "Growlithe/Vulpix — only Fire encounter. Fire types are weak long-term in FRLG though."
+      "Meowth": 40.0,
+      "Pidgey": 30.0,
+      "Growlithe": 10.0,
+      "Oddish": 20.0,
+      "Bellsprout": 20.0,
+      "Vulpix": 10.0
+    }
   },
   "Pokemon Tower": {
     "pokemon": [
@@ -315,12 +321,15 @@
       "Gastly",
       "Haunter"
     ],
+    "notes": "Gastly→Haunter: great SpA + Levitate. Cubone→Marowak: physical beast with Thick Club.",
     "encounter_rates": {
-      "Cubone": 83,
-      "Gastly": 350,
-      "Haunter": 67
+      "Cubone": 9.2,
+      "Gastly": 84.4,
+      "Haunter": 6.4
     },
-    "notes": "Gastly→Haunter: great SpA + Levitate. Cubone→Marowak: physical beast with Thick Club."
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Celadon Mansion": {
     "pokemon": [
@@ -342,15 +351,15 @@
       "Sandshrew",
       "Vulpix"
     ],
+    "notes": "Second Growlithe/Vulpix chance.",
     "encounter_rates": {
-      "Meowth": 17,
-      "Pidgey": 17,
-      "Ekans": 33,
-      "Growlithe": 33,
-      "Sandshrew": 33,
-      "Vulpix": 33
-    },
-    "notes": "Second Growlithe/Vulpix chance."
+      "Meowth": 30.0,
+      "Pidgey": 30.0,
+      "Ekans": 20.0,
+      "Growlithe": 20.0,
+      "Sandshrew": 20.0,
+      "Vulpix": 20.0
+    }
   },
   "Route 12": {
     "pokemon": [
@@ -365,18 +374,18 @@
       "Bellsprout",
       "Weepinbell"
     ],
-    "encounter_rates": {
-      "Pidgey": 42,
-      "Venonat": 17,
-      "Gloom": 17,
-      "Oddish": 25,
-      "Bellsprout": 25,
-      "Weepinbell": 17
-    },
     "static": [
       "Snorlax"
     ],
-    "notes": "Snorlax (static) = TOP Nuzlocke pick. 160 HP, 110 Atk/SpD. Rest+Sleep Talk. Separate encounter."
+    "notes": "Snorlax (static) = TOP Nuzlocke pick. 160 HP, 110 Atk/SpD. Rest+Sleep Talk. Separate encounter.",
+    "encounter_rates": {
+      "Pidgey": 30.0,
+      "Venonat": 30.0,
+      "Gloom": 5.0,
+      "Oddish": 35.0,
+      "Bellsprout": 35.0,
+      "Weepinbell": 5.0
+    }
   },
   "Route 13": {
     "pokemon": [
@@ -393,17 +402,17 @@
       "Bellsprout",
       "Weepinbell"
     ],
+    "notes": "Ditto rare and mostly useless. Venonat→Venomoth decent SpA.",
     "encounter_rates": {
-      "Ditto": 8,
-      "Pidgeotto": 17,
-      "Pidgey": 17,
-      "Venonat": 17,
-      "Gloom": 17,
-      "Oddish": 25,
-      "Bellsprout": 25,
-      "Weepinbell": 17
-    },
-    "notes": "Ditto rare and mostly useless. Venonat→Venomoth decent SpA."
+      "Ditto": 5.0,
+      "Pidgeotto": 5.0,
+      "Pidgey": 20.0,
+      "Venonat": 30.0,
+      "Gloom": 5.0,
+      "Oddish": 35.0,
+      "Bellsprout": 35.0,
+      "Weepinbell": 5.0
+    }
   },
   "Route 14": {
     "pokemon": [
@@ -420,17 +429,17 @@
       "Bellsprout",
       "Weepinbell"
     ],
+    "notes": "Similar to Rt.13.",
     "encounter_rates": {
-      "Ditto": 25,
-      "Pidgeotto": 17,
-      "Pidgey": 8,
-      "Venonat": 17,
-      "Gloom": 8,
-      "Oddish": 25,
-      "Bellsprout": 25,
-      "Weepinbell": 8
-    },
-    "notes": "Similar to Rt.13."
+      "Ditto": 15.0,
+      "Pidgeotto": 5.0,
+      "Pidgey": 10.0,
+      "Venonat": 30.0,
+      "Gloom": 5.0,
+      "Oddish": 35.0,
+      "Bellsprout": 35.0,
+      "Weepinbell": 5.0
+    }
   },
   "Route 15": {
     "pokemon": [
@@ -447,17 +456,17 @@
       "Bellsprout",
       "Weepinbell"
     ],
+    "notes": "Last of the south routes.",
     "encounter_rates": {
-      "Ditto": 8,
-      "Pidgeotto": 17,
-      "Pidgey": 17,
-      "Venonat": 17,
-      "Gloom": 17,
-      "Oddish": 25,
-      "Bellsprout": 25,
-      "Weepinbell": 17
-    },
-    "notes": "Last of the south routes."
+      "Ditto": 5.0,
+      "Pidgeotto": 5.0,
+      "Pidgey": 20.0,
+      "Venonat": 30.0,
+      "Gloom": 5.0,
+      "Oddish": 35.0,
+      "Bellsprout": 35.0,
+      "Weepinbell": 5.0
+    }
   },
   "Safari Zone": {
     "pokemon": [
@@ -482,25 +491,28 @@
     "lg_only": [
       "Pinsir"
     ],
+    "notes": "Goldmine. Tauros (Intimidate, 110 Atk), Exeggcute→Exeggutor (125 SpA), Kangaskhan all elite. RNG catches.",
     "encounter_rates": {
-      "Chansey": 17,
-      "Doduo": 17,
-      "Exeggcute": 67,
-      "Kangaskhan": 17,
-      "Nidoran F": 17,
-      "Nidoran M": 33,
-      "Nidorina": 17,
-      "Nidorino": 33,
-      "Paras": 50,
-      "Parasect": 17,
-      "Rhyhorn": 17,
-      "Tauros": 17,
-      "Venomoth": 17,
-      "Venonat": 50,
-      "Scyther": 17,
-      "Pinsir": 17
+      "Chansey": 1.2,
+      "Doduo": 10.0,
+      "Exeggcute": 20.0,
+      "Kangaskhan": 1.2,
+      "Nidoran F": 2.5,
+      "Nidoran M": 20.0,
+      "Nidorina": 2.5,
+      "Nidorino": 10.0,
+      "Paras": 7.5,
+      "Parasect": 2.5,
+      "Rhyhorn": 10.0,
+      "Tauros": 1.2,
+      "Venomoth": 2.5,
+      "Venonat": 7.5,
+      "Scyther": 1.2,
+      "Pinsir": 1.2
     },
-    "notes": "Goldmine. Tauros (Intimidate, 110 Atk), Exeggcute→Exeggutor (125 SpA), Kangaskhan all elite. RNG catches."
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Route 16": {
     "pokemon": [
@@ -509,16 +521,16 @@
       "Rattata",
       "Spearow"
     ],
-    "encounter_rates": {
-      "Doduo": 25,
-      "Raticate": 17,
-      "Rattata": 42,
-      "Spearow": 17
-    },
     "static": [
       "Snorlax"
     ],
-    "notes": "Second Snorlax if Rt.12 missed. Doduo→Dodrio fast + hard-hitting."
+    "notes": "Second Snorlax if Rt.12 missed. Doduo→Dodrio fast + hard-hitting.",
+    "encounter_rates": {
+      "Doduo": 35.0,
+      "Raticate": 5.0,
+      "Rattata": 30.0,
+      "Spearow": 30.0
+    }
   },
   "Route 17": {
     "pokemon": [
@@ -528,14 +540,14 @@
       "Rattata",
       "Spearow"
     ],
+    "notes": "Cycling Road. Dodrio encounter.",
     "encounter_rates": {
-      "Doduo": 25,
-      "Fearow": 17,
-      "Raticate": 25,
-      "Rattata": 17,
-      "Spearow": 17
-    },
-    "notes": "Cycling Road. Dodrio encounter."
+      "Doduo": 35.0,
+      "Fearow": 5.0,
+      "Raticate": 25.0,
+      "Rattata": 5.0,
+      "Spearow": 30.0
+    }
   },
   "Route 18": {
     "pokemon": [
@@ -545,14 +557,14 @@
       "Rattata",
       "Spearow"
     ],
+    "notes": "Same as Rt.17.",
     "encounter_rates": {
-      "Doduo": 25,
-      "Fearow": 25,
-      "Raticate": 17,
-      "Rattata": 17,
-      "Spearow": 17
-    },
-    "notes": "Same as Rt.17."
+      "Doduo": 35.0,
+      "Fearow": 15.0,
+      "Raticate": 15.0,
+      "Rattata": 5.0,
+      "Spearow": 30.0
+    }
   },
   "Route 19": {
     "pokemon": [
@@ -583,29 +595,32 @@
       "Slowbro",
       "Slowpoke"
     ],
-    "encounter_rates": {
-      "Dewgong": 42,
-      "Golbat": 125,
-      "Seel": 67,
-      "Zubat": 92,
-      "Golduck": 75,
-      "Psyduck": 100,
-      "Slowbro": 75,
-      "Slowpoke": 100
-    },
     "static": [
       "Articuno"
     ],
-    "notes": "Seel→Dewgong for Ice coverage. Slowpoke→Slowbro is bulky. Staryu→Starmie (Water Stone) elite."
+    "notes": "Seel→Dewgong for Ice coverage. Slowpoke→Slowbro is bulky. Staryu→Starmie (Water Stone) elite.",
+    "encounter_rates": {
+      "Dewgong": 3.0,
+      "Golbat": 11.4,
+      "Seel": 24.0,
+      "Zubat": 19.6,
+      "Golduck": 9.0,
+      "Psyduck": 33.0,
+      "Slowbro": 9.0,
+      "Slowpoke": 33.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Route 21": {
     "pokemon": [
       "Tangela"
     ],
+    "notes": "Tangela: 115 Def, decent Grass type. Learns Giga Drain.",
     "encounter_rates": {
-      "Tangela": 200
-    },
-    "notes": "Tangela: 115 Def, decent Grass type. Learns Giga Drain."
+      "Tangela": 100.0
+    }
   },
   "Power Plant": {
     "pokemon": [
@@ -617,17 +632,17 @@
     "fr_only": [
       "Electabuzz"
     ],
-    "encounter_rates": {
-      "Magnemite": 17,
-      "Magneton": 17,
-      "Pikachu": 33,
-      "Voltorb": 17,
-      "Electabuzz": 17
-    },
     "static": [
       "Zapdos"
     ],
-    "notes": "Electabuzz 95 SpA, 105 Spe. Magneton Elec/Steel typing. Zapdos broken (if legends allowed)."
+    "notes": "Electabuzz 95 SpA, 105 Spe. Magneton Elec/Steel typing. Zapdos broken (if legends allowed).",
+    "encounter_rates": {
+      "Magnemite": 30.0,
+      "Magneton": 10.0,
+      "Pikachu": 25.0,
+      "Voltorb": 30.0,
+      "Electabuzz": 5.0
+    }
   },
   "Route 23": {
     "pokemon": [
@@ -644,17 +659,17 @@
       "Sandshrew",
       "Sandslash"
     ],
+    "notes": "Late-game route. Primeape at higher levels. Arbok (FR) / Sandslash (LG).",
     "encounter_rates": {
-      "Fearow": 25,
-      "Mankey": 17,
-      "Primeape": 8,
-      "Spearow": 25,
-      "Arbok": 8,
-      "Ekans": 17,
-      "Sandshrew": 17,
-      "Sandslash": 8
-    },
-    "notes": "Late-game route. Primeape at higher levels. Arbok (FR) / Sandslash (LG)."
+      "Fearow": 25.0,
+      "Mankey": 30.0,
+      "Primeape": 5.0,
+      "Spearow": 15.0,
+      "Arbok": 5.0,
+      "Ekans": 20.0,
+      "Sandshrew": 20.0,
+      "Sandslash": 5.0
+    }
   },
   "Victory Road": {
     "pokemon": [
@@ -673,29 +688,32 @@
     "lg_only": [
       "Sandslash"
     ],
-    "encounter_rates": {
-      "Geodude": 25,
-      "Golbat": 25,
-      "Machoke": 50,
-      "Machop": 25,
-      "Marowak": 50,
-      "Onix": 67,
-      "Primeape": 8,
-      "Zubat": 25,
-      "Arbok": 25,
-      "Sandslash": 25
-    },
     "static": [
       "Moltres"
     ],
-    "notes": "Machoke useful for E4. Marowak for Ground coverage."
+    "notes": "Machoke useful for E4. Marowak for Ground coverage.",
+    "encounter_rates": {
+      "Geodude": 20.0,
+      "Golbat": 5.0,
+      "Machoke": 5.0,
+      "Machop": 20.0,
+      "Marowak": 5.0,
+      "Onix": 26.7,
+      "Primeape": 3.3,
+      "Zubat": 10.0,
+      "Arbok": 5.0,
+      "Sandslash": 5.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Tanoby Ruins": {
     "pokemon": [
       "Unown"
     ],
     "encounter_rates": {
-      "Unown": 700
+      "Unown": 100.0
     }
   },
   "Pokemon Mansion": {
@@ -715,16 +733,19 @@
       "Vulpix"
     ],
     "encounter_rates": {
-      "Ditto": 8,
-      "Grimer": 33,
-      "Koffing": 67,
-      "Raticate": 67,
-      "Rattata": 92,
-      "Growlithe": 100,
-      "Weezing": 33,
-      "Muk": 33,
-      "Vulpix": 100
-    }
+      "Ditto": 2.5,
+      "Grimer": 5.0,
+      "Koffing": 30.0,
+      "Raticate": 30.0,
+      "Rattata": 12.5,
+      "Growlithe": 15.0,
+      "Weezing": 5.0,
+      "Muk": 5.0,
+      "Vulpix": 15.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Cerulean Cave": {
     "pokemon": [
@@ -739,16 +760,19 @@
       "Wobbuffet"
     ],
     "encounter_rates": {
-      "Ditto": 50,
-      "Electrode": 25,
-      "Golbat": 50,
-      "Kadabra": 33,
-      "Machoke": 25,
-      "Magneton": 25,
-      "Parasect": 50,
-      "Primeape": 17,
-      "Wobbuffet": 25
-    }
+      "Ditto": 15.7,
+      "Electrode": 4.3,
+      "Golbat": 16.7,
+      "Kadabra": 12.0,
+      "Machoke": 13.3,
+      "Magneton": 13.3,
+      "Parasect": 17.7,
+      "Primeape": 3.7,
+      "Wobbuffet": 3.3
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Mt. Ember": {
     "pokemon": [
@@ -765,16 +789,19 @@
       "Magmar"
     ],
     "encounter_rates": {
-      "Fearow": 17,
-      "Geodude": 383,
-      "Machoke": 75,
-      "Machop": 158,
-      "Ponyta": 25,
-      "Rapidash": 17,
-      "Slugma": 300,
-      "Spearow": 25,
-      "Magmar": 17
-    }
+      "Fearow": 2.5,
+      "Geodude": 42.0,
+      "Machoke": 3.0,
+      "Machop": 19.0,
+      "Ponyta": 3.5,
+      "Rapidash": 0.5,
+      "Slugma": 28.0,
+      "Spearow": 1.5,
+      "Magmar": 0.5
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Berry Forest": {
     "pokemon": [
@@ -797,19 +824,19 @@
       "Weepinbell"
     ],
     "encounter_rates": {
-      "Drowzee": 8,
-      "Exeggcute": 8,
-      "Hypno": 17,
-      "Pidgeotto": 8,
-      "Pidgey": 8,
-      "Venomoth": 17,
-      "Venonat": 8,
-      "Gloom": 8,
-      "Oddish": 8,
-      "Psyduck": 8,
-      "Bellsprout": 8,
-      "Slowpoke": 8,
-      "Weepinbell": 8
+      "Drowzee": 10.0,
+      "Exeggcute": 5.0,
+      "Hypno": 5.0,
+      "Pidgeotto": 20.0,
+      "Pidgey": 10.0,
+      "Venomoth": 5.0,
+      "Venonat": 10.0,
+      "Gloom": 20.0,
+      "Oddish": 10.0,
+      "Psyduck": 5.0,
+      "Bellsprout": 10.0,
+      "Slowpoke": 5.0,
+      "Weepinbell": 20.0
     }
   },
   "Icefall Cave": {
@@ -829,16 +856,19 @@
       "Sneasel"
     ],
     "encounter_rates": {
-      "Dewgong": 67,
-      "Golbat": 100,
-      "Seel": 67,
-      "Swinub": 100,
-      "Zubat": 33,
-      "Delibird": 17,
-      "Psyduck": 17,
-      "Slowpoke": 17,
-      "Sneasel": 17
-    }
+      "Dewgong": 10.0,
+      "Golbat": 25.0,
+      "Seel": 25.0,
+      "Swinub": 25.0,
+      "Zubat": 10.0,
+      "Delibird": 2.5,
+      "Psyduck": 2.5,
+      "Slowpoke": 2.5,
+      "Sneasel": 2.5
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Pattern Bush": {
     "pokemon": [
@@ -851,13 +881,13 @@
       "Weedle"
     ],
     "encounter_rates": {
-      "Caterpie": 8,
-      "Heracross": 33,
-      "Kakuna": 8,
-      "Ledyba": 17,
-      "Metapod": 8,
-      "Spinarak": 17,
-      "Weedle": 8
+      "Caterpie": 10.0,
+      "Heracross": 20.0,
+      "Kakuna": 20.0,
+      "Ledyba": 5.0,
+      "Metapod": 5.0,
+      "Spinarak": 30.0,
+      "Weedle": 10.0
     }
   },
   "Lost Cave": {
@@ -874,13 +904,16 @@
       "Misdreavus"
     ],
     "encounter_rates": {
-      "Gastly": 200,
-      "Golbat": 200,
-      "Haunter": 583,
-      "Zubat": 117,
-      "Murkrow": 300,
-      "Misdreavus": 300
-    }
+      "Gastly": 23.6,
+      "Golbat": 17.1,
+      "Haunter": 30.0,
+      "Zubat": 20.0,
+      "Murkrow": 9.3,
+      "Misdreavus": 9.3
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Kindle Road": {
     "pokemon": [
@@ -899,15 +932,15 @@
       "Slowpoke"
     ],
     "encounter_rates": {
-      "Fearow": 8,
-      "Geodude": 8,
-      "Meowth": 8,
-      "Persian": 17,
-      "Ponyta": 17,
-      "Rapidash": 17,
-      "Spearow": 17,
-      "Psyduck": 8,
-      "Slowpoke": 8
+      "Fearow": 10.0,
+      "Geodude": 10.0,
+      "Meowth": 10.0,
+      "Persian": 5.0,
+      "Ponyta": 30.0,
+      "Rapidash": 5.0,
+      "Spearow": 25.0,
+      "Psyduck": 5.0,
+      "Slowpoke": 5.0
     }
   },
   "Treasure Beach": {
@@ -925,13 +958,13 @@
       "Slowpoke"
     ],
     "encounter_rates": {
-      "Fearow": 33,
-      "Meowth": 8,
-      "Persian": 17,
-      "Spearow": 17,
-      "Tangela": 17,
-      "Psyduck": 8,
-      "Slowpoke": 8
+      "Fearow": 20.0,
+      "Meowth": 10.0,
+      "Persian": 5.0,
+      "Spearow": 30.0,
+      "Tangela": 30.0,
+      "Psyduck": 5.0,
+      "Slowpoke": 5.0
     }
   },
   "Cape Brink": {
@@ -954,18 +987,18 @@
       "Weepinbell"
     ],
     "encounter_rates": {
-      "Fearow": 8,
-      "Meowth": 8,
-      "Persian": 17,
-      "Spearow": 8,
-      "Gloom": 17,
-      "Golduck": 17,
-      "Oddish": 17,
-      "Psyduck": 8,
-      "Bellsprout": 17,
-      "Slowbro": 17,
-      "Slowpoke": 8,
-      "Weepinbell": 17
+      "Fearow": 10.0,
+      "Meowth": 10.0,
+      "Persian": 5.0,
+      "Spearow": 20.0,
+      "Gloom": 15.0,
+      "Golduck": 5.0,
+      "Oddish": 30.0,
+      "Psyduck": 5.0,
+      "Bellsprout": 30.0,
+      "Slowbro": 5.0,
+      "Slowpoke": 5.0,
+      "Weepinbell": 15.0
     }
   },
   "Bond Bridge": {
@@ -987,17 +1020,17 @@
       "Weepinbell"
     ],
     "encounter_rates": {
-      "Meowth": 8,
-      "Persian": 17,
-      "Pidgeotto": 25,
-      "Pidgey": 17,
-      "Venonat": 8,
-      "Gloom": 8,
-      "Oddish": 8,
-      "Psyduck": 8,
-      "Bellsprout": 8,
-      "Slowpoke": 8,
-      "Weepinbell": 8
+      "Meowth": 10.0,
+      "Persian": 5.0,
+      "Pidgeotto": 15.0,
+      "Pidgey": 30.0,
+      "Venonat": 5.0,
+      "Gloom": 10.0,
+      "Oddish": 20.0,
+      "Psyduck": 5.0,
+      "Bellsprout": 20.0,
+      "Slowpoke": 5.0,
+      "Weepinbell": 10.0
     }
   },
   "Three Island Port": {
@@ -1005,7 +1038,7 @@
       "Dunsparce"
     ],
     "encounter_rates": {
-      "Dunsparce": 100
+      "Dunsparce": 100.0
     }
   },
   "Five Island Meadow": {
@@ -1024,14 +1057,14 @@
       "Slowpoke"
     ],
     "encounter_rates": {
-      "Hoppip": 17,
-      "Meowth": 8,
-      "Persian": 17,
-      "Pidgeotto": 25,
-      "Pidgey": 8,
-      "Sentret": 17,
-      "Psyduck": 8,
-      "Slowpoke": 8
+      "Hoppip": 15.0,
+      "Meowth": 10.0,
+      "Persian": 5.0,
+      "Pidgeotto": 15.0,
+      "Pidgey": 20.0,
+      "Sentret": 30.0,
+      "Psyduck": 5.0,
+      "Slowpoke": 5.0
     }
   },
   "Memorial Pillar": {
@@ -1039,7 +1072,7 @@
       "Hoppip"
     ],
     "encounter_rates": {
-      "Hoppip": 100
+      "Hoppip": 100.0
     }
   },
   "Water Path": {
@@ -1061,17 +1094,17 @@
       "Weepinbell"
     ],
     "encounter_rates": {
-      "Fearow": 25,
-      "Meowth": 8,
-      "Persian": 17,
-      "Sentret": 17,
-      "Spearow": 8,
-      "Gloom": 8,
-      "Oddish": 8,
-      "Psyduck": 8,
-      "Bellsprout": 8,
-      "Slowpoke": 8,
-      "Weepinbell": 8
+      "Fearow": 15.0,
+      "Meowth": 10.0,
+      "Persian": 5.0,
+      "Sentret": 30.0,
+      "Spearow": 20.0,
+      "Gloom": 5.0,
+      "Oddish": 10.0,
+      "Psyduck": 5.0,
+      "Bellsprout": 10.0,
+      "Slowpoke": 5.0,
+      "Weepinbell": 5.0
     }
   },
   "Ruin Valley": {
@@ -1093,17 +1126,17 @@
       "Slowpoke"
     ],
     "encounter_rates": {
-      "Fearow": 8,
-      "Meowth": 8,
-      "Natu": 25,
-      "Persian": 17,
-      "Spearow": 8,
-      "Wobbuffet": 8,
-      "Yanma": 8,
-      "Psyduck": 8,
-      "Wooper": 8,
-      "Marill": 8,
-      "Slowpoke": 8
+      "Fearow": 10.0,
+      "Meowth": 10.0,
+      "Natu": 25.0,
+      "Persian": 5.0,
+      "Spearow": 20.0,
+      "Wobbuffet": 5.0,
+      "Yanma": 10.0,
+      "Psyduck": 5.0,
+      "Wooper": 10.0,
+      "Marill": 10.0,
+      "Slowpoke": 5.0
     }
   },
   "Sevault Canyon": {
@@ -1128,44 +1161,32 @@
       "Slowpoke"
     ],
     "encounter_rates": {
-      "Cubone": 8,
-      "Fearow": 25,
-      "Geodude": 8,
-      "Larvitar": 17,
-      "Marowak": 8,
-      "Meowth": 17,
-      "Onix": 8,
-      "Persian": 33,
-      "Phanpy": 33,
-      "Sentret": 17,
-      "Spearow": 8,
-      "Psyduck": 8,
-      "Skarmory": 8,
-      "Slowpoke": 8
-    }
+      "Cubone": 5.0,
+      "Fearow": 12.5,
+      "Geodude": 10.0,
+      "Larvitar": 2.5,
+      "Marowak": 5.0,
+      "Meowth": 10.0,
+      "Onix": 2.5,
+      "Persian": 5.0,
+      "Phanpy": 17.5,
+      "Sentret": 15.0,
+      "Spearow": 10.0,
+      "Psyduck": 2.5,
+      "Skarmory": 2.5,
+      "Slowpoke": 2.5
+    },
+    "rates_vary": [
+      "wild"
+    ]
   },
   "Altering Cave": {
     "pokemon": [
-      "Aipom",
-      "Houndour",
-      "Mareep",
-      "Pineco",
-      "Shuckle",
-      "Smeargle",
-      "Stantler",
-      "Teddiursa",
       "Zubat"
     ],
+    "notes": "The other species need a Nintendo event that never took place.",
     "encounter_rates": {
-      "Aipom": 100,
-      "Houndour": 100,
-      "Mareep": 100,
-      "Pineco": 100,
-      "Shuckle": 100,
-      "Smeargle": 100,
-      "Stantler": 100,
-      "Teddiursa": 100,
-      "Zubat": 100
+      "Zubat": 100.0
     }
   }
 }

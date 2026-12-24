@@ -216,3 +216,64 @@ def test_gen2_death_is_recognised_from_the_mon_alone(load_game, make_mon):
     run = {"graveyard": [], "claimed_encounters": {}}
     record_death(run, "Zubat", level=9, mon=mon)
     assert living_state({"party": [], "pc": [mon]}, run)["pc"] == []
+
+
+# Slot weights of the games, checked by hand against the pret tables
+@pytest.mark.parametrize("game, route, rates", [
+    ("frlg", "Route 3", {"Spearow": 35, "Pidgey": 30, "Nidoran M": 14, "Mankey": 10,
+                         "Jigglypuff": 10, "Nidoran F": 1}),
+    ("emerald", "Route 102", {"Poochyena": 30, "Wurmple": 30, "Lotad": 20, "Zigzagoon": 15,
+                              "Ralts": 4, "Seedot": 1}),
+])
+def test_encounter_rates_follow_the_slot_weights(load_game, game, route, rates):
+    load_game(game)
+    from core.game_logic import ENCOUNTERS
+    assert ENCOUNTERS[route]["encounter_rates"] == rates
+
+
+@pytest.mark.parametrize("game", ["frlg", "emerald", "crystal"])
+def test_rates_are_complete_and_add_up(load_game, game):
+    load_game(game)
+    from core.game_logic import ENCOUNTERS, WATER_ENCOUNTERS
+    from core.pokemon_data import SPECIES_DATA
+    tables = [(r, "pokemon", e.get("encounter_rates"), e) for r, e in ENCOUNTERS.items()]
+    tables += [(r, k[:-6], v, e) for r, e in WATER_ENCOUNTERS.items()
+               for k, v in e.items() if k.endswith("_rates")]
+    checked = 0
+    for route, method, rates, entry in tables:
+        if not rates:
+            continue
+        keys = ("fr_only", "lg_only") if method == "pokemon" else (f"fr_only_{method}", f"lg_only_{method}")
+        assert set(rates) <= set(SPECIES_DATA), route
+        assert all(sp in rates for sp in entry.get(keys[1], [])), (route, method)
+        for own in keys[:1]:  # shared species keep their FireRed rate
+            species = entry.get(method, []) + entry.get(own, [])
+            assert all(sp in rates for sp in species), (route, method)
+            assert abs(sum(rates[sp] for sp in species) - 100) < 1.5, (route, method, own)
+        checked += 1
+    assert checked > 100
+
+
+def test_water_exclusives_reach_the_pool(load_game, monkeypatch):
+    load_game("frlg")
+    import config
+    from core.game_logic import get_accessible_encounters
+    monkeypatch.setattr(config, "GAME_VERSION", "firered")
+    items = {"surf", "old_rod", "good_rod", "super_rod"}
+    water = {sp for sp, _ in get_accessible_encounters("Berry Forest", items)[1]}
+    assert "Psyduck" in water and "Slowpoke" not in water
+
+
+def test_crystal_fishing_follows_the_map(load_game):
+    load_game("crystal")
+    from core.game_logic import WATER_ENCOUNTERS
+    assert WATER_ENCOUNTERS["Route 30"]["old_rod_rates"] == {"Magikarp": 85, "Poliwag": 15}
+    assert "old_rod" not in WATER_ENCOUNTERS["Cerulean City"]
+
+
+def test_averaged_rates_are_called_approximate(load_game):
+    load_game("emerald")
+    from analysis.death_recovery import _chances
+    one = _chances("Route 102", ["Ralts", "Lotad"], [], {"Ralts", "Lotad"})
+    assert one["Lotad"] == (pytest.approx(20 / 24), "grass", True)
+    assert _chances("Granite Cave", ["Aron"], [], {"Aron"})["Aron"][2] is False

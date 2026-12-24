@@ -76,13 +76,12 @@ def api_tracker():
                 for method in ["surf", "old_rod", "good_rod", "super_rod"]:
                     species = list(water.get(method, []))
                     for suffix in include_suffixes:
-                        species += water.get(f"{method}_{suffix}", [])
-                    if species:
-                        water_by_method[method] = species
+                        species += water.get(f"{suffix}_{method}", [])
+                    if not species:
+                        continue
+                    water_by_method[method] = species
                     # Per-method rates
                     method_rates = dict(water.get(f"{method}_rates", {}))
-                    for suffix in include_suffixes:
-                        method_rates.update(water.get(f"{method}_{suffix}_rates", {}))
                     if method_rates:
                         water_rates_by_method[method] = method_rates
 
@@ -114,6 +113,7 @@ def api_tracker():
                 }
                 if grass_rates:
                     route_entry["grass_rates"] = grass_rates
+                    route_entry["rates_vary"] = bool(enc.get("rates_vary"))
                 if water_rates_by_method:
                     route_entry["water_rates"] = water_rates_by_method
                 route_status[route] = route_entry
