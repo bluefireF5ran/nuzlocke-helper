@@ -12,6 +12,9 @@
           "Leer"
         ],
         "ability": "Blaze",
+        "nature": "Calm",
+        "iv": 0,
+        "gender": "M",
         "notes": "If player chose Turtwig"
       },
       {
@@ -25,6 +28,9 @@
           "Growl"
         ],
         "ability": "Torrent",
+        "nature": "Bashful",
+        "iv": 0,
+        "gender": "M",
         "notes": "If player chose Chimchar"
       },
       {
@@ -38,10 +44,16 @@
           "Withdraw"
         ],
         "ability": "Overgrow",
+        "nature": "Docile",
+        "iv": 0,
+        "gender": "M",
         "notes": "If player chose Piplup"
       }
     ],
-    "level_cap": 5
+    "level_cap": 5,
+    "trainer_items": [],
+    "ai_flags": 35,
+    "doubles": false
   },
   "Barry - Route 203": {
     "pokemon": [
@@ -57,7 +69,10 @@
           "Growl"
         ],
         "ability": "Keen Eye",
-        "iv_scale": 30
+        "nature": "Naughty",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
       },
       {
         "name": "Chimchar",
@@ -70,8 +85,27 @@
           "Leer"
         ],
         "ability": "Blaze",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 30
+        "nature": "Docile",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
+      },
+      {
+        "name": "Starly",
+        "level": 7,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Quick Attack",
+          "Growl"
+        ],
+        "ability": "Keen Eye",
+        "nature": "Naive",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
       },
       {
         "name": "Piplup",
@@ -84,8 +118,27 @@
           "Growl"
         ],
         "ability": "Torrent",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 30
+        "nature": "Naughty",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Starly",
+        "level": 7,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Quick Attack",
+          "Growl"
+        ],
+        "ability": "Keen Eye",
+        "nature": "Timid",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Piplup"
       },
       {
         "name": "Turtwig",
@@ -98,11 +151,16 @@
           "Withdraw"
         ],
         "ability": "Overgrow",
-        "notes": "If player chose Piplup",
-        "iv_scale": 30
+        "nature": "Brave",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Piplup"
       }
     ],
-    "level_cap": 9
+    "level_cap": 9,
+    "trainer_items": [],
+    "ai_flags": 35,
+    "doubles": false
   },
   "Roark": {
     "pokemon": [
@@ -118,7 +176,9 @@
           "Rock Throw"
         ],
         "ability": "Rock Head",
-        "iv_scale": 50
+        "nature": "Lax",
+        "iv": 50,
+        "gender": "M"
       },
       {
         "name": "Onix",
@@ -133,7 +193,9 @@
           "Screech"
         ],
         "ability": "Rock Head",
-        "iv_scale": 50
+        "nature": "Bold",
+        "iv": 50,
+        "gender": "M"
       },
       {
         "name": "Cranidos",
@@ -147,14 +209,18 @@
           "Leer"
         ],
         "ability": "Mold Breaker",
-        "iv_scale": 50
+        "nature": "Jolly",
+        "iv": 50,
+        "gender": "M"
       }
     ],
     "level_cap": 14,
     "trainer_items": [
       "Potion",
       "Potion"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Mars - valley windworks post": {
     "pokemon": [
@@ -171,7 +237,9 @@
           "Toxic"
         ],
         "ability": "Inner Focus",
-        "iv_scale": 100
+        "nature": "Bold",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Purugly",
@@ -180,16 +248,21 @@
           "Normal"
         ],
         "moves": [
-          "Faint Attack",
+          "Feint Attack",
           "Scratch",
           "Fake Out"
         ],
         "ability": "Thick Fat",
-        "item": "Oran Berry",
-        "iv_scale": 100
+        "nature": "Bashful",
+        "iv": 100,
+        "gender": "F",
+        "item": "Oran Berry"
       }
     ],
-    "level_cap": 17
+    "level_cap": 17,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Gardenia": {
     "pokemon": [
@@ -206,10 +279,12 @@
           "Reflect"
         ],
         "ability": "Overgrow",
-        "iv_scale": 50
+        "nature": "Quirky",
+        "iv": 50,
+        "gender": "M"
       },
       {
-        "name": "Cherubi",
+        "name": "Cherrim",
         "level": 20,
         "types": [
           "Grass"
@@ -220,7 +295,10 @@
           "Magical Leaf",
           "Safeguard"
         ],
-        "ability": "Flower Gift"
+        "ability": "Flower Gift",
+        "nature": "Lax",
+        "iv": 50,
+        "gender": "F"
       },
       {
         "name": "Roserade",
@@ -236,15 +314,19 @@
           "Stun Spore"
         ],
         "ability": "Natural Cure",
-        "item": "Sitrus Berry",
-        "iv_scale": 50
+        "nature": "Naive",
+        "iv": 50,
+        "gender": "F",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 22,
     "trainer_items": [
       "Super Potion",
       "Super Potion"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Jupiter": {
     "pokemon": [
@@ -261,7 +343,9 @@
           "Bite"
         ],
         "ability": "Inner Focus",
-        "iv_scale": 100
+        "nature": "Brave",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Skuntank",
@@ -274,14 +358,19 @@
           "Night Slash",
           "Poison Gas",
           "Screech",
-          "Smoke Screen"
+          "Smokescreen"
         ],
         "ability": "Stench",
-        "item": "Sitrus Berry",
-        "iv_scale": 100
+        "nature": "Modest",
+        "iv": 100,
+        "gender": "F",
+        "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 23
+    "level_cap": 23,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Fantina": {
     "pokemon": [
@@ -292,13 +381,15 @@
           "Ghost"
         ],
         "moves": [
-          "Will O Wisp",
+          "Will-O-Wisp",
           "Pursuit",
           "Shadow Sneak",
           "Future Sight"
         ],
         "ability": "Levitate",
-        "iv_scale": 100
+        "nature": "Mild",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Haunter",
@@ -314,7 +405,9 @@
           "Confuse Ray"
         ],
         "ability": "Levitate",
-        "iv_scale": 100
+        "nature": "Bashful",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Mismagius",
@@ -329,15 +422,19 @@
           "Confuse Ray"
         ],
         "ability": "Levitate",
-        "item": "Sitrus Berry",
-        "iv_scale": 100
+        "nature": "Impish",
+        "iv": 100,
+        "gender": "F",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 26,
     "trainer_items": [
       "Super Potion",
       "Super Potion"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Barry - Hearthome City": {
     "pokemon": [
@@ -355,7 +452,28 @@
           "Double Team"
         ],
         "ability": "Intimidate",
-        "iv_scale": 50
+        "nature": "Timid",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
+      },
+      {
+        "name": "Buizel",
+        "level": 23,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Water Gun",
+          "Quick Attack",
+          "Pursuit",
+          "Growl"
+        ],
+        "ability": "Swift Swim",
+        "nature": "Bashful",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
       },
       {
         "name": "Roselia",
@@ -371,89 +489,10 @@
           "Stun Spore"
         ],
         "ability": "Natural Cure",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 50
-      },
-      {
-        "name": "Roselia",
-        "level": 23,
-        "types": [
-          "Grass",
-          "Poison"
-        ],
-        "moves": [
-          "Mega Drain",
-          "Poison Sting",
-          "Leech Seed",
-          "Stun Spore"
-        ],
-        "ability": "Natural Cure",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 50
-      },
-      {
-        "name": "Buizel",
-        "level": 23,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Water Gun",
-          "Quick Attack",
-          "Pursuit",
-          "Growl"
-        ],
-        "ability": "Swift Swim",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 50
-      },
-      {
-        "name": "Buizel",
-        "level": 23,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Water Gun",
-          "Quick Attack",
-          "Pursuit",
-          "Growl"
-        ],
-        "ability": "Swift Swim",
-        "notes": "If player chose Piplup",
-        "iv_scale": 50
-      },
-      {
-        "name": "Ponyta",
-        "level": 23,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Ember",
-          "Tackle",
-          "Tail Whip",
-          "Growl"
-        ],
-        "ability": "Run Away",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 50
-      },
-      {
-        "name": "Ponyta",
-        "level": 23,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Ember",
-          "Tackle",
-          "Tail Whip",
-          "Growl"
-        ],
-        "ability": "Run Away",
-        "notes": "If player chose Piplup",
-        "iv_scale": 50
+        "nature": "Jolly",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
       },
       {
         "name": "Monferno",
@@ -469,8 +508,66 @@
           "Leer"
         ],
         "ability": "Blaze",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 50
+        "nature": "Serious",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
+      },
+      {
+        "name": "Staravia",
+        "level": 25,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Wing Attack",
+          "Quick Attack",
+          "Endeavor",
+          "Double Team"
+        ],
+        "ability": "Intimidate",
+        "nature": "Timid",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Roselia",
+        "level": 23,
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "moves": [
+          "Mega Drain",
+          "Poison Sting",
+          "Leech Seed",
+          "Stun Spore"
+        ],
+        "ability": "Natural Cure",
+        "nature": "Jolly",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Ponyta",
+        "level": 23,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Ember",
+          "Tackle",
+          "Tail Whip",
+          "Growl"
+        ],
+        "ability": "Run Away",
+        "nature": "Careful",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
       },
       {
         "name": "Prinplup",
@@ -485,8 +582,65 @@
           "Growl"
         ],
         "ability": "Torrent",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 50
+        "nature": "Timid",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Staravia",
+        "level": 25,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Wing Attack",
+          "Quick Attack",
+          "Endeavor",
+          "Double Team"
+        ],
+        "ability": "Intimidate",
+        "nature": "Hardy",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Piplup"
+      },
+      {
+        "name": "Buizel",
+        "level": 23,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Water Gun",
+          "Quick Attack",
+          "Pursuit",
+          "Growl"
+        ],
+        "ability": "Swift Swim",
+        "nature": "Impish",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Piplup"
+      },
+      {
+        "name": "Ponyta",
+        "level": 23,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Ember",
+          "Tackle",
+          "Tail Whip",
+          "Growl"
+        ],
+        "ability": "Run Away",
+        "nature": "Naughty",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Piplup"
       },
       {
         "name": "Grotle",
@@ -501,11 +655,16 @@
           "Withdraw"
         ],
         "ability": "Overgrow",
-        "notes": "If player chose Piplup",
-        "iv_scale": 50
+        "nature": "Naive",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Piplup"
       }
     ],
-    "level_cap": 27
+    "level_cap": 27,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Maylene": {
     "pokemon": [
@@ -523,7 +682,9 @@
           "Fake Out"
         ],
         "ability": "Pure Power",
-        "iv_scale": 200
+        "nature": "Brave",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Machoke",
@@ -538,7 +699,9 @@
           "Focus Energy"
         ],
         "ability": "Guts",
-        "iv_scale": 200
+        "nature": "Naughty",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Lucario",
@@ -554,11 +717,73 @@
           "Bone Rush"
         ],
         "ability": "Steadfast",
-        "item": "Sitrus Berry",
-        "iv_scale": 200
+        "nature": "Hasty",
+        "iv": 200,
+        "gender": "M"
       }
     ],
-    "level_cap": 32
+    "level_cap": 32,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false,
+    "if_girl": {
+      "pokemon": [
+        {
+          "name": "Meditite",
+          "level": 28,
+          "types": [
+            "Fighting",
+            "Psychic"
+          ],
+          "moves": [
+            "Drain Punch",
+            "Confusion",
+            "Rock Tomb",
+            "Fake Out"
+          ],
+          "ability": "Pure Power",
+          "nature": "Brave",
+          "iv": 200,
+          "gender": "F"
+        },
+        {
+          "name": "Machoke",
+          "level": 29,
+          "types": [
+            "Fighting"
+          ],
+          "moves": [
+            "Karate Chop",
+            "Rock Tomb",
+            "Strength",
+            "Focus Energy"
+          ],
+          "ability": "Guts",
+          "nature": "Naughty",
+          "iv": 200,
+          "gender": "M"
+        },
+        {
+          "name": "Lucario",
+          "level": 32,
+          "types": [
+            "Fighting",
+            "Steel"
+          ],
+          "moves": [
+            "Drain Punch",
+            "Force Palm",
+            "Metal Claw",
+            "Bone Rush"
+          ],
+          "ability": "Steadfast",
+          "nature": "Hasty",
+          "iv": 200,
+          "gender": "M"
+        }
+      ],
+      "ai_flags": 7
+    }
   },
   "Barry - Pastoria City": {
     "pokemon": [
@@ -576,7 +801,28 @@
           "Double Team"
         ],
         "ability": "Intimidate",
-        "iv_scale": 80
+        "nature": "Quirky",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
+      },
+      {
+        "name": "Buizel",
+        "level": 32,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Aqua Jet",
+          "Quick Attack",
+          "Pursuit",
+          "Growl"
+        ],
+        "ability": "Swift Swim",
+        "nature": "Mild",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
       },
       {
         "name": "Roselia",
@@ -592,89 +838,10 @@
           "Magical Leaf"
         ],
         "ability": "Natural Cure",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 80
-      },
-      {
-        "name": "Roselia",
-        "level": 32,
-        "types": [
-          "Grass",
-          "Poison"
-        ],
-        "moves": [
-          "Mega Drain",
-          "Poison Sting",
-          "Leech Seed",
-          "Magical Leaf"
-        ],
-        "ability": "Natural Cure",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 80
-      },
-      {
-        "name": "Buizel",
-        "level": 32,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Aqua Jet",
-          "Quick Attack",
-          "Pursuit",
-          "Growl"
-        ],
-        "ability": "Swift Swim",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 80
-      },
-      {
-        "name": "Buizel",
-        "level": 32,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Aqua Jet",
-          "Quick Attack",
-          "Pursuit",
-          "Growl"
-        ],
-        "ability": "Swift Swim",
-        "notes": "If player chose Piplup",
-        "iv_scale": 80
-      },
-      {
-        "name": "Ponyta",
-        "level": 32,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Ember",
-          "Stomp",
-          "Tail Whip",
-          "Growl"
-        ],
-        "ability": "Run Away",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 80
-      },
-      {
-        "name": "Ponyta",
-        "level": 32,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Ember",
-          "Stomp",
-          "Tail Whip",
-          "Growl"
-        ],
-        "ability": "Run Away",
-        "notes": "If player chose Piplup",
-        "iv_scale": 80
+        "nature": "Brave",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
       },
       {
         "name": "Monferno",
@@ -690,8 +857,66 @@
           "Leer"
         ],
         "ability": "Blaze",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 80
+        "nature": "Timid",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
+      },
+      {
+        "name": "Staravia",
+        "level": 34,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Wing Attack",
+          "Quick Attack",
+          "Endeavor",
+          "Double Team"
+        ],
+        "ability": "Intimidate",
+        "nature": "Bashful",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Roselia",
+        "level": 32,
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "moves": [
+          "Mega Drain",
+          "Poison Sting",
+          "Leech Seed",
+          "Magical Leaf"
+        ],
+        "ability": "Natural Cure",
+        "nature": "Gentle",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Ponyta",
+        "level": 32,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Ember",
+          "Stomp",
+          "Tail Whip",
+          "Growl"
+        ],
+        "ability": "Run Away",
+        "nature": "Docile",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
       },
       {
         "name": "Prinplup",
@@ -706,8 +931,65 @@
           "Growl"
         ],
         "ability": "Torrent",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 80
+        "nature": "Quirky",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Staravia",
+        "level": 34,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Wing Attack",
+          "Quick Attack",
+          "Endeavor",
+          "Double Team"
+        ],
+        "ability": "Intimidate",
+        "nature": "Naive",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Piplup"
+      },
+      {
+        "name": "Buizel",
+        "level": 32,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Aqua Jet",
+          "Quick Attack",
+          "Pursuit",
+          "Growl"
+        ],
+        "ability": "Swift Swim",
+        "nature": "Mild",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Piplup"
+      },
+      {
+        "name": "Ponyta",
+        "level": 32,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Ember",
+          "Stomp",
+          "Tail Whip",
+          "Growl"
+        ],
+        "ability": "Run Away",
+        "nature": "Serious",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Piplup"
       },
       {
         "name": "Grotle",
@@ -722,11 +1004,16 @@
           "Withdraw"
         ],
         "ability": "Overgrow",
-        "notes": "If player chose Piplup",
-        "iv_scale": 80
+        "nature": "Docile",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Piplup"
       }
     ],
-    "level_cap": 36
+    "level_cap": 36,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Crasher Wake": {
     "pokemon": [
@@ -744,7 +1031,9 @@
           "Twister"
         ],
         "ability": "Intimidate",
-        "iv_scale": 150
+        "nature": "Lax",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Quagsire",
@@ -760,7 +1049,9 @@
           "Yawn"
         ],
         "ability": "Damp",
-        "iv_scale": 150
+        "nature": "Naughty",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Floatzel",
@@ -775,21 +1066,25 @@
           "Aqua Jet"
         ],
         "ability": "Swift Swim",
-        "item": "Sitrus Berry",
-        "iv_scale": 150
+        "nature": "Naughty",
+        "iv": 150,
+        "gender": "M",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 37,
     "trainer_items": [
       "Hyper Potion",
       "Hyper Potion"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
-  "Cyrus - Galactic Headquarters": {
+  "Cyrus - Celestic Town": {
     "pokemon": [
       {
         "name": "Sneasel",
-        "level": 44,
+        "level": 34,
         "types": [
           "Dark",
           "Ice"
@@ -801,11 +1096,13 @@
           "Screech"
         ],
         "ability": "Inner Focus",
-        "iv_scale": 250
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "M"
       },
       {
-        "name": "Crobat",
-        "level": 44,
+        "name": "Golbat",
+        "level": 34,
         "types": [
           "Poison",
           "Flying"
@@ -817,11 +1114,13 @@
           "Supersonic"
         ],
         "ability": "Inner Focus",
-        "iv_scale": 250
+        "nature": "Quiet",
+        "iv": 250,
+        "gender": "M"
       },
       {
-        "name": "Honchkrow",
-        "level": 46,
+        "name": "Murkrow",
+        "level": 36,
         "types": [
           "Dark",
           "Flying"
@@ -830,18 +1129,21 @@
           "Drill Peck",
           "Night Shade",
           "Astonish",
-          "Faint Attack"
+          "Feint Attack"
         ],
         "ability": "Insomnia",
-        "item": "Sitrus Berry",
-        "iv_scale": 250
+        "nature": "Impish",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 46,
     "trainer_items": [
-      "Hyper Potion",
-      "Full Restore"
-    ]
+      "Hyper Potion"
+    ],
+    "ai_flags": 7,
+    "doubles": false,
+    "level_cap": 36
   },
   "Barry - Canalave City": {
     "pokemon": [
@@ -858,8 +1160,29 @@
           "Quick Attack",
           "Double Team"
         ],
-        "ability": "Keen Eye",
-        "iv_scale": 100
+        "ability": "Intimidate",
+        "nature": "Bashful",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
+      },
+      {
+        "name": "Floatzel",
+        "level": 35,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Aqua Jet",
+          "Pursuit",
+          "Quick Attack",
+          "Swift"
+        ],
+        "ability": "Swift Swim",
+        "nature": "Calm",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
       },
       {
         "name": "Heracross",
@@ -875,7 +1198,10 @@
           "Horn Attack"
         ],
         "ability": "Swarm",
-        "iv_scale": 100
+        "nature": "Hasty",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
       },
       {
         "name": "Roserade",
@@ -891,89 +1217,10 @@
           "Grass Whistle"
         ],
         "ability": "Natural Cure",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 100
-      },
-      {
-        "name": "Roserade",
-        "level": 35,
-        "types": [
-          "Grass",
-          "Poison"
-        ],
-        "moves": [
-          "Giga Drain",
-          "Toxic Spikes",
-          "Leech Seed",
-          "Grass Whistle"
-        ],
-        "ability": "Natural Cure",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 100
-      },
-      {
-        "name": "Floatzel",
-        "level": 35,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Aqua Jet",
-          "Pursuit",
-          "Quick Attack",
-          "Swift"
-        ],
-        "ability": "Swift Swim",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 100
-      },
-      {
-        "name": "Floatzel",
-        "level": 35,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Aqua Jet",
-          "Pursuit",
-          "Quick Attack",
-          "Swift"
-        ],
-        "ability": "Swift Swim",
-        "notes": "If player chose Piplup",
-        "iv_scale": 100
-      },
-      {
-        "name": "Rapidash",
-        "level": 35,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Fire Spin",
-          "Take Down",
-          "Stomp",
-          "Tail Whip"
-        ],
-        "ability": "Run Away",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 100
-      },
-      {
-        "name": "Rapidash",
-        "level": 35,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Fire Spin",
-          "Take Down",
-          "Stomp",
-          "Tail Whip"
-        ],
-        "ability": "Run Away",
-        "notes": "If player chose Piplup",
-        "iv_scale": 100
+        "nature": "Calm",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
       },
       {
         "name": "Infernape",
@@ -989,8 +1236,85 @@
           "Aerial Ace"
         ],
         "ability": "Blaze",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 100
+        "nature": "Calm",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
+      },
+      {
+        "name": "Staraptor",
+        "level": 36,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Aerial Ace",
+          "Take Down",
+          "Quick Attack",
+          "Double Team"
+        ],
+        "ability": "Intimidate",
+        "nature": "Serious",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Roserade",
+        "level": 35,
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "moves": [
+          "Giga Drain",
+          "Toxic Spikes",
+          "Leech Seed",
+          "Grass Whistle"
+        ],
+        "ability": "Natural Cure",
+        "nature": "Naive",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Heracross",
+        "level": 37,
+        "types": [
+          "Bug",
+          "Fighting"
+        ],
+        "moves": [
+          "Brick Break",
+          "Aerial Ace",
+          "Night Slash",
+          "Horn Attack"
+        ],
+        "ability": "Swarm",
+        "nature": "Bold",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Rapidash",
+        "level": 35,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Fire Spin",
+          "Take Down",
+          "Stomp",
+          "Tail Whip"
+        ],
+        "ability": "Run Away",
+        "nature": "Timid",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
       },
       {
         "name": "Empoleon",
@@ -1006,8 +1330,84 @@
           "Fury Attack"
         ],
         "ability": "Torrent",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 100
+        "nature": "Bashful",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Staraptor",
+        "level": 36,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Aerial Ace",
+          "Take Down",
+          "Quick Attack",
+          "Double Team"
+        ],
+        "ability": "Intimidate",
+        "nature": "Quirky",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Piplup"
+      },
+      {
+        "name": "Floatzel",
+        "level": 35,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Aqua Jet",
+          "Pursuit",
+          "Quick Attack",
+          "Swift"
+        ],
+        "ability": "Swift Swim",
+        "nature": "Calm",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Piplup"
+      },
+      {
+        "name": "Heracross",
+        "level": 37,
+        "types": [
+          "Bug",
+          "Fighting"
+        ],
+        "moves": [
+          "Brick Break",
+          "Aerial Ace",
+          "Night Slash",
+          "Horn Attack"
+        ],
+        "ability": "Swarm",
+        "nature": "Hasty",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Piplup"
+      },
+      {
+        "name": "Rapidash",
+        "level": 35,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Fire Spin",
+          "Take Down",
+          "Stomp",
+          "Tail Whip"
+        ],
+        "ability": "Run Away",
+        "nature": "Sassy",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Piplup"
       },
       {
         "name": "Torterra",
@@ -1023,11 +1423,16 @@
           "Leech Seed"
         ],
         "ability": "Overgrow",
-        "notes": "If player chose Piplup",
-        "iv_scale": 100
+        "nature": "Mild",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Piplup"
       }
     ],
-    "level_cap": 38
+    "level_cap": 38,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Byron": {
     "pokemon": [
@@ -1045,7 +1450,9 @@
           "Metal Sound"
         ],
         "ability": "Magnet Pull",
-        "iv_scale": 200
+        "nature": "Relaxed",
+        "iv": 200,
+        "gender": "N"
       },
       {
         "name": "Steelix",
@@ -1061,7 +1468,9 @@
           "Sandstorm"
         ],
         "ability": "Rock Head",
-        "iv_scale": 200
+        "nature": "Serious",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Bastiodon",
@@ -1077,15 +1486,19 @@
           "Taunt"
         ],
         "ability": "Sturdy",
-        "item": "Sitrus Berry",
-        "iv_scale": 200
+        "nature": "Lax",
+        "iv": 200,
+        "gender": "M",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 41,
     "trainer_items": [
       "Hyper Potion",
       "Full Restore"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Saturn - Vallor Cavern": {
     "pokemon": [
@@ -1103,7 +1516,9 @@
           "Supersonic"
         ],
         "ability": "Inner Focus",
-        "iv_scale": 200
+        "nature": "Naughty",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Bronzor",
@@ -1119,7 +1534,9 @@
           "Iron Defense"
         ],
         "ability": "Levitate",
-        "iv_scale": 200
+        "nature": "Quirky",
+        "iv": 200,
+        "gender": "N"
       },
       {
         "name": "Toxicroak",
@@ -1132,14 +1549,19 @@
           "Poison Jab",
           "Revenge",
           "Mud Bomb",
-          "Faint Attack"
+          "Feint Attack"
         ],
         "ability": "Anticipation",
-        "item": "Sitrus Berry",
-        "iv_scale": 200
+        "nature": "Adamant",
+        "iv": 200,
+        "gender": "F",
+        "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 40
+    "level_cap": 40,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Mars - Lake Verity": {
     "pokemon": [
@@ -1157,7 +1579,9 @@
           "Supersonic"
         ],
         "ability": "Inner Focus",
-        "iv_scale": 200
+        "nature": "Modest",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Bronzor",
@@ -1173,7 +1597,9 @@
           "Confuse Ray"
         ],
         "ability": "Levitate",
-        "iv_scale": 200
+        "nature": "Relaxed",
+        "iv": 200,
+        "gender": "N"
       },
       {
         "name": "Purugly",
@@ -1183,22 +1609,45 @@
         ],
         "moves": [
           "Slash",
-          "Faint Attack",
+          "Feint Attack",
           "Hypnosis",
           "Fake Out"
         ],
         "ability": "Thick Fat",
-        "item": "Sitrus Berry",
-        "iv_scale": 200
+        "nature": "Bashful",
+        "iv": 200,
+        "gender": "F",
+        "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 40
+    "level_cap": 40,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Candice": {
     "pokemon": [
       {
+        "name": "Sneasel",
+        "level": 40,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          "Slash",
+          "Aerial Ace",
+          "Feint Attack",
+          "Ice Shard"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Docile",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
         "name": "Piloswine",
-        "level": 38,
+        "level": 40,
         "types": [
           "Ice",
           "Ground"
@@ -1210,23 +1659,9 @@
           "Hail"
         ],
         "ability": "Oblivious",
-        "iv_scale": 250
-      },
-      {
-        "name": "Sneasel",
-        "level": 40,
-        "types": [
-          "Dark",
-          "Ice"
-        ],
-        "moves": [
-          "Slash",
-          "Aerial Ace",
-          "Faint Attack",
-          "Ice Shard"
-        ],
-        "ability": "Inner Focus",
-        "iv_scale": 250
+        "nature": "Mild",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Abomasnow",
@@ -1242,7 +1677,9 @@
           "Focus Blast"
         ],
         "ability": "Snow Warning",
-        "iv_scale": 250
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Froslass",
@@ -1258,15 +1695,85 @@
           "Psychic"
         ],
         "ability": "Snow Cloak",
-        "item": "Sitrus Berry",
-        "iv_scale": 250
+        "nature": "Lonely",
+        "iv": 250,
+        "gender": "F",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 44,
     "trainer_items": [
       "Hyper Potion",
       "Full Restore"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
+  },
+  "Cyrus - Galactic Headquarters": {
+    "pokemon": [
+      {
+        "name": "Sneasel",
+        "level": 44,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          "Slash",
+          "Ice Punch",
+          "Quick Attack",
+          "Screech"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Serious",
+        "iv": 250,
+        "gender": "M"
+      },
+      {
+        "name": "Crobat",
+        "level": 44,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Poison Fang",
+          "Air Cutter",
+          "Bite",
+          "Supersonic"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Hasty",
+        "iv": 250,
+        "gender": "M"
+      },
+      {
+        "name": "Honchkrow",
+        "level": 46,
+        "types": [
+          "Dark",
+          "Flying"
+        ],
+        "moves": [
+          "Drill Peck",
+          "Night Shade",
+          "Astonish",
+          "Feint Attack"
+        ],
+        "ability": "Insomnia",
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry"
+      }
+    ],
+    "level_cap": 46,
+    "trainer_items": [
+      "Hyper Potion",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Saturn - Galactic HQ": {
     "pokemon": [
@@ -1284,24 +1791,9 @@
           "Confuse Ray"
         ],
         "ability": "Inner Focus",
-        "iv_scale": 200
-      },
-      {
-        "name": "Toxicroak",
-        "level": 44,
-        "types": [
-          "Poison",
-          "Fighting"
-        ],
-        "moves": [
-          "Poison Jab",
-          "Brick Break",
-          "X Scissor",
-          "Faint Attack"
-        ],
-        "ability": "Anticipation",
-        "item": "Sitrus Berry",
-        "iv_scale": 200
+        "nature": "Bold",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Bronzor",
@@ -1317,10 +1809,34 @@
           "Confuse Ray"
         ],
         "ability": "Levitate",
-        "iv_scale": 200
+        "nature": "Hardy",
+        "iv": 200,
+        "gender": "N"
+      },
+      {
+        "name": "Toxicroak",
+        "level": 44,
+        "types": [
+          "Poison",
+          "Fighting"
+        ],
+        "moves": [
+          "Poison Jab",
+          "Brick Break",
+          "X-Scissor",
+          "Feint Attack"
+        ],
+        "ability": "Anticipation",
+        "nature": "Naughty",
+        "iv": 200,
+        "gender": "F",
+        "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 44
+    "level_cap": 44,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Mars & Jupiter": {
     "pokemon": [
@@ -1338,7 +1854,9 @@
           "Confuse Ray"
         ],
         "ability": "Levitate",
-        "iv_scale": 200
+        "nature": "Brave",
+        "iv": 200,
+        "gender": "N"
       },
       {
         "name": "Golbat",
@@ -1354,7 +1872,9 @@
           "Confuse Ray"
         ],
         "ability": "Inner Focus",
-        "iv_scale": 200
+        "nature": "Lonely",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Purugly",
@@ -1369,8 +1889,10 @@
           "Hypnosis"
         ],
         "ability": "Thick Fat",
-        "item": "Sitrus Berry",
-        "iv_scale": 200
+        "nature": "Jolly",
+        "iv": 200,
+        "gender": "F",
+        "item": "Sitrus Berry"
       },
       {
         "name": "Bronzor",
@@ -1386,7 +1908,9 @@
           "Reflect"
         ],
         "ability": "Levitate",
-        "iv_scale": 200
+        "nature": "Quirky",
+        "iv": 200,
+        "gender": "N"
       },
       {
         "name": "Golbat",
@@ -1402,7 +1926,9 @@
           "Mean Look"
         ],
         "ability": "Inner Focus",
-        "iv_scale": 200
+        "nature": "Brave",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Skuntank",
@@ -1415,15 +1941,324 @@
           "Night Slash",
           "Poison Jab",
           "Flamethrower",
-          "Smoke Screen"
+          "Smokescreen"
         ],
         "ability": "Stench",
-        "item": "Sitrus Berry",
-        "iv_scale": 200
+        "nature": "Relaxed",
+        "iv": 200,
+        "gender": "F",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 46,
-    "doubles": true
+    "doubles": true,
+    "first_trainer_mons": 3,
+    "trainer_items": [],
+    "ai_flags": 15,
+    "partner": {
+      "name": "Barry",
+      "pokemon": [
+        {
+          "name": "Munchlax",
+          "level": 40,
+          "types": [
+            "Normal"
+          ],
+          "moves": [
+            "Body Slam",
+            "Stockpile",
+            "Swallow",
+            "Screech"
+          ],
+          "ability": "Pickup",
+          "nature": "Lonely",
+          "iv": 200,
+          "gender": "M"
+        },
+        {
+          "name": "Staraptor",
+          "level": 42,
+          "types": [
+            "Normal",
+            "Flying"
+          ],
+          "moves": [
+            "Close Combat",
+            "Aerial Ace",
+            "Take Down",
+            "Quick Attack"
+          ],
+          "ability": "Intimidate",
+          "nature": "Calm",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Turtwig"
+        },
+        {
+          "name": "Floatzel",
+          "level": 40,
+          "types": [
+            "Water"
+          ],
+          "moves": [
+            "Aqua Jet",
+            "Pursuit",
+            "Brick Break",
+            "Iron Tail"
+          ],
+          "ability": "Swift Swim",
+          "nature": "Sassy",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Turtwig"
+        },
+        {
+          "name": "Heracross",
+          "level": 42,
+          "types": [
+            "Bug",
+            "Fighting"
+          ],
+          "moves": [
+            "Close Combat",
+            "Brick Break",
+            "Night Slash",
+            "Aerial Ace"
+          ],
+          "ability": "Swarm",
+          "nature": "Jolly",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Turtwig"
+        },
+        {
+          "name": "Roserade",
+          "level": 40,
+          "types": [
+            "Grass",
+            "Poison"
+          ],
+          "moves": [
+            "Giga Drain",
+            "Toxic",
+            "Ingrain",
+            "Grass Whistle"
+          ],
+          "ability": "Natural Cure",
+          "nature": "Sassy",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Turtwig"
+        },
+        {
+          "name": "Infernape",
+          "level": 44,
+          "types": [
+            "Fire",
+            "Fighting"
+          ],
+          "moves": [
+            "Close Combat",
+            "Punishment",
+            "Flame Wheel",
+            "Will-O-Wisp"
+          ],
+          "ability": "Blaze",
+          "nature": "Mild",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Turtwig"
+        },
+        {
+          "name": "Staraptor",
+          "level": 42,
+          "types": [
+            "Normal",
+            "Flying"
+          ],
+          "moves": [
+            "Close Combat",
+            "Aerial Ace",
+            "Take Down",
+            "Quick Attack"
+          ],
+          "ability": "Intimidate",
+          "nature": "Naive",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Chimchar"
+        },
+        {
+          "name": "Roserade",
+          "level": 40,
+          "types": [
+            "Grass",
+            "Poison"
+          ],
+          "moves": [
+            "Giga Drain",
+            "Toxic",
+            "Ingrain",
+            "Grass Whistle"
+          ],
+          "ability": "Natural Cure",
+          "nature": "Mild",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Chimchar"
+        },
+        {
+          "name": "Heracross",
+          "level": 42,
+          "types": [
+            "Bug",
+            "Fighting"
+          ],
+          "moves": [
+            "Close Combat",
+            "Brick Break",
+            "Night Slash",
+            "Aerial Ace"
+          ],
+          "ability": "Swarm",
+          "nature": "Relaxed",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Chimchar"
+        },
+        {
+          "name": "Rapidash",
+          "level": 40,
+          "types": [
+            "Fire"
+          ],
+          "moves": [
+            "Fire Blast",
+            "Will-O-Wisp",
+            "Stomp",
+            "Take Down"
+          ],
+          "ability": "Run Away",
+          "nature": "Brave",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Chimchar"
+        },
+        {
+          "name": "Empoleon",
+          "level": 44,
+          "types": [
+            "Water",
+            "Steel"
+          ],
+          "moves": [
+            "Aqua Jet",
+            "Aerial Ace",
+            "Metal Claw",
+            "Swagger"
+          ],
+          "ability": "Torrent",
+          "nature": "Calm",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Chimchar"
+        },
+        {
+          "name": "Staraptor",
+          "level": 42,
+          "types": [
+            "Normal",
+            "Flying"
+          ],
+          "moves": [
+            "Close Combat",
+            "Aerial Ace",
+            "Take Down",
+            "Quick Attack"
+          ],
+          "ability": "Intimidate",
+          "nature": "Naive",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Piplup"
+        },
+        {
+          "name": "Floatzel",
+          "level": 40,
+          "types": [
+            "Water"
+          ],
+          "moves": [
+            "Aqua Jet",
+            "Pursuit",
+            "Brick Break",
+            "Iron Tail"
+          ],
+          "ability": "Swift Swim",
+          "nature": "Sassy",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Piplup"
+        },
+        {
+          "name": "Heracross",
+          "level": 42,
+          "types": [
+            "Bug",
+            "Fighting"
+          ],
+          "moves": [
+            "Close Combat",
+            "Brick Break",
+            "Night Slash",
+            "Aerial Ace"
+          ],
+          "ability": "Swarm",
+          "nature": "Jolly",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Piplup"
+        },
+        {
+          "name": "Rapidash",
+          "level": 40,
+          "types": [
+            "Fire"
+          ],
+          "moves": [
+            "Fire Blast",
+            "Will-O-Wisp",
+            "Stomp",
+            "Take Down"
+          ],
+          "ability": "Run Away",
+          "nature": "Brave",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Piplup"
+        },
+        {
+          "name": "Torterra",
+          "level": 44,
+          "types": [
+            "Grass",
+            "Ground"
+          ],
+          "moves": [
+            "Giga Drain",
+            "Bite",
+            "Leech Seed",
+            "Synthesis"
+          ],
+          "ability": "Overgrow",
+          "nature": "Serious",
+          "iv": 200,
+          "gender": "M",
+          "notes": "If player chose Piplup"
+        }
+      ]
+    },
+    "team_size": 6
   },
   "Cyrus - Distortion World": {
     "pokemon": [
@@ -1437,11 +2272,13 @@
         "moves": [
           "Flamethrower",
           "Dark Pulse",
-          "Will O Wisp",
+          "Will-O-Wisp",
           "Thunder Fang"
         ],
-        "ability": "Flash Fire",
-        "iv_scale": 250
+        "ability": "Early Bird",
+        "nature": "Bashful",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Honchkrow",
@@ -1457,7 +2294,9 @@
           "Psychic"
         ],
         "ability": "Insomnia",
-        "iv_scale": 250
+        "nature": "Adamant",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Crobat",
@@ -1473,7 +2312,9 @@
           "Confuse Ray"
         ],
         "ability": "Inner Focus",
-        "iv_scale": 250
+        "nature": "Naive",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Gyarados",
@@ -1489,7 +2330,9 @@
           "Earthquake"
         ],
         "ability": "Intimidate",
-        "iv_scale": 250
+        "nature": "Careful",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Weavile",
@@ -1502,18 +2345,22 @@
           "Night Slash",
           "Ice Punch",
           "Fake Out",
-          "X Scissor"
+          "X-Scissor"
         ],
         "ability": "Pressure",
-        "item": "Sitrus Berry",
-        "iv_scale": 250
+        "nature": "Modest",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 48,
     "trainer_items": [
       "Full Restore",
       "Full Restore"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Volkner": {
     "pokemon": [
@@ -1530,7 +2377,9 @@
           "Quick Attack"
         ],
         "ability": "Volt Absorb",
-        "iv_scale": 250
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Raichu",
@@ -1545,7 +2394,9 @@
           "Quick Attack"
         ],
         "ability": "Static",
-        "iv_scale": 250
+        "nature": "Gentle",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Luxray",
@@ -1560,7 +2411,9 @@
           "Fire Fang"
         ],
         "ability": "Rivalry",
-        "iv_scale": 250
+        "nature": "Lax",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Electivire",
@@ -1575,15 +2428,19 @@
           "Giga Impact"
         ],
         "ability": "Motor Drive",
-        "item": "Sitrus Berry",
-        "iv_scale": 2500
+        "nature": "Impish",
+        "iv": 2500,
+        "gender": "M",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 50,
     "trainer_items": [
       "Hyper Potion",
       "Full Restore"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Barry - Victory Road": {
     "pokemon": [
@@ -1598,10 +2455,31 @@
           "Close Combat",
           "Aerial Ace",
           "Steel Wing",
-          "U Turn"
+          "U-turn"
         ],
-        "ability": "Keen Eye",
-        "iv_scale": 200
+        "ability": "Intimidate",
+        "nature": "Careful",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
+      },
+      {
+        "name": "Floatzel",
+        "level": 47,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Aqua Jet",
+          "Crunch",
+          "Ice Fang",
+          "Brick Break"
+        ],
+        "ability": "Swift Swim",
+        "nature": "Hardy",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
       },
       {
         "name": "Heracross",
@@ -1617,7 +2495,29 @@
           "Aerial Ace"
         ],
         "ability": "Swarm",
-        "iv_scale": 200
+        "nature": "Hardy",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
+      },
+      {
+        "name": "Roserade",
+        "level": 47,
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "moves": [
+          "Poison Jab",
+          "Giga Drain",
+          "Shadow Ball",
+          "Grass Whistle"
+        ],
+        "ability": "Natural Cure",
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
       },
       {
         "name": "Snorlax",
@@ -1632,105 +2532,10 @@
           "Rest"
         ],
         "ability": "Immunity",
-        "iv_scale": 200
-      },
-      {
-        "name": "Roserade",
-        "level": 47,
-        "types": [
-          "Grass",
-          "Poison"
-        ],
-        "moves": [
-          "Poison Jab",
-          "Giga Drain",
-          "Shadow Ball",
-          "Grass Whistle"
-        ],
-        "ability": "Natural Cure",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 200
-      },
-      {
-        "name": "Roserade",
-        "level": 47,
-        "types": [
-          "Grass",
-          "Poison"
-        ],
-        "moves": [
-          "Poison Jab",
-          "Giga Drain",
-          "Shadow Ball",
-          "Grass Whistle"
-        ],
-        "ability": "Natural Cure",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 200
-      },
-      {
-        "name": "Floatzel",
-        "level": 47,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Aqua Jet",
-          "Crunch",
-          "Ice Fang",
-          "Brick Break"
-        ],
-        "ability": "Swift Swim",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 200
-      },
-      {
-        "name": "Floatzel",
-        "level": 47,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Aqua Jet",
-          "Crunch",
-          "Ice Fang",
-          "Brick Break"
-        ],
-        "ability": "Swift Swim",
-        "notes": "If player chose Piplup",
-        "iv_scale": 200
-      },
-      {
-        "name": "Rapidash",
-        "level": 47,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Fire Blast",
-          "Sunny Day",
-          "Bounce",
-          "Will O Wisp"
-        ],
-        "ability": "Run Away",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 200
-      },
-      {
-        "name": "Rapidash",
-        "level": 47,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Fire Blast",
-          "Sunny Day",
-          "Bounce",
-          "Will O Wisp"
-        ],
-        "ability": "Run Away",
-        "notes": "If player chose Piplup",
-        "iv_scale": 200
+        "nature": "Naughty",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
       },
       {
         "name": "Infernape",
@@ -1746,8 +2551,103 @@
           "Aerial Ace"
         ],
         "ability": "Blaze",
-        "notes": "If player chose Turtwig",
-        "iv_scale": 200
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Turtwig"
+      },
+      {
+        "name": "Staraptor",
+        "level": 48,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Close Combat",
+          "Aerial Ace",
+          "Steel Wing",
+          "U-turn"
+        ],
+        "ability": "Intimidate",
+        "nature": "Quiet",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Roserade",
+        "level": 47,
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "moves": [
+          "Poison Jab",
+          "Giga Drain",
+          "Shadow Ball",
+          "Grass Whistle"
+        ],
+        "ability": "Natural Cure",
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Heracross",
+        "level": 48,
+        "types": [
+          "Bug",
+          "Fighting"
+        ],
+        "moves": [
+          "Close Combat",
+          "Rock Slide",
+          "Night Slash",
+          "Aerial Ace"
+        ],
+        "ability": "Swarm",
+        "nature": "Timid",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Rapidash",
+        "level": 47,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Fire Blast",
+          "Sunny Day",
+          "Bounce",
+          "Will-O-Wisp"
+        ],
+        "ability": "Run Away",
+        "nature": "Modest",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Snorlax",
+        "level": 49,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Body Slam",
+          "Crunch",
+          "Earthquake",
+          "Rest"
+        ],
+        "ability": "Immunity",
+        "nature": "Careful",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
       },
       {
         "name": "Empoleon",
@@ -1763,8 +2663,102 @@
           "Shadow Claw"
         ],
         "ability": "Torrent",
-        "notes": "If player chose Chimchar",
-        "iv_scale": 200
+        "nature": "Quiet",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Chimchar"
+      },
+      {
+        "name": "Staraptor",
+        "level": 48,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Close Combat",
+          "Aerial Ace",
+          "Steel Wing",
+          "U-turn"
+        ],
+        "ability": "Intimidate",
+        "nature": "Relaxed",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Piplup"
+      },
+      {
+        "name": "Floatzel",
+        "level": 47,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Aqua Jet",
+          "Crunch",
+          "Ice Fang",
+          "Brick Break"
+        ],
+        "ability": "Swift Swim",
+        "nature": "Hardy",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Piplup"
+      },
+      {
+        "name": "Heracross",
+        "level": 48,
+        "types": [
+          "Bug",
+          "Fighting"
+        ],
+        "moves": [
+          "Close Combat",
+          "Rock Slide",
+          "Night Slash",
+          "Aerial Ace"
+        ],
+        "ability": "Swarm",
+        "nature": "Docile",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Piplup"
+      },
+      {
+        "name": "Rapidash",
+        "level": 47,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Fire Blast",
+          "Sunny Day",
+          "Bounce",
+          "Will-O-Wisp"
+        ],
+        "ability": "Run Away",
+        "nature": "Bold",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Piplup"
+      },
+      {
+        "name": "Snorlax",
+        "level": 49,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Body Slam",
+          "Crunch",
+          "Earthquake",
+          "Rest"
+        ],
+        "ability": "Immunity",
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Piplup"
       },
       {
         "name": "Torterra",
@@ -1780,11 +2774,16 @@
           "Synthesis"
         ],
         "ability": "Overgrow",
-        "notes": "If player chose Piplup",
-        "iv_scale": 200
+        "nature": "Modest",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Piplup"
       }
     ],
-    "level_cap": 51
+    "level_cap": 51,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Aaron": {
     "pokemon": [
@@ -1798,11 +2797,13 @@
         "moves": [
           "Air Slash",
           "Bug Buzz",
-          "U Turn",
+          "U-turn",
           "Double Team"
         ],
         "ability": "Speed Boost",
-        "iv_scale": 250
+        "nature": "Rash",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Scizor",
@@ -1813,28 +2814,14 @@
         ],
         "moves": [
           "Iron Head",
-          "X Scissor",
+          "X-Scissor",
           "Night Slash",
           "Quick Attack"
         ],
         "ability": "Swarm",
-        "iv_scale": 250
-      },
-      {
-        "name": "Heracross",
-        "level": 51,
-        "types": [
-          "Bug",
-          "Fighting"
-        ],
-        "moves": [
-          "Megahorn",
-          "Close Combat",
-          "Night Slash",
-          "Stone Edge"
-        ],
-        "ability": "Swarm",
-        "iv_scale": 250
+        "nature": "Gentle",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Vespiquen",
@@ -1850,7 +2837,27 @@
           "Power Gem"
         ],
         "ability": "Pressure",
-        "iv_scale": 250
+        "nature": "Careful",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Heracross",
+        "level": 51,
+        "types": [
+          "Bug",
+          "Fighting"
+        ],
+        "moves": [
+          "Megahorn",
+          "Close Combat",
+          "Night Slash",
+          "Stone Edge"
+        ],
+        "ability": "Swarm",
+        "nature": "Naughty",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Drapion",
@@ -1860,21 +2867,25 @@
           "Dark"
         ],
         "moves": [
-          "X Scissor",
+          "X-Scissor",
           "Cross Poison",
           "Ice Fang",
           "Aerial Ace"
         ],
         "ability": "Battle Armor",
-        "item": "Sitrus Berry",
-        "iv_scale": 250
+        "nature": "Jolly",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 53,
     "trainer_items": [
       "Full Restore",
       "Full Restore"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Bertha": {
     "pokemon": [
@@ -1892,7 +2903,9 @@
           "Sandstorm"
         ],
         "ability": "Oblivious",
-        "iv_scale": 250
+        "nature": "Mild",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Gliscor",
@@ -1908,7 +2921,26 @@
           "Thunder Fang"
         ],
         "ability": "Hyper Cutter",
-        "iv_scale": 250
+        "nature": "Serious",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Hippowdon",
+        "level": 52,
+        "types": [
+          "Ground"
+        ],
+        "moves": [
+          "Earthquake",
+          "Stone Edge",
+          "Crunch",
+          "Yawn"
+        ],
+        "ability": "Sand Stream",
+        "nature": "Quirky",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Golem",
@@ -1924,22 +2956,9 @@
           "Sandstorm"
         ],
         "ability": "Rock Head",
-        "iv_scale": 250
-      },
-      {
-        "name": "Hippowdon",
-        "level": 52,
-        "types": [
-          "Ground"
-        ],
-        "moves": [
-          "Earthquake",
-          "Stone Edge",
-          "Crunch",
-          "Yawn"
-        ],
-        "ability": "Sand Stream",
-        "iv_scale": 250
+        "nature": "Docile",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Rhyperior",
@@ -1955,15 +2974,19 @@
           "Avalanche"
         ],
         "ability": "Lightning Rod",
-        "item": "Sitrus Berry",
-        "iv_scale": 250
+        "nature": "Naughty",
+        "iv": 250,
+        "gender": "F",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 55,
     "trainer_items": [
       "Full Restore",
       "Full Restore"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Flint": {
     "pokemon": [
@@ -1981,7 +3004,9 @@
           "Sunny Day"
         ],
         "ability": "Early Bird",
-        "iv_scale": 250
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Flareon",
@@ -1993,10 +3018,12 @@
           "Overheat",
           "Giga Impact",
           "Quick Attack",
-          "Will O Wisp"
+          "Will-O-Wisp"
         ],
         "ability": "Flash Fire",
-        "iv_scale": 250
+        "nature": "Quirky",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Rapidash",
@@ -2011,7 +3038,9 @@
           "Sunny Day"
         ],
         "ability": "Run Away",
-        "iv_scale": 250
+        "nature": "Docile",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Infernape",
@@ -2027,7 +3056,9 @@
           "Earthquake"
         ],
         "ability": "Blaze",
-        "iv_scale": 250
+        "nature": "Bold",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Magmortar",
@@ -2042,15 +3073,19 @@
           "Hyper Beam"
         ],
         "ability": "Flame Body",
-        "item": "Sitrus Berry",
-        "iv_scale": 250
+        "nature": "Gentle",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 57,
     "trainer_items": [
       "Full Restore",
       "Full Restore"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Lucian": {
     "pokemon": [
@@ -2058,8 +3093,7 @@
         "name": "Mr. Mime",
         "level": 53,
         "types": [
-          "Psychic",
-          "Fairy"
+          "Psychic"
         ],
         "moves": [
           "Psychic",
@@ -2068,7 +3102,9 @@
           "Light Screen"
         ],
         "ability": "Soundproof",
-        "iv_scale": 250
+        "nature": "Hasty",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Espeon",
@@ -2083,7 +3119,9 @@
           "Signal Beam"
         ],
         "ability": "Synchronize",
-        "iv_scale": 250
+        "nature": "Hardy",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Bronzong",
@@ -2099,7 +3137,9 @@
           "Calm Mind"
         ],
         "ability": "Levitate",
-        "iv_scale": 250
+        "nature": "Naive",
+        "iv": 250,
+        "gender": "N"
       },
       {
         "name": "Alakazam",
@@ -2114,7 +3154,9 @@
           "Recover"
         ],
         "ability": "Synchronize",
-        "iv_scale": 250
+        "nature": "Hardy",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Gallade",
@@ -2130,15 +3172,19 @@
           "Stone Edge"
         ],
         "ability": "Steadfast",
-        "item": "Sitrus Berry",
-        "iv_scale": 250
+        "nature": "Careful",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 59,
     "trainer_items": [
       "Full Restore",
       "Full Restore"
-    ]
+    ],
+    "ai_flags": 15,
+    "doubles": false
   },
   "Cynthia": {
     "pokemon": [
@@ -2156,7 +3202,9 @@
           "Shadow Ball"
         ],
         "ability": "Pressure",
-        "iv_scale": 250
+        "nature": "Timid",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Roserade",
@@ -2172,7 +3220,27 @@
           "Extrasensory"
         ],
         "ability": "Natural Cure",
-        "iv_scale": 250
+        "nature": "Mild",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Togekiss",
+        "level": 60,
+        "types": [
+          "Flying",
+          "Normal"
+        ],
+        "moves": [
+          "Air Slash",
+          "Aura Sphere",
+          "Water Pulse",
+          "Shock Wave"
+        ],
+        "ability": "Hustle",
+        "nature": "Hardy",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Lucario",
@@ -2188,23 +3256,9 @@
           "Stone Edge"
         ],
         "ability": "Steadfast",
-        "iv_scale": 250
-      },
-      {
-        "name": "Togekiss",
-        "level": 60,
-        "types": [
-          "Fairy",
-          "Flying"
-        ],
-        "moves": [
-          "Air Slash",
-          "Aura Sphere",
-          "Water Pulse",
-          "Shock Wave"
-        ],
-        "ability": "Hustle",
-        "iv_scale": 250
+        "nature": "Careful",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Milotic",
@@ -2219,7 +3273,9 @@
           "Dragon Pulse"
         ],
         "ability": "Marvel Scale",
-        "iv_scale": 250
+        "nature": "Docile",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Garchomp",
@@ -2235,8 +3291,10 @@
           "Giga Impact"
         ],
         "ability": "Sand Veil",
-        "item": "Sitrus Berry",
-        "iv_scale": 250
+        "nature": "Quirky",
+        "iv": 250,
+        "gender": "F",
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 62,
@@ -2245,6 +3303,8 @@
       "Full Restore",
       "Full Restore",
       "Full Restore"
-    ]
+    ],
+    "ai_flags": 7,
+    "doubles": false
   }
 }

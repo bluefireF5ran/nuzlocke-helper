@@ -185,6 +185,7 @@ def _run_monte_carlo(roster_party, smogon_boss, matchups, boss_data, plans,
             "ability": bm.get("ability", ""),
             "item": bm.get("item", ""),
             "moves": bm.get("moves", []),
+            "gender": bm.get("gender", ""),
         })
 
     set_owners(boss_mons, boss_data)
@@ -200,7 +201,7 @@ def _run_monte_carlo(roster_party, smogon_boss, matchups, boss_data, plans,
             plan.update(same)
             continue
         try:
-            side, side_matchups = add_partner(player_mons, smogon_boss, matchups, boss_data, plan_order)
+            side, side_matchups = add_partner(player_mons, smogon_boss, matchups, boss_data, plan_order, starter)
             mc = BattleSimulator.monte_carlo(
                 side, boss_mons, side_matchups,
                 ai_flags=flags,

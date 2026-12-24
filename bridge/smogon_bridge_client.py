@@ -213,6 +213,8 @@ def build_smogon_boss_team(boss_data: dict, player_starter: str = "") -> list:
         }
         if boosts:
             entry["player_boosts"] = boosts
+        if "gender" in bmon:
+            entry["gender"] = bmon["gender"]
         boss_team.append(entry)
     number_repeats(boss_team)
     return boss_team

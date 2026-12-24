@@ -1,9 +1,11 @@
-"""Rewrites the base data of a Gen 3 game from its pret decompilation.
+"""Rewrites the base data of a Gen 3 or 4 game from its pret decompilation.
 
 Species (stats, types, abilities), catch rates, moves and level-up learnsets.
-The display names already used in data/ are kept. Run audit_game_data.py after.
+In Gen 4 also growth rates, base experience and what each species learns from
+machines and tutors. The display names already used in data/ are kept. Run
+audit_game_data.py after.
 
-Usage: python scripts/rebuild_base_data.py PRET_DIR emerald
+Usage: python scripts/rebuild_base_data.py PRET_DIR (emerald|platinum|hgss)
 """
 
 import json
@@ -23,7 +25,7 @@ def read(game, name):
 
 def write(game, name, value):
     path = DATA / game / f"{name}.json"
-    raw = path.read_bytes()
+    raw = path.read_bytes() if path.exists() else b"\n"
     text = json.dumps(value, indent=2, ensure_ascii=False)
     if raw.endswith(b"\n"):
         text += "\n"
@@ -33,10 +35,14 @@ def write(game, name, value):
 def main():
     src, game = load(sys.argv[1], sys.argv[2]), sys.argv[2]
     species, moves, learnsets = (read(game, n) for n in ("species", "moves", "learnsets"))
-    ability_names = {norm(a): a for g in ("emerald", "frlg") for v in read(g, "species").values()
+    ability_names = {norm(a): a for g in ("emerald", "frlg", game) for v in read(g, "species").values()
                      for a in v["abilities"]}
-    move_names = {norm(k): k for k in moves}
     real, real_moves = src.species(), src.moves()
+    gen4 = game in ("platinum", "hgss")
+    if gen4:
+        moves.update({name: {"category": ""} for name in ("Destiny Bond", "Encore", "Lock-On", "Worry Seed")
+                      if name not in moves})
+    move_names = {norm(k): k for k in moves}
     for name, entry in species.items():
         r = real[norm(name)]
         entry["types"] = sorted((t.title() for t in r["types"]),
@@ -53,7 +59,7 @@ def main():
         if r["power"] != 1:  # 1 marks fixed or variable damage
             entry["power"] = r["power"]
         if "category" in entry:
-            entry["category"] = ("Status" if r["power"] == 0 else
+            entry["category"] = r["category"] if gen4 else ("Status" if r["power"] == 0 else
                                  "Special" if r["type"] in SPECIAL else "Physical")
         if "priority" in entry:
             entry["priority"] = r["priority"]
@@ -62,6 +68,18 @@ def main():
     write(game, "catch_rates", catch)
     write(game, "moves", moves)
     write(game, "learnsets", learnsets)
+    if gen4:
+        machines, tutors = src.tm_compat(), src.tutor_compat()
+        write(game, "tm_compat", {n: sorted(move_names[m] for m in machines[norm(n)])
+                                  for n in species if machines[norm(n)]})
+        write(game, "pret_tutor_compat", {n: sorted(move_names[m] for m in tutors[norm(n)])
+                                          for n in species if tutors[norm(n)]})
+        write(game, "base_exp", {n: real[norm(n)]["exp"] for n in species})
+        rates = {}
+        for name in species:
+            rates.setdefault(real[norm(name)]["growth"], []).append(name)
+        write(game, "growth_rates", {rate: mons if isinstance(mons, str) else sorted(rates[norm(rate)])
+                                     for rate, mons in read(game, "growth_rates").items()})
 
 
 if __name__ == "__main__":

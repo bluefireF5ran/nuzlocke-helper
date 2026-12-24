@@ -1,7 +1,8 @@
 """Compares data/<game> with the pret decompilations and prints every difference.
 
 Usage: python scripts/audit_game_data.py PRET_DIR [game ...]
-PRET_DIR holds clones of pokefirered, pokeemerald and pokecrystal.
+PRET_DIR holds clones of pokefirered, pokeemerald, pokecrystal, pokeplatinum
+and pokeheartgold (only those of the games asked for).
 Read-only: it never writes to data/.
 """
 
@@ -33,9 +34,18 @@ AI_BITS = ("CHECK_BAD_MOVE", "TRY_TO_FAINT", "CHECK_VIABILITY", "SETUP_FIRST_TUR
            "PREFER_POWER_EXTREMES", "PREFER_BATON_PASS", "DOUBLE_BATTLE", "HP_AWARE")
 
 
+def barry(place):
+    """His teams by the player's starter."""
+    return by_starter(f"RIVAL_{place}", ("TURTWIG", "CHIMCHAR", "PIPLUP"))
+
+
+def silver(*numbers):
+    return [f"SILVER {n}" for n in numbers]
+
+
 def ai_fields(trainers):
     """The AI flags of a boss; the rival's can change with the starter."""
-    flags = [sum(1 << AI_BITS.index(f) for f in t["flags"]) for t in trainers]
+    flags = [t["ai_flags"] if "ai_flags" in t else sum(1 << AI_BITS.index(f) for f in t["flags"]) for t in trainers]
     if len(trainers) != 3 or len(set(flags)) == 1:
         return {"ai_flags": flags[0]}
     usual = max(flags, key=flags.count)
@@ -85,6 +95,43 @@ BOSSES = {
         "Lt. Surge": ["LtSurge 1"], "Sabrina": ["Sabrina 1"], "Erika": ["Erika 1"], "Misty": ["Misty 1"],
         "Janine": ["Janine 1"], "Brock": ["Brock 1"], "Silver - Mt Moon": ["Rival2 1", "Rival2 2", "Rival2 3"],
         "Blaine": ["Blaine 1"], "Blue": ["Blue 1"], "Red": ["Red 1"],
+    },
+    "platinum": {
+        "Barry - Route 201": barry("ROUTE_201"), "Barry - Route 203": barry("ROUTE_203"),
+        "Roark": ["LEADER_ROARK"], "Mars - valley windworks post": ["COMMANDER_MARS_VALLEY_WINDWORKS"],
+        "Gardenia": ["LEADER_GARDENIA"], "Jupiter": ["COMMANDER_JUPITER_TEAM_GALACTIC_ETERNA_BUILDING"],
+        "Fantina": ["LEADER_FANTINA"], "Barry - Hearthome City": barry("ROUTE_209"),
+        "Maylene": ["LEADER_MAYLENE"], "Barry - Pastoria City": barry("PASTORIA_CITY"),
+        "Crasher Wake": ["LEADER_WAKE"], "Cyrus - Celestic Town": ["GALACTIC_BOSS_CYRUS_CELESTIC_TOWN_RUINS"],
+        "Barry - Canalave City": barry("CANALAVE_CITY"), "Byron": ["LEADER_BYRON"],
+        "Saturn - Vallor Cavern": ["COMMANDER_SATURN_VALOR_CAVERN"],
+        "Mars - Lake Verity": ["COMMANDER_MARS_LAKE_VERITY"], "Candice": ["LEADER_CANDICE"],
+        "Cyrus - Galactic Headquarters": ["GALACTIC_BOSS_CYRUS_GALACTIC_HQ"],
+        "Saturn - Galactic HQ": ["COMMANDER_SATURN_GALACTIC_HQ"],
+        "Mars & Jupiter": ["COMMANDER_MARS_SPEAR_PILLAR", "COMMANDER_JUPITER_SPEAR_PILLAR"],
+        "Cyrus - Distortion World": ["GALACTIC_BOSS_CYRUS_DISTORTION_WORLD"], "Volkner": ["LEADER_VOLKNER"],
+        "Barry - Victory Road": barry("POKEMON_LEAGUE"), "Aaron": ["ELITE_FOUR_AARON"],
+        "Bertha": ["ELITE_FOUR_BERTHA"], "Flint": ["ELITE_FOUR_FLINT"], "Lucian": ["ELITE_FOUR_LUCIAN"],
+        "Cynthia": ["CHAMPION_CYNTHIA"],
+    },
+    "hgss": {
+        # Silver's teams by the player's starter: Chikorita, Cyndaquil, Totodile
+        "Silver - Cherrygrove City": silver(2, 3, 265), "Elder Li": ["LI 290"], "Falkner": ["FALKNER 20"],
+        "Executive Proton - Slowpoke Well": ["PROTON 486"], "Bugsy": ["BUGSY 21"],
+        "Silver - Exit to Ilex Forest": silver(266, 269, 1), "Whitney": ["WHITNEY 30"],
+        "Silver - Burned tower": silver(267, 270, 263), "Morty": ["MORTY 31"], "Eusine": ["EUSINE 498"],
+        "Chuck": ["CHUCK 34"], "Jasmine": ["JASMINE 33"], "Executive Petrel - Rocket Hideout": ["PETREL 488"],
+        "Executive Ariana & Grunt": ["ARIANA 479", "GRUNT 499"], "Pryce": ["PRYCE 32"],
+        "Silver - Goldenrod tunnel": silver(289, 271, 288),
+        "Executive Petrel - Goldenrod Radio Tower": ["PETREL 487"],
+        "Executive Proton - Goldenrod Radio Tower": ["PROTON 706"], "Executive Ariana": ["ARIANA 478"],
+        "Executive Archer": ["ARCHER 485"], "Clair": ["CLAIR 35"],
+        "Kimono Girls": ["ZUKI 162", "NAOKO 160", "MIKI 164", "SAYO 161", "KUNI 163"],
+        "Silver - Victory road": silver(268, 272, 264), "Will": ["WILL 245"], "Koga": ["KOGA 247"],
+        "Bruno": ["BRUNO 418"], "Karen": ["KAREN 246"], "Lance": ["LANCE 244"], "Lt. Surge": ["LT. SURGE 255"],
+        "Sabrina": ["SABRINA 258"], "Erika": ["ERIKA 256"], "Janine": ["JANINE 257"], "Misty": ["MISTY 254"],
+        "Brock": ["BROCK 253"], "Silver - Mt Moon": silver(286, 287, 285), "Blaine": ["BLAINE 259"],
+        "Blue": ["BLUE 261"], "Red": ["RED 260"],
     },
 }
 

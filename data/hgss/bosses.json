@@ -12,6 +12,9 @@
           "Leer"
         ],
         "ability": "Blaze",
+        "nature": "Gentle",
+        "iv": 0,
+        "gender": "M",
         "notes": "If player chose Chikorita"
       },
       {
@@ -25,6 +28,9 @@
           "Leer"
         ],
         "ability": "Torrent",
+        "nature": "Lax",
+        "iv": 0,
+        "gender": "M",
         "notes": "If player chose Cyndaquil"
       },
       {
@@ -38,10 +44,16 @@
           "Growl"
         ],
         "ability": "Overgrow",
+        "nature": "Sassy",
+        "iv": 0,
+        "gender": "M",
         "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 5
+    "level_cap": 5,
+    "trainer_items": [],
+    "ai_flags": 1,
+    "doubles": false
   },
   "Elder Li": {
     "pokemon": [
@@ -56,7 +68,10 @@
           "Vine Whip",
           "Growth"
         ],
-        "ability": "Chlorophyll"
+        "ability": "Chlorophyll",
+        "nature": "Bold",
+        "iv": 0,
+        "gender": "M"
       },
       {
         "name": "Bellsprout",
@@ -69,7 +84,10 @@
           "Vine Whip",
           "Growth"
         ],
-        "ability": "Chlorophyll"
+        "ability": "Chlorophyll",
+        "nature": "Bold",
+        "iv": 0,
+        "gender": "M"
       },
       {
         "name": "Hoothoot",
@@ -80,13 +98,20 @@
         ],
         "moves": [
           "Growl",
+          "Foresight",
           "Hypnosis",
           "Peck"
         ],
-        "ability": "Insomnia"
+        "ability": "Insomnia",
+        "nature": "Quiet",
+        "iv": 0,
+        "gender": "M"
       }
     ],
-    "level_cap": 10
+    "level_cap": 10,
+    "trainer_items": [],
+    "ai_flags": 5,
+    "doubles": false
   },
   "Falkner": {
     "pokemon": [
@@ -101,7 +126,10 @@
           "Tackle",
           "Sand Attack"
         ],
-        "ability": "Keen Eye"
+        "ability": "Keen Eye",
+        "nature": "Lonely",
+        "iv": 50,
+        "gender": "M"
       },
       {
         "name": "Pidgeotto",
@@ -115,10 +143,16 @@
           "Roost",
           "Gust"
         ],
-        "ability": "Keen Eye"
+        "ability": "Keen Eye",
+        "nature": "Hardy",
+        "iv": 50,
+        "gender": "M"
       }
     ],
-    "level_cap": 13
+    "level_cap": 13,
+    "trainer_items": [],
+    "ai_flags": 3,
+    "doubles": false
   },
   "Executive Proton - Slowpoke Well": {
     "pokemon": [
@@ -133,7 +167,10 @@
           "Leech Life",
           "Supersonic"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Impish",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Koffing",
@@ -147,10 +184,16 @@
           "Smog",
           "Smokescreen"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Modest",
+        "iv": 100,
+        "gender": "M"
       }
     ],
-    "level_cap": 12
+    "level_cap": 12,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Bugsy": {
     "pokemon": [
@@ -168,6 +211,9 @@
           "Focus Energy"
         ],
         "ability": "Technician",
+        "nature": "Gentle",
+        "iv": 80,
+        "gender": "F",
         "item": "Sitrus Berry"
       },
       {
@@ -180,7 +226,10 @@
         "moves": [
           "Poison Sting"
         ],
-        "ability": "Shed Skin"
+        "ability": "Shed Skin",
+        "nature": "Quirky",
+        "iv": 80,
+        "gender": "F"
       },
       {
         "name": "Metapod",
@@ -191,10 +240,18 @@
         "moves": [
           "Tackle"
         ],
-        "ability": "Shed Skin"
+        "ability": "Shed Skin",
+        "nature": "Serious",
+        "iv": 80,
+        "gender": "F"
       }
     ],
-    "level_cap": 17
+    "level_cap": 17,
+    "trainer_items": [
+      "Super Potion"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Silver - Exit to Ilex Forest": {
     "pokemon": [
@@ -211,7 +268,11 @@
           "Mean Look",
           "Curse"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Adamant",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Zubat",
@@ -226,7 +287,11 @@
           "Astonish",
           "Bite"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Gentle",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Quilava",
@@ -241,7 +306,48 @@
           "Quick Attack"
         ],
         "ability": "Blaze",
+        "nature": "Quirky",
+        "iv": 30,
+        "gender": "M",
         "notes": "If player chose Chikorita"
+      },
+      {
+        "name": "Gastly",
+        "level": 14,
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "moves": [
+          "Lick",
+          "Spite",
+          "Mean Look",
+          "Curse"
+        ],
+        "ability": "Levitate",
+        "nature": "Bold",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Zubat",
+        "level": 16,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Leech Life",
+          "Supersonic",
+          "Astonish",
+          "Bite"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Careful",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
       },
       {
         "name": "Croconaw",
@@ -256,7 +362,48 @@
           "Scary Face"
         ],
         "ability": "Torrent",
+        "nature": "Sassy",
+        "iv": 30,
+        "gender": "M",
         "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Gastly",
+        "level": 14,
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "moves": [
+          "Lick",
+          "Spite",
+          "Mean Look",
+          "Curse"
+        ],
+        "ability": "Levitate",
+        "nature": "Modest",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Zubat",
+        "level": 16,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Leech Life",
+          "Supersonic",
+          "Astonish",
+          "Bite"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Brave",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Totodile"
       },
       {
         "name": "Bayleef",
@@ -265,16 +412,22 @@
           "Grass"
         ],
         "moves": [
+          "Razor Leaf",
           "Poison Powder",
-          "Reflect",
           "Synthesis",
-          "Razor Leaf"
+          "Reflect"
         ],
         "ability": "Overgrow",
+        "nature": "Serious",
+        "iv": 30,
+        "gender": "M",
         "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 18
+    "level_cap": 18,
+    "trainer_items": [],
+    "ai_flags": 35,
+    "doubles": false
   },
   "Whitney": {
     "pokemon": [
@@ -282,7 +435,7 @@
         "name": "Clefairy",
         "level": 17,
         "types": [
-          "Fairy"
+          "Normal"
         ],
         "moves": [
           "Double Slap",
@@ -290,7 +443,10 @@
           "Encore",
           "Metronome"
         ],
-        "ability": "Cute Charm"
+        "ability": "Cute Charm",
+        "nature": "Modest",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Miltank",
@@ -305,10 +461,19 @@
           "Milk Drink"
         ],
         "ability": "Scrappy",
+        "nature": "Calm",
+        "iv": 100,
+        "gender": "F",
         "item": "Lum Berry"
       }
     ],
-    "level_cap": 19
+    "level_cap": 19,
+    "trainer_items": [
+      "Super Potion",
+      "Super Potion"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Silver - Burned tower": {
     "pokemon": [
@@ -325,22 +490,11 @@
           "Mean Look",
           "Curse"
         ],
-        "ability": "Levitate"
-      },
-      {
-        "name": "Zubat",
-        "level": 20,
-        "types": [
-          "Poison",
-          "Flying"
-        ],
-        "moves": [
-          "Wing Attack",
-          "Supersonic",
-          "Astonish",
-          "Bite"
-        ],
-        "ability": "Inner Focus"
+        "ability": "Levitate",
+        "nature": "Hasty",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Magnemite",
@@ -350,12 +504,35 @@
           "Steel"
         ],
         "moves": [
+          "Thunder Wave",
           "Thunder Shock",
           "Supersonic",
-          "Sonic Boom",
-          "Thunder Wave"
+          "Sonic Boom"
         ],
-        "ability": "Magnet Pull"
+        "ability": "Magnet Pull",
+        "nature": "Careful",
+        "iv": 80,
+        "gender": "N",
+        "notes": "If player chose Chikorita"
+      },
+      {
+        "name": "Zubat",
+        "level": 20,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Astonish",
+          "Supersonic",
+          "Bite",
+          "Wing Attack"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Relaxed",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Quilava",
@@ -370,7 +547,67 @@
           "Quick Attack"
         ],
         "ability": "Blaze",
+        "nature": "Timid",
+        "iv": 80,
+        "gender": "M",
         "notes": "If player chose Chikorita"
+      },
+      {
+        "name": "Gastly",
+        "level": 20,
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "moves": [
+          "Lick",
+          "Confuse Ray",
+          "Mean Look",
+          "Curse"
+        ],
+        "ability": "Levitate",
+        "nature": "Jolly",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Magnemite",
+        "level": 18,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          "Thunder Wave",
+          "Thunder Shock",
+          "Supersonic",
+          "Sonic Boom"
+        ],
+        "ability": "Magnet Pull",
+        "nature": "Hardy",
+        "iv": 80,
+        "gender": "N",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Zubat",
+        "level": 20,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Astonish",
+          "Supersonic",
+          "Bite",
+          "Wing Attack"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Lax",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
       },
       {
         "name": "Croconaw",
@@ -379,13 +616,73 @@
           "Water"
         ],
         "moves": [
-          "Water Gun",
           "Scary Face",
           "Ice Fang",
+          "Water Gun",
           "Bite"
         ],
         "ability": "Torrent",
+        "nature": "Impish",
+        "iv": 80,
+        "gender": "M",
         "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Gastly",
+        "level": 20,
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "moves": [
+          "Lick",
+          "Confuse Ray",
+          "Mean Look",
+          "Curse"
+        ],
+        "ability": "Levitate",
+        "nature": "Careful",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Magnemite",
+        "level": 18,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          "Thunder Wave",
+          "Thunder Shock",
+          "Supersonic",
+          "Sonic Boom"
+        ],
+        "ability": "Magnet Pull",
+        "nature": "Timid",
+        "iv": 80,
+        "gender": "N",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Zubat",
+        "level": 20,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Astonish",
+          "Supersonic",
+          "Bite",
+          "Wing Attack"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Hardy",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Totodile"
       },
       {
         "name": "Bayleef",
@@ -394,16 +691,22 @@
           "Grass"
         ],
         "moves": [
+          "Synthesis",
           "Reflect",
           "Magical Leaf",
-          "Poison Powder",
-          "Synthesis"
+          "Poison Powder"
         ],
         "ability": "Overgrow",
+        "nature": "Calm",
+        "iv": 80,
+        "gender": "M",
         "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 22
+    "level_cap": 22,
+    "trainer_items": [],
+    "ai_flags": 35,
+    "doubles": false
   },
   "Morty": {
     "pokemon": [
@@ -420,7 +723,10 @@
           "Mean Look",
           "Curse"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Rash",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Haunter",
@@ -435,7 +741,10 @@
           "Curse",
           "Nightmare"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Careful",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Gengar",
@@ -451,6 +760,9 @@
           "Sucker Punch"
         ],
         "ability": "Levitate",
+        "nature": "Bold",
+        "iv": 100,
+        "gender": "M",
         "item": "Sitrus Berry"
       },
       {
@@ -466,10 +778,19 @@
           "Sucker Punch",
           "Night Shade"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Serious",
+        "iv": 100,
+        "gender": "M"
       }
     ],
-    "level_cap": 25
+    "level_cap": 25,
+    "trainer_items": [
+      "Hyper Potion",
+      "Hyper Potion"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Eusine": {
     "pokemon": [
@@ -480,12 +801,15 @@
           "Psychic"
         ],
         "moves": [
+          "Dream Eater",
           "Hypnosis",
           "Disable",
-          "Confusion",
-          "Dream Eater"
+          "Confusion"
         ],
-        "ability": "Insomnia"
+        "ability": "Insomnia",
+        "nature": "Quiet",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Haunter",
@@ -495,12 +819,15 @@
           "Poison"
         ],
         "moves": [
-          "Hypnosis",
           "Lick",
+          "Hypnosis",
           "Mean Look",
           "Curse"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Impish",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Electrode",
@@ -509,15 +836,21 @@
           "Electric"
         ],
         "moves": [
-          "Sonic Boom",
-          "Rollout",
           "Screech",
-          "Thunder"
+          "Sonic Boom",
+          "Thunder",
+          "Rollout"
         ],
-        "ability": "Static"
+        "ability": "Static",
+        "nature": "Impish",
+        "iv": 150,
+        "gender": "N"
       }
     ],
-    "level_cap": 27
+    "level_cap": 27,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Chuck": {
     "pokemon": [
@@ -533,7 +866,10 @@
           "Focus Punch",
           "Rock Slide"
         ],
-        "ability": "Vital Spirit"
+        "ability": "Vital Spirit",
+        "nature": "Lax",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Poliwrath",
@@ -549,10 +885,19 @@
           "Body Slam"
         ],
         "ability": "Water Absorb",
+        "nature": "Careful",
+        "iv": 150,
+        "gender": "M",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 31
+    "level_cap": 31,
+    "trainer_items": [
+      "Hyper Potion",
+      "Hyper Potion"
+    ],
+    "ai_flags": 5,
+    "doubles": false
   },
   "Jasmine": {
     "pokemon": [
@@ -569,7 +914,10 @@
           "Sonic Boom",
           "Thunder Wave"
         ],
-        "ability": "Magnet Pull"
+        "ability": "Magnet Pull",
+        "nature": "Sassy",
+        "iv": 150,
+        "gender": "N"
       },
       {
         "name": "Magnemite",
@@ -584,7 +932,10 @@
           "Sonic Boom",
           "Thunder Wave"
         ],
-        "ability": "Sturdy"
+        "ability": "Sturdy",
+        "nature": "Careful",
+        "iv": 150,
+        "gender": "N"
       },
       {
         "name": "Steelix",
@@ -600,10 +951,19 @@
           "Iron Tail"
         ],
         "ability": "Sturdy",
+        "nature": "Bold",
+        "iv": 150,
+        "gender": "F",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 35
+    "level_cap": 35,
+    "trainer_items": [
+      "Hyper Potion",
+      "Hyper Potion"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Executive Petrel - Rocket Hideout": {
     "pokemon": [
@@ -620,21 +980,10 @@
           "Wing Attack",
           "Confuse Ray"
         ],
-        "ability": "Inner Focus"
-      },
-      {
-        "name": "Koffing",
-        "level": 22,
-        "types": [
-          "Poison"
-        ],
-        "moves": [
-          "Smog",
-          "Smokescreen",
-          "Assurance",
-          "Self-Destruct"
-        ],
-        "ability": "Levitate"
+        "ability": "Inner Focus",
+        "nature": "Relaxed",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Raticate",
@@ -648,10 +997,33 @@
           "Scary Face",
           "Crunch"
         ],
-        "ability": "Guts"
+        "ability": "Guts",
+        "nature": "Calm",
+        "iv": 100,
+        "gender": "M"
+      },
+      {
+        "name": "Koffing",
+        "level": 22,
+        "types": [
+          "Poison"
+        ],
+        "moves": [
+          "Smog",
+          "Smokescreen",
+          "Assurance",
+          "Self-Destruct"
+        ],
+        "ability": "Levitate",
+        "nature": "Rash",
+        "iv": 100,
+        "gender": "M"
       }
     ],
-    "level_cap": 24
+    "level_cap": 24,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Executive Ariana & Grunt": {
     "pokemon": [
@@ -667,7 +1039,10 @@
           "Crunch",
           "Glare"
         ],
-        "ability": "Intimidate"
+        "ability": "Intimidate",
+        "nature": "Hardy",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Gloom",
@@ -677,12 +1052,15 @@
           "Poison"
         ],
         "moves": [
-          "Sweet Scent",
           "Mega Drain",
-          "Acid",
-          "Sleep Powder"
+          "Sweet Scent",
+          "Sleep Powder",
+          "Acid"
         ],
-        "ability": "Chlorophyll"
+        "ability": "Chlorophyll",
+        "nature": "Modest",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Murkrow",
@@ -692,12 +1070,15 @@
           "Flying"
         ],
         "moves": [
-          "Night Shade",
           "Wing Attack",
+          "Pursuit",
           "Astonish",
-          "Pursuit"
+          "Night Shade"
         ],
-        "ability": "Super Luck"
+        "ability": "Super Luck",
+        "nature": "Lonely",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Drowzee",
@@ -706,12 +1087,15 @@
           "Psychic"
         ],
         "moves": [
+          "Hypnosis",
           "Disable",
           "Confusion",
-          "Headbutt",
-          "Poison Gas"
+          "Headbutt"
         ],
-        "ability": "Insomnia"
+        "ability": "Insomnia",
+        "nature": "Naive",
+        "iv": 30,
+        "gender": "M"
       },
       {
         "name": "Grimer",
@@ -720,16 +1104,46 @@
           "Poison"
         ],
         "moves": [
-          "Mud-Slap",
-          "Minimize",
+          "Sludge",
           "Disable",
-          "Sludge"
+          "Mud-Slap",
+          "Minimize"
         ],
-        "ability": "Stench"
+        "ability": "Stench",
+        "nature": "Hasty",
+        "iv": 30,
+        "gender": "M"
       }
     ],
     "level_cap": 27,
-    "doubles": true
+    "doubles": true,
+    "first_trainer_mons": 3,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "partner": {
+      "name": "Lance",
+      "pokemon": [
+        {
+          "name": "Dragonite",
+          "level": 40,
+          "types": [
+            "Dragon",
+            "Flying"
+          ],
+          "moves": [
+            "Fly",
+            "Twister",
+            "Thunder",
+            "Hyper Beam"
+          ],
+          "ability": "Inner Focus",
+          "nature": "Rash",
+          "iv": 250,
+          "gender": "M"
+        }
+      ]
+    },
+    "team_size": 6
   },
   "Pryce": {
     "pokemon": [
@@ -745,7 +1159,10 @@
           "Icy Wind",
           "Rest"
         ],
-        "ability": "Thick Fat"
+        "ability": "Thick Fat",
+        "nature": "Sassy",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Dewgong",
@@ -760,7 +1177,10 @@
           "Aurora Beam",
           "Rest"
         ],
-        "ability": "Thick Fat"
+        "ability": "Thick Fat",
+        "nature": "Rash",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Piloswine",
@@ -776,10 +1196,19 @@
           "Blizzard"
         ],
         "ability": "Snow Cloak",
+        "nature": "Calm",
+        "iv": 150,
+        "gender": "M",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 34
+    "level_cap": 34,
+    "trainer_items": [
+      "Hyper Potion",
+      "Full Restore"
+    ],
+    "ai_flags": 519,
+    "doubles": false
   },
   "Silver - Goldenrod tunnel": {
     "pokemon": [
@@ -791,12 +1220,16 @@
           "Flying"
         ],
         "moves": [
-          "Air Cutter",
-          "Confuse Ray",
+          "Astonish",
           "Bite",
-          "Astonish"
+          "Confuse Ray",
+          "Air Cutter"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Serious",
+        "iv": 120,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Magnemite",
@@ -806,12 +1239,16 @@
           "Steel"
         ],
         "moves": [
-          "Thunder Wave",
-          "Spark",
           "Supersonic",
-          "Sonic Boom"
+          "Spark",
+          "Sonic Boom",
+          "Thunder Wave"
         ],
-        "ability": "Magnet Pull"
+        "ability": "Magnet Pull",
+        "nature": "Hasty",
+        "iv": 120,
+        "gender": "N",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Haunter",
@@ -821,12 +1258,16 @@
           "Poison"
         ],
         "moves": [
-          "Shadow Ball",
           "Confuse Ray",
           "Mean Look",
-          "Curse"
+          "Curse",
+          "Shadow Ball"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Timid",
+        "iv": 120,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Sneasel",
@@ -836,12 +1277,16 @@
           "Ice"
         ],
         "moves": [
-          "Feint Attack",
-          "Quick Attack",
           "Icy Wind",
-          "Fury Swipes"
+          "Quick Attack",
+          "Fury Swipes",
+          "Feint Attack"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Sassy",
+        "iv": 120,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Quilava",
@@ -856,7 +1301,86 @@
           "Flame Wheel"
         ],
         "ability": "Blaze",
+        "nature": "Careful",
+        "iv": 120,
+        "gender": "M",
         "notes": "If player chose Chikorita"
+      },
+      {
+        "name": "Golbat",
+        "level": 30,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Astonish",
+          "Bite",
+          "Confuse Ray",
+          "Air Cutter"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Bashful",
+        "iv": 120,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Magnemite",
+        "level": 28,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          "Supersonic",
+          "Spark",
+          "Sonic Boom",
+          "Thunder Wave"
+        ],
+        "ability": "Magnet Pull",
+        "nature": "Careful",
+        "iv": 120,
+        "gender": "N",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Haunter",
+        "level": 30,
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "moves": [
+          "Confuse Ray",
+          "Mean Look",
+          "Curse",
+          "Shadow Ball"
+        ],
+        "ability": "Levitate",
+        "nature": "Sassy",
+        "iv": 120,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Sneasel",
+        "level": 32,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          "Icy Wind",
+          "Quick Attack",
+          "Fury Swipes",
+          "Feint Attack"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Adamant",
+        "iv": 120,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
       },
       {
         "name": "Feraligatr",
@@ -865,13 +1389,92 @@
           "Water"
         ],
         "moves": [
-          "Water Gun",
           "Ice Fang",
+          "Water Gun",
           "Crunch",
           "Thrash"
         ],
         "ability": "Torrent",
+        "nature": "Quiet",
+        "iv": 120,
+        "gender": "M",
         "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Golbat",
+        "level": 32,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Astonish",
+          "Bite",
+          "Confuse Ray",
+          "Air Cutter"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Lonely",
+        "iv": 120,
+        "gender": "M",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Magnemite",
+        "level": 30,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          "Supersonic",
+          "Spark",
+          "Sonic Boom",
+          "Thunder Wave"
+        ],
+        "ability": "Magnet Pull",
+        "nature": "Docile",
+        "iv": 120,
+        "gender": "N",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Haunter",
+        "level": 32,
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "moves": [
+          "Confuse Ray",
+          "Mean Look",
+          "Curse",
+          "Shadow Ball"
+        ],
+        "ability": "Levitate",
+        "nature": "Quirky",
+        "iv": 120,
+        "gender": "M",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Sneasel",
+        "level": 34,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          "Icy Wind",
+          "Quick Attack",
+          "Fury Swipes",
+          "Feint Attack"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Hasty",
+        "iv": 120,
+        "gender": "M",
+        "notes": "If player chose Totodile"
       },
       {
         "name": "Meganium",
@@ -881,15 +1484,21 @@
         ],
         "moves": [
           "Reflect",
-          "Petal Dance",
+          "Synthesis",
           "Poison Powder",
-          "Synthesis"
+          "Petal Dance"
         ],
         "ability": "Overgrow",
+        "nature": "Gentle",
+        "iv": 120,
+        "gender": "M",
         "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 34
+    "level_cap": 34,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Executive Petrel - Goldenrod Radio Tower": {
     "pokemon": [
@@ -900,85 +1509,106 @@
           "Poison"
         ],
         "moves": [
-          "Sludge",
-          "Smokescreen",
+          "Tackle",
           "Self-Destruct",
-          "Tackle"
+          "Sludge",
+          "Smokescreen"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Rash",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Koffing",
         "level": 30,
-        "types": [
-          "Poison"
-        ],
-        "moves": [
-          "Sludge",
-          "Smokescreen",
-          "Self-Destruct",
-          "Tackle"
-        ],
-        "ability": "Levitate"
-      },
-      {
-        "name": "Koffing",
-        "level": 30,
-        "types": [
-          "Poison"
-        ],
-        "moves": [
-          "Sludge",
-          "Smokescreen",
-          "Self-Destruct",
-          "Tackle"
-        ],
-        "ability": "Levitate"
-      },
-      {
-        "name": "Koffing",
-        "level": 30,
-        "types": [
-          "Poison"
-        ],
-        "moves": [
-          "Sludge",
-          "Smokescreen",
-          "Self-Destruct",
-          "Tackle"
-        ],
-        "ability": "Levitate"
-      },
-      {
-        "name": "Koffing",
-        "level": 30,
-        "types": [
-          "Poison"
-        ],
-        "moves": [
-          "Sludge",
-          "Smokescreen",
-          "Self-Destruct",
-          "Tackle"
-        ],
-        "ability": "Levitate"
-      },
-      {
-        "name": "Weezing",
-        "level": 33,
         "types": [
           "Poison"
         ],
         "moves": [
           "Tackle",
+          "Self-Destruct",
           "Sludge",
-          "Smokescreen",
-          "Explosion"
+          "Smokescreen"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Rash",
+        "iv": 100,
+        "gender": "M"
+      },
+      {
+        "name": "Koffing",
+        "level": 30,
+        "types": [
+          "Poison"
+        ],
+        "moves": [
+          "Tackle",
+          "Self-Destruct",
+          "Sludge",
+          "Smokescreen"
+        ],
+        "ability": "Levitate",
+        "nature": "Rash",
+        "iv": 100,
+        "gender": "M"
+      },
+      {
+        "name": "Weezing",
+        "level": 32,
+        "types": [
+          "Poison"
+        ],
+        "moves": [
+          "Tackle",
+          "Explosion",
+          "Sludge",
+          "Smokescreen"
+        ],
+        "ability": "Levitate",
+        "nature": "Impish",
+        "iv": 100,
+        "gender": "M"
+      },
+      {
+        "name": "Koffing",
+        "level": 30,
+        "types": [
+          "Poison"
+        ],
+        "moves": [
+          "Tackle",
+          "Self-Destruct",
+          "Sludge",
+          "Smokescreen"
+        ],
+        "ability": "Levitate",
+        "nature": "Rash",
+        "iv": 100,
+        "gender": "M"
+      },
+      {
+        "name": "Koffing",
+        "level": 30,
+        "types": [
+          "Poison"
+        ],
+        "moves": [
+          "Tackle",
+          "Smog",
+          "Sludge",
+          "Smokescreen"
+        ],
+        "ability": "Levitate",
+        "nature": "Rash",
+        "iv": 100,
+        "gender": "M"
       }
     ],
-    "level_cap": 33
+    "level_cap": 32,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Executive Proton - Goldenrod Radio Tower": {
     "pokemon": [
@@ -990,12 +1620,15 @@
           "Flying"
         ],
         "moves": [
-          "Wing Attack",
-          "Confuse Ray",
           "Leech Life",
-          "Bite"
+          "Bite",
+          "Confuse Ray",
+          "Wing Attack"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Docile",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Weezing",
@@ -1004,15 +1637,21 @@
           "Poison"
         ],
         "moves": [
-          "Sludge",
           "Double Hit",
+          "Sludge",
           "Smokescreen",
           "Smog"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Naughty",
+        "iv": 100,
+        "gender": "M"
       }
     ],
-    "level_cap": 33
+    "level_cap": 33,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Executive Ariana": {
     "pokemon": [
@@ -1028,7 +1667,10 @@
           "Crunch",
           "Glare"
         ],
-        "ability": "Intimidate"
+        "ability": "Intimidate",
+        "nature": "Impish",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Vileplume",
@@ -1038,12 +1680,15 @@
           "Poison"
         ],
         "moves": [
-          "Sweet Scent",
           "Mega Drain",
-          "Acid",
-          "Sleep Powder"
+          "Sweet Scent",
+          "Sleep Powder",
+          "Acid"
         ],
-        "ability": "Chlorophyll"
+        "ability": "Chlorophyll",
+        "nature": "Adamant",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Murkrow",
@@ -1053,15 +1698,21 @@
           "Flying"
         ],
         "moves": [
-          "Night Shade",
           "Wing Attack",
+          "Pursuit",
           "Astonish",
-          "Pursuit"
+          "Night Shade"
         ],
-        "ability": "Super Luck"
+        "ability": "Super Luck",
+        "nature": "Bold",
+        "iv": 100,
+        "gender": "F"
       }
     ],
-    "level_cap": 32
+    "level_cap": 32,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Executive Archer": {
     "pokemon": [
@@ -1073,12 +1724,15 @@
           "Fire"
         ],
         "moves": [
-          "Feint Attack",
           "Fire Fang",
+          "Roar",
           "Bite",
-          "Roar"
+          "Feint Attack"
         ],
-        "ability": "Early Bird"
+        "ability": "Early Bird",
+        "nature": "Lax",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Koffing",
@@ -1087,12 +1741,15 @@
           "Poison"
         ],
         "moves": [
+          "Tackle",
           "Sludge",
           "Smokescreen",
-          "Tackle",
           "Haze"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Quirky",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Houndoom",
@@ -1102,15 +1759,21 @@
           "Fire"
         ],
         "moves": [
-          "Feint Attack",
           "Fire Fang",
+          "Smog",
           "Bite",
-          "Smog"
+          "Feint Attack"
         ],
-        "ability": "Early Bird"
+        "ability": "Early Bird",
+        "nature": "Naughty",
+        "iv": 200,
+        "gender": "M"
       }
     ],
-    "level_cap": 38
+    "level_cap": 38,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Clair": {
     "pokemon": [
@@ -1127,7 +1790,10 @@
           "Bite",
           "Dragon Pulse"
         ],
-        "ability": "Intimidate"
+        "ability": "Intimidate",
+        "nature": "Hasty",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Dragonair",
@@ -1141,7 +1807,10 @@
           "Slam",
           "Dragon Pulse"
         ],
-        "ability": "Shed Skin"
+        "ability": "Shed Skin",
+        "nature": "Gentle",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Dragonair",
@@ -1155,7 +1824,10 @@
           "Slam",
           "Dragon Pulse"
         ],
-        "ability": "Shed Skin"
+        "ability": "Shed Skin",
+        "nature": "Gentle",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Kingdra",
@@ -1171,10 +1843,19 @@
           "Dragon Pulse"
         ],
         "ability": "Sniper",
+        "nature": "Timid",
+        "iv": 200,
+        "gender": "F",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 41
+    "level_cap": 41,
+    "trainer_items": [
+      "Hyper Potion",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Kimono Girls": {
     "pokemon": [
@@ -1185,12 +1866,15 @@
           "Dark"
         ],
         "moves": [
+          "Last Resort",
           "Dark Pulse",
-          "Shadow Ball",
           "Confuse Ray",
-          "Last Resort"
+          "Shadow Ball"
         ],
-        "ability": "Synchronize"
+        "ability": "Synchronize",
+        "nature": "Timid",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Espeon",
@@ -1199,12 +1883,15 @@
           "Psychic"
         ],
         "moves": [
+          "Last Resort",
           "Psychic",
-          "Swift",
           "Psych Up",
-          "Last Resort"
+          "Swift"
         ],
-        "ability": "Synchronize"
+        "ability": "Synchronize",
+        "nature": "Lax",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Flareon",
@@ -1213,12 +1900,15 @@
           "Fire"
         ],
         "moves": [
+          "Last Resort",
           "Fire Blast",
-          "Will-O-Wisp",
           "Quick Attack",
-          "Last Resort"
+          "Will-O-Wisp"
         ],
-        "ability": "Flash Fire"
+        "ability": "Flash Fire",
+        "nature": "Rash",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Jolteon",
@@ -1227,12 +1917,15 @@
           "Electric"
         ],
         "moves": [
+          "Last Resort",
           "Thunderbolt",
-          "Thunder Wave",
           "Double Team",
-          "Last Resort"
+          "Thunder Wave"
         ],
-        "ability": "Volt Absorb"
+        "ability": "Volt Absorb",
+        "nature": "Docile",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Vaporeon",
@@ -1241,15 +1934,21 @@
           "Water"
         ],
         "moves": [
+          "Last Resort",
           "Surf",
-          "Aurora Beam",
           "Quick Attack",
-          "Last Resort"
+          "Aurora Beam"
         ],
-        "ability": "Water Absorb"
+        "ability": "Water Absorb",
+        "nature": "Bashful",
+        "iv": 150,
+        "gender": "M"
       }
     ],
-    "level_cap": 38
+    "level_cap": 38,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Silver - Victory road": {
     "pokemon": [
@@ -1261,12 +1960,16 @@
           "Ice"
         ],
         "moves": [
-          "Feint Attack",
           "Quick Attack",
           "Icy Wind",
+          "Feint Attack",
           "Fury Swipes"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Gentle",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Golbat",
@@ -1276,12 +1979,16 @@
           "Flying"
         ],
         "moves": [
-          "Air Cutter",
-          "Confuse Ray",
+          "Astonish",
           "Bite",
-          "Astonish"
+          "Confuse Ray",
+          "Air Cutter"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Bashful",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Magneton",
@@ -1291,26 +1998,16 @@
           "Steel"
         ],
         "moves": [
-          "Thunder Wave",
           "Spark",
           "Supersonic",
+          "Thunder Wave",
           "Magnet Bomb"
         ],
-        "ability": "Magnet Pull"
-      },
-      {
-        "name": "Kadabra",
-        "level": 37,
-        "types": [
-          "Psychic"
-        ],
-        "moves": [
-          "Reflect",
-          "Disable",
-          "Psybeam",
-          "Recover"
-        ],
-        "ability": "Synchronize"
+        "ability": "Magnet Pull",
+        "nature": "Naive",
+        "iv": 160,
+        "gender": "N",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Haunter",
@@ -1320,12 +2017,34 @@
           "Poison"
         ],
         "moves": [
-          "Shadow Ball",
-          "Confuse Ray",
           "Mean Look",
-          "Curse"
+          "Curse",
+          "Shadow Ball",
+          "Confuse Ray"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Hasty",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
+      },
+      {
+        "name": "Kadabra",
+        "level": 37,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Disable",
+          "Psybeam",
+          "Recover",
+          "Reflect"
+        ],
+        "ability": "Synchronize",
+        "nature": "Quiet",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Typhlosion",
@@ -1335,12 +2054,109 @@
         ],
         "moves": [
           "Lava Plume",
-          "Flame Wheel",
           "Swift",
-          "Quick Attack"
+          "Quick Attack",
+          "Flame Wheel"
         ],
         "ability": "Blaze",
+        "nature": "Modest",
+        "iv": 160,
+        "gender": "M",
         "notes": "If player chose Chikorita"
+      },
+      {
+        "name": "Sneasel",
+        "level": 36,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          "Quick Attack",
+          "Icy Wind",
+          "Feint Attack",
+          "Fury Swipes"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Adamant",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Golbat",
+        "level": 38,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Astonish",
+          "Bite",
+          "Confuse Ray",
+          "Air Cutter"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Hardy",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Magneton",
+        "level": 37,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          "Spark",
+          "Supersonic",
+          "Thunder Wave",
+          "Magnet Bomb"
+        ],
+        "ability": "Magnet Pull",
+        "nature": "Brave",
+        "iv": 160,
+        "gender": "N",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Haunter",
+        "level": 37,
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "moves": [
+          "Mean Look",
+          "Curse",
+          "Shadow Ball",
+          "Confuse Ray"
+        ],
+        "ability": "Levitate",
+        "nature": "Bashful",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Kadabra",
+        "level": 37,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Disable",
+          "Psybeam",
+          "Recover",
+          "Reflect"
+        ],
+        "ability": "Synchronize",
+        "nature": "Quirky",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
       },
       {
         "name": "Feraligatr",
@@ -1355,7 +2171,104 @@
           "Slash"
         ],
         "ability": "Torrent",
+        "nature": "Bold",
+        "iv": 160,
+        "gender": "M",
         "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Sneasel",
+        "level": 36,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          "Quick Attack",
+          "Icy Wind",
+          "Feint Attack",
+          "Fury Swipes"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Impish",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Golbat",
+        "level": 38,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Astonish",
+          "Bite",
+          "Confuse Ray",
+          "Air Cutter"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Hasty",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Magneton",
+        "level": 37,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          "Spark",
+          "Supersonic",
+          "Thunder Wave",
+          "Magnet Bomb"
+        ],
+        "ability": "Magnet Pull",
+        "nature": "Relaxed",
+        "iv": 160,
+        "gender": "N",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Haunter",
+        "level": 37,
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "moves": [
+          "Mean Look",
+          "Curse",
+          "Shadow Ball",
+          "Confuse Ray"
+        ],
+        "ability": "Levitate",
+        "nature": "Careful",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Kadabra",
+        "level": 37,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Disable",
+          "Psybeam",
+          "Recover",
+          "Reflect"
+        ],
+        "ability": "Synchronize",
+        "nature": "Timid",
+        "iv": 160,
+        "gender": "M",
+        "notes": "If player chose Totodile"
       },
       {
         "name": "Meganium",
@@ -1364,16 +2277,22 @@
           "Grass"
         ],
         "moves": [
-          "Petal Dance",
-          "Synthesis",
           "Reflect",
-          "Poison Powder"
+          "Petal Dance",
+          "Poison Powder",
+          "Synthesis"
         ],
         "ability": "Overgrow",
+        "nature": "Docile",
+        "iv": 160,
+        "gender": "M",
         "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 40
+    "level_cap": 40,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Will": {
     "pokemon": [
@@ -1390,7 +2309,10 @@
           "Confuse Ray",
           "Psychic"
         ],
-        "ability": "Synchronize"
+        "ability": "Synchronize",
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Jynx",
@@ -1405,11 +2327,14 @@
           "Ice Punch",
           "Psychic"
         ],
-        "ability": "Oblivious"
+        "ability": "Oblivious",
+        "nature": "Impish",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Exeggutor",
-        "level": 31,
+        "level": 41,
         "types": [
           "Grass",
           "Psychic"
@@ -1420,7 +2345,10 @@
           "Egg Bomb",
           "Psychic"
         ],
-        "ability": "Chlorophyll"
+        "ability": "Chlorophyll",
+        "nature": "Naive",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Slowbro",
@@ -1435,7 +2363,10 @@
           "Water Pulse",
           "Psychic"
         ],
-        "ability": "Own Tempo"
+        "ability": "Own Tempo",
+        "nature": "Brave",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Xatu",
@@ -1451,10 +2382,19 @@
           "Psychic"
         ],
         "ability": "Early Bird",
+        "nature": "Quirky",
+        "iv": 250,
+        "gender": "F",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 42
+    "level_cap": 42,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Koga": {
     "pokemon": [
@@ -1471,7 +2411,10 @@
           "Baton Pass",
           "Giga Drain"
         ],
-        "ability": "Insomnia"
+        "ability": "Insomnia",
+        "nature": "Bashful",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Venomoth",
@@ -1486,7 +2429,10 @@
           "Psychic",
           "Toxic"
         ],
-        "ability": "Shield Dust"
+        "ability": "Tinted Lens",
+        "nature": "Docile",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Forretress",
@@ -1501,7 +2447,10 @@
           "Explosion",
           "Toxic Spikes"
         ],
-        "ability": "Sturdy"
+        "ability": "Sturdy",
+        "nature": "Gentle",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Muk",
@@ -1516,6 +2465,9 @@
           "Toxic"
         ],
         "ability": "Sticky Hold",
+        "nature": "Naughty",
+        "iv": 250,
+        "gender": "M",
         "item": "Black Sludge"
       },
       {
@@ -1532,10 +2484,19 @@
           "Poison Fang"
         ],
         "ability": "Inner Focus",
+        "nature": "Lax",
+        "iv": 250,
+        "gender": "M",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 44
+    "level_cap": 44,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Bruno": {
     "pokemon": [
@@ -1551,7 +2512,10 @@
           "Dig",
           "Triple Kick"
         ],
-        "ability": "Technician"
+        "ability": "Technician",
+        "nature": "Quirky",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Hitmonlee",
@@ -1565,7 +2529,10 @@
           "High Jump Kick",
           "Blaze Kick"
         ],
-        "ability": "Reckless"
+        "ability": "Reckless",
+        "nature": "Hasty",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Hitmonchan",
@@ -1579,7 +2546,10 @@
           "Fire Punch",
           "Bullet Punch"
         ],
-        "ability": "Iron Fist"
+        "ability": "Iron Fist",
+        "nature": "Calm",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Onix",
@@ -1594,7 +2564,10 @@
           "Sandstorm",
           "Rock Slide"
         ],
-        "ability": "Sturdy"
+        "ability": "Sturdy",
+        "nature": "Lax",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Machamp",
@@ -1609,10 +2582,19 @@
           "Cross Chop"
         ],
         "ability": "No Guard",
+        "nature": "Mild",
+        "iv": 250,
+        "gender": "M",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 46
+    "level_cap": 46,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Karen": {
     "pokemon": [
@@ -1628,7 +2610,10 @@
           "Feint Attack",
           "Payback"
         ],
-        "ability": "Synchronize"
+        "ability": "Synchronize",
+        "nature": "Modest",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Vileplume",
@@ -1643,7 +2628,10 @@
           "Moonlight",
           "Petal Dance"
         ],
-        "ability": "Chlorophyll"
+        "ability": "Chlorophyll",
+        "nature": "Docile",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Gengar",
@@ -1658,7 +2646,10 @@
           "Focus Blast",
           "Destiny Bond"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Impish",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Murkrow",
@@ -1673,7 +2664,10 @@
           "Sucker Punch",
           "Feint Attack"
         ],
-        "ability": "Super Luck"
+        "ability": "Super Luck",
+        "nature": "Quirky",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Houndoom",
@@ -1688,11 +2682,20 @@
           "Flamethrower",
           "Crunch"
         ],
-        "ability": "Early Bird",
+        "ability": "Flash Fire",
+        "nature": "Docile",
+        "iv": 250,
+        "gender": "F",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 47
+    "level_cap": 47,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Lance": {
     "pokemon": [
@@ -1709,7 +2712,10 @@
           "Waterfall",
           "Ice Fang"
         ],
-        "ability": "Intimidate"
+        "ability": "Intimidate",
+        "nature": "Bold",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Dragonite",
@@ -1724,7 +2730,10 @@
           "Thunder",
           "Hyper Beam"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Naive",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Dragonite",
@@ -1739,7 +2748,10 @@
           "Blizzard",
           "Hyper Beam"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Naive",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Aerodactyl",
@@ -1754,7 +2766,10 @@
           "Rock Slide",
           "Thunder Fang"
         ],
-        "ability": "Pressure"
+        "ability": "Pressure",
+        "nature": "Lonely",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Charizard",
@@ -1769,7 +2784,10 @@
           "Dragon Claw",
           "Fire Fang"
         ],
-        "ability": "Blaze"
+        "ability": "Blaze",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Dragonite",
@@ -1785,10 +2803,21 @@
           "Hyper Beam"
         ],
         "ability": "Inner Focus",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "M",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 50
+    "level_cap": 50,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Lt. Surge": {
     "pokemon": [
@@ -1800,11 +2829,14 @@
         ],
         "moves": [
           "Thunder Wave",
-          "Shock Wave",
           "Quick Attack",
+          "Shock Wave",
           "Double Team"
         ],
-        "ability": "Static"
+        "ability": "Static",
+        "nature": "Calm",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Electrode",
@@ -1818,21 +2850,10 @@
           "Shock Wave",
           "Light Screen"
         ],
-        "ability": "Static"
-      },
-      {
-        "name": "Electrode",
-        "level": 47,
-        "types": [
-          "Electric"
-        ],
-        "moves": [
-          "Screech",
-          "Double Team",
-          "Self-Destruct",
-          "Charge Beam"
-        ],
-        "ability": "Static"
+        "ability": "Static",
+        "nature": "Hasty",
+        "iv": 200,
+        "gender": "N"
       },
       {
         "name": "Magneton",
@@ -1847,7 +2868,27 @@
           "Shock Wave",
           "Mirror Shot"
         ],
-        "ability": "Sturdy"
+        "ability": "Sturdy",
+        "nature": "Adamant",
+        "iv": 200,
+        "gender": "N"
+      },
+      {
+        "name": "Electrode",
+        "level": 47,
+        "types": [
+          "Electric"
+        ],
+        "moves": [
+          "Screech",
+          "Double Team",
+          "Self-Destruct",
+          "Charge Beam"
+        ],
+        "ability": "Static",
+        "nature": "Hasty",
+        "iv": 200,
+        "gender": "N"
       },
       {
         "name": "Electabuzz",
@@ -1856,16 +2897,26 @@
           "Electric"
         ],
         "moves": [
-          "Light Screen",
-          "Shock Wave",
           "Quick Attack",
+          "Shock Wave",
+          "Light Screen",
           "Low Kick"
         ],
         "ability": "Static",
+        "nature": "Lonely",
+        "iv": 200,
+        "gender": "M",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 53
+    "level_cap": 53,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Sabrina": {
     "pokemon": [
@@ -1876,27 +2927,32 @@
           "Psychic"
         ],
         "moves": [
-          "Calm Mind",
           "Shadow Ball",
-          "Psychic",
-          "Skill Swap"
+          "Skill Swap",
+          "Calm Mind",
+          "Psychic"
         ],
-        "ability": "Synchronize"
+        "ability": "Synchronize",
+        "nature": "Quirky",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Mr. Mime",
         "level": 53,
         "types": [
-          "Psychic",
-          "Fairy"
+          "Psychic"
         ],
         "moves": [
           "Mimic",
           "Light Screen",
-          "Psychic",
-          "Skill Swap"
+          "Skill Swap",
+          "Psychic"
         ],
-        "ability": "Filter"
+        "ability": "Filter",
+        "nature": "Naive",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Alakazam",
@@ -1905,16 +2961,26 @@
           "Psychic"
         ],
         "moves": [
-          "Psychic",
           "Skill Swap",
-          "Reflect",
-          "Energy Ball"
+          "Psychic",
+          "Energy Ball",
+          "Reflect"
         ],
         "ability": "Inner Focus",
+        "nature": "Impish",
+        "iv": 200,
+        "gender": "M",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 55
+    "level_cap": 55,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Erika": {
     "pokemon": [
@@ -1926,12 +2992,15 @@
           "Flying"
         ],
         "moves": [
-          "Leech Seed",
           "U-turn",
-          "Giga Drain",
-          "Sunny Day"
+          "Leech Seed",
+          "Sunny Day",
+          "Giga Drain"
         ],
-        "ability": "Chlorophyll"
+        "ability": "Chlorophyll",
+        "nature": "Impish",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Tangela",
@@ -1945,7 +3014,10 @@
           "Giga Drain",
           "Sleep Powder"
         ],
-        "ability": "Chlorophyll"
+        "ability": "Chlorophyll",
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Victreebel",
@@ -1956,11 +3028,14 @@
         ],
         "moves": [
           "Sunny Day",
+          "Synthesis",
           "Grass Knot",
-          "Leaf Storm",
-          "Razor Leaf"
+          "Leaf Storm"
         ],
-        "ability": "Chlorophyll"
+        "ability": "Chlorophyll",
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Bellossom",
@@ -1970,15 +3045,25 @@
         ],
         "moves": [
           "Sunny Day",
-          "Solar Beam",
+          "Synthesis",
           "Giga Drain",
-          "Synthesis"
+          "Solar Beam"
         ],
         "ability": "Chlorophyll",
+        "nature": "Quirky",
+        "iv": 200,
+        "gender": "F",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 56
+    "level_cap": 56,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 519,
+    "doubles": false
   },
   "Janine": {
     "pokemon": [
@@ -1990,12 +3075,15 @@
           "Flying"
         ],
         "moves": [
-          "Confuse Ray",
           "Screech",
-          "Wing Attack",
-          "Supersonic"
+          "Supersonic",
+          "Confuse Ray",
+          "Wing Attack"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Timid",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Weezing",
@@ -2004,12 +3092,15 @@
           "Poison"
         ],
         "moves": [
+          "Double Hit",
           "Sludge Bomb",
           "Toxic",
-          "Explosion",
-          "Double Hit"
+          "Explosion"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Careful",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Ariados",
@@ -2019,27 +3110,33 @@
           "Poison"
         ],
         "moves": [
-          "Swagger",
-          "Night Shade",
-          "Poison Jab",
-          "Pin Missile"
-        ],
-        "ability": "Insomnia"
-      },
-      {
-        "name": "Ariados",
-        "level": 47,
-        "types": [
-          "Bug",
-          "Poison"
-        ],
-        "moves": [
-          "Psychic",
-          "Poison Jab",
           "Scary Face",
-          "Pin Missile"
+          "Poison Jab",
+          "Pin Missile",
+          "Psychic"
         ],
-        "ability": "Insomnia"
+        "ability": "Insomnia",
+        "nature": "Modest",
+        "iv": 200,
+        "gender": "F"
+      },
+      {
+        "name": "Ariados",
+        "level": 47,
+        "types": [
+          "Bug",
+          "Poison"
+        ],
+        "moves": [
+          "Pin Missile",
+          "Poison Jab",
+          "Swagger",
+          "Night Shade"
+        ],
+        "ability": "Insomnia",
+        "nature": "Modest",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Venomoth",
@@ -2049,16 +3146,26 @@
           "Poison"
         ],
         "moves": [
-          "Double Team",
-          "Psychic",
           "Sludge Bomb",
-          "Signal Beam"
+          "Double Team",
+          "Signal Beam",
+          "Psychic"
         ],
         "ability": "Tinted Lens",
+        "nature": "Mild",
+        "iv": 200,
+        "gender": "F",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 50
+    "level_cap": 50,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Misty": {
     "pokemon": [
@@ -2071,10 +3178,13 @@
         "moves": [
           "Water Pulse",
           "Disable",
-          "Psychic",
-          "Psych Up"
+          "Psych Up",
+          "Psychic"
         ],
-        "ability": "Damp"
+        "ability": "Damp",
+        "nature": "Calm",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Quagsire",
@@ -2086,10 +3196,13 @@
         "moves": [
           "Water Pulse",
           "Amnesia",
-          "Rain Dance",
-          "Earthquake"
+          "Earthquake",
+          "Rain Dance"
         ],
-        "ability": "Water Absorb"
+        "ability": "Water Absorb",
+        "nature": "Naive",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Lapras",
@@ -2099,12 +3212,15 @@
           "Ice"
         ],
         "moves": [
-          "Ice Beam",
-          "Sing",
           "Water Pulse",
+          "Sing",
+          "Ice Beam",
           "Body Slam"
         ],
-        "ability": "Shell Armor"
+        "ability": "Shell Armor",
+        "nature": "Naughty",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Starmie",
@@ -2116,14 +3232,24 @@
         "moves": [
           "Water Pulse",
           "Confuse Ray",
-          "Ice Beam",
-          "Recover"
+          "Recover",
+          "Ice Beam"
         ],
         "ability": "Natural Cure",
+        "nature": "Impish",
+        "iv": 200,
+        "gender": "N",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 54
+    "level_cap": 54,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Brock": {
     "pokemon": [
@@ -2140,7 +3266,10 @@
           "Rollout",
           "Earthquake"
         ],
-        "ability": "Sturdy"
+        "ability": "Sturdy",
+        "nature": "Lonely",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Rhyhorn",
@@ -2155,7 +3284,10 @@
           "Earthquake",
           "Horn Drill"
         ],
-        "ability": "Lightning Rod"
+        "ability": "Rock Head",
+        "nature": "Gentle",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Omastar",
@@ -2170,7 +3302,10 @@
           "Protect",
           "Spike Cannon"
         ],
-        "ability": "Shell Armor"
+        "ability": "Shell Armor",
+        "nature": "Lax",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Onix",
@@ -2185,12 +3320,15 @@
           "Screech",
           "Sandstorm"
         ],
-        "ability": "Rock Head",
+        "ability": "Sturdy",
+        "nature": "Gentle",
+        "iv": 200,
+        "gender": "M",
         "item": "Sitrus Berry"
       },
       {
         "name": "Kabutops",
-        "level": 54,
+        "level": 52,
         "types": [
           "Rock",
           "Water"
@@ -2201,10 +3339,20 @@
           "Endure",
           "Giga Drain"
         ],
-        "ability": "Battle Armor"
+        "ability": "Battle Armor",
+        "nature": "Jolly",
+        "iv": 200,
+        "gender": "M"
       }
     ],
-    "level_cap": 54
+    "level_cap": 54,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Silver - Mt Moon": {
     "pokemon": [
@@ -2216,12 +3364,16 @@
           "Ice"
         ],
         "moves": [
-          "Feint Attack",
-          "Shadow Claw",
+          "Quick Attack",
           "Icy Wind",
-          "Quick Attack"
+          "Feint Attack",
+          "Shadow Claw"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Hasty",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Golbat",
@@ -2232,11 +3384,15 @@
         ],
         "moves": [
           "Poison Fang",
-          "Air Cutter",
+          "Bite",
           "Confuse Ray",
-          "Bite"
+          "Air Cutter"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Sassy",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Magneton",
@@ -2247,25 +3403,15 @@
         ],
         "moves": [
           "Discharge",
+          "Supersonic",
           "Thunder Wave",
-          "Magnet Bomb",
-          "Supersonic"
+          "Magnet Bomb"
         ],
-        "ability": "Magnet Pull"
-      },
-      {
-        "name": "Alakazam",
-        "level": 48,
-        "types": [
-          "Psychic"
-        ],
-        "moves": [
-          "Psychic",
-          "Reflect",
-          "Recover",
-          "Disable"
-        ],
-        "ability": "Synchronize"
+        "ability": "Magnet Pull",
+        "nature": "Impish",
+        "iv": 200,
+        "gender": "N",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Gengar",
@@ -2275,12 +3421,34 @@
           "Poison"
         ],
         "moves": [
-          "Shadow Ball",
-          "Confuse Ray",
           "Mean Look",
-          "Curse"
+          "Curse",
+          "Shadow Ball",
+          "Confuse Ray"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Quiet",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
+      },
+      {
+        "name": "Alakazam",
+        "level": 48,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Disable",
+          "Recover",
+          "Reflect",
+          "Psychic"
+        ],
+        "ability": "Synchronize",
+        "nature": "Careful",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Chikorita"
       },
       {
         "name": "Typhlosion",
@@ -2295,7 +3463,104 @@
           "Swift"
         ],
         "ability": "Blaze",
+        "nature": "Naive",
+        "iv": 200,
+        "gender": "M",
         "notes": "If player chose Chikorita"
+      },
+      {
+        "name": "Sneasel",
+        "level": 46,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          "Quick Attack",
+          "Icy Wind",
+          "Feint Attack",
+          "Shadow Claw"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Mild",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Golbat",
+        "level": 47,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Poison Fang",
+          "Bite",
+          "Confuse Ray",
+          "Air Cutter"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Impish",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Magneton",
+        "level": 46,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          "Discharge",
+          "Supersonic",
+          "Thunder Wave",
+          "Magnet Bomb"
+        ],
+        "ability": "Magnet Pull",
+        "nature": "Jolly",
+        "iv": 200,
+        "gender": "N",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Gengar",
+        "level": 48,
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "moves": [
+          "Mean Look",
+          "Curse",
+          "Shadow Ball",
+          "Confuse Ray"
+        ],
+        "ability": "Levitate",
+        "nature": "Adamant",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Alakazam",
+        "level": 48,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Disable",
+          "Recover",
+          "Reflect",
+          "Psychic"
+        ],
+        "ability": "Synchronize",
+        "nature": "Lax",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Cyndaquil"
       },
       {
         "name": "Feraligatr",
@@ -2310,7 +3575,104 @@
           "Slash"
         ],
         "ability": "Torrent",
+        "nature": "Bashful",
+        "iv": 200,
+        "gender": "M",
         "notes": "If player chose Cyndaquil"
+      },
+      {
+        "name": "Sneasel",
+        "level": 46,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "moves": [
+          "Quick Attack",
+          "Icy Wind",
+          "Feint Attack",
+          "Shadow Claw"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Hardy",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Golbat",
+        "level": 47,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Poison Fang",
+          "Bite",
+          "Confuse Ray",
+          "Air Cutter"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Quiet",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Magneton",
+        "level": 46,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          "Discharge",
+          "Supersonic",
+          "Thunder Wave",
+          "Magnet Bomb"
+        ],
+        "ability": "Magnet Pull",
+        "nature": "Sassy",
+        "iv": 200,
+        "gender": "N",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Gengar",
+        "level": 48,
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "moves": [
+          "Mean Look",
+          "Curse",
+          "Shadow Ball",
+          "Confuse Ray"
+        ],
+        "ability": "Levitate",
+        "nature": "Serious",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Alakazam",
+        "level": 48,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Disable",
+          "Recover",
+          "Reflect",
+          "Psychic"
+        ],
+        "ability": "Synchronize",
+        "nature": "Bashful",
+        "iv": 200,
+        "gender": "M",
+        "notes": "If player chose Totodile"
       },
       {
         "name": "Meganium",
@@ -2320,15 +3682,21 @@
         ],
         "moves": [
           "Petal Dance",
+          "Poison Powder",
           "Synthesis",
-          "Light Screen",
-          "Poison Powder"
+          "Light Screen"
         ],
         "ability": "Overgrow",
+        "nature": "Relaxed",
+        "iv": 200,
+        "gender": "M",
         "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 50
+    "level_cap": 50,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Blaine": {
     "pokemon": [
@@ -2346,6 +3714,9 @@
           "Rock Slide"
         ],
         "ability": "Flame Body",
+        "nature": "Docile",
+        "iv": 200,
+        "gender": "M",
         "item": "White Herb"
       },
       {
@@ -2361,6 +3732,9 @@
           "Confuse Ray"
         ],
         "ability": "Flame Body",
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "M",
         "item": "White Herb"
       },
       {
@@ -2376,10 +3750,20 @@
           "Overheat"
         ],
         "ability": "Flash Fire",
+        "nature": "Modest",
+        "iv": 200,
+        "gender": "M",
         "item": "White Herb"
       }
     ],
-    "level_cap": 59
+    "level_cap": 59,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 519,
+    "doubles": false
   },
   "Blue": {
     "pokemon": [
@@ -2396,7 +3780,10 @@
           "Hypnosis",
           "Trick Room"
         ],
-        "ability": "Chlorophyll"
+        "ability": "Chlorophyll",
+        "nature": "Quiet",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Arcanine",
@@ -2410,7 +3797,10 @@
           "Flare Blitz",
           "Extreme Speed"
         ],
-        "ability": "Intimidate"
+        "ability": "Intimidate",
+        "nature": "Brave",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Rhydon",
@@ -2425,7 +3815,10 @@
           "Thunder Fang",
           "Earthquake"
         ],
-        "ability": "Rock Head"
+        "ability": "Rock Head",
+        "nature": "Calm",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Gyarados",
@@ -2440,7 +3833,10 @@
           "Dragon Dance",
           "Return"
         ],
-        "ability": "Intimidate"
+        "ability": "Intimidate",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Machamp",
@@ -2454,7 +3850,10 @@
           "Stone Edge",
           "Thunder Punch"
         ],
-        "ability": "No Guard"
+        "ability": "No Guard",
+        "nature": "Gentle",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Pidgeot",
@@ -2469,11 +3868,22 @@
           "Air Slash",
           "Mirror Move"
         ],
-        "ability": "Keen Eye",
+        "ability": "Tangled Feet",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "M",
         "item": "Sitrus Berry"
       }
     ],
-    "level_cap": 60
+    "level_cap": 60,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Red": {
     "pokemon": [
@@ -2490,6 +3900,9 @@
           "Thunderbolt"
         ],
         "ability": "Static",
+        "nature": "Bashful",
+        "iv": 250,
+        "gender": "M",
         "item": "Light Ball"
       },
       {
@@ -2505,7 +3918,10 @@
           "Psychic",
           "Body Slam"
         ],
-        "ability": "Shell Armor"
+        "ability": "Shell Armor",
+        "nature": "Brave",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Snorlax",
@@ -2519,7 +3935,10 @@
           "Blizzard",
           "Giga Impact"
         ],
-        "ability": "Thick Fat"
+        "ability": "Thick Fat",
+        "nature": "Hardy",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Venusaur",
@@ -2534,7 +3953,10 @@
           "Sleep Powder",
           "Frenzy Plant"
         ],
-        "ability": "Overgrow"
+        "ability": "Overgrow",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Charizard",
@@ -2549,7 +3971,10 @@
           "Blast Burn",
           "Dragon Pulse"
         ],
-        "ability": "Blaze"
+        "ability": "Blaze",
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Blastoise",
@@ -2563,9 +3988,20 @@
           "Blizzard",
           "Flash Cannon"
         ],
-        "ability": "Torrent"
+        "ability": "Torrent",
+        "nature": "Naive",
+        "iv": 250,
+        "gender": "M"
       }
     ],
-    "level_cap": 88
+    "level_cap": 88,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   }
 }
