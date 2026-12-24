@@ -436,24 +436,26 @@ function renderMonteCarlo(mc) {
 
   const moveEl = document.getElementById("mc-move-freq");
   moveEl.innerHTML = "";
-  const moves = mc.move_frequency || {};
-  const totalMoves = Object.values(moves).reduce((a, b) => a + b, 0) || 1;
-  Object.entries(moves).slice(0, 10).forEach(([name, cnt]) => {
+  // Share of all the moves the boss used; JSON does not keep them in order
+  const moves = Object.entries(mc.move_frequency || {}).sort((a, b) => b[1] - a[1]);
+  const totalMoves = moves.reduce((sum, [, cnt]) => sum + cnt, 0) || 1;
+  moves.slice(0, 10).forEach(([name, cnt]) => {
     const tag = document.createElement("span");
     tag.className = "mc-move-tag";
-    tag.innerHTML = `${name}<span class="move-count">${Math.round(cnt / mc.n_trials * 100)}%</span>`;
+    tag.innerHTML = `${name}<span class="move-count">${Math.round(cnt / totalMoves * 100)}%</span>`;
     moveEl.append(tag);
   });
 
-  if (Object.keys(moves).length) {
+  moveEl.parentElement.querySelector(".mc-prediction-section")?.remove();
+  if (moves.length) {
     const predSection = document.createElement("details");
     predSection.className = "mc-prediction-section";
     predSection.innerHTML = '<summary class="mc-prediction-title">🧠 Boss AI Move Prediction (click to expand)</summary>';
     const barWrap = document.createElement("div");
     barWrap.className = "mc-prediction-bar-wrap";
-    const maxCnt = Math.max(...Object.values(moves), 1);
-    Object.entries(moves).slice(0, 6).forEach(([name, cnt]) => {
-      const pct = Math.round((cnt / mc.n_trials) * 100);
+    const maxCnt = moves[0][1];
+    moves.slice(0, 6).forEach(([name, cnt]) => {
+      const pct = Math.round((cnt / totalMoves) * 100);
       const barPct = Math.round((cnt / maxCnt) * 100);
       const barColor = pct >= 40 ? "var(--danger)" : pct >= 20 ? "var(--risky)" : "var(--safe)";
       const row = document.createElement("div");
