@@ -9,6 +9,12 @@ import os
 
 _R = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SAVE = os.path.join(_R, 'Emulator', 'ROMs', 'Pokemon - FireRed Version (USA).sav')
+if not os.path.exists(SAVE):
+    import pytest
+    pytest.skip(
+        "needs a local game save, which is not distributable",
+        allow_module_level=True,
+    )
 state = read_save(SAVE)
 max_level = max(m["level"] for m in state["party"])
 boss_name, boss_data = get_next_boss(max_level)

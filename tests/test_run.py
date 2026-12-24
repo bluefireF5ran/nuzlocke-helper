@@ -11,6 +11,12 @@ import os
 _R = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SAVE = os.path.join(_R, 'Emulator', 'ROMs', 'Pokemon - FireRed Version (USA).sav')
 
+if not os.path.exists(SAVE):
+    import pytest
+    pytest.skip(
+        "needs a local game save, which is not distributable",
+        allow_module_level=True,
+    )
 state = read_save(SAVE)
 starter = detect_player_starter(state)
 
