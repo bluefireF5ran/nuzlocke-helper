@@ -2,6 +2,18 @@
   "Silver - Cherrygrove city": {
     "pokemon": [
       {
+        "name": "Chikorita",
+        "level": 5,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Tackle",
+          "Growl"
+        ],
+        "notes": "If player chose Totodile"
+      },
+      {
         "name": "Cyndaquil",
         "level": 5,
         "types": [
@@ -24,21 +36,29 @@
           "Leer"
         ],
         "notes": "If player chose Cyndaquil"
-      },
-      {
-        "name": "Chikorita",
-        "level": 5,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Tackle",
-          "Growl"
-        ],
-        "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 5
+    "level_cap": 5,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 13,
+      "def": 13,
+      "spe": 13,
+      "spc": 13
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Falkner": {
     "pokemon": [
@@ -68,7 +88,27 @@
         ]
       }
     ],
-    "level_cap": 9
+    "level_cap": 9,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 9,
+      "def": 10,
+      "spe": 7,
+      "spc": 7
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Bugsy": {
     "pokemon": [
@@ -105,13 +145,33 @@
           "Flying"
         ],
         "moves": [
-          "Fury Cutter",
           "Quick Attack",
-          "Leer"
+          "Leer",
+          "Fury Cutter"
         ]
       }
     ],
-    "level_cap": 16
+    "level_cap": 16,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 9,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Silver - Azalea Town": {
     "pokemon": [
@@ -123,9 +183,9 @@
           "Poison"
         ],
         "moves": [
+          "Hypnosis",
           "Lick",
-          "Spite",
-          "Hypnosis"
+          "Spite"
         ]
       },
       {
@@ -140,6 +200,20 @@
           "Supersonic",
           "Bite"
         ]
+      },
+      {
+        "name": "Bayleef",
+        "level": 16,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Growl",
+          "Razor Leaf",
+          "Reflect",
+          "Poison Powder"
+        ],
+        "notes": "If player chose Totodile"
       },
       {
         "name": "Quilava",
@@ -162,29 +236,35 @@
           "Water"
         ],
         "moves": [
-          "Water Gun",
-          "Rage",
+          "Scratch",
           "Leer",
-          "Scratch"
+          "Rage",
+          "Water Gun"
         ],
         "notes": "If player chose Cyndaquil"
-      },
-      {
-        "name": "Bayleef",
-        "level": 16,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Growl",
-          "Poison Powder",
-          "Reflect",
-          "Razor Leaf"
-        ],
-        "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 16
+    "level_cap": 16,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 13,
+      "def": 13,
+      "spe": 13,
+      "spc": 13
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Whitney": {
     "pokemon": [
@@ -195,9 +275,9 @@
           "Normal"
         ],
         "moves": [
-          "Encore",
           "Double Slap",
           "Mimic",
+          "Encore",
           "Metronome"
         ]
       },
@@ -208,14 +288,34 @@
           "Normal"
         ],
         "moves": [
-          "Stomp",
+          "Rollout",
           "Attract",
-          "Milk Drink",
-          "Rollout"
+          "Stomp",
+          "Milk Drink"
         ]
       }
     ],
-    "level_cap": 20
+    "level_cap": 20,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 8,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Silver - Burned tower": {
     "pokemon": [
@@ -241,10 +341,10 @@
           "Steel"
         ],
         "moves": [
+          "Tackle",
           "Thunder Shock",
           "Supersonic",
-          "Sonic Boom",
-          "Tackle"
+          "Sonic Boom"
         ]
       },
       {
@@ -262,16 +362,30 @@
         ]
       },
       {
+        "name": "Bayleef",
+        "level": 22,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Growl",
+          "Reflect",
+          "Razor Leaf",
+          "Poison Powder"
+        ],
+        "notes": "If player chose Totodile"
+      },
+      {
         "name": "Quilava",
         "level": 22,
         "types": [
           "Fire"
         ],
         "moves": [
-          "Tackle",
           "Leer",
           "Smokescreen",
-          "Ember"
+          "Ember",
+          "Quick Attack"
         ],
         "notes": "If player chose Chikorita"
       },
@@ -282,29 +396,35 @@
           "Water"
         ],
         "moves": [
-          "Water Gun",
-          "Bite",
+          "Leer",
           "Rage",
-          "Leer"
+          "Water Gun",
+          "Bite"
         ],
         "notes": "If player chose Cyndaquil"
-      },
-      {
-        "name": "Bayleef",
-        "level": 22,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Growl",
-          "Poison Powder",
-          "Reflect",
-          "Razor Leaf"
-        ],
-        "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 22
+    "level_cap": 22,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 13,
+      "def": 13,
+      "spe": 13,
+      "spc": 13
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Morty": {
     "pokemon": [
@@ -331,22 +451,8 @@
         ],
         "moves": [
           "Hypnosis",
+          "Mimic",
           "Curse",
-          "Mean Look",
-          "Night Shade"
-        ]
-      },
-      {
-        "name": "Haunter",
-        "level": 23,
-        "types": [
-          "Ghost",
-          "Poison"
-        ],
-        "moves": [
-          "Spite",
-          "Mean Look",
-          "Mean Look",
           "Night Shade"
         ]
       },
@@ -359,58 +465,112 @@
         ],
         "moves": [
           "Hypnosis",
-          "Mean Look",
           "Shadow Ball",
-          "Dream Eater"
-        ]
-      }
-    ],
-    "level_cap": 25
-  },
-  "Eusine": {
-    "pokemon": [
-      {
-        "name": "Drowzee",
-        "level": 25,
-        "types": [
-          "Psychic"
-        ],
-        "moves": [
-          "Hypnosis",
-          "Disable",
-          "Confusion",
+          "Mean Look",
           "Dream Eater"
         ]
       },
       {
         "name": "Haunter",
-        "level": 25,
+        "level": 23,
         "types": [
           "Ghost",
           "Poison"
         ],
         "moves": [
+          "Spite",
+          "Mean Look",
+          "Mimic",
+          "Night Shade"
+        ]
+      }
+    ],
+    "level_cap": 25,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 9,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
+  },
+  "Eusine": {
+    "pokemon": [
+      {
+        "name": "Drowzee",
+        "level": 23,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Dream Eater",
           "Hypnosis",
+          "Disable",
+          "Confusion"
+        ]
+      },
+      {
+        "name": "Haunter",
+        "level": 23,
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "moves": [
           "Lick",
+          "Hypnosis",
           "Mean Look",
           "Curse"
         ]
       },
       {
         "name": "Electrode",
-        "level": 27,
+        "level": 25,
         "types": [
           "Electric"
         ],
         "moves": [
-          "Sonic Boom",
-          "Rollout",
           "Screech",
-          "Thunder"
+          "Sonic Boom",
+          "Thunder",
+          "Rollout"
         ]
       }
     ],
-    "level_cap": 27
+    "level_cap": 25,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 9,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Chuck": {
     "pokemon": [
@@ -442,10 +602,46 @@
         ]
       }
     ],
-    "level_cap": 30
+    "level_cap": 30,
+    "trainer_items": [
+      "Full Heal"
+    ],
+    "dvs": {
+      "atk": 9,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Jasmine": {
     "pokemon": [
+      {
+        "name": "Magnemite",
+        "level": 30,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          "Thunderbolt",
+          "Supersonic",
+          "Sonic Boom",
+          "Thunder Wave"
+        ]
+      },
       {
         "name": "Magnemite",
         "level": 30,
@@ -473,23 +669,31 @@
           "Rock Throw",
           "Iron Tail"
         ]
-      },
-      {
-        "name": "Magnemite",
-        "level": 30,
-        "types": [
-          "Electric",
-          "Steel"
-        ],
-        "moves": [
-          "Thunderbolt",
-          "Supersonic",
-          "Sonic Boom",
-          "Thunder Wave"
-        ]
       }
     ],
-    "level_cap": 35
+    "level_cap": 35,
+    "trainer_items": [
+      "Hyper Potion"
+    ],
+    "dvs": {
+      "atk": 9,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Executive Petrel - Rocket Hideout": {
     "pokemon": [
@@ -502,22 +706,9 @@
         ],
         "moves": [
           "Leech Life",
-          "Bite",
           "Supersonic",
+          "Bite",
           "Confuse Ray"
-        ]
-      },
-      {
-        "name": "Koffing",
-        "level": 22,
-        "types": [
-          "Poison"
-        ],
-        "moves": [
-          "Smog",
-          "Sludge",
-          "Tackle",
-          "Selfdestruct"
         ]
       },
       {
@@ -527,14 +718,48 @@
           "Normal"
         ],
         "moves": [
-          "Hyper Fang",
+          "Tail Whip",
           "Quick Attack",
-          "Scary Face",
-          "Tail Whip"
+          "Hyper Fang",
+          "Scary Face"
+        ]
+      },
+      {
+        "name": "Koffing",
+        "level": 22,
+        "types": [
+          "Poison"
+        ],
+        "moves": [
+          "Tackle",
+          "Smog",
+          "Selfdestruct",
+          "Sludge"
         ]
       }
     ],
-    "level_cap": 24
+    "level_cap": 24,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 13,
+      "def": 8,
+      "spe": 10,
+      "spc": 8
+    },
+    "ai_layers": [
+      "BASIC",
+      "CAUTIOUS",
+      "OPPORTUNIST",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS",
+      "TYPES"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Executive Ariana & Grunt": {
     "pokemon": [
@@ -545,8 +770,8 @@
           "Poison"
         ],
         "moves": [
-          "Leer",
           "Wrap",
+          "Leer",
           "Poison Sting",
           "Bite"
         ]
@@ -559,10 +784,10 @@
           "Poison"
         ],
         "moves": [
-          "Sweet Scent",
           "Absorb",
-          "Acid",
-          "Sleep Powder"
+          "Sweet Scent",
+          "Sleep Powder",
+          "Acid"
         ]
       },
       {
@@ -574,13 +799,34 @@
         ],
         "moves": [
           "Peck",
-          "Haze",
-          "Pursuit"
+          "Pursuit",
+          "Haze"
         ]
       }
     ],
     "level_cap": 25,
-    "doubles": true
+    "doubles": true,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 7,
+      "def": 14,
+      "spe": 10,
+      "spc": 8
+    },
+    "ai_layers": [
+      "BASIC",
+      "CAUTIOUS",
+      "OPPORTUNIST",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS",
+      "TYPES"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Pryce": {
     "pokemon": [
@@ -626,7 +872,29 @@
         ]
       }
     ],
-    "level_cap": 31
+    "level_cap": 31,
+    "trainer_items": [
+      "Hyper Potion"
+    ],
+    "dvs": {
+      "atk": 9,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Silver - Goldenrod tunnel": {
     "pokemon": [
@@ -638,10 +906,10 @@
           "Flying"
         ],
         "moves": [
-          "Wing Attack",
-          "Confuse Ray",
+          "Leech Life",
           "Bite",
-          "Leech Life"
+          "Confuse Ray",
+          "Wing Attack"
         ]
       },
       {
@@ -652,10 +920,10 @@
           "Steel"
         ],
         "moves": [
-          "Thunder Wave",
-          "Thunder Shock",
           "Tackle",
-          "Sonic Boom"
+          "Thunder Shock",
+          "Sonic Boom",
+          "Thunder Wave"
         ]
       },
       {
@@ -666,10 +934,10 @@
           "Poison"
         ],
         "moves": [
-          "Shadow Ball",
           "Lick",
+          "Mean Look",
           "Curse",
-          "Mean Look"
+          "Shadow Ball"
         ]
       },
       {
@@ -680,11 +948,25 @@
           "Ice"
         ],
         "moves": [
-          "Feint Attack",
-          "Quick Attack",
           "Leer",
-          "Screech"
+          "Quick Attack",
+          "Screech",
+          "Faint Attack"
         ]
+      },
+      {
+        "name": "Meganium",
+        "level": 32,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Reflect",
+          "Razor Leaf",
+          "Poison Powder",
+          "Body Slam"
+        ],
+        "notes": "If player chose Totodile"
       },
       {
         "name": "Quilava",
@@ -694,8 +976,8 @@
         ],
         "moves": [
           "Smokescreen",
-          "Quick Attack",
           "Ember",
+          "Quick Attack",
           "Flame Wheel"
         ],
         "notes": "If player chose Chikorita"
@@ -707,29 +989,35 @@
           "Water"
         ],
         "moves": [
+          "Rage",
           "Water Gun",
           "Bite",
-          "Rage",
           "Scary Face"
         ],
         "notes": "If player chose Cyndaquil"
-      },
-      {
-        "name": "Meganium",
-        "level": 34,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Reflect",
-          "Poison Powder",
-          "Razor Leaf",
-          "Body Slam"
-        ],
-        "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 34
+    "level_cap": 32,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 13,
+      "def": 13,
+      "spe": 13,
+      "spc": 13
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Executive Petrel - Goldenrod Radio Tower": {
     "pokemon": [
@@ -740,10 +1028,10 @@
           "Poison"
         ],
         "moves": [
-          "Sludge",
-          "Smokescreen",
+          "Tackle",
           "Selfdestruct",
-          "Tackle"
+          "Sludge",
+          "Smokescreen"
         ]
       },
       {
@@ -753,10 +1041,10 @@
           "Poison"
         ],
         "moves": [
-          "Sludge",
-          "Smokescreen",
+          "Tackle",
           "Selfdestruct",
-          "Tackle"
+          "Sludge",
+          "Smokescreen"
         ]
       },
       {
@@ -766,36 +1054,10 @@
           "Poison"
         ],
         "moves": [
-          "Sludge",
-          "Smokescreen",
+          "Tackle",
           "Selfdestruct",
-          "Tackle"
-        ]
-      },
-      {
-        "name": "Koffing",
-        "level": 30,
-        "types": [
-          "Poison"
-        ],
-        "moves": [
           "Sludge",
-          "Smokescreen",
-          "Selfdestruct",
-          "Tackle"
-        ]
-      },
-      {
-        "name": "Koffing",
-        "level": 30,
-        "types": [
-          "Poison"
-        ],
-        "moves": [
-          "Sludge",
-          "Smokescreen",
-          "Selfdestruct",
-          "Tackle"
+          "Smokescreen"
         ]
       },
       {
@@ -806,13 +1068,60 @@
         ],
         "moves": [
           "Tackle",
+          "Explosion",
           "Sludge",
-          "Smokescreen",
-          "Explosion"
+          "Smokescreen"
+        ]
+      },
+      {
+        "name": "Koffing",
+        "level": 30,
+        "types": [
+          "Poison"
+        ],
+        "moves": [
+          "Tackle",
+          "Selfdestruct",
+          "Sludge",
+          "Smokescreen"
+        ]
+      },
+      {
+        "name": "Koffing",
+        "level": 30,
+        "types": [
+          "Poison"
+        ],
+        "moves": [
+          "Tackle",
+          "Smog",
+          "Sludge",
+          "Smokescreen"
         ]
       }
     ],
-    "level_cap": 32
+    "level_cap": 32,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 13,
+      "def": 8,
+      "spe": 10,
+      "spc": 8
+    },
+    "ai_layers": [
+      "BASIC",
+      "CAUTIOUS",
+      "OPPORTUNIST",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS",
+      "TYPES"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Executive Proton": {
     "pokemon": [
@@ -824,14 +1133,35 @@
           "Flying"
         ],
         "moves": [
-          "Wing Attack",
-          "Confuse Ray",
           "Leech Life",
-          "Bite"
+          "Bite",
+          "Confuse Ray",
+          "Wing Attack"
         ]
       }
     ],
-    "level_cap": 36
+    "level_cap": 36,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 13,
+      "def": 8,
+      "spe": 10,
+      "spc": 8
+    },
+    "ai_layers": [
+      "BASIC",
+      "CAUTIOUS",
+      "OPPORTUNIST",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS",
+      "TYPES"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Executive Ariana": {
     "pokemon": [
@@ -842,24 +1172,24 @@
           "Poison"
         ],
         "moves": [
-          "Glare",
           "Wrap",
           "Poison Sting",
-          "Bite"
+          "Bite",
+          "Glare"
         ]
       },
       {
-        "name": "Gloom",
+        "name": "Vileplume",
         "level": 32,
         "types": [
           "Grass",
           "Poison"
         ],
         "moves": [
-          "Sweet Scent",
           "Absorb",
-          "Acid",
-          "Sleep Powder"
+          "Sweet Scent",
+          "Sleep Powder",
+          "Acid"
         ]
       },
       {
@@ -871,13 +1201,34 @@
         ],
         "moves": [
           "Peck",
-          "Haze",
           "Pursuit",
+          "Haze",
           "Night Shade"
         ]
       }
     ],
-    "level_cap": 32
+    "level_cap": 32,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 7,
+      "def": 14,
+      "spe": 10,
+      "spc": 8
+    },
+    "ai_layers": [
+      "BASIC",
+      "CAUTIOUS",
+      "OPPORTUNIST",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS",
+      "TYPES"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Executive Archer": {
     "pokemon": [
@@ -889,10 +1240,10 @@
           "Fire"
         ],
         "moves": [
-          "Feint Attack",
-          "Bite",
           "Ember",
-          "Roar"
+          "Roar",
+          "Bite",
+          "Faint Attack"
         ]
       },
       {
@@ -902,9 +1253,9 @@
           "Poison"
         ],
         "moves": [
+          "Tackle",
           "Sludge",
           "Smokescreen",
-          "Tackle",
           "Haze"
         ]
       },
@@ -916,14 +1267,35 @@
           "Fire"
         ],
         "moves": [
-          "Feint Attack",
-          "Bite",
           "Ember",
-          "Smog"
+          "Smog",
+          "Bite",
+          "Faint Attack"
         ]
       }
     ],
-    "level_cap": 35
+    "level_cap": 35,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 13,
+      "def": 8,
+      "spe": 10,
+      "spc": 8
+    },
+    "ai_layers": [
+      "BASIC",
+      "CAUTIOUS",
+      "OPPORTUNIST",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS",
+      "TYPES"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Clair": {
     "pokemon": [
@@ -974,14 +1346,37 @@
           "Dragon"
         ],
         "moves": [
-          "DragonBreath",
+          "Smokescreen",
           "Surf",
           "Hyper Beam",
-          "Smokescreen"
+          "DragonBreath"
         ]
       }
     ],
-    "level_cap": 40
+    "level_cap": 40,
+    "trainer_items": [
+      "Full Heal",
+      "Hyper Potion"
+    ],
+    "dvs": {
+      "atk": 7,
+      "def": 12,
+      "spe": 13,
+      "spc": 13
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Silver - Victory road": {
     "pokemon": [
@@ -993,9 +1388,9 @@
           "Ice"
         ],
         "moves": [
-          "Feint Attack",
           "Quick Attack",
           "Screech",
+          "Faint Attack",
           "Fury Cutter"
         ]
       },
@@ -1007,10 +1402,10 @@
           "Flying"
         ],
         "moves": [
-          "Wing Attack",
-          "Confuse Ray",
+          "Leech Life",
           "Bite",
-          "Leech Life"
+          "Confuse Ray",
+          "Wing Attack"
         ]
       },
       {
@@ -1021,11 +1416,42 @@
           "Steel"
         ],
         "moves": [
-          "Thunder Wave",
           "Thunder Shock",
           "Sonic Boom",
+          "Thunder Wave",
           "Swift"
-        ]
+        ],
+        "notes": "If player chose Totodile"
+      },
+      {
+        "name": "Magneton",
+        "level": 35,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          "Thunder Shock",
+          "Sonic Boom",
+          "Thunder Wave",
+          "Swift"
+        ],
+        "notes": "If player chose Chikorita"
+      },
+      {
+        "name": "Magneton",
+        "level": 34,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "moves": [
+          "Thunder Shock",
+          "Sonic Boom",
+          "Thunder Wave",
+          "Swift"
+        ],
+        "notes": "If player chose Cyndaquil"
       },
       {
         "name": "Haunter",
@@ -1035,10 +1461,10 @@
           "Poison"
         ],
         "moves": [
-          "Shadow Ball",
-          "Confuse Ray",
           "Mean Look",
-          "Curse"
+          "Curse",
+          "Shadow Ball",
+          "Confuse Ray"
         ]
       },
       {
@@ -1048,11 +1474,25 @@
           "Psychic"
         ],
         "moves": [
-          "Recover",
           "Disable",
           "Psybeam",
+          "Recover",
           "Future Sight"
         ]
+      },
+      {
+        "name": "Meganium",
+        "level": 38,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Reflect",
+          "Razor Leaf",
+          "Poison Powder",
+          "Body Slam"
+        ],
+        "notes": "If player chose Totodile"
       },
       {
         "name": "Typhlosion",
@@ -1061,10 +1501,10 @@
           "Fire"
         ],
         "moves": [
-          "Ember",
-          "Flame Wheel",
           "Smokescreen",
-          "Quick Attack"
+          "Ember",
+          "Quick Attack",
+          "Flame Wheel"
         ],
         "notes": "If player chose Chikorita"
       },
@@ -1075,29 +1515,35 @@
           "Water"
         ],
         "moves": [
-          "Water Gun",
           "Rage",
+          "Water Gun",
           "Scary Face",
           "Slash"
         ],
         "notes": "If player chose Cyndaquil"
-      },
-      {
-        "name": "Meganium",
-        "level": 38,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Reflect",
-          "Poison Powder",
-          "Razor Leaf",
-          "Body Slam"
-        ],
-        "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 38
+    "level_cap": 38,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 13,
+      "def": 13,
+      "spe": 13,
+      "spc": 13
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Will": {
     "pokemon": [
@@ -1111,8 +1557,22 @@
         "moves": [
           "Quick Attack",
           "Future Sight",
-          "Psychic",
-          "Confuse Ray"
+          "Confuse Ray",
+          "Psychic"
+        ]
+      },
+      {
+        "name": "Jynx",
+        "level": 41,
+        "types": [
+          "Ice",
+          "Psychic"
+        ],
+        "moves": [
+          "Double Slap",
+          "Lovely Kiss",
+          "Ice Punch",
+          "Psychic"
         ]
       },
       {
@@ -1124,9 +1584,9 @@
         ],
         "moves": [
           "Reflect",
+          "Leech Seed",
           "Egg Bomb",
-          "Psychic",
-          "Leech Seed"
+          "Psychic"
         ]
       },
       {
@@ -1137,24 +1597,10 @@
           "Psychic"
         ],
         "moves": [
-          "Amnesia",
           "Curse",
-          "Psychic",
-          "Body Slam"
-        ]
-      },
-      {
-        "name": "Jynx",
-        "level": 41,
-        "types": [
-          "Ice",
+          "Amnesia",
+          "Body Slam",
           "Psychic"
-        ],
-        "moves": [
-          "Ice Punch",
-          "Double Slap",
-          "Psychic",
-          "Lovely Kiss"
         ]
       },
       {
@@ -1167,12 +1613,34 @@
         "moves": [
           "Quick Attack",
           "Future Sight",
-          "Psychic",
-          "Confuse Ray"
+          "Confuse Ray",
+          "Psychic"
         ]
       }
     ],
-    "level_cap": 42
+    "level_cap": 42,
+    "trainer_items": [
+      "Max Potion"
+    ],
+    "dvs": {
+      "atk": 13,
+      "def": 12,
+      "spe": 13,
+      "spc": 13
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Koga": {
     "pokemon": [
@@ -1184,8 +1652,8 @@
           "Poison"
         ],
         "moves": [
-          "Spider Web",
           "Double Team",
+          "Spider Web",
           "Baton Pass",
           "Giga Drain"
         ]
@@ -1198,23 +1666,10 @@
           "Poison"
         ],
         "moves": [
-          "Gust",
           "Supersonic",
-          "Toxic",
-          "Psychic"
-        ]
-      },
-      {
-        "name": "Muk",
-        "level": 42,
-        "types": [
-          "Poison"
-        ],
-        "moves": [
-          "Sludge Bomb",
-          "Minimize",
-          "Toxic",
-          "Acid Armor"
+          "Gust",
+          "Psychic",
+          "Toxic"
         ]
       },
       {
@@ -1225,10 +1680,23 @@
           "Steel"
         ],
         "moves": [
-          "Spikes",
-          "Swift",
           "Protect",
-          "Explosion"
+          "Swift",
+          "Explosion",
+          "Spikes"
+        ]
+      },
+      {
+        "name": "Muk",
+        "level": 42,
+        "types": [
+          "Poison"
+        ],
+        "moves": [
+          "Minimize",
+          "Acid Armor",
+          "Sludge Bomb",
+          "Toxic"
         ]
       },
       {
@@ -1239,14 +1707,37 @@
           "Flying"
         ],
         "moves": [
-          "Wing Attack",
           "Double Team",
           "Quick Attack",
+          "Wing Attack",
           "Toxic"
         ]
       }
     ],
-    "level_cap": 44
+    "level_cap": 44,
+    "trainer_items": [
+      "Full Heal",
+      "Full Restore"
+    ],
+    "dvs": {
+      "atk": 13,
+      "def": 12,
+      "spe": 13,
+      "spc": 13
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Bruno": {
     "pokemon": [
@@ -1257,23 +1748,10 @@
           "Fighting"
         ],
         "moves": [
+          "Pursuit",
           "Quick Attack",
           "Dig",
-          "Detect",
-          "Pursuit"
-        ]
-      },
-      {
-        "name": "Hitmonchan",
-        "level": 42,
-        "types": [
-          "Fighting"
-        ],
-        "moves": [
-          "Ice Punch",
-          "Fire Punch",
-          "Thunder Punch",
-          "Mach Punch"
+          "Detect"
         ]
       },
       {
@@ -1283,10 +1761,23 @@
           "Fighting"
         ],
         "moves": [
+          "Swagger",
           "Double Kick",
-          "Foresight",
-          "High Jump Kick",
-          "Swagger"
+          "Hi Jump Kick",
+          "Foresight"
+        ]
+      },
+      {
+        "name": "Hitmonchan",
+        "level": 42,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Thunder Punch",
+          "Ice Punch",
+          "Fire Punch",
+          "Mach Punch"
         ]
       },
       {
@@ -1297,10 +1788,10 @@
           "Ground"
         ],
         "moves": [
-          "Rock Slide",
-          "Sandstorm",
+          "Bind",
           "Earthquake",
-          "Bind"
+          "Sandstorm",
+          "Rock Slide"
         ]
       },
       {
@@ -1312,12 +1803,34 @@
         "moves": [
           "Rock Slide",
           "Foresight",
-          "Cross Chop",
-          "Vital Throw"
+          "Vital Throw",
+          "Cross Chop"
         ]
       }
     ],
-    "level_cap": 46
+    "level_cap": 46,
+    "trainer_items": [
+      "Max Potion"
+    ],
+    "dvs": {
+      "atk": 13,
+      "def": 12,
+      "spe": 13,
+      "spc": 13
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Karen": {
     "pokemon": [
@@ -1328,10 +1841,10 @@
           "Dark"
         ],
         "moves": [
-          "Feint Attack",
+          "Sand Attack",
           "Confuse Ray",
-          "Mean Look",
-          "Sand Attack"
+          "Faint Attack",
+          "Mean Look"
         ]
       },
       {
@@ -1344,8 +1857,8 @@
         "moves": [
           "Stun Spore",
           "Acid",
-          "Petal Dance",
-          "Moonlight"
+          "Moonlight",
+          "Petal Dance"
         ]
       },
       {
@@ -1370,10 +1883,10 @@
           "Flying"
         ],
         "moves": [
-          "Feint Attack",
+          "Quick Attack",
           "Whirlwind",
           "Pursuit",
-          "Quick Attack"
+          "Faint Attack"
         ]
       },
       {
@@ -1384,14 +1897,37 @@
           "Fire"
         ],
         "moves": [
-          "Crunch",
-          "Flamethrower",
           "Roar",
-          "Pursuit"
+          "Pursuit",
+          "Flamethrower",
+          "Crunch"
         ]
       }
     ],
-    "level_cap": 47
+    "level_cap": 47,
+    "trainer_items": [
+      "Full Heal",
+      "Max Potion"
+    ],
+    "dvs": {
+      "atk": 7,
+      "def": 15,
+      "spe": 13,
+      "spc": 15
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Lance": {
     "pokemon": [
@@ -1403,9 +1939,9 @@
           "Flying"
         ],
         "moves": [
+          "Flail",
           "Rain Dance",
           "Surf",
-          "Blizzard",
           "Hyper Beam"
         ]
       },
@@ -1417,9 +1953,37 @@
           "Flying"
         ],
         "moves": [
-          "Twister",
           "Thunder Wave",
+          "Twister",
+          "Thunder",
+          "Hyper Beam"
+        ]
+      },
+      {
+        "name": "Dragonite",
+        "level": 47,
+        "types": [
+          "Dragon",
+          "Flying"
+        ],
+        "moves": [
+          "Thunder Wave",
+          "Twister",
           "Blizzard",
+          "Hyper Beam"
+        ]
+      },
+      {
+        "name": "Aerodactyl",
+        "level": 46,
+        "types": [
+          "Rock",
+          "Flying"
+        ],
+        "moves": [
+          "Wing Attack",
+          "AncientPower",
+          "Rock Slide",
           "Hyper Beam"
         ]
       },
@@ -1432,36 +1996,8 @@
         ],
         "moves": [
           "Flamethrower",
+          "Wing Attack",
           "Slash",
-          "Wing Attack",
-          "Hyper Beam"
-        ]
-      },
-      {
-        "name": "Aerodactyl",
-        "level": 46,
-        "types": [
-          "Rock",
-          "Flying"
-        ],
-        "moves": [
-          "Rock Slide",
-          "AncientPower",
-          "Wing Attack",
-          "Hyper Beam"
-        ]
-      },
-      {
-        "name": "Dragonite",
-        "level": 47,
-        "types": [
-          "Dragon",
-          "Flying"
-        ],
-        "moves": [
-          "Twister",
-          "Thunder Wave",
-          "Thunder",
           "Hyper Beam"
         ]
       },
@@ -1473,14 +2009,37 @@
           "Flying"
         ],
         "moves": [
+          "Fire Blast",
           "Safeguard",
           "Outrage",
-          "Fire Blast",
           "Hyper Beam"
         ]
       }
     ],
-    "level_cap": 50
+    "level_cap": 50,
+    "trainer_items": [
+      "Full Heal",
+      "Full Restore"
+    ],
+    "dvs": {
+      "atk": 13,
+      "def": 12,
+      "spe": 13,
+      "spc": 13
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Lt. Surge": {
     "pokemon": [
@@ -1492,22 +2051,9 @@
         ],
         "moves": [
           "Thunder Wave",
-          "Thunder",
+          "Quick Attack",
           "Thunderbolt",
-          "Quick Attack"
-        ]
-      },
-      {
-        "name": "Electrode",
-        "level": 40,
-        "types": [
-          "Electric"
-        ],
-        "moves": [
-          "Screech",
-          "Double Team",
-          "Swift",
-          "Explosion"
+          "Thunder"
         ]
       },
       {
@@ -1531,10 +2077,23 @@
           "Steel"
         ],
         "moves": [
-          "Zap Cannon",
           "Lock On",
           "Double Team",
-          "Swift"
+          "Swift",
+          "Zap Cannon"
+        ]
+      },
+      {
+        "name": "Electrode",
+        "level": 40,
+        "types": [
+          "Electric"
+        ],
+        "moves": [
+          "Screech",
+          "Double Team",
+          "Swift",
+          "Explosion"
         ]
       },
       {
@@ -1544,14 +2103,36 @@
           "Electric"
         ],
         "moves": [
-          "Light Screen",
+          "Quick Attack",
           "Thunder Punch",
-          "Thunder",
-          "Quick Attack"
+          "Light Screen",
+          "Thunder"
         ]
       }
     ],
-    "level_cap": 46
+    "level_cap": 46,
+    "trainer_items": [
+      "Hyper Potion"
+    ],
+    "dvs": {
+      "atk": 9,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Sabrina": {
     "pokemon": [
@@ -1595,7 +2176,29 @@
         ]
       }
     ],
-    "level_cap": 48
+    "level_cap": 48,
+    "trainer_items": [
+      "Hyper Potion"
+    ],
+    "dvs": {
+      "atk": 7,
+      "def": 13,
+      "spe": 8,
+      "spc": 7
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Erika": {
     "pokemon": [
@@ -1606,10 +2209,24 @@
           "Grass"
         ],
         "moves": [
-          "AncientPower",
-          "Wring Out",
+          "Vine Whip",
+          "Bind",
           "Giga Drain",
           "Sleep Powder"
+        ]
+      },
+      {
+        "name": "Jumpluff",
+        "level": 41,
+        "types": [
+          "Grass",
+          "Flying"
+        ],
+        "moves": [
+          "Mega Drain",
+          "Leech Seed",
+          "Cotton Spore",
+          "Giga Drain"
         ]
       },
       {
@@ -1621,23 +2238,9 @@
         ],
         "moves": [
           "Sunny Day",
-          "Acid",
           "Synthesis",
+          "Acid",
           "Razor Leaf"
-        ]
-      },
-      {
-        "name": "Jumpluff",
-        "level": 41,
-        "types": [
-          "Grass",
-          "Flying"
-        ],
-        "moves": [
-          "Leech Seed",
-          "Cotton Spore",
-          "Giga Drain",
-          "Mega Drain"
         ]
       },
       {
@@ -1648,13 +2251,35 @@
         ],
         "moves": [
           "Sunny Day",
-          "Solar Beam",
+          "Synthesis",
           "Petal Dance",
-          "Synthesis"
+          "Solar Beam"
         ]
       }
     ],
-    "level_cap": 46
+    "level_cap": 46,
+    "trainer_items": [
+      "Hyper Potion"
+    ],
+    "dvs": {
+      "atk": 7,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Misty": {
     "pokemon": [
@@ -1667,8 +2292,8 @@
         "moves": [
           "Surf",
           "Disable",
-          "Psychic",
-          "Psych Up"
+          "Psych Up",
+          "Psychic"
         ]
       },
       {
@@ -1681,8 +2306,8 @@
         "moves": [
           "Surf",
           "Amnesia",
-          "Rain Dance",
-          "Earthquake"
+          "Earthquake",
+          "Rain Dance"
         ]
       },
       {
@@ -1694,9 +2319,9 @@
         ],
         "moves": [
           "Surf",
-          "Rain Dance",
           "Perish Song",
-          "Blizzard"
+          "Blizzard",
+          "Rain Dance"
         ]
       },
       {
@@ -1709,12 +2334,34 @@
         "moves": [
           "Surf",
           "Confuse Ray",
-          "Ice Beam",
-          "Recover"
+          "Recover",
+          "Ice Beam"
         ]
       }
     ],
-    "level_cap": 47
+    "level_cap": 47,
+    "trainer_items": [
+      "Full Heal"
+    ],
+    "dvs": {
+      "atk": 7,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Janine": {
     "pokemon": [
@@ -1726,10 +2373,10 @@
           "Flying"
         ],
         "moves": [
-          "Confuse Ray",
-          "Wing Attack",
+          "Screech",
           "Supersonic",
-          "Screech"
+          "Confuse Ray",
+          "Wing Attack"
         ]
       },
       {
@@ -1739,9 +2386,9 @@
           "Poison"
         ],
         "moves": [
+          "Smog",
           "Sludge Bomb",
           "Toxic",
-          "Smog",
           "Explosion"
         ]
       },
@@ -1752,9 +2399,9 @@
           "Poison"
         ],
         "moves": [
+          "Smog",
           "Sludge Bomb",
           "Toxic",
-          "Smog",
           "Explosion"
         ]
       },
@@ -1766,10 +2413,10 @@
           "Poison"
         ],
         "moves": [
-          "String Shot",
-          "Night Shade",
+          "Scary Face",
           "Giga Drain",
-          "Scary Face"
+          "String Shot",
+          "Night Shade"
         ]
       },
       {
@@ -1780,14 +2427,36 @@
           "Poison"
         ],
         "moves": [
-          "Toxic",
-          "Psychic",
+          "Foresight",
           "Double Team",
-          "Supersonic"
+          "Gust",
+          "Psychic"
         ]
       }
     ],
-    "level_cap": 39
+    "level_cap": 39,
+    "trainer_items": [
+      "Dire Hit"
+    ],
+    "dvs": {
+      "atk": 9,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Brock": {
     "pokemon": [
@@ -1834,20 +2503,6 @@
         ]
       },
       {
-        "name": "Kabutops",
-        "level": 42,
-        "types": [
-          "Rock",
-          "Water"
-        ],
-        "moves": [
-          "Slash",
-          "Endure",
-          "Surf",
-          "Giga Drain"
-        ]
-      },
-      {
         "name": "Onix",
         "level": 44,
         "types": [
@@ -1856,14 +2511,49 @@
         ],
         "moves": [
           "Bind",
-          "Bide",
           "Rock Slide",
+          "Bide",
           "Sandstorm"
+        ]
+      },
+      {
+        "name": "Kabutops",
+        "level": 42,
+        "types": [
+          "Rock",
+          "Water"
         ],
-        "ability": "Rock Head"
+        "moves": [
+          "Slash",
+          "Surf",
+          "Endure",
+          "Giga Drain"
+        ]
       }
     ],
-    "level_cap": 44
+    "level_cap": 44,
+    "trainer_items": [
+      "Hyper Potion"
+    ],
+    "dvs": {
+      "atk": 9,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Silver - Mt Moon": {
     "pokemon": [
@@ -1877,7 +2567,7 @@
         "moves": [
           "Quick Attack",
           "Screech",
-          "Feint Attack",
+          "Faint Attack",
           "Fury Cutter"
         ]
       },
@@ -1889,10 +2579,10 @@
           "Flying"
         ],
         "moves": [
-          "Wing Attack",
-          "Confuse Ray",
+          "Leech Life",
           "Bite",
-          "Leech Life"
+          "Confuse Ray",
+          "Wing Attack"
         ]
       },
       {
@@ -1904,9 +2594,9 @@
         ],
         "moves": [
           "Thunder Shock",
+          "Sonic Boom",
           "Thunder Wave",
-          "Swift",
-          "Sonic Boom"
+          "Swift"
         ]
       },
       {
@@ -1917,10 +2607,10 @@
           "Poison"
         ],
         "moves": [
-          "Shadow Ball",
-          "Confuse Ray",
           "Mean Look",
-          "Curse"
+          "Curse",
+          "Shadow Ball",
+          "Confuse Ray"
         ]
       },
       {
@@ -1930,11 +2620,25 @@
           "Psychic"
         ],
         "moves": [
-          "Psychic",
-          "Future Sight",
+          "Disable",
           "Recover",
-          "Disable"
+          "Future Sight",
+          "Psychic"
         ]
+      },
+      {
+        "name": "Meganium",
+        "level": 45,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Razor Leaf",
+          "Poison Powder",
+          "Body Slam",
+          "Light Screen"
+        ],
+        "notes": "If player chose Totodile"
       },
       {
         "name": "Typhlosion",
@@ -1943,10 +2647,10 @@
           "Fire"
         ],
         "moves": [
-          "Swift",
           "Smokescreen",
           "Quick Attack",
-          "Flame Wheel"
+          "Flame Wheel",
+          "Swift"
         ],
         "notes": "If player chose Chikorita"
       },
@@ -1957,29 +2661,35 @@
           "Water"
         ],
         "moves": [
-          "Bite",
-          "Water Gun",
           "Rage",
-          "Scary Face"
+          "Water Gun",
+          "Scary Face",
+          "Slash"
         ],
         "notes": "If player chose Cyndaquil"
-      },
-      {
-        "name": "Meganium",
-        "level": 45,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Light Screen",
-          "Poison Powder",
-          "Razor Leaf",
-          "Body Slam"
-        ],
-        "notes": "If player chose Totodile"
       }
     ],
-    "level_cap": 45
+    "level_cap": 45,
+    "trainer_items": [],
+    "dvs": {
+      "atk": 9,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Blaine": {
     "pokemon": [
@@ -1991,9 +2701,9 @@
           "Rock"
         ],
         "moves": [
-          "Flamethrower",
-          "Smog",
           "Curse",
+          "Smog",
+          "Flamethrower",
           "Rock Slide"
         ]
       },
@@ -2018,13 +2728,36 @@
         ],
         "moves": [
           "Quick Attack",
+          "Fire Spin",
           "Fury Attack",
-          "Fire Blast",
-          "Fire Spin"
+          "Fire Blast"
         ]
       }
     ],
-    "level_cap": 50
+    "level_cap": 50,
+    "trainer_items": [
+      "Max Potion",
+      "Full Heal"
+    ],
+    "dvs": {
+      "atk": 9,
+      "def": 8,
+      "spe": 8,
+      "spc": 8
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Blue": {
     "pokemon": [
@@ -2043,6 +2776,19 @@
         ]
       },
       {
+        "name": "Alakazam",
+        "level": 54,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Disable",
+          "Recover",
+          "Psychic",
+          "Reflect"
+        ]
+      },
+      {
         "name": "Rhydon",
         "level": 56,
         "types": [
@@ -2054,19 +2800,6 @@
           "Sandstorm",
           "Rock Slide",
           "Earthquake"
-        ]
-      },
-      {
-        "name": "Alakazam",
-        "level": 54,
-        "types": [
-          "Psychic"
-        ],
-        "moves": [
-          "Disable",
-          "Recover",
-          "Psychic",
-          "Reflect"
         ]
       },
       {
@@ -2111,7 +2844,30 @@
         ]
       }
     ],
-    "level_cap": 58
+    "level_cap": 58,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "dvs": {
+      "atk": 9,
+      "def": 13,
+      "spe": 13,
+      "spc": 13
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   },
   "Red": {
     "pokemon": [
@@ -2136,8 +2892,8 @@
         ],
         "moves": [
           "Mud-Slap",
-          "Swift",
           "Reflect",
+          "Swift",
           "Psychic"
         ]
       },
@@ -2190,12 +2946,35 @@
         ],
         "moves": [
           "Rain Dance",
-          "Blizzard",
           "Surf",
+          "Blizzard",
           "Whirlpool"
         ]
       }
     ],
-    "level_cap": 81
+    "level_cap": 81,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "dvs": {
+      "atk": 15,
+      "def": 13,
+      "spe": 13,
+      "spc": 14
+    },
+    "ai_layers": [
+      "AGGRESSIVE",
+      "BASIC",
+      "CAUTIOUS",
+      "RISKY",
+      "SETUP",
+      "SMART",
+      "STATUS"
+    ],
+    "ai_behaviour": [
+      "CONTEXT_USE",
+      "SWITCH_SOMETIMES"
+    ]
   }
 }

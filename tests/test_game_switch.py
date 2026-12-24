@@ -28,9 +28,7 @@ def test_every_known_move_has_data(load_game, game):
     used |= {t["move"] for t in TMS.values()} | {t["move"] for t in MOVE_TUTORS}
     used |= {m for moves in LEARNSETS.values() for _, m in moves}
     used |= {m for moves in TM_COMPAT.values() for m in moves}
-    # Gen 4 move in the Kanto Erika entry; its real moveset needs a source
-    known_bad = {"Wring Out"} if game == "crystal" else set()
-    assert used - set(MOVE_DATA) == known_bad
+    assert not used - set(MOVE_DATA)
 
 
 @pytest.mark.parametrize("raw,expected", [

@@ -11,7 +11,7 @@
   },
   "Mystic Water": {
     "effect": "1.1x Water moves",
-    "location": "Weather Institute",
+    "location": "Weather Institute (held by the gift Castform)",
     "badge_req": 5,
     "hold_effect": {
       "category": "type_boost",
@@ -101,8 +101,11 @@
   },
   "Soft Sand": {
     "effect": "1.1x Ground moves",
-    "location": "Route 111 (desert)",
-    "badge_req": 4,
+    "location": [
+      "Route 109 (beach)",
+      "Wild Trapinch (5% held, Route 111)"
+    ],
+    "badge_req": 2,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Ground",
@@ -111,7 +114,7 @@
   },
   "Twisted Spoon": {
     "effect": "1.1x Psychic moves",
-    "location": "Wild Abra (5% held)",
+    "location": "Wild Abra (5% held, Route 116 / Granite Cave)",
     "badge_req": 1,
     "hold_effect": {
       "category": "type_boost",
@@ -131,8 +134,8 @@
   },
   "Dragon Fang": {
     "effect": "1.1x Dragon moves",
-    "location": "Wild Bagon (5% held, Meteor Falls)",
-    "badge_req": 7,
+    "location": "Not obtainable in Emerald",
+    "badge_req": 99,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Dragon",
@@ -141,7 +144,7 @@
   },
   "Spell Tag": {
     "effect": "1.1x Ghost moves",
-    "location": "Mt. Pyre",
+    "location": "Wild Shuppet/Duskull (5% held, Mt. Pyre)",
     "badge_req": 6,
     "hold_effect": {
       "category": "type_boost",
@@ -151,8 +154,8 @@
   },
   "Black Belt": {
     "effect": "1.1x Fighting moves",
-    "location": "Wild Machoke (5% held)",
-    "badge_req": 5,
+    "location": "Not obtainable in Emerald",
+    "badge_req": 99,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Fighting",
@@ -161,8 +164,8 @@
   },
   "Silver Powder": {
     "effect": "1.1x Bug moves",
-    "location": "Wild Volbeat/Illumise (5% held, Route 117)",
-    "badge_req": 3,
+    "location": "Not obtainable in Emerald",
+    "badge_req": 99,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Bug",
@@ -237,8 +240,11 @@
   },
   "King's Rock": {
     "effect": "10% flinch chance on damaging moves",
-    "location": "Wild Hariyama (5% held)",
-    "badge_req": 5,
+    "location": [
+      "Mossdeep City (boy)",
+      "Wild Hariyama (5% held, Victory Road)"
+    ],
+    "badge_req": 6,
     "hold_effect": {
       "category": "flinch",
       "proc_chance": 0.1

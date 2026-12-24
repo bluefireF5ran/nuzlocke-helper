@@ -12,8 +12,9 @@
           "Growl"
         ],
         "ability": "Blaze",
-        "notes": "If player chose Treecko",
-        "iv": 0
+        "nature": "Calm",
+        "iv": 0,
+        "notes": "If player chose Treecko"
       },
       {
         "name": "Mudkip",
@@ -26,8 +27,9 @@
           "Growl"
         ],
         "ability": "Torrent",
-        "notes": "If player chose Torchic",
-        "iv": 0
+        "nature": "Quiet",
+        "iv": 0,
+        "notes": "If player chose Torchic"
       },
       {
         "name": "Treecko",
@@ -40,8 +42,9 @@
           "Leer"
         ],
         "ability": "Overgrow",
-        "notes": "If player chose Mudkip",
-        "iv": 0
+        "nature": "Lonely",
+        "iv": 0,
+        "notes": "If player chose Mudkip"
       }
     ],
     "level_cap": 5,
@@ -65,6 +68,7 @@
           "Rock Tomb"
         ],
         "ability": "Rock Head",
+        "nature": "Docile",
         "iv": 100
       },
       {
@@ -81,6 +85,7 @@
           "Rock Tomb"
         ],
         "ability": "Rock Head",
+        "nature": "Quiet",
         "iv": 100
       },
       {
@@ -96,12 +101,14 @@
           "Rock Tomb"
         ],
         "ability": "Sturdy",
+        "nature": "Lonely",
         "iv": 200,
         "item": "Oran Berry"
       }
     ],
     "level_cap": 15,
     "trainer_items": [
+      "Potion",
       "Potion"
     ],
     "ai_flags": 7,
@@ -123,8 +130,9 @@
           "Nature Power"
         ],
         "ability": "Swift Swim",
-        "notes": "If player chose Treecko",
-        "iv": 25
+        "nature": "Rash",
+        "iv": 25,
+        "notes": "If player chose Treecko"
       },
       {
         "name": "Torchic",
@@ -139,8 +147,9 @@
           "Ember"
         ],
         "ability": "Blaze",
-        "notes": "If player chose Treecko",
-        "iv": 50
+        "nature": "Rash",
+        "iv": 50,
+        "notes": "If player chose Treecko"
       },
       {
         "name": "Torkoal",
@@ -149,13 +158,14 @@
           "Fire"
         ],
         "moves": [
-          "Curse",
+          "Ember",
           "Smog",
-          "Ember"
+          "Curse"
         ],
-        "ability": "Flame Body",
-        "notes": "If player chose Torchic",
-        "iv": 25
+        "ability": "White Smoke",
+        "nature": "Mild",
+        "iv": 25,
+        "notes": "If player chose Torchic"
       },
       {
         "name": "Mudkip",
@@ -170,8 +180,9 @@
           "Bide"
         ],
         "ability": "Torrent",
-        "notes": "If player chose Torchic",
-        "iv": 50
+        "nature": "Jolly",
+        "iv": 50,
+        "notes": "If player chose Torchic"
       },
       {
         "name": "Wingull",
@@ -187,8 +198,9 @@
           "Wing Attack"
         ],
         "ability": "Keen Eye",
-        "notes": "If player chose Mudkip",
-        "iv": 25
+        "nature": "Brave",
+        "iv": 25,
+        "notes": "If player chose Mudkip"
       },
       {
         "name": "Treecko",
@@ -203,8 +215,9 @@
           "Quick Attack"
         ],
         "ability": "Overgrow",
-        "notes": "If player chose Mudkip",
-        "iv": 50
+        "nature": "Impish",
+        "iv": 50,
+        "notes": "If player chose Mudkip"
       }
     ],
     "level_cap": 15,
@@ -227,6 +240,7 @@
           "Bulk Up"
         ],
         "ability": "Guts",
+        "nature": "Hardy",
         "iv": 100
       },
       {
@@ -243,6 +257,7 @@
           "Bulk Up"
         ],
         "ability": "Pure Power",
+        "nature": "Calm",
         "iv": 100
       },
       {
@@ -257,9 +272,10 @@
           "Reversal",
           "Bulk Up"
         ],
-        "ability": "Guts",
-        "item": "Sitrus Berry",
-        "iv": 200
+        "ability": "Thick Fat",
+        "nature": "Lax",
+        "iv": 200,
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 19,
@@ -286,8 +302,9 @@
           "Wing Attack"
         ],
         "ability": "Keen Eye",
-        "notes": "If player chose Treecko",
-        "iv": 50
+        "nature": "Brave",
+        "iv": 50,
+        "notes": "If player chose Treecko"
       },
       {
         "name": "Lombre",
@@ -303,8 +320,9 @@
           "Nature Power"
         ],
         "ability": "Swift Swim",
-        "notes": "If player chose Treecko",
-        "iv": 50
+        "nature": "Calm",
+        "iv": 50,
+        "notes": "If player chose Treecko"
       },
       {
         "name": "Combusken",
@@ -320,8 +338,9 @@
           "Peck"
         ],
         "ability": "Blaze",
-        "notes": "If player chose Treecko",
-        "iv": 100
+        "nature": "Naive",
+        "iv": 100,
+        "notes": "If player chose Treecko"
       },
       {
         "name": "Lombre",
@@ -337,8 +356,9 @@
           "Nature Power"
         ],
         "ability": "Swift Swim",
-        "notes": "If player chose Torchic",
-        "iv": 50
+        "nature": "Jolly",
+        "iv": 50,
+        "notes": "If player chose Torchic"
       },
       {
         "name": "Slugma",
@@ -350,11 +370,12 @@
           "Yawn",
           "Smog",
           "Ember",
-          "Rock Tomb"
+          "Rock Throw"
         ],
-        "ability": "Flame Body",
-        "notes": "If player chose Torchic",
-        "iv": 50
+        "ability": "Magma Armor",
+        "nature": "Naughty",
+        "iv": 50,
+        "notes": "If player chose Torchic"
       },
       {
         "name": "Marshtomp",
@@ -370,24 +391,9 @@
           "Foresight"
         ],
         "ability": "Torrent",
-        "notes": "If player chose Torchic",
-        "iv": 100
-      },
-      {
-        "name": "Slugma",
-        "level": 18,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Yawn",
-          "Smog",
-          "Ember",
-          "Rock Tomb"
-        ],
-        "ability": "Flame Body",
-        "notes": "If player chose Mudkip",
-        "iv": 50
+        "nature": "Bashful",
+        "iv": 100,
+        "notes": "If player chose Torchic"
       },
       {
         "name": "Wingull",
@@ -403,8 +409,26 @@
           "Wing Attack"
         ],
         "ability": "Keen Eye",
-        "notes": "If player chose Mudkip",
-        "iv": 50
+        "nature": "Brave",
+        "iv": 50,
+        "notes": "If player chose Mudkip"
+      },
+      {
+        "name": "Slugma",
+        "level": 18,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Yawn",
+          "Smog",
+          "Ember",
+          "Rock Throw"
+        ],
+        "ability": "Magma Armor",
+        "nature": "Bashful",
+        "iv": 50,
+        "notes": "If player chose Mudkip"
       },
       {
         "name": "Grovyle",
@@ -419,8 +443,9 @@
           "Pursuit"
         ],
         "ability": "Overgrow",
-        "notes": "If player chose Mudkip",
-        "iv": 100
+        "nature": "Hasty",
+        "iv": 100,
+        "notes": "If player chose Mudkip"
       }
     ],
     "level_cap": 20,
@@ -434,8 +459,7 @@
         "name": "Ralts",
         "level": 16,
         "types": [
-          "Psychic",
-          "Fairy"
+          "Psychic"
         ],
         "moves": [
           "Growl",
@@ -444,6 +468,7 @@
           "Teleport"
         ],
         "ability": "Synchronize",
+        "nature": "Naughty",
         "iv": 30
       }
     ],
@@ -463,10 +488,11 @@
         "moves": [
           "Rollout",
           "Spark",
-          "Self Destruct",
+          "Self-Destruct",
           "Shock Wave"
         ],
         "ability": "Soundproof",
+        "nature": "Docile",
         "iv": 200
       },
       {
@@ -482,6 +508,7 @@
           "Howl"
         ],
         "ability": "Static",
+        "nature": "Serious",
         "iv": 200
       },
       {
@@ -498,6 +525,7 @@
           "Sonic Boom"
         ],
         "ability": "Magnet Pull",
+        "nature": "Impish",
         "iv": 220
       },
       {
@@ -513,8 +541,9 @@
           "Howl"
         ],
         "ability": "Static",
-        "item": "Sitrus Berry",
-        "iv": 250
+        "nature": "Brave",
+        "iv": 250,
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 24,
@@ -540,6 +569,7 @@
           "Ember"
         ],
         "ability": "Oblivious",
+        "nature": "Lax",
         "iv": 50
       },
       {
@@ -555,6 +585,7 @@
           "Odor Sleuth"
         ],
         "ability": "Run Away",
+        "nature": "Bashful",
         "iv": 50
       },
       {
@@ -571,6 +602,7 @@
           "Magnitude"
         ],
         "ability": "Oblivious",
+        "nature": "Mild",
         "iv": 50
       },
       {
@@ -587,6 +619,7 @@
           "Wing Attack"
         ],
         "ability": "Inner Focus",
+        "nature": "Rash",
         "iv": 50
       }
     ],
@@ -611,6 +644,7 @@
           "Sunny Day"
         ],
         "ability": "Oblivious",
+        "nature": "Jolly",
         "iv": 200
       },
       {
@@ -626,6 +660,7 @@
           "Sunny Day"
         ],
         "ability": "Magma Armor",
+        "nature": "Calm",
         "iv": 200
       },
       {
@@ -642,6 +677,7 @@
           "Attract"
         ],
         "ability": "Magma Armor",
+        "nature": "Adamant",
         "iv": 250
       },
       {
@@ -657,8 +693,9 @@
           "Attract"
         ],
         "ability": "White Smoke",
-        "item": "White Herb",
-        "iv": 250
+        "nature": "Modest",
+        "iv": 250,
+        "item": "White Herb"
       }
     ],
     "level_cap": 29,
@@ -684,6 +721,7 @@
           "Encore"
         ],
         "ability": "Own Tempo",
+        "nature": "Docile",
         "iv": 200
       },
       {
@@ -696,9 +734,10 @@
           "Slash",
           "Facade",
           "Encore",
-          "Faint Attack"
+          "Feint Attack"
         ],
         "ability": "Vital Spirit",
+        "nature": "Naive",
         "iv": 200
       },
       {
@@ -714,6 +753,7 @@
           "Headbutt"
         ],
         "ability": "Pickup",
+        "nature": "Lonely",
         "iv": 200
       },
       {
@@ -726,11 +766,12 @@
           "Counter",
           "Yawn",
           "Facade",
-          "Faint Attack"
+          "Feint Attack"
         ],
         "ability": "Truant",
-        "item": "Sitrus Berry",
-        "iv": 250
+        "nature": "Sassy",
+        "iv": 250,
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 31,
@@ -757,6 +798,7 @@
           "Screech"
         ],
         "ability": "Rough Skin",
+        "nature": "Jolly",
         "iv": 50
       },
       {
@@ -772,6 +814,7 @@
           "Swagger"
         ],
         "ability": "Intimidate",
+        "nature": "Lonely",
         "iv": 50
       }
     ],
@@ -796,23 +839,114 @@
           "Protect"
         ],
         "ability": "Keen Eye",
-        "notes": "If player chose Treecko",
-        "iv": 100
+        "nature": "Serious",
+        "iv": 100,
+        "notes": "If player chose Treecko"
       },
       {
-        "name": "Pelipper",
+        "name": "Lombre",
         "level": 29,
         "types": [
           "Water",
-          "Flying"
+          "Grass"
         ],
         "moves": [
-          "Wing Attack",
-          "Supersonic",
-          "Mist",
-          "Protect"
+          "Absorb",
+          "Nature Power",
+          "Fake Out",
+          "Fury Swipes"
         ],
-        "ability": "Keen Eye",
+        "ability": "Swift Swim",
+        "nature": "Bold",
+        "iv": 100,
+        "notes": "If player chose Treecko"
+      },
+      {
+        "name": "Combusken",
+        "level": 31,
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "moves": [
+          "Double Kick",
+          "Peck",
+          "Sand Attack",
+          "Bulk Up"
+        ],
+        "ability": "Blaze",
+        "nature": "Quirky",
+        "iv": 150,
+        "notes": "If player chose Treecko"
+      },
+      {
+        "name": "Lombre",
+        "level": 29,
+        "types": [
+          "Water",
+          "Grass"
+        ],
+        "moves": [
+          "Absorb",
+          "Nature Power",
+          "Fake Out",
+          "Fury Swipes"
+        ],
+        "ability": "Swift Swim",
+        "nature": "Jolly",
+        "iv": 100,
+        "notes": "If player chose Torchic"
+      },
+      {
+        "name": "Slugma",
+        "level": 29,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Ember",
+          "Rock Throw",
+          "Harden",
+          "Amnesia"
+        ],
+        "ability": "Magma Armor",
+        "nature": "Naughty",
+        "iv": 100,
+        "notes": "If player chose Torchic"
+      },
+      {
+        "name": "Marshtomp",
+        "level": 31,
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "moves": [
+          "Mud Shot",
+          "Foresight",
+          "Mud Sport",
+          "Take Down"
+        ],
+        "ability": "Torrent",
+        "nature": "Bashful",
+        "iv": 150,
+        "notes": "If player chose Torchic"
+      },
+      {
+        "name": "Slugma",
+        "level": 29,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Ember",
+          "Rock Throw",
+          "Harden",
+          "Amnesia"
+        ],
+        "ability": "Magma Armor",
+        "nature": "Hasty",
+        "iv": 100,
         "notes": "If player chose Mudkip"
       },
       {
@@ -824,96 +958,14 @@
         ],
         "moves": [
           "Absorb",
-          "Fake Out",
           "Nature Power",
+          "Fake Out",
           "Fury Swipes"
         ],
         "ability": "Swift Swim",
-        "notes": "If player chose Treecko",
-        "iv": 100
-      },
-      {
-        "name": "Lombre",
-        "level": 29,
-        "types": [
-          "Water",
-          "Grass"
-        ],
-        "moves": [
-          "Absorb",
-          "Fake Out",
-          "Nature Power",
-          "Fury Swipes"
-        ],
-        "ability": "Swift Swim",
-        "notes": "If player chose Torchic",
-        "iv": 100
-      },
-      {
-        "name": "Slugma",
-        "level": 29,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Harden",
-          "Amnesia",
-          "Ember",
-          "Rock Throw"
-        ],
-        "ability": "Flame Body",
-        "notes": "If player chose Torchic",
-        "iv": 100
-      },
-      {
-        "name": "Slugma",
-        "level": 29,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Harden",
-          "Amnesia",
-          "Ember",
-          "Rock Throw"
-        ],
-        "ability": "Flame Body",
-        "notes": "If player chose Mudkip",
-        "iv": 100
-      },
-      {
-        "name": "Combusken",
-        "level": 31,
-        "types": [
-          "Fire",
-          "Fighting"
-        ],
-        "moves": [
-          "Double Kick",
-          "Bulk Up",
-          "Peck",
-          "Sand Attack"
-        ],
-        "ability": "Blaze",
-        "notes": "If player chose Treecko",
-        "iv": 150
-      },
-      {
-        "name": "Marshtomp",
-        "level": 31,
-        "types": [
-          "Water",
-          "Ground"
-        ],
-        "moves": [
-          "Mud Shot",
-          "Mud Sport",
-          "Foresight",
-          "Take Down"
-        ],
-        "ability": "Torrent",
-        "notes": "If player chose Torchic",
-        "iv": 150
+        "nature": "Naughty",
+        "iv": 100,
+        "notes": "If player chose Mudkip"
       },
       {
         "name": "Grovyle",
@@ -923,13 +975,14 @@
         ],
         "moves": [
           "Fury Cutter",
-          "Leaf Blade",
           "Pursuit",
-          "Screech"
+          "Screech",
+          "Leaf Blade"
         ],
         "ability": "Overgrow",
-        "notes": "If player chose Mudkip",
-        "iv": 150
+        "nature": "Sassy",
+        "iv": 150,
+        "notes": "If player chose Mudkip"
       }
     ],
     "level_cap": 31,
@@ -953,6 +1006,7 @@
           "Aerial Ace"
         ],
         "ability": "Natural Cure",
+        "nature": "Hasty",
         "iv": 210
       },
       {
@@ -969,6 +1023,7 @@
           "Synthesis"
         ],
         "ability": "Chlorophyll",
+        "nature": "Impish",
         "iv": 210
       },
       {
@@ -985,6 +1040,7 @@
           "Aerial Ace"
         ],
         "ability": "Keen Eye",
+        "nature": "Calm",
         "iv": 210
       },
       {
@@ -1001,6 +1057,7 @@
           "Aerial Ace"
         ],
         "ability": "Keen Eye",
+        "nature": "Calm",
         "iv": 220
       },
       {
@@ -1017,8 +1074,9 @@
           "Aerial Ace"
         ],
         "ability": "Natural Cure",
-        "item": "Oran Berry",
-        "iv": 255
+        "nature": "Docile",
+        "iv": 255,
+        "item": "Oran Berry"
       }
     ],
     "level_cap": 33,
@@ -1045,6 +1103,7 @@
           "Focus Energy"
         ],
         "ability": "Oblivious",
+        "nature": "Lax",
         "iv": 75
       },
       {
@@ -1060,6 +1119,24 @@
           "Swagger"
         ],
         "ability": "Intimidate",
+        "nature": "Bashful",
+        "iv": 75
+      },
+      {
+        "name": "Zubat",
+        "level": 30,
+        "types": [
+          "Poison",
+          "Flying"
+        ],
+        "moves": [
+          "Astonish",
+          "Bite",
+          "Wing Attack",
+          "Confuse Ray"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Gentle",
         "iv": 75
       },
       {
@@ -1076,22 +1153,7 @@
           "Rock Slide"
         ],
         "ability": "Magma Armor",
-        "iv": 75
-      },
-      {
-        "name": "Zubat",
-        "level": 30,
-        "types": [
-          "Poison",
-          "Flying"
-        ],
-        "moves": [
-          "Astonish",
-          "Confuse Ray",
-          "Bite",
-          "Wing Attack"
-        ],
-        "ability": "Inner Focus",
+        "nature": "Lax",
         "iv": 75
       }
     ],
@@ -1115,6 +1177,7 @@
           "Take Down"
         ],
         "ability": "Intimidate",
+        "nature": "Lax",
         "iv": 150
       },
       {
@@ -1126,11 +1189,12 @@
         ],
         "moves": [
           "Bite",
-          "Confuse Ray",
           "Wing Attack",
+          "Confuse Ray",
           "Air Cutter"
         ],
         "ability": "Inner Focus",
+        "nature": "Lonely",
         "iv": 150
       },
       {
@@ -1147,6 +1211,7 @@
           "Earthquake"
         ],
         "ability": "Magma Armor",
+        "nature": "Adamant",
         "iv": 150
       }
     ],
@@ -1174,6 +1239,7 @@
           "Magical Leaf"
         ],
         "ability": "Chlorophyll",
+        "nature": "Sassy",
         "iv": 150
       },
       {
@@ -1190,25 +1256,9 @@
           "Protect"
         ],
         "ability": "Keen Eye",
-        "notes": "If player chose Treecko",
-        "iv": 150
-      },
-      {
-        "name": "Pelipper",
-        "level": 32,
-        "types": [
-          "Water",
-          "Flying"
-        ],
-        "moves": [
-          "Wing Attack",
-          "Supersonic",
-          "Mist",
-          "Protect"
-        ],
-        "ability": "Keen Eye",
-        "notes": "If player chose Mudkip",
-        "iv": 150
+        "nature": "Naive",
+        "iv": 150,
+        "notes": "If player chose Treecko"
       },
       {
         "name": "Ludicolo",
@@ -1219,62 +1269,14 @@
         ],
         "moves": [
           "Astonish",
-          "Absorb",
           "Growl",
+          "Absorb",
           "Nature Power"
         ],
         "ability": "Swift Swim",
-        "notes": "If player chose Treecko",
-        "iv": 150
-      },
-      {
-        "name": "Ludicolo",
-        "level": 32,
-        "types": [
-          "Water",
-          "Grass"
-        ],
-        "moves": [
-          "Astonish",
-          "Absorb",
-          "Growl",
-          "Nature Power"
-        ],
-        "ability": "Swift Swim",
-        "notes": "If player chose Torchic",
-        "iv": 150
-      },
-      {
-        "name": "Slugma",
-        "level": 32,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Harden",
-          "Amnesia",
-          "Ember",
-          "Rock Throw"
-        ],
-        "ability": "Flame Body",
-        "notes": "If player chose Torchic",
-        "iv": 150
-      },
-      {
-        "name": "Slugma",
-        "level": 32,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Harden",
-          "Amnesia",
-          "Ember",
-          "Rock Throw"
-        ],
-        "ability": "Flame Body",
-        "notes": "If player chose Mudkip",
-        "iv": 150
+        "nature": "Calm",
+        "iv": 150,
+        "notes": "If player chose Treecko"
       },
       {
         "name": "Combusken",
@@ -1284,14 +1286,50 @@
           "Fighting"
         ],
         "moves": [
+          "Peck",
           "Sand Attack",
           "Bulk Up",
-          "Peck",
           "Quick Attack"
         ],
         "ability": "Blaze",
-        "notes": "If player chose Treecko",
-        "iv": 200
+        "nature": "Naive",
+        "iv": 200,
+        "notes": "If player chose Treecko"
+      },
+      {
+        "name": "Ludicolo",
+        "level": 32,
+        "types": [
+          "Water",
+          "Grass"
+        ],
+        "moves": [
+          "Astonish",
+          "Growl",
+          "Absorb",
+          "Nature Power"
+        ],
+        "ability": "Swift Swim",
+        "nature": "Adamant",
+        "iv": 150,
+        "notes": "If player chose Torchic"
+      },
+      {
+        "name": "Slugma",
+        "level": 32,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Ember",
+          "Rock Throw",
+          "Harden",
+          "Amnesia"
+        ],
+        "ability": "Magma Armor",
+        "nature": "Rash",
+        "iv": 150,
+        "notes": "If player chose Torchic"
       },
       {
         "name": "Marshtomp",
@@ -1302,13 +1340,49 @@
         ],
         "moves": [
           "Mud Shot",
-          "Mud Sport",
           "Foresight",
+          "Mud Sport",
           "Take Down"
         ],
         "ability": "Torrent",
-        "notes": "If player chose Torchic",
-        "iv": 200
+        "nature": "Impish",
+        "iv": 200,
+        "notes": "If player chose Torchic"
+      },
+      {
+        "name": "Slugma",
+        "level": 32,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Ember",
+          "Rock Throw",
+          "Harden",
+          "Amnesia"
+        ],
+        "ability": "Magma Armor",
+        "nature": "Jolly",
+        "iv": 150,
+        "notes": "If player chose Mudkip"
+      },
+      {
+        "name": "Pelipper",
+        "level": 32,
+        "types": [
+          "Water",
+          "Flying"
+        ],
+        "moves": [
+          "Wing Attack",
+          "Supersonic",
+          "Mist",
+          "Protect"
+        ],
+        "ability": "Keen Eye",
+        "nature": "Bold",
+        "iv": 150,
+        "notes": "If player chose Mudkip"
       },
       {
         "name": "Grovyle",
@@ -1318,13 +1392,14 @@
         ],
         "moves": [
           "Fury Cutter",
-          "Leaf Blade",
           "Pursuit",
-          "Screech"
+          "Screech",
+          "Leaf Blade"
         ],
         "ability": "Overgrow",
-        "notes": "If player chose Mudkip",
-        "iv": 200
+        "nature": "Careful",
+        "iv": 200,
+        "notes": "If player chose Mudkip"
       }
     ],
     "level_cap": 34,
@@ -1334,21 +1409,6 @@
   },
   "Matt": {
     "pokemon": [
-      {
-        "name": "Sharpedo",
-        "level": 37,
-        "types": [
-          "Water",
-          "Dark"
-        ],
-        "moves": [
-          "Scary Face",
-          "Crunch",
-          "Screech",
-          "Slash"
-        ],
-        "ability": "Rough Skin"
-      },
       {
         "name": "Mightyena",
         "level": 34,
@@ -1362,6 +1422,7 @@
           "Scary Face"
         ],
         "ability": "Intimidate",
+        "nature": "Bold",
         "iv": 50
       },
       {
@@ -1373,15 +1434,16 @@
         ],
         "moves": [
           "Astonish",
-          "Confuse Ray",
           "Bite",
-          "Wing Attack"
+          "Wing Attack",
+          "Confuse Ray"
         ],
         "ability": "Inner Focus",
+        "nature": "Docile",
         "iv": 50
       }
     ],
-    "level_cap": 37,
+    "level_cap": 34,
     "trainer_items": [
       "Super Potion"
     ],
@@ -1404,6 +1466,7 @@
           "Light Screen"
         ],
         "ability": "Levitate",
+        "nature": "Lax",
         "iv": 250
       },
       {
@@ -1420,6 +1483,7 @@
           "Calm Mind"
         ],
         "ability": "Synchronize",
+        "nature": "Docile",
         "iv": 250
       },
       {
@@ -1436,8 +1500,9 @@
           "Calm Mind"
         ],
         "ability": "Levitate",
-        "item": "Sitrus Berry",
-        "iv": 250
+        "nature": "Impish",
+        "iv": 250,
+        "item": "Sitrus Berry"
       },
       {
         "name": "Solrock",
@@ -1453,8 +1518,9 @@
           "Flamethrower"
         ],
         "ability": "Levitate",
-        "item": "Sitrus Berry",
-        "iv": 250
+        "nature": "Modest",
+        "iv": 250,
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 42,
@@ -1476,12 +1542,13 @@
           "Dark"
         ],
         "moves": [
-          "Roar",
-          "Take Down",
+          "Swagger",
           "Scary Face",
+          "Take Down",
           "Taunt"
         ],
         "ability": "Intimidate",
+        "nature": "Lax",
         "iv": 150
       },
       {
@@ -1492,12 +1559,13 @@
           "Flying"
         ],
         "moves": [
-          "Mean Look",
-          "Confuse Ray",
           "Wing Attack",
-          "Air Cutter"
+          "Confuse Ray",
+          "Air Cutter",
+          "Mean Look"
         ],
         "ability": "Inner Focus",
+        "nature": "Lonely",
         "iv": 150
       },
       {
@@ -1514,6 +1582,7 @@
           "Earthquake"
         ],
         "ability": "Magma Armor",
+        "nature": "Adamant",
         "iv": 150
       },
       {
@@ -1529,7 +1598,8 @@
           "Amnesia",
           "Rock Slide"
         ],
-        "ability": "Oblivious",
+        "ability": "Magma Armor",
+        "nature": "Quirky",
         "iv": 100
       },
       {
@@ -1540,11 +1610,12 @@
         ],
         "moves": [
           "Roar",
-          "Take Down",
+          "Swagger",
           "Scary Face",
-          "Swagger"
+          "Take Down"
         ],
         "ability": "Intimidate",
+        "nature": "Impish",
         "iv": 100
       },
       {
@@ -1556,11 +1627,12 @@
         ],
         "moves": [
           "Bite",
-          "Confuse Ray",
           "Wing Attack",
+          "Confuse Ray",
           "Air Cutter"
         ],
         "ability": "Inner Focus",
+        "nature": "Quirky",
         "iv": 100
       }
     ],
@@ -1586,6 +1658,7 @@
           "Slash"
         ],
         "ability": "Rough Skin",
+        "nature": "Gentle",
         "iv": 100
       },
       {
@@ -1595,12 +1668,13 @@
           "Dark"
         ],
         "moves": [
-          "Take Down",
-          "Scary Face",
           "Roar",
-          "Swagger"
+          "Swagger",
+          "Scary Face",
+          "Take Down"
         ],
         "ability": "Intimidate",
+        "nature": "Lax",
         "iv": 100
       }
     ],
@@ -1618,16 +1692,17 @@
           "Dark"
         ],
         "moves": [
-          "Take Down",
           "Roar",
           "Swagger",
-          "Scary Face"
+          "Scary Face",
+          "Take Down"
         ],
         "ability": "Intimidate",
+        "nature": "Brave",
         "iv": 150
       },
       {
-        "name": "Golbat",
+        "name": "Crobat",
         "level": 41,
         "types": [
           "Poison",
@@ -1635,11 +1710,13 @@
         ],
         "moves": [
           "Bite",
+          "Wing Attack",
           "Confuse Ray",
-          "Air Cutter",
-          "Wing Attack"
+          "Air Cutter"
         ],
-        "ability": "Inner Focus"
+        "ability": "Inner Focus",
+        "nature": "Serious",
+        "iv": 150
       },
       {
         "name": "Sharpedo",
@@ -1651,10 +1728,11 @@
         "moves": [
           "Screech",
           "Slash",
-          "Swagger",
-          "Taunt"
+          "Taunt",
+          "Swagger"
         ],
         "ability": "Rough Skin",
+        "nature": "Mild",
         "iv": 150
       }
     ],
@@ -1681,6 +1759,7 @@
           "Flail"
         ],
         "ability": "Swift Swim",
+        "nature": "Adamant",
         "iv": 200
       },
       {
@@ -1697,6 +1776,7 @@
           "Earthquake"
         ],
         "ability": "Oblivious",
+        "nature": "Hasty",
         "iv": 200
       },
       {
@@ -1713,6 +1793,7 @@
           "Water Pulse"
         ],
         "ability": "Thick Fat",
+        "nature": "Naive",
         "iv": 200
       },
       {
@@ -1729,6 +1810,7 @@
           "Leer"
         ],
         "ability": "Hyper Cutter",
+        "nature": "Adamant",
         "iv": 200
       },
       {
@@ -1745,8 +1827,9 @@
           "Rest"
         ],
         "ability": "Swift Swim",
-        "item": "Chesto Berry",
-        "iv": 250
+        "nature": "Naive",
+        "iv": 250,
+        "item": "Chesto Berry"
       }
     ],
     "level_cap": 46,
@@ -1773,6 +1856,7 @@
           "Dragon Dance"
         ],
         "ability": "Natural Cure",
+        "nature": "Jolly",
         "iv": 150
       },
       {
@@ -1785,9 +1869,10 @@
           "Sing",
           "Assist",
           "Charm",
-          "Faint Attack"
+          "Feint Attack"
         ],
         "ability": "Cute Charm",
+        "nature": "Quirky",
         "iv": 150
       },
       {
@@ -1803,7 +1888,8 @@
           "Giga Drain",
           "Toxic"
         ],
-        "ability": "Poison Point",
+        "ability": "Natural Cure",
+        "nature": "Adamant",
         "iv": 150
       },
       {
@@ -1820,14 +1906,14 @@
           "Screech"
         ],
         "ability": "Magnet Pull",
+        "nature": "Impish",
         "iv": 150
       },
       {
         "name": "Gardevoir",
         "level": 45,
         "types": [
-          "Psychic",
-          "Fairy"
+          "Psychic"
         ],
         "moves": [
           "Double Team",
@@ -1836,6 +1922,7 @@
           "Future Sight"
         ],
         "ability": "Synchronize",
+        "nature": "Naive",
         "iv": 250
       }
     ],
@@ -1857,11 +1944,12 @@
         ],
         "moves": [
           "Roar",
-          "Double Edge",
+          "Double-Edge",
           "Sand Attack",
           "Crunch"
         ],
         "ability": "Intimidate",
+        "nature": "Rash",
         "iv": 250
       },
       {
@@ -1878,6 +1966,7 @@
           "Extrasensory"
         ],
         "ability": "Chlorophyll",
+        "nature": "Jolly",
         "iv": 250
       },
       {
@@ -1889,11 +1978,12 @@
         ],
         "moves": [
           "Leech Seed",
-          "Faint Attack",
+          "Feint Attack",
           "Needle Arm",
           "Cotton Spore"
         ],
         "ability": "Sand Veil",
+        "nature": "Adamant",
         "iv": 250
       },
       {
@@ -1910,6 +2000,7 @@
           "Facade"
         ],
         "ability": "Hyper Cutter",
+        "nature": "Naughty",
         "iv": 250
       },
       {
@@ -1925,8 +2016,9 @@
           "Slash"
         ],
         "ability": "Pressure",
-        "item": "Sitrus Berry",
-        "iv": 255
+        "nature": "Bold",
+        "iv": 255,
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 49,
@@ -1952,6 +2044,7 @@
           "Protect"
         ],
         "ability": "Pressure",
+        "nature": "Naughty",
         "iv": 250
       },
       {
@@ -1963,10 +2056,11 @@
         "moves": [
           "Shadow Ball",
           "Grudge",
-          "Will O Wisp",
-          "Faint Attack"
+          "Will-O-Wisp",
+          "Feint Attack"
         ],
         "ability": "Insomnia",
+        "nature": "Calm",
         "iv": 250
       },
       {
@@ -1980,9 +2074,10 @@
           "Shadow Ball",
           "Double Team",
           "Night Shade",
-          "Faint Attack"
+          "Feint Attack"
         ],
         "ability": "Keen Eye",
+        "nature": "Careful",
         "iv": 250
       },
       {
@@ -1998,6 +2093,7 @@
           "Facade"
         ],
         "ability": "Insomnia",
+        "nature": "Naive",
         "iv": 250
       },
       {
@@ -2013,8 +2109,9 @@
           "Earthquake"
         ],
         "ability": "Pressure",
-        "item": "Sitrus Berry",
-        "iv": 255
+        "nature": "Careful",
+        "iv": 255,
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 51,
@@ -2041,6 +2138,7 @@
           "Ice Ball"
         ],
         "ability": "Thick Fat",
+        "nature": "Brave",
         "iv": 250
       },
       {
@@ -2056,6 +2154,7 @@
           "Ice Beam"
         ],
         "ability": "Inner Focus",
+        "nature": "Bashful",
         "iv": 250
       },
       {
@@ -2067,10 +2166,12 @@
         ],
         "moves": [
           "Attract",
-          "Double Edge",
+          "Double-Edge",
           "Hail",
           "Blizzard"
         ],
+        "ability": "Thick Fat",
+        "nature": "Hardy",
         "iv": 250
       },
       {
@@ -2086,6 +2187,7 @@
           "Ice Beam"
         ],
         "ability": "Inner Focus",
+        "nature": "Mild",
         "iv": 250
       },
       {
@@ -2102,8 +2204,9 @@
           "Sheer Cold"
         ],
         "ability": "Thick Fat",
-        "item": "Sitrus Berry",
-        "iv": 255
+        "nature": "Naive",
+        "iv": 255,
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 53,
@@ -2126,9 +2229,10 @@
           "Rock Tomb",
           "Dragon Claw",
           "Protect",
-          "Double Edge"
+          "Double-Edge"
         ],
         "ability": "Rock Head",
+        "nature": "Quiet",
         "iv": 250
       },
       {
@@ -2139,12 +2243,13 @@
           "Flying"
         ],
         "moves": [
-          "Double Edge",
+          "Double-Edge",
           "Dragon Breath",
           "Dragon Dance",
           "Aerial Ace"
         ],
         "ability": "Natural Cure",
+        "nature": "Modest",
         "iv": 250
       },
       {
@@ -2161,6 +2266,7 @@
           "Body Slam"
         ],
         "ability": "Swift Swim",
+        "nature": "Hardy",
         "iv": 250
       },
       {
@@ -2177,6 +2283,7 @@
           "Earthquake"
         ],
         "ability": "Levitate",
+        "nature": "Lax",
         "iv": 250
       },
       {
@@ -2193,8 +2300,9 @@
           "Crunch"
         ],
         "ability": "Intimidate",
-        "item": "Sitrus Berry",
-        "iv": 255
+        "nature": "Bold",
+        "iv": 255,
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 55,
@@ -2216,10 +2324,11 @@
         "moves": [
           "Rain Dance",
           "Water Spout",
-          "Double Edge",
+          "Double-Edge",
           "Blizzard"
         ],
         "ability": "Water Veil",
+        "nature": "Rash",
         "iv": 255
       },
       {
@@ -2236,6 +2345,7 @@
           "Ice Beam"
         ],
         "ability": "Clear Body",
+        "nature": "Sassy",
         "iv": 255
       },
       {
@@ -2252,6 +2362,7 @@
           "Double Team"
         ],
         "ability": "Swift Swim",
+        "nature": "Hardy",
         "iv": 255
       },
       {
@@ -2268,6 +2379,7 @@
           "Hyper Beam"
         ],
         "ability": "Oblivious",
+        "nature": "Sassy",
         "iv": 255
       },
       {
@@ -2284,6 +2396,7 @@
           "Surf"
         ],
         "ability": "Intimidate",
+        "nature": "Rash",
         "iv": 255
       },
       {
@@ -2299,8 +2412,9 @@
           "Toxic"
         ],
         "ability": "Marvel Scale",
-        "item": "Sitrus Berry",
-        "iv": 255
+        "nature": "Gentle",
+        "iv": 255,
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 58,
@@ -2329,6 +2443,7 @@
           "Steel Wing"
         ],
         "ability": "Keen Eye",
+        "nature": "Modest",
         "iv": 255
       },
       {
@@ -2345,6 +2460,7 @@
           "Earthquake"
         ],
         "ability": "Levitate",
+        "nature": "Modest",
         "iv": 255
       },
       {
@@ -2361,6 +2477,7 @@
           "Dragon Claw"
         ],
         "ability": "Sturdy",
+        "nature": "Naive",
         "iv": 255
       },
       {
@@ -2377,6 +2494,7 @@
           "Confuse Ray"
         ],
         "ability": "Suction Cups",
+        "nature": "Naive",
         "iv": 255
       },
       {
@@ -2393,6 +2511,7 @@
           "Slash"
         ],
         "ability": "Battle Armor",
+        "nature": "Mild",
         "iv": 255
       },
       {
@@ -2409,8 +2528,9 @@
           "Shadow Ball"
         ],
         "ability": "Clear Body",
-        "item": "Sitrus Berry",
-        "iv": 255
+        "nature": "Bashful",
+        "iv": 255,
+        "item": "Sitrus Berry"
       }
     ],
     "level_cap": 78,

@@ -31,11 +31,8 @@
   },
   "Magnet": {
     "effect": "1.1x Electric moves",
-    "location": [
-      "Wild Magnemite (8% held, Route 38/39)",
-      "Wild Magneton (8% held, Route 38/39)"
-    ],
-    "badge_req": 5,
+    "location": "Route 37 (Sunny, on Sundays)",
+    "badge_req": 3,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Electric",
@@ -44,11 +41,8 @@
   },
   "Twisted Spoon": {
     "effect": "1.1x Psychic moves",
-    "location": [
-      "Wild Abra (8% held, Route 34/35)",
-      "Wild Kadabra (8% held, Route 8)"
-    ],
-    "badge_req": 3,
+    "location": "Not obtainable in Crystal",
+    "badge_req": 99,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Psychic",
@@ -58,10 +52,10 @@
   "Sharp Beak": {
     "effect": "1.1x Flying moves",
     "location": [
-      "Wild Fearow (8% held, Route 9/10)",
-      "Wild Farfetch'd (8% held, Route 43)"
+      "Route 40 (Monica, on Mondays)",
+      "Wild Fearow (2% held, Route 42)"
     ],
-    "badge_req": 7,
+    "badge_req": 4,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Flying",
@@ -71,10 +65,10 @@
   "Poison Barb": {
     "effect": "1.1x Poison moves",
     "location": [
-      "Wild Tentacool (8% held, various water routes)",
-      "Wild Tentacruel (8% held, various water routes)"
+      "Route 32 (Frieda, on Fridays)",
+      "Wild Beedrill (2% held, National Park)"
     ],
-    "badge_req": 5,
+    "badge_req": 1,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Poison",
@@ -83,10 +77,7 @@
   },
   "Never-Melt Ice": {
     "effect": "1.1x Ice moves",
-    "location": [
-      "Wild Swinub (8% held, Ice Path)",
-      "Wild Jynx (8% held, Ice Path)"
-    ],
+    "location": "Ice Path B3F",
     "badge_req": 7,
     "hold_effect": {
       "category": "type_boost",
@@ -96,11 +87,8 @@
   },
   "Spell Tag": {
     "effect": "1.1x Ghost moves",
-    "location": [
-      "Wild Haunter (8% held, various locations)",
-      "Wild Misdreavus (8% held, Silver Cave)"
-    ],
-    "badge_req": 4,
+    "location": "Blackthorn City (Santos, on Saturdays)",
+    "badge_req": 7,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Ghost",
@@ -109,8 +97,8 @@
   },
   "Soft Sand": {
     "effect": "1.1x Ground moves",
-    "location": "Wild Sandshrew (8% held, Union Cave/Mt. Moon)",
-    "badge_req": 2,
+    "location": "Route 34 (Cooltrainer, needs Surf)",
+    "badge_req": 4,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Ground",
@@ -119,10 +107,7 @@
   },
   "Hard Stone": {
     "effect": "1.1x Rock moves",
-    "location": [
-      "Wild Graveler (8% held, various caves)",
-      "Wild Onix (8% held, various caves)"
-    ],
+    "location": "Route 36 (Arthur, on Thursdays)",
     "badge_req": 2,
     "hold_effect": {
       "category": "type_boost",
@@ -132,11 +117,8 @@
   },
   "Silver Powder": {
     "effect": "1.1x Bug moves",
-    "location": [
-      "Wild Butterfree (8% held, National Park)",
-      "Wild Venonat (8% held, National Park/Route 43)"
-    ],
-    "badge_req": 3,
+    "location": "Wild Butterfree (2% held, Ilex Forest / National Park)",
+    "badge_req": 2,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Bug",
@@ -146,10 +128,10 @@
   "Metal Coat": {
     "effect": "1.1x Steel moves; trade evo item",
     "location": [
-      "Wild Magnemite (8% held, Route 38/39)",
-      "S.S. Aqua (ship captain reward)"
+      "Wild Magnemite (2% held, Route 38/39)",
+      "S.S. Aqua (captain, first trip)"
     ],
-    "badge_req": 5,
+    "badge_req": 4,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Steel",
@@ -157,22 +139,14 @@
     }
   },
   "Dragon Fang": {
-    "effect": "1.1x Dragon moves",
-    "location": "Dragon's Den (hidden, behind elder's house)",
-    "badge_req": 8,
-    "hold_effect": {
-      "category": "type_boost",
-      "boost_type": "Dragon",
-      "boost_value": 1.1
-    }
+    "effect": "No effect: a bug in the game gives the Dragon boost to Dragon Scale",
+    "location": "Dragon's Den",
+    "badge_req": 8
   },
   "Black Belt": {
     "effect": "1.1x Fighting moves",
-    "location": [
-      "Wild Machop (8% held, Mt. Mortar)",
-      "Wild Machoke (8% held, Mt. Mortar)"
-    ],
-    "badge_req": 7,
+    "location": "Lake of Rage (Wesley, on Wednesdays)",
+    "badge_req": 4,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Fighting",
@@ -181,8 +155,8 @@
   },
   "Black Glasses": {
     "effect": "1.1x Dark moves",
-    "location": "Wild Murkrow (8% held, Route 7/Route 16)",
-    "badge_req": 10,
+    "location": "Dark Cave (Blackthorn side)",
+    "badge_req": 7,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Dark",
@@ -191,8 +165,11 @@
   },
   "Pink Bow": {
     "effect": "1.1x Normal moves",
-    "location": "Wild Jigglypuff (8% held, Route 34/Route 35)",
-    "badge_req": 3,
+    "location": [
+      "Route 29 (Tuscany, on Tuesdays, after Falkner)",
+      "Radio Tower 4F (after Team Rocket leaves)"
+    ],
+    "badge_req": 1,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Normal",
@@ -201,8 +178,8 @@
   },
   "Polkadot Bow": {
     "effect": "1.1x Normal moves",
-    "location": "Goldenrod City (gift from girl in Underground)",
-    "badge_req": 3,
+    "location": "Not obtainable in Crystal",
+    "badge_req": 99,
     "hold_effect": {
       "category": "type_boost",
       "boost_type": "Normal",
@@ -212,10 +189,10 @@
   "Leftovers": {
     "effect": "Recover 1/16 HP each turn",
     "location": [
-      "Wild Snorlax (100% held, Vermilion City, after fixing Power Plant)",
-      "S.S. Aqua (hidden room)"
+      "Celadon Cafe (trash can)",
+      "Wild Snorlax (Vermilion City)"
     ],
-    "badge_req": 9,
+    "badge_req": 11,
     "hold_effect": {
       "category": "battle_recovery",
       "recovery_fraction": 0.0625
@@ -223,7 +200,10 @@
   },
   "Quick Claw": {
     "effect": "20% chance to move first",
-    "location": "National Park (NPC gift)",
+    "location": [
+      "National Park (teacher)",
+      "Wild Sneasel (2% held, Ice Path)"
+    ],
     "badge_req": 3,
     "hold_effect": {
       "category": "speed_priority",
@@ -232,11 +212,8 @@
   },
   "Focus Band": {
     "effect": "12% chance to survive at 1 HP",
-    "location": [
-      "Wild Machoke (8% held, Mt. Mortar)",
-      "Cianwood City (Pharmacy area)"
-    ],
-    "badge_req": 5,
+    "location": "Saffron City (Fighting Dojo)",
+    "badge_req": 9,
     "hold_effect": {
       "category": "endure",
       "proc_chance": 0.1
@@ -245,8 +222,8 @@
   "King's Rock": {
     "effect": "10% flinch chance; trade evo item",
     "location": [
-      "Slowpoke Well (hidden item)",
-      "Wild Poliwhirl (8% held, various water routes)"
+      "Slowpoke Well B2F (needs Surf)",
+      "Wild Slowpoke (2% held, Slowpoke Well)"
     ],
     "badge_req": 2,
     "hold_effect": {
@@ -256,8 +233,8 @@
   },
   "Scope Lens": {
     "effect": "Boosts critical-hit ratio by 1 stage",
-    "location": "Wild Sneasel (8% held, Ice Path)",
-    "badge_req": 7,
+    "location": "Not obtainable in Crystal",
+    "badge_req": 99,
     "hold_effect": {
       "category": "crit_boost",
       "crit_stages": 1
@@ -266,8 +243,8 @@
   "Thick Club": {
     "effect": "2x Cubone/Marowak Attack",
     "location": [
-      "Wild Cubone (8% held, Rock Tunnel)",
-      "Wild Marowak (8% held, Rock Tunnel)"
+      "Wild Cubone (2% held, Rock Tunnel)",
+      "Wild Marowak (2% held, Rock Tunnel)"
     ],
     "badge_req": 11,
     "hold_effect": {
@@ -282,7 +259,7 @@
   },
   "Lucky Egg": {
     "effect": "1.5x EXP gained",
-    "location": "Wild Chansey (8% held, Route 13-15)",
+    "location": "Wild Chansey (2% held, Route 13-15)",
     "badge_req": 13,
     "hold_effect": {
       "category": "exp",
@@ -291,8 +268,8 @@
   },
   "Amulet Coin": {
     "effect": "2x money from trainer battles",
-    "location": "Goldenrod Underground (Mom's savings after beating E4)",
-    "badge_req": 8,
+    "location": "Goldenrod Dept Store B1F",
+    "badge_req": 3,
     "hold_effect": {
       "category": "money",
       "boost_value": 2.0
@@ -300,8 +277,8 @@
   },
   "Bright Powder": {
     "effect": "Opponent's accuracy lowered by 10%",
-    "location": "Wild Butterfree (2% held, National Park)",
-    "badge_req": 3,
+    "location": "Not obtainable in Crystal",
+    "badge_req": 99,
     "hold_effect": {
       "category": "evasion",
       "accuracy_penalty": 0.1

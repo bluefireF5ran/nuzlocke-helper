@@ -2,19 +2,6 @@
   "Rival - Oak's Lab": {
     "pokemon": [
       {
-        "name": "Charmander",
-        "level": 5,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Scratch",
-          "Growl"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 0
-      },
-      {
         "name": "Squirtle",
         "level": 5,
         "types": [
@@ -24,8 +11,10 @@
           "Tackle",
           "Tail Whip"
         ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 0
+        "ability": "Torrent",
+        "nature": "Hasty",
+        "iv": 0,
+        "notes": "Rival starter: Squirtle"
       },
       {
         "name": "Bulbasaur",
@@ -38,8 +27,25 @@
           "Tackle",
           "Growl"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 0
+        "ability": "Overgrow",
+        "nature": "Impish",
+        "iv": 0,
+        "notes": "Rival starter: Bulbasaur"
+      },
+      {
+        "name": "Charmander",
+        "level": 5,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Scratch",
+          "Growl"
+        ],
+        "ability": "Blaze",
+        "nature": "Brave",
+        "iv": 0,
+        "notes": "Rival starter: Charmander"
       }
     ],
     "notes": "1v1 with your starter. The rival picks the type advantage. At Lv5 with no coverage, just Scratch/Tackle + Growl. Winnable with good RNG. Growl to lower their Attack, then spam your STAB.",
@@ -59,21 +65,10 @@
         ],
         "moves": [
           "Tackle",
-          "Sand Attack"
+          "Sand-attack"
         ],
-        "iv": 50
-      },
-      {
-        "name": "Charmander",
-        "level": 9,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Scratch",
-          "Growl"
-        ],
-        "notes": "Rival starter: Charmander",
+        "ability": "Keen Eye",
+        "nature": "Quirky",
         "iv": 50
       },
       {
@@ -86,8 +81,10 @@
           "Tackle",
           "Tail Whip"
         ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 50
+        "ability": "Torrent",
+        "nature": "Quirky",
+        "iv": 50,
+        "notes": "Rival starter: Squirtle"
       },
       {
         "name": "Bulbasaur",
@@ -100,8 +97,25 @@
           "Tackle",
           "Growl"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 50
+        "ability": "Overgrow",
+        "nature": "Gentle",
+        "iv": 50,
+        "notes": "Rival starter: Bulbasaur"
+      },
+      {
+        "name": "Charmander",
+        "level": 9,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Scratch",
+          "Growl"
+        ],
+        "ability": "Blaze",
+        "nature": "Modest",
+        "iv": 50,
+        "notes": "Rival starter: Charmander"
       }
     ],
     "notes": "Optional fight west of Viridian City. 2-mon team. Pidgey only has Tackle + Sand Attack. Starters lack STAB moves at this stage.",
@@ -123,6 +137,8 @@
           "Tackle",
           "Defense Curl"
         ],
+        "ability": "Rock Head",
+        "nature": "Jolly",
         "iv": 0
       },
       {
@@ -137,6 +153,8 @@
           "Bind",
           "Rock Tomb"
         ],
+        "ability": "Rock Head",
+        "nature": "Careful",
         "iv": 0
       }
     ],
@@ -157,21 +175,25 @@
         ],
         "moves": [
           "Tackle",
-          "Sand Attack",
+          "Sand-attack",
           "Gust",
           "Quick Attack"
         ],
+        "ability": "Keen Eye",
+        "nature": "Quiet",
         "iv": 50
       },
       {
         "name": "Abra",
-        "level": 15,
+        "level": 16,
         "types": [
           "Psychic"
         ],
         "moves": [
           "Teleport"
         ],
+        "ability": "Synchronize",
+        "nature": "Lax",
         "iv": 50
       },
       {
@@ -185,22 +207,9 @@
           "Tail Whip",
           "Quick Attack"
         ],
+        "ability": "Run Away",
+        "nature": "Adamant",
         "iv": 50
-      },
-      {
-        "name": "Charmander",
-        "level": 18,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Metal Claw",
-          "Ember",
-          "Growl",
-          "Scratch"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 100
       },
       {
         "name": "Squirtle",
@@ -214,8 +223,10 @@
           "Withdraw",
           "Water Gun"
         ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 100
+        "ability": "Torrent",
+        "nature": "Adamant",
+        "iv": 100,
+        "notes": "Rival starter: Squirtle"
       },
       {
         "name": "Bulbasaur",
@@ -226,12 +237,31 @@
         ],
         "moves": [
           "Sleep Powder",
-          "Poison Powder",
+          "Poisonpowder",
           "Vine Whip",
           "Leech Seed"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 100
+        "ability": "Overgrow",
+        "nature": "Hardy",
+        "iv": 100,
+        "notes": "Rival starter: Bulbasaur"
+      },
+      {
+        "name": "Charmander",
+        "level": 18,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Metal Claw",
+          "Ember",
+          "Growl",
+          "Scratch"
+        ],
+        "ability": "Blaze",
+        "nature": "Rash",
+        "iv": 100,
+        "notes": "Rival starter: Charmander"
       }
     ],
     "notes": "Mandatory fight on Nugget Bridge. Abra only has Teleport = free kill. Rattata's Hyper Fang hits hard. Ivysaur's Sleep Powder (75% acc) is dangerous.",
@@ -254,6 +284,8 @@
           "Recover",
           "Water Pulse"
         ],
+        "ability": "Illuminate",
+        "nature": "Hasty",
         "iv": 0
       },
       {
@@ -269,12 +301,16 @@
           "Rapid Spin",
           "Water Pulse"
         ],
+        "ability": "Illuminate",
+        "nature": "Naughty",
         "iv": 0
       }
     ],
-    "notes": "Starmie is a major threat \u00e2\u20ac\u201d 100 base SpA, 115 Speed. Water Pulse confuses 20%. Recover stalls. Bulbasaur/Ivysaur resists Water Pulse and has Leech Seed. Oddish/Bellsprout are fragile alternatives. Electric types ideal but rare this early.",
+    "notes": "Starmie is a major threat â€” 100 base SpA, 115 Speed. Water Pulse confuses 20%. Recover stalls. Bulbasaur/Ivysaur resists Water Pulse and has Leech Seed. Oddish/Bellsprout are fragile alternatives. Electric types ideal but rare this early.",
     "level_cap": 21,
-    "trainer_items": [],
+    "trainer_items": [
+      "Super Potion"
+    ],
     "ai_flags": 7,
     "doubles": false
   },
@@ -289,10 +325,12 @@
         ],
         "moves": [
           "Tackle",
+          "Sand-attack",
           "Gust",
-          "Sand Attack",
           "Quick Attack"
         ],
+        "ability": "Keen Eye",
+        "nature": "Quiet",
         "iv": 50
       },
       {
@@ -307,6 +345,8 @@
           "Quick Attack",
           "Hyper Fang"
         ],
+        "ability": "Run Away",
+        "nature": "Adamant",
         "iv": 50
       },
       {
@@ -317,26 +357,13 @@
         ],
         "moves": [
           "Teleport",
-          "Confusion",
           "Kinesis",
+          "Confusion",
           "Disable"
         ],
+        "ability": "Synchronize",
+        "nature": "Naive",
         "iv": 50
-      },
-      {
-        "name": "Charmeleon",
-        "level": 20,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Ember",
-          "Growl",
-          "Metal Claw",
-          "Smokescreen"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 100
       },
       {
         "name": "Wartortle",
@@ -345,13 +372,15 @@
           "Water"
         ],
         "moves": [
-          "Bite",
           "Bubble",
+          "Withdraw",
           "Water Gun",
-          "Withdraw"
+          "Bite"
         ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 100
+        "ability": "Torrent",
+        "nature": "Gentle",
+        "iv": 100,
+        "notes": "Rival starter: Squirtle"
       },
       {
         "name": "Ivysaur",
@@ -361,16 +390,35 @@
           "Poison"
         ],
         "moves": [
-          "Vine Whip",
           "Leech Seed",
-          "Poison Powder",
+          "Vine Whip",
+          "Poisonpowder",
           "Sleep Powder"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 100
+        "ability": "Overgrow",
+        "nature": "Serious",
+        "iv": 100,
+        "notes": "Rival starter: Bulbasaur"
+      },
+      {
+        "name": "Charmeleon",
+        "level": 20,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Growl",
+          "Ember",
+          "Metal Claw",
+          "Smokescreen"
+        ],
+        "ability": "Blaze",
+        "nature": "Lax",
+        "iv": 100,
+        "notes": "Rival starter: Charmander"
       }
     ],
-    "notes": "Kadabra now has Confusion \u00e2\u20ac\u201d outspeeds most mons at this stage. Raticate Hyper Fang is physical and hits hard.",
+    "notes": "Kadabra now has Confusion â€” outspeeds most mons at this stage. Raticate Hyper Fang is physical and hits hard.",
     "level_cap": 24,
     "ai_flags": 7,
     "trainer_items": [],
@@ -385,11 +433,13 @@
           "Electric"
         ],
         "moves": [
-          "Sonic Boom",
+          "Sonicboom",
           "Tackle",
           "Screech",
           "Shock Wave"
         ],
+        "ability": "Soundproof",
+        "nature": "Lax",
         "iv": 0
       },
       {
@@ -404,6 +454,8 @@
           "Double Team",
           "Shock Wave"
         ],
+        "ability": "Static",
+        "nature": "Sassy",
         "iv": 0
       },
       {
@@ -418,12 +470,17 @@
           "Double Team",
           "Shock Wave"
         ],
+        "ability": "Static",
+        "nature": "Modest",
         "iv": 0
       }
     ],
-    "notes": "Shock Wave never misses. Double Team is annoying \u00e2\u20ac\u201d kill fast. Dig/Earthquake from Diglett/Dugtrio is the cleanest answer. Ground types are immune to all Electric moves AND Thunder Wave.",
+    "notes": "Shock Wave never misses. Double Team is annoying â€” kill fast. Dig/Earthquake from Diglett/Dugtrio is the cleanest answer. Ground types are immune to all Electric moves AND Thunder Wave.",
     "level_cap": 24,
-    "trainer_items": [],
+    "trainer_items": [
+      "Super Potion",
+      "Full Heal"
+    ],
     "ai_flags": 7,
     "doubles": false
   },
@@ -437,12 +494,49 @@
           "Flying"
         ],
         "moves": [
+          "Sand-attack",
           "Gust",
           "Quick Attack",
-          "Sand Attack",
           "Whirlwind"
         ],
+        "ability": "Keen Eye",
+        "nature": "Quiet",
         "iv": 100
+      },
+      {
+        "name": "Growlithe",
+        "level": 23,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Roar",
+          "Ember",
+          "Leer",
+          "Odor Sleuth"
+        ],
+        "ability": "Intimidate",
+        "nature": "Lax",
+        "iv": 100,
+        "notes": "Rival starter: Squirtle"
+      },
+      {
+        "name": "Exeggcute",
+        "level": 22,
+        "types": [
+          "Grass",
+          "Psychic"
+        ],
+        "moves": [
+          "Hypnosis",
+          "Reflect",
+          "Leech Seed",
+          "Confusion"
+        ],
+        "ability": "Chlorophyll",
+        "nature": "Docile",
+        "iv": 100,
+        "notes": "Rival starter: Squirtle"
       },
       {
         "name": "Kadabra",
@@ -451,86 +545,15 @@
           "Psychic"
         ],
         "moves": [
-          "Confusion",
-          "Disable",
+          "Teleport",
           "Kinesis",
-          "Teleport"
-        ],
-        "iv": 100
-      },
-      {
-        "name": "Exeggcute",
-        "level": 23,
-        "types": [
-          "Grass",
-          "Psychic"
-        ],
-        "moves": [
           "Confusion",
-          "Hypnosis",
-          "Leech Seed",
-          "Reflect"
+          "Disable"
         ],
-        "notes": "Rival starter: Charmander",
-        "iv": 100
-      },
-      {
-        "name": "Gyarados",
-        "level": 22,
-        "types": [
-          "Water",
-          "Flying"
-        ],
-        "moves": [
-          "Bite",
-          "Thrash"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 100
-      },
-      {
-        "name": "Charmeleon",
-        "level": 25,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Ember",
-          "Growl",
-          "Metal Claw",
-          "Smokescreen"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 100
-      },
-      {
-        "name": "Growlithe",
-        "level": 23,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Ember",
-          "Leer",
-          "Odor Sleuth",
-          "Roar"
-        ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 100
-      },
-      {
-        "name": "Gyarados",
-        "level": 23,
-        "types": [
-          "Water",
-          "Flying"
-        ],
-        "moves": [
-          "Bite",
-          "Thrash"
-        ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 100
+        "ability": "Synchronize",
+        "nature": "Quiet",
+        "iv": 100,
+        "notes": "Rival starter: Squirtle"
       },
       {
         "name": "Wartortle",
@@ -539,44 +562,65 @@
           "Water"
         ],
         "moves": [
-          "Bite",
-          "Bubble",
+          "Withdraw",
           "Water Gun",
-          "Withdraw"
+          "Bite",
+          "Rapid Spin"
         ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 100
+        "ability": "Torrent",
+        "nature": "Quirky",
+        "iv": 100,
+        "notes": "Rival starter: Squirtle"
       },
       {
-        "name": "Exeggcute",
-        "level": 22,
+        "name": "Gyarados",
+        "level": 23,
         "types": [
-          "Grass",
-          "Psychic"
+          "Water",
+          "Flying"
         ],
         "moves": [
-          "Confusion",
-          "Hypnosis",
-          "Leech Seed",
-          "Reflect"
+          "Thrash",
+          "Bite"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 100
+        "ability": "Intimidate",
+        "nature": "Docile",
+        "iv": 100,
+        "notes": "Rival starter: Bulbasaur"
       },
       {
         "name": "Growlithe",
-        "level": 23,
+        "level": 22,
         "types": [
           "Fire"
         ],
         "moves": [
+          "Roar",
           "Ember",
           "Leer",
-          "Odor Sleuth",
-          "Roar"
+          "Odor Sleuth"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 100
+        "ability": "Intimidate",
+        "nature": "Careful",
+        "iv": 100,
+        "notes": "Rival starter: Bulbasaur"
+      },
+      {
+        "name": "Kadabra",
+        "level": 20,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Teleport",
+          "Kinesis",
+          "Confusion",
+          "Disable"
+        ],
+        "ability": "Synchronize",
+        "nature": "Lax",
+        "iv": 100,
+        "notes": "Rival starter: Bulbasaur"
       },
       {
         "name": "Ivysaur",
@@ -586,13 +630,83 @@
           "Poison"
         ],
         "moves": [
-          "Poison Powder",
-          "Razor Leaf",
+          "Vine Whip",
+          "Poisonpowder",
           "Sleep Powder",
-          "Vine Whip"
+          "Razor Leaf"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 100
+        "ability": "Overgrow",
+        "nature": "Relaxed",
+        "iv": 100,
+        "notes": "Rival starter: Bulbasaur"
+      },
+      {
+        "name": "Exeggcute",
+        "level": 23,
+        "types": [
+          "Grass",
+          "Psychic"
+        ],
+        "moves": [
+          "Hypnosis",
+          "Reflect",
+          "Leech Seed",
+          "Confusion"
+        ],
+        "ability": "Chlorophyll",
+        "nature": "Naive",
+        "iv": 100,
+        "notes": "Rival starter: Charmander"
+      },
+      {
+        "name": "Gyarados",
+        "level": 22,
+        "types": [
+          "Water",
+          "Flying"
+        ],
+        "moves": [
+          "Thrash",
+          "Bite"
+        ],
+        "ability": "Intimidate",
+        "nature": "Adamant",
+        "iv": 100,
+        "notes": "Rival starter: Charmander"
+      },
+      {
+        "name": "Kadabra",
+        "level": 20,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Teleport",
+          "Kinesis",
+          "Confusion",
+          "Disable"
+        ],
+        "ability": "Synchronize",
+        "nature": "Naive",
+        "iv": 100,
+        "notes": "Rival starter: Charmander"
+      },
+      {
+        "name": "Charmeleon",
+        "level": 25,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Growl",
+          "Ember",
+          "Metal Claw",
+          "Smokescreen"
+        ],
+        "ability": "Blaze",
+        "nature": "Lax",
+        "iv": 100,
+        "notes": "Rival starter: Charmander"
       }
     ],
     "notes": "Gyarados's Intimidate drops Atk on switch-in. Charmeleon now has Metal Claw + Smokescreen. Exeggcute Hypnosis threatens sleep. Ivysaur Sleep Powder threatens. Growlithe is annoying but weak.",
@@ -611,11 +725,13 @@
           "Ground"
         ],
         "moves": [
-          "Rock Throw",
           "Bind",
-          "Rage",
-          "Harden"
+          "Rock Throw",
+          "Harden",
+          "Rage"
         ],
+        "ability": "Rock Head",
+        "nature": "Gentle",
         "iv": 250
       },
       {
@@ -626,11 +742,13 @@
           "Rock"
         ],
         "moves": [
+          "Tail Whip",
           "Stomp",
           "Fury Attack",
-          "Scary Face",
-          "Tail Whip"
+          "Scary Face"
         ],
+        "ability": "Lightningrod",
+        "nature": "Bashful",
         "iv": 250
       },
       {
@@ -640,21 +758,20 @@
           "Normal"
         ],
         "moves": [
-          "Fake Out",
-          "Mega Punch",
           "Bite",
-          "Tail Whip"
+          "Tail Whip",
+          "Fake Out",
+          "Mega Punch"
         ],
+        "ability": "Early Bird",
+        "nature": "Quirky",
         "iv": 250
       }
     ],
-    "notes": "First Giovanni fight. Kangaskhan is the threat \u00e2\u20ac\u201d Mega Punch hits hard and it's bulky (105 HP). Water/Grass types shred Onix+Rhyhorn. Fighting types hit Kangaskhan super effective. Fake Out gives free chip on switch-in.",
+    "notes": "First Giovanni fight. Kangaskhan is the threat â€” Mega Punch hits hard and it's bulky (105 HP). Water/Grass types shred Onix+Rhyhorn. Fighting types hit Kangaskhan super effective. Fake Out gives free chip on switch-in.",
     "level_cap": 29,
-    "ai_flags": 7,
-    "trainer_items": [
-      "Super Potion",
-      "Super Potion"
-    ],
+    "ai_flags": 1,
+    "trainer_items": [],
     "doubles": false
   },
   "Erika": {
@@ -669,9 +786,11 @@
         "moves": [
           "Stun Spore",
           "Acid",
-          "Poison Powder",
+          "Poisonpowder",
           "Giga Drain"
         ],
+        "ability": "Chlorophyll",
+        "nature": "Bold",
         "iv": 0
       },
       {
@@ -681,11 +800,13 @@
           "Grass"
         ],
         "moves": [
-          "Poison Powder",
+          "Poisonpowder",
           "Constrict",
           "Ingrain",
           "Giga Drain"
         ],
+        "ability": "Chlorophyll",
+        "nature": "Gentle",
         "iv": 0
       },
       {
@@ -701,12 +822,17 @@
           "Stun Spore",
           "Giga Drain"
         ],
+        "ability": "Chlorophyll",
+        "nature": "Quirky",
         "iv": 0
       }
     ],
     "notes": "Status-heavy team. Vileplume's Sleep Powder is the real threat (75% accuracy). Flying types resist Grass and Poison. Pidgeot with Aerial Ace sweeps. Fire types work but they're bad long-term investments in FRLG.",
     "level_cap": 29,
-    "trainer_items": [],
+    "trainer_items": [
+      "Hyper Potion",
+      "Full Heal"
+    ],
     "ai_flags": 7,
     "doubles": false
   },
@@ -720,44 +846,49 @@
           "Flying"
         ],
         "moves": [
-          "Feather Dance",
           "Quick Attack",
           "Whirlwind",
-          "Wing Attack"
+          "Wing Attack",
+          "Featherdance"
         ],
+        "ability": "Keen Eye",
+        "nature": "Hardy",
         "iv": 100
       },
       {
-        "name": "Exeggcute",
+        "name": "Growlithe",
         "level": 38,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Odor Sleuth",
+          "Take Down",
+          "Flame Wheel",
+          "Helping Hand"
+        ],
+        "ability": "Intimidate",
+        "nature": "Quiet",
+        "iv": 100,
+        "notes": "Rival starter: Squirtle"
+      },
+      {
+        "name": "Exeggcute",
+        "level": 35,
         "types": [
           "Grass",
           "Psychic"
         ],
         "moves": [
+          "Leech Seed",
           "Confusion",
-          "Poison Powder",
-          "Sleep Powder",
-          "Stun Spore"
+          "Stun Spore",
+          "Poisonpowder"
         ],
-        "notes": "Rival starter: Charmander",
-        "iv": 100
-      },
-      {
-        "name": "Gyarados",
-        "level": 35,
-        "types": [
-          "Water",
-          "Flying"
-        ],
-        "moves": [
-          "Bite",
-          "Dragon Rage",
-          "Leer",
-          "Twister"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 100
+        "ability": "Chlorophyll",
+        "nature": "Naive",
+        "iv": 100,
+        "notes": "Rival starter: Squirtle"
       },
       {
         "name": "Alakazam",
@@ -766,75 +897,15 @@
           "Psychic"
         ],
         "moves": [
-          "Calm Mind",
-          "Future Sight",
+          "Reflect",
           "Recover",
-          "Reflect"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 100
-      },
-      {
-        "name": "Charizard",
-        "level": 40,
-        "types": [
-          "Fire",
-          "Flying"
-        ],
-        "moves": [
-          "Flamethrower",
-          "Scary Face",
-          "Smokescreen",
-          "Wing Attack"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 150
-      },
-      {
-        "name": "Growlithe",
-        "level": 35,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Flame Wheel",
-          "Leer",
-          "Odor Sleuth",
-          "Take Down"
-        ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 100
-      },
-      {
-        "name": "Gyarados",
-        "level": 38,
-        "types": [
-          "Water",
-          "Flying"
-        ],
-        "moves": [
-          "Bite",
-          "Dragon Rage",
-          "Leer",
-          "Twister"
-        ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 100
-      },
-      {
-        "name": "Alakazam",
-        "level": 35,
-        "types": [
-          "Psychic"
-        ],
-        "moves": [
-          "Calm Mind",
           "Future Sight",
-          "Recover",
-          "Reflect"
+          "Calm Mind"
         ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 100
+        "ability": "Synchronize",
+        "nature": "Lax",
+        "iv": 100,
+        "notes": "Rival starter: Squirtle"
       },
       {
         "name": "Blastoise",
@@ -843,29 +914,33 @@
           "Water"
         ],
         "moves": [
-          "Bite",
-          "Bubble",
           "Water Gun",
-          "Withdraw"
+          "Bite",
+          "Rapid Spin",
+          "Protect"
         ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 150
+        "ability": "Torrent",
+        "nature": "Hasty",
+        "iv": 150,
+        "notes": "Rival starter: Squirtle"
       },
       {
-        "name": "Exeggcute",
-        "level": 35,
+        "name": "Gyarados",
+        "level": 38,
         "types": [
-          "Grass",
-          "Psychic"
+          "Water",
+          "Flying"
         ],
         "moves": [
-          "Confusion",
-          "Leech Seed",
-          "Poison Powder",
-          "Stun Spore"
+          "Bite",
+          "Dragon Rage",
+          "Leer",
+          "Twister"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 100
+        "ability": "Intimidate",
+        "nature": "Naive",
+        "iv": 100,
+        "notes": "Rival starter: Bulbasaur"
       },
       {
         "name": "Growlithe",
@@ -874,13 +949,15 @@
           "Fire"
         ],
         "moves": [
-          "Flame Wheel",
           "Leer",
           "Odor Sleuth",
-          "Take Down"
+          "Take Down",
+          "Flame Wheel"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 100
+        "ability": "Intimidate",
+        "nature": "Docile",
+        "iv": 100,
+        "notes": "Rival starter: Bulbasaur"
       },
       {
         "name": "Alakazam",
@@ -889,13 +966,15 @@
           "Psychic"
         ],
         "moves": [
-          "Calm Mind",
-          "Future Sight",
+          "Reflect",
           "Recover",
-          "Reflect"
+          "Future Sight",
+          "Calm Mind"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 100
+        "ability": "Synchronize",
+        "nature": "Lonely",
+        "iv": 100,
+        "notes": "Rival starter: Bulbasaur"
       },
       {
         "name": "Venusaur",
@@ -905,16 +984,89 @@
           "Poison"
         ],
         "moves": [
-          "Poison Powder",
-          "Razor Leaf",
+          "Poisonpowder",
           "Sleep Powder",
+          "Razor Leaf",
           "Sweet Scent"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 150
+        "ability": "Overgrow",
+        "nature": "Lonely",
+        "iv": 150,
+        "notes": "Rival starter: Bulbasaur"
+      },
+      {
+        "name": "Exeggcute",
+        "level": 38,
+        "types": [
+          "Grass",
+          "Psychic"
+        ],
+        "moves": [
+          "Confusion",
+          "Stun Spore",
+          "Poisonpowder",
+          "Sleep Powder"
+        ],
+        "ability": "Chlorophyll",
+        "nature": "Sassy",
+        "iv": 100,
+        "notes": "Rival starter: Charmander"
+      },
+      {
+        "name": "Gyarados",
+        "level": 35,
+        "types": [
+          "Water",
+          "Flying"
+        ],
+        "moves": [
+          "Bite",
+          "Dragon Rage",
+          "Leer",
+          "Twister"
+        ],
+        "ability": "Intimidate",
+        "nature": "Hasty",
+        "iv": 100,
+        "notes": "Rival starter: Charmander"
+      },
+      {
+        "name": "Alakazam",
+        "level": 35,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Reflect",
+          "Recover",
+          "Future Sight",
+          "Calm Mind"
+        ],
+        "ability": "Synchronize",
+        "nature": "Docile",
+        "iv": 100,
+        "notes": "Rival starter: Charmander"
+      },
+      {
+        "name": "Charizard",
+        "level": 40,
+        "types": [
+          "Fire",
+          "Flying"
+        ],
+        "moves": [
+          "Smokescreen",
+          "Scary Face",
+          "Flamethrower",
+          "Wing Attack"
+        ],
+        "ability": "Blaze",
+        "nature": "Quirky",
+        "iv": 150,
+        "notes": "Rival starter: Charmander"
       }
     ],
-    "notes": "DANGEROUS FIGHT. Alakazam has Recover + Calm Mind \u00e2\u20ac\u201d must be one-shot or walled by Snorlax. Fully evolved starters hit hard. Exeggcute Sleep Powder/Stun Spore can ruin sweepers.",
+    "notes": "DANGEROUS FIGHT. Alakazam has Recover + Calm Mind â€” must be one-shot or walled by Snorlax. Fully evolved starters hit hard. Exeggcute Sleep Powder/Stun Spore can ruin sweepers.",
     "level_cap": 40,
     "ai_flags": 7,
     "trainer_items": [],
@@ -929,11 +1081,29 @@
           "Poison"
         ],
         "moves": [
-          "Horn Attack",
           "Poison Sting",
+          "Horn Attack",
           "Helping Hand",
           "Fury Attack"
         ],
+        "ability": "Poison Point",
+        "nature": "Lonely",
+        "iv": 250
+      },
+      {
+        "name": "Kangaskhan",
+        "level": 35,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Tail Whip",
+          "Fake Out",
+          "Mega Punch",
+          "Rage"
+        ],
+        "ability": "Early Bird",
+        "nature": "Relaxed",
         "iv": 250
       },
       {
@@ -944,25 +1114,13 @@
           "Rock"
         ],
         "moves": [
+          "Stomp",
           "Fury Attack",
           "Scary Face",
-          "Rock Blast",
-          "Tail Whip"
+          "Rock Blast"
         ],
-        "iv": 250
-      },
-      {
-        "name": "Kangaskhan",
-        "level": 35,
-        "types": [
-          "Normal"
-        ],
-        "moves": [
-          "Fake Out",
-          "Rage",
-          "Mega Punch",
-          "Tail Whip"
-        ],
+        "ability": "Lightningrod",
+        "nature": "Naughty",
         "iv": 250
       },
       {
@@ -973,21 +1131,20 @@
           "Ground"
         ],
         "moves": [
-          "Double Kick",
           "Tail Whip",
-          "Body Slam",
-          "Poison Sting"
+          "Double Kick",
+          "Poison Sting",
+          "Body Slam"
         ],
+        "ability": "Poison Point",
+        "nature": "Gentle",
         "iv": 250
       }
     ],
-    "notes": "Nidoqueen is the ace with STAB Earthquake + Body Slam (30% para). Kangaskhan's Mega Punch hits hard. Water types handle Rhyhorn. Flying/Psychic resists Fighting+Poison coverage. This fight comes right before/after the Rival Silph fight \u00e2\u20ac\u201d manage HP.",
+    "notes": "Nidoqueen is the ace with STAB Earthquake + Body Slam (30% para). Kangaskhan's Mega Punch hits hard. Water types handle Rhyhorn. Flying/Psychic resists Fighting+Poison coverage. This fight comes right before/after the Rival Silph fight â€” manage HP.",
     "level_cap": 41,
-    "ai_flags": 7,
-    "trainer_items": [
-      "Hyper Potion",
-      "Hyper Potion"
-    ],
+    "ai_flags": 1,
+    "trainer_items": [],
     "doubles": false
   },
   "Koga": {
@@ -999,11 +1156,13 @@
           "Poison"
         ],
         "moves": [
-          "Self Destruct",
+          "Selfdestruct",
           "Sludge",
           "Smokescreen",
           "Toxic"
         ],
+        "ability": "Levitate",
+        "nature": "Quirky",
         "iv": 0
       },
       {
@@ -1018,6 +1177,8 @@
           "Acid Armor",
           "Toxic"
         ],
+        "ability": "Stench",
+        "nature": "Timid",
         "iv": 0
       },
       {
@@ -1027,11 +1188,13 @@
           "Poison"
         ],
         "moves": [
-          "Self Destruct",
+          "Selfdestruct",
           "Sludge",
           "Smokescreen",
           "Toxic"
         ],
+        "ability": "Levitate",
+        "nature": "Careful",
         "iv": 0
       },
       {
@@ -1046,13 +1209,17 @@
           "Smokescreen",
           "Toxic"
         ],
+        "ability": "Levitate",
+        "nature": "Serious",
         "iv": 0
       }
     ],
-    "notes": "Self-Destruct is the run-killer \u00e2\u20ac\u201d can OHKO frail mons. Weezing has Levitate so Ground is useless. Psychic types dominate (Kadabra, Mr. Mime, Starmie). Steel types immune to Toxic/Sludge. Muk's Minimize can get out of hand \u00e2\u20ac\u201d kill it fast.",
+    "notes": "Self-Destruct is the run-killer â€” can OHKO frail mons. Weezing has Levitate so Ground is useless. Psychic types dominate (Kadabra, Mr. Mime, Starmie). Steel types immune to Toxic/Sludge. Muk's Minimize can get out of hand â€” kill it fast.",
     "level_cap": 43,
     "trainer_items": [
-      "Hyper Potion"
+      "Hyper Potion",
+      "Hyper Potion",
+      "Full Heal"
     ],
     "ai_flags": 7,
     "doubles": false
@@ -1071,6 +1238,8 @@
           "Future Sight",
           "Calm Mind"
         ],
+        "ability": "Synchronize",
+        "nature": "Docile",
         "iv": 0
       },
       {
@@ -1085,6 +1254,8 @@
           "Baton Pass",
           "Calm Mind"
         ],
+        "ability": "Soundproof",
+        "nature": "Serious",
         "iv": 0
       },
       {
@@ -1100,6 +1271,8 @@
           "Leech Life",
           "Supersonic"
         ],
+        "ability": "Shield Dust",
+        "nature": "Impish",
         "iv": 0
       },
       {
@@ -1114,14 +1287,17 @@
           "Future Sight",
           "Calm Mind"
         ],
+        "ability": "Synchronize",
+        "nature": "Adamant",
         "iv": 0
       }
     ],
-    "notes": "Alakazam with Calm Mind + Recover is terrifying \u00e2\u20ac\u201d 135 SpA, 120 speed. MUST be OHKOd or Crit. Snorlax walls everything (160 HP, 110 SpD). Bug types hit super effective but most are frail. Dark types immune to Psychic but rare in FRLG. Shadow Ball users work.",
+    "notes": "Alakazam with Calm Mind + Recover is terrifying â€” 135 SpA, 120 speed. MUST be OHKOd or Crit. Snorlax walls everything (160 HP, 110 SpD). Bug types hit super effective but most are frail. Dark types immune to Psychic but rare in FRLG. Shadow Ball users work.",
     "level_cap": 43,
     "trainer_items": [
       "Hyper Potion",
-      "Hyper Potion"
+      "Hyper Potion",
+      "Full Heal"
     ],
     "ai_flags": 7,
     "doubles": false
@@ -1140,6 +1316,8 @@
           "Take Down",
           "Fire Blast"
         ],
+        "ability": "Intimidate",
+        "nature": "Hasty",
         "iv": 0
       },
       {
@@ -1154,6 +1332,8 @@
           "Fire Spin",
           "Fire Blast"
         ],
+        "ability": "Run Away",
+        "nature": "Relaxed",
         "iv": 0
       },
       {
@@ -1168,6 +1348,8 @@
           "Fire Spin",
           "Fire Blast"
         ],
+        "ability": "Run Away",
+        "nature": "Calm",
         "iv": 0
       },
       {
@@ -1182,14 +1364,17 @@
           "Take Down",
           "Fire Blast"
         ],
+        "ability": "Intimidate",
+        "nature": "Quiet",
         "iv": 0
       }
     ],
-    "notes": "Arcanine's Extreme Speed bypasses Speed \u00e2\u20ac\u201d watch frail mons. Water types sweep (Surf). Ground types also work. Roar can force out your sweeper \u00e2\u20ac\u201d have a backup plan.",
+    "notes": "Arcanine's Extreme Speed bypasses Speed â€” watch frail mons. Water types sweep (Surf). Ground types also work. Roar can force out your sweeper â€” have a backup plan.",
     "level_cap": 47,
     "trainer_items": [
       "Hyper Potion",
-      "Hyper Potion"
+      "Hyper Potion",
+      "Full Heal"
     ],
     "ai_flags": 7,
     "doubles": false
@@ -1209,6 +1394,8 @@
           "Scary Face",
           "Earthquake"
         ],
+        "ability": "Lightningrod",
+        "nature": "Impish",
         "iv": 0
       },
       {
@@ -1220,9 +1407,11 @@
         "moves": [
           "Slash",
           "Sand Tomb",
-          "Mud Slap",
+          "Mud-slap",
           "Earthquake"
         ],
+        "ability": "Sand Veil",
+        "nature": "Impish",
         "iv": 0
       },
       {
@@ -1238,6 +1427,8 @@
           "Poison Sting",
           "Earthquake"
         ],
+        "ability": "Poison Point",
+        "nature": "Hardy",
         "iv": 0
       },
       {
@@ -1253,6 +1444,8 @@
           "Poison Sting",
           "Earthquake"
         ],
+        "ability": "Poison Point",
+        "nature": "Hardy",
         "iv": 0
       },
       {
@@ -1268,13 +1461,17 @@
           "Scary Face",
           "Earthquake"
         ],
+        "ability": "Lightningrod",
+        "nature": "Sassy",
         "iv": 0
       }
     ],
-    "notes": "Horn Drill is OHKO \u00e2\u20ac\u201d doesn't work if you're faster (Rhyhorn is slow). Water types sweep (4x on Rhyhorn). Grass types handle Rhyhorn but watch Nidoking's Megahorn. Dugtrio's Arena Trap prevents switching \u00e2\u20ac\u201d kill it before it traps something fragile.",
+    "notes": "Horn Drill is OHKO â€” doesn't work if you're faster (Rhyhorn is slow). Water types sweep (4x on Rhyhorn). Grass types handle Rhyhorn but watch Nidoking's Megahorn. Dugtrio's Arena Trap prevents switching â€” kill it before it traps something fragile.",
     "level_cap": 50,
     "trainer_items": [
-      "Hyper Potion"
+      "Hyper Potion",
+      "Hyper Potion",
+      "Full Heal"
     ],
     "ai_flags": 7,
     "doubles": false
@@ -1289,11 +1486,13 @@
           "Flying"
         ],
         "moves": [
-          "Feather Dance",
+          "Featherdance",
           "Wing Attack",
           "Gust",
           "Quick Attack"
         ],
+        "ability": "Keen Eye",
+        "nature": "Hardy",
         "iv": 150
       },
       {
@@ -1309,70 +1508,9 @@
           "Rock Blast",
           "Fury Attack"
         ],
+        "ability": "Lightningrod",
+        "nature": "Rash",
         "iv": 150
-      },
-      {
-        "name": "Exeggcute",
-        "level": 45,
-        "types": [
-          "Grass",
-          "Psychic"
-        ],
-        "moves": [
-          "Solar Beam",
-          "Sleep Powder",
-          "Poison Powder",
-          "Stun Spore"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 150
-      },
-      {
-        "name": "Gyarados",
-        "level": 45,
-        "types": [
-          "Water",
-          "Flying"
-        ],
-        "moves": [
-          "Hydro Pump",
-          "Twister",
-          "Leer",
-          "Rain Dance"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 150
-      },
-      {
-        "name": "Alakazam",
-        "level": 47,
-        "types": [
-          "Psychic"
-        ],
-        "moves": [
-          "Psychic",
-          "Calm Mind",
-          "Future Sight",
-          "Disable"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 150
-      },
-      {
-        "name": "Charizard",
-        "level": 53,
-        "types": [
-          "Fire",
-          "Flying"
-        ],
-        "moves": [
-          "Flamethrower",
-          "Wing Attack",
-          "Slash",
-          "Scary Face"
-        ],
-        "notes": "Rival starter: Charmander",
-        "iv": 250
       },
       {
         "name": "Growlithe",
@@ -1386,24 +1524,28 @@
           "Leer",
           "Agility"
         ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 150
+        "ability": "Intimidate",
+        "nature": "Hasty",
+        "iv": 150,
+        "notes": "Rival starter: Squirtle"
       },
       {
-        "name": "Gyarados",
+        "name": "Exeggcute",
         "level": 45,
         "types": [
-          "Water",
-          "Flying"
+          "Grass",
+          "Psychic"
         ],
         "moves": [
-          "Hydro Pump",
-          "Twister",
-          "Leer",
-          "Rain Dance"
+          "Solarbeam",
+          "Sleep Powder",
+          "Poisonpowder",
+          "Stun Spore"
         ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 150
+        "ability": "Chlorophyll",
+        "nature": "Impish",
+        "iv": 150,
+        "notes": "Rival starter: Squirtle"
       },
       {
         "name": "Alakazam",
@@ -1417,8 +1559,10 @@
           "Future Sight",
           "Disable"
         ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 150
+        "ability": "Synchronize",
+        "nature": "Adamant",
+        "iv": 150,
+        "notes": "Rival starter: Squirtle"
       },
       {
         "name": "Blastoise",
@@ -1432,24 +1576,28 @@
           "Bite",
           "Rapid Spin"
         ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 250
+        "ability": "Torrent",
+        "nature": "Bold",
+        "iv": 250,
+        "notes": "Rival starter: Squirtle"
       },
       {
-        "name": "Exeggcute",
+        "name": "Gyarados",
         "level": 45,
         "types": [
-          "Grass",
-          "Psychic"
+          "Water",
+          "Flying"
         ],
         "moves": [
-          "Solar Beam",
-          "Sleep Powder",
-          "Poison Powder",
-          "Stun Spore"
+          "Hydro Pump",
+          "Twister",
+          "Leer",
+          "Rain Dance"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 150
+        "ability": "Intimidate",
+        "nature": "Impish",
+        "iv": 150,
+        "notes": "Rival starter: Bulbasaur"
       },
       {
         "name": "Growlithe",
@@ -1463,8 +1611,10 @@
           "Leer",
           "Agility"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 150
+        "ability": "Intimidate",
+        "nature": "Hardy",
+        "iv": 150,
+        "notes": "Rival starter: Bulbasaur"
       },
       {
         "name": "Alakazam",
@@ -1478,8 +1628,10 @@
           "Future Sight",
           "Disable"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 150
+        "ability": "Synchronize",
+        "nature": "Calm",
+        "iv": 150,
+        "notes": "Rival starter: Bulbasaur"
       },
       {
         "name": "Venusaur",
@@ -1494,11 +1646,84 @@
           "Growth",
           "Synthesis"
         ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 250
+        "ability": "Overgrow",
+        "nature": "Calm",
+        "iv": 250,
+        "notes": "Rival starter: Bulbasaur"
+      },
+      {
+        "name": "Exeggcute",
+        "level": 45,
+        "types": [
+          "Grass",
+          "Psychic"
+        ],
+        "moves": [
+          "Solarbeam",
+          "Sleep Powder",
+          "Poisonpowder",
+          "Stun Spore"
+        ],
+        "ability": "Chlorophyll",
+        "nature": "Mild",
+        "iv": 150,
+        "notes": "Rival starter: Charmander"
+      },
+      {
+        "name": "Gyarados",
+        "level": 45,
+        "types": [
+          "Water",
+          "Flying"
+        ],
+        "moves": [
+          "Hydro Pump",
+          "Twister",
+          "Leer",
+          "Rain Dance"
+        ],
+        "ability": "Intimidate",
+        "nature": "Bold",
+        "iv": 150,
+        "notes": "Rival starter: Charmander"
+      },
+      {
+        "name": "Alakazam",
+        "level": 47,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Psychic",
+          "Calm Mind",
+          "Future Sight",
+          "Disable"
+        ],
+        "ability": "Synchronize",
+        "nature": "Hardy",
+        "iv": 150,
+        "notes": "Rival starter: Charmander"
+      },
+      {
+        "name": "Charizard",
+        "level": 53,
+        "types": [
+          "Fire",
+          "Flying"
+        ],
+        "moves": [
+          "Flamethrower",
+          "Wing Attack",
+          "Slash",
+          "Scary Face"
+        ],
+        "ability": "Blaze",
+        "nature": "Bashful",
+        "iv": 250,
+        "notes": "Rival starter: Charmander"
       }
     ],
-    "notes": "Full 6-mon team. Alakazam now has Psychic + Disable \u00e2\u20ac\u201d dangerous. Fully evolved starters at Lv53. Rhyhorn has Horn Drill (OHKO move). Need diverse coverage.",
+    "notes": "Full 6-mon team. Alakazam now has Psychic + Disable â€” dangerous. Fully evolved starters at Lv53. Rhyhorn has Horn Drill (OHKO move). Need diverse coverage.",
     "level_cap": 53,
     "ai_flags": 7,
     "trainer_items": [],
@@ -1519,6 +1744,8 @@
           "Hail",
           "Safeguard"
         ],
+        "ability": "Thick Fat",
+        "nature": "Hardy",
         "iv": 250
       },
       {
@@ -1534,6 +1761,8 @@
           "Hail",
           "Dive"
         ],
+        "ability": "Shell Armor",
+        "nature": "Careful",
         "iv": 250
       },
       {
@@ -1549,6 +1778,8 @@
           "Amnesia",
           "Yawn"
         ],
+        "ability": "Oblivious",
+        "nature": "Brave",
         "iv": 250
       },
       {
@@ -1560,10 +1791,12 @@
         ],
         "moves": [
           "Ice Punch",
-          "Double Slap",
+          "Doubleslap",
           "Lovely Kiss",
           "Attract"
         ],
+        "ability": "Oblivious",
+        "nature": "Sassy",
         "iv": 250
       },
       {
@@ -1579,11 +1812,13 @@
           "Surf",
           "Body Slam"
         ],
+        "ability": "Water Absorb",
+        "nature": "Jolly",
         "iv": 250,
         "item": "Sitrus Berry"
       }
     ],
-    "notes": "Lapras is the run-killer \u00e2\u20ac\u201d massive bulk (130 HP, 95 SpD) + Body Slam paralysis + Confuse Ray. Electric types are MVP (Jolteon, Magneton, Zapdos). Fighting types hit Lapras super effective. Jynx's Lovely Kiss is 75% accurate Sleep \u00e2\u20ac\u201d MUST outspeed and OHKO.",
+    "notes": "Lapras is the run-killer â€” massive bulk (130 HP, 95 SpD) + Body Slam paralysis + Confuse Ray. Electric types are MVP (Jolteon, Magneton, Zapdos). Fighting types hit Lapras super effective. Jynx's Lovely Kiss is 75% accurate Sleep â€” MUST outspeed and OHKO.",
     "level_cap": 54,
     "trainer_items": [
       "Full Restore",
@@ -1607,6 +1842,8 @@
           "Iron Tail",
           "Roar"
         ],
+        "ability": "Rock Head",
+        "nature": "Sassy",
         "iv": 250
       },
       {
@@ -1621,6 +1858,8 @@
           "Rock Tomb",
           "Counter"
         ],
+        "ability": "Keen Eye",
+        "nature": "Serious",
         "iv": 250
       },
       {
@@ -1635,6 +1874,8 @@
           "Brick Break",
           "Facade"
         ],
+        "ability": "Limber",
+        "nature": "Serious",
         "iv": 250
       },
       {
@@ -1645,11 +1886,13 @@
           "Ground"
         ],
         "moves": [
-          "Double Edge",
+          "Double-edge",
           "Earthquake",
           "Iron Tail",
           "Sand Tomb"
         ],
+        "ability": "Rock Head",
+        "nature": "Careful",
         "iv": 250
       },
       {
@@ -1664,11 +1907,13 @@
           "Scary Face",
           "Rock Tomb"
         ],
+        "ability": "Guts",
+        "nature": "Modest",
         "iv": 250,
         "item": "Sitrus Berry"
       }
     ],
-    "notes": "Psychic types dominate \u00e2\u20ac\u201d all Fighting mons die to Psychic. Hitmonchan's Counter reflects Physical damage \u00e2\u20ac\u201d use Special moves. Machamp's Cross Chop + Bulk Up is scary \u00e2\u20ac\u201d don't let it set up. Onix dies to any Water/Grass move.",
+    "notes": "Psychic types dominate â€” all Fighting mons die to Psychic. Hitmonchan's Counter reflects Physical damage â€” use Special moves. Machamp's Cross Chop + Bulk Up is scary â€” don't let it set up. Onix dies to any Water/Grass move.",
     "level_cap": 56,
     "trainer_items": [
       "Full Restore",
@@ -1692,6 +1937,8 @@
           "Toxic",
           "Double Team"
         ],
+        "ability": "Levitate",
+        "nature": "Brave",
         "iv": 250
       },
       {
@@ -1707,6 +1954,8 @@
           "Air Cutter",
           "Bite"
         ],
+        "ability": "Inner Focus",
+        "nature": "Naive",
         "iv": 250
       },
       {
@@ -1722,6 +1971,8 @@
           "Curse",
           "Mean Look"
         ],
+        "ability": "Levitate",
+        "nature": "Sassy",
         "iv": 250
       },
       {
@@ -1736,6 +1987,8 @@
           "Iron Tail",
           "Bite"
         ],
+        "ability": "Intimidate",
+        "nature": "Impish",
         "iv": 250
       },
       {
@@ -1751,6 +2004,8 @@
           "Hypnosis",
           "Nightmare"
         ],
+        "ability": "Levitate",
+        "nature": "Modest",
         "iv": 250,
         "item": "Sitrus Berry"
       }
@@ -1779,6 +2034,8 @@
           "Twister",
           "Bite"
         ],
+        "ability": "Intimidate",
+        "nature": "Rash",
         "iv": 250
       },
       {
@@ -1793,6 +2050,8 @@
           "Dragon Rage",
           "Outrage"
         ],
+        "ability": "Shed Skin",
+        "nature": "Hardy",
         "iv": 250
       },
       {
@@ -1807,6 +2066,8 @@
           "Thunder Wave",
           "Outrage"
         ],
+        "ability": "Shed Skin",
+        "nature": "Docile",
         "iv": 250
       },
       {
@@ -1818,10 +2079,12 @@
         ],
         "moves": [
           "Hyper Beam",
-          "Ancient Power",
+          "Ancientpower",
           "Wing Attack",
           "Scary Face"
         ],
+        "ability": "Rock Head",
+        "nature": "Bold",
         "iv": 250
       },
       {
@@ -1837,11 +2100,13 @@
           "Outrage",
           "Wing Attack"
         ],
+        "ability": "Inner Focus",
+        "nature": "Sassy",
         "iv": 250,
         "item": "Sitrus Berry"
       }
     ],
-    "notes": "Gyarados and Aerodactyl die to Electric. Dragonite is the real boss \u00e2\u20ac\u201d 134 Atk + Outrage hits HARD. Ice Beam users needed (Lapras, Starmie, Jynx). Dragonair's Thunder Wave cripples sweepers. Aerodactyl's 150 Speed outspeeds almost everything.",
+    "notes": "Gyarados and Aerodactyl die to Electric. Dragonite is the real boss â€” 134 Atk + Outrage hits HARD. Ice Beam users needed (Lapras, Starmie, Jynx). Dragonair's Thunder Wave cripples sweepers. Aerodactyl's 150 Speed outspeeds almost everything.",
     "level_cap": 60,
     "trainer_items": [
       "Full Restore",
@@ -1861,10 +2126,12 @@
         ],
         "moves": [
           "Aerial Ace",
-          "Feather Dance",
-          "Sand Attack",
+          "Featherdance",
+          "Sand-attack",
           "Whirlwind"
         ],
+        "ability": "Keen Eye",
+        "nature": "Hardy",
         "iv": 255
       },
       {
@@ -1879,6 +2146,8 @@
           "Recover",
           "Reflect"
         ],
+        "ability": "Synchronize",
+        "nature": "Calm",
         "iv": 255
       },
       {
@@ -1894,7 +2163,116 @@
           "Rock Tomb",
           "Scary Face"
         ],
+        "ability": "Lightningrod",
+        "nature": "Mild",
         "iv": 255
+      },
+      {
+        "name": "Arcanine",
+        "level": 59,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Extremespeed",
+          "Flamethrower",
+          "Roar",
+          "Bite"
+        ],
+        "ability": "Intimidate",
+        "nature": "Bold",
+        "iv": 255,
+        "notes": "Rival starter: Squirtle"
+      },
+      {
+        "name": "Exeggutor",
+        "level": 61,
+        "types": [
+          "Grass",
+          "Psychic"
+        ],
+        "moves": [
+          "Giga Drain",
+          "Egg Bomb",
+          "Sleep Powder",
+          "Light Screen"
+        ],
+        "ability": "Chlorophyll",
+        "nature": "Brave",
+        "iv": 255,
+        "notes": "Rival starter: Squirtle"
+      },
+      {
+        "name": "Blastoise",
+        "level": 63,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Hydro Pump",
+          "Rain Dance",
+          "Skull Bash",
+          "Bite"
+        ],
+        "ability": "Torrent",
+        "nature": "Naughty",
+        "iv": 255,
+        "item": "Sitrus Berry",
+        "notes": "Rival starter: Squirtle"
+      },
+      {
+        "name": "Gyarados",
+        "level": 59,
+        "types": [
+          "Water",
+          "Flying"
+        ],
+        "moves": [
+          "Hydro Pump",
+          "Dragon Rage",
+          "Bite",
+          "Thrash"
+        ],
+        "ability": "Intimidate",
+        "nature": "Bold",
+        "iv": 255,
+        "notes": "Rival starter: Bulbasaur"
+      },
+      {
+        "name": "Arcanine",
+        "level": 61,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Extremespeed",
+          "Flamethrower",
+          "Roar",
+          "Bite"
+        ],
+        "ability": "Intimidate",
+        "nature": "Rash",
+        "iv": 255,
+        "notes": "Rival starter: Bulbasaur"
+      },
+      {
+        "name": "Venusaur",
+        "level": 63,
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "moves": [
+          "Solarbeam",
+          "Synthesis",
+          "Sunny Day",
+          "Growth"
+        ],
+        "ability": "Overgrow",
+        "nature": "Rash",
+        "iv": 255,
+        "item": "Sitrus Berry",
+        "notes": "Rival starter: Bulbasaur"
       },
       {
         "name": "Exeggutor",
@@ -1909,8 +2287,10 @@
           "Sleep Powder",
           "Light Screen"
         ],
-        "notes": "Rival starter: Charmander",
-        "iv": 255
+        "ability": "Chlorophyll",
+        "nature": "Jolly",
+        "iv": 255,
+        "notes": "Rival starter: Charmander"
       },
       {
         "name": "Gyarados",
@@ -1925,8 +2305,10 @@
           "Bite",
           "Thrash"
         ],
-        "notes": "Rival starter: Charmander",
-        "iv": 255
+        "ability": "Intimidate",
+        "nature": "Brave",
+        "iv": 255,
+        "notes": "Rival starter: Charmander"
       },
       {
         "name": "Charizard",
@@ -1941,107 +2323,14 @@
           "Slash",
           "Fire Spin"
         ],
-        "notes": "Rival starter: Charmander",
+        "ability": "Blaze",
+        "nature": "Calm",
         "iv": 255,
-        "item": "Sitrus Berry"
-      },
-      {
-        "name": "Exeggutor",
-        "level": 61,
-        "types": [
-          "Grass",
-          "Psychic"
-        ],
-        "moves": [
-          "Giga Drain",
-          "Egg Bomb",
-          "Sleep Powder",
-          "Light Screen"
-        ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 255
-      },
-      {
-        "name": "Arcanine",
-        "level": 59,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Extreme Speed",
-          "Flamethrower",
-          "Roar",
-          "Bite"
-        ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 255
-      },
-      {
-        "name": "Blastoise",
-        "level": 63,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Hydro Pump",
-          "Rain Dance",
-          "Skull Bash",
-          "Bite"
-        ],
-        "notes": "Rival starter: Squirtle",
-        "iv": 255,
-        "item": "Sitrus Berry"
-      },
-      {
-        "name": "Gyarados",
-        "level": 59,
-        "types": [
-          "Water",
-          "Flying"
-        ],
-        "moves": [
-          "Hydro Pump",
-          "Dragon Rage",
-          "Bite",
-          "Thrash"
-        ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 255
-      },
-      {
-        "name": "Arcanine",
-        "level": 61,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Extreme Speed",
-          "Flamethrower",
-          "Roar",
-          "Bite"
-        ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 255
-      },
-      {
-        "name": "Venusaur",
-        "level": 63,
-        "types": [
-          "Grass",
-          "Poison"
-        ],
-        "moves": [
-          "Solar Beam",
-          "Synthesis",
-          "Sunny Day",
-          "Growth"
-        ],
-        "notes": "Rival starter: Bulbasaur",
-        "iv": 255,
-        "item": "Sitrus Berry"
+        "item": "Sitrus Berry",
+        "notes": "Rival starter: Charmander"
       }
     ],
-    "notes": "Alakazam is threat #1 \u00e2\u20ac\u201d 135 SpA, 120 Speed, Recover. Snorlax walls it. Rhydon dies to any Water/Grass. Champion Charizard has Fire Blast (120 BP). Each rival variant has 3 starter-dependent slots.",
+    "notes": "Alakazam is threat #1 â€” 135 SpA, 120 Speed, Recover. Snorlax walls it. Rhydon dies to any Water/Grass. Champion Charizard has Fire Blast (120 BP). Each rival variant has 3 starter-dependent slots.",
     "level_cap": 63,
     "trainer_items": [
       "Full Restore",

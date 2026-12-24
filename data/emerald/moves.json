@@ -11,13 +11,13 @@
     "power": 40,
     "accuracy": 100,
     "pp": 30,
-    "category": "Special"
+    "category": "Physical"
   },
   "Acid Armor": {
     "type": "Poison",
     "power": 0,
     "accuracy": 0,
-    "pp": 20,
+    "pp": 40,
     "category": "Status"
   },
   "Aerial Ace": {
@@ -32,7 +32,7 @@
     "power": 100,
     "accuracy": 95,
     "pp": 5,
-    "category": "Special"
+    "category": "Physical"
   },
   "Agility": {
     "type": "Psychic",
@@ -43,10 +43,10 @@
   },
   "Air Cutter": {
     "type": "Flying",
-    "power": 60,
+    "power": 55,
     "accuracy": 95,
     "pp": 25,
-    "category": "Special"
+    "category": "Physical"
   },
   "Attract": {
     "type": "Normal",
@@ -67,7 +67,7 @@
     "power": 60,
     "accuracy": 100,
     "pp": 5,
-    "category": "Special"
+    "category": "Physical"
   },
   "Arm Thrust": {
     "type": "Fighting",
@@ -86,7 +86,7 @@
   "Assist": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 20,
     "category": "Status"
   },
@@ -99,9 +99,9 @@
   },
   "Covet": {
     "type": "Normal",
-    "power": 60,
+    "power": 40,
     "accuracy": 100,
-    "pp": 25,
+    "pp": 40,
     "category": "Physical"
   },
   "Aurora Beam": {
@@ -122,7 +122,7 @@
     "type": "Psychic",
     "power": 0,
     "accuracy": 0,
-    "pp": 20,
+    "pp": 30,
     "category": "Status"
   },
   "Baton Pass": {
@@ -134,10 +134,10 @@
   },
   "Beat Up": {
     "type": "Dark",
-    "power": 0,
+    "power": 10,
     "accuracy": 100,
     "pp": 10,
-    "category": "Physical"
+    "category": "Special"
   },
   "Belly Drum": {
     "type": "Normal",
@@ -156,7 +156,7 @@
   "Bind": {
     "type": "Normal",
     "power": 15,
-    "accuracy": 85,
+    "accuracy": 75,
     "pp": 20,
     "category": "Physical"
   },
@@ -165,7 +165,7 @@
     "power": 60,
     "accuracy": 100,
     "pp": 25,
-    "category": "Physical"
+    "category": "Special"
   },
   "Blast Burn": {
     "type": "Fire",
@@ -179,11 +179,11 @@
     "power": 85,
     "accuracy": 90,
     "pp": 10,
-    "category": "Physical"
+    "category": "Special"
   },
   "Blizzard": {
     "type": "Ice",
-    "power": 110,
+    "power": 120,
     "accuracy": 70,
     "pp": 5,
     "category": "Special"
@@ -191,7 +191,7 @@
   "Block": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 5,
     "category": "Status"
   },
@@ -219,7 +219,7 @@
   "Bone Rush": {
     "type": "Ground",
     "power": 25,
-    "accuracy": 90,
+    "accuracy": 80,
     "pp": 10,
     "category": "Physical"
   },
@@ -239,7 +239,7 @@
   },
   "Bubble": {
     "type": "Water",
-    "power": 40,
+    "power": 20,
     "accuracy": 100,
     "pp": 30,
     "category": "Special"
@@ -260,10 +260,10 @@
   },
   "Bullet Seed": {
     "type": "Grass",
-    "power": 25,
+    "power": 10,
     "accuracy": 100,
     "pp": 30,
-    "category": "Physical"
+    "category": "Special"
   },
   "Calm Mind": {
     "type": "Psychic",
@@ -275,19 +275,19 @@
   "Camouflage": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 20,
     "category": "Status"
   },
   "Charge": {
     "type": "Electric",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 20,
     "category": "Status"
   },
   "Charm": {
-    "type": "Fairy",
+    "type": "Normal",
     "power": 0,
     "accuracy": 100,
     "pp": 20,
@@ -296,9 +296,9 @@
   "Clamp": {
     "type": "Water",
     "power": 35,
-    "accuracy": 85,
-    "pp": 15,
-    "category": "Physical"
+    "accuracy": 75,
+    "pp": 10,
+    "category": "Special"
   },
   "Comet Punch": {
     "type": "Normal",
@@ -338,7 +338,7 @@
   "Conversion 2": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 30,
     "category": "Status"
   },
@@ -352,7 +352,7 @@
   "Cotton Spore": {
     "type": "Grass",
     "power": 0,
-    "accuracy": 100,
+    "accuracy": 85,
     "pp": 40,
     "category": "Status"
   },
@@ -373,10 +373,10 @@
   },
   "Crabhammer": {
     "type": "Water",
-    "power": 100,
-    "accuracy": 90,
+    "power": 90,
+    "accuracy": 85,
     "pp": 10,
-    "category": "Physical"
+    "category": "Special"
   },
   "Cross Chop": {
     "type": "Fighting",
@@ -390,7 +390,7 @@
     "power": 80,
     "accuracy": 100,
     "pp": 15,
-    "category": "Physical"
+    "category": "Special"
   },
   "Crush Claw": {
     "type": "Normal",
@@ -400,7 +400,7 @@
     "category": "Physical"
   },
   "Curse": {
-    "type": "Ghost",
+    "type": "???",
     "power": 0,
     "accuracy": 0,
     "pp": 10,
@@ -421,7 +421,7 @@
     "category": "Status"
   },
   "Rollout": {
-    "type": "Fighting",
+    "type": "Rock",
     "power": 30,
     "accuracy": 90,
     "pp": 20,
@@ -432,7 +432,7 @@
     "power": 0,
     "accuracy": 0,
     "pp": 5,
-    "priority": 4,
+    "priority": 3,
     "category": "Status"
   },
   "Dig": {
@@ -447,7 +447,7 @@
     "power": 60,
     "accuracy": 100,
     "pp": 10,
-    "category": "Physical"
+    "category": "Special"
   },
   "Dizzy Punch": {
     "type": "Normal",
@@ -457,8 +457,8 @@
     "category": "Physical"
   },
   "Doom Desire": {
-    "type": "???",
-    "power": 0,
+    "type": "Steel",
+    "power": 120,
     "accuracy": 85,
     "pp": 5,
     "category": "Physical"
@@ -499,18 +499,18 @@
     "category": "Special"
   },
   "Ice Ball": {
-    "type": "Psychic",
+    "type": "Ice",
     "power": 30,
     "accuracy": 90,
     "pp": 20,
-    "category": "Physical"
+    "category": "Special"
   },
   "Dragon Claw": {
     "type": "Dragon",
     "power": 80,
     "accuracy": 100,
     "pp": 15,
-    "category": "Physical"
+    "category": "Special"
   },
   "Dragon Dance": {
     "type": "Dragon",
@@ -573,7 +573,7 @@
     "power": 40,
     "accuracy": 100,
     "pp": 20,
-    "category": "Physical"
+    "category": "Special"
   },
   "Endeavor": {
     "type": "Normal",
@@ -587,7 +587,7 @@
     "power": 0,
     "accuracy": 0,
     "pp": 10,
-    "priority": 4,
+    "priority": 3,
     "category": "Status"
   },
   "Eruption": {
@@ -608,7 +608,7 @@
     "type": "Psychic",
     "power": 80,
     "accuracy": 100,
-    "pp": 20,
+    "pp": 30,
     "category": "Special"
   },
   "Extreme Speed": {
@@ -616,7 +616,7 @@
     "power": 80,
     "accuracy": 100,
     "pp": 5,
-    "priority": 2,
+    "priority": 1,
     "category": "Physical"
   },
   "Facade": {
@@ -631,7 +631,7 @@
     "power": 40,
     "accuracy": 100,
     "pp": 10,
-    "priority": 3,
+    "priority": 1,
     "category": "Physical"
   },
   "Fake Tears": {
@@ -660,11 +660,11 @@
     "power": 60,
     "accuracy": 0,
     "pp": 20,
-    "category": "Physical"
+    "category": "Special"
   },
   "Fire Blast": {
     "type": "Fire",
-    "power": 110,
+    "power": 120,
     "accuracy": 85,
     "pp": 5,
     "category": "Special"
@@ -674,12 +674,12 @@
     "power": 75,
     "accuracy": 100,
     "pp": 15,
-    "category": "Physical"
+    "category": "Special"
   },
   "Fire Spin": {
     "type": "Fire",
-    "power": 35,
-    "accuracy": 85,
+    "power": 15,
+    "accuracy": 70,
     "pp": 15,
     "category": "Special"
   },
@@ -699,7 +699,7 @@
   },
   "Flamethrower": {
     "type": "Fire",
-    "power": 90,
+    "power": 95,
     "accuracy": 100,
     "pp": 15,
     "category": "Special"
@@ -709,7 +709,7 @@
     "power": 60,
     "accuracy": 100,
     "pp": 25,
-    "category": "Physical"
+    "category": "Special"
   },
   "Flash": {
     "type": "Normal",
@@ -750,9 +750,9 @@
   "Follow Me": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 20,
-    "priority": 2,
+    "priority": 3,
     "category": "Status"
   },
   "Foresight": {
@@ -785,7 +785,7 @@
   },
   "Fury Cutter": {
     "type": "Bug",
-    "power": 40,
+    "power": 10,
     "accuracy": 95,
     "pp": 20,
     "category": "Physical"
@@ -799,14 +799,14 @@
   },
   "Future Sight": {
     "type": "Psychic",
-    "power": 120,
-    "accuracy": 100,
-    "pp": 10,
+    "power": 80,
+    "accuracy": 90,
+    "pp": 15,
     "category": "Special"
   },
   "Giga Drain": {
     "type": "Grass",
-    "power": 75,
+    "power": 60,
     "accuracy": 100,
     "pp": 5,
     "category": "Special"
@@ -814,7 +814,7 @@
   "Glare": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 100,
+    "accuracy": 75,
     "pp": 30,
     "category": "Status"
   },
@@ -836,13 +836,13 @@
     "type": "Normal",
     "power": 0,
     "accuracy": 0,
-    "pp": 20,
+    "pp": 40,
     "category": "Status"
   },
   "Grudge": {
     "type": "Ghost",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 5,
     "category": "Status"
   },
@@ -858,7 +858,7 @@
     "power": 40,
     "accuracy": 100,
     "pp": 35,
-    "category": "Special"
+    "category": "Physical"
   },
   "Hail": {
     "type": "Ice",
@@ -897,7 +897,7 @@
   },
   "Heat Wave": {
     "type": "Fire",
-    "power": 95,
+    "power": 100,
     "accuracy": 90,
     "pp": 10,
     "category": "Special"
@@ -905,7 +905,7 @@
   "Helping Hand": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 20,
     "priority": 5,
     "category": "Status"
@@ -1033,7 +1033,7 @@
     "type": "Fighting",
     "power": 85,
     "accuracy": 90,
-    "pp": 10,
+    "pp": 20,
     "category": "Physical"
   },
   "Horn Attack": {
@@ -1066,7 +1066,7 @@
   },
   "Hydro Pump": {
     "type": "Water",
-    "power": 110,
+    "power": 120,
     "accuracy": 80,
     "pp": 5,
     "category": "Special"
@@ -1076,7 +1076,7 @@
     "power": 150,
     "accuracy": 90,
     "pp": 5,
-    "category": "Special"
+    "category": "Physical"
   },
   "Hyper Fang": {
     "type": "Normal",
@@ -1090,7 +1090,7 @@
     "power": 90,
     "accuracy": 100,
     "pp": 10,
-    "category": "Special"
+    "category": "Physical"
   },
   "Hypnosis": {
     "type": "Psychic",
@@ -1101,7 +1101,7 @@
   },
   "Ice Beam": {
     "type": "Ice",
-    "power": 90,
+    "power": 95,
     "accuracy": 100,
     "pp": 10,
     "category": "Special"
@@ -1111,14 +1111,14 @@
     "power": 75,
     "accuracy": 100,
     "pp": 15,
-    "category": "Physical"
+    "category": "Special"
   },
   "Icicle Spear": {
     "type": "Ice",
-    "power": 25,
+    "power": 10,
     "accuracy": 100,
     "pp": 30,
-    "category": "Physical"
+    "category": "Special"
   },
   "Icy Wind": {
     "type": "Ice",
@@ -1130,14 +1130,14 @@
   "Imprison": {
     "type": "Psychic",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 10,
     "category": "Status"
   },
   "Ingrain": {
     "type": "Grass",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 20,
     "category": "Status"
   },
@@ -1159,7 +1159,7 @@
     "type": "Fighting",
     "power": 70,
     "accuracy": 95,
-    "pp": 10,
+    "pp": 25,
     "category": "Physical"
   },
   "Karate Chop": {
@@ -1178,23 +1178,23 @@
   },
   "Knock Off": {
     "type": "Dark",
-    "power": 65,
+    "power": 20,
     "accuracy": 100,
     "pp": 20,
-    "category": "Physical"
+    "category": "Special"
   },
   "Leaf Blade": {
     "type": "Grass",
     "power": 70,
     "accuracy": 100,
     "pp": 15,
-    "category": "Physical"
+    "category": "Special"
   },
   "Leech Life": {
     "type": "Bug",
-    "power": 80,
+    "power": 20,
     "accuracy": 100,
-    "pp": 10,
+    "pp": 15,
     "category": "Physical"
   },
   "Leech Seed": {
@@ -1213,7 +1213,7 @@
   },
   "Lick": {
     "type": "Ghost",
-    "power": 30,
+    "power": 20,
     "accuracy": 100,
     "pp": 30,
     "category": "Physical"
@@ -1241,7 +1241,7 @@
   },
   "Luster Purge": {
     "type": "Psychic",
-    "power": 95,
+    "power": 70,
     "accuracy": 100,
     "pp": 5,
     "category": "Special"
@@ -1264,7 +1264,7 @@
   "Magic Coat": {
     "type": "Psychic",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 15,
     "priority": 4,
     "category": "Status"
@@ -1279,7 +1279,7 @@
   "Mean Look": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 5,
     "category": "Status"
   },
@@ -1321,7 +1321,7 @@
   "Memento": {
     "type": "Dark",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 10,
     "category": "Status"
   },
@@ -1341,8 +1341,8 @@
   },
   "Meteor Mash": {
     "type": "Steel",
-    "power": 90,
-    "accuracy": 90,
+    "power": 100,
+    "accuracy": 85,
     "pp": 10,
     "category": "Physical"
   },
@@ -1357,13 +1357,13 @@
     "type": "Normal",
     "power": 0,
     "accuracy": 0,
-    "pp": 5,
+    "pp": 10,
     "category": "Status"
   },
   "Mimic": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 10,
     "category": "Status"
   },
@@ -1378,7 +1378,7 @@
     "type": "Normal",
     "power": 0,
     "accuracy": 0,
-    "pp": 10,
+    "pp": 20,
     "category": "Status"
   },
   "Mirror Coat": {
@@ -1405,13 +1405,13 @@
   },
   "Mist Ball": {
     "type": "Psychic",
-    "power": 95,
+    "power": 70,
     "accuracy": 100,
     "pp": 5,
     "category": "Special"
   },
   "Moonlight": {
-    "type": "Fairy",
+    "type": "Normal",
     "power": 0,
     "accuracy": 0,
     "pp": 5,
@@ -1426,7 +1426,7 @@
   },
   "Muddy Water": {
     "type": "Water",
-    "power": 90,
+    "power": 95,
     "accuracy": 85,
     "pp": 10,
     "category": "Special"
@@ -1436,19 +1436,19 @@
     "power": 55,
     "accuracy": 95,
     "pp": 15,
-    "category": "Special"
+    "category": "Physical"
   },
   "Mud-Slap": {
     "type": "Ground",
     "power": 20,
     "accuracy": 100,
     "pp": 10,
-    "category": "Special"
+    "category": "Physical"
   },
   "Mud Sport": {
     "type": "Ground",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 15,
     "category": "Status"
   },
@@ -1464,12 +1464,12 @@
     "power": 60,
     "accuracy": 100,
     "pp": 15,
-    "category": "Physical"
+    "category": "Special"
   },
   "Nightmare": {
     "type": "Ghost",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 15,
     "category": "Status"
   },
@@ -1478,7 +1478,7 @@
     "power": 0,
     "accuracy": 100,
     "pp": 15,
-    "category": "Special"
+    "category": "Physical"
   },
   "Octazooka": {
     "type": "Water",
@@ -1498,12 +1498,12 @@
     "type": "Dragon",
     "power": 90,
     "accuracy": 100,
-    "pp": 10,
-    "category": "Physical"
+    "pp": 15,
+    "category": "Special"
   },
   "Overheat": {
     "type": "Fire",
-    "power": 130,
+    "power": 140,
     "accuracy": 90,
     "pp": 5,
     "category": "Special"
@@ -1511,7 +1511,7 @@
   "Pain Split": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 20,
     "category": "Status"
   },
@@ -1540,13 +1540,13 @@
     "type": "Grass",
     "power": 70,
     "accuracy": 100,
-    "pp": 10,
+    "pp": 20,
     "category": "Special"
   },
   "Pin Missile": {
     "type": "Bug",
-    "power": 25,
-    "accuracy": 95,
+    "power": 14,
+    "accuracy": 85,
     "pp": 20,
     "category": "Physical"
   },
@@ -1560,7 +1560,7 @@
   "Poison Gas": {
     "type": "Poison",
     "power": 0,
-    "accuracy": 90,
+    "accuracy": 55,
     "pp": 40,
     "category": "Status"
   },
@@ -1611,7 +1611,7 @@
     "power": 0,
     "accuracy": 0,
     "pp": 10,
-    "priority": 4,
+    "priority": 3,
     "category": "Status"
   },
   "Psybeam": {
@@ -1645,7 +1645,7 @@
   "Psywave": {
     "type": "Psychic",
     "power": 0,
-    "accuracy": 100,
+    "accuracy": 80,
     "pp": 15,
     "category": "Special"
   },
@@ -1673,7 +1673,7 @@
   },
   "Rapid Spin": {
     "type": "Normal",
-    "power": 50,
+    "power": 20,
     "accuracy": 100,
     "pp": 40,
     "category": "Physical"
@@ -1683,14 +1683,14 @@
     "power": 55,
     "accuracy": 95,
     "pp": 25,
-    "category": "Physical"
+    "category": "Special"
   },
   "Razor Wind": {
     "type": "Normal",
     "power": 80,
     "accuracy": 100,
     "pp": 10,
-    "category": "Special"
+    "category": "Physical"
   },
   "Recover": {
     "type": "Normal",
@@ -1702,7 +1702,7 @@
   "Recycle": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 10,
     "category": "Status"
   },
@@ -1716,7 +1716,7 @@
   "Refresh": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 20,
     "category": "Status"
   },
@@ -1724,7 +1724,7 @@
     "type": "Psychic",
     "power": 0,
     "accuracy": 0,
-    "pp": 5,
+    "pp": 10,
     "category": "Status"
   },
   "Return": {
@@ -1752,7 +1752,7 @@
   "Roar": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 20,
     "priority": -6,
     "category": "Status"
@@ -1760,7 +1760,7 @@
   "Rock Blast": {
     "type": "Rock",
     "power": 25,
-    "accuracy": 90,
+    "accuracy": 80,
     "pp": 10,
     "category": "Physical"
   },
@@ -1787,15 +1787,15 @@
   },
   "Rock Tomb": {
     "type": "Rock",
-    "power": 60,
-    "accuracy": 95,
-    "pp": 15,
+    "power": 50,
+    "accuracy": 80,
+    "pp": 10,
     "category": "Physical"
   },
   "Role Play": {
     "type": "Psychic",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 10,
     "category": "Status"
   },
@@ -1811,7 +1811,7 @@
     "power": 100,
     "accuracy": 95,
     "pp": 5,
-    "category": "Physical"
+    "category": "Special"
   },
   "Safeguard": {
     "type": "Normal",
@@ -1836,15 +1836,15 @@
   },
   "Sand Tomb": {
     "type": "Ground",
-    "power": 35,
-    "accuracy": 85,
+    "power": 15,
+    "accuracy": 70,
     "pp": 15,
     "category": "Physical"
   },
   "Scary Face": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 100,
+    "accuracy": 90,
     "pp": 10,
     "category": "Status"
   },
@@ -1888,7 +1888,7 @@
     "power": 80,
     "accuracy": 100,
     "pp": 15,
-    "category": "Special"
+    "category": "Physical"
   },
   "Shadow Punch": {
     "type": "Ghost",
@@ -1923,14 +1923,14 @@
     "power": 75,
     "accuracy": 100,
     "pp": 15,
-    "category": "Special"
+    "category": "Physical"
   },
   "Silver Wind": {
     "type": "Bug",
     "power": 60,
     "accuracy": 100,
     "pp": 5,
-    "category": "Special"
+    "category": "Physical"
   },
   "Sing": {
     "type": "Normal",
@@ -1949,15 +1949,15 @@
   "Skill Swap": {
     "type": "Psychic",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 10,
     "category": "Status"
   },
   "Skull Bash": {
     "type": "Normal",
-    "power": 130,
+    "power": 100,
     "accuracy": 100,
-    "pp": 10,
+    "pp": 15,
     "category": "Physical"
   },
   "Sky Attack": {
@@ -1977,8 +1977,8 @@
   "Slack Off": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
-    "pp": 5,
+    "accuracy": 100,
+    "pp": 10,
     "category": "Status"
   },
   "Slam": {
@@ -2014,28 +2014,28 @@
     "power": 65,
     "accuracy": 100,
     "pp": 20,
-    "category": "Special"
+    "category": "Physical"
   },
   "Sludge Bomb": {
     "type": "Poison",
     "power": 90,
     "accuracy": 100,
     "pp": 10,
-    "category": "Special"
+    "category": "Physical"
   },
   "Smelling Salts": {
     "type": "Normal",
-    "power": 70,
+    "power": 60,
     "accuracy": 100,
     "pp": 10,
     "category": "Physical"
   },
   "Smog": {
     "type": "Poison",
-    "power": 30,
+    "power": 20,
     "accuracy": 70,
     "pp": 20,
-    "category": "Special"
+    "category": "Physical"
   },
   "Smokescreen": {
     "type": "Normal",
@@ -2047,23 +2047,23 @@
   "Snatch": {
     "type": "Dark",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 10,
     "priority": 4,
     "category": "Status"
   },
   "Snore": {
     "type": "Normal",
-    "power": 50,
+    "power": 40,
     "accuracy": 100,
     "pp": 15,
-    "category": "Special"
+    "category": "Physical"
   },
   "Soft-Boiled": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
-    "pp": 5,
+    "accuracy": 100,
+    "pp": 10,
     "category": "Status"
   },
   "Solar Beam": {
@@ -2078,19 +2078,19 @@
     "power": 0,
     "accuracy": 90,
     "pp": 20,
-    "category": "Special"
+    "category": "Physical"
   },
   "Spark": {
     "type": "Electric",
     "power": 65,
     "accuracy": 100,
     "pp": 20,
-    "category": "Physical"
+    "category": "Special"
   },
   "Spider Web": {
     "type": "Bug",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 10,
     "category": "Status"
   },
@@ -2117,10 +2117,10 @@
   },
   "Spit Up": {
     "type": "Normal",
-    "power": 0,
+    "power": 100,
     "accuracy": 100,
     "pp": 10,
-    "category": "Special"
+    "category": "Physical"
   },
   "Splash": {
     "type": "Normal",
@@ -2137,11 +2137,11 @@
     "category": "Status"
   },
   "Thief": {
-    "type": "Normal",
-    "power": 60,
+    "type": "Dark",
+    "power": 40,
     "accuracy": 100,
-    "pp": 25,
-    "category": "Physical"
+    "pp": 10,
+    "category": "Special"
   },
   "Steel Wing": {
     "type": "Steel",
@@ -2196,7 +2196,7 @@
     "type": "Fighting",
     "power": 80,
     "accuracy": 80,
-    "pp": 20,
+    "pp": 25,
     "category": "Physical"
   },
   "Substitute": {
@@ -2236,7 +2236,7 @@
   },
   "Surf": {
     "type": "Water",
-    "power": 90,
+    "power": 95,
     "accuracy": 100,
     "pp": 15,
     "category": "Special"
@@ -2244,7 +2244,7 @@
   "Swagger": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 85,
+    "accuracy": 90,
     "pp": 15,
     "category": "Status"
   },
@@ -2256,7 +2256,7 @@
     "category": "Status"
   },
   "Sweet Kiss": {
-    "type": "Fairy",
+    "type": "Normal",
     "power": 0,
     "accuracy": 75,
     "pp": 10,
@@ -2274,13 +2274,13 @@
     "power": 60,
     "accuracy": 0,
     "pp": 20,
-    "category": "Special"
+    "category": "Physical"
   },
   "Swords Dance": {
     "type": "Normal",
     "power": 0,
     "accuracy": 0,
-    "pp": 20,
+    "pp": 30,
     "category": "Status"
   },
   "Synthesis": {
@@ -2292,15 +2292,15 @@
   },
   "Tackle": {
     "type": "Normal",
-    "power": 40,
-    "accuracy": 100,
+    "power": 35,
+    "accuracy": 95,
     "pp": 35,
     "category": "Physical"
   },
   "Tail Glow": {
     "type": "Bug",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 20,
     "category": "Status"
   },
@@ -2337,33 +2337,33 @@
     "power": 0,
     "accuracy": 0,
     "pp": 20,
-    "priority": -6,
+    "priority": 0,
     "category": "Status"
   },
   "Uproar": {
-    "type": "Fighting",
-    "power": 90,
-    "accuracy": 100,
-    "pp": 10,
-    "category": "Special"
-  },
-  "Thrash": {
     "type": "Normal",
-    "power": 120,
+    "power": 50,
     "accuracy": 100,
     "pp": 10,
     "category": "Physical"
   },
+  "Thrash": {
+    "type": "Normal",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 20,
+    "category": "Physical"
+  },
   "Thunder": {
     "type": "Electric",
-    "power": 110,
+    "power": 120,
     "accuracy": 70,
     "pp": 10,
     "category": "Special"
   },
   "Thunderbolt": {
     "type": "Electric",
-    "power": 90,
+    "power": 95,
     "accuracy": 100,
     "pp": 15,
     "category": "Special"
@@ -2373,7 +2373,7 @@
     "power": 75,
     "accuracy": 100,
     "pp": 15,
-    "category": "Physical"
+    "category": "Special"
   },
   "Thunder Shock": {
     "type": "Electric",
@@ -2385,7 +2385,7 @@
   "Thunder Wave": {
     "type": "Electric",
     "power": 0,
-    "accuracy": 90,
+    "accuracy": 100,
     "pp": 20,
     "category": "Status"
   },
@@ -2406,7 +2406,7 @@
   "Toxic": {
     "type": "Poison",
     "power": 0,
-    "accuracy": 90,
+    "accuracy": 85,
     "pp": 10,
     "category": "Status"
   },
@@ -2422,7 +2422,7 @@
     "power": 80,
     "accuracy": 100,
     "pp": 10,
-    "category": "Special"
+    "category": "Physical"
   },
   "Trick": {
     "type": "Psychic",
@@ -2454,10 +2454,10 @@
   },
   "Vine Whip": {
     "type": "Grass",
-    "power": 45,
+    "power": 35,
     "accuracy": 100,
     "pp": 10,
-    "category": "Physical"
+    "category": "Special"
   },
   "Vise Grip": {
     "type": "Normal",
@@ -2469,7 +2469,7 @@
   "Vital Throw": {
     "type": "Fighting",
     "power": 70,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 10,
     "priority": -1,
     "category": "Physical"
@@ -2479,14 +2479,14 @@
     "power": 120,
     "accuracy": 100,
     "pp": 15,
-    "category": "Physical"
+    "category": "Special"
   },
   "Waterfall": {
     "type": "Water",
     "power": 80,
     "accuracy": 100,
     "pp": 15,
-    "category": "Physical"
+    "category": "Special"
   },
   "Water Gun": {
     "type": "Water",
@@ -2505,7 +2505,7 @@
   "Water Sport": {
     "type": "Water",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 15,
     "category": "Status"
   },
@@ -2521,19 +2521,19 @@
     "power": 50,
     "accuracy": 100,
     "pp": 10,
-    "category": "Special"
+    "category": "Physical"
   },
   "Whirlpool": {
     "type": "Water",
-    "power": 35,
-    "accuracy": 85,
+    "power": 15,
+    "accuracy": 70,
     "pp": 15,
     "category": "Special"
   },
   "Whirlwind": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 20,
     "priority": -6,
     "category": "Status"
@@ -2541,7 +2541,7 @@
   "Will-O-Wisp": {
     "type": "Fire",
     "power": 0,
-    "accuracy": 85,
+    "accuracy": 75,
     "pp": 15,
     "category": "Status"
   },
@@ -2555,7 +2555,7 @@
   "Wish": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 10,
     "category": "Status"
   },
@@ -2569,14 +2569,14 @@
   "Yawn": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 0,
+    "accuracy": 100,
     "pp": 10,
     "category": "Status"
   },
   "Wrap": {
     "type": "Normal",
     "power": 15,
-    "accuracy": 90,
+    "accuracy": 85,
     "pp": 20,
     "category": "Physical"
   },

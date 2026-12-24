@@ -55,9 +55,9 @@
   },
   "TM10 Hidden Power": {
     "move": "Hidden Power",
-    "location": "Slateport City (market)",
-    "badge_req": 3,
-    "renewable": false
+    "location": "Fortree City / Slateport City (market, 3000)",
+    "badge_req": 2,
+    "renewable": true
   },
   "TM11 Sunny Day": {
     "move": "Sunny Day",
@@ -103,8 +103,8 @@
   },
   "TM18 Rain Dance": {
     "move": "Rain Dance",
-    "location": "Abandoned Ship",
-    "badge_req": 5,
+    "location": "Abandoned Ship (hidden rooms, needs Dive)",
+    "badge_req": 7,
     "renewable": false
   },
   "TM19 Giga Drain": {
@@ -254,7 +254,7 @@
   "TM43 Secret Power": {
     "move": "Secret Power",
     "location": "Slateport City (market) / Route 111",
-    "badge_req": 3,
+    "badge_req": 2,
     "renewable": true
   },
   "TM44 Rest": {
@@ -303,48 +303,56 @@
     "move": "Cut",
     "type": "Normal",
     "badge_req": 0,
-    "renewable": true
+    "renewable": true,
+    "location": "Rustboro City (Cutter)"
   },
   "HM02": {
     "move": "Fly",
     "type": "Flying",
-    "badge_req": 0,
-    "renewable": true
+    "badge_req": 5,
+    "renewable": true,
+    "location": "Route 119 (rival, after the Weather Institute)"
   },
   "HM03": {
     "move": "Surf",
     "type": "Water",
-    "badge_req": 0,
-    "renewable": true
+    "badge_req": 5,
+    "renewable": true,
+    "location": "Petalburg City (Wally's father, after Norman)"
   },
   "HM04": {
     "move": "Strength",
     "type": "Normal",
-    "badge_req": 0,
-    "renewable": true
+    "badge_req": 3,
+    "renewable": true,
+    "location": "Rusturf Tunnel (after clearing it with Rock Smash)"
   },
   "HM05": {
     "move": "Flash",
     "type": "Normal",
-    "badge_req": 0,
-    "renewable": true
+    "badge_req": 1,
+    "renewable": true,
+    "location": "Granite Cave 1F"
   },
   "HM06": {
     "move": "Rock Smash",
     "type": "Fighting",
-    "badge_req": 0,
-    "renewable": true
+    "badge_req": 2,
+    "renewable": true,
+    "location": "Mauville City"
   },
   "HM07": {
     "move": "Waterfall",
     "type": "Water",
-    "badge_req": 0,
-    "renewable": true
+    "badge_req": 7,
+    "renewable": true,
+    "location": "Sootopolis City (Wallace)"
   },
   "HM08": {
     "move": "Dive",
     "type": "Water",
-    "badge_req": 0,
-    "renewable": true
+    "badge_req": 7,
+    "renewable": true,
+    "location": "Mossdeep City (Steven's house)"
   }
 }
