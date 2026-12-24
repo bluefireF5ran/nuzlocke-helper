@@ -155,7 +155,12 @@ def gen4_effects(src):
     """{Gen 4 effect: name in the app}: the first 214 have the numbers of Gen 3."""
     known = json.loads((DATA / "move_effects.json").read_text(encoding="utf-8"))["effect_ids"]
     by_number = {n: name for name, n in known.items()}
-    return {e: by_number.get(i, "EFFECT_" + e[14:]) for i, e in enumerate(src.listing("move_battle_effects"))}
+    out = {}
+    for i, effect in enumerate(src.listing("move_battle_effects")):
+        new = "EFFECT_" + effect[14:]
+        # Hammer Arm's is called like the Gen 3 one that slows the target
+        out[effect] = by_number.get(i) or (new.replace("EFFECT_", "EFFECT_USER_") if new in known else new)
+    return out
 
 
 def gen4(root):

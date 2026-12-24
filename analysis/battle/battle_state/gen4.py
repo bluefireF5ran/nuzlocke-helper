@@ -425,7 +425,7 @@ def _remove_protect(state, user, target, dealt):
 NEW = {
     "HEAL_HALF_REMOVE_FLYING_TYPE": _roost, "GRAVITY": _gravity, "TRICK_ROOM": _trick_room,
     "IGNORE_EVATION_REMOVE_DARK_IMMUNE": _set("target", miracle_eye=True),
-    "DOUBLE_POWER_HEAL_SLEEP": _wake_up, "SPEED_DOWN_HIT": _stats("user", ("spe", -1)),
+    "DOUBLE_POWER_HEAL_SLEEP": _wake_up, "USER_SPEED_DOWN_HIT": _stats("user", ("spe", -1)),
     "HEALING_WISH": _healing_wish, "LUNAR_DANCE": _healing_wish,
     "NATURAL_GIFT": _natural_gift, "EAT_BERRY": _eat_berry, "FLING": _fling,
     "DOUBLE_SPEED_3_TURNS": _side("tailwind_turns", 3), "PREVENT_CRITS": _side("lucky_chant_turns", 5),
@@ -455,5 +455,5 @@ SELF = frozenset("EFFECT_" + e for e in (
 OWN_CHANCE = frozenset("EFFECT_" + e for e in (
     "RECOIL_BURN_HIT RECOIL_PARALYZE_HIT FLINCH_BURN_HIT FLINCH_FREEZE_HIT FLINCH_PARALYZE_HIT").split())
 ON_USER = frozenset("EFFECT_" + e for e in (
-    "SPEED_DOWN_HIT NATURAL_GIFT SWITCH_HIT DEF_SP_DEF_DOWN_HIT RECOIL_BURN_HIT RECOIL_PARALYZE_HIT RECOIL_HALF "
+    "USER_SPEED_DOWN_HIT NATURAL_GIFT SWITCH_HIT DEF_SP_DEF_DOWN_HIT RECOIL_BURN_HIT RECOIL_PARALYZE_HIT RECOIL_HALF "
     "STRUGGLE RAISE_SP_ATK_HIT").split())

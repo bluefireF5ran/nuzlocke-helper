@@ -43,8 +43,11 @@ class GameRegistry:
         }
 
         # Game-specific data
+        game = load_game_file(d, game_id, "game.json")
+        # HeartGold/SoulSilver's battles are the same as Platinum's; Gen 5 has none of its own
+        battle_game = game_id if game.get("generation", 3) <= 3 else "platinum"
         self._game_data = {
-            "game": load_game_file(d, game_id, "game.json"),
+            "game": game,
             "bosses": load_game_file(d, game_id, "bosses.json"),
             "gauntlets": load_game_file(d, game_id, "gauntlets.json"),
             "encounters": load_game_file(d, game_id, "encounters.json"),
@@ -74,10 +77,9 @@ class GameRegistry:
             "trainer_map": load_game_file(d, game_id, "trainer_map.json"),
             "base_exp": load_game_file(d, game_id, "base_exp.json"),
             "berry_locations": load_game_file(d, game_id, "berry_locations.json"),
-            # HeartGold/SoulSilver's are the same as Platinum's; Gen 5 has none of its own
-            "battle_ai": load_game_file(d, game_id if self.generation <= 3 else "platinum", "battle_ai.json")
+            "battle_ai": load_game_file(d, battle_game, "battle_ai.json")
             or load_game_file(d, "emerald", "battle_ai.json"),
-            "battle_moves": (load_game_file(d, game_id if self.generation <= 3 else "platinum", "battle_moves.json")
+            "battle_moves": (load_game_file(d, battle_game, "battle_moves.json")
                              or load_game_file(d, "", "move_effects.json"))["moves"],
         }
 
