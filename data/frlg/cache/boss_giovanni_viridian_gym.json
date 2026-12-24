@@ -10,7 +10,7 @@
         "Ice Beam",
         "Water Pulse",
         "Steel Wing",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -27,7 +27,7 @@
             "Ice Beam",
             "Blizzard",
             "Water Pulse",
-            "Frustration"
+            "Return"
           ],
           "score": 608.0
         }
@@ -59,77 +59,77 @@
       "tier": "S"
     },
     {
+      "species": "Bulbasaur",
+      "evolved": "Venusaur",
+      "score": 608.0,
+      "best_moveset": [
+        "Giga Drain",
+        "Leech Seed",
+        "Return",
+        "Sleep Powder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Razor Leaf",
+            "Vine Whip",
+            "Return",
+            "Sleep Powder"
+          ],
+          "score": 354.5
+        },
+        {
+          "moves": [
+            "Razor Leaf",
+            "Vine Whip",
+            "Leech Seed",
+            "Return"
+          ],
+          "score": 346.8
+        }
+      ],
+      "per_boss_mon": {
+        "Rhyhorn_Lv45": {
+          "best_move": "Giga Drain",
+          "score": 127.0
+        },
+        "Dugtrio_Lv42": {
+          "best_move": "Giga Drain",
+          "score": 81.0
+        },
+        "Nidoqueen_Lv44": {
+          "best_move": "Giga Drain",
+          "score": 133.0
+        },
+        "Nidoking_Lv45": {
+          "best_move": "Giga Drain",
+          "score": 127.0
+        },
+        "Rhyhorn_Lv50": {
+          "best_move": "Giga Drain",
+          "score": 140.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "S"
+    },
+    {
       "species": "Exeggcute",
       "evolved": "Exeggcute",
       "score": 608.0,
       "best_moveset": [
         "Psychic",
-        "Solar Beam",
+        "Giga Drain",
         "Leech Seed",
-        "Reflect"
+        "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psychic",
             "Giga Drain",
-            "Light Screen",
-            "Leech Seed"
-          ],
-          "score": 608.0
-        },
-        {
-          "moves": [
-            "Psychic",
-            "Solar Beam",
-            "Light Screen",
-            "Leech Seed"
-          ],
-          "score": 593.5
-        }
-      ],
-      "per_boss_mon": {
-        "Rhyhorn_Lv45": {
-          "best_move": "Solar Beam",
-          "score": 127.0
-        },
-        "Dugtrio_Lv42": {
-          "best_move": "Solar Beam",
-          "score": 81.0
-        },
-        "Nidoqueen_Lv44": {
-          "best_move": "Psychic",
-          "score": 133.0
-        },
-        "Nidoking_Lv45": {
-          "best_move": "Psychic",
-          "score": 127.0
-        },
-        "Rhyhorn_Lv50": {
-          "best_move": "Solar Beam",
-          "score": 140.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "S"
-    },
-    {
-      "species": "Exeggutor",
-      "evolved": "Exeggutor",
-      "score": 608.0,
-      "best_moveset": [
-        "Psychic",
-        "Solar Beam",
-        "Light Screen",
-        "Leech Seed"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Solar Beam",
-            "Light Screen",
+            "Leech Seed",
             "Reflect"
           ],
           "score": 608.0
@@ -146,11 +146,11 @@
       ],
       "per_boss_mon": {
         "Rhyhorn_Lv45": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
@@ -162,7 +162,63 @@
           "score": 127.0
         },
         "Rhyhorn_Lv50": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
+          "score": 140.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "S"
+    },
+    {
+      "species": "Exeggutor",
+      "evolved": "Exeggutor",
+      "score": 608.0,
+      "best_moveset": [
+        "Psychic",
+        "Giga Drain",
+        "Leech Seed",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Giga Drain",
+            "Leech Seed",
+            "Reflect"
+          ],
+          "score": 608.0
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Giga Drain",
+            "Light Screen",
+            "Reflect"
+          ],
+          "score": 608.0
+        }
+      ],
+      "per_boss_mon": {
+        "Rhyhorn_Lv45": {
+          "best_move": "Giga Drain",
+          "score": 127.0
+        },
+        "Dugtrio_Lv42": {
+          "best_move": "Giga Drain",
+          "score": 81.0
+        },
+        "Nidoqueen_Lv44": {
+          "best_move": "Psychic",
+          "score": 133.0
+        },
+        "Nidoking_Lv45": {
+          "best_move": "Psychic",
+          "score": 127.0
+        },
+        "Rhyhorn_Lv50": {
+          "best_move": "Giga Drain",
           "score": 140.0
         }
       },
@@ -234,7 +290,7 @@
         "Psychic",
         "Giga Drain",
         "Thunderbolt",
-        "Toxic"
+        "Brick Break"
       ],
       "alt_movesets": [
         {
@@ -242,7 +298,7 @@
             "Psychic",
             "Giga Drain",
             "Thunderbolt",
-            "Brick Break"
+            "Toxic"
           ],
           "score": 608.0
         },
@@ -278,7 +334,7 @@
           "score": 140.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Pokemon Tower (trade)",
       "tier": "S"
     },
@@ -346,7 +402,7 @@
         "Surf",
         "Ice Beam",
         "Dragon Dance",
-        "Thrash"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -363,7 +419,7 @@
             "Surf",
             "Hydro Pump",
             "Ice Beam",
-            "Thrash"
+            "Return"
           ],
           "score": 608.0
         }
@@ -511,9 +567,9 @@
       "evolved": "Parasect",
       "score": 608.0,
       "best_moveset": [
-        "Solar Beam",
+        "Giga Drain",
         "Dig",
-        "Frustration",
+        "Return",
         "Spore"
       ],
       "alt_movesets": [
@@ -530,31 +586,31 @@
           "moves": [
             "Giga Drain",
             "Dig",
-            "Frustration",
-            "Spore"
+            "Spore",
+            "Secret Power"
           ],
-          "score": 608.0
+          "score": 392.7
         }
       ],
       "per_boss_mon": {
         "Rhyhorn_Lv45": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 133.0
         },
         "Nidoking_Lv45": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 127.0
         },
         "Rhyhorn_Lv50": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 140.0
         }
       },
@@ -682,18 +738,9 @@
         "Ice Beam",
         "Surf",
         "Yawn",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Brick Break",
-            "Frustration"
-          ],
-          "score": 448.5
-        },
         {
           "moves": [
             "Ice Beam",
@@ -702,6 +749,15 @@
             "Return"
           ],
           "score": 448.5
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Brick Break",
+            "Body Slam"
+          ],
+          "score": 406.7
         }
       ],
       "per_boss_mon": {
@@ -710,15 +766,15 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 133.0
         },
         "Nidoking_Lv45": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 127.0
         },
         "Rhyhorn_Lv50": {
@@ -791,50 +847,50 @@
       "evolved": "Tangela",
       "score": 608.0,
       "best_moveset": [
-        "Solar Beam",
-        "Toxic",
+        "Giga Drain",
         "Sleep Powder",
+        "Toxic",
         "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Solar Beam",
-            "Toxic",
+            "Giga Drain",
             "Sleep Powder",
-            "Frustration"
+            "Toxic",
+            "Return"
           ],
           "score": 608.0
         },
         {
           "moves": [
-            "Giga Drain",
-            "Toxic",
+            "Solar Beam",
             "Sleep Powder",
-            "Frustration"
+            "Toxic",
+            "Return"
           ],
           "score": 608.0
         }
       ],
       "per_boss_mon": {
         "Rhyhorn_Lv45": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 133.0
         },
         "Nidoking_Lv45": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 127.0
         },
         "Rhyhorn_Lv50": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 140.0
         }
       },
@@ -914,7 +970,7 @@
             "Flamethrower",
             "Fire Blast",
             "Steel Wing",
-            "Frustration"
+            "Return"
           ],
           "score": 521.3
         },
@@ -923,7 +979,7 @@
             "Flamethrower",
             "Fire Blast",
             "Steel Wing",
-            "Return"
+            "Wing Attack"
           ],
           "score": 521.3
         }
@@ -961,7 +1017,7 @@
       "best_moveset": [
         "Brick Break",
         "Dig",
-        "Frustration",
+        "Return",
         "Bulk Up"
       ],
       "alt_movesets": [
@@ -969,19 +1025,19 @@
           "moves": [
             "Brick Break",
             "Dig",
-            "Return",
-            "Bulk Up"
+            "Swords Dance",
+            "Return"
           ],
-          "score": 503.9
+          "score": 468.0
         },
         {
           "moves": [
             "Brick Break",
             "Dig",
             "Swords Dance",
-            "Frustration"
+            "Strength"
           ],
-          "score": 468.0
+          "score": 430.8
         }
       ],
       "per_boss_mon": {
@@ -990,15 +1046,15 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 133.0
         },
         "Nidoking_Lv45": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 127.0
         },
         "Rhyhorn_Lv50": {
@@ -1073,7 +1129,7 @@
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Frustration",
+        "Return",
         "Signal Beam"
       ],
       "alt_movesets": [
@@ -1082,7 +1138,7 @@
             "Ice Beam",
             "Surf",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
           "score": 456.8
         },
@@ -1091,7 +1147,7 @@
             "Ice Beam",
             "Surf",
             "Blizzard",
-            "Return"
+            "Signal Beam"
           ],
           "score": 456.8
         }
@@ -1128,7 +1184,7 @@
       "score": 454.2,
       "best_moveset": [
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Ancient Power",
         "Wing Attack"
       ],
@@ -1138,16 +1194,16 @@
             "Iron Tail",
             "Return",
             "Ancient Power",
-            "Wing Attack"
+            "Aerial Ace"
           ],
           "score": 454.2
         },
         {
           "moves": [
             "Iron Tail",
-            "Frustration",
-            "Ancient Power",
-            "Aerial Ace"
+            "Steel Wing",
+            "Return",
+            "Ancient Power"
           ],
           "score": 454.2
         }
@@ -1158,15 +1214,15 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 133.0
         },
         "Nidoking_Lv45": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 113.2
         },
         "Rhyhorn_Lv50": {
@@ -1186,7 +1242,7 @@
         "Psychic",
         "Giga Drain",
         "Sleep Powder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1194,18 +1250,18 @@
             "Psychic",
             "Solar Beam",
             "Sleep Powder",
-            "Frustration"
+            "Return"
           ],
           "score": 422.4
         },
         {
           "moves": [
             "Psychic",
-            "Solar Beam",
-            "Toxic",
-            "Sleep Powder"
+            "Giga Drain",
+            "Sleep Powder",
+            "Toxic"
           ],
-          "score": 344.6
+          "score": 345.5
         }
       ],
       "per_boss_mon": {
@@ -1297,27 +1353,27 @@
       "best_moveset": [
         "Petal Dance",
         "Sleep Powder",
-        "Frustration",
-        "Return"
+        "Return",
+        "Poison Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Petal Dance",
-            "Toxic",
             "Sleep Powder",
-            "Frustration"
+            "Toxic",
+            "Return"
           ],
           "score": 359.5
         },
         {
           "moves": [
             "Petal Dance",
-            "Toxic",
             "Sleep Powder",
-            "Return"
+            "Return",
+            "Stun Spore"
           ],
-          "score": 359.5
+          "score": 344.1
         }
       ],
       "per_boss_mon": {
@@ -1354,14 +1410,14 @@
         "Surf",
         "Mud Shot",
         "Ice Beam",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
             "Mud Shot",
-            "Ice Beam",
+            "Metal Claw",
             "Return"
           ],
           "score": 392.6
@@ -1370,10 +1426,10 @@
           "moves": [
             "Surf",
             "Mud Shot",
-            "Metal Claw",
-            "Frustration"
+            "Ice Beam",
+            "Metal Claw"
           ],
-          "score": 392.6
+          "score": 389.7
         }
       ],
       "per_boss_mon": {
@@ -1382,7 +1438,7 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
@@ -1405,12 +1461,12 @@
     {
       "species": "Venonat",
       "evolved": "Venomoth",
-      "score": 386.1,
+      "score": 386.9,
       "best_moveset": [
         "Psychic",
-        "Solar Beam",
+        "Giga Drain",
         "Sleep Powder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1425,20 +1481,20 @@
         {
           "moves": [
             "Psychic",
-            "Solar Beam",
-            "Toxic",
-            "Sleep Powder"
+            "Giga Drain",
+            "Sleep Powder",
+            "Toxic"
           ],
-          "score": 263.2
+          "score": 264.1
         }
       ],
       "per_boss_mon": {
         "Rhyhorn_Lv45": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
@@ -1447,7 +1503,7 @@
         },
         "Nidoking_Lv45": {
           "best_move": "Psychic",
-          "score": 45.1
+          "score": 45.9
         },
         "Rhyhorn_Lv50": {
           "best_move": "",
@@ -1459,6 +1515,62 @@
       "tier": "A"
     },
     {
+      "species": "Koffing",
+      "evolved": "Weezing",
+      "score": 378.0,
+      "best_moveset": [
+        "Sludge",
+        "Return",
+        "Thunderbolt",
+        "Fire Blast"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge",
+            "Return",
+            "Flamethrower",
+            "Thunderbolt"
+          ],
+          "score": 370.9
+        },
+        {
+          "moves": [
+            "Sludge",
+            "Return",
+            "Flamethrower",
+            "Shadow Ball"
+          ],
+          "score": 370.9
+        }
+      ],
+      "per_boss_mon": {
+        "Rhyhorn_Lv45": {
+          "best_move": "Fire Blast",
+          "score": 127.0
+        },
+        "Dugtrio_Lv42": {
+          "best_move": "Return",
+          "score": 81.0
+        },
+        "Nidoqueen_Lv44": {
+          "best_move": "Return",
+          "score": 133.0
+        },
+        "Nidoking_Lv45": {
+          "best_move": "Return",
+          "score": 37.0
+        },
+        "Rhyhorn_Lv50": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Pokemon Mansion",
+      "tier": "A"
+    },
+    {
       "species": "Kangaskhan",
       "evolved": "Kangaskhan",
       "score": 371.8,
@@ -1466,15 +1578,15 @@
         "Brick Break",
         "Ice Beam",
         "Surf",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Brick Break",
-            "Ice Beam",
             "Surf",
-            "Return"
+            "Return",
+            "Iron Tail"
           ],
           "score": 371.8
         },
@@ -1483,7 +1595,7 @@
             "Toxic",
             "Ice Beam",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 371.8
         }
@@ -1494,15 +1606,15 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 133.0
         },
         "Nidoking_Lv45": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 30.8
         },
         "Rhyhorn_Lv50": {
@@ -1512,14 +1624,14 @@
       },
       "variants_tested": 6,
       "first_route": "Safari Zone",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Tauros",
       "evolved": "Tauros",
       "score": 371.7,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Ice Beam",
         "Surf",
         "Iron Tail"
@@ -1528,7 +1640,7 @@
         {
           "moves": [
             "Return",
-            "Ice Beam",
+            "Toxic",
             "Surf",
             "Iron Tail"
           ],
@@ -1536,12 +1648,12 @@
         },
         {
           "moves": [
-            "Frustration",
-            "Toxic",
+            "Thrash",
+            "Ice Beam",
             "Surf",
             "Iron Tail"
           ],
-          "score": 371.7
+          "score": 348.3
         }
       ],
       "per_boss_mon": {
@@ -1550,15 +1662,15 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 133.0
         },
         "Nidoking_Lv45": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 30.7
         },
         "Rhyhorn_Lv50": {
@@ -1568,7 +1680,7 @@
       },
       "variants_tested": 6,
       "first_route": "Safari Zone",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Goldeen",
@@ -1577,7 +1689,7 @@
       "best_moveset": [
         "Surf",
         "Ice Beam",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -1586,7 +1698,7 @@
             "Surf",
             "Ice Beam",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
           "score": 371.4
         },
@@ -1595,7 +1707,7 @@
             "Surf",
             "Ice Beam",
             "Blizzard",
-            "Return"
+            "Toxic"
           ],
           "score": 371.4
         }
@@ -1624,62 +1736,6 @@
       },
       "variants_tested": 5,
       "first_route": "Viridian City (good_rod)",
-      "tier": "B"
-    },
-    {
-      "species": "Koffing",
-      "evolved": "Weezing",
-      "score": 370.9,
-      "best_moveset": [
-        "Sludge",
-        "Frustration",
-        "Flamethrower",
-        "Thunderbolt"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge",
-            "Return",
-            "Flamethrower",
-            "Thunderbolt"
-          ],
-          "score": 370.9
-        },
-        {
-          "moves": [
-            "Sludge",
-            "Frustration",
-            "Flamethrower",
-            "Shadow Ball"
-          ],
-          "score": 370.9
-        }
-      ],
-      "per_boss_mon": {
-        "Rhyhorn_Lv45": {
-          "best_move": "Flamethrower",
-          "score": 127.0
-        },
-        "Dugtrio_Lv42": {
-          "best_move": "Frustration",
-          "score": 81.0
-        },
-        "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
-          "score": 133.0
-        },
-        "Nidoking_Lv45": {
-          "best_move": "Frustration",
-          "score": 29.9
-        },
-        "Rhyhorn_Lv50": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Pokemon Mansion",
       "tier": "B"
     },
     {
@@ -1739,69 +1795,13 @@
       "tier": "B"
     },
     {
-      "species": "Bulbasaur",
-      "evolved": "Venusaur",
-      "score": 362.3,
-      "best_moveset": [
-        "Solar Beam",
-        "Leech Seed",
-        "Frustration",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Razor Leaf",
-            "Vine Whip",
-            "Frustration",
-            "Sleep Powder"
-          ],
-          "score": 354.5
-        },
-        {
-          "moves": [
-            "Razor Leaf",
-            "Vine Whip",
-            "Leech Seed",
-            "Frustration"
-          ],
-          "score": 346.8
-        }
-      ],
-      "per_boss_mon": {
-        "Rhyhorn_Lv45": {
-          "best_move": "Solar Beam",
-          "score": 127.0
-        },
-        "Dugtrio_Lv42": {
-          "best_move": "Solar Beam",
-          "score": 81.0
-        },
-        "Nidoqueen_Lv44": {
-          "best_move": "Solar Beam",
-          "score": 133.0
-        },
-        "Nidoking_Lv45": {
-          "best_move": "Solar Beam",
-          "score": 21.3
-        },
-        "Rhyhorn_Lv50": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "B"
-    },
-    {
       "species": "Victreebel",
       "evolved": "Victreebel",
       "score": 358.2,
       "best_moveset": [
         "Razor Leaf",
         "Vine Whip",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
@@ -1810,18 +1810,18 @@
             "Razor Leaf",
             "Vine Whip",
             "Return",
-            "Sleep Powder"
+            "Stun Spore"
           ],
-          "score": 358.2
+          "score": 312.4
         },
         {
           "moves": [
-            "Solar Beam",
-            "Frustration",
-            "Toxic",
-            "Sleep Powder"
+            "Giga Drain",
+            "Return",
+            "Sleep Powder",
+            "Toxic"
           ],
-          "score": 292.9
+          "score": 293.7
         }
       ],
       "per_boss_mon": {
@@ -1834,11 +1834,11 @@
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 133.0
         },
         "Nidoking_Lv45": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 17.2
         },
         "Rhyhorn_Lv50": {
@@ -1963,6 +1963,62 @@
       "tier": "B"
     },
     {
+      "species": "Drowzee",
+      "evolved": "Hypno",
+      "score": 341.0,
+      "best_moveset": [
+        "Psychic",
+        "Brick Break",
+        "Return",
+        "Reflect"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Brick Break",
+            "Return",
+            "Calm Mind"
+          ],
+          "score": 298.4
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Brick Break",
+            "Calm Mind",
+            "Shadow Ball"
+          ],
+          "score": 298.4
+        }
+      ],
+      "per_boss_mon": {
+        "Rhyhorn_Lv45": {
+          "best_move": "Psychic",
+          "score": 127.0
+        },
+        "Dugtrio_Lv42": {
+          "best_move": "Psychic",
+          "score": 81.0
+        },
+        "Nidoqueen_Lv44": {
+          "best_move": "Psychic",
+          "score": 133.0
+        },
+        "Nidoking_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Rhyhorn_Lv50": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 11",
+      "tier": "B"
+    },
+    {
       "species": "Jynx",
       "evolved": "Jynx",
       "score": 341.0,
@@ -2025,7 +2081,7 @@
       "best_moveset": [
         "Brick Break",
         "Dig",
-        "Frustration",
+        "Return",
         "Bulk Up"
       ],
       "alt_movesets": [
@@ -2034,18 +2090,18 @@
             "Brick Break",
             "Cross Chop",
             "Dig",
-            "Frustration"
+            "Bulk Up"
           ],
-          "score": 309.2
+          "score": 341.0
         },
         {
           "moves": [
-            "Brick Break",
             "Cross Chop",
+            "Vital Throw",
             "Dig",
-            "Return"
+            "Bulk Up"
           ],
-          "score": 309.2
+          "score": 341.0
         }
       ],
       "per_boss_mon": {
@@ -2058,7 +2114,7 @@
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 133.0
         },
         "Nidoking_Lv45": {
@@ -2081,7 +2137,7 @@
       "best_moveset": [
         "Giga Drain",
         "Steel Wing",
-        "Frustration",
+        "Return",
         "Wing Attack"
       ],
       "alt_movesets": [
@@ -2090,7 +2146,7 @@
             "Giga Drain",
             "Steel Wing",
             "Return",
-            "Wing Attack"
+            "Aerial Ace"
           ],
           "score": 333.0
         },
@@ -2098,8 +2154,8 @@
           "moves": [
             "Giga Drain",
             "Steel Wing",
-            "Frustration",
-            "Aerial Ace"
+            "Return",
+            "Shadow Ball"
           ],
           "score": 333.0
         }
@@ -2110,11 +2166,11 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Nidoking_Lv45": {
@@ -2137,7 +2193,7 @@
       "best_moveset": [
         "Earthquake",
         "Brick Break",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -2146,7 +2202,7 @@
             "Earthquake",
             "Brick Break",
             "Return",
-            "Toxic"
+            "Rock Throw"
           ],
           "score": 331.3
         },
@@ -2154,8 +2210,8 @@
           "moves": [
             "Earthquake",
             "Brick Break",
-            "Frustration",
-            "Rock Throw"
+            "Strength",
+            "Toxic"
           ],
           "score": 331.3
         }
@@ -2191,7 +2247,7 @@
       "evolved": "Pidgeot",
       "score": 324.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Steel Wing",
         "Wing Attack",
         "Toxic"
@@ -2199,21 +2255,21 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Steel Wing",
+            "Aerial Ace",
             "Toxic"
           ],
           "score": 324.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Steel Wing",
-            "Wing Attack"
+            "Toxic",
+            "Fly"
           ],
-          "score": 306.5
+          "score": 324.2
         }
       ],
       "per_boss_mon": {
@@ -2222,11 +2278,11 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 116.2
         },
         "Nidoking_Lv45": {
@@ -2247,7 +2303,7 @@
       "evolved": "Dodrio",
       "score": 322.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Drill Peck",
         "Steel Wing",
         "Toxic"
@@ -2255,18 +2311,18 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Drill Peck",
-            "Steel Wing"
+            "Steel Wing",
+            "Hyper Beam"
           ],
           "score": 322.9
         },
         {
           "moves": [
             "Return",
-            "Drill Peck",
             "Steel Wing",
+            "Aerial Ace",
             "Toxic"
           ],
           "score": 322.9
@@ -2278,11 +2334,11 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.9
         },
         "Nidoking_Lv45": {
@@ -2417,15 +2473,15 @@
       "best_moveset": [
         "Petal Dance",
         "Sleep Powder",
-        "Frustration",
-        "Return"
+        "Return",
+        "Poison Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Petal Dance",
-            "Toxic",
-            "Frustration",
+            "Sleep Powder",
+            "Return",
             "Stun Spore"
           ],
           "score": 295.2
@@ -2434,10 +2490,10 @@
           "moves": [
             "Petal Dance",
             "Toxic",
-            "Sleep Powder",
-            "Frustration"
+            "Return",
+            "Stun Spore"
           ],
-          "score": 273.4
+          "score": 295.2
         }
       ],
       "per_boss_mon": {
@@ -2474,7 +2530,7 @@
         "Ice Beam",
         "Psychic",
         "Solar Beam",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2635,62 +2691,6 @@
       "tier": "B"
     },
     {
-      "species": "Drowzee",
-      "evolved": "Hypno",
-      "score": 298.4,
-      "best_moveset": [
-        "Psychic",
-        "Brick Break",
-        "Frustration",
-        "Calm Mind"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Brick Break",
-            "Return",
-            "Calm Mind"
-          ],
-          "score": 298.4
-        },
-        {
-          "moves": [
-            "Psychic",
-            "Brick Break",
-            "Frustration",
-            "Shadow Ball"
-          ],
-          "score": 268.3
-        }
-      ],
-      "per_boss_mon": {
-        "Rhyhorn_Lv45": {
-          "best_move": "Psychic",
-          "score": 127.0
-        },
-        "Dugtrio_Lv42": {
-          "best_move": "Psychic",
-          "score": 81.0
-        },
-        "Nidoqueen_Lv44": {
-          "best_move": "Psychic",
-          "score": 90.4
-        },
-        "Nidoking_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Rhyhorn_Lv50": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 11",
-      "tier": "B"
-    },
-    {
       "species": "Cubone",
       "evolved": "Marowak",
       "score": 295.0,
@@ -2771,7 +2771,7 @@
             "Surf",
             "Ice Beam",
             "Mud Shot",
-            "Frustration"
+            "Return"
           ],
           "score": 287.2
         }
@@ -2865,7 +2865,7 @@
       "best_moveset": [
         "Razor Leaf",
         "Vine Whip",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
@@ -2874,18 +2874,18 @@
             "Razor Leaf",
             "Vine Whip",
             "Return",
-            "Sleep Powder"
+            "Stun Spore"
           ],
-          "score": 273.7
+          "score": 241.5
         },
         {
           "moves": [
-            "Solar Beam",
-            "Frustration",
-            "Toxic",
-            "Sleep Powder"
+            "Giga Drain",
+            "Return",
+            "Sleep Powder",
+            "Toxic"
           ],
-          "score": 239.6
+          "score": 240.2
         }
       ],
       "per_boss_mon": {
@@ -2898,7 +2898,7 @@
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 65.7
         },
         "Nidoking_Lv45": {
@@ -2939,7 +2939,7 @@
             "Surf",
             "Hydro Pump",
             "Ice Beam",
-            "Frustration"
+            "Return"
           ],
           "score": 271.9
         }
@@ -2975,7 +2975,7 @@
       "evolved": "Fearow",
       "score": 270.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Drill Peck",
         "Steel Wing",
         "Toxic"
@@ -2984,18 +2984,18 @@
         {
           "moves": [
             "Return",
-            "Drill Peck",
             "Steel Wing",
+            "Aerial Ace",
             "Toxic"
           ],
           "score": 270.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Drill Peck",
-            "Steel Wing"
+            "Steel Wing",
+            "Double Team"
           ],
           "score": 262.8
         }
@@ -3006,11 +3006,11 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 62.3
         },
         "Nidoking_Lv45": {
@@ -3049,11 +3049,11 @@
         {
           "moves": [
             "Dig",
-            "Brick Break",
             "Iron Tail",
-            "Ice Beam"
+            "Ice Beam",
+            "Surf"
           ],
-          "score": 234.0
+          "score": 269.3
         }
       ],
       "per_boss_mon": {
@@ -3089,7 +3089,7 @@
       "best_moveset": [
         "Steel Wing",
         "Swords Dance",
-        "Frustration",
+        "Return",
         "Wing Attack"
       ],
       "alt_movesets": [
@@ -3098,7 +3098,7 @@
             "Steel Wing",
             "Swords Dance",
             "Return",
-            "Wing Attack"
+            "Aerial Ace"
           ],
           "score": 261.3
         },
@@ -3106,10 +3106,10 @@
           "moves": [
             "Steel Wing",
             "Swords Dance",
-            "Frustration",
-            "Aerial Ace"
+            "Wing Attack",
+            "Secret Power"
           ],
-          "score": 261.3
+          "score": 246.7
         }
       ],
       "per_boss_mon": {
@@ -3118,11 +3118,11 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.3
         },
         "Nidoking_Lv45": {
@@ -3145,7 +3145,7 @@
       "best_moveset": [
         "Brick Break",
         "Dig",
-        "Frustration",
+        "Return",
         "Bulk Up"
       ],
       "alt_movesets": [
@@ -3154,18 +3154,18 @@
             "Brick Break",
             "Cross Chop",
             "Dig",
-            "Frustration"
+            "Bulk Up"
           ],
-          "score": 234.2
+          "score": 243.3
         },
         {
           "moves": [
-            "Brick Break",
             "Cross Chop",
+            "Vital Throw",
             "Dig",
-            "Return"
+            "Bulk Up"
           ],
-          "score": 234.2
+          "score": 243.3
         }
       ],
       "per_boss_mon": {
@@ -3178,7 +3178,7 @@
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 49.3
         },
         "Nidoking_Lv45": {
@@ -3258,26 +3258,26 @@
         "Dig",
         "Brick Break",
         "Iron Tail",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Dig",
-            "Brick Break",
+            "Toxic",
             "Iron Tail",
             "Return"
           ],
-          "score": 247.9
+          "score": 245.0
         },
         {
           "moves": [
             "Dig",
-            "Toxic",
+            "Brick Break",
             "Iron Tail",
-            "Frustration"
+            "Strength"
           ],
-          "score": 245.0
+          "score": 232.4
         }
       ],
       "per_boss_mon": {
@@ -3286,11 +3286,11 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 39.9
         },
         "Nidoking_Lv45": {
@@ -3368,7 +3368,7 @@
       "score": 240.2,
       "best_moveset": [
         "Water Pulse",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Dig"
       ],
@@ -3378,16 +3378,16 @@
             "Water Pulse",
             "Return",
             "Iron Tail",
-            "Dig"
+            "Thunderbolt"
           ],
           "score": 240.2
         },
         {
           "moves": [
             "Water Pulse",
-            "Frustration",
             "Return",
-            "Iron Tail"
+            "Iron Tail",
+            "Shadow Ball"
           ],
           "score": 240.2
         }
@@ -3398,11 +3398,11 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 32.2
         },
         "Nidoking_Lv45": {
@@ -3425,27 +3425,27 @@
       "best_moveset": [
         "Brick Break",
         "Sky Uppercut",
-        "Frustration",
+        "Return",
         "Bulk Up"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Brick Break",
-            "Sky Uppercut",
             "Return",
-            "Bulk Up"
-          ],
-          "score": 232.1
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Frustration",
             "Ice Punch",
             "Bulk Up"
           ],
           "score": 228.4
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Sky Uppercut",
+            "Return",
+            "Ice Punch"
+          ],
+          "score": 218.7
         }
       ],
       "per_boss_mon": {
@@ -3458,7 +3458,7 @@
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 24.1
         },
         "Nidoking_Lv45": {
@@ -3482,18 +3482,9 @@
         "Flamethrower",
         "Fire Blast",
         "Yawn",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Yawn",
-            "Return"
-          ],
-          "score": 223.5
-        },
         {
           "moves": [
             "Flamethrower",
@@ -3502,6 +3493,15 @@
             "Rock Slide"
           ],
           "score": 223.5
+        },
+        {
+          "moves": [
+            "Flamethrower",
+            "Fire Blast",
+            "Reflect",
+            "Return"
+          ],
+          "score": 122.6
         }
       ],
       "per_boss_mon": {
@@ -3592,7 +3592,7 @@
       "score": 214.0,
       "best_moveset": [
         "Ice Beam",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Dig"
       ],
@@ -3600,18 +3600,18 @@
         {
           "moves": [
             "Ice Beam",
+            "Blizzard",
             "Return",
-            "Iron Tail",
-            "Dig"
+            "Iron Tail"
           ],
           "score": 214.0
         },
         {
           "moves": [
             "Ice Beam",
-            "Blizzard",
-            "Frustration",
-            "Iron Tail"
+            "Return",
+            "Iron Tail",
+            "Toxic"
           ],
           "score": 214.0
         }
@@ -3622,11 +3622,11 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 6.0
         },
         "Nidoking_Lv45": {
@@ -3645,12 +3645,12 @@
     {
       "species": "Mankey",
       "evolved": "Primeape",
-      "score": 209.0,
+      "score": 209.7,
       "best_moveset": [
         "Brick Break",
         "Cross Chop",
         "Iron Tail",
-        "Frustration"
+        "Bulk Up"
       ],
       "alt_movesets": [
         {
@@ -3682,8 +3682,8 @@
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
-          "best_move": "Frustration",
-          "score": 1.0
+          "best_move": "Iron Tail",
+          "score": 1.7
         },
         "Nidoking_Lv45": {
           "best_move": "",
@@ -3703,7 +3703,7 @@
       "evolved": "Farfetch'd",
       "score": 208.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Swords Dance",
         "Aerial Ace"
@@ -3711,9 +3711,9 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Iron Tail",
+            "Steel Wing",
             "Swords Dance"
           ],
           "score": 208.0
@@ -3723,7 +3723,7 @@
             "Return",
             "Iron Tail",
             "Swords Dance",
-            "Aerial Ace"
+            "Fly"
           ],
           "score": 208.0
         }
@@ -3734,7 +3734,7 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.0
         },
         "Nidoqueen_Lv44": {
@@ -3760,7 +3760,7 @@
       "score": 208.0,
       "best_moveset": [
         "Brick Break",
-        "Frustration",
+        "Return",
         "Bulk Up",
         "Ice Punch"
       ],
@@ -3769,7 +3769,7 @@
           "moves": [
             "Brick Break",
             "Sky Uppercut",
-            "Frustration",
+            "Return",
             "Bulk Up"
           ],
           "score": 208.0
@@ -3778,8 +3778,8 @@
           "moves": [
             "Brick Break",
             "Sky Uppercut",
-            "Return",
-            "Bulk Up"
+            "Bulk Up",
+            "Strength"
           ],
           "score": 208.0
         }
@@ -3817,7 +3817,7 @@
       "best_moveset": [
         "Earthquake",
         "Brick Break",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -3825,7 +3825,7 @@
           "moves": [
             "Earthquake",
             "Brick Break",
-            "Return",
+            "Strength",
             "Toxic"
           ],
           "score": 203.3
@@ -3834,7 +3834,7 @@
           "moves": [
             "Earthquake",
             "Brick Break",
-            "Strength",
+            "Double-Edge",
             "Toxic"
           ],
           "score": 203.3
@@ -3947,7 +3947,7 @@
             "Brick Break",
             "Sludge Bomb",
             "Toxic",
-            "Frustration"
+            "Return"
           ],
           "score": 127.0
         }
@@ -3986,7 +3986,7 @@
         "Toxic",
         "Flamethrower",
         "Solar Beam",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3994,9 +3994,9 @@
             "Iron Tail",
             "Flamethrower",
             "Solar Beam",
-            "Frustration"
+            "Toxic"
           ],
-          "score": 183.3
+          "score": 189.0
         },
         {
           "moves": [
@@ -4014,7 +4014,7 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 66.2
         },
         "Nidoqueen_Lv44": {
@@ -4040,7 +4040,7 @@
       "score": 172.1,
       "best_moveset": [
         "Brick Break",
-        "Frustration",
+        "Return",
         "Giga Drain",
         "Toxic"
       ],
@@ -4049,19 +4049,19 @@
           "moves": [
             "Brick Break",
             "Return",
-            "Giga Drain",
-            "Toxic"
-          ],
-          "score": 172.1
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Frustration",
             "Solar Beam",
             "Toxic"
           ],
           "score": 170.0
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Return",
+            "Giga Drain",
+            "Aerial Ace"
+          ],
+          "score": 164.0
         }
       ],
       "per_boss_mon": {
@@ -4070,7 +4070,7 @@
           "score": 127.0
         },
         "Dugtrio_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 45.1
         },
         "Nidoqueen_Lv44": {
@@ -4106,7 +4106,7 @@
             "Iron Tail",
             "Dig",
             "Giga Drain",
-            "Frustration"
+            "Return"
           ],
           "score": 161.5
         },
@@ -4115,9 +4115,9 @@
             "Iron Tail",
             "Dig",
             "Giga Drain",
-            "Return"
+            "Spit Up"
           ],
-          "score": 161.5
+          "score": 160.8
         }
       ],
       "per_boss_mon": {
@@ -4218,7 +4218,7 @@
             "Iron Tail",
             "Dig",
             "Fire Blast",
-            "Frustration"
+            "Return"
           ],
           "score": 142.5
         },
@@ -4226,8 +4226,8 @@
           "moves": [
             "Iron Tail",
             "Flamethrower",
-            "Toxic",
-            "Frustration"
+            "Dig",
+            "Toxic"
           ],
           "score": 131.0
         }
@@ -4395,7 +4395,7 @@
             "Flamethrower",
             "Iron Tail",
             "Toxic",
-            "Frustration"
+            "Return"
           ],
           "score": 116.8
         }
@@ -4488,7 +4488,7 @@
       "score": 127.0,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Toxic",
         "Aerial Ace"
       ],
@@ -4496,7 +4496,7 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
+            "Tri Attack",
             "Toxic",
             "Aerial Ace"
           ],
@@ -4505,8 +4505,8 @@
         {
           "moves": [
             "Earthquake",
-            "Tri Attack",
             "Toxic",
+            "Secret Power",
             "Aerial Ace"
           ],
           "score": 127.0
@@ -4595,13 +4595,69 @@
       "tier": "F"
     },
     {
+      "species": "Electabuzz",
+      "evolved": "Electabuzz",
+      "score": 116.5,
+      "best_moveset": [
+        "Psychic",
+        "Thunderbolt",
+        "Brick Break",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Thunderbolt",
+            "Brick Break",
+            "Iron Tail"
+          ],
+          "score": 96.6
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Brick Break",
+            "Iron Tail",
+            "Thunder Punch"
+          ],
+          "score": 96.6
+        }
+      ],
+      "per_boss_mon": {
+        "Rhyhorn_Lv45": {
+          "best_move": "Psychic",
+          "score": 116.5
+        },
+        "Dugtrio_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Nidoqueen_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Nidoking_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Rhyhorn_Lv50": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Power Plant",
+      "tier": "F"
+    },
+    {
       "species": "Onix",
       "evolved": "Onix",
       "score": 108.1,
       "best_moveset": [
         "Dig",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -4610,15 +4666,15 @@
             "Dig",
             "Iron Tail",
             "Return",
-            "Screech"
+            "Toxic"
           ],
-          "score": 108.1
+          "score": 93.1
         },
         {
           "moves": [
             "Dig",
             "Iron Tail",
-            "Frustration",
+            "Strength",
             "Toxic"
           ],
           "score": 93.1
@@ -4656,19 +4712,19 @@
       "score": 101.9,
       "best_moveset": [
         "Iron Tail",
-        "Toxic",
+        "Dig",
         "Flamethrower",
-        "Frustration"
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Iron Tail",
-            "Dig",
-            "Fire Blast",
-            "Frustration"
+            "Toxic",
+            "Flamethrower",
+            "Return"
           ],
-          "score": 86.7
+          "score": 101.9
         },
         {
           "moves": [
@@ -4763,67 +4819,11 @@
       "tier": "F"
     },
     {
-      "species": "Electabuzz",
-      "evolved": "Electabuzz",
-      "score": 96.6,
-      "best_moveset": [
-        "Psychic",
-        "Thunderbolt",
-        "Brick Break",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Brick Break",
-            "Iron Tail",
-            "Thunder Punch"
-          ],
-          "score": 96.6
-        },
-        {
-          "moves": [
-            "Psychic",
-            "Thunderbolt",
-            "Brick Break",
-            "Frustration"
-          ],
-          "score": 96.6
-        }
-      ],
-      "per_boss_mon": {
-        "Rhyhorn_Lv45": {
-          "best_move": "Psychic",
-          "score": 96.6
-        },
-        "Dugtrio_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Nidoqueen_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Nidoking_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Rhyhorn_Lv50": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Power Plant",
-      "tier": "F"
-    },
-    {
       "species": "Eevee",
       "evolved": "Eevee",
       "score": 86.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Dig",
         "Toxic"
@@ -4833,19 +4833,19 @@
           "moves": [
             "Return",
             "Iron Tail",
-            "Dig",
-            "Toxic"
+            "Toxic",
+            "Shadow Ball"
           ],
           "score": 86.5
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Iron Tail",
-            "Toxic",
-            "Shadow Ball"
+            "Dig",
+            "Bite"
           ],
-          "score": 86.5
+          "score": 54.7
         }
       ],
       "per_boss_mon": {
@@ -4875,31 +4875,87 @@
       "tier": "F"
     },
     {
-      "species": "Growlithe",
-      "evolved": "Growlithe",
-      "score": 58.0,
+      "species": "Vulpix",
+      "evolved": "Vulpix",
+      "score": 59.2,
       "best_moveset": [
         "Flamethrower",
         "Iron Tail",
-        "Toxic",
-        "Frustration"
+        "Dig",
+        "Will-O-Wisp"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Flamethrower",
             "Iron Tail",
-            "Fire Blast",
-            "Dig"
+            "Dig",
+            "Toxic"
           ],
-          "score": 45.9
+          "score": 35.3
         },
         {
           "moves": [
+            "Flamethrower",
+            "Iron Tail",
+            "Toxic",
+            "Return"
+          ],
+          "score": 35.3
+        }
+      ],
+      "per_boss_mon": {
+        "Rhyhorn_Lv45": {
+          "best_move": "Flamethrower",
+          "score": 59.2
+        },
+        "Dugtrio_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Nidoqueen_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Nidoking_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Rhyhorn_Lv50": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 7",
+      "tier": "F"
+    },
+    {
+      "species": "Growlithe",
+      "evolved": "Growlithe",
+      "score": 58.0,
+      "best_moveset": [
+        "Flamethrower",
+        "Iron Tail",
+        "Dig",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Flamethrower",
+            "Iron Tail",
+            "Toxic",
+            "Return"
+          ],
+          "score": 58.0
+        },
+        {
+          "moves": [
+            "Flamethrower",
             "Iron Tail",
             "Fire Blast",
-            "Dig",
-            "Frustration"
+            "Dig"
           ],
           "score": 45.9
         }
@@ -4946,7 +5002,7 @@
             "Brick Break",
             "Thunderbolt",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 47.2
         },
@@ -4955,7 +5011,7 @@
             "Brick Break",
             "Thunderbolt",
             "Iron Tail",
-            "Return"
+            "Thunder Wave"
           ],
           "score": 47.2
         }
@@ -4987,62 +5043,6 @@
       "tier": "F"
     },
     {
-      "species": "Vulpix",
-      "evolved": "Vulpix",
-      "score": 35.3,
-      "best_moveset": [
-        "Flamethrower",
-        "Iron Tail",
-        "Toxic",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Iron Tail",
-            "Dig"
-          ],
-          "score": 25.8
-        },
-        {
-          "moves": [
-            "Flamethrower",
-            "Fire Blast",
-            "Iron Tail",
-            "Frustration"
-          ],
-          "score": 25.8
-        }
-      ],
-      "per_boss_mon": {
-        "Rhyhorn_Lv45": {
-          "best_move": "Flamethrower",
-          "score": 35.3
-        },
-        "Dugtrio_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Nidoqueen_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Nidoking_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Rhyhorn_Lv50": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 7",
-      "tier": "F"
-    },
-    {
       "species": "Voltorb",
       "evolved": "Electrode",
       "score": 34.5,
@@ -5050,18 +5050,9 @@
         "Thunderbolt",
         "Thunder",
         "Toxic",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Toxic",
-            "Return"
-          ],
-          "score": 34.5
-        },
         {
           "moves": [
             "Thunderbolt",
@@ -5070,11 +5061,20 @@
             "Screech"
           ],
           "score": 23.0
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Light Screen",
+            "Toxic"
+          ],
+          "score": 23.0
         }
       ],
       "per_boss_mon": {
         "Rhyhorn_Lv45": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 34.5
         },
         "Dugtrio_Lv42": {
@@ -5170,7 +5170,7 @@
             "Brick Break",
             "Iron Tail",
             "Thunderbolt",
-            "Frustration"
+            "Return"
           ],
           "score": 14.8
         },
@@ -5179,7 +5179,7 @@
             "Brick Break",
             "Iron Tail",
             "Thunderbolt",
-            "Return"
+            "Thunder Wave"
           ],
           "score": 14.8
         }
@@ -5262,6 +5262,48 @@
     },
     {
       "species": [
+        "Bulbasaur",
+        "Psyduck"
+      ],
+      "evolved": [
+        "Venusaur",
+        "Golduck"
+      ],
+      "core_score": 616.0,
+      "combined_coverage": 608.0,
+      "switch_safety": 8,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Bulbasaur",
+        "Horsea"
+      ],
+      "evolved": [
+        "Venusaur",
+        "Seadra"
+      ],
+      "core_score": 616.0,
+      "combined_coverage": 608.0,
+      "switch_safety": 8,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Bulbasaur",
+        "Lapras"
+      ],
+      "evolved": [
+        "Venusaur",
+        "Lapras"
+      ],
+      "core_score": 616.0,
+      "combined_coverage": 608.0,
+      "switch_safety": 8,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
         "Exeggcute",
         "Psyduck"
       ],
@@ -5310,48 +5352,6 @@
       "evolved": [
         "Exeggutor",
         "Golduck"
-      ],
-      "core_score": 616.0,
-      "combined_coverage": 608.0,
-      "switch_safety": 8,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Exeggutor",
-        "Horsea"
-      ],
-      "evolved": [
-        "Exeggutor",
-        "Seadra"
-      ],
-      "core_score": 616.0,
-      "combined_coverage": 608.0,
-      "switch_safety": 8,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Exeggutor",
-        "Lapras"
-      ],
-      "evolved": [
-        "Exeggutor",
-        "Lapras"
-      ],
-      "core_score": 616.0,
-      "combined_coverage": 608.0,
-      "switch_safety": 8,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Psyduck",
-        "Paras"
-      ],
-      "evolved": [
-        "Golduck",
-        "Parasect"
       ],
       "core_score": 616.0,
       "combined_coverage": 608.0,
@@ -5492,17 +5492,6 @@
         "Champion": 18.0
       }
     },
-    "Rhyhorn": {
-      "total": 65.0,
-      "bosses": {
-        "Rival - Route 22 Rematch": 18.0,
-        "Lorelei": -4.0,
-        "Bruno": -3.0,
-        "Agatha": 23.0,
-        "Lance": 13.0,
-        "Champion": 18.0
-      }
-    },
     "Golem": {
       "total": 65.0,
       "bosses": {
@@ -5515,6 +5504,17 @@
       }
     },
     "Onix": {
+      "total": 65.0,
+      "bosses": {
+        "Rival - Route 22 Rematch": 18.0,
+        "Lorelei": -4.0,
+        "Bruno": -3.0,
+        "Agatha": 23.0,
+        "Lance": 13.0,
+        "Champion": 18.0
+      }
+    },
+    "Rhyhorn": {
       "total": 65.0,
       "bosses": {
         "Rival - Route 22 Rematch": 18.0,
@@ -5547,25 +5547,14 @@
         "Champion": 14.0
       }
     },
-    "Tentacruel": {
+    "Dewgong": {
       "total": 55.5,
       "bosses": {
-        "Rival - Route 22 Rematch": 16.0,
-        "Lorelei": 4.5,
-        "Bruno": 5.5,
-        "Agatha": 5.5,
-        "Lance": 4.0,
-        "Champion": 20.0
-      }
-    },
-    "Tentacool": {
-      "total": 55.5,
-      "bosses": {
-        "Rival - Route 22 Rematch": 16.0,
-        "Lorelei": 4.5,
-        "Bruno": 5.5,
-        "Agatha": 5.5,
-        "Lance": 4.0,
+        "Rival - Route 22 Rematch": 20.0,
+        "Lorelei": 5.0,
+        "Bruno": -5.0,
+        "Agatha": 3.0,
+        "Lance": 12.5,
         "Champion": 20.0
       }
     },
@@ -5591,40 +5580,29 @@
         "Champion": 20.0
       }
     },
-    "Dewgong": {
+    "Tentacool": {
       "total": 55.5,
       "bosses": {
-        "Rival - Route 22 Rematch": 20.0,
-        "Lorelei": 5.0,
-        "Bruno": -5.0,
-        "Agatha": 3.0,
-        "Lance": 12.5,
+        "Rival - Route 22 Rematch": 16.0,
+        "Lorelei": 4.5,
+        "Bruno": 5.5,
+        "Agatha": 5.5,
+        "Lance": 4.0,
         "Champion": 20.0
       }
     },
-    "Voltorb": {
-      "total": 47.0,
+    "Tentacruel": {
+      "total": 55.5,
       "bosses": {
-        "Rival - Route 22 Rematch": 15.0,
-        "Lorelei": 13.5,
-        "Bruno": -8.0,
-        "Agatha": 4.0,
-        "Lance": 7.5,
-        "Champion": 15.0
+        "Rival - Route 22 Rematch": 16.0,
+        "Lorelei": 4.5,
+        "Bruno": 5.5,
+        "Agatha": 5.5,
+        "Lance": 4.0,
+        "Champion": 20.0
       }
     },
     "Electabuzz": {
-      "total": 47.0,
-      "bosses": {
-        "Rival - Route 22 Rematch": 15.0,
-        "Lorelei": 13.5,
-        "Bruno": -8.0,
-        "Agatha": 4.0,
-        "Lance": 7.5,
-        "Champion": 15.0
-      }
-    },
-    "Raichu": {
       "total": 47.0,
       "bosses": {
         "Rival - Route 22 Rematch": 15.0,
@@ -5646,17 +5624,6 @@
         "Champion": 15.0
       }
     },
-    "Pikachu": {
-      "total": 47.0,
-      "bosses": {
-        "Rival - Route 22 Rematch": 15.0,
-        "Lorelei": 13.5,
-        "Bruno": -8.0,
-        "Agatha": 4.0,
-        "Lance": 7.5,
-        "Champion": 15.0
-      }
-    },
     "Jolteon": {
       "total": 47.0,
       "bosses": {
@@ -5668,7 +5635,40 @@
         "Champion": 15.0
       }
     },
-    "Gengar": {
+    "Pikachu": {
+      "total": 47.0,
+      "bosses": {
+        "Rival - Route 22 Rematch": 15.0,
+        "Lorelei": 13.5,
+        "Bruno": -8.0,
+        "Agatha": 4.0,
+        "Lance": 7.5,
+        "Champion": 15.0
+      }
+    },
+    "Raichu": {
+      "total": 47.0,
+      "bosses": {
+        "Rival - Route 22 Rematch": 15.0,
+        "Lorelei": 13.5,
+        "Bruno": -8.0,
+        "Agatha": 4.0,
+        "Lance": 7.5,
+        "Champion": 15.0
+      }
+    },
+    "Voltorb": {
+      "total": 47.0,
+      "bosses": {
+        "Rival - Route 22 Rematch": 15.0,
+        "Lorelei": 13.5,
+        "Bruno": -8.0,
+        "Agatha": 4.0,
+        "Lance": 7.5,
+        "Champion": 15.0
+      }
+    },
+    "Gastly": {
       "total": 38.0,
       "bosses": {
         "Rival - Route 22 Rematch": 11.0,
@@ -5679,7 +5679,7 @@
         "Champion": 9.0
       }
     },
-    "Gastly": {
+    "Gengar": {
       "total": 38.0,
       "bosses": {
         "Rival - Route 22 Rematch": 11.0,

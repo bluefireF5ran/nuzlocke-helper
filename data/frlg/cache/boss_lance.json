@@ -5,29 +5,29 @@
     {
       "species": "Snorlax",
       "evolved": "Snorlax",
-      "score": 748.1,
+      "score": 856.0,
       "best_moveset": [
-        "Yawn",
-        "Frustration",
+        "Ice Beam",
+        "Return",
         "Thunderbolt",
-        "Earthquake"
+        "Yawn"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Beam",
-            "Frustration",
+            "Yawn",
+            "Return",
             "Thunderbolt",
             "Earthquake"
           ],
-          "score": 554.7
+          "score": 748.1
         },
         {
           "moves": [
             "Ice Beam",
-            "Frustration",
             "Return",
-            "Thunderbolt"
+            "Thunderbolt",
+            "Earthquake"
           ],
           "score": 554.7
         }
@@ -38,20 +38,20 @@
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 146.0
         },
         "Dragonair #2_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 146.0
         },
         "Aerodactyl_Lv58": {
-          "best_move": "Thunderbolt",
+          "best_move": "Ice Beam",
           "score": 178.0
         },
         "Dragonite_Lv60": {
-          "best_move": "Frustration",
-          "score": 89.1
+          "best_move": "Ice Beam",
+          "score": 197.0
         }
       },
       "variants_tested": 6,
@@ -115,12 +115,68 @@
       "tier": "S"
     },
     {
+      "species": "Bulbasaur",
+      "evolved": "Venusaur",
+      "score": 558.7,
+      "best_moveset": [
+        "Giga Drain",
+        "Leech Seed",
+        "Return",
+        "Sleep Powder"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Giga Drain",
+            "Leech Seed",
+            "Return",
+            "Earthquake"
+          ],
+          "score": 374.5
+        },
+        {
+          "moves": [
+            "Solar Beam",
+            "Leech Seed",
+            "Return",
+            "Earthquake"
+          ],
+          "score": 374.5
+        }
+      ],
+      "per_boss_mon": {
+        "Gyarados_Lv56": {
+          "best_move": "Giga Drain",
+          "score": 189.0
+        },
+        "Dragonair_Lv54": {
+          "best_move": "Return",
+          "score": 146.0
+        },
+        "Dragonair #2_Lv54": {
+          "best_move": "Return",
+          "score": 146.0
+        },
+        "Aerodactyl_Lv58": {
+          "best_move": "Giga Drain",
+          "score": 77.7
+        },
+        "Dragonite_Lv60": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "S"
+    },
+    {
       "species": "Articuno",
       "evolved": "Articuno",
       "score": 557.4,
       "best_moveset": [
         "Ice Beam",
-        "Frustration",
+        "Return",
         "Water Pulse",
         "Reflect"
       ],
@@ -129,7 +185,7 @@
           "moves": [
             "Ice Beam",
             "Blizzard",
-            "Frustration",
+            "Return",
             "Reflect"
           ],
           "score": 557.4
@@ -138,7 +194,7 @@
           "moves": [
             "Ice Beam",
             "Blizzard",
-            "Return",
+            "Water Pulse",
             "Reflect"
           ],
           "score": 557.4
@@ -176,24 +232,24 @@
       "score": 512.2,
       "best_moveset": [
         "Psychic",
-        "Solar Beam",
-        "Light Screen",
-        "Leech Seed"
+        "Giga Drain",
+        "Leech Seed",
+        "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psychic",
-            "Giga Drain",
-            "Light Screen",
-            "Leech Seed"
+            "Solar Beam",
+            "Leech Seed",
+            "Light Screen"
           ],
           "score": 512.2
         },
         {
           "moves": [
             "Psychic",
-            "Solar Beam",
+            "Giga Drain",
             "Light Screen",
             "Reflect"
           ],
@@ -224,6 +280,62 @@
       },
       "variants_tested": 5,
       "first_route": "Safari Zone (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Clefable",
+      "evolved": "Clefable",
+      "score": 481.0,
+      "best_moveset": [
+        "Ice Beam",
+        "Blizzard",
+        "Thunderbolt",
+        "Calm Mind"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Return",
+            "Flamethrower"
+          ],
+          "score": 446.3
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Blizzard",
+            "Thunderbolt",
+            "Return"
+          ],
+          "score": 446.3
+        }
+      ],
+      "per_boss_mon": {
+        "Gyarados_Lv56": {
+          "best_move": "Thunderbolt",
+          "score": 189.0
+        },
+        "Dragonair_Lv54": {
+          "best_move": "Ice Beam",
+          "score": 146.0
+        },
+        "Dragonair #2_Lv54": {
+          "best_move": "Ice Beam",
+          "score": 146.0
+        },
+        "Aerodactyl_Lv58": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonite_Lv60": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Mt. Moon (stone)",
       "tier": "S"
     },
     {
@@ -401,7 +513,7 @@
       "best_moveset": [
         "Sludge Bomb",
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -410,16 +522,16 @@
             "Sludge Bomb",
             "Thunderbolt",
             "Return",
-            "Toxic"
+            "Rock Tomb"
           ],
-          "score": 477.2
+          "score": 445.4
         },
         {
           "moves": [
             "Sludge Bomb",
             "Thunderbolt",
-            "Frustration",
-            "Rock Tomb"
+            "Return",
+            "Brick Break"
           ],
           "score": 445.4
         }
@@ -448,118 +560,6 @@
       },
       "variants_tested": 5,
       "first_route": "Pokemon Mansion",
-      "tier": "S"
-    },
-    {
-      "species": "Bulbasaur",
-      "evolved": "Venusaur",
-      "score": 465.0,
-      "best_moveset": [
-        "Solar Beam",
-        "Leech Seed",
-        "Frustration",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Solar Beam",
-            "Leech Seed",
-            "Frustration",
-            "Earthquake"
-          ],
-          "score": 374.5
-        },
-        {
-          "moves": [
-            "Solar Beam",
-            "Leech Seed",
-            "Return",
-            "Earthquake"
-          ],
-          "score": 374.5
-        }
-      ],
-      "per_boss_mon": {
-        "Gyarados_Lv56": {
-          "best_move": "Frustration",
-          "score": 189.0
-        },
-        "Dragonair_Lv54": {
-          "best_move": "Frustration",
-          "score": 146.0
-        },
-        "Dragonair #2_Lv54": {
-          "best_move": "Frustration",
-          "score": 130.0
-        },
-        "Aerodactyl_Lv58": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Dragonite_Lv60": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "S"
-    },
-    {
-      "species": "Clefable",
-      "evolved": "Clefable",
-      "score": 446.3,
-      "best_moveset": [
-        "Ice Beam",
-        "Thunderbolt",
-        "Frustration",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Thunderbolt",
-            "Frustration"
-          ],
-          "score": 446.3
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Thunderbolt",
-            "Return"
-          ],
-          "score": 446.3
-        }
-      ],
-      "per_boss_mon": {
-        "Gyarados_Lv56": {
-          "best_move": "Thunderbolt",
-          "score": 189.0
-        },
-        "Dragonair_Lv54": {
-          "best_move": "Ice Beam",
-          "score": 146.0
-        },
-        "Dragonair #2_Lv54": {
-          "best_move": "Ice Beam",
-          "score": 111.3
-        },
-        "Aerodactyl_Lv58": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Dragonite_Lv60": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Moon (stone)",
       "tier": "S"
     },
     {
@@ -619,6 +619,62 @@
       "tier": "S"
     },
     {
+      "species": "Magikarp",
+      "evolved": "Gyarados",
+      "score": 389.5,
+      "best_moveset": [
+        "Ice Beam",
+        "Surf",
+        "Thunderbolt",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Dragon Dance",
+            "Thunderbolt"
+          ],
+          "score": 367.1
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Dragon Dance",
+            "Return"
+          ],
+          "score": 330.1
+        }
+      ],
+      "per_boss_mon": {
+        "Gyarados_Lv56": {
+          "best_move": "Thunderbolt",
+          "score": 189.0
+        },
+        "Dragonair_Lv54": {
+          "best_move": "Return",
+          "score": 146.0
+        },
+        "Dragonair #2_Lv54": {
+          "best_move": "Return",
+          "score": 54.5
+        },
+        "Aerodactyl_Lv58": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonite_Lv60": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 4 Pokemon Center (500) (gift)",
+      "tier": "S"
+    },
+    {
       "species": "Nidoking",
       "evolved": "Nidoking",
       "score": 386.9,
@@ -672,7 +728,7 @@
       },
       "variants_tested": 6,
       "first_route": "Route 3 (stone)",
-      "tier": "S"
+      "tier": "A"
     },
     {
       "species": "Machamp",
@@ -680,7 +736,7 @@
       "score": 379.9,
       "best_moveset": [
         "Cross Chop",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Bulk Up"
       ],
@@ -688,7 +744,7 @@
         {
           "moves": [
             "Brick Break",
-            "Frustration",
+            "Return",
             "Earthquake",
             "Bulk Up"
           ],
@@ -698,15 +754,15 @@
           "moves": [
             "Brick Break",
             "Return",
-            "Earthquake",
-            "Bulk Up"
+            "Bulk Up",
+            "Rock Tomb"
           ],
           "score": 364.6
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
@@ -791,42 +847,42 @@
       "evolved": "Parasect",
       "score": 373.2,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Spore",
-        "Toxic"
+        "Toxic",
+        "Aerial Ace"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
+            "Spore",
+            "Toxic",
+            "Giga Drain"
+          ],
+          "score": 373.2
+        },
+        {
+          "moves": [
+            "Return",
             "Spore",
             "Toxic",
             "Stun Spore"
           ],
           "score": 337.6
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Spore",
-            "Aerial Ace"
-          ],
-          "score": 215.9
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 146.0
         },
         "Dragonair #2_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 38.2
         },
         "Aerodactyl_Lv58": {
@@ -840,62 +896,6 @@
       },
       "variants_tested": 5,
       "first_route": "Mt. Moon",
-      "tier": "A"
-    },
-    {
-      "species": "Magikarp",
-      "evolved": "Gyarados",
-      "score": 367.1,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Dragon Dance",
-        "Thunderbolt"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Dragon Dance",
-            "Frustration"
-          ],
-          "score": 330.1
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Dragon Dance",
-            "Return"
-          ],
-          "score": 330.1
-        }
-      ],
-      "per_boss_mon": {
-        "Gyarados_Lv56": {
-          "best_move": "Thunderbolt",
-          "score": 189.0
-        },
-        "Dragonair_Lv54": {
-          "best_move": "Ice Beam",
-          "score": 146.0
-        },
-        "Dragonair #2_Lv54": {
-          "best_move": "Ice Beam",
-          "score": 32.1
-        },
-        "Aerodactyl_Lv58": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Dragonite_Lv60": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 4 Pokemon Center (500) (gift)",
       "tier": "A"
     },
     {
@@ -1017,19 +1017,10 @@
       "best_moveset": [
         "Rock Throw",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Rock Throw",
-            "Earthquake",
-            "Return",
-            "Toxic"
-          ],
-          "score": 346.7
-        },
         {
           "moves": [
             "Rock Throw",
@@ -1038,6 +1029,15 @@
             "Toxic"
           ],
           "score": 346.7
+        },
+        {
+          "moves": [
+            "Rock Throw",
+            "Earthquake",
+            "Return",
+            "Brick Break"
+          ],
+          "score": 344.4
         }
       ],
       "per_boss_mon": {
@@ -1062,7 +1062,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Mt. Moon (trade)",
       "tier": "A"
     },
@@ -1072,8 +1072,8 @@
       "score": 346.1,
       "best_moveset": [
         "Ice Beam",
+        "Blizzard",
         "Thunderbolt",
-        "Frustration",
         "Toxic"
       ],
       "alt_movesets": [
@@ -1081,17 +1081,17 @@
           "moves": [
             "Ice Beam",
             "Thunderbolt",
-            "Frustration",
-            "Psychic"
+            "Return",
+            "Toxic"
           ],
-          "score": 343.8
+          "score": 346.1
         },
         {
           "moves": [
             "Ice Beam",
-            "Blizzard",
             "Thunderbolt",
-            "Frustration"
+            "Return",
+            "Psychic"
           ],
           "score": 343.8
         }
@@ -1239,7 +1239,7 @@
       "evolved": "Kangaskhan",
       "score": 336.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Toxic",
         "Iron Tail",
         "Earthquake"
@@ -1247,7 +1247,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Ice Beam",
             "Iron Tail",
             "Earthquake"
@@ -1256,25 +1256,25 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Ice Beam",
-            "Iron Tail"
+            "Iron Tail",
+            "Rock Tomb"
           ],
           "score": 335.3
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 146.0
         },
         "Dragonair #2_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 1.0
         },
         "Aerodactyl_Lv58": {
@@ -1298,7 +1298,7 @@
         "Ancient Power",
         "Toxic",
         "Iron Tail",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1306,7 +1306,7 @@
             "Ancient Power",
             "Dragon Claw",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 329.6
         },
@@ -1314,8 +1314,8 @@
           "moves": [
             "Ancient Power",
             "Dragon Claw",
-            "Iron Tail",
-            "Return"
+            "Return",
+            "Earthquake"
           ],
           "score": 329.6
         }
@@ -1326,7 +1326,7 @@
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 146.0
         },
         "Dragonair #2_Lv54": {
@@ -1361,7 +1361,7 @@
           "moves": [
             "Ice Beam",
             "Surf",
-            "Frustration",
+            "Return",
             "Toxic"
           ],
           "score": 335.0
@@ -1370,7 +1370,7 @@
           "moves": [
             "Ice Beam",
             "Surf",
-            "Frustration",
+            "Return",
             "Signal Beam"
           ],
           "score": 201.6
@@ -1418,7 +1418,7 @@
             "Thunderbolt",
             "Thunder",
             "Toxic",
-            "Frustration"
+            "Return"
           ],
           "score": 299.5
         },
@@ -1426,10 +1426,10 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Toxic",
+            "Light Screen",
             "Return"
           ],
-          "score": 299.5
+          "score": 286.3
         }
       ],
       "per_boss_mon": {
@@ -1530,7 +1530,7 @@
             "Ancient Power",
             "Ice Beam",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 307.0
         },
@@ -1539,7 +1539,7 @@
             "Ancient Power",
             "Ice Beam",
             "Surf",
-            "Return"
+            "Brick Break"
           ],
           "score": 307.0
         }
@@ -1576,7 +1576,7 @@
       "score": 335.0,
       "best_moveset": [
         "Swords Dance",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Bulk Up"
       ],
@@ -1584,7 +1584,7 @@
         {
           "moves": [
             "Swords Dance",
-            "Frustration",
+            "Return",
             "Earthquake",
             "Rock Tomb"
           ],
@@ -1595,18 +1595,18 @@
             "Swords Dance",
             "Return",
             "Earthquake",
-            "Rock Tomb"
+            "Brick Break"
           ],
           "score": 335.0
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 146.0
         },
         "Dragonair #2_Lv54": {
@@ -1634,7 +1634,7 @@
         "Bulk Up",
         "Surf",
         "Brick Break",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1642,7 +1642,7 @@
             "Ice Beam",
             "Surf",
             "Brick Break",
-            "Frustration"
+            "Return"
           ],
           "score": 221.5
         },
@@ -1658,7 +1658,7 @@
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
@@ -1689,7 +1689,7 @@
       "best_moveset": [
         "Light Screen",
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Flamethrower"
       ],
       "alt_movesets": [
@@ -1697,7 +1697,7 @@
           "moves": [
             "Ice Beam",
             "Thunderbolt",
-            "Frustration",
+            "Return",
             "Flamethrower"
           ],
           "score": 332.8
@@ -1707,7 +1707,7 @@
             "Ice Beam",
             "Blizzard",
             "Thunderbolt",
-            "Frustration"
+            "Return"
           ],
           "score": 332.8
         }
@@ -1718,7 +1718,7 @@
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 146.0
         },
         "Dragonair #2_Lv54": {
@@ -1746,7 +1746,7 @@
         "Toxic",
         "Thunderbolt",
         "Surf",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1754,7 +1754,7 @@
             "Ice Beam",
             "Thunderbolt",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 314.6
         },
@@ -1774,7 +1774,7 @@
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 143.7
         },
         "Dragonair #2_Lv54": {
@@ -1799,7 +1799,7 @@
       "evolved": "Tauros",
       "score": 331.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Toxic",
         "Iron Tail",
         "Earthquake"
@@ -1807,7 +1807,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Ice Beam",
             "Iron Tail",
             "Earthquake"
@@ -1816,21 +1816,21 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Ice Beam",
-            "Iron Tail"
+            "Iron Tail",
+            "Rock Tomb"
           ],
           "score": 301.2
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 142.2
         },
         "Dragonair #2_Lv54": {
@@ -1969,7 +1969,7 @@
       "best_moveset": [
         "Thunderbolt",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Thunder Wave"
       ],
       "alt_movesets": [
@@ -1977,7 +1977,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
+            "Return",
             "Thunder Wave"
           ],
           "score": 324.3
@@ -1987,7 +1987,7 @@
             "Thunderbolt",
             "Thunder",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 290.5
         }
@@ -1998,7 +1998,7 @@
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 135.3
         },
         "Dragonair #2_Lv54": {
@@ -2026,7 +2026,7 @@
         "Thunderbolt",
         "Iron Tail",
         "Light Screen",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2034,7 +2034,7 @@
             "Thunderbolt",
             "Iron Tail",
             "Psychic",
-            "Frustration"
+            "Return"
           ],
           "score": 299.3
         },
@@ -2043,7 +2043,7 @@
             "Thunderbolt",
             "Thunder",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 299.3
         }
@@ -2054,7 +2054,7 @@
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 133.8
         },
         "Dragonair #2_Lv54": {
@@ -2080,28 +2080,28 @@
       "score": 315.5,
       "best_moveset": [
         "Petal Dance",
-        "Toxic",
         "Sleep Powder",
-        "Frustration"
+        "Toxic",
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Petal Dance",
             "Toxic",
-            "Sleep Powder",
-            "Return"
+            "Return",
+            "Stun Spore"
           ],
-          "score": 315.5
+          "score": 290.8
         },
         {
           "moves": [
             "Petal Dance",
             "Toxic",
-            "Frustration",
-            "Stun Spore"
+            "Return",
+            "Poison Powder"
           ],
-          "score": 290.8
+          "score": 249.4
         }
       ],
       "per_boss_mon": {
@@ -2110,7 +2110,7 @@
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 126.5
         },
         "Dragonair #2_Lv54": {
@@ -2137,7 +2137,7 @@
       "best_moveset": [
         "Overheat",
         "Toxic",
-        "Frustration",
+        "Return",
         "Wing Attack"
       ],
       "alt_movesets": [
@@ -2146,7 +2146,7 @@
             "Overheat",
             "Flamethrower",
             "Toxic",
-            "Frustration"
+            "Return"
           ],
           "score": 312.3
         },
@@ -2155,7 +2155,7 @@
             "Overheat",
             "Flamethrower",
             "Toxic",
-            "Return"
+            "Wing Attack"
           ],
           "score": 312.3
         }
@@ -2193,25 +2193,25 @@
       "best_moveset": [
         "Thunderbolt",
         "Sludge",
-        "Frustration",
+        "Return",
         "Flamethrower"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunderbolt",
+            "Thunder",
             "Sludge",
-            "Return",
-            "Flamethrower"
+            "Return"
           ],
           "score": 297.0
         },
         {
           "moves": [
             "Thunderbolt",
-            "Thunder",
             "Sludge",
-            "Frustration"
+            "Return",
+            "Shadow Ball"
           ],
           "score": 297.0
         }
@@ -2222,7 +2222,7 @@
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 108.0
         },
         "Dragonair #2_Lv54": {
@@ -2250,7 +2250,7 @@
         "Toxic",
         "Surf",
         "Iron Tail",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2258,7 +2258,7 @@
             "Ice Beam",
             "Surf",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 214.6
         },
@@ -2267,18 +2267,18 @@
             "Ice Beam",
             "Surf",
             "Hydro Pump",
-            "Frustration"
+            "Return"
           ],
           "score": 214.6
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 102.5
         },
         "Dragonair #2_Lv54": {
@@ -2304,24 +2304,24 @@
       "score": 290.9,
       "best_moveset": [
         "Psychic",
-        "Solar Beam",
-        "Light Screen",
-        "Leech Seed"
+        "Giga Drain",
+        "Leech Seed",
+        "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psychic",
-            "Giga Drain",
-            "Light Screen",
-            "Leech Seed"
+            "Solar Beam",
+            "Leech Seed",
+            "Light Screen"
           ],
           "score": 290.9
         },
         {
           "moves": [
             "Psychic",
-            "Solar Beam",
+            "Giga Drain",
             "Leech Seed",
             "Reflect"
           ],
@@ -2361,7 +2361,7 @@
       "best_moveset": [
         "Earthquake",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -2370,23 +2370,23 @@
             "Earthquake",
             "Iron Tail",
             "Return",
-            "Toxic"
+            "Rock Tomb"
           ],
-          "score": 287.5
+          "score": 234.9
         },
         {
           "moves": [
             "Earthquake",
             "Iron Tail",
-            "Frustration",
-            "Rock Tomb"
+            "Return",
+            "Brick Break"
           ],
           "score": 234.9
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
@@ -2417,7 +2417,7 @@
       "best_moveset": [
         "Overheat",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -2435,18 +2435,18 @@
             "Overheat",
             "Flamethrower",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 231.7
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 98.0
         },
         "Dragonair #2_Lv54": {
@@ -2467,98 +2467,42 @@
       "tier": "B"
     },
     {
-      "species": "Mankey",
-      "evolved": "Primeape",
-      "score": 283.6,
-      "best_moveset": [
-        "Brick Break",
-        "Thunderbolt",
-        "Iron Tail",
-        "Bulk Up"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Cross Chop",
-            "Iron Tail",
-            "Thrash"
-          ],
-          "score": 255.2
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Thunderbolt",
-            "Iron Tail",
-            "Thrash"
-          ],
-          "score": 252.1
-        }
-      ],
-      "per_boss_mon": {
-        "Gyarados_Lv56": {
-          "best_move": "Thunderbolt",
-          "score": 189.0
-        },
-        "Dragonair_Lv54": {
-          "best_move": "Brick Break",
-          "score": 94.6
-        },
-        "Dragonair #2_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Aerodactyl_Lv58": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Dragonite_Lv60": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 22",
-      "tier": "B"
-    },
-    {
       "species": "Victreebel",
       "evolved": "Victreebel",
       "score": 276.6,
       "best_moveset": [
-        "Frustration",
-        "Solar Beam",
-        "Toxic",
-        "Sleep Powder"
+        "Return",
+        "Giga Drain",
+        "Sleep Powder",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Solar Beam",
-            "Toxic"
+            "Giga Drain",
+            "Toxic",
+            "Acid"
           ],
           "score": 207.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Giga Drain",
-            "Toxic"
+            "Solar Beam",
+            "Toxic",
+            "Acid"
           ],
           "score": 207.2
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 87.6
         },
         "Dragonair #2_Lv54": {
@@ -2584,7 +2528,7 @@
       "score": 276.2,
       "best_moveset": [
         "Swords Dance",
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Steel Wing"
       ],
@@ -2593,28 +2537,28 @@
           "moves": [
             "Swords Dance",
             "Return",
-            "Wing Attack",
-            "Steel Wing"
+            "Steel Wing",
+            "Aerial Ace"
           ],
           "score": 276.2
         },
         {
           "moves": [
             "Swords Dance",
-            "Frustration",
+            "Wing Attack",
             "Steel Wing",
-            "Aerial Ace"
+            "Secret Power"
           ],
-          "score": 276.2
+          "score": 245.2
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 87.2
         },
         "Dragonair #2_Lv54": {
@@ -2640,7 +2584,7 @@
       "score": 275.5,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Toxic"
       ],
@@ -2648,7 +2592,7 @@
         {
           "moves": [
             "Thunderbolt",
-            "Frustration",
+            "Return",
             "Iron Tail",
             "Shadow Ball"
           ],
@@ -2657,8 +2601,8 @@
         {
           "moves": [
             "Thunderbolt",
-            "Frustration",
             "Return",
+            "Thunder",
             "Iron Tail"
           ],
           "score": 251.9
@@ -2670,7 +2614,7 @@
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 86.5
         },
         "Dragonair #2_Lv54": {
@@ -2696,7 +2640,7 @@
       "score": 269.5,
       "best_moveset": [
         "Cross Chop",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Bulk Up"
       ],
@@ -2704,7 +2648,7 @@
         {
           "moves": [
             "Brick Break",
-            "Frustration",
+            "Return",
             "Earthquake",
             "Bulk Up"
           ],
@@ -2714,15 +2658,15 @@
           "moves": [
             "Brick Break",
             "Return",
-            "Earthquake",
-            "Bulk Up"
+            "Bulk Up",
+            "Rock Tomb"
           ],
           "score": 264.7
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
@@ -2752,7 +2696,7 @@
       "score": 267.7,
       "best_moveset": [
         "Sky Uppercut",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Bulk Up"
       ],
@@ -2760,7 +2704,7 @@
         {
           "moves": [
             "Brick Break",
-            "Frustration",
+            "Return",
             "Earthquake",
             "Bulk Up"
           ],
@@ -2771,14 +2715,14 @@
             "Brick Break",
             "Return",
             "Earthquake",
-            "Bulk Up"
+            "Rock Tomb"
           ],
-          "score": 267.2
+          "score": 157.6
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
@@ -2817,7 +2761,7 @@
           "moves": [
             "Overheat",
             "Iron Tail",
-            "Frustration",
+            "Return",
             "Toxic"
           ],
           "score": 199.3
@@ -2826,10 +2770,10 @@
           "moves": [
             "Overheat",
             "Flamethrower",
-            "Iron Tail",
+            "Return",
             "Toxic"
           ],
-          "score": 189.1
+          "score": 199.3
         }
       ],
       "per_boss_mon": {
@@ -2859,11 +2803,123 @@
       "tier": "B"
     },
     {
+      "species": "Cubone",
+      "evolved": "Marowak",
+      "score": 263.7,
+      "best_moveset": [
+        "Toxic",
+        "Earthquake",
+        "Iron Tail",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Earthquake",
+            "Iron Tail",
+            "Return"
+          ],
+          "score": 182.6
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Earthquake",
+            "Iron Tail",
+            "Thrash"
+          ],
+          "score": 160.8
+        }
+      ],
+      "per_boss_mon": {
+        "Gyarados_Lv56": {
+          "best_move": "Return",
+          "score": 189.0
+        },
+        "Dragonair_Lv54": {
+          "best_move": "Earthquake",
+          "score": 74.7
+        },
+        "Dragonair #2_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Aerodactyl_Lv58": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonite_Lv60": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Pokemon Tower",
+      "tier": "B"
+    },
+    {
+      "species": "Nidoran F",
+      "evolved": "Nidorina",
+      "score": 262.6,
+      "best_moveset": [
+        "Ice Beam",
+        "Blizzard",
+        "Thunderbolt",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Toxic",
+            "Thunderbolt",
+            "Iron Tail",
+            "Return"
+          ],
+          "score": 242.9
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Iron Tail",
+            "Return"
+          ],
+          "score": 241.9
+        }
+      ],
+      "per_boss_mon": {
+        "Gyarados_Lv56": {
+          "best_move": "Thunderbolt",
+          "score": 189.0
+        },
+        "Dragonair_Lv54": {
+          "best_move": "Ice Beam",
+          "score": 73.6
+        },
+        "Dragonair #2_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Aerodactyl_Lv58": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonite_Lv60": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 3",
+      "tier": "B"
+    },
+    {
       "species": "Pidgey",
       "evolved": "Pidgeot",
       "score": 261.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Steel Wing",
         "Toxic"
@@ -2871,30 +2927,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Wing Attack",
+            "Steel Wing",
+            "Aerial Ace",
             "Toxic"
           ],
           "score": 261.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Wing Attack",
             "Steel Wing",
-            "Toxic"
+            "Feather Dance"
           ],
-          "score": 261.5
+          "score": 225.4
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 72.5
         },
         "Dragonair #2_Lv54": {
@@ -2912,7 +2968,7 @@
       },
       "variants_tested": 5,
       "first_route": "Route 1",
-      "tier": "B"
+      "tier": "C"
     },
     {
       "species": "Clefairy",
@@ -2929,7 +2985,7 @@
           "moves": [
             "Ice Beam",
             "Thunderbolt",
-            "Frustration",
+            "Return",
             "Flamethrower"
           ],
           "score": 226.0
@@ -2939,7 +2995,7 @@
             "Ice Beam",
             "Blizzard",
             "Thunderbolt",
-            "Frustration"
+            "Return"
           ],
           "score": 226.0
         }
@@ -3027,6 +3083,62 @@
       "tier": "C"
     },
     {
+      "species": "Mankey",
+      "evolved": "Primeape",
+      "score": 255.2,
+      "best_moveset": [
+        "Thunderbolt",
+        "Cross Chop",
+        "Iron Tail",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Cross Chop",
+            "Iron Tail",
+            "Thrash"
+          ],
+          "score": 255.2
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Thunderbolt",
+            "Iron Tail",
+            "Return"
+          ],
+          "score": 252.1
+        }
+      ],
+      "per_boss_mon": {
+        "Gyarados_Lv56": {
+          "best_move": "Thunderbolt",
+          "score": 189.0
+        },
+        "Dragonair_Lv54": {
+          "best_move": "Cross Chop",
+          "score": 66.2
+        },
+        "Dragonair #2_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Aerodactyl_Lv58": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonite_Lv60": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 22",
+      "tier": "C"
+    },
+    {
       "species": "Charmander",
       "evolved": "Charizard",
       "score": 255.0,
@@ -3087,7 +3199,7 @@
       "evolved": "Dodrio",
       "score": 249.4,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Drill Peck",
         "Steel Wing",
         "Toxic"
@@ -3095,9 +3207,9 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Drill Peck",
+            "Hyper Beam",
             "Toxic"
           ],
           "score": 249.4
@@ -3107,18 +3219,18 @@
             "Return",
             "Drill Peck",
             "Steel Wing",
-            "Toxic"
+            "Hyper Beam"
           ],
-          "score": 249.4
+          "score": 237.5
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 60.4
         },
         "Dragonair #2_Lv54": {
@@ -3139,68 +3251,12 @@
       "tier": "C"
     },
     {
-      "species": "Nidoran F",
-      "evolved": "Nidorina",
-      "score": 242.9,
-      "best_moveset": [
-        "Toxic",
-        "Thunderbolt",
-        "Iron Tail",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Iron Tail",
-            "Frustration"
-          ],
-          "score": 241.9
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Thunderbolt",
-            "Iron Tail"
-          ],
-          "score": 241.9
-        }
-      ],
-      "per_boss_mon": {
-        "Gyarados_Lv56": {
-          "best_move": "Thunderbolt",
-          "score": 189.0
-        },
-        "Dragonair_Lv54": {
-          "best_move": "Frustration",
-          "score": 53.9
-        },
-        "Dragonair #2_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Aerodactyl_Lv58": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Dragonite_Lv60": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 3",
-      "tier": "C"
-    },
-    {
       "species": "Krabby",
       "evolved": "Kingler",
       "score": 239.4,
       "best_moveset": [
         "Ice Beam",
-        "Frustration",
+        "Return",
         "Rock Tomb",
         "Toxic"
       ],
@@ -3209,7 +3265,7 @@
           "moves": [
             "Ice Beam",
             "Return",
-            "Rock Tomb",
+            "Surf",
             "Toxic"
           ],
           "score": 239.4
@@ -3217,20 +3273,20 @@
         {
           "moves": [
             "Ice Beam",
-            "Frustration",
-            "Surf",
-            "Toxic"
+            "Return",
+            "Rock Tomb",
+            "Surf"
           ],
-          "score": 239.4
+          "score": 220.3
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 50.4
         },
         "Dragonair #2_Lv54": {
@@ -3256,28 +3312,28 @@
       "score": 233.6,
       "best_moveset": [
         "Petal Dance",
-        "Toxic",
         "Sleep Powder",
-        "Frustration"
+        "Toxic",
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Petal Dance",
             "Toxic",
-            "Sleep Powder",
-            "Return"
+            "Return",
+            "Stun Spore"
           ],
-          "score": 233.6
+          "score": 190.1
         },
         {
           "moves": [
             "Petal Dance",
             "Toxic",
-            "Frustration",
-            "Stun Spore"
+            "Return",
+            "Poison Powder"
           ],
-          "score": 190.1
+          "score": 189.0
         }
       ],
       "per_boss_mon": {
@@ -3286,7 +3342,7 @@
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 44.6
         },
         "Dragonair #2_Lv54": {
@@ -3307,43 +3363,99 @@
       "tier": "C"
     },
     {
+      "species": "Nidoran M",
+      "evolved": "Nidorino",
+      "score": 230.0,
+      "best_moveset": [
+        "Ice Beam",
+        "Blizzard",
+        "Thunderbolt",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Toxic",
+            "Thunderbolt",
+            "Iron Tail",
+            "Return"
+          ],
+          "score": 221.8
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Iron Tail",
+            "Return"
+          ],
+          "score": 218.5
+        }
+      ],
+      "per_boss_mon": {
+        "Gyarados_Lv56": {
+          "best_move": "Thunderbolt",
+          "score": 189.0
+        },
+        "Dragonair_Lv54": {
+          "best_move": "Ice Beam",
+          "score": 41.0
+        },
+        "Dragonair #2_Lv54": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Aerodactyl_Lv58": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dragonite_Lv60": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 3",
+      "tier": "C"
+    },
+    {
       "species": "Tangela",
       "evolved": "Tangela",
-      "score": 227.8,
+      "score": 228.1,
       "best_moveset": [
-        "Solar Beam",
-        "Toxic",
+        "Giga Drain",
         "Sleep Powder",
+        "Toxic",
         "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Giga Drain",
-            "Toxic",
             "Sleep Powder",
-            "Frustration"
+            "Toxic",
+            "Return"
           ],
           "score": 222.3
         },
         {
           "moves": [
-            "Giga Drain",
-            "Toxic",
+            "Solar Beam",
             "Sleep Powder",
+            "Toxic",
             "Return"
           ],
-          "score": 222.3
+          "score": 221.9
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Solar Beam",
-          "score": 38.8
+          "best_move": "Giga Drain",
+          "score": 39.1
         },
         "Dragonair #2_Lv54": {
           "best_move": "",
@@ -3369,19 +3481,10 @@
       "best_moveset": [
         "Rock Throw",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Rock Throw",
-            "Earthquake",
-            "Return",
-            "Toxic"
-          ],
-          "score": 226.0
-        },
         {
           "moves": [
             "Rock Throw",
@@ -3390,6 +3493,15 @@
             "Toxic"
           ],
           "score": 226.0
+        },
+        {
+          "moves": [
+            "Rock Throw",
+            "Earthquake",
+            "Return",
+            "Brick Break"
+          ],
+          "score": 211.6
         }
       ],
       "per_boss_mon": {
@@ -3414,7 +3526,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Mt. Moon",
       "tier": "C"
     },
@@ -3424,7 +3536,7 @@
       "score": 225.0,
       "best_moveset": [
         "Toxic",
-        "Frustration",
+        "Return",
         "Thunderbolt",
         "Iron Tail"
       ],
@@ -3432,7 +3544,7 @@
         {
           "moves": [
             "Ice Beam",
-            "Frustration",
+            "Return",
             "Thunderbolt",
             "Iron Tail"
           ],
@@ -3443,7 +3555,7 @@
             "Ice Beam",
             "Return",
             "Thunderbolt",
-            "Iron Tail"
+            "Shadow Ball"
           ],
           "score": 216.2
         }
@@ -3454,7 +3566,7 @@
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 36.0
         },
         "Dragonair #2_Lv54": {
@@ -3480,20 +3592,11 @@
       "score": 225.0,
       "best_moveset": [
         "Psychic",
-        "Toxic",
         "Sleep Powder",
-        "Frustration"
+        "Toxic",
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Toxic",
-            "Frustration",
-            "Silver Wind"
-          ],
-          "score": 189.0
-        },
         {
           "moves": [
             "Psychic",
@@ -3502,6 +3605,15 @@
             "Silver Wind"
           ],
           "score": 189.0
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Return",
+            "Silver Wind",
+            "Stun Spore"
+          ],
+          "score": 138.0
         }
       ],
       "per_boss_mon": {
@@ -3531,123 +3643,11 @@
       "tier": "C"
     },
     {
-      "species": "Nidoran M",
-      "evolved": "Nidorino",
-      "score": 221.8,
-      "best_moveset": [
-        "Toxic",
-        "Thunderbolt",
-        "Iron Tail",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Iron Tail",
-            "Frustration"
-          ],
-          "score": 218.5
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Thunderbolt",
-            "Iron Tail"
-          ],
-          "score": 218.5
-        }
-      ],
-      "per_boss_mon": {
-        "Gyarados_Lv56": {
-          "best_move": "Thunderbolt",
-          "score": 189.0
-        },
-        "Dragonair_Lv54": {
-          "best_move": "Frustration",
-          "score": 32.8
-        },
-        "Dragonair #2_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Aerodactyl_Lv58": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Dragonite_Lv60": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 3",
-      "tier": "C"
-    },
-    {
-      "species": "Cubone",
-      "evolved": "Marowak",
-      "score": 220.0,
-      "best_moveset": [
-        "Ice Beam",
-        "Earthquake",
-        "Iron Tail",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Earthquake",
-            "Iron Tail",
-            "Frustration"
-          ],
-          "score": 182.6
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Earthquake",
-            "Iron Tail",
-            "Return"
-          ],
-          "score": 182.6
-        }
-      ],
-      "per_boss_mon": {
-        "Gyarados_Lv56": {
-          "best_move": "Ice Beam",
-          "score": 189.0
-        },
-        "Dragonair_Lv54": {
-          "best_move": "Earthquake",
-          "score": 31.0
-        },
-        "Dragonair #2_Lv54": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Aerodactyl_Lv58": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Dragonite_Lv60": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Pokemon Tower",
-      "tier": "C"
-    },
-    {
       "species": "Spearow",
       "evolved": "Fearow",
       "score": 205.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Drill Peck",
         "Steel Wing",
         "Toxic"
@@ -3655,9 +3655,9 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Drill Peck",
+            "Hyper Beam",
             "Toxic"
           ],
           "score": 205.6
@@ -3667,18 +3667,18 @@
             "Return",
             "Drill Peck",
             "Steel Wing",
-            "Toxic"
+            "Double Team"
           ],
-          "score": 205.6
+          "score": 195.9
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 16.6
         },
         "Dragonair #2_Lv54": {
@@ -3706,35 +3706,35 @@
         "Toxic",
         "Surf",
         "Megahorn",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Ice Beam",
             "Surf",
-            "Megahorn",
-            "Frustration"
+            "Blizzard",
+            "Toxic"
           ],
-          "score": 149.0
+          "score": 189.0
         },
         {
           "moves": [
             "Ice Beam",
             "Surf",
-            "Blizzard",
-            "Frustration"
+            "Megahorn",
+            "Toxic"
           ],
-          "score": 149.0
+          "score": 189.0
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 8.6
         },
         "Dragonair #2_Lv54": {
@@ -3759,38 +3759,38 @@
       "evolved": "Weepinbell",
       "score": 197.2,
       "best_moveset": [
-        "Frustration",
-        "Solar Beam",
-        "Toxic",
-        "Sleep Powder"
+        "Return",
+        "Giga Drain",
+        "Sleep Powder",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Solar Beam",
-            "Toxic"
+            "Giga Drain",
+            "Toxic",
+            "Acid"
           ],
           "score": 171.7
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Giga Drain",
-            "Toxic"
+            "Solar Beam",
+            "Toxic",
+            "Acid"
           ],
           "score": 171.7
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 8.2
         },
         "Dragonair #2_Lv54": {
@@ -3817,36 +3817,36 @@
       "best_moveset": [
         "Overheat",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Overheat",
+            "Flamethrower",
             "Iron Tail",
-            "Return",
             "Toxic"
           ],
-          "score": 192.2
+          "score": 189.0
         },
         {
           "moves": [
             "Overheat",
             "Flamethrower",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 153.7
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 3.2
         },
         "Dragonair #2_Lv54": {
@@ -3871,20 +3871,20 @@
       "evolved": "Golbat",
       "score": 191.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Wing Attack",
-        "Toxic",
-        "Shadow Ball"
+        "Steel Wing",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Wing Attack",
-            "Steel Wing",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Toxic"
           ],
-          "score": 134.1
+          "score": 191.2
         },
         {
           "moves": [
@@ -3898,11 +3898,11 @@
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 2.2
         },
         "Dragonair #2_Lv54": {
@@ -3918,7 +3918,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Mt. Moon",
       "tier": "C"
     },
@@ -4048,7 +4048,7 @@
         {
           "moves": [
             "Iron Tail",
-            "Frustration",
+            "Return",
             "Earthquake",
             "Toxic"
           ],
@@ -4056,10 +4056,10 @@
         },
         {
           "moves": [
+            "Spit Up",
             "Iron Tail",
-            "Return",
             "Earthquake",
-            "Toxic"
+            "Screech"
           ],
           "score": 189.0
         }
@@ -4096,7 +4096,7 @@
       "score": 189.0,
       "best_moveset": [
         "Psychic",
-        "Frustration",
+        "Return",
         "Calm Mind",
         "Shadow Ball"
       ],
@@ -4106,14 +4106,14 @@
             "Psychic",
             "Return",
             "Calm Mind",
-            "Shadow Ball"
+            "Brick Break"
           ],
           "score": 189.0
         },
         {
           "moves": [
             "Psychic",
-            "Frustration",
+            "Return",
             "Shadow Ball",
             "Reflect"
           ],
@@ -4151,7 +4151,7 @@
       "evolved": "Farfetch'd",
       "score": 189.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Swords Dance",
         "Aerial Ace"
@@ -4159,26 +4159,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Iron Tail",
-            "Swords Dance"
+            "Swords Dance",
+            "Fly"
           ],
           "score": 189.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Swords Dance",
-            "Steel Wing"
+            "Steel Wing",
+            "Aerial Ace"
           ],
           "score": 189.0
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
@@ -4209,19 +4209,10 @@
       "best_moveset": [
         "Overheat",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Overheat",
-            "Iron Tail",
-            "Frustration",
-            "Shadow Ball"
-          ],
-          "score": 170.9
-        },
         {
           "moves": [
             "Overheat",
@@ -4230,11 +4221,20 @@
             "Shadow Ball"
           ],
           "score": 170.9
+        },
+        {
+          "moves": [
+            "Overheat",
+            "Flamethrower",
+            "Iron Tail",
+            "Return"
+          ],
+          "score": 170.9
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
@@ -4320,14 +4320,14 @@
       "score": 189.0,
       "best_moveset": [
         "Brick Break",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Bulk Up"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Brick Break",
+            "Sky Uppercut",
             "Return",
             "Earthquake",
             "Bulk Up"
@@ -4336,17 +4336,17 @@
         },
         {
           "moves": [
-            "Sky Uppercut",
-            "Frustration",
+            "Brick Break",
+            "Return",
             "Earthquake",
-            "Bulk Up"
+            "Rock Tomb"
           ],
-          "score": 189.0
+          "score": 122.6
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
@@ -4433,32 +4433,32 @@
       "best_moveset": [
         "Flamethrower",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Flamethrower",
+            "Fire Blast",
             "Iron Tail",
-            "Frustration",
-            "Psychic"
+            "Toxic"
           ],
-          "score": 121.1
+          "score": 165.6
         },
         {
           "moves": [
             "Flamethrower",
-            "Fire Blast",
             "Iron Tail",
-            "Frustration"
+            "Return",
+            "Psychic"
           ],
           "score": 121.1
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
@@ -4489,7 +4489,7 @@
       "best_moveset": [
         "Thunderbolt",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Thunder Wave"
       ],
       "alt_movesets": [
@@ -4506,7 +4506,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
+            "Return",
             "Thunder Wave"
           ],
           "score": 189.0
@@ -4545,7 +4545,7 @@
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -4554,9 +4554,9 @@
             "Ice Beam",
             "Surf",
             "Hydro Pump",
-            "Frustration"
+            "Toxic"
           ],
-          "score": 114.9
+          "score": 189.0
         },
         {
           "moves": [
@@ -4570,7 +4570,7 @@
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 189.0
         },
         "Dragonair_Lv54": {
@@ -4601,7 +4601,7 @@
       "best_moveset": [
         "Toxic",
         "Surf",
-        "Frustration",
+        "Return",
         "Earthquake"
       ],
       "alt_movesets": [
@@ -4609,7 +4609,7 @@
           "moves": [
             "Ice Beam",
             "Surf",
-            "Frustration",
+            "Return",
             "Earthquake"
           ],
           "score": 97.4
@@ -4619,14 +4619,14 @@
             "Ice Beam",
             "Surf",
             "Hydro Pump",
-            "Frustration"
+            "Return"
           ],
           "score": 97.4
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 187.1
         },
         "Dragonair_Lv54": {
@@ -4656,26 +4656,26 @@
       "score": 184.3,
       "best_moveset": [
         "Psychic",
-        "Toxic",
         "Sleep Powder",
+        "Toxic",
         "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psychic",
-            "Toxic",
             "Sleep Powder",
-            "Solar Beam"
+            "Toxic",
+            "Giga Drain"
           ],
           "score": 138.2
         },
         {
           "moves": [
             "Psychic",
-            "Toxic",
             "Sleep Powder",
-            "Giga Drain"
+            "Toxic",
+            "Solar Beam"
           ],
           "score": 138.2
         }
@@ -4731,7 +4731,7 @@
             "Rock Throw",
             "Earthquake",
             "Dragon Breath",
-            "Frustration"
+            "Return"
           ],
           "score": 93.0
         }
@@ -4767,7 +4767,7 @@
       "evolved": "Eevee",
       "score": 154.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Shadow Ball",
         "Toxic"
@@ -4775,26 +4775,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Iron Tail",
-            "Toxic"
+            "Toxic",
+            "Bite"
           ],
           "score": 154.2
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Secret Power",
+            "Iron Tail",
             "Shadow Ball",
             "Toxic"
           ],
-          "score": 154.2
+          "score": 126.0
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 154.2
         },
         "Dragonair_Lv54": {
@@ -4879,34 +4879,34 @@
       "evolved": "Beedrill",
       "score": 131.6,
       "best_moveset": [
-        "Frustration",
-        "Toxic",
+        "Return",
         "Brick Break",
+        "Toxic",
         "Aerial Ace"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Brick Break",
             "Toxic",
-            "Brick Break"
+            "Twineedle"
           ],
           "score": 131.6
         },
         {
           "moves": [
             "Return",
-            "Toxic",
             "Brick Break",
-            "Aerial Ace"
+            "Toxic",
+            "Hyper Beam"
           ],
           "score": 131.6
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 131.6
         },
         "Dragonair_Lv54": {
@@ -4937,7 +4937,7 @@
       "best_moveset": [
         "Overheat",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -4955,14 +4955,14 @@
             "Overheat",
             "Flamethrower",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 66.9
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.4
         },
         "Dragonair_Lv54": {
@@ -4992,7 +4992,7 @@
       "score": 121.7,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rock Tomb",
         "Toxic"
       ],
@@ -5000,25 +5000,25 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
             "Rock Tomb",
+            "Tri Attack",
             "Toxic"
           ],
-          "score": 121.7
+          "score": 108.3
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
-            "Toxic"
+            "Rock Tomb",
+            "Toxic",
+            "Secret Power"
           ],
-          "score": 121.7
+          "score": 108.0
         }
       ],
       "per_boss_mon": {
         "Gyarados_Lv56": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 121.7
         },
         "Dragonair_Lv54": {
@@ -5049,7 +5049,7 @@
       "best_moveset": [
         "Ice Beam",
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Flamethrower"
       ],
       "alt_movesets": [
@@ -5058,7 +5058,7 @@
             "Ice Beam",
             "Blizzard",
             "Thunderbolt",
-            "Frustration"
+            "Return"
           ],
           "score": 119.8
         },
@@ -5067,7 +5067,7 @@
             "Ice Beam",
             "Blizzard",
             "Thunderbolt",
-            "Return"
+            "Strength"
           ],
           "score": 119.8
         }
@@ -5113,7 +5113,7 @@
           "moves": [
             "Overheat",
             "Iron Tail",
-            "Frustration",
+            "Return",
             "Toxic"
           ],
           "score": 76.5
@@ -5122,10 +5122,10 @@
           "moves": [
             "Overheat",
             "Flamethrower",
-            "Iron Tail",
+            "Return",
             "Toxic"
           ],
-          "score": 76.1
+          "score": 76.5
         }
       ],
       "per_boss_mon": {
@@ -5221,9 +5221,23 @@
         "Snorlax",
         "Exeggutor"
       ],
-      "core_score": 752.1,
-      "combined_coverage": 748.1,
+      "core_score": 860.0,
+      "combined_coverage": 856.0,
       "switch_safety": 4,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Snorlax",
+        "Bulbasaur"
+      ],
+      "evolved": [
+        "Snorlax",
+        "Venusaur"
+      ],
+      "core_score": 858.0,
+      "combined_coverage": 856.0,
+      "switch_safety": 2,
       "shared_weaknesses": []
     },
     {
@@ -5235,8 +5249,8 @@
         "Snorlax",
         "Dragonite"
       ],
-      "core_score": 750.1,
-      "combined_coverage": 748.1,
+      "core_score": 858.0,
+      "combined_coverage": 856.0,
       "switch_safety": 2,
       "shared_weaknesses": []
     },
@@ -5249,8 +5263,8 @@
         "Snorlax",
         "Zapdos"
       ],
-      "core_score": 750.1,
-      "combined_coverage": 748.1,
+      "core_score": 858.0,
+      "combined_coverage": 856.0,
       "switch_safety": 2,
       "shared_weaknesses": []
     },
@@ -5263,22 +5277,8 @@
         "Snorlax",
         "Muk"
       ],
-      "core_score": 750.1,
-      "combined_coverage": 748.1,
-      "switch_safety": 2,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Snorlax",
-        "Bulbasaur"
-      ],
-      "evolved": [
-        "Snorlax",
-        "Venusaur"
-      ],
-      "core_score": 750.1,
-      "combined_coverage": 748.1,
+      "core_score": 858.0,
+      "combined_coverage": 856.0,
       "switch_safety": 2,
       "shared_weaknesses": []
     },
@@ -5291,22 +5291,22 @@
         "Snorlax",
         "Nidoqueen"
       ],
-      "core_score": 750.1,
-      "combined_coverage": 748.1,
+      "core_score": 858.0,
+      "combined_coverage": 856.0,
       "switch_safety": 2,
       "shared_weaknesses": []
     },
     {
       "species": [
         "Snorlax",
-        "Nidoking"
+        "Magikarp"
       ],
       "evolved": [
         "Snorlax",
-        "Nidoking"
+        "Gyarados"
       ],
-      "core_score": 750.1,
-      "combined_coverage": 748.1,
+      "core_score": 858.0,
+      "combined_coverage": 856.0,
       "switch_safety": 2,
       "shared_weaknesses": []
     },
@@ -5319,8 +5319,8 @@
         "Snorlax",
         "Articuno"
       ],
-      "core_score": 748.1,
-      "combined_coverage": 748.1,
+      "core_score": 856.0,
+      "combined_coverage": 856.0,
       "switch_safety": 0,
       "shared_weaknesses": []
     },
@@ -5333,8 +5333,8 @@
         "Snorlax",
         "Lapras"
       ],
-      "core_score": 745.1,
-      "combined_coverage": 748.1,
+      "core_score": 853.0,
+      "combined_coverage": 856.0,
       "switch_safety": 0,
       "shared_weaknesses": [
         "Fighting"
@@ -5343,14 +5343,14 @@
     {
       "species": [
         "Snorlax",
-        "Magnemite"
+        "Clefable"
       ],
       "evolved": [
         "Snorlax",
-        "Magneton"
+        "Clefable"
       ],
-      "core_score": 745.1,
-      "combined_coverage": 748.1,
+      "core_score": 853.0,
+      "combined_coverage": 856.0,
       "switch_safety": 0,
       "shared_weaknesses": [
         "Fighting"
@@ -5412,25 +5412,19 @@
         "Champion": 24.0
       }
     },
-    "Dratini": {
-      "total": 22.0,
-      "bosses": {
-        "Champion": 22.0
-      }
-    },
     "Dragonair": {
       "total": 22.0,
       "bosses": {
         "Champion": 22.0
       }
     },
-    "Tentacruel": {
-      "total": 20.0,
+    "Dratini": {
+      "total": 22.0,
       "bosses": {
-        "Champion": 20.0
+        "Champion": 22.0
       }
     },
-    "Tentacool": {
+    "Dewgong": {
       "total": 20.0,
       "bosses": {
         "Champion": 20.0
@@ -5448,7 +5442,13 @@
         "Champion": 20.0
       }
     },
-    "Dewgong": {
+    "Tentacool": {
+      "total": 20.0,
+      "bosses": {
+        "Champion": 20.0
+      }
+    },
+    "Tentacruel": {
       "total": 20.0,
       "bosses": {
         "Champion": 20.0
@@ -5472,12 +5472,6 @@
         "Champion": 18.0
       }
     },
-    "Rhyhorn": {
-      "total": 18.0,
-      "bosses": {
-        "Champion": 18.0
-      }
-    },
     "Golem": {
       "total": 18.0,
       "bosses": {
@@ -5490,19 +5484,13 @@
         "Champion": 18.0
       }
     },
-    "Voltorb": {
-      "total": 15.0,
+    "Rhyhorn": {
+      "total": 18.0,
       "bosses": {
-        "Champion": 15.0
+        "Champion": 18.0
       }
     },
     "Electabuzz": {
-      "total": 15.0,
-      "bosses": {
-        "Champion": 15.0
-      }
-    },
-    "Raichu": {
       "total": 15.0,
       "bosses": {
         "Champion": 15.0
@@ -5514,19 +5502,31 @@
         "Champion": 15.0
       }
     },
-    "Pikachu": {
-      "total": 15.0,
-      "bosses": {
-        "Champion": 15.0
-      }
-    },
     "Jolteon": {
       "total": 15.0,
       "bosses": {
         "Champion": 15.0
       }
     },
-    "Farfetch'd": {
+    "Pikachu": {
+      "total": 15.0,
+      "bosses": {
+        "Champion": 15.0
+      }
+    },
+    "Raichu": {
+      "total": 15.0,
+      "bosses": {
+        "Champion": 15.0
+      }
+    },
+    "Voltorb": {
+      "total": 15.0,
+      "bosses": {
+        "Champion": 15.0
+      }
+    },
+    "Articuno": {
       "total": 14.0,
       "bosses": {
         "Champion": 14.0

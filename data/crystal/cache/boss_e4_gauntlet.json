@@ -531,18 +531,9 @@
         "Ice Punch",
         "Earthquake",
         "Thunder Punch",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Ice Punch",
-            "Earthquake",
-            "Thunder Punch",
-            "Return"
-          ],
-          "score": 1894.7
-        },
         {
           "moves": [
             "Ice Punch",
@@ -551,6 +542,15 @@
             "Fire Punch"
           ],
           "score": 1490.8
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Earthquake",
+            "Thunder Punch",
+            "Leer"
+          ],
+          "score": 1396.0
         }
       ],
       "per_boss": {
@@ -558,15 +558,15 @@
           "score": 323.6,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 113.0
             },
             "Exeggutor_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 100.6
             },
             "Slowbro_Lv41": {
@@ -584,11 +584,11 @@
           "score": 421.3,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -610,15 +610,15 @@
           "score": 297.2,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 91.2
             },
             "Onix_Lv43": {
@@ -636,11 +636,11 @@
           "score": 534.2,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 127.0
             },
             "Gengar_Lv45": {
@@ -648,7 +648,7 @@
               "score": 122.0
             },
             "Murkrow_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 120.0
             },
             "Houndoom_Lv47": {
@@ -662,7 +662,7 @@
           "score": 318.4,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
@@ -719,9 +719,9 @@
             "Flamethrower",
             "Thunder Punch",
             "Earthquake",
-            "Rollout"
+            "Leer"
           ],
-          "score": 1847.7
+          "score": 1856.7
         }
       ],
       "per_boss": {
@@ -863,6 +863,177 @@
       "coverage": 5,
       "variants_tested": 6,
       "first_route": "Starter",
+      "tier": "S"
+    },
+    {
+      "species": "Skarmory",
+      "evolved": "Skarmory",
+      "score": 1879.4,
+      "best_moveset": [
+        "Fly",
+        "Steel Wing",
+        "Return",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fly",
+            "Peck",
+            "Steel Wing",
+            "Return"
+          ],
+          "score": 1717.2
+        },
+        {
+          "moves": [
+            "Fly",
+            "Steel Wing",
+            "Return",
+            "Thief"
+          ],
+          "score": 1650.7
+        }
+      ],
+      "per_boss": {
+        "Will": {
+          "score": 266.4,
+          "per_boss_mon": {
+            "Xatu_Lv40": {
+              "best_move": "Return",
+              "score": 110.0
+            },
+            "Jynx_Lv41": {
+              "best_move": "Steel Wing",
+              "score": 113.0
+            },
+            "Exeggutor_Lv41": {
+              "best_move": "Fly",
+              "score": 43.4
+            },
+            "Slowbro_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Xatu_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Koga": {
+          "score": 644.0,
+          "per_boss_mon": {
+            "Ariados_Lv40": {
+              "best_move": "Return",
+              "score": 114.0
+            },
+            "Venomoth_Lv41": {
+              "best_move": "Return",
+              "score": 117.0
+            },
+            "Forretress_Lv43": {
+              "best_move": "Fly",
+              "score": 126.0
+            },
+            "Muk_Lv42": {
+              "best_move": "Return",
+              "score": 149.0
+            },
+            "Crobat_Lv44": {
+              "best_move": "Return",
+              "score": 138.0
+            }
+          },
+          "tier": "S"
+        },
+        "Bruno": {
+          "score": 309.0,
+          "per_boss_mon": {
+            "Hitmontop_Lv42": {
+              "best_move": "Return",
+              "score": 103.0
+            },
+            "Hitmonlee_Lv42": {
+              "best_move": "Return",
+              "score": 103.0
+            },
+            "Hitmonchan_Lv42": {
+              "best_move": "Return",
+              "score": 103.0
+            },
+            "Onix_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Machamp_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Karen": {
+          "score": 513.0,
+          "per_boss_mon": {
+            "Umbreon_Lv42": {
+              "best_move": "Return",
+              "score": 144.0
+            },
+            "Vileplume_Lv42": {
+              "best_move": "Fly",
+              "score": 127.0
+            },
+            "Gengar_Lv45": {
+              "best_move": "Steel Wing",
+              "score": 122.0
+            },
+            "Murkrow_Lv44": {
+              "best_move": "Return",
+              "score": 120.0
+            },
+            "Houndoom_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "A"
+        },
+        "Lance": {
+          "score": 147.0,
+          "per_boss_mon": {
+            "Gyarados_Lv44": {
+              "best_move": "Return",
+              "score": 147.0
+            },
+            "Dragonite_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite #2_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv50": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "F"
+        }
+      },
+      "coverage": 4,
+      "variants_tested": 6,
+      "first_route": "Route 45",
       "tier": "S"
     },
     {
@@ -1044,7 +1215,7 @@
         "Flamethrower",
         "Fire Blast",
         "Bite",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1127,7 +1298,7 @@
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
@@ -1165,7 +1336,7 @@
               "score": 120.0
             },
             "Houndoom_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 10.2
             }
           },
@@ -1175,7 +1346,7 @@
           "score": 99.4,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 99.4
             },
             "Dragonite_Lv47": {
@@ -1208,6 +1379,177 @@
       "tier": "S"
     },
     {
+      "species": "Pineco",
+      "evolved": "Forretress",
+      "score": 1782.2,
+      "best_moveset": [
+        "Rollout",
+        "Double-Edge",
+        "Solar Beam",
+        "Rock Smash"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Rollout",
+            "Double-Edge",
+            "Solar Beam",
+            "Sunny Day"
+          ],
+          "score": 1782.2
+        },
+        {
+          "moves": [
+            "Rollout",
+            "Return",
+            "Solar Beam",
+            "Rock Smash"
+          ],
+          "score": 1607.6
+        }
+      ],
+      "per_boss": {
+        "Will": {
+          "score": 280.9,
+          "per_boss_mon": {
+            "Xatu_Lv40": {
+              "best_move": "Double-Edge",
+              "score": 110.0
+            },
+            "Jynx_Lv41": {
+              "best_move": "Double-Edge",
+              "score": 113.0
+            },
+            "Exeggutor_Lv41": {
+              "best_move": "Double-Edge",
+              "score": 57.9
+            },
+            "Slowbro_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Xatu_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Koga": {
+          "score": 617.5,
+          "per_boss_mon": {
+            "Ariados_Lv40": {
+              "best_move": "Double-Edge",
+              "score": 114.0
+            },
+            "Venomoth_Lv41": {
+              "best_move": "Double-Edge",
+              "score": 117.0
+            },
+            "Forretress_Lv43": {
+              "best_move": "Double-Edge",
+              "score": 126.0
+            },
+            "Muk_Lv42": {
+              "best_move": "Double-Edge",
+              "score": 149.0
+            },
+            "Crobat_Lv44": {
+              "best_move": "Double-Edge",
+              "score": 111.5
+            }
+          },
+          "tier": "S"
+        },
+        "Bruno": {
+          "score": 267.5,
+          "per_boss_mon": {
+            "Hitmontop_Lv42": {
+              "best_move": "Double-Edge",
+              "score": 103.0
+            },
+            "Hitmonlee_Lv42": {
+              "best_move": "Double-Edge",
+              "score": 103.0
+            },
+            "Hitmonchan_Lv42": {
+              "best_move": "Double-Edge",
+              "score": 61.5
+            },
+            "Onix_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Machamp_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Karen": {
+          "score": 480.0,
+          "per_boss_mon": {
+            "Umbreon_Lv42": {
+              "best_move": "Double-Edge",
+              "score": 144.0
+            },
+            "Vileplume_Lv42": {
+              "best_move": "Double-Edge",
+              "score": 127.0
+            },
+            "Gengar_Lv45": {
+              "best_move": "Rollout",
+              "score": 122.0
+            },
+            "Murkrow_Lv44": {
+              "best_move": "Double-Edge",
+              "score": 87.0
+            },
+            "Houndoom_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "A"
+        },
+        "Lance": {
+          "score": 136.2,
+          "per_boss_mon": {
+            "Gyarados_Lv44": {
+              "best_move": "Double-Edge",
+              "score": 136.2
+            },
+            "Dragonite_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite #2_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv50": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "F"
+        }
+      },
+      "coverage": 4,
+      "variants_tested": 5,
+      "first_route": "Route 29 (headbutt)",
+      "tier": "S"
+    },
+    {
       "species": "Flareon",
       "evolved": "Flareon",
       "score": 1747.4,
@@ -1215,14 +1557,14 @@
         "Fire Blast",
         "Shadow Ball",
         "Bite",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Fire Blast",
             "Shadow Ball",
-            "Bite",
+            "Iron Tail",
             "Return"
           ],
           "score": 1747.4
@@ -1231,10 +1573,10 @@
           "moves": [
             "Fire Blast",
             "Shadow Ball",
-            "Iron Tail",
-            "Frustration"
+            "Growl",
+            "Iron Tail"
           ],
-          "score": 1747.4
+          "score": 1741.3
         }
       ],
       "per_boss": {
@@ -1280,7 +1622,7 @@
               "score": 126.0
             },
             "Muk_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 94.1
             },
             "Crobat_Lv44": {
@@ -1294,11 +1636,11 @@
           "score": 204.2,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 101.2
             },
             "Hitmonchan_Lv42": {
@@ -1320,7 +1662,7 @@
           "score": 525.4,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
@@ -1336,7 +1678,7 @@
               "score": 120.0
             },
             "Houndoom_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 12.4
             }
           },
@@ -1346,7 +1688,7 @@
           "score": 132.9,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 132.9
             },
             "Dragonite_Lv47": {
@@ -1376,6 +1718,177 @@
       "coverage": 4,
       "variants_tested": 6,
       "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Heracross",
+      "evolved": "Heracross",
+      "score": 1734.3,
+      "best_moveset": [
+        "Earthquake",
+        "Return",
+        "Rock Smash",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Return",
+            "Leer",
+            "Thief"
+          ],
+          "score": 1734.3
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Strength",
+            "Rock Smash",
+            "Leer"
+          ],
+          "score": 1628.5
+        }
+      ],
+      "per_boss": {
+        "Will": {
+          "score": 146.1,
+          "per_boss_mon": {
+            "Xatu_Lv40": {
+              "best_move": "Return",
+              "score": 110.0
+            },
+            "Jynx_Lv41": {
+              "best_move": "Return",
+              "score": 36.1
+            },
+            "Exeggutor_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Slowbro_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Xatu_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Koga": {
+          "score": 357.0,
+          "per_boss_mon": {
+            "Ariados_Lv40": {
+              "best_move": "Return",
+              "score": 114.0
+            },
+            "Venomoth_Lv41": {
+              "best_move": "Return",
+              "score": 117.0
+            },
+            "Forretress_Lv43": {
+              "best_move": "Earthquake",
+              "score": 126.0
+            },
+            "Muk_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Crobat_Lv44": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Bruno": {
+          "score": 414.6,
+          "per_boss_mon": {
+            "Hitmontop_Lv42": {
+              "best_move": "Return",
+              "score": 103.0
+            },
+            "Hitmonlee_Lv42": {
+              "best_move": "Return",
+              "score": 103.0
+            },
+            "Hitmonchan_Lv42": {
+              "best_move": "Return",
+              "score": 103.0
+            },
+            "Onix_Lv43": {
+              "best_move": "Earthquake",
+              "score": 92.0
+            },
+            "Machamp_Lv46": {
+              "best_move": "Return",
+              "score": 13.6
+            }
+          },
+          "tier": "A"
+        },
+        "Karen": {
+          "score": 575.9,
+          "per_boss_mon": {
+            "Umbreon_Lv42": {
+              "best_move": "Return",
+              "score": 144.0
+            },
+            "Vileplume_Lv42": {
+              "best_move": "Return",
+              "score": 127.0
+            },
+            "Gengar_Lv45": {
+              "best_move": "Earthquake",
+              "score": 122.0
+            },
+            "Murkrow_Lv44": {
+              "best_move": "Return",
+              "score": 120.0
+            },
+            "Houndoom_Lv47": {
+              "best_move": "Earthquake",
+              "score": 62.9
+            }
+          },
+          "tier": "A"
+        },
+        "Lance": {
+          "score": 240.8,
+          "per_boss_mon": {
+            "Gyarados_Lv44": {
+              "best_move": "Return",
+              "score": 147.0
+            },
+            "Dragonite_Lv47": {
+              "best_move": "Return",
+              "score": 93.8
+            },
+            "Dragonite #2_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv50": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        }
+      },
+      "coverage": 5,
+      "variants_tested": 6,
+      "first_route": "Route 33 (headbutt)",
       "tier": "S"
     },
     {
@@ -1721,177 +2234,6 @@
       "tier": "S"
     },
     {
-      "species": "Skarmory",
-      "evolved": "Skarmory",
-      "score": 1717.2,
-      "best_moveset": [
-        "Fly",
-        "Peck",
-        "Steel Wing",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Fly",
-            "Peck",
-            "Steel Wing",
-            "Return"
-          ],
-          "score": 1717.2
-        },
-        {
-          "moves": [
-            "Fly",
-            "Steel Wing",
-            "Frustration",
-            "Thief"
-          ],
-          "score": 1650.7
-        }
-      ],
-      "per_boss": {
-        "Will": {
-          "score": 254.3,
-          "per_boss_mon": {
-            "Xatu_Lv40": {
-              "best_move": "Frustration",
-              "score": 110.0
-            },
-            "Jynx_Lv41": {
-              "best_move": "Steel Wing",
-              "score": 113.0
-            },
-            "Exeggutor_Lv41": {
-              "best_move": "Peck",
-              "score": 31.3
-            },
-            "Slowbro_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Xatu_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "B"
-        },
-        "Koga": {
-          "score": 589.0,
-          "per_boss_mon": {
-            "Ariados_Lv40": {
-              "best_move": "Peck",
-              "score": 114.0
-            },
-            "Venomoth_Lv41": {
-              "best_move": "Peck",
-              "score": 117.0
-            },
-            "Forretress_Lv43": {
-              "best_move": "Peck",
-              "score": 126.0
-            },
-            "Muk_Lv42": {
-              "best_move": "Frustration",
-              "score": 149.0
-            },
-            "Crobat_Lv44": {
-              "best_move": "Frustration",
-              "score": 83.0
-            }
-          },
-          "tier": "S"
-        },
-        "Bruno": {
-          "score": 301.5,
-          "per_boss_mon": {
-            "Hitmontop_Lv42": {
-              "best_move": "Peck",
-              "score": 103.0
-            },
-            "Hitmonlee_Lv42": {
-              "best_move": "Peck",
-              "score": 103.0
-            },
-            "Hitmonchan_Lv42": {
-              "best_move": "Peck",
-              "score": 95.5
-            },
-            "Onix_Lv43": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Machamp_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "B"
-        },
-        "Karen": {
-          "score": 461.8,
-          "per_boss_mon": {
-            "Umbreon_Lv42": {
-              "best_move": "Frustration",
-              "score": 144.0
-            },
-            "Vileplume_Lv42": {
-              "best_move": "Peck",
-              "score": 127.0
-            },
-            "Gengar_Lv45": {
-              "best_move": "Steel Wing",
-              "score": 122.0
-            },
-            "Murkrow_Lv44": {
-              "best_move": "Frustration",
-              "score": 68.8
-            },
-            "Houndoom_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "A"
-        },
-        "Lance": {
-          "score": 110.7,
-          "per_boss_mon": {
-            "Gyarados_Lv44": {
-              "best_move": "Frustration",
-              "score": 110.7
-            },
-            "Dragonite_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite #2_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Aerodactyl_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Charizard_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite_Lv50": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "F"
-        }
-      },
-      "coverage": 4,
-      "variants_tested": 6,
-      "first_route": "Route 45",
-      "tier": "S"
-    },
-    {
       "species": "Magnemite",
       "evolved": "Magneton",
       "score": 1717.0,
@@ -1915,10 +2257,10 @@
           "moves": [
             "Thunder",
             "Thunder Shock",
-            "Rollout",
-            "Screech"
+            "Thunder Wave",
+            "Return"
           ],
-          "score": 1648.7
+          "score": 1717.0
         }
       ],
       "per_boss": {
@@ -2060,7 +2402,7 @@
       "coverage": 5,
       "variants_tested": 5,
       "first_route": "Route 38",
-      "tier": "S"
+      "tier": "A"
     },
     {
       "species": "Starmie",
@@ -2231,7 +2573,7 @@
       "coverage": 5,
       "variants_tested": 5,
       "first_route": "Cherrygrove City (good_rod) (stone)",
-      "tier": "S"
+      "tier": "A"
     },
     {
       "species": "Drowzee",
@@ -2583,18 +2925,9 @@
         "Shadow Ball",
         "Charm",
         "Thunder Punch",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Ice Punch",
-            "Thunder",
-            "Frustration"
-          ],
-          "score": 1550.6
-        },
         {
           "moves": [
             "Shadow Ball",
@@ -2603,6 +2936,15 @@
             "Return"
           ],
           "score": 1550.6
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Ice Punch",
+            "Thunder Punch",
+            "Return"
+          ],
+          "score": 1539.0
         }
       ],
       "per_boss": {
@@ -2636,11 +2978,11 @@
           "score": 439.5,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -2648,7 +2990,7 @@
               "score": 126.0
             },
             "Muk_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 82.5
             },
             "Crobat_Lv44": {
@@ -2662,15 +3004,15 @@
           "score": 309.0,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Onix_Lv43": {
@@ -2688,11 +3030,11 @@
           "score": 407.5,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 127.0
             },
             "Gengar_Lv45": {
@@ -2700,7 +3042,7 @@
               "score": 122.0
             },
             "Murkrow_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 14.5
             },
             "Houndoom_Lv47": {
@@ -2714,11 +3056,11 @@
           "score": 236.7,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 89.7
             },
             "Dragonite #2_Lv47": {
@@ -3089,177 +3431,6 @@
       "tier": "A"
     },
     {
-      "species": "Heracross",
-      "evolved": "Heracross",
-      "score": 1627.0,
-      "best_moveset": [
-        "Earthquake",
-        "Frustration",
-        "Rock Smash",
-        "Thief"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Frustration",
-            "Return",
-            "Rock Smash"
-          ],
-          "score": 1627.0
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Return",
-            "Rock Smash",
-            "Thief"
-          ],
-          "score": 1627.0
-        }
-      ],
-      "per_boss": {
-        "Will": {
-          "score": 134.1,
-          "per_boss_mon": {
-            "Xatu_Lv40": {
-              "best_move": "Frustration",
-              "score": 110.0
-            },
-            "Jynx_Lv41": {
-              "best_move": "Frustration",
-              "score": 24.1
-            },
-            "Exeggutor_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Slowbro_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Xatu_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Koga": {
-          "score": 318.4,
-          "per_boss_mon": {
-            "Ariados_Lv40": {
-              "best_move": "Frustration",
-              "score": 114.0
-            },
-            "Venomoth_Lv41": {
-              "best_move": "Frustration",
-              "score": 117.0
-            },
-            "Forretress_Lv43": {
-              "best_move": "Earthquake",
-              "score": 87.4
-            },
-            "Muk_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Crobat_Lv44": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "B"
-        },
-        "Bruno": {
-          "score": 410.0,
-          "per_boss_mon": {
-            "Hitmontop_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Onix_Lv43": {
-              "best_move": "Earthquake",
-              "score": 92.0
-            },
-            "Machamp_Lv46": {
-              "best_move": "Frustration",
-              "score": 9.0
-            }
-          },
-          "tier": "A"
-        },
-        "Karen": {
-          "score": 554.9,
-          "per_boss_mon": {
-            "Umbreon_Lv42": {
-              "best_move": "Frustration",
-              "score": 144.0
-            },
-            "Vileplume_Lv42": {
-              "best_move": "Frustration",
-              "score": 127.0
-            },
-            "Gengar_Lv45": {
-              "best_move": "Earthquake",
-              "score": 122.0
-            },
-            "Murkrow_Lv44": {
-              "best_move": "Frustration",
-              "score": 120.0
-            },
-            "Houndoom_Lv47": {
-              "best_move": "Earthquake",
-              "score": 41.9
-            }
-          },
-          "tier": "A"
-        },
-        "Lance": {
-          "score": 209.5,
-          "per_boss_mon": {
-            "Gyarados_Lv44": {
-              "best_move": "Frustration",
-              "score": 147.0
-            },
-            "Dragonite_Lv47": {
-              "best_move": "Frustration",
-              "score": 62.5
-            },
-            "Dragonite #2_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Aerodactyl_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Charizard_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite_Lv50": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        }
-      },
-      "coverage": 5,
-      "variants_tested": 6,
-      "first_route": "Route 33 (headbutt)",
-      "tier": "A"
-    },
-    {
       "species": "Jynx",
       "evolved": "Jynx",
       "score": 1624.0,
@@ -3431,184 +3602,13 @@
       "tier": "A"
     },
     {
-      "species": "Pineco",
-      "evolved": "Forretress",
-      "score": 1607.6,
-      "best_moveset": [
-        "Rollout",
-        "Frustration",
-        "Solar Beam",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rollout",
-            "Frustration",
-            "Return",
-            "Solar Beam"
-          ],
-          "score": 1607.6
-        },
-        {
-          "moves": [
-            "Rollout",
-            "Return",
-            "Solar Beam",
-            "Rock Smash"
-          ],
-          "score": 1607.6
-        }
-      ],
-      "per_boss": {
-        "Will": {
-          "score": 253.6,
-          "per_boss_mon": {
-            "Xatu_Lv40": {
-              "best_move": "Frustration",
-              "score": 110.0
-            },
-            "Jynx_Lv41": {
-              "best_move": "Frustration",
-              "score": 113.0
-            },
-            "Exeggutor_Lv41": {
-              "best_move": "Frustration",
-              "score": 30.6
-            },
-            "Slowbro_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Xatu_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "B"
-        },
-        "Koga": {
-          "score": 566.8,
-          "per_boss_mon": {
-            "Ariados_Lv40": {
-              "best_move": "Frustration",
-              "score": 114.0
-            },
-            "Venomoth_Lv41": {
-              "best_move": "Frustration",
-              "score": 117.0
-            },
-            "Forretress_Lv43": {
-              "best_move": "Frustration",
-              "score": 126.0
-            },
-            "Muk_Lv42": {
-              "best_move": "Frustration",
-              "score": 149.0
-            },
-            "Crobat_Lv44": {
-              "best_move": "Frustration",
-              "score": 60.8
-            }
-          },
-          "tier": "A"
-        },
-        "Bruno": {
-          "score": 251.9,
-          "per_boss_mon": {
-            "Hitmontop_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
-              "score": 45.9
-            },
-            "Onix_Lv43": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Machamp_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "B"
-        },
-        "Karen": {
-          "score": 418.5,
-          "per_boss_mon": {
-            "Umbreon_Lv42": {
-              "best_move": "Frustration",
-              "score": 144.0
-            },
-            "Vileplume_Lv42": {
-              "best_move": "Frustration",
-              "score": 127.0
-            },
-            "Gengar_Lv45": {
-              "best_move": "Rollout",
-              "score": 122.0
-            },
-            "Murkrow_Lv44": {
-              "best_move": "Frustration",
-              "score": 25.5
-            },
-            "Houndoom_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "B"
-        },
-        "Lance": {
-          "score": 116.8,
-          "per_boss_mon": {
-            "Gyarados_Lv44": {
-              "best_move": "Frustration",
-              "score": 116.8
-            },
-            "Dragonite_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite #2_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Aerodactyl_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Charizard_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite_Lv50": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "F"
-        }
-      },
-      "coverage": 4,
-      "variants_tested": 5,
-      "first_route": "Route 29 (headbutt)",
-      "tier": "A"
-    },
-    {
       "species": "Phanpy",
       "evolved": "Donphan",
       "score": 1571.0,
       "best_moveset": [
         "Earthquake",
         "Rollout",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -3625,7 +3625,7 @@
           "moves": [
             "Earthquake",
             "Rollout",
-            "Frustration",
+            "Return",
             "Rock Smash"
           ],
           "score": 1507.3
@@ -3636,7 +3636,7 @@
           "score": 186.9,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
@@ -3678,7 +3678,7 @@
               "score": 149.0
             },
             "Crobat_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 64.5
             }
           },
@@ -3740,7 +3740,7 @@
           "score": 84.5,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 84.5
             },
             "Dragonite_Lv47": {
@@ -3778,7 +3778,7 @@
       "score": 1516.7,
       "best_moveset": [
         "Drill Peck",
-        "Frustration",
+        "Return",
         "Pursuit",
         "Growl"
       ],
@@ -3786,7 +3786,7 @@
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
+            "Return",
             "Pursuit",
             "Mud-Slap"
           ],
@@ -3795,9 +3795,9 @@
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
             "Return",
-            "Pursuit"
+            "Thief",
+            "Mud-Slap"
           ],
           "score": 1484.3
         }
@@ -3807,11 +3807,11 @@
           "score": 176.9,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 66.9
             },
             "Exeggutor_Lv41": {
@@ -3845,7 +3845,7 @@
               "score": 126.0
             },
             "Muk_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 28.2
             },
             "Crobat_Lv44": {
@@ -3871,7 +3871,7 @@
               "score": 103.0
             },
             "Onix_Lv43": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 29.8
             },
             "Machamp_Lv46": {
@@ -3885,7 +3885,7 @@
           "score": 452.3,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
@@ -3897,7 +3897,7 @@
               "score": 122.0
             },
             "Murkrow_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 59.3
             },
             "Houndoom_Lv47": {
@@ -3911,11 +3911,11 @@
           "score": 163.5,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 16.5
             },
             "Dragonite #2_Lv47": {
@@ -3949,7 +3949,7 @@
       "score": 1511.1,
       "best_moveset": [
         "Solar Beam",
-        "Frustration",
+        "Return",
         "Leech Seed",
         "Sleep Powder"
       ],
@@ -3957,20 +3957,20 @@
         {
           "moves": [
             "Solar Beam",
-            "Frustration",
             "Return",
-            "Leech Seed"
+            "Leech Seed",
+            "Stun Spore"
           ],
-          "score": 1223.0
+          "score": 1394.3
         },
         {
           "moves": [
             "Solar Beam",
-            "Frustration",
             "Return",
-            "Stun Spore"
+            "Leech Seed",
+            "Poison Powder"
           ],
-          "score": 846.7
+          "score": 1223.0
         }
       ],
       "per_boss": {
@@ -3978,11 +3978,11 @@
           "score": 145.6,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 35.6
             },
             "Exeggutor_Lv41": {
@@ -4004,19 +4004,19 @@
           "score": 402.3,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 126.0
             },
             "Muk_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 45.3
             },
             "Crobat_Lv44": {
@@ -4030,15 +4030,15 @@
           "score": 417.2,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Onix_Lv43": {
@@ -4046,7 +4046,7 @@
               "score": 92.0
             },
             "Machamp_Lv46": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 16.2
             }
           },
@@ -4056,11 +4056,11 @@
           "score": 234.5,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 90.5
             },
             "Gengar_Lv45": {
@@ -4082,15 +4082,15 @@
           "score": 311.5,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 152.0
             },
             "Dragonite #2_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 12.5
             },
             "Aerodactyl_Lv46": {
@@ -4293,7 +4293,7 @@
         "Sludge Bomb",
         "Giga Drain",
         "Spore",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -4301,9 +4301,9 @@
             "Sludge Bomb",
             "Giga Drain",
             "Dig",
-            "Frustration"
+            "Spore"
           ],
-          "score": 965.9
+          "score": 1309.3
         },
         {
           "moves": [
@@ -4320,11 +4320,11 @@
           "score": 399.2,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 113.0
             },
             "Exeggutor_Lv41": {
@@ -4346,15 +4346,15 @@
           "score": 283.0,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 52.0
             },
             "Muk_Lv42": {
@@ -4372,15 +4372,15 @@
           "score": 418.6,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Onix_Lv43": {
@@ -4388,7 +4388,7 @@
               "score": 92.0
             },
             "Machamp_Lv46": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 17.6
             }
           },
@@ -4398,11 +4398,11 @@
           "score": 200.4,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 56.4
             },
             "Gengar_Lv45": {
@@ -4424,11 +4424,11 @@
           "score": 194.4,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 47.4
             },
             "Dragonite #2_Lv47": {
@@ -4463,27 +4463,27 @@
       "best_moveset": [
         "Sludge Bomb",
         "Solar Beam",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Solar Beam",
+            "Razor Leaf",
             "Return",
             "Sleep Powder"
           ],
-          "score": 1484.5
+          "score": 1478.8
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Razor Leaf",
-            "Frustration",
-            "Sleep Powder"
+            "Solar Beam",
+            "Return",
+            "Stun Spore"
           ],
-          "score": 1478.8
+          "score": 1295.2
         }
       ],
       "per_boss": {
@@ -4517,15 +4517,15 @@
           "score": 255.2,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 24.2
             },
             "Muk_Lv42": {
@@ -4634,24 +4634,24 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Petal Dance",
+            "Solar Beam",
             "Sludge Bomb",
             "Return",
             "Sleep Powder"
           ],
-          "score": 1465.8
+          "score": 1450.2
         },
         {
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Stun Spore"
           ],
           "score": 1324.0
@@ -4688,11 +4688,11 @@
           "score": 256.3,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -4994,7 +4994,7 @@
             "Blizzard",
             "Surf",
             "Sludge Bomb",
-            "Frustration"
+            "Return"
           ],
           "score": 1335.3
         }
@@ -5141,204 +5141,33 @@
       "tier": "A"
     },
     {
-      "species": "Chikorita",
-      "evolved": "Meganium",
-      "score": 1437.5,
-      "best_moveset": [
-        "Reflect",
-        "Solar Beam",
-        "Iron Tail",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Solar Beam",
-            "Iron Tail",
-            "Frustration"
-          ],
-          "score": 1193.5
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Solar Beam",
-            "Iron Tail",
-            "Return"
-          ],
-          "score": 1193.5
-        }
-      ],
-      "per_boss": {
-        "Will": {
-          "score": 190.5,
-          "per_boss_mon": {
-            "Xatu_Lv40": {
-              "best_move": "Frustration",
-              "score": 110.0
-            },
-            "Jynx_Lv41": {
-              "best_move": "Iron Tail",
-              "score": 80.5
-            },
-            "Exeggutor_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Slowbro_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Xatu_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Koga": {
-          "score": 330.2,
-          "per_boss_mon": {
-            "Ariados_Lv40": {
-              "best_move": "Frustration",
-              "score": 114.0
-            },
-            "Venomoth_Lv41": {
-              "best_move": "Frustration",
-              "score": 117.0
-            },
-            "Forretress_Lv43": {
-              "best_move": "Frustration",
-              "score": 99.2
-            },
-            "Muk_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Crobat_Lv44": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "B"
-        },
-        "Bruno": {
-          "score": 401.0,
-          "per_boss_mon": {
-            "Hitmontop_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Onix_Lv43": {
-              "best_move": "Solar Beam",
-              "score": 92.0
-            },
-            "Machamp_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "A"
-        },
-        "Karen": {
-          "score": 270.1,
-          "per_boss_mon": {
-            "Umbreon_Lv42": {
-              "best_move": "Frustration",
-              "score": 144.0
-            },
-            "Vileplume_Lv42": {
-              "best_move": "Frustration",
-              "score": 126.1
-            },
-            "Gengar_Lv45": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Murkrow_Lv44": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Houndoom_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "B"
-        },
-        "Lance": {
-          "score": 245.6,
-          "per_boss_mon": {
-            "Gyarados_Lv44": {
-              "best_move": "Frustration",
-              "score": 147.0
-            },
-            "Dragonite_Lv47": {
-              "best_move": "Frustration",
-              "score": 98.6
-            },
-            "Dragonite #2_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Aerodactyl_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Charizard_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite_Lv50": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        }
-      },
-      "coverage": 5,
-      "variants_tested": 6,
-      "first_route": "Starter",
-      "tier": "A"
-    },
-    {
       "species": "Tauros",
       "evolved": "Tauros",
       "score": 1435.9,
       "best_moveset": [
         "Earthquake",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Fire Blast"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Earthquake",
+            "Scary Face",
             "Blizzard",
             "Return",
             "Fire Blast"
           ],
-          "score": 1435.9
+          "score": 1409.3
         },
         {
           "moves": [
-            "Scary Face",
+            "Earthquake",
             "Blizzard",
-            "Frustration",
-            "Fire Blast"
+            "Return",
+            "Iron Tail"
           ],
-          "score": 1409.3
+          "score": 1308.6
         }
       ],
       "per_boss": {
@@ -5346,15 +5175,15 @@
           "score": 245.1,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 113.0
             },
             "Exeggutor_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 22.1
             },
             "Slowbro_Lv41": {
@@ -5372,11 +5201,11 @@
           "score": 469.9,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -5398,15 +5227,15 @@
           "score": 264.2,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 58.2
             },
             "Onix_Lv43": {
@@ -5424,11 +5253,11 @@
           "score": 249.1,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 105.1
             },
             "Gengar_Lv45": {
@@ -5450,11 +5279,11 @@
           "score": 207.6,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 60.6
             },
             "Dragonite #2_Lv47": {
@@ -5488,7 +5317,7 @@
       "score": 1418.0,
       "best_moveset": [
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Thief",
         "Mud-Slap"
       ],
@@ -5497,7 +5326,7 @@
           "moves": [
             "Wing Attack",
             "Fly",
-            "Frustration",
+            "Return",
             "Thief"
           ],
           "score": 1418.0
@@ -5505,9 +5334,9 @@
         {
           "moves": [
             "Wing Attack",
-            "Fly",
             "Return",
-            "Thief"
+            "Thief",
+            "Sand Attack"
           ],
           "score": 1418.0
         }
@@ -5517,11 +5346,11 @@
           "score": 178.9,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 68.9
             },
             "Exeggutor_Lv41": {
@@ -5595,7 +5424,7 @@
           "score": 438.3,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
@@ -5607,7 +5436,7 @@
               "score": 122.0
             },
             "Murkrow_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 45.3
             },
             "Houndoom_Lv47": {
@@ -5621,11 +5450,11 @@
           "score": 164.7,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 17.7
             },
             "Dragonite #2_Lv47": {
@@ -5659,7 +5488,7 @@
       "score": 1406.7,
       "best_moveset": [
         "Drill Peck",
-        "Frustration",
+        "Return",
         "Pursuit",
         "Growl"
       ],
@@ -5667,18 +5496,18 @@
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
-            "Pursuit",
-            "Mud-Slap"
+            "Return",
+            "Thief",
+            "Growl"
           ],
-          "score": 1377.4
+          "score": 1406.7
         },
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
             "Return",
-            "Pursuit"
+            "Pursuit",
+            "Mud-Slap"
           ],
           "score": 1377.4
         }
@@ -5688,11 +5517,11 @@
           "score": 157.9,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 47.9
             },
             "Exeggutor_Lv41": {
@@ -5766,7 +5595,7 @@
           "score": 409.3,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
@@ -5778,7 +5607,7 @@
               "score": 122.0
             },
             "Murkrow_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 16.3
             },
             "Houndoom_Lv47": {
@@ -5792,11 +5621,11 @@
           "score": 155.6,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 8.6
             },
             "Dragonite #2_Lv47": {
@@ -5820,9 +5649,9 @@
         }
       },
       "coverage": 4,
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 46",
-      "tier": "B"
+      "tier": "A"
     },
     {
       "species": "Totodile",
@@ -6002,7 +5831,7 @@
       "best_moveset": [
         "Fire Blast",
         "Iron Tail",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -6011,7 +5840,7 @@
             "Fire Blast",
             "Ember",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 1292.3
         },
@@ -6020,9 +5849,9 @@
             "Fire Blast",
             "Ember",
             "Iron Tail",
-            "Return"
+            "Headbutt"
           ],
-          "score": 1292.3
+          "score": 1245.1
         }
       ],
       "per_boss": {
@@ -6068,7 +5897,7 @@
               "score": 126.0
             },
             "Muk_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 111.0
             },
             "Crobat_Lv44": {
@@ -6086,7 +5915,7 @@
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
@@ -6134,7 +5963,7 @@
           "score": 76.3,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 76.3
             },
             "Dragonite_Lv47": {
@@ -6164,6 +5993,177 @@
       "coverage": 4,
       "variants_tested": 5,
       "first_route": "Route 27",
+      "tier": "B"
+    },
+    {
+      "species": "Sudowoodo",
+      "evolved": "Sudowoodo",
+      "score": 1371.2,
+      "best_moveset": [
+        "Rock Slide",
+        "Earthquake",
+        "Ice Punch",
+        "Fire Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Rock Slide",
+            "Earthquake",
+            "Ice Punch",
+            "Return"
+          ],
+          "score": 1258.8
+        },
+        {
+          "moves": [
+            "Rock Slide",
+            "Earthquake",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 1257.2
+        }
+      ],
+      "per_boss": {
+        "Will": {
+          "score": 248.7,
+          "per_boss_mon": {
+            "Xatu_Lv40": {
+              "best_move": "Rock Slide",
+              "score": 110.0
+            },
+            "Jynx_Lv41": {
+              "best_move": "Rock Slide",
+              "score": 113.0
+            },
+            "Exeggutor_Lv41": {
+              "best_move": "Rock Slide",
+              "score": 25.7
+            },
+            "Slowbro_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Xatu_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Koga": {
+          "score": 644.0,
+          "per_boss_mon": {
+            "Ariados_Lv40": {
+              "best_move": "Rock Slide",
+              "score": 114.0
+            },
+            "Venomoth_Lv41": {
+              "best_move": "Rock Slide",
+              "score": 117.0
+            },
+            "Forretress_Lv43": {
+              "best_move": "Fire Punch",
+              "score": 126.0
+            },
+            "Muk_Lv42": {
+              "best_move": "Earthquake",
+              "score": 149.0
+            },
+            "Crobat_Lv44": {
+              "best_move": "Rock Slide",
+              "score": 138.0
+            }
+          },
+          "tier": "S"
+        },
+        "Bruno": {
+          "score": 190.6,
+          "per_boss_mon": {
+            "Hitmontop_Lv42": {
+              "best_move": "Earthquake",
+              "score": 103.0
+            },
+            "Hitmonlee_Lv42": {
+              "best_move": "Earthquake",
+              "score": 87.6
+            },
+            "Hitmonchan_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Onix_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Machamp_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Karen": {
+          "score": 154.8,
+          "per_boss_mon": {
+            "Umbreon_Lv42": {
+              "best_move": "Rock Slide",
+              "score": 144.0
+            },
+            "Vileplume_Lv42": {
+              "best_move": "Rock Slide",
+              "score": 10.8
+            },
+            "Gengar_Lv45": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Murkrow_Lv44": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Houndoom_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Lance": {
+          "score": 133.0,
+          "per_boss_mon": {
+            "Gyarados_Lv44": {
+              "best_move": "Rock Slide",
+              "score": 133.0
+            },
+            "Dragonite_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite #2_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv50": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "F"
+        }
+      },
+      "coverage": 4,
+      "variants_tested": 6,
+      "first_route": "Route 36 (Squirtbottle from Goldenrod Flower Shop) (gift)",
       "tier": "B"
     },
     {
@@ -6362,7 +6362,7 @@
             "Thunder",
             "Bite",
             "Shadow Ball",
-            "Frustration"
+            "Return"
           ],
           "score": 1265.0
         }
@@ -6515,7 +6515,7 @@
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -6524,7 +6524,7 @@
             "Ice Beam",
             "Blizzard",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 1270.8
         },
@@ -6533,9 +6533,9 @@
             "Ice Beam",
             "Blizzard",
             "Surf",
-            "Return"
+            "Growl"
           ],
-          "score": 1270.8
+          "score": 1229.7
         }
       ],
       "per_boss": {
@@ -6547,7 +6547,7 @@
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 113.0
             },
             "Exeggutor_Lv41": {
@@ -6599,7 +6599,7 @@
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 85.8
             },
             "Hitmonchan_Lv42": {
@@ -6677,6 +6677,177 @@
       "coverage": 5,
       "variants_tested": 5,
       "first_route": "Whirl Islands",
+      "tier": "B"
+    },
+    {
+      "species": "Chikorita",
+      "evolved": "Meganium",
+      "score": 1332.8,
+      "best_moveset": [
+        "Earthquake",
+        "Solar Beam",
+        "Iron Tail",
+        "Reflect"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Solar Beam",
+            "Iron Tail",
+            "Light Screen"
+          ],
+          "score": 1228.6
+        },
+        {
+          "moves": [
+            "Light Screen",
+            "Solar Beam",
+            "Iron Tail",
+            "Return"
+          ],
+          "score": 1226.7
+        }
+      ],
+      "per_boss": {
+        "Will": {
+          "score": 143.1,
+          "per_boss_mon": {
+            "Xatu_Lv40": {
+              "best_move": "Iron Tail",
+              "score": 110.0
+            },
+            "Jynx_Lv41": {
+              "best_move": "Iron Tail",
+              "score": 33.1
+            },
+            "Exeggutor_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Slowbro_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Xatu_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Koga": {
+          "score": 388.1,
+          "per_boss_mon": {
+            "Ariados_Lv40": {
+              "best_move": "Earthquake",
+              "score": 114.0
+            },
+            "Venomoth_Lv41": {
+              "best_move": "Earthquake",
+              "score": 117.0
+            },
+            "Forretress_Lv43": {
+              "best_move": "Earthquake",
+              "score": 126.0
+            },
+            "Muk_Lv42": {
+              "best_move": "Earthquake",
+              "score": 31.1
+            },
+            "Crobat_Lv44": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Bruno": {
+          "score": 340.2,
+          "per_boss_mon": {
+            "Hitmontop_Lv42": {
+              "best_move": "Earthquake",
+              "score": 103.0
+            },
+            "Hitmonlee_Lv42": {
+              "best_move": "Earthquake",
+              "score": 103.0
+            },
+            "Hitmonchan_Lv42": {
+              "best_move": "Earthquake",
+              "score": 103.0
+            },
+            "Onix_Lv43": {
+              "best_move": "Solar Beam",
+              "score": 31.2
+            },
+            "Machamp_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Karen": {
+          "score": 263.9,
+          "per_boss_mon": {
+            "Umbreon_Lv42": {
+              "best_move": "Earthquake",
+              "score": 144.0
+            },
+            "Vileplume_Lv42": {
+              "best_move": "Earthquake",
+              "score": 119.9
+            },
+            "Gengar_Lv45": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Murkrow_Lv44": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Houndoom_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Lance": {
+          "score": 197.5,
+          "per_boss_mon": {
+            "Gyarados_Lv44": {
+              "best_move": "Solar Beam",
+              "score": 147.0
+            },
+            "Dragonite_Lv47": {
+              "best_move": "Iron Tail",
+              "score": 50.5
+            },
+            "Dragonite #2_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv50": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        }
+      },
+      "coverage": 5,
+      "variants_tested": 6,
+      "first_route": "Starter",
       "tier": "B"
     },
     {
@@ -6858,7 +7029,7 @@
         "Blizzard",
         "Surf",
         "Wing Attack",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -6874,10 +7045,10 @@
           "moves": [
             "Blizzard",
             "Surf",
-            "Wing Attack",
+            "Icy Wind",
             "Return"
           ],
-          "score": 1324.5
+          "score": 1305.2
         }
       ],
       "per_boss": {
@@ -7028,7 +7199,7 @@
       "best_moveset": [
         "Thunder",
         "Screech",
-        "Frustration",
+        "Return",
         "Iron Tail"
       ],
       "alt_movesets": [
@@ -7036,7 +7207,7 @@
           "moves": [
             "Thunder",
             "Rollout",
-            "Frustration",
+            "Return",
             "Iron Tail"
           ],
           "score": 1141.4
@@ -7046,7 +7217,7 @@
             "Thunder",
             "Rollout",
             "Return",
-            "Iron Tail"
+            "Pursuit"
           ],
           "score": 1141.4
         }
@@ -7060,7 +7231,7 @@
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 113.0
             },
             "Exeggutor_Lv41": {
@@ -7082,11 +7253,11 @@
           "score": 320.0,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -7108,11 +7279,11 @@
           "score": 206.0,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
@@ -7134,11 +7305,11 @@
           "score": 271.0,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 127.0
             },
             "Gengar_Lv45": {
@@ -7164,7 +7335,7 @@
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 152.0
             },
             "Dragonite #2_Lv47": {
@@ -7214,7 +7385,7 @@
         },
         {
           "moves": [
-            "Rain Dance",
+            "Leer",
             "Surf",
             "Fire Blast",
             "Thunder"
@@ -7370,7 +7541,7 @@
       "best_moveset": [
         "Wing Attack",
         "Bite",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -7378,16 +7549,16 @@
           "moves": [
             "Wing Attack",
             "Bite",
-            "Return",
-            "Screech"
+            "Screech",
+            "Leech Life"
           ],
-          "score": 1278.9
+          "score": 1269.9
         },
         {
           "moves": [
             "Wing Attack",
             "Bite",
-            "Frustration",
+            "Return",
             "Leech Life"
           ],
           "score": 1054.9
@@ -7476,7 +7647,7 @@
           "score": 395.2,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
@@ -7488,7 +7659,7 @@
               "score": 122.0
             },
             "Murkrow_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 2.2
             },
             "Houndoom_Lv47": {
@@ -7502,11 +7673,11 @@
           "score": 155.6,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 8.6
             },
             "Dragonite #2_Lv47": {
@@ -7542,7 +7713,7 @@
         "Rock Throw",
         "Earthquake",
         "Fire Blast",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -7550,7 +7721,7 @@
             "Rock Throw",
             "Earthquake",
             "Fire Blast",
-            "Return"
+            "Dynamic Punch"
           ],
           "score": 1267.3
         },
@@ -7559,7 +7730,7 @@
             "Rock Throw",
             "Earthquake",
             "Fire Blast",
-            "Dynamic Punch"
+            "Strength"
           ],
           "score": 1267.3
         }
@@ -7713,7 +7884,7 @@
         "Thunder",
         "Surf",
         "Thunder Wave",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -7730,7 +7901,7 @@
             "Thunder",
             "Spark",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 1192.1
         }
@@ -7744,7 +7915,7 @@
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 113.0
             },
             "Exeggutor_Lv41": {
@@ -7822,7 +7993,7 @@
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 38.8
             },
             "Gengar_Lv45": {
@@ -7877,195 +8048,24 @@
       "tier": "B"
     },
     {
-      "species": "Sudowoodo",
-      "evolved": "Sudowoodo",
-      "score": 1258.8,
-      "best_moveset": [
-        "Rock Slide",
-        "Earthquake",
-        "Ice Punch",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Slide",
-            "Earthquake",
-            "Ice Punch",
-            "Return"
-          ],
-          "score": 1258.8
-        },
-        {
-          "moves": [
-            "Rock Slide",
-            "Earthquake",
-            "Ice Punch",
-            "Thunder Punch"
-          ],
-          "score": 1257.2
-        }
-      ],
-      "per_boss": {
-        "Will": {
-          "score": 248.9,
-          "per_boss_mon": {
-            "Xatu_Lv40": {
-              "best_move": "Rock Slide",
-              "score": 110.0
-            },
-            "Jynx_Lv41": {
-              "best_move": "Rock Slide",
-              "score": 113.0
-            },
-            "Exeggutor_Lv41": {
-              "best_move": "Frustration",
-              "score": 25.9
-            },
-            "Slowbro_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Xatu_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "B"
-        },
-        "Koga": {
-          "score": 530.0,
-          "per_boss_mon": {
-            "Ariados_Lv40": {
-              "best_move": "Rock Slide",
-              "score": 114.0
-            },
-            "Venomoth_Lv41": {
-              "best_move": "Rock Slide",
-              "score": 117.0
-            },
-            "Forretress_Lv43": {
-              "best_move": "Rock Slide",
-              "score": 126.0
-            },
-            "Muk_Lv42": {
-              "best_move": "Earthquake",
-              "score": 149.0
-            },
-            "Crobat_Lv44": {
-              "best_move": "Rock Slide",
-              "score": 24.0
-            }
-          },
-          "tier": "A"
-        },
-        "Bruno": {
-          "score": 192.0,
-          "per_boss_mon": {
-            "Hitmontop_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
-              "score": 89.0
-            },
-            "Hitmonchan_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Onix_Lv43": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Machamp_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Karen": {
-          "score": 154.8,
-          "per_boss_mon": {
-            "Umbreon_Lv42": {
-              "best_move": "Rock Slide",
-              "score": 144.0
-            },
-            "Vileplume_Lv42": {
-              "best_move": "Rock Slide",
-              "score": 10.8
-            },
-            "Gengar_Lv45": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Murkrow_Lv44": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Houndoom_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Lance": {
-          "score": 133.0,
-          "per_boss_mon": {
-            "Gyarados_Lv44": {
-              "best_move": "Rock Slide",
-              "score": 133.0
-            },
-            "Dragonite_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite #2_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Aerodactyl_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Charizard_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite_Lv50": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "F"
-        }
-      },
-      "coverage": 4,
-      "variants_tested": 6,
-      "first_route": "Route 36 (Squirtbottle from Goldenrod Flower Shop) (gift)",
-      "tier": "B"
-    },
-    {
       "species": "Ekans",
       "evolved": "Arbok",
       "score": 1248.9,
       "best_moveset": [
         "Earthquake",
-        "Screech",
+        "Bite",
         "Sludge Bomb",
-        "Frustration"
+        "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
-            "Bite",
+            "Screech",
             "Sludge Bomb",
-            "Frustration"
+            "Return"
           ],
-          "score": 1016.9
+          "score": 1248.9
         },
         {
           "moves": [
@@ -8108,11 +8108,11 @@
           "score": 231.0,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Earthquake",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Earthquake",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -8395,7 +8395,7 @@
       "score": 1198.1,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Thief",
         "Hypnosis"
       ],
@@ -8403,20 +8403,20 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
             "Thief",
+            "Take Down",
             "Hypnosis"
           ],
-          "score": 1198.1
+          "score": 966.7
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
+            "Thief",
+            "Headbutt",
             "Hypnosis"
           ],
-          "score": 1198.1
+          "score": 918.0
         }
       ],
       "per_boss": {
@@ -8424,15 +8424,15 @@
           "score": 253.3,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 113.0
             },
             "Exeggutor_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 30.3
             },
             "Slowbro_Lv41": {
@@ -8450,11 +8450,11 @@
           "score": 306.8,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -8476,15 +8476,15 @@
           "score": 212.0,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 6.0
             },
             "Onix_Lv43": {
@@ -8502,11 +8502,11 @@
           "score": 230.9,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 86.9
             },
             "Gengar_Lv45": {
@@ -8528,11 +8528,11 @@
           "score": 195.1,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 48.1
             },
             "Dragonite #2_Lv47": {
@@ -8910,17 +8910,17 @@
         "Psychic",
         "Fly",
         "Thief",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psychic",
-            "Fly",
+            "Peck",
             "Thief",
-            "Return"
+            "Solar Beam"
           ],
-          "score": 1175.0
+          "score": 1157.1
         },
         {
           "moves": [
@@ -8937,11 +8937,11 @@
           "score": 153.0,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 43.0
             },
             "Exeggutor_Lv41": {
@@ -9015,7 +9015,7 @@
           "score": 66.8,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 66.8
             },
             "Vileplume_Lv42": {
@@ -9251,7 +9251,7 @@
       "best_moveset": [
         "Blizzard",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rock Smash"
       ],
       "alt_movesets": [
@@ -9260,7 +9260,7 @@
             "Blizzard",
             "Earthquake",
             "Icy Wind",
-            "Frustration"
+            "Return"
           ],
           "score": 1158.0
         },
@@ -9268,8 +9268,8 @@
           "moves": [
             "Blizzard",
             "Earthquake",
-            "Icy Wind",
-            "Return"
+            "Return",
+            "Rain Dance"
           ],
           "score": 1158.0
         }
@@ -9383,7 +9383,7 @@
           "score": 75.7,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 75.7
             },
             "Dragonite_Lv47": {
@@ -9594,7 +9594,7 @@
         "Thunder",
         "Rollout",
         "Light Screen",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -9602,18 +9602,18 @@
             "Thunder",
             "Rollout",
             "Light Screen",
-            "Return"
+            "Headbutt"
           ],
-          "score": 1141.2
+          "score": 1134.5
         },
         {
           "moves": [
             "Thunder",
             "Rollout",
             "Light Screen",
-            "Screech"
+            "Swift"
           ],
-          "score": 1070.0
+          "score": 1134.5
         }
       ],
       "per_boss": {
@@ -9625,7 +9625,7 @@
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 113.0
             },
             "Exeggutor_Lv41": {
@@ -9703,7 +9703,7 @@
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 65.7
             },
             "Gengar_Lv45": {
@@ -9765,7 +9765,7 @@
         "Earthquake",
         "Ice Punch",
         "Surf",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -9773,18 +9773,18 @@
             "Earthquake",
             "Ice Punch",
             "Surf",
-            "Return"
+            "Sludge Bomb"
           ],
-          "score": 1136.7
+          "score": 1120.0
         },
         {
           "moves": [
             "Earthquake",
             "Ice Punch",
             "Surf",
-            "Tail Whip"
+            "Rollout"
           ],
-          "score": 1136.0
+          "score": 1075.1
         }
       ],
       "per_boss": {
@@ -9896,7 +9896,7 @@
           "score": 136.8,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 136.8
             },
             "Dragonite_Lv47": {
@@ -9934,17 +9934,17 @@
       "score": 1128.5,
       "best_moveset": [
         "Petal Dance",
-        "Frustration",
         "Return",
-        "Sleep Powder"
+        "Sleep Powder",
+        "Acid"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Petal Dance",
-            "Frustration",
+            "Return",
             "Sleep Powder",
-            "Acid"
+            "Poison Powder"
           ],
           "score": 1128.5
         },
@@ -9953,9 +9953,9 @@
             "Petal Dance",
             "Return",
             "Sleep Powder",
-            "Acid"
+            "Stun Spore"
           ],
-          "score": 1128.5
+          "score": 1114.9
         }
       ],
       "per_boss": {
@@ -9963,11 +9963,11 @@
           "score": 177.1,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 67.1
             },
             "Exeggutor_Lv41": {
@@ -9989,11 +9989,11 @@
           "score": 284.9,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -10019,11 +10019,11 @@
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 77.0
             },
             "Onix_Lv43": {
@@ -10045,7 +10045,7 @@
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 61.5
             },
             "Gengar_Lv45": {
@@ -10067,11 +10067,11 @@
           "score": 178.1,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 31.1
             },
             "Dragonite #2_Lv47": {
@@ -10278,7 +10278,7 @@
         "Confusion",
         "Fly",
         "Reflect",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -10286,7 +10286,7 @@
             "Confusion",
             "Fly",
             "Thief",
-            "Frustration"
+            "Return"
           ],
           "score": 960.5
         },
@@ -10294,7 +10294,7 @@
           "moves": [
             "Confusion",
             "Fly",
-            "Thief",
+            "Peck",
             "Return"
           ],
           "score": 960.5
@@ -10305,11 +10305,11 @@
           "score": 174.8,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 64.8
             },
             "Exeggutor_Lv41": {
@@ -10335,11 +10335,11 @@
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 64.7
             },
             "Muk_Lv42": {
@@ -10357,15 +10357,15 @@
           "score": 210.9,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 4.9
             },
             "Onix_Lv43": {
@@ -10383,11 +10383,11 @@
           "score": 271.0,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 127.0
             },
             "Gengar_Lv45": {
@@ -10409,7 +10409,7 @@
           "score": 147.0,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
@@ -10955,6 +10955,177 @@
       "tier": "C"
     },
     {
+      "species": "Spinarak",
+      "evolved": "Ariados",
+      "score": 1070.7,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Dig",
+        "Return",
+        "Solar Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Dig",
+            "Return",
+            "Thief"
+          ],
+          "score": 1029.6
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Dig",
+            "Return",
+            "Leech Life"
+          ],
+          "score": 1027.7
+        }
+      ],
+      "per_boss": {
+        "Will": {
+          "score": 76.0,
+          "per_boss_mon": {
+            "Xatu_Lv40": {
+              "best_move": "Sludge Bomb",
+              "score": 76.0
+            },
+            "Jynx_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Slowbro_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Xatu_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "F"
+        },
+        "Koga": {
+          "score": 203.0,
+          "per_boss_mon": {
+            "Ariados_Lv40": {
+              "best_move": "Return",
+              "score": 114.0
+            },
+            "Venomoth_Lv41": {
+              "best_move": "Return",
+              "score": 89.0
+            },
+            "Forretress_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Muk_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Crobat_Lv44": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Bruno": {
+          "score": 358.8,
+          "per_boss_mon": {
+            "Hitmontop_Lv42": {
+              "best_move": "Sludge Bomb",
+              "score": 103.0
+            },
+            "Hitmonlee_Lv42": {
+              "best_move": "Sludge Bomb",
+              "score": 103.0
+            },
+            "Hitmonchan_Lv42": {
+              "best_move": "Sludge Bomb",
+              "score": 103.0
+            },
+            "Onix_Lv43": {
+              "best_move": "Solar Beam",
+              "score": 49.8
+            },
+            "Machamp_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "A"
+        },
+        "Karen": {
+          "score": 284.4,
+          "per_boss_mon": {
+            "Umbreon_Lv42": {
+              "best_move": "Sludge Bomb",
+              "score": 144.0
+            },
+            "Vileplume_Lv42": {
+              "best_move": "Sludge Bomb",
+              "score": 127.0
+            },
+            "Gengar_Lv45": {
+              "best_move": "Dig",
+              "score": 13.4
+            },
+            "Murkrow_Lv44": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Houndoom_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Lance": {
+          "score": 148.4,
+          "per_boss_mon": {
+            "Gyarados_Lv44": {
+              "best_move": "Sludge Bomb",
+              "score": 147.0
+            },
+            "Dragonite_Lv47": {
+              "best_move": "Sludge Bomb",
+              "score": 1.4
+            },
+            "Dragonite #2_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv50": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "F"
+        }
+      },
+      "coverage": 3,
+      "variants_tested": 6,
+      "first_route": "Route 30",
+      "tier": "C"
+    },
+    {
       "species": "Sandshrew",
       "evolved": "Sandslash",
       "score": 1070.6,
@@ -10962,13 +11133,13 @@
         "Earthquake",
         "Rollout",
         "Iron Tail",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
-            "Rollout",
+            "Sand Attack",
             "Iron Tail",
             "Return"
           ],
@@ -10977,11 +11148,11 @@
         {
           "moves": [
             "Earthquake",
-            "Sand Attack",
+            "Rollout",
             "Iron Tail",
-            "Frustration"
+            "Strength"
           ],
-          "score": 1070.6
+          "score": 1029.1
         }
       ],
       "per_boss": {
@@ -10989,7 +11160,7 @@
           "score": 123.7,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
@@ -11093,7 +11264,7 @@
           "score": 59.6,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 59.6
             },
             "Dragonite_Lv47": {
@@ -11299,20 +11470,20 @@
     {
       "species": "Goldeen",
       "evolved": "Seaking",
-      "score": 1044.9,
+      "score": 1025.7,
       "best_moveset": [
         "Blizzard",
         "Surf",
-        "Tail Whip",
-        "Frustration"
+        "Peck",
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Blizzard",
             "Surf",
-            "Peck",
-            "Frustration"
+            "Icy Wind",
+            "Return"
           ],
           "score": 1025.7
         },
@@ -11320,7 +11491,7 @@
           "moves": [
             "Blizzard",
             "Surf",
-            "Peck",
+            "Rain Dance",
             "Return"
           ],
           "score": 1025.7
@@ -11328,15 +11499,15 @@
       ],
       "per_boss": {
         "Will": {
-          "score": 223.0,
+          "score": 209.5,
           "per_boss_mon": {
             "Xatu_Lv40": {
               "best_move": "Blizzard",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
-              "score": 113.0
+              "best_move": "Return",
+              "score": 99.5
             },
             "Exeggutor_Lv41": {
               "best_move": "",
@@ -11361,7 +11532,7 @@
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -11380,15 +11551,15 @@
           "tier": "B"
         },
         "Bruno": {
-          "score": 206.0,
+          "score": 204.7,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
+              "best_move": "Return",
+              "score": 101.7
             },
             "Hitmonchan_Lv42": {
               "best_move": "",
@@ -11406,15 +11577,15 @@
           "tier": "C"
         },
         "Karen": {
-          "score": 173.2,
+          "score": 168.7,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
               "best_move": "Blizzard",
-              "score": 29.2
+              "score": 24.7
             },
             "Gengar_Lv45": {
               "best_move": "",
@@ -11435,7 +11606,7 @@
           "score": 158.4,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
@@ -11468,42 +11639,42 @@
       "tier": "C"
     },
     {
-      "species": "Spinarak",
-      "evolved": "Ariados",
-      "score": 1029.6,
+      "species": "Tyrogue",
+      "evolved": "Hitmonchan",
+      "score": 1017.1,
       "best_moveset": [
-        "Sludge Bomb",
-        "Dig",
-        "Frustration",
-        "Thief"
+        "Ice Punch",
+        "Mach Punch",
+        "Return",
+        "Fire Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sludge Bomb",
-            "Dig",
-            "Return",
-            "Thief"
+            "Ice Punch",
+            "Mach Punch",
+            "Thunder Punch",
+            "Return"
           ],
-          "score": 1029.6
+          "score": 994.2
         },
         {
           "moves": [
-            "Sludge Bomb",
-            "Dig",
-            "Frustration",
-            "Leech Life"
+            "Ice Punch",
+            "Sunny Day",
+            "Thunder Punch",
+            "Return"
           ],
-          "score": 1027.7
+          "score": 984.7
         }
       ],
       "per_boss": {
         "Will": {
-          "score": 76.0,
+          "score": 98.2,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Sludge Bomb",
-              "score": 76.0
+              "best_move": "Return",
+              "score": 98.2
             },
             "Jynx_Lv41": {
               "best_move": "",
@@ -11525,19 +11696,19 @@
           "tier": "F"
         },
         "Koga": {
-          "score": 203.0,
+          "score": 262.9,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
-              "score": 89.0
+              "best_move": "Return",
+              "score": 117.0
             },
             "Forretress_Lv43": {
-              "best_move": "",
-              "score": 0.0
+              "best_move": "Fire Punch",
+              "score": 31.9
             },
             "Muk_Lv42": {
               "best_move": "",
@@ -11548,48 +11719,48 @@
               "score": 0.0
             }
           },
-          "tier": "C"
+          "tier": "B"
         },
         "Bruno": {
-          "score": 317.7,
+          "score": 214.0,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Sludge Bomb",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Sludge Bomb",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Sludge Bomb",
-              "score": 103.0
+              "best_move": "Return",
+              "score": 8.0
             },
             "Onix_Lv43": {
-              "best_move": "Thief",
-              "score": 8.7
+              "best_move": "",
+              "score": 0.0
             },
             "Machamp_Lv46": {
               "best_move": "",
               "score": 0.0
             }
           },
-          "tier": "B"
+          "tier": "C"
         },
         "Karen": {
-          "score": 284.4,
+          "score": 278.7,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Sludge Bomb",
+              "best_move": "Mach Punch",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Sludge Bomb",
+              "best_move": "Return",
               "score": 127.0
             },
             "Gengar_Lv45": {
-              "best_move": "Dig",
-              "score": 13.4
+              "best_move": "Ice Punch",
+              "score": 7.7
             },
             "Murkrow_Lv44": {
               "best_move": "",
@@ -11603,15 +11774,15 @@
           "tier": "B"
         },
         "Lance": {
-          "score": 148.4,
+          "score": 163.3,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Sludge Bomb",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Sludge Bomb",
-              "score": 1.4
+              "best_move": "Ice Punch",
+              "score": 16.3
             },
             "Dragonite #2_Lv47": {
               "best_move": "",
@@ -11635,7 +11806,7 @@
       },
       "coverage": 3,
       "variants_tested": 6,
-      "first_route": "Route 30",
+      "first_route": "Mt. Mortar (Karate King, requires Surf + Waterfall) (gift)",
       "tier": "C"
     },
     {
@@ -11645,13 +11816,13 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Petal Dance",
+            "Solar Beam",
             "Sludge Bomb",
             "Return",
             "Sleep Powder"
@@ -11662,7 +11833,7 @@
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Stun Spore"
           ],
           "score": 895.0
@@ -11699,11 +11870,11 @@
           "score": 188.7,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 74.7
             },
             "Forretress_Lv43": {
@@ -11987,14 +12158,14 @@
       "best_moveset": [
         "Sludge Bomb",
         "Solar Beam",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Solar Beam",
+            "Razor Leaf",
             "Return",
             "Sleep Powder"
           ],
@@ -12003,11 +12174,11 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Razor Leaf",
-            "Frustration",
-            "Sleep Powder"
+            "Solar Beam",
+            "Return",
+            "Stun Spore"
           ],
-          "score": 1010.9
+          "score": 840.5
         }
       ],
       "per_boss": {
@@ -12041,11 +12212,11 @@
           "score": 180.1,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 66.1
             },
             "Forretress_Lv43": {
@@ -12152,46 +12323,46 @@
       "tier": "C"
     },
     {
-      "species": "Tyrogue",
-      "evolved": "Hitmonchan",
-      "score": 994.2,
+      "species": "Krabby",
+      "evolved": "Kingler",
+      "score": 999.1,
       "best_moveset": [
-        "Ice Punch",
-        "Mach Punch",
-        "Thunder Punch",
-        "Frustration"
+        "Blizzard",
+        "Surf",
+        "Return",
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Punch",
-            "Mach Punch",
-            "Thunder Punch",
-            "Return"
+            "Blizzard",
+            "Surf",
+            "Return",
+            "Thief"
           ],
-          "score": 994.2
+          "score": 938.6
         },
         {
           "moves": [
-            "Ice Punch",
-            "Sunny Day",
-            "Thunder Punch",
-            "Frustration"
+            "Blizzard",
+            "Surf",
+            "Icy Wind",
+            "Return"
           ],
-          "score": 984.7
+          "score": 938.6
         }
       ],
       "per_boss": {
         "Will": {
-          "score": 98.2,
+          "score": 135.3,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
-              "score": 98.2
+              "best_move": "Return",
+              "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "",
-              "score": 0.0
+              "best_move": "Return",
+              "score": 25.3
             },
             "Exeggutor_Lv41": {
               "best_move": "",
@@ -12206,22 +12377,22 @@
               "score": 0.0
             }
           },
-          "tier": "F"
+          "tier": "C"
         },
         "Koga": {
-          "score": 240.1,
+          "score": 231.0,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
-              "best_move": "Mach Punch",
-              "score": 9.1
+              "best_move": "",
+              "score": 0.0
             },
             "Muk_Lv42": {
               "best_move": "",
@@ -12235,19 +12406,19 @@
           "tier": "C"
         },
         "Bruno": {
-          "score": 214.0,
+          "score": 309.0,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
-              "score": 8.0
+              "best_move": "Return",
+              "score": 103.0
             },
             "Onix_Lv43": {
               "best_move": "",
@@ -12258,22 +12429,22 @@
               "score": 0.0
             }
           },
-          "tier": "C"
+          "tier": "B"
         },
         "Karen": {
-          "score": 278.7,
+          "score": 150.8,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Mach Punch",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
-              "score": 127.0
+              "best_move": "Return",
+              "score": 6.8
             },
             "Gengar_Lv45": {
-              "best_move": "Ice Punch",
-              "score": 7.7
+              "best_move": "",
+              "score": 0.0
             },
             "Murkrow_Lv44": {
               "best_move": "",
@@ -12284,18 +12455,18 @@
               "score": 0.0
             }
           },
-          "tier": "B"
+          "tier": "C"
         },
         "Lance": {
-          "score": 163.3,
+          "score": 172.9,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
-              "best_move": "Ice Punch",
-              "score": 16.3
+              "best_move": "Blizzard",
+              "score": 25.9
             },
             "Dragonite #2_Lv47": {
               "best_move": "",
@@ -12317,9 +12488,9 @@
           "tier": "F"
         }
       },
-      "coverage": 3,
+      "coverage": 4,
       "variants_tested": 6,
-      "first_route": "Mt. Mortar (Karate King, requires Surf + Waterfall) (gift)",
+      "first_route": "Cherrygrove City (old_rod)",
       "tier": "C"
     },
     {
@@ -12330,26 +12501,26 @@
         "Shadow Ball",
         "Blizzard",
         "Thunder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Blizzard",
-            "Thunder",
-            "Return"
-          ],
-          "score": 973.1
-        },
         {
           "moves": [
             "Scary Face",
             "Blizzard",
             "Thunder",
-            "Frustration"
+            "Return"
           ],
           "score": 961.0
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Blizzard",
+            "Thunder",
+            "Strength"
+          ],
+          "score": 904.5
         }
       ],
       "per_boss": {
@@ -12383,11 +12554,11 @@
           "score": 266.4,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -12409,11 +12580,11 @@
           "score": 154.9,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 51.9
             },
             "Hitmonchan_Lv42": {
@@ -12435,11 +12606,11 @@
           "score": 188.6,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 44.6
             },
             "Gengar_Lv45": {
@@ -12499,7 +12670,7 @@
       "score": 961.6,
       "best_moveset": [
         "Fly",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Swords Dance"
       ],
@@ -12507,7 +12678,7 @@
         {
           "moves": [
             "Fly",
-            "Frustration",
+            "Return",
             "Iron Tail",
             "Thief"
           ],
@@ -12517,7 +12688,7 @@
           "moves": [
             "Fly",
             "Peck",
-            "Frustration",
+            "Return",
             "Iron Tail"
           ],
           "score": 781.9
@@ -12528,11 +12699,11 @@
           "score": 113.3,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 3.3
             },
             "Exeggutor_Lv41": {
@@ -12554,15 +12725,15 @@
           "score": 255.4,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 24.4
             },
             "Muk_Lv42": {
@@ -12580,11 +12751,11 @@
           "score": 206.0,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
@@ -12606,11 +12777,11 @@
           "score": 239.9,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 95.9
             },
             "Gengar_Lv45": {
@@ -12632,7 +12803,7 @@
           "score": 147.0,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 147.0
             },
             "Dragonite_Lv47": {
@@ -12843,7 +13014,7 @@
         "Wing Attack",
         "Screech",
         "Solar Beam",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -12860,7 +13031,7 @@
             "Wing Attack",
             "Thief",
             "Solar Beam",
-            "Frustration"
+            "Return"
           ],
           "score": 737.1
         }
@@ -12870,7 +13041,7 @@
           "score": 110.0,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
@@ -12948,7 +13119,7 @@
           "score": 144.0,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
@@ -12974,7 +13145,7 @@
           "score": 124.1,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 124.1
             },
             "Dragonite_Lv47": {
@@ -13014,7 +13185,7 @@
         "Ice Punch",
         "Shadow Ball",
         "Thunder Punch",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -13022,9 +13193,9 @@
             "Ice Punch",
             "Shadow Ball",
             "Thunder Punch",
-            "Return"
+            "Iron Tail"
           ],
-          "score": 951.9
+          "score": 743.1
         },
         {
           "moves": [
@@ -13067,11 +13238,11 @@
           "score": 266.3,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -13093,11 +13264,11 @@
           "score": 175.2,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 72.2
             },
             "Hitmonchan_Lv42": {
@@ -13119,11 +13290,11 @@
           "score": 179.2,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 35.2
             },
             "Gengar_Lv45": {
@@ -13184,7 +13355,7 @@
       "best_moveset": [
         "Sludge Bomb",
         "Twineedle",
-        "Frustration",
+        "Return",
         "Pursuit"
       ],
       "alt_movesets": [
@@ -13193,16 +13364,16 @@
             "Sludge Bomb",
             "Twineedle",
             "Return",
-            "Pursuit"
+            "Sunny Day"
           ],
           "score": 948.5
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Twineedle",
-            "Frustration",
-            "Return"
+            "Sunny Day",
+            "Return",
+            "Pursuit"
           ],
           "score": 948.5
         }
@@ -13238,11 +13409,11 @@
           "score": 215.8,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 101.8
             },
             "Forretress_Lv43": {
@@ -13356,18 +13527,9 @@
         "Thunder",
         "Shadow Ball",
         "Icy Wind",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Thunder",
-            "Shadow Ball",
-            "Icy Wind",
-            "Return"
-          ],
-          "score": 947.5
-        },
         {
           "moves": [
             "Thunder",
@@ -13376,6 +13538,15 @@
             "Bite"
           ],
           "score": 856.1
+        },
+        {
+          "moves": [
+            "Thunder",
+            "Shadow Ball",
+            "Icy Wind",
+            "Iron Tail"
+          ],
+          "score": 749.2
         }
       ],
       "per_boss": {
@@ -13409,11 +13580,11 @@
           "score": 268.4,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
@@ -13435,11 +13606,11 @@
           "score": 151.3,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 48.3
             },
             "Hitmonchan_Lv42": {
@@ -13461,11 +13632,11 @@
           "score": 169.7,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 25.7
             },
             "Gengar_Lv45": {
@@ -13520,177 +13691,6 @@
       "tier": "C"
     },
     {
-      "species": "Krabby",
-      "evolved": "Kingler",
-      "score": 938.6,
-      "best_moveset": [
-        "Blizzard",
-        "Surf",
-        "Frustration",
-        "Thief"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Blizzard",
-            "Surf",
-            "Icy Wind",
-            "Frustration"
-          ],
-          "score": 938.6
-        },
-        {
-          "moves": [
-            "Blizzard",
-            "Surf",
-            "Icy Wind",
-            "Return"
-          ],
-          "score": 938.6
-        }
-      ],
-      "per_boss": {
-        "Will": {
-          "score": 126.9,
-          "per_boss_mon": {
-            "Xatu_Lv40": {
-              "best_move": "Frustration",
-              "score": 110.0
-            },
-            "Jynx_Lv41": {
-              "best_move": "Frustration",
-              "score": 16.9
-            },
-            "Exeggutor_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Slowbro_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Xatu_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Koga": {
-          "score": 198.8,
-          "per_boss_mon": {
-            "Ariados_Lv40": {
-              "best_move": "Frustration",
-              "score": 114.0
-            },
-            "Venomoth_Lv41": {
-              "best_move": "Frustration",
-              "score": 84.8
-            },
-            "Forretress_Lv43": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Muk_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Crobat_Lv44": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Bruno": {
-          "score": 291.4,
-          "per_boss_mon": {
-            "Hitmontop_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
-              "score": 85.4
-            },
-            "Onix_Lv43": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Machamp_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "B"
-        },
-        "Karen": {
-          "score": 148.6,
-          "per_boss_mon": {
-            "Umbreon_Lv42": {
-              "best_move": "Frustration",
-              "score": 144.0
-            },
-            "Vileplume_Lv42": {
-              "best_move": "Frustration",
-              "score": 4.6
-            },
-            "Gengar_Lv45": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Murkrow_Lv44": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Houndoom_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Lance": {
-          "score": 172.9,
-          "per_boss_mon": {
-            "Gyarados_Lv44": {
-              "best_move": "Frustration",
-              "score": 147.0
-            },
-            "Dragonite_Lv47": {
-              "best_move": "Blizzard",
-              "score": 25.9
-            },
-            "Dragonite #2_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Aerodactyl_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Charizard_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite_Lv50": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "F"
-        }
-      },
-      "coverage": 4,
-      "variants_tested": 6,
-      "first_route": "Cherrygrove City (old_rod)",
-      "tier": "C"
-    },
-    {
       "species": "Gligar",
       "evolved": "Gligar",
       "score": 896.1,
@@ -13698,7 +13698,7 @@
         "Iron Tail",
         "Sludge Bomb",
         "Screech",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -13706,9 +13706,9 @@
             "Iron Tail",
             "Sludge Bomb",
             "Feint Attack",
-            "Frustration"
+            "Screech"
           ],
-          "score": 738.3
+          "score": 852.0
         },
         {
           "moves": [
@@ -13725,7 +13725,7 @@
           "score": 110.0,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 110.0
             },
             "Jynx_Lv41": {
@@ -13751,15 +13751,15 @@
           "score": 232.6,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 1.6
             },
             "Muk_Lv42": {
@@ -13777,15 +13777,15 @@
           "score": 276.1,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 70.1
             },
             "Onix_Lv43": {
@@ -13803,11 +13803,11 @@
           "score": 178.7,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 34.7
             },
             "Gengar_Lv45": {
@@ -13829,7 +13829,7 @@
           "score": 98.8,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 98.8
             },
             "Dragonite_Lv47": {
@@ -13869,18 +13869,9 @@
         "Ice Punch",
         "Blizzard",
         "Surf",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Ice Punch",
-            "Surf",
-            "Tail Whip",
-            "Iron Tail"
-          ],
-          "score": 842.4
-        },
         {
           "moves": [
             "Ice Punch",
@@ -13889,6 +13880,15 @@
             "Iron Tail"
           ],
           "score": 827.3
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Surf",
+            "Rollout",
+            "Iron Tail"
+          ],
+          "score": 808.4
         }
       ],
       "per_boss": {
@@ -13900,7 +13900,7 @@
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 55.1
             },
             "Exeggutor_Lv41": {
@@ -13952,7 +13952,7 @@
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 78.9
             },
             "Hitmonchan_Lv42": {
@@ -14000,7 +14000,7 @@
           "score": 127.5,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 127.5
             },
             "Dragonite_Lv47": {
@@ -14033,196 +14033,16 @@
       "tier": "C"
     },
     {
-      "species": "Sunflora",
-      "evolved": "Sunflora",
-      "score": 820.7,
-      "best_moveset": [
-        "Giga Drain",
-        "Sludge Bomb",
-        "Frustration",
-        "Sunny Day"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Frustration",
-            "Return"
-          ],
-          "score": 820.7
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Return",
-            "Sunny Day"
-          ],
-          "score": 820.7
-        }
-      ],
-      "per_boss": {
-        "Will": {
-          "score": 134.6,
-          "per_boss_mon": {
-            "Xatu_Lv40": {
-              "best_move": "Frustration",
-              "score": 110.0
-            },
-            "Jynx_Lv41": {
-              "best_move": "Frustration",
-              "score": 24.6
-            },
-            "Exeggutor_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Slowbro_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Xatu_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Koga": {
-          "score": 251.0,
-          "per_boss_mon": {
-            "Ariados_Lv40": {
-              "best_move": "Frustration",
-              "score": 114.0
-            },
-            "Venomoth_Lv41": {
-              "best_move": "Frustration",
-              "score": 117.0
-            },
-            "Forretress_Lv43": {
-              "best_move": "Giga Drain",
-              "score": 20.0
-            },
-            "Muk_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Crobat_Lv44": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Bruno": {
-          "score": 160.4,
-          "per_boss_mon": {
-            "Hitmontop_Lv42": {
-              "best_move": "Giga Drain",
-              "score": 103.0
-            },
-            "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
-              "score": 57.4
-            },
-            "Hitmonchan_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Onix_Lv43": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Machamp_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Karen": {
-          "score": 165.7,
-          "per_boss_mon": {
-            "Umbreon_Lv42": {
-              "best_move": "Giga Drain",
-              "score": 144.0
-            },
-            "Vileplume_Lv42": {
-              "best_move": "Frustration",
-              "score": 21.7
-            },
-            "Gengar_Lv45": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Murkrow_Lv44": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Houndoom_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Lance": {
-          "score": 109.0,
-          "per_boss_mon": {
-            "Gyarados_Lv44": {
-              "best_move": "Frustration",
-              "score": 109.0
-            },
-            "Dragonite_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite #2_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Aerodactyl_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Charizard_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite_Lv50": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "F"
-        }
-      },
-      "coverage": 4,
-      "variants_tested": 5,
-      "first_route": "National Park (stone)",
-      "tier": "C"
-    },
-    {
       "species": "Cloyster",
       "evolved": "Cloyster",
-      "score": 809.4,
+      "score": 838.6,
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Frustration",
-        "Rain Dance"
+        "Return",
+        "Leer"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Frustration"
-          ],
-          "score": 809.4
-        },
         {
           "moves": [
             "Ice Beam",
@@ -14231,19 +14051,28 @@
             "Return"
           ],
           "score": 809.4
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Blizzard",
+            "Surf",
+            "Swift"
+          ],
+          "score": 756.2
         }
       ],
       "per_boss": {
         "Will": {
-          "score": 158.2,
+          "score": 182.3,
           "per_boss_mon": {
             "Xatu_Lv40": {
               "best_move": "Ice Beam",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
-              "score": 48.2
+              "best_move": "Return",
+              "score": 72.3
             },
             "Exeggutor_Lv41": {
               "best_move": "",
@@ -14287,19 +14116,19 @@
           "tier": "C"
         },
         "Bruno": {
-          "score": 216.2,
+          "score": 221.3,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
               "best_move": "Ice Beam",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Frustration",
-              "score": 10.2
+              "best_move": "Return",
+              "score": 15.3
             },
             "Onix_Lv43": {
               "best_move": "",
@@ -14310,7 +14139,7 @@
               "score": 0.0
             }
           },
-          "tier": "C"
+          "tier": "B"
         },
         "Karen": {
           "score": 110.0,
@@ -14372,6 +14201,348 @@
       "coverage": 3,
       "variants_tested": 5,
       "first_route": "New Bark Town (good_rod) (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Sunflora",
+      "evolved": "Sunflora",
+      "score": 820.7,
+      "best_moveset": [
+        "Giga Drain",
+        "Sludge Bomb",
+        "Return",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Return",
+            "Attract"
+          ],
+          "score": 820.7
+        },
+        {
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Return",
+            "Flash"
+          ],
+          "score": 820.7
+        }
+      ],
+      "per_boss": {
+        "Will": {
+          "score": 134.6,
+          "per_boss_mon": {
+            "Xatu_Lv40": {
+              "best_move": "Return",
+              "score": 110.0
+            },
+            "Jynx_Lv41": {
+              "best_move": "Return",
+              "score": 24.6
+            },
+            "Exeggutor_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Slowbro_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Xatu_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Koga": {
+          "score": 251.0,
+          "per_boss_mon": {
+            "Ariados_Lv40": {
+              "best_move": "Return",
+              "score": 114.0
+            },
+            "Venomoth_Lv41": {
+              "best_move": "Return",
+              "score": 117.0
+            },
+            "Forretress_Lv43": {
+              "best_move": "Giga Drain",
+              "score": 20.0
+            },
+            "Muk_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Crobat_Lv44": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Bruno": {
+          "score": 160.4,
+          "per_boss_mon": {
+            "Hitmontop_Lv42": {
+              "best_move": "Giga Drain",
+              "score": 103.0
+            },
+            "Hitmonlee_Lv42": {
+              "best_move": "Return",
+              "score": 57.4
+            },
+            "Hitmonchan_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Onix_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Machamp_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Karen": {
+          "score": 165.7,
+          "per_boss_mon": {
+            "Umbreon_Lv42": {
+              "best_move": "Giga Drain",
+              "score": 144.0
+            },
+            "Vileplume_Lv42": {
+              "best_move": "Return",
+              "score": 21.7
+            },
+            "Gengar_Lv45": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Murkrow_Lv44": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Houndoom_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Lance": {
+          "score": 109.0,
+          "per_boss_mon": {
+            "Gyarados_Lv44": {
+              "best_move": "Return",
+              "score": 109.0
+            },
+            "Dragonite_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite #2_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv50": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "F"
+        }
+      },
+      "coverage": 4,
+      "variants_tested": 5,
+      "first_route": "National Park (stone)",
+      "tier": "C"
+    },
+    {
+      "species": "Horsea",
+      "evolved": "Seadra",
+      "score": 806.7,
+      "best_moveset": [
+        "Blizzard",
+        "Surf",
+        "Leer",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Dragon Breath",
+            "Return"
+          ],
+          "score": 767.0
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Surf",
+            "Hydro Pump",
+            "Icy Wind"
+          ],
+          "score": 761.4
+        }
+      ],
+      "per_boss": {
+        "Will": {
+          "score": 133.1,
+          "per_boss_mon": {
+            "Xatu_Lv40": {
+              "best_move": "Blizzard",
+              "score": 110.0
+            },
+            "Jynx_Lv41": {
+              "best_move": "Return",
+              "score": 23.1
+            },
+            "Exeggutor_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Slowbro_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Xatu_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Koga": {
+          "score": 185.3,
+          "per_boss_mon": {
+            "Ariados_Lv40": {
+              "best_move": "Surf",
+              "score": 114.0
+            },
+            "Venomoth_Lv41": {
+              "best_move": "Surf",
+              "score": 71.3
+            },
+            "Forretress_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Muk_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Crobat_Lv44": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Bruno": {
+          "score": 211.5,
+          "per_boss_mon": {
+            "Hitmontop_Lv42": {
+              "best_move": "Surf",
+              "score": 103.0
+            },
+            "Hitmonlee_Lv42": {
+              "best_move": "Surf",
+              "score": 103.0
+            },
+            "Hitmonchan_Lv42": {
+              "best_move": "Surf",
+              "score": 5.5
+            },
+            "Onix_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Machamp_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Karen": {
+          "score": 129.9,
+          "per_boss_mon": {
+            "Umbreon_Lv42": {
+              "best_move": "Surf",
+              "score": 129.9
+            },
+            "Vileplume_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gengar_Lv45": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Murkrow_Lv44": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Houndoom_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "F"
+        },
+        "Lance": {
+          "score": 147.0,
+          "per_boss_mon": {
+            "Gyarados_Lv44": {
+              "best_move": "Return",
+              "score": 147.0
+            },
+            "Dragonite_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite #2_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv46": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv50": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "F"
+        }
+      },
+      "coverage": 3,
+      "variants_tested": 6,
+      "first_route": "Whirl Islands (good_rod)",
       "tier": "C"
     },
     {
@@ -14546,46 +14717,46 @@
       "tier": "C"
     },
     {
-      "species": "Horsea",
-      "evolved": "Seadra",
-      "score": 767.0,
+      "species": "Aipom",
+      "evolved": "Aipom",
+      "score": 757.8,
       "best_moveset": [
-        "Blizzard",
-        "Surf",
-        "Dragon Breath",
-        "Frustration"
+        "Shadow Ball",
+        "Ice Punch",
+        "Thunder",
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Blizzard",
-            "Surf",
-            "Rain Dance",
-            "Frustration"
+            "Shadow Ball",
+            "Ice Punch",
+            "Thunder Punch",
+            "Return"
           ],
-          "score": 767.0
+          "score": 751.8
         },
         {
           "moves": [
-            "Blizzard",
-            "Surf",
-            "Hydro Pump",
-            "Icy Wind"
+            "Shadow Ball",
+            "Screech",
+            "Thunder Punch",
+            "Fire Punch"
           ],
-          "score": 761.4
+          "score": 671.9
         }
       ],
       "per_boss": {
         "Will": {
-          "score": 125.4,
+          "score": 120.2,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Blizzard",
+              "best_move": "Shadow Ball",
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
-              "score": 15.4
+              "best_move": "Shadow Ball",
+              "score": 10.2
             },
             "Exeggutor_Lv41": {
               "best_move": "",
@@ -14600,22 +14771,22 @@
               "score": 0.0
             }
           },
-          "tier": "C"
+          "tier": "F"
         },
         "Koga": {
-          "score": 185.3,
+          "score": 235.5,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Surf",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Surf",
-              "score": 71.3
+              "best_move": "Return",
+              "score": 117.0
             },
             "Forretress_Lv43": {
-              "best_move": "",
-              "score": 0.0
+              "best_move": "Thunder",
+              "score": 4.5
             },
             "Muk_Lv42": {
               "best_move": "",
@@ -14629,19 +14800,19 @@
           "tier": "C"
         },
         "Bruno": {
-          "score": 211.5,
+          "score": 140.8,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Surf",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Surf",
-              "score": 103.0
+              "best_move": "Return",
+              "score": 37.8
             },
             "Hitmonchan_Lv42": {
-              "best_move": "Surf",
-              "score": 5.5
+              "best_move": "",
+              "score": 0.0
             },
             "Onix_Lv43": {
               "best_move": "",
@@ -14655,11 +14826,11 @@
           "tier": "C"
         },
         "Karen": {
-          "score": 129.9,
+          "score": 140.6,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Surf",
-              "score": 129.9
+              "best_move": "Return",
+              "score": 140.6
             },
             "Vileplume_Lv42": {
               "best_move": "",
@@ -14678,14 +14849,14 @@
               "score": 0.0
             }
           },
-          "tier": "F"
+          "tier": "C"
         },
         "Lance": {
-          "score": 115.0,
+          "score": 120.7,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
-              "score": 115.0
+              "best_move": "Thunder",
+              "score": 120.7
             },
             "Dragonite_Lv47": {
               "best_move": "",
@@ -14713,7 +14884,7 @@
       },
       "coverage": 3,
       "variants_tested": 6,
-      "first_route": "Whirl Islands (good_rod)",
+      "first_route": "Route 33 (headbutt)",
       "tier": "C"
     },
     {
@@ -14888,177 +15059,6 @@
       "tier": "C"
     },
     {
-      "species": "Aipom",
-      "evolved": "Aipom",
-      "score": 751.8,
-      "best_moveset": [
-        "Shadow Ball",
-        "Ice Punch",
-        "Thunder Punch",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Ice Punch",
-            "Thunder Punch",
-            "Return"
-          ],
-          "score": 751.8
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Screech",
-            "Thunder Punch",
-            "Fire Punch"
-          ],
-          "score": 671.9
-        }
-      ],
-      "per_boss": {
-        "Will": {
-          "score": 120.2,
-          "per_boss_mon": {
-            "Xatu_Lv40": {
-              "best_move": "Shadow Ball",
-              "score": 110.0
-            },
-            "Jynx_Lv41": {
-              "best_move": "Shadow Ball",
-              "score": 10.2
-            },
-            "Exeggutor_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Slowbro_Lv41": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Xatu_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "F"
-        },
-        "Koga": {
-          "score": 235.1,
-          "per_boss_mon": {
-            "Ariados_Lv40": {
-              "best_move": "Frustration",
-              "score": 114.0
-            },
-            "Venomoth_Lv41": {
-              "best_move": "Frustration",
-              "score": 117.0
-            },
-            "Forretress_Lv43": {
-              "best_move": "Thunder Punch",
-              "score": 4.1
-            },
-            "Muk_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Crobat_Lv44": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Bruno": {
-          "score": 140.8,
-          "per_boss_mon": {
-            "Hitmontop_Lv42": {
-              "best_move": "Frustration",
-              "score": 103.0
-            },
-            "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
-              "score": 37.8
-            },
-            "Hitmonchan_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Onix_Lv43": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Machamp_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Karen": {
-          "score": 140.6,
-          "per_boss_mon": {
-            "Umbreon_Lv42": {
-              "best_move": "Frustration",
-              "score": 140.6
-            },
-            "Vileplume_Lv42": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Gengar_Lv45": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Murkrow_Lv44": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Houndoom_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "C"
-        },
-        "Lance": {
-          "score": 115.0,
-          "per_boss_mon": {
-            "Gyarados_Lv44": {
-              "best_move": "Thunder Punch",
-              "score": 115.0
-            },
-            "Dragonite_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite #2_Lv47": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Aerodactyl_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Charizard_Lv46": {
-              "best_move": "",
-              "score": 0.0
-            },
-            "Dragonite_Lv50": {
-              "best_move": "",
-              "score": 0.0
-            }
-          },
-          "tier": "F"
-        }
-      },
-      "coverage": 3,
-      "variants_tested": 6,
-      "first_route": "Route 33 (headbutt)",
-      "tier": "C"
-    },
-    {
       "species": "Growlithe",
       "evolved": "Growlithe",
       "score": 745.5,
@@ -15066,7 +15066,7 @@
         "Flamethrower",
         "Fire Blast",
         "Bite",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -15149,7 +15149,7 @@
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 14.2
             },
             "Hitmonchan_Lv42": {
@@ -15197,7 +15197,7 @@
           "score": 33.2,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 33.2
             },
             "Dragonite_Lv47": {
@@ -15237,7 +15237,7 @@
         "Ancient Power",
         "Surf",
         "Earthquake",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -15245,16 +15245,16 @@
             "Ancient Power",
             "Surf",
             "Earthquake",
-            "Return"
+            "Strength"
           ],
-          "score": 737.9
+          "score": 737.6
         },
         {
           "moves": [
             "Ancient Power",
             "Surf",
             "Earthquake",
-            "Strength"
+            "Headbutt"
           ],
           "score": 737.6
         }
@@ -15320,7 +15320,7 @@
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 24.3
             },
             "Hitmonchan_Lv42": {
@@ -15346,7 +15346,7 @@
               "score": 144.0
             },
             "Vileplume_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 2.0
             },
             "Gengar_Lv45": {
@@ -15425,7 +15425,7 @@
             "Thunder",
             "Shadow Ball",
             "Thief",
-            "Frustration"
+            "Return"
           ],
           "score": 583.7
         }
@@ -15587,7 +15587,7 @@
             "Psybeam",
             "Gust",
             "Solar Beam",
-            "Frustration"
+            "Return"
           ],
           "score": 707.1
         },
@@ -15596,9 +15596,9 @@
             "Psybeam",
             "Gust",
             "Solar Beam",
-            "Return"
+            "Sleep Powder"
           ],
-          "score": 707.1
+          "score": 700.8
         }
       ],
       "per_boss": {
@@ -15749,7 +15749,7 @@
       "best_moveset": [
         "Shadow Ball",
         "Growl",
-        "Frustration",
+        "Return",
         "Iron Tail"
       ],
       "alt_movesets": [
@@ -15757,7 +15757,7 @@
           "moves": [
             "Shadow Ball",
             "Bite",
-            "Frustration",
+            "Return",
             "Iron Tail"
           ],
           "score": 698.5
@@ -15767,7 +15767,7 @@
             "Shadow Ball",
             "Bite",
             "Return",
-            "Iron Tail"
+            "Mud-Slap"
           ],
           "score": 698.5
         }
@@ -15803,15 +15803,15 @@
           "score": 231.1,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 117.0
             },
             "Forretress_Lv43": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 0.1
             },
             "Muk_Lv42": {
@@ -15829,11 +15829,11 @@
           "score": 137.8,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 34.8
             },
             "Hitmonchan_Lv42": {
@@ -15855,7 +15855,7 @@
           "score": 135.7,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 135.7
             },
             "Vileplume_Lv42": {
@@ -15881,7 +15881,7 @@
           "score": 102.6,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 102.6
             },
             "Dragonite_Lv47": {
@@ -15929,7 +15929,7 @@
             "Solar Beam",
             "Thief",
             "Sleep Powder",
-            "Frustration"
+            "Return"
           ],
           "score": 666.8
         },
@@ -15938,7 +15938,7 @@
             "Solar Beam",
             "Thief",
             "Sludge Bomb",
-            "Frustration"
+            "Return"
           ],
           "score": 640.7
         }
@@ -16092,18 +16092,9 @@
         "Blizzard",
         "Thunder",
         "Bite",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Blizzard",
-            "Thunder",
-            "Bite",
-            "Return"
-          ],
-          "score": 650.2
-        },
         {
           "moves": [
             "Blizzard",
@@ -16112,6 +16103,15 @@
             "Iron Tail"
           ],
           "score": 601.6
+        },
+        {
+          "moves": [
+            "Blizzard",
+            "Thunder",
+            "Bite",
+            "Strength"
+          ],
+          "score": 578.9
         }
       ],
       "per_boss": {
@@ -16145,11 +16145,11 @@
           "score": 161.1,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 47.1
             },
             "Forretress_Lv43": {
@@ -16171,11 +16171,11 @@
           "score": 158.3,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 55.3
             },
             "Hitmonchan_Lv42": {
@@ -16197,7 +16197,7 @@
           "score": 95.7,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 95.7
             },
             "Vileplume_Lv42": {
@@ -16263,7 +16263,7 @@
         "Blizzard",
         "Thunder",
         "Iron Tail",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -16271,9 +16271,9 @@
             "Blizzard",
             "Thunder",
             "Iron Tail",
-            "Return"
+            "Leer"
           ],
-          "score": 630.0
+          "score": 606.8
         },
         {
           "moves": [
@@ -16316,11 +16316,11 @@
           "score": 165.5,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 114.0
             },
             "Venomoth_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 51.5
             },
             "Forretress_Lv43": {
@@ -16342,11 +16342,11 @@
           "score": 142.7,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 39.7
             },
             "Hitmonchan_Lv42": {
@@ -16368,7 +16368,7 @@
           "score": 102.5,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 102.5
             },
             "Vileplume_Lv42": {
@@ -16434,7 +16434,7 @@
         "Rock Throw",
         "Earthquake",
         "Fire Blast",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -16442,7 +16442,7 @@
             "Rock Throw",
             "Earthquake",
             "Fire Blast",
-            "Return"
+            "Dynamic Punch"
           ],
           "score": 607.6
         },
@@ -16451,7 +16451,7 @@
             "Rock Throw",
             "Earthquake",
             "Fire Blast",
-            "Dynamic Punch"
+            "Strength"
           ],
           "score": 607.6
         }
@@ -16600,40 +16600,40 @@
     {
       "species": "Shuckle",
       "evolved": "Shuckle",
-      "score": 589.9,
+      "score": 590.8,
       "best_moveset": [
         "Rollout",
         "Earthquake",
-        "Sludge Bomb",
+        "Return",
         "Encore"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Encore",
-            "Earthquake",
-            "Sludge Bomb",
-            "Frustration"
-          ],
-          "score": 573.7
-        },
-        {
-          "moves": [
             "Rollout",
             "Earthquake",
             "Sludge Bomb",
-            "Frustration"
+            "Encore"
           ],
-          "score": 358.1
+          "score": 589.9
+        },
+        {
+          "moves": [
+            "Encore",
+            "Earthquake",
+            "Sludge Bomb",
+            "Return"
+          ],
+          "score": 573.7
         }
       ],
       "per_boss": {
         "Will": {
-          "score": 83.4,
+          "score": 84.2,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Rollout",
-              "score": 83.4
+              "best_move": "Return",
+              "score": 84.2
             },
             "Jynx_Lv41": {
               "best_move": "",
@@ -16793,9 +16793,9 @@
             "Fire Blast",
             "Shadow Ball",
             "Solar Beam",
-            "Frustration"
+            "Double-Edge"
           ],
-          "score": 415.1
+          "score": 439.1
         }
       ],
       "per_boss": {
@@ -16947,7 +16947,7 @@
         "Blizzard",
         "Fly",
         "Thief",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -16955,15 +16955,15 @@
             "Blizzard",
             "Icy Wind",
             "Fly",
-            "Frustration"
+            "Return"
           ],
           "score": 547.4
         },
         {
           "moves": [
             "Blizzard",
-            "Icy Wind",
             "Fly",
+            "Rain Dance",
             "Return"
           ],
           "score": 547.4
@@ -16978,7 +16978,7 @@
               "score": 110.0
             },
             "Jynx_Lv41": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 10.5
             },
             "Exeggutor_Lv41": {
@@ -17126,7 +17126,7 @@
             "Screech",
             "Earthquake",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 511.2
         },
@@ -17135,7 +17135,7 @@
             "Rock Throw",
             "Earthquake",
             "Iron Tail",
-            "Frustration"
+            "Return"
           ],
           "score": 324.4
         }
@@ -17455,14 +17455,23 @@
     {
       "species": "Jigglypuff",
       "evolved": "Jigglypuff",
-      "score": 455.6,
+      "score": 482.8,
       "best_moveset": [
-        "Ice Punch",
-        "Blizzard",
+        "Charm",
         "Fire Blast",
-        "Thunder"
+        "Thunder Punch",
+        "Shadow Ball"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Blizzard",
+            "Fire Blast",
+            "Thunder"
+          ],
+          "score": 455.6
+        },
         {
           "moves": [
             "Ice Punch",
@@ -17471,24 +17480,15 @@
             "Shadow Ball"
           ],
           "score": 455.6
-        },
-        {
-          "moves": [
-            "Sing",
-            "Fire Blast",
-            "Thunder Punch",
-            "Shadow Ball"
-          ],
-          "score": 446.7
         }
       ],
       "per_boss": {
         "Will": {
-          "score": 63.7,
+          "score": 62.5,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Blizzard",
-              "score": 63.7
+              "best_move": "Shadow Ball",
+              "score": 62.5
             },
             "Jynx_Lv41": {
               "best_move": "",
@@ -17536,15 +17536,15 @@
           "tier": "C"
         },
         "Bruno": {
-          "score": 69.3,
+          "score": 106.1,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
               "best_move": "Fire Blast",
-              "score": 69.3
+              "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "",
-              "score": 0.0
+              "best_move": "Shadow Ball",
+              "score": 3.1
             },
             "Hitmonchan_Lv42": {
               "best_move": "",
@@ -17588,11 +17588,11 @@
           "tier": "F"
         },
         "Lance": {
-          "score": 101.4,
+          "score": 93.1,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Thunder",
-              "score": 101.4
+              "best_move": "Thunder Punch",
+              "score": 93.1
             },
             "Dragonite_Lv47": {
               "best_move": "",
@@ -17626,23 +17626,14 @@
     {
       "species": "Shellder",
       "evolved": "Shellder",
-      "score": 305.9,
+      "score": 366.5,
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Frustration",
-        "Rain Dance"
+        "Return",
+        "Leer"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Blizzard",
-            "Surf",
-            "Frustration"
-          ],
-          "score": 305.9
-        },
         {
           "moves": [
             "Ice Beam",
@@ -17651,6 +17642,15 @@
             "Return"
           ],
           "score": 305.9
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Blizzard",
+            "Surf",
+            "Swift"
+          ],
+          "score": 264.2
         }
       ],
       "per_boss": {
@@ -17707,15 +17707,15 @@
           "tier": "F"
         },
         "Bruno": {
-          "score": 129.2,
+          "score": 145.0,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 103.0
             },
             "Hitmonlee_Lv42": {
-              "best_move": "Frustration",
-              "score": 26.2
+              "best_move": "Return",
+              "score": 42.0
             },
             "Hitmonchan_Lv42": {
               "best_move": "",
@@ -17733,11 +17733,11 @@
           "tier": "C"
         },
         "Karen": {
-          "score": 35.9,
+          "score": 53.8,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
-              "score": 35.9
+              "best_move": "Return",
+              "score": 53.8
             },
             "Vileplume_Lv42": {
               "best_move": "",
@@ -17759,11 +17759,11 @@
           "tier": "F"
         },
         "Lance": {
-          "score": 53.8,
+          "score": 80.8,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
-              "score": 53.8
+              "best_move": "Return",
+              "score": 80.8
             },
             "Dragonite_Lv47": {
               "best_move": "",
@@ -17801,7 +17801,7 @@
       "best_moveset": [
         "Giga Drain",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sunny Day"
       ],
       "alt_movesets": [
@@ -17809,8 +17809,8 @@
           "moves": [
             "Giga Drain",
             "Sludge Bomb",
-            "Frustration",
-            "Return"
+            "Return",
+            "Attract"
           ],
           "score": 204.8
         },
@@ -17818,8 +17818,8 @@
           "moves": [
             "Solar Beam",
             "Sludge Bomb",
-            "Frustration",
-            "Return"
+            "Return",
+            "Sunny Day"
           ],
           "score": 204.8
         }
@@ -17829,7 +17829,7 @@
           "score": 16.6,
           "per_boss_mon": {
             "Xatu_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 16.6
             },
             "Jynx_Lv41": {
@@ -17855,7 +17855,7 @@
           "score": 107.0,
           "per_boss_mon": {
             "Ariados_Lv40": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 107.0
             },
             "Venomoth_Lv41": {
@@ -17881,7 +17881,7 @@
           "score": 39.6,
           "per_boss_mon": {
             "Hitmontop_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 39.6
             },
             "Hitmonlee_Lv42": {
@@ -17907,7 +17907,7 @@
           "score": 22.1,
           "per_boss_mon": {
             "Umbreon_Lv42": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 22.1
             },
             "Vileplume_Lv42": {
@@ -17933,7 +17933,7 @@
           "score": 19.4,
           "per_boss_mon": {
             "Gyarados_Lv44": {
-              "best_move": "Frustration",
+              "best_move": "Return",
               "score": 19.4
             },
             "Dragonite_Lv47": {
@@ -18314,9 +18314,22 @@
         "Ice Punch",
         "Earthquake",
         "Thunder Punch",
-        "Frustration"
+        "Return"
       ],
       "coverage": 5
+    },
+    {
+      "species": "Skarmory",
+      "evolved": "Skarmory",
+      "score": 1879.4,
+      "tier": "S",
+      "best_moveset": [
+        "Fly",
+        "Steel Wing",
+        "Return",
+        "Leer"
+      ],
+      "coverage": 4
     },
     {
       "species": "Cyndaquil",
@@ -18328,19 +18341,6 @@
         "Fire Blast",
         "Thunder Punch",
         "Earthquake"
-      ],
-      "coverage": 5
-    },
-    {
-      "species": "Vaporeon",
-      "evolved": "Vaporeon",
-      "score": 1815.1,
-      "tier": "S",
-      "best_moveset": [
-        "Blizzard",
-        "Surf",
-        "Growl",
-        "Shadow Ball"
       ],
       "coverage": 5
     }

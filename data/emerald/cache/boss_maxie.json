@@ -10,7 +10,7 @@
         "Strength",
         "Ice Beam",
         "Thunderbolt",
-        "Encore"
+        "Bulk Up"
       ],
       "alt_movesets": [
         {
@@ -18,7 +18,7 @@
             "Strength",
             "Ice Beam",
             "Thunderbolt",
-            "Yawn"
+            "Encore"
           ],
           "score": 334.0
         },
@@ -27,7 +27,7 @@
             "Strength",
             "Ice Beam",
             "Thunderbolt",
-            "Bulk Up"
+            "Yawn"
           ],
           "score": 334.0
         }
@@ -151,26 +151,26 @@
       "evolved": "Forretress",
       "score": 301.5,
       "best_moveset": [
-        "Strength",
         "Reflect",
+        "Strength",
         "Toxic",
         "Dig"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Strength",
             "Light Screen",
             "Reflect",
+            "Strength",
             "Toxic"
           ],
           "score": 280.6
         },
         {
           "moves": [
-            "Strength",
             "Light Screen",
             "Reflect",
+            "Strength",
             "Dig"
           ],
           "score": 248.1
@@ -699,7 +699,7 @@
             "Psychic",
             "Ice Beam",
             "Ancient Power",
-            "Strength"
+            "Light Screen"
           ],
           "score": 186.8
         }
@@ -718,7 +718,7 @@
           "score": 12.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 111",
       "tier": "A"
     },
@@ -1169,8 +1169,8 @@
           "moves": [
             "Thunderbolt",
             "Thunder Wave",
-            "Strength",
-            "Light Screen"
+            "Light Screen",
+            "Strength"
           ],
           "score": 224.4
         },
@@ -2259,6 +2259,54 @@
       "tier": "B"
     },
     {
+      "species": "Shroomish",
+      "evolved": "Breloom",
+      "score": 152.7,
+      "best_moveset": [
+        "Sky Uppercut",
+        "Bulk Up",
+        "Sludge Bomb",
+        "Leech Seed"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sky Uppercut",
+            "Bulk Up",
+            "Sludge Bomb",
+            "Strength"
+          ],
+          "score": 148.8
+        },
+        {
+          "moves": [
+            "Sky Uppercut",
+            "Bulk Up",
+            "Sludge Bomb",
+            "Headbutt"
+          ],
+          "score": 143.2
+        }
+      ],
+      "per_boss_mon": {
+        "Mightyena_Lv37": {
+          "best_move": "Sky Uppercut",
+          "score": 105.0
+        },
+        "Crobat_Lv38": {
+          "best_move": "Sludge Bomb",
+          "score": 47.7
+        },
+        "Camerupt_Lv39": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Petalburg Woods",
+      "tier": "B"
+    },
+    {
       "species": "Heracross",
       "evolved": "Heracross",
       "score": 151.5,
@@ -2304,54 +2352,6 @@
       },
       "variants_tested": 5,
       "first_route": "Safari Zone",
-      "tier": "B"
-    },
-    {
-      "species": "Shroomish",
-      "evolved": "Breloom",
-      "score": 148.8,
-      "best_moveset": [
-        "Sky Uppercut",
-        "Bulk Up",
-        "Sludge Bomb",
-        "Strength"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sky Uppercut",
-            "Bulk Up",
-            "Sludge Bomb",
-            "Headbutt"
-          ],
-          "score": 143.2
-        },
-        {
-          "moves": [
-            "Sky Uppercut",
-            "Bulk Up",
-            "Sludge Bomb",
-            "Secret Power"
-          ],
-          "score": 143.2
-        }
-      ],
-      "per_boss_mon": {
-        "Mightyena_Lv37": {
-          "best_move": "Sky Uppercut",
-          "score": 105.0
-        },
-        "Crobat_Lv38": {
-          "best_move": "Strength",
-          "score": 43.8
-        },
-        "Camerupt_Lv39": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Petalburg Woods",
       "tier": "B"
     },
     {
@@ -2553,16 +2553,16 @@
       "best_moveset": [
         "Needle Arm",
         "Feint Attack",
-        "Strength",
-        "Leech Seed"
+        "Leech Seed",
+        "Strength"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Feint Attack",
             "Giga Drain",
-            "Strength",
-            "Leech Seed"
+            "Leech Seed",
+            "Strength"
           ],
           "score": 134.4
         },
@@ -2570,8 +2570,8 @@
           "moves": [
             "Feint Attack",
             "Solar Beam",
-            "Strength",
-            "Leech Seed"
+            "Leech Seed",
+            "Strength"
           ],
           "score": 134.0
         }
@@ -2698,7 +2698,7 @@
         "Thunderbolt",
         "Thunder",
         "Encore",
-        "Solar Beam"
+        "Giga Drain"
       ],
       "alt_movesets": [
         {
@@ -2706,7 +2706,7 @@
             "Thunderbolt",
             "Thunder",
             "Encore",
-            "Giga Drain"
+            "Solar Beam"
           ],
           "score": 130.4
         },
@@ -3609,7 +3609,7 @@
       "best_moveset": [
         "Surf",
         "Ice Beam",
-        "Solar Beam",
+        "Giga Drain",
         "Toxic"
       ],
       "alt_movesets": [
@@ -3617,7 +3617,7 @@
           "moves": [
             "Surf",
             "Ice Beam",
-            "Giga Drain",
+            "Solar Beam",
             "Toxic"
           ],
           "score": 105.7
@@ -3627,7 +3627,7 @@
             "Surf",
             "Ice Beam",
             "Blizzard",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 105.7
         }
@@ -3658,7 +3658,7 @@
         "Light Screen",
         "Reflect",
         "Toxic",
-        "Solar Beam"
+        "Giga Drain"
       ],
       "alt_movesets": [
         {
@@ -3682,11 +3682,11 @@
       ],
       "per_boss_mon": {
         "Mightyena_Lv37": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 105.0
         },
         "Crobat_Lv38": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 0.2
         },
         "Camerupt_Lv39": {
@@ -4001,8 +4001,8 @@
           "moves": [
             "Thunderbolt",
             "Thunder Wave",
-            "Strength",
-            "Light Screen"
+            "Light Screen",
+            "Strength"
           ],
           "score": 65.5
         },
@@ -4080,18 +4080,18 @@
       "best_moveset": [
         "Sludge Bomb",
         "Giga Drain",
-        "Toxic",
-        "Secret Power"
+        "Light Screen",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Solar Beam",
-            "Light Screen",
-            "Toxic"
+            "Giga Drain",
+            "Toxic",
+            "Secret Power"
           ],
-          "score": 40.6
+          "score": 41.7
         },
         {
           "moves": [
@@ -4399,7 +4399,7 @@
     }
   ],
   "future_values": {
-    "Magneton": {
+    "Magnemite": {
       "total": 153.5,
       "bosses": {
         "May - Lilycove": -1.0,
@@ -4418,7 +4418,7 @@
         "Steven": 19.0
       }
     },
-    "Magnemite": {
+    "Magneton": {
       "total": 153.5,
       "bosses": {
         "May - Lilycove": -1.0,
@@ -4494,44 +4494,6 @@
         "Steven": 10.5
       }
     },
-    "Seedot": {
-      "total": 103.5,
-      "bosses": {
-        "May - Lilycove": -1.5,
-        "Matt": -4.5,
-        "Tate & Liza": 29.0,
-        "Maxie & Tabitha": -8.5,
-        "Shelly - Seafloor Cavern": 9.0,
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
-    "Shiftry": {
-      "total": 103.5,
-      "bosses": {
-        "May - Lilycove": -1.5,
-        "Matt": -4.5,
-        "Tate & Liza": 29.0,
-        "Maxie & Tabitha": -8.5,
-        "Shelly - Seafloor Cavern": 9.0,
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
     "Cacnea": {
       "total": 103.5,
       "bosses": {
@@ -4552,6 +4514,44 @@
       }
     },
     "Nuzleaf": {
+      "total": 103.5,
+      "bosses": {
+        "May - Lilycove": -1.5,
+        "Matt": -4.5,
+        "Tate & Liza": 29.0,
+        "Maxie & Tabitha": -8.5,
+        "Shelly - Seafloor Cavern": 9.0,
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Seedot": {
+      "total": 103.5,
+      "bosses": {
+        "May - Lilycove": -1.5,
+        "Matt": -4.5,
+        "Tate & Liza": 29.0,
+        "Maxie & Tabitha": -8.5,
+        "Shelly - Seafloor Cavern": 9.0,
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Shiftry": {
       "total": 103.5,
       "bosses": {
         "May - Lilycove": -1.5,
@@ -4760,7 +4760,7 @@
         "Steven": 1.0
       }
     },
-    "Wurmple": {
+    "Nincada": {
       "total": 62.0,
       "bosses": {
         "May - Lilycove": 15.5,
@@ -4798,7 +4798,7 @@
         "Steven": 1.0
       }
     },
-    "Nincada": {
+    "Wurmple": {
       "total": 62.0,
       "bosses": {
         "May - Lilycove": 15.5,
@@ -4817,7 +4817,7 @@
         "Steven": 1.0
       }
     },
-    "Mightyena": {
+    "Absol": {
       "total": 60.0,
       "bosses": {
         "May - Lilycove": -4.5,
@@ -4836,7 +4836,7 @@
         "Steven": 6.5
       }
     },
-    "Absol": {
+    "Mightyena": {
       "total": 60.0,
       "bosses": {
         "May - Lilycove": -4.5,
@@ -4931,7 +4931,7 @@
         "Steven": 14.5
       }
     },
-    "Hoothoot": {
+    "Dodrio": {
       "total": 49.5,
       "bosses": {
         "May - Lilycove": 27.0,

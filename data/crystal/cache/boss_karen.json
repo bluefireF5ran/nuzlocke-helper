@@ -10,7 +10,7 @@
         "Fire Blast",
         "Earthquake",
         "Shadow Ball",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -27,7 +27,7 @@
             "Fire Blast",
             "Earthquake",
             "Sacred Fire",
-            "Frustration"
+            "Return"
           ],
           "score": 654.0
         }
@@ -61,40 +61,40 @@
     {
       "species": "Heracross",
       "evolved": "Heracross",
-      "score": 518.6,
+      "score": 523.3,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rock Smash",
-        "Sunny Day"
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Rock Smash"
+            "Rock Smash",
+            "Sunny Day"
           ],
           "score": 518.6
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
-            "Sunny Day"
+            "Strength",
+            "Rock Smash",
+            "Leer"
           ],
-          "score": 518.6
+          "score": 513.0
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 127.0
         },
         "Gengar_Lv45": {
@@ -102,12 +102,12 @@
           "score": 122.0
         },
         "Murkrow_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 120.0
         },
         "Houndoom_Lv47": {
           "best_move": "Earthquake",
-          "score": 5.6
+          "score": 10.3
         }
       },
       "variants_tested": 5,
@@ -121,7 +121,7 @@
       "best_moveset": [
         "Cross Chop",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Ice Punch"
       ],
       "alt_movesets": [
@@ -130,16 +130,16 @@
             "Cross Chop",
             "Vital Throw",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 464.0
         },
         {
           "moves": [
             "Cross Chop",
-            "Vital Throw",
             "Earthquake",
-            "Return"
+            "Return",
+            "Scary Face"
           ],
           "score": 464.0
         }
@@ -150,7 +150,7 @@
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 127.0
         },
         "Gengar_Lv45": {
@@ -186,16 +186,16 @@
             "Flamethrower",
             "Fire Blast",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 443.5
         },
         {
           "moves": [
-            "Flamethrower",
             "Fire Blast",
+            "Fire Punch",
             "Earthquake",
-            "Return"
+            "Thunder Punch"
           ],
           "score": 443.5
         }
@@ -283,12 +283,68 @@
       "tier": "S"
     },
     {
+      "species": "Teddiursa",
+      "evolved": "Ursaring",
+      "score": 425.5,
+      "best_moveset": [
+        "Earthquake",
+        "Return",
+        "Leer",
+        "Fire Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Return",
+            "Ice Punch",
+            "Fire Punch"
+          ],
+          "score": 414.6
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Strength",
+            "Ice Punch",
+            "Fire Punch"
+          ],
+          "score": 228.4
+        }
+      ],
+      "per_boss_mon": {
+        "Umbreon_Lv42": {
+          "best_move": "Return",
+          "score": 144.0
+        },
+        "Vileplume_Lv42": {
+          "best_move": "Return",
+          "score": 127.0
+        },
+        "Gengar_Lv45": {
+          "best_move": "Earthquake",
+          "score": 122.0
+        },
+        "Murkrow_Lv44": {
+          "best_move": "Return",
+          "score": 32.5
+        },
+        "Houndoom_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Dark Cave",
+      "tier": "S"
+    },
+    {
       "species": "Arcanine",
       "evolved": "Arcanine",
       "score": 422.5,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Bite",
         "Dig"
       ],
@@ -297,7 +353,7 @@
           "moves": [
             "Fire Blast",
             "Flame Wheel",
-            "Frustration",
+            "Return",
             "Bite"
           ],
           "score": 422.5
@@ -307,7 +363,7 @@
             "Fire Blast",
             "Flame Wheel",
             "Return",
-            "Bite"
+            "Dig"
           ],
           "score": 422.5
         }
@@ -339,69 +395,13 @@
       "tier": "S"
     },
     {
-      "species": "Teddiursa",
-      "evolved": "Ursaring",
-      "score": 414.6,
-      "best_moveset": [
-        "Earthquake",
-        "Frustration",
-        "Ice Punch",
-        "Fire Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Frustration",
-            "Return",
-            "Ice Punch"
-          ],
-          "score": 414.6
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Punch",
-            "Dig"
-          ],
-          "score": 414.6
-        }
-      ],
-      "per_boss_mon": {
-        "Umbreon_Lv42": {
-          "best_move": "Frustration",
-          "score": 144.0
-        },
-        "Vileplume_Lv42": {
-          "best_move": "Frustration",
-          "score": 127.0
-        },
-        "Gengar_Lv45": {
-          "best_move": "Earthquake",
-          "score": 122.0
-        },
-        "Murkrow_Lv44": {
-          "best_move": "Frustration",
-          "score": 21.6
-        },
-        "Houndoom_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Dark Cave",
-      "tier": "S"
-    },
-    {
       "species": "Flareon",
       "evolved": "Flareon",
       "score": 412.6,
       "best_moveset": [
         "Fire Blast",
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Bite"
       ],
       "alt_movesets": [
@@ -409,8 +409,8 @@
           "moves": [
             "Fire Blast",
             "Shadow Ball",
-            "Frustration",
-            "Return"
+            "Return",
+            "Iron Tail"
           ],
           "score": 412.6
         },
@@ -419,14 +419,14 @@
             "Fire Blast",
             "Shadow Ball",
             "Return",
-            "Bite"
+            "Growl"
           ],
           "score": 412.6
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
@@ -446,52 +446,52 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
       "tier": "S"
     },
     {
       "species": "Skarmory",
       "evolved": "Skarmory",
-      "score": 348.5,
+      "score": 378.3,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Fly",
+        "Peck",
         "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fly",
-            "Peck"
+            "Leer",
+            "Sand Attack"
           ],
-          "score": 269.0
+          "score": 348.5
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Fly",
-            "Sand Attack",
-            "Sunny Day"
+            "Peck",
+            "Sand Attack"
           ],
-          "score": 258.9
+          "score": 269.0
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Fly",
+          "best_move": "Peck",
           "score": 127.0
         },
         "Gengar_Lv45": {
-          "best_move": "Fly",
-          "score": 77.5
+          "best_move": "Peck",
+          "score": 107.3
         },
         "Murkrow_Lv44": {
           "best_move": "",
@@ -512,7 +512,7 @@
       "score": 287.0,
       "best_moveset": [
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Bite",
         "Screech"
       ],
@@ -521,24 +521,24 @@
           "moves": [
             "Wing Attack",
             "Return",
-            "Bite",
-            "Screech"
+            "Screech",
+            "Thief"
           ],
           "score": 287.0
         },
         {
           "moves": [
             "Wing Attack",
-            "Frustration",
             "Return",
-            "Screech"
+            "Bite",
+            "Confuse Ray"
           ],
-          "score": 287.0
+          "score": 127.0
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
@@ -569,24 +569,24 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Petal Dance",
             "Sludge Bomb",
             "Return",
+            "Solar Beam",
             "Sleep Powder"
           ],
-          "score": 276.2
+          "score": 275.4
         },
         {
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Stun Spore"
           ],
           "score": 235.5
@@ -623,7 +623,7 @@
       "evolved": "Forretress",
       "score": 272.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Rollout",
         "Rock Smash",
         "Sunny Day"
@@ -631,30 +631,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Rollout",
-            "Rock Smash"
+            "Rock Smash",
+            "Solar Beam"
           ],
           "score": 272.6
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Rollout",
-            "Sunny Day"
+            "Rock Smash",
+            "Attract"
           ],
           "score": 272.6
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 127.0
         },
         "Gengar_Lv45": {
@@ -681,7 +681,7 @@
       "best_moveset": [
         "Earthquake",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -689,7 +689,7 @@
           "moves": [
             "Earthquake",
             "Sludge Bomb",
-            "Return",
+            "Strength",
             "Screech"
           ],
           "score": 271.0
@@ -698,7 +698,7 @@
           "moves": [
             "Earthquake",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Bite"
           ],
           "score": 170.6
@@ -736,7 +736,7 @@
       "score": 253.7,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Ice Punch",
         "Screech"
       ],
@@ -744,29 +744,29 @@
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
-            "Ice Punch",
-            "Dig"
+            "Return",
+            "Blizzard",
+            "Screech"
           ],
-          "score": 184.6
+          "score": 253.7
         },
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Ice Punch"
+            "Ice Punch",
+            "Dynamic Punch"
           ],
-          "score": 184.6
+          "score": 185.0
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 109.7
         },
         "Gengar_Lv45": {
@@ -794,7 +794,7 @@
         "Surf",
         "Blizzard",
         "Wing Attack",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -810,7 +810,7 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Wing Attack",
+            "Icy Wind",
             "Return"
           ],
           "score": 249.2
@@ -848,7 +848,7 @@
       "score": 246.6,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Fire Blast",
         "Blizzard"
       ],
@@ -856,8 +856,8 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
+            "Hydro Pump",
             "Fire Blast"
           ],
           "score": 246.6
@@ -865,8 +865,8 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
+            "Hydro Pump",
             "Blizzard"
           ],
           "score": 246.6
@@ -874,11 +874,11 @@
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 102.6
         },
         "Gengar_Lv45": {
@@ -904,17 +904,17 @@
       "score": 246.4,
       "best_moveset": [
         "Mach Punch",
-        "Frustration",
         "Return",
-        "Dynamic Punch"
+        "Dynamic Punch",
+        "Ice Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Mach Punch",
-            "Frustration",
+            "Return",
             "Dynamic Punch",
-            "Ice Punch"
+            "Sunny Day"
           ],
           "score": 246.4
         },
@@ -922,10 +922,10 @@
           "moves": [
             "Mach Punch",
             "Return",
-            "Dynamic Punch",
-            "Ice Punch"
+            "Ice Punch",
+            "Sunny Day"
           ],
-          "score": 246.4
+          "score": 238.3
         }
       ],
       "per_boss_mon": {
@@ -934,7 +934,7 @@
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 102.4
         },
         "Gengar_Lv45": {
@@ -970,7 +970,7 @@
             "Surf",
             "Blizzard",
             "Bite",
-            "Frustration"
+            "Return"
           ],
           "score": 243.7
         },
@@ -978,8 +978,8 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Bite",
-            "Return"
+            "Icy Wind",
+            "Bite"
           ],
           "score": 243.7
         }
@@ -1018,7 +1018,7 @@
         "Surf",
         "Blizzard",
         "Sludge Bomb",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1026,7 +1026,7 @@
             "Surf",
             "Blizzard",
             "Sludge Bomb",
-            "Return"
+            "Screech"
           ],
           "score": 242.9
         },
@@ -1035,7 +1035,7 @@
             "Surf",
             "Blizzard",
             "Sludge Bomb",
-            "Screech"
+            "Icy Wind"
           ],
           "score": 242.9
         }
@@ -1072,7 +1072,7 @@
       "score": 239.3,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Solar Beam",
         "Sleep Powder"
       ],
@@ -1081,19 +1081,19 @@
           "moves": [
             "Sludge Bomb",
             "Return",
-            "Solar Beam",
-            "Sleep Powder"
+            "Sleep Powder",
+            "Razor Leaf"
           ],
           "score": 239.3
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Sleep Powder"
+            "Solar Beam",
+            "Stun Spore"
           ],
-          "score": 239.3
+          "score": 198.5
         }
       ],
       "per_boss_mon": {
@@ -1127,7 +1127,7 @@
       "evolved": "Dunsparce",
       "score": 235.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thunder",
         "Dig",
         "Screech"
@@ -1135,30 +1135,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Thunder",
-            "Screech"
+            "Screech",
+            "Iron Tail"
           ],
           "score": 235.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Thunder",
-            "Dig"
+            "Screech",
+            "Pursuit"
           ],
-          "score": 163.1
+          "score": 235.1
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 91.1
         },
         "Gengar_Lv45": {
@@ -1184,7 +1184,7 @@
       "score": 232.9,
       "best_moveset": [
         "Drill Peck",
-        "Frustration",
+        "Return",
         "Growl",
         "Sunny Day"
       ],
@@ -1192,25 +1192,25 @@
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
             "Return",
-            "Growl"
+            "Growl",
+            "Mud-Slap"
           ],
           "score": 232.9
         },
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
             "Return",
-            "Sunny Day"
+            "Sunny Day",
+            "Mud-Slap"
           ],
           "score": 232.9
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
@@ -1242,7 +1242,7 @@
         "Thunder",
         "Thunder Shock",
         "Thunder Wave",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1250,7 +1250,7 @@
             "Thunder",
             "Thunder Shock",
             "Thunder Wave",
-            "Return"
+            "Tri Attack"
           ],
           "score": 229.9
         },
@@ -1259,7 +1259,7 @@
             "Thunder",
             "Thunder Shock",
             "Thunder Wave",
-            "Tri Attack"
+            "Swift"
           ],
           "score": 229.9
         }
@@ -1295,7 +1295,7 @@
       "evolved": "Pidgeot",
       "score": 221.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Thief",
         "Sand Attack"
@@ -1303,26 +1303,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
-            "Fly"
+            "Fly",
+            "Thief"
           ],
           "score": 221.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
-            "Thief"
+            "Fly",
+            "Sand Attack"
           ],
           "score": 221.3
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
@@ -1344,6 +1344,62 @@
       },
       "variants_tested": 5,
       "first_route": "Route 29",
+      "tier": "A"
+    },
+    {
+      "species": "Spearow",
+      "evolved": "Fearow",
+      "score": 220.5,
+      "best_moveset": [
+        "Drill Peck",
+        "Return",
+        "Pursuit",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Drill Peck",
+            "Return",
+            "Growl",
+            "Leer"
+          ],
+          "score": 220.5
+        },
+        {
+          "moves": [
+            "Drill Peck",
+            "Return",
+            "Growl",
+            "Pursuit"
+          ],
+          "score": 195.0
+        }
+      ],
+      "per_boss_mon": {
+        "Umbreon_Lv42": {
+          "best_move": "Return",
+          "score": 144.0
+        },
+        "Vileplume_Lv42": {
+          "best_move": "Drill Peck",
+          "score": 76.5
+        },
+        "Gengar_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Houndoom_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
       "tier": "A"
     },
     {
@@ -1409,7 +1465,7 @@
       "best_moveset": [
         "Cross Chop",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Ice Punch"
       ],
       "alt_movesets": [
@@ -1418,16 +1474,16 @@
             "Cross Chop",
             "Vital Throw",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 218.3
         },
         {
           "moves": [
             "Cross Chop",
-            "Vital Throw",
             "Earthquake",
-            "Return"
+            "Return",
+            "Scary Face"
           ],
           "score": 218.3
         }
@@ -1438,7 +1494,7 @@
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.3
         },
         "Gengar_Lv45": {
@@ -1463,7 +1519,7 @@
       "evolved": "Granbull",
       "score": 217.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Sludge Bomb",
         "Ice Punch"
@@ -1471,30 +1527,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Dynamic Punch"
           ],
           "score": 217.9
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Ice Punch"
+            "Sludge Bomb",
+            "Charm"
           ],
           "score": 217.9
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 73.9
         },
         "Gengar_Lv45": {
@@ -1510,7 +1566,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 34",
       "tier": "A"
     },
@@ -1522,7 +1578,7 @@
         "Surf",
         "Blizzard",
         "Bite",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1538,7 +1594,7 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Bite",
+            "Aurora Beam",
             "Return"
           ],
           "score": 216.8
@@ -1632,7 +1688,7 @@
       "score": 211.3,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Solar Beam",
         "Light Screen"
       ],
@@ -1641,28 +1697,28 @@
           "moves": [
             "Earthquake",
             "Return",
-            "Solar Beam",
-            "Light Screen"
+            "Light Screen",
+            "Razor Leaf"
           ],
           "score": 211.3
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
+            "Body Slam",
             "Solar Beam",
-            "Reflect"
+            "Light Screen"
           ],
-          "score": 191.9
+          "score": 207.6
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 67.3
         },
         "Gengar_Lv45": {
@@ -1687,7 +1743,7 @@
       "evolved": "Jumpluff",
       "score": 206.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Solar Beam",
         "Leech Seed",
         "Sleep Powder"
@@ -1695,30 +1751,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Solar Beam",
-            "Leech Seed"
+            "Leech Seed",
+            "Stun Spore"
           ],
-          "score": 189.8
+          "score": 203.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Solar Beam",
-            "Stun Spore"
+            "Leech Seed",
+            "Poison Powder"
           ],
-          "score": 130.3
+          "score": 189.8
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 62.9
         },
         "Gengar_Lv45": {
@@ -1743,7 +1799,7 @@
       "evolved": "Noctowl",
       "score": 206.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Confusion",
         "Reflect",
         "Hypnosis"
@@ -1751,30 +1807,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Confusion",
-            "Reflect"
+            "Reflect",
+            "Fly"
           ],
           "score": 206.3
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Confusion",
             "Reflect",
-            "Fly"
+            "Thief"
           ],
           "score": 206.3
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 62.3
         },
         "Gengar_Lv45": {
@@ -1802,18 +1858,9 @@
         "Earthquake",
         "Surf",
         "Screech",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Surf",
-            "Blizzard",
-            "Frustration"
-          ],
-          "score": 165.3
-        },
         {
           "moves": [
             "Earthquake",
@@ -1822,15 +1869,24 @@
             "Return"
           ],
           "score": 165.3
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Surf",
+            "Blizzard",
+            "Strength"
+          ],
+          "score": 163.6
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 60.4
         },
         "Gengar_Lv45": {
@@ -1848,7 +1904,7 @@
       },
       "variants_tested": 6,
       "first_route": "Starter",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Ponyta",
@@ -1856,7 +1912,7 @@
       "score": 198.5,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Growl"
       ],
@@ -1864,8 +1920,8 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
+            "Ember",
             "Growl"
           ],
           "score": 198.5
@@ -1874,10 +1930,10 @@
           "moves": [
             "Fire Blast",
             "Return",
-            "Iron Tail",
-            "Growl"
+            "Ember",
+            "Iron Tail"
           ],
-          "score": 198.5
+          "score": 194.0
         }
       ],
       "per_boss_mon": {
@@ -1930,10 +1986,10 @@
           "moves": [
             "Earthquake",
             "Surf",
-            "Ice Punch",
-            "Frustration"
+            "Blizzard",
+            "Return"
           ],
-          "score": 189.7
+          "score": 194.9
         }
       ],
       "per_boss_mon": {
@@ -1968,7 +2024,7 @@
       "score": 197.2,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Fire Blast"
       ],
@@ -1976,29 +2032,29 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Iron Tail"
+            "Iron Tail",
+            "Surf"
           ],
           "score": 197.2
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Fire Blast"
+            "Iron Tail",
+            "Blizzard"
           ],
           "score": 197.2
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.2
         },
         "Gengar_Lv45": {
@@ -2019,68 +2075,12 @@
       "tier": "B"
     },
     {
-      "species": "Spearow",
-      "evolved": "Fearow",
-      "score": 195.0,
-      "best_moveset": [
-        "Drill Peck",
-        "Frustration",
-        "Growl",
-        "Pursuit"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Drill Peck",
-            "Frustration",
-            "Return",
-            "Growl"
-          ],
-          "score": 195.0
-        },
-        {
-          "moves": [
-            "Drill Peck",
-            "Frustration",
-            "Return",
-            "Pursuit"
-          ],
-          "score": 195.0
-        }
-      ],
-      "per_boss_mon": {
-        "Umbreon_Lv42": {
-          "best_move": "Frustration",
-          "score": 144.0
-        },
-        "Vileplume_Lv42": {
-          "best_move": "Drill Peck",
-          "score": 51.0
-        },
-        "Gengar_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Murkrow_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Houndoom_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "B"
-    },
-    {
       "species": "Miltank",
       "evolved": "Miltank",
       "score": 186.7,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Ice Punch"
       ],
@@ -2088,29 +2088,29 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Surf"
           ],
           "score": 186.7
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Ice Punch"
+            "Shadow Ball",
+            "Blizzard"
           ],
           "score": 186.7
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 42.7
         },
         "Gengar_Lv45": {
@@ -2137,7 +2137,7 @@
       "best_moveset": [
         "Fire Blast",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Thunder"
       ],
       "alt_movesets": [
@@ -2146,7 +2146,7 @@
             "Fire Blast",
             "Sludge Bomb",
             "Return",
-            "Thunder"
+            "Thief"
           ],
           "score": 183.8
         },
@@ -2154,8 +2154,8 @@
           "moves": [
             "Fire Blast",
             "Sludge Bomb",
-            "Frustration",
-            "Return"
+            "Thunder",
+            "Thief"
           ],
           "score": 183.8
         }
@@ -2192,7 +2192,7 @@
       "score": 183.8,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Hypnosis",
         "Thief"
       ],
@@ -2200,29 +2200,29 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
+            "Headbutt",
+            "Take Down",
             "Hypnosis"
           ],
-          "score": 183.8
+          "score": 147.9
         },
         {
           "moves": [
             "Earthquake",
-            "Return",
-            "Hypnosis",
-            "Thief"
+            "Stomp",
+            "Take Down",
+            "Hypnosis"
           ],
-          "score": 183.8
+          "score": 147.9
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 39.8
         },
         "Gengar_Lv45": {
@@ -2250,24 +2250,24 @@
         "Thunder",
         "Light Screen",
         "Screech",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunder",
             "Light Screen",
-            "Screech",
-            "Return"
+            "Return",
+            "Rollout"
           ],
-          "score": 183.8
+          "score": 176.8
         },
         {
           "moves": [
             "Thunder",
             "Light Screen",
-            "Frustration",
-            "Return"
+            "Return",
+            "Rain Dance"
           ],
           "score": 176.8
         }
@@ -2278,7 +2278,7 @@
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 39.8
         },
         "Gengar_Lv45": {
@@ -2304,7 +2304,7 @@
       "score": 181.5,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Twineedle",
         "Sunny Day"
       ],
@@ -2312,18 +2312,18 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Twineedle"
+            "Twineedle",
+            "Attract"
           ],
           "score": 181.5
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Sunny Day"
+            "Twineedle",
+            "Focus Energy"
           ],
           "score": 181.5
         }
@@ -2361,7 +2361,7 @@
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -2370,7 +2370,7 @@
             "Ice Beam",
             "Surf",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
           "score": 181.2
         },
@@ -2379,7 +2379,7 @@
             "Ice Beam",
             "Surf",
             "Blizzard",
-            "Return"
+            "Headbutt"
           ],
           "score": 181.2
         }
@@ -2415,7 +2415,7 @@
       "evolved": "Persian",
       "score": 179.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Thunder",
         "Screech"
@@ -2423,7 +2423,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Shadow Ball",
             "Thunder",
             "Icy Wind"
@@ -2432,21 +2432,21 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Thunder"
+            "Thunder",
+            "Bite"
           ],
           "score": 132.3
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 35.2
         },
         "Gengar_Lv45": {
@@ -2472,7 +2472,7 @@
       "score": 179.1,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rollout",
         "Growl"
       ],
@@ -2480,18 +2480,18 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Rollout"
+            "Rollout",
+            "Rock Smash"
           ],
           "score": 179.1
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Growl"
+            "Growl",
+            "Rock Smash"
           ],
           "score": 179.1
         }
@@ -2528,7 +2528,7 @@
       "score": 173.8,
       "best_moveset": [
         "Petal Dance",
-        "Frustration",
+        "Return",
         "Sleep Powder",
         "Stun Spore"
       ],
@@ -2537,17 +2537,17 @@
           "moves": [
             "Petal Dance",
             "Return",
-            "Sleep Powder",
-            "Stun Spore"
+            "Stun Spore",
+            "Poison Powder"
           ],
-          "score": 173.8
+          "score": 166.9
         },
         {
           "moves": [
             "Petal Dance",
-            "Frustration",
             "Return",
-            "Stun Spore"
+            "Stun Spore",
+            "Acid"
           ],
           "score": 166.9
         }
@@ -2558,7 +2558,7 @@
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 29.8
         },
         "Gengar_Lv45": {
@@ -2586,7 +2586,7 @@
         "Psychic",
         "Sludge Bomb",
         "Sleep Powder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2594,7 +2594,7 @@
             "Psychic",
             "Sludge Bomb",
             "Sleep Powder",
-            "Return"
+            "Thief"
           ],
           "score": 173.4
         },
@@ -2602,10 +2602,10 @@
           "moves": [
             "Psychic",
             "Sludge Bomb",
-            "Frustration",
-            "Stun Spore"
+            "Sleep Powder",
+            "Solar Beam"
           ],
-          "score": 158.3
+          "score": 173.4
         }
       ],
       "per_boss_mon": {
@@ -2642,24 +2642,24 @@
         "Thunder",
         "Bite",
         "Shadow Ball",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunder",
             "Bite",
-            "Shadow Ball",
-            "Return"
+            "Return",
+            "Growl"
           ],
           "score": 172.2
         },
         {
           "moves": [
             "Thunder",
-            "Bite",
-            "Frustration",
-            "Growl"
+            "Growl",
+            "Shadow Ball",
+            "Return"
           ],
           "score": 172.2
         }
@@ -2670,7 +2670,7 @@
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 28.2
         },
         "Gengar_Lv45": {
@@ -2697,7 +2697,7 @@
       "best_moveset": [
         "Earthquake",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Rock Smash"
       ],
       "alt_movesets": [
@@ -2705,8 +2705,8 @@
           "moves": [
             "Earthquake",
             "Blizzard",
-            "Frustration",
-            "Return"
+            "Return",
+            "Icy Wind"
           ],
           "score": 172.1
         },
@@ -2714,8 +2714,8 @@
           "moves": [
             "Earthquake",
             "Blizzard",
-            "Frustration",
-            "Icy Wind"
+            "Return",
+            "Powder Snow"
           ],
           "score": 172.1
         }
@@ -2747,62 +2747,6 @@
       "tier": "B"
     },
     {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 171.9,
-      "best_moveset": [
-        "Sing",
-        "Frustration",
-        "Fire Blast",
-        "Thunder Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Punch",
-            "Frustration",
-            "Fire Blast",
-            "Thunder Punch"
-          ],
-          "score": 168.1
-        },
-        {
-          "moves": [
-            "Ice Punch",
-            "Return",
-            "Fire Blast",
-            "Thunder Punch"
-          ],
-          "score": 168.1
-        }
-      ],
-      "per_boss_mon": {
-        "Umbreon_Lv42": {
-          "best_move": "Frustration",
-          "score": 144.0
-        },
-        "Vileplume_Lv42": {
-          "best_move": "Fire Blast",
-          "score": 27.9
-        },
-        "Gengar_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Murkrow_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Houndoom_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (stone)",
-      "tier": "B"
-    },
-    {
       "species": "Psyduck",
       "evolved": "Golduck",
       "score": 169.9,
@@ -2818,15 +2762,15 @@
             "Surf",
             "Ice Punch",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
           "score": 169.9
         },
         {
           "moves": [
             "Surf",
-            "Ice Punch",
             "Blizzard",
+            "Confusion",
             "Return"
           ],
           "score": 169.9
@@ -2859,6 +2803,62 @@
       "tier": "B"
     },
     {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 168.1,
+      "best_moveset": [
+        "Ice Punch",
+        "Return",
+        "Fire Blast",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Punch",
+            "Return",
+            "Fire Blast",
+            "Thunder"
+          ],
+          "score": 168.1
+        },
+        {
+          "moves": [
+            "Return",
+            "Fire Blast",
+            "Blizzard",
+            "Thunder Punch"
+          ],
+          "score": 168.1
+        }
+      ],
+      "per_boss_mon": {
+        "Umbreon_Lv42": {
+          "best_move": "Return",
+          "score": 144.0
+        },
+        "Vileplume_Lv42": {
+          "best_move": "Fire Blast",
+          "score": 24.1
+        },
+        "Gengar_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Houndoom_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (stone)",
+      "tier": "B"
+    },
+    {
       "species": "Chinchou",
       "evolved": "Lanturn",
       "score": 165.6,
@@ -2866,7 +2866,7 @@
         "Surf",
         "Thunder",
         "Thunder Wave",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2894,7 +2894,7 @@
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 21.6
         },
         "Gengar_Lv45": {
@@ -2919,7 +2919,7 @@
       "evolved": "Parasect",
       "score": 163.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Spore",
         "Sludge Bomb",
         "Dig"
@@ -2927,10 +2927,10 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Spore",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Giga Drain"
           ],
           "score": 163.3
         },
@@ -2939,18 +2939,18 @@
             "Return",
             "Spore",
             "Sludge Bomb",
-            "Dig"
+            "Solar Beam"
           ],
           "score": 163.3
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 19.3
         },
         "Gengar_Lv45": {
@@ -2977,7 +2977,7 @@
       "best_moveset": [
         "Earthquake",
         "Rock Throw",
-        "Frustration",
+        "Return",
         "Fire Blast"
       ],
       "alt_movesets": [
@@ -2986,7 +2986,7 @@
             "Earthquake",
             "Rock Throw",
             "Return",
-            "Fire Blast"
+            "Dynamic Punch"
           ],
           "score": 158.9
         },
@@ -2994,8 +2994,8 @@
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Frustration",
-            "Dynamic Punch"
+            "Return",
+            "Fire Punch"
           ],
           "score": 158.9
         }
@@ -3027,68 +3027,12 @@
       "tier": "B"
     },
     {
-      "species": "Wooper",
-      "evolved": "Quagsire",
-      "score": 158.8,
-      "best_moveset": [
-        "Earthquake",
-        "Surf",
-        "Tail Whip",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Surf",
-            "Ice Punch",
-            "Frustration"
-          ],
-          "score": 153.2
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Surf",
-            "Ice Punch",
-            "Return"
-          ],
-          "score": 153.2
-        }
-      ],
-      "per_boss_mon": {
-        "Umbreon_Lv42": {
-          "best_move": "Earthquake",
-          "score": 144.0
-        },
-        "Vileplume_Lv42": {
-          "best_move": "Earthquake",
-          "score": 14.8
-        },
-        "Gengar_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Murkrow_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Houndoom_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 32",
-      "tier": "B"
-    },
-    {
       "species": "Rhyhorn",
       "evolved": "Rhydon",
       "score": 158.8,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rollout",
         "Dynamic Punch"
       ],
@@ -3098,16 +3042,16 @@
             "Earthquake",
             "Return",
             "Rollout",
-            "Dynamic Punch"
+            "Iron Tail"
           ],
           "score": 158.8
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Rollout"
+            "Dynamic Punch",
+            "Iron Tail"
           ],
           "score": 158.8
         }
@@ -3144,7 +3088,7 @@
       "score": 155.2,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Blizzard",
         "Tail Whip"
       ],
@@ -3152,7 +3096,7 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
+            "Return",
             "Blizzard",
             "Peck"
           ],
@@ -3161,16 +3105,16 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Blizzard"
+            "Blizzard",
+            "Rain Dance"
           ],
           "score": 148.2
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
@@ -3200,7 +3144,7 @@
       "score": 155.0,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Fire Blast",
         "Blizzard"
       ],
@@ -3208,7 +3152,7 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
+            "Thrash",
             "Fire Blast",
             "Blizzard"
           ],
@@ -3217,9 +3161,9 @@
         {
           "moves": [
             "Earthquake",
-            "Thrash",
             "Fire Blast",
-            "Blizzard"
+            "Blizzard",
+            "Strength"
           ],
           "score": 155.0
         }
@@ -3266,15 +3210,15 @@
             "Earthquake",
             "Ice Punch",
             "Fire Blast",
-            "Frustration"
+            "Return"
           ],
           "score": 151.0
         },
         {
           "moves": [
             "Earthquake",
-            "Ice Punch",
             "Fire Blast",
+            "Surf",
             "Return"
           ],
           "score": 151.0
@@ -3312,7 +3256,7 @@
       "score": 154.5,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Dynamic Punch",
         "Iron Tail"
       ],
@@ -3320,16 +3264,16 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
-            "Dynamic Punch"
+            "Strength",
+            "Dynamic Punch",
+            "Iron Tail"
           ],
           "score": 154.5
         },
         {
           "moves": [
             "Earthquake",
-            "Return",
+            "Headbutt",
             "Dynamic Punch",
             "Iron Tail"
           ],
@@ -3360,6 +3304,62 @@
       },
       "variants_tested": 6,
       "first_route": "Union Cave",
+      "tier": "B"
+    },
+    {
+      "species": "Wooper",
+      "evolved": "Quagsire",
+      "score": 153.2,
+      "best_moveset": [
+        "Earthquake",
+        "Surf",
+        "Ice Punch",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Surf",
+            "Ice Punch",
+            "Sludge Bomb"
+          ],
+          "score": 153.2
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Surf",
+            "Ice Punch",
+            "Strength"
+          ],
+          "score": 153.2
+        }
+      ],
+      "per_boss_mon": {
+        "Umbreon_Lv42": {
+          "best_move": "Earthquake",
+          "score": 144.0
+        },
+        "Vileplume_Lv42": {
+          "best_move": "Earthquake",
+          "score": 9.2
+        },
+        "Gengar_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Houndoom_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 32",
       "tier": "C"
     },
     {
@@ -3367,7 +3367,7 @@
       "evolved": "Farfetch'd",
       "score": 152.7,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Swords Dance",
         "Fly",
         "Iron Tail"
@@ -3375,30 +3375,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Swords Dance",
-            "Fly"
+            "Fly",
+            "Peck"
           ],
           "score": 152.7
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Swords Dance",
-            "Peck"
+            "Peck",
+            "Iron Tail"
           ],
           "score": 152.7
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 8.7
         },
         "Gengar_Lv45": {
@@ -3423,7 +3423,7 @@
       "evolved": "Raticate",
       "score": 152.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Blizzard",
         "Dig"
@@ -3431,30 +3431,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Blizzard"
+            "Blizzard",
+            "Thunder"
           ],
           "score": 152.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Dig"
+            "Dig",
+            "Thunder"
           ],
           "score": 152.3
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 8.3
         },
         "Gengar_Lv45": {
@@ -3479,7 +3479,7 @@
       "evolved": "Furret",
       "score": 145.8,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Ice Punch",
         "Surf"
@@ -3487,30 +3487,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Ice Punch"
+            "Ice Punch",
+            "Dig"
           ],
           "score": 145.8
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Surf"
+            "Surf",
+            "Dig"
           ],
           "score": 145.8
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 1.8
         },
         "Gengar_Lv45": {
@@ -3536,26 +3536,26 @@
       "score": 144.1,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Dig",
-        "Scary Face"
+        "Leech Life"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Dig"
+            "Dig",
+            "Scary Face"
           ],
           "score": 144.1
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Scary Face"
+            "Dig",
+            "Sunny Day"
           ],
           "score": 144.1
         }
@@ -3591,24 +3591,24 @@
       "evolved": "Aipom",
       "score": 144.0,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Shadow Ball",
+        "Ice Punch",
         "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Shadow Ball",
-            "Screech",
-            "Fire Punch"
+            "Fire Punch",
+            "Screech"
           ],
           "score": 144.0
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Shadow Ball",
             "Ice Punch",
             "Fire Punch"
@@ -3618,7 +3618,7 @@
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
@@ -3638,8 +3638,64 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 33 (headbutt)",
+      "tier": "C"
+    },
+    {
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 144.0,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Return",
+        "Solar Beam",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Return",
+            "Razor Leaf",
+            "Stun Spore"
+          ],
+          "score": 144.0
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Return",
+            "Solar Beam",
+            "Sleep Powder"
+          ],
+          "score": 110.2
+        }
+      ],
+      "per_boss_mon": {
+        "Umbreon_Lv42": {
+          "best_move": "Sludge Bomb",
+          "score": 144.0
+        },
+        "Vileplume_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gengar_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Houndoom_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 31",
       "tier": "C"
     },
     {
@@ -3648,19 +3704,19 @@
       "score": 144.0,
       "best_moveset": [
         "Fire Blast",
-        "Thunder Wave",
-        "Blizzard",
-        "Frustration"
+        "Surf",
+        "Return",
+        "Thunder Wave"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Fire Blast",
-            "Surf",
+            "Thunder Wave",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
-          "score": 110.3
+          "score": 144.0
         },
         {
           "moves": [
@@ -3674,7 +3730,7 @@
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
@@ -3705,19 +3761,10 @@
       "best_moveset": [
         "Confusion",
         "Solar Beam",
-        "Reflect",
-        "Leech Seed"
+        "Leech Seed",
+        "Reflect"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Confusion",
-            "Solar Beam",
-            "Leech Seed",
-            "Frustration"
-          ],
-          "score": 144.0
-        },
         {
           "moves": [
             "Confusion",
@@ -3726,6 +3773,15 @@
             "Return"
           ],
           "score": 144.0
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Solar Beam",
+            "Reflect",
+            "Return"
+          ],
+          "score": 73.0
         }
       ],
       "per_boss_mon": {
@@ -3759,7 +3815,7 @@
       "evolved": "Gligar",
       "score": 144.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Screech",
         "Iron Tail"
@@ -3767,17 +3823,17 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sludge Bomb",
-            "Screech"
+            "Screech",
+            "Feint Attack"
           ],
           "score": 144.0
         },
         {
           "moves": [
-            "Return",
             "Sludge Bomb",
+            "Strength",
             "Screech",
             "Iron Tail"
           ],
@@ -3786,7 +3842,7 @@
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 144.0
         },
         "Vileplume_Lv42": {
@@ -3811,20 +3867,76 @@
       "tier": "C"
     },
     {
+      "species": "Krabby",
+      "evolved": "Kingler",
+      "score": 144.0,
+      "best_moveset": [
+        "Return",
+        "Surf",
+        "Blizzard",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Surf",
+            "Rock Smash",
+            "Leer"
+          ],
+          "score": 144.0
+        },
+        {
+          "moves": [
+            "Return",
+            "Surf",
+            "Blizzard",
+            "Rock Smash"
+          ],
+          "score": 117.1
+        }
+      ],
+      "per_boss_mon": {
+        "Umbreon_Lv42": {
+          "best_move": "Return",
+          "score": 144.0
+        },
+        "Vileplume_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gengar_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Houndoom_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (old_rod)",
+      "tier": "C"
+    },
+    {
       "species": "Oddish",
       "evolved": "Gloom",
       "score": 144.0,
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Petal Dance",
             "Sludge Bomb",
+            "Solar Beam",
             "Return",
             "Stun Spore"
           ],
@@ -3834,7 +3946,7 @@
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Sleep Powder"
           ],
           "score": 124.9
@@ -3882,18 +3994,18 @@
             "Surf",
             "Blizzard",
             "Light Screen",
-            "Frustration"
+            "Return"
           ],
           "score": 144.0
         },
         {
           "moves": [
-            "Surf",
+            "Waterfall",
             "Blizzard",
             "Thunder",
-            "Frustration"
+            "Light Screen"
           ],
-          "score": 91.5
+          "score": 144.0
         }
       ],
       "per_boss_mon": {
@@ -3929,8 +4041,8 @@
       "best_moveset": [
         "Ice Punch",
         "Thunder Punch",
-        "Reflect",
-        "Light Screen"
+        "Light Screen",
+        "Reflect"
       ],
       "alt_movesets": [
         {
@@ -3938,7 +4050,7 @@
             "Ice Punch",
             "Thunder Punch",
             "Light Screen",
-            "Frustration"
+            "Return"
           ],
           "score": 142.2
         },
@@ -3947,7 +4059,7 @@
             "Ice Punch",
             "Thunder Punch",
             "Light Screen",
-            "Return"
+            "Thief"
           ],
           "score": 142.2
         }
@@ -3984,7 +4096,7 @@
       "score": 139.2,
       "best_moveset": [
         "Giga Drain",
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Sunny Day"
       ],
@@ -3992,9 +4104,9 @@
         {
           "moves": [
             "Giga Drain",
-            "Frustration",
             "Return",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Attract"
           ],
           "score": 139.2
         },
@@ -4003,7 +4115,7 @@
             "Giga Drain",
             "Return",
             "Sludge Bomb",
-            "Sunny Day"
+            "Flash"
           ],
           "score": 139.2
         }
@@ -4059,7 +4171,7 @@
             "Surf",
             "Blizzard",
             "Thunder",
-            "Frustration"
+            "Return"
           ],
           "score": 69.5
         }
@@ -4097,7 +4209,7 @@
       "best_moveset": [
         "Rock Slide",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Low Kick"
       ],
       "alt_movesets": [
@@ -4105,8 +4217,8 @@
           "moves": [
             "Rock Slide",
             "Earthquake",
-            "Return",
-            "Low Kick"
+            "Low Kick",
+            "Strength"
           ],
           "score": 131.4
         },
@@ -4114,8 +4226,8 @@
           "moves": [
             "Rock Slide",
             "Earthquake",
-            "Low Kick",
-            "Strength"
+            "Return",
+            "Dynamic Punch"
           ],
           "score": 131.4
         }
@@ -4153,7 +4265,7 @@
       "best_moveset": [
         "Surf",
         "Ice Punch",
-        "Frustration",
+        "Return",
         "Dynamic Punch"
       ],
       "alt_movesets": [
@@ -4162,7 +4274,7 @@
             "Surf",
             "Ice Punch",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
           "score": 126.3
         },
@@ -4171,7 +4283,7 @@
             "Surf",
             "Ice Punch",
             "Blizzard",
-            "Return"
+            "Double-Edge"
           ],
           "score": 126.3
         }
@@ -4208,7 +4320,7 @@
       "score": 124.5,
       "best_moveset": [
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Screech",
         "Thief"
       ],
@@ -4216,9 +4328,9 @@
         {
           "moves": [
             "Wing Attack",
-            "Frustration",
             "Return",
-            "Screech"
+            "Screech",
+            "Solar Beam"
           ],
           "score": 124.5
         },
@@ -4226,15 +4338,15 @@
           "moves": [
             "Wing Attack",
             "Return",
-            "Screech",
-            "Thief"
+            "Thief",
+            "Solar Beam"
           ],
-          "score": 124.5
+          "score": 62.2
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 124.5
         },
         "Vileplume_Lv42": {
@@ -4266,7 +4378,7 @@
         "Surf",
         "Ancient Power",
         "Earthquake",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -4274,7 +4386,7 @@
             "Surf",
             "Ancient Power",
             "Earthquake",
-            "Return"
+            "Strength"
           ],
           "score": 118.4
         },
@@ -4283,7 +4395,7 @@
             "Surf",
             "Ancient Power",
             "Earthquake",
-            "Strength"
+            "Headbutt"
           ],
           "score": 118.4
         }
@@ -4321,7 +4433,7 @@
       "best_moveset": [
         "Earthquake",
         "Rock Throw",
-        "Frustration",
+        "Return",
         "Fire Blast"
       ],
       "alt_movesets": [
@@ -4330,7 +4442,7 @@
             "Earthquake",
             "Rock Throw",
             "Return",
-            "Fire Blast"
+            "Dynamic Punch"
           ],
           "score": 117.5
         },
@@ -4338,8 +4450,8 @@
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Frustration",
-            "Dynamic Punch"
+            "Strength",
+            "Fire Blast"
           ],
           "score": 117.5
         }
@@ -4371,39 +4483,39 @@
       "tier": "C"
     },
     {
-      "species": "Krabby",
-      "evolved": "Kingler",
-      "score": 117.1,
+      "species": "Nidoran M",
+      "evolved": "Nidorino",
+      "score": 113.3,
       "best_moveset": [
-        "Frustration",
-        "Surf",
         "Blizzard",
-        "Rock Smash"
+        "Return",
+        "Thunder",
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Blizzard",
             "Return",
-            "Surf",
-            "Blizzard"
+            "Thunder",
+            "Double Kick"
           ],
-          "score": 117.1
+          "score": 75.5
         },
         {
           "moves": [
-            "Frustration",
+            "Blizzard",
             "Return",
-            "Surf",
-            "Rock Smash"
+            "Thunder",
+            "Iron Tail"
           ],
-          "score": 117.1
+          "score": 75.5
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
-          "score": 117.1
+          "best_move": "Return",
+          "score": 113.3
         },
         "Vileplume_Lv42": {
           "best_move": "",
@@ -4423,7 +4535,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Cherrygrove City (old_rod)",
+      "first_route": "National Park",
       "tier": "C"
     },
     {
@@ -4480,62 +4592,6 @@
       },
       "variants_tested": 6,
       "first_route": "Slowpoke Well",
-      "tier": "C"
-    },
-    {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 110.2,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Solar Beam",
-        "Sleep Powder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Solar Beam",
-            "Sleep Powder"
-          ],
-          "score": 110.2
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Solar Beam"
-          ],
-          "score": 110.2
-        }
-      ],
-      "per_boss_mon": {
-        "Umbreon_Lv42": {
-          "best_move": "Sludge Bomb",
-          "score": 110.2
-        },
-        "Vileplume_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gengar_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Murkrow_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Houndoom_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31",
       "tier": "C"
     },
     {
@@ -4601,7 +4657,7 @@
       "best_moveset": [
         "Earthquake",
         "Rock Throw",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -4609,7 +4665,7 @@
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Return",
+            "Strength",
             "Screech"
           ],
           "score": 101.7
@@ -4618,10 +4674,10 @@
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Frustration",
-            "Iron Tail"
+            "Headbutt",
+            "Screech"
           ],
-          "score": 50.9
+          "score": 101.7
         }
       ],
       "per_boss_mon": {
@@ -4655,7 +4711,7 @@
       "evolved": "Eevee",
       "score": 99.8,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Bite",
         "Iron Tail"
@@ -4663,26 +4719,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Bite"
+            "Growl",
+            "Iron Tail"
           ],
           "score": 99.8
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Shadow Ball",
-            "Iron Tail"
+            "Headbutt",
+            "Bite",
+            "Take Down"
           ],
-          "score": 99.8
+          "score": 76.5
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 99.8
         },
         "Vileplume_Lv42": {
@@ -4713,7 +4769,7 @@
       "best_moveset": [
         "Surf",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Dragon Breath"
       ],
       "alt_movesets": [
@@ -4722,7 +4778,7 @@
             "Surf",
             "Hydro Pump",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
           "score": 98.5
         },
@@ -4731,7 +4787,7 @@
             "Surf",
             "Hydro Pump",
             "Blizzard",
-            "Return"
+            "Dragon Breath"
           ],
           "score": 98.5
         }
@@ -4763,6 +4819,62 @@
       "tier": "C"
     },
     {
+      "species": "Caterpie",
+      "evolved": "Butterfree",
+      "score": 95.9,
+      "best_moveset": [
+        "Psybeam",
+        "Stun Spore",
+        "Return",
+        "Solar Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psybeam",
+            "Sleep Powder",
+            "Return",
+            "Solar Beam"
+          ],
+          "score": 71.9
+        },
+        {
+          "moves": [
+            "Psybeam",
+            "Sleep Powder",
+            "Return",
+            "Gust"
+          ],
+          "score": 71.9
+        }
+      ],
+      "per_boss_mon": {
+        "Umbreon_Lv42": {
+          "best_move": "Return",
+          "score": 95.9
+        },
+        "Vileplume_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gengar_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Houndoom_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "F"
+    },
+    {
       "species": "Drowzee",
       "evolved": "Hypno",
       "score": 93.6,
@@ -4770,14 +4882,14 @@
         "Psychic",
         "Ice Punch",
         "Fire Punch",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psychic",
             "Ice Punch",
-            "Fire Punch",
+            "Thunder Punch",
             "Return"
           ],
           "score": 93.6
@@ -4794,7 +4906,7 @@
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 93.6
         },
         "Vileplume_Lv42": {
@@ -4816,7 +4928,63 @@
       },
       "variants_tested": 6,
       "first_route": "Route 34",
-      "tier": "C"
+      "tier": "F"
+    },
+    {
+      "species": "Togepi",
+      "evolved": "Togepi",
+      "score": 89.0,
+      "best_moveset": [
+        "Fire Blast",
+        "Encore",
+        "Double-Edge",
+        "Shadow Ball"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Encore",
+            "Double-Edge",
+            "Solar Beam"
+          ],
+          "score": 89.0
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Encore",
+            "Return",
+            "Charm"
+          ],
+          "score": 75.6
+        }
+      ],
+      "per_boss_mon": {
+        "Umbreon_Lv42": {
+          "best_move": "Double-Edge",
+          "score": 89.0
+        },
+        "Vileplume_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gengar_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Houndoom_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Violet City Pokemon Center (Elm's aide, after Falkner) (gift)",
+      "tier": "F"
     },
     {
       "species": "Growlithe",
@@ -4824,7 +4992,7 @@
       "score": 85.2,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Bite",
         "Dig"
       ],
@@ -4833,7 +5001,7 @@
           "moves": [
             "Fire Blast",
             "Flame Wheel",
-            "Frustration",
+            "Return",
             "Bite"
           ],
           "score": 85.2
@@ -4843,7 +5011,7 @@
             "Fire Blast",
             "Flame Wheel",
             "Return",
-            "Bite"
+            "Dig"
           ],
           "score": 85.2
         }
@@ -4889,19 +5057,19 @@
           "moves": [
             "Solar Beam",
             "Sleep Powder",
-            "Frustration",
-            "Thief"
+            "Stun Spore",
+            "Return"
           ],
-          "score": 63.8
+          "score": 85.0
         },
         {
           "moves": [
             "Solar Beam",
-            "Sleep Powder",
+            "Stun Spore",
             "Return",
             "Thief"
           ],
-          "score": 63.8
+          "score": 85.0
         }
       ],
       "per_boss_mon": {
@@ -4937,8 +5105,8 @@
       "best_moveset": [
         "Surf",
         "Blizzard",
-        "Frustration",
-        "Rain Dance"
+        "Return",
+        "Leer"
       ],
       "alt_movesets": [
         {
@@ -4946,7 +5114,7 @@
             "Surf",
             "Blizzard",
             "Aurora Beam",
-            "Frustration"
+            "Return"
           ],
           "score": 84.6
         },
@@ -4954,7 +5122,7 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Aurora Beam",
+            "Icy Wind",
             "Return"
           ],
           "score": 84.6
@@ -4992,7 +5160,7 @@
       "score": 81.8,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Encore",
         "Sludge Bomb"
       ],
@@ -5002,16 +5170,16 @@
             "Earthquake",
             "Return",
             "Encore",
-            "Sludge Bomb"
+            "Rollout"
           ],
           "score": 81.8
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Encore",
-            "Rollout"
+            "Sludge Bomb",
+            "Strength"
           ],
           "score": 81.8
         }
@@ -5043,124 +5211,12 @@
       "tier": "F"
     },
     {
-      "species": "Togepi",
-      "evolved": "Togepi",
-      "score": 75.6,
-      "best_moveset": [
-        "Fire Blast",
-        "Encore",
-        "Frustration",
-        "Charm"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Fire Blast",
-            "Encore",
-            "Frustration",
-            "Shadow Ball"
-          ],
-          "score": 75.6
-        },
-        {
-          "moves": [
-            "Fire Blast",
-            "Encore",
-            "Return",
-            "Shadow Ball"
-          ],
-          "score": 75.6
-        }
-      ],
-      "per_boss_mon": {
-        "Umbreon_Lv42": {
-          "best_move": "Fire Blast",
-          "score": 75.6
-        },
-        "Vileplume_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gengar_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Murkrow_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Houndoom_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Violet City Pokemon Center (Elm's aide, after Falkner) (gift)",
-      "tier": "F"
-    },
-    {
-      "species": "Nidoran M",
-      "evolved": "Nidorino",
-      "score": 75.5,
-      "best_moveset": [
-        "Blizzard",
-        "Frustration",
-        "Thunder",
-        "Double Kick"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Blizzard",
-            "Frustration",
-            "Return",
-            "Thunder"
-          ],
-          "score": 75.5
-        },
-        {
-          "moves": [
-            "Blizzard",
-            "Return",
-            "Thunder",
-            "Double Kick"
-          ],
-          "score": 75.5
-        }
-      ],
-      "per_boss_mon": {
-        "Umbreon_Lv42": {
-          "best_move": "Frustration",
-          "score": 75.5
-        },
-        "Vileplume_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gengar_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Murkrow_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Houndoom_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park",
-      "tier": "F"
-    },
-    {
       "species": "Nidoran F",
       "evolved": "Nidorina",
       "score": 72.9,
       "best_moveset": [
         "Blizzard",
-        "Frustration",
+        "Return",
         "Thunder",
         "Bite"
       ],
@@ -5170,23 +5226,23 @@
             "Blizzard",
             "Return",
             "Thunder",
-            "Bite"
+            "Double Kick"
           ],
           "score": 72.9
         },
         {
           "moves": [
             "Blizzard",
-            "Frustration",
             "Return",
-            "Thunder"
+            "Thunder",
+            "Iron Tail"
           ],
           "score": 72.9
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 72.9
         },
         "Vileplume_Lv42": {
@@ -5208,62 +5264,6 @@
       },
       "variants_tested": 6,
       "first_route": "National Park",
-      "tier": "F"
-    },
-    {
-      "species": "Caterpie",
-      "evolved": "Butterfree",
-      "score": 71.9,
-      "best_moveset": [
-        "Psybeam",
-        "Sleep Powder",
-        "Frustration",
-        "Solar Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psybeam",
-            "Sleep Powder",
-            "Return",
-            "Solar Beam"
-          ],
-          "score": 71.9
-        },
-        {
-          "moves": [
-            "Psybeam",
-            "Sleep Powder",
-            "Frustration",
-            "Gust"
-          ],
-          "score": 71.9
-        }
-      ],
-      "per_boss_mon": {
-        "Umbreon_Lv42": {
-          "best_move": "Frustration",
-          "score": 71.9
-        },
-        "Vileplume_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gengar_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Murkrow_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Houndoom_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30",
       "tier": "F"
     },
     {
@@ -5274,7 +5274,7 @@
         "Earthquake",
         "Surf",
         "Ice Punch",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -5290,8 +5290,8 @@
           "moves": [
             "Earthquake",
             "Surf",
-            "Ice Punch",
-            "Return"
+            "Hydro Pump",
+            "Blizzard"
           ],
           "score": 68.2
         }
@@ -5439,7 +5439,7 @@
       "evolved": "Jigglypuff",
       "score": 57.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Ice Punch",
         "Fire Blast",
         "Thunder Punch"
@@ -5450,23 +5450,23 @@
             "Return",
             "Ice Punch",
             "Fire Blast",
-            "Thunder Punch"
+            "Shadow Ball"
           ],
           "score": 57.6
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Ice Punch",
-            "Fire Blast"
+            "Fire Blast",
+            "Thunder"
           ],
           "score": 57.6
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 57.6
         },
         "Vileplume_Lv42": {
@@ -5496,7 +5496,7 @@
       "score": 56.4,
       "best_moveset": [
         "Blizzard",
-        "Frustration",
+        "Return",
         "Fly",
         "Thief"
       ],
@@ -5505,7 +5505,7 @@
           "moves": [
             "Blizzard",
             "Icy Wind",
-            "Frustration",
+            "Return",
             "Fly"
           ],
           "score": 56.4
@@ -5515,7 +5515,7 @@
             "Blizzard",
             "Icy Wind",
             "Return",
-            "Fly"
+            "Thief"
           ],
           "score": 56.4
         }
@@ -5553,19 +5553,10 @@
       "best_moveset": [
         "Confusion",
         "Solar Beam",
-        "Reflect",
-        "Leech Seed"
+        "Leech Seed",
+        "Reflect"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Confusion",
-            "Solar Beam",
-            "Leech Seed",
-            "Frustration"
-          ],
-          "score": 53.8
-        },
         {
           "moves": [
             "Confusion",
@@ -5574,6 +5565,15 @@
             "Return"
           ],
           "score": 53.8
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Solar Beam",
+            "Reflect",
+            "Return"
+          ],
+          "score": 21.0
         }
       ],
       "per_boss_mon": {
@@ -5608,7 +5608,7 @@
       "score": 51.3,
       "best_moveset": [
         "Future Sight",
-        "Frustration",
+        "Return",
         "Fly",
         "Thief"
       ],
@@ -5618,23 +5618,23 @@
             "Future Sight",
             "Return",
             "Fly",
-            "Thief"
+            "Solar Beam"
           ],
           "score": 51.3
         },
         {
           "moves": [
             "Future Sight",
-            "Frustration",
+            "Return",
             "Fly",
-            "Solar Beam"
+            "Confuse Ray"
           ],
           "score": 51.3
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 51.3
         },
         "Vileplume_Lv42": {
@@ -5654,8 +5654,64 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Ruins of Alph Outside",
+      "tier": "F"
+    },
+    {
+      "species": "Shellder",
+      "evolved": "Shellder",
+      "score": 41.1,
+      "best_moveset": [
+        "Surf",
+        "Return",
+        "Blizzard",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Return",
+            "Aurora Beam",
+            "Leer"
+          ],
+          "score": 41.1
+        },
+        {
+          "moves": [
+            "Surf",
+            "Return",
+            "Blizzard",
+            "Aurora Beam"
+          ],
+          "score": 27.4
+        }
+      ],
+      "per_boss_mon": {
+        "Umbreon_Lv42": {
+          "best_move": "Return",
+          "score": 41.1
+        },
+        "Vileplume_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Gengar_Lv45": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Murkrow_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Houndoom_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod)",
       "tier": "F"
     },
     {
@@ -5730,7 +5786,7 @@
             "Thunder",
             "Shadow Ball",
             "Hypnosis",
-            "Frustration"
+            "Return"
           ],
           "score": 37.1
         },
@@ -5738,8 +5794,8 @@
           "moves": [
             "Thunder",
             "Shadow Ball",
-            "Hypnosis",
-            "Return"
+            "Thief",
+            "Confuse Ray"
           ],
           "score": 37.1
         }
@@ -5771,67 +5827,11 @@
       "tier": "F"
     },
     {
-      "species": "Shellder",
-      "evolved": "Shellder",
-      "score": 27.4,
-      "best_moveset": [
-        "Surf",
-        "Frustration",
-        "Blizzard",
-        "Rain Dance"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Blizzard"
-          ],
-          "score": 27.4
-        },
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Aurora Beam"
-          ],
-          "score": 27.4
-        }
-      ],
-      "per_boss_mon": {
-        "Umbreon_Lv42": {
-          "best_move": "Frustration",
-          "score": 27.4
-        },
-        "Vileplume_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Gengar_Lv45": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Murkrow_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Houndoom_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "New Bark Town (good_rod)",
-      "tier": "F"
-    },
-    {
       "species": "Sunkern",
       "evolved": "Sunkern",
       "score": 16.7,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Giga Drain",
         "Sludge Bomb",
         "Sunny Day"
@@ -5839,26 +5839,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Giga Drain",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Attract"
           ],
           "score": 16.7
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Giga Drain",
             "Sludge Bomb",
-            "Solar Beam"
+            "Flash"
           ],
           "score": 16.7
         }
       ],
       "per_boss_mon": {
         "Umbreon_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 16.7
         },
         "Vileplume_Lv42": {
@@ -6125,39 +6125,23 @@
         "Red": 11.0
       }
     },
-    "Golem": {
-      "total": 130.5,
-      "bosses": {
-        "Lance": 26.0,
-        "Lt. Surge": 31.0,
-        "Sabrina": 0.0,
-        "Erika": -4.5,
-        "Misty": -10.0,
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
-    "Rhyhorn": {
-      "total": 130.5,
-      "bosses": {
-        "Lance": 26.0,
-        "Lt. Surge": 31.0,
-        "Sabrina": 0.0,
-        "Erika": -4.5,
-        "Misty": -10.0,
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
     "Geodude": {
+      "total": 130.5,
+      "bosses": {
+        "Lance": 26.0,
+        "Lt. Surge": 31.0,
+        "Sabrina": 0.0,
+        "Erika": -4.5,
+        "Misty": -10.0,
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
+    "Golem": {
       "total": 130.5,
       "bosses": {
         "Lance": 26.0,
@@ -6206,6 +6190,22 @@
       }
     },
     "Rhydon": {
+      "total": 130.5,
+      "bosses": {
+        "Lance": 26.0,
+        "Lt. Surge": 31.0,
+        "Sabrina": 0.0,
+        "Erika": -4.5,
+        "Misty": -10.0,
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
+    "Rhyhorn": {
       "total": 130.5,
       "bosses": {
         "Lance": 26.0,
@@ -6285,6 +6285,22 @@
         "Red": 3.5
       }
     },
+    "Pineco": {
+      "total": 93.5,
+      "bosses": {
+        "Lance": 2.5,
+        "Lt. Surge": 0.0,
+        "Sabrina": 14.0,
+        "Erika": 17.0,
+        "Misty": 7.0,
+        "Janine": 19.0,
+        "Brock": 10.5,
+        "Silver - Mt Moon": 17.5,
+        "Blaine": -9.5,
+        "Blue": 9.5,
+        "Red": 6.0
+      }
+    },
     "Swinub": {
       "total": 93.5,
       "bosses": {
@@ -6301,20 +6317,20 @@
         "Red": 7.0
       }
     },
-    "Pineco": {
-      "total": 93.5,
+    "Gyarados": {
+      "total": 84.5,
       "bosses": {
-        "Lance": 2.5,
-        "Lt. Surge": 0.0,
-        "Sabrina": 14.0,
-        "Erika": 17.0,
-        "Misty": 7.0,
-        "Janine": 19.0,
-        "Brock": 10.5,
-        "Silver - Mt Moon": 17.5,
-        "Blaine": -9.5,
-        "Blue": 9.5,
-        "Red": 6.0
+        "Lance": 6.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 0.0,
+        "Erika": 15.0,
+        "Misty": 7.5,
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
       }
     },
     "Magikarp": {
@@ -6334,22 +6350,6 @@
       }
     },
     "Mantine": {
-      "total": 84.5,
-      "bosses": {
-        "Lance": 6.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 0.0,
-        "Erika": 15.0,
-        "Misty": 7.5,
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
-    "Gyarados": {
       "total": 84.5,
       "bosses": {
         "Lance": 6.0,
@@ -6397,20 +6397,20 @@
         "Red": 6.0
       }
     },
-    "Sneasel": {
+    "Nidoking": {
       "total": 76.5,
       "bosses": {
-        "Lance": 9.5,
-        "Lt. Surge": -3.0,
-        "Sabrina": 21.0,
-        "Erika": 15.0,
-        "Misty": 10.0,
-        "Janine": -2.0,
-        "Brock": -0.5,
-        "Silver - Mt Moon": 12.5,
-        "Blaine": -9.0,
-        "Blue": 16.0,
-        "Red": 7.0
+        "Lance": -2.0,
+        "Lt. Surge": 33.0,
+        "Sabrina": -7.0,
+        "Erika": 12.0,
+        "Misty": -16.0,
+        "Janine": 13.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 12.0,
+        "Blaine": 11.5,
+        "Blue": 3.0,
+        "Red": 6.0
       }
     },
     "Nidoqueen": {
@@ -6429,20 +6429,20 @@
         "Red": 6.0
       }
     },
-    "Nidoking": {
+    "Sneasel": {
       "total": 76.5,
       "bosses": {
-        "Lance": -2.0,
-        "Lt. Surge": 33.0,
-        "Sabrina": -7.0,
-        "Erika": 12.0,
-        "Misty": -16.0,
-        "Janine": 13.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 12.0,
-        "Blaine": 11.5,
-        "Blue": 3.0,
-        "Red": 6.0
+        "Lance": 9.5,
+        "Lt. Surge": -3.0,
+        "Sabrina": 21.0,
+        "Erika": 15.0,
+        "Misty": 10.0,
+        "Janine": -2.0,
+        "Brock": -0.5,
+        "Silver - Mt Moon": 12.5,
+        "Blaine": -9.0,
+        "Blue": 16.0,
+        "Red": 7.0
       }
     },
     "Corsola": {
@@ -6477,22 +6477,6 @@
         "Red": 4.0
       }
     },
-    "Starmie": {
-      "total": 59.5,
-      "bosses": {
-        "Lance": 8.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 3.5,
-        "Erika": -5.5,
-        "Misty": 5.5,
-        "Janine": 11.5,
-        "Brock": 12.5,
-        "Silver - Mt Moon": 7.5,
-        "Blaine": 14.0,
-        "Blue": 8.5,
-        "Red": 4.0
-      }
-    },
     "Slowpoke": {
       "total": 59.5,
       "bosses": {
@@ -6509,7 +6493,23 @@
         "Red": 4.0
       }
     },
-    "Tentacruel": {
+    "Starmie": {
+      "total": 59.5,
+      "bosses": {
+        "Lance": 8.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 3.5,
+        "Erika": -5.5,
+        "Misty": 5.5,
+        "Janine": 11.5,
+        "Brock": 12.5,
+        "Silver - Mt Moon": 7.5,
+        "Blaine": 14.0,
+        "Blue": 8.5,
+        "Red": 4.0
+      }
+    },
+    "Tentacool": {
       "total": 52.0,
       "bosses": {
         "Lance": 8.0,
@@ -6525,7 +6525,7 @@
         "Red": 1.0
       }
     },
-    "Tentacool": {
+    "Tentacruel": {
       "total": 52.0,
       "bosses": {
         "Lance": 8.0,

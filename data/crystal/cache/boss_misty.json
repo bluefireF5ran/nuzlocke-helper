@@ -8,28 +8,28 @@
       "score": 382.0,
       "best_moveset": [
         "Giga Drain",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
+            "Solar Beam",
             "Return",
             "Earthquake",
             "Light Screen"
           ],
-          "score": 382.0
+          "score": 377.8
         },
         {
           "moves": [
-            "Giga Drain",
-            "Frustration",
+            "Razor Leaf",
+            "Return",
             "Earthquake",
-            "Reflect"
+            "Light Screen"
           ],
-          "score": 315.1
+          "score": 362.3
         }
       ],
       "per_boss_mon": {
@@ -62,24 +62,24 @@
         "Giga Drain",
         "Psychic",
         "Leech Seed",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
+            "Solar Beam",
             "Psychic",
             "Leech Seed",
             "Return"
           ],
-          "score": 378.8
+          "score": 377.2
         },
         {
           "moves": [
             "Giga Drain",
             "Psychic",
-            "Reflect",
-            "Leech Seed"
+            "Leech Seed",
+            "Reflect"
           ],
           "score": 370.3
         }
@@ -164,28 +164,28 @@
       "score": 359.4,
       "best_moveset": [
         "Petal Dance",
-        "Frustration",
         "Return",
-        "Sleep Powder"
+        "Sleep Powder",
+        "Poison Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Petal Dance",
-            "Frustration",
+            "Return",
             "Sleep Powder",
-            "Stun Spore"
+            "Double Team"
           ],
-          "score": 356.8
+          "score": 359.4
         },
         {
           "moves": [
             "Petal Dance",
-            "Frustration",
             "Return",
-            "Stun Spore"
+            "Sleep Powder",
+            "Hyper Beam"
           ],
-          "score": 356.8
+          "score": 359.4
         }
       ],
       "per_boss_mon": {
@@ -217,7 +217,7 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
@@ -226,15 +226,15 @@
             "Petal Dance",
             "Sludge Bomb",
             "Return",
-            "Sleep Powder"
+            "Stun Spore"
           ],
-          "score": 337.4
+          "score": 288.0
         },
         {
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
+            "Sleep Powder",
             "Stun Spore"
           ],
           "score": 288.0
@@ -268,7 +268,7 @@
       "score": 330.6,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Surf",
         "Double Team"
       ],
@@ -276,8 +276,8 @@
         {
           "moves": [
             "Thunderbolt",
-            "Frustration",
             "Return",
+            "Thunder",
             "Surf"
           ],
           "score": 330.6
@@ -285,8 +285,8 @@
         {
           "moves": [
             "Thunderbolt",
-            "Frustration",
             "Return",
+            "Thunder",
             "Hydro Pump"
           ],
           "score": 330.6
@@ -294,15 +294,15 @@
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 138.0
         },
         "Lapras_Lv44": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 67.6
         },
         "Starmie_Lv47": {
@@ -312,6 +312,58 @@
       },
       "variants_tested": 5,
       "first_route": "New Bark Town (old_rod)",
+      "tier": "S"
+    },
+    {
+      "species": "Hoppip",
+      "evolved": "Jumpluff",
+      "score": 315.4,
+      "best_moveset": [
+        "Giga Drain",
+        "Return",
+        "Leech Seed",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Solar Beam",
+            "Return",
+            "Leech Seed",
+            "Stun Spore"
+          ],
+          "score": 313.1
+        },
+        {
+          "moves": [
+            "Giga Drain",
+            "Return",
+            "Leech Seed",
+            "Sleep Powder"
+          ],
+          "score": 309.5
+        }
+      ],
+      "per_boss_mon": {
+        "Golduck_Lv42": {
+          "best_move": "Giga Drain",
+          "score": 125.0
+        },
+        "Quagsire_Lv42": {
+          "best_move": "Giga Drain",
+          "score": 138.0
+        },
+        "Lapras_Lv44": {
+          "best_move": "Giga Drain",
+          "score": 52.4
+        },
+        "Starmie_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29",
       "tier": "S"
     },
     {
@@ -424,7 +476,7 @@
       "score": 310.4,
       "best_moveset": [
         "Giga Drain",
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Double Team"
       ],
@@ -434,16 +486,16 @@
             "Giga Drain",
             "Return",
             "Sludge Bomb",
-            "Double Team"
+            "Sunny Day"
           ],
           "score": 310.4
         },
         {
           "moves": [
             "Giga Drain",
-            "Frustration",
             "Return",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Attract"
           ],
           "score": 310.4
         }
@@ -471,85 +523,33 @@
       "tier": "S"
     },
     {
-      "species": "Hoppip",
-      "evolved": "Jumpluff",
-      "score": 309.5,
-      "best_moveset": [
-        "Giga Drain",
-        "Frustration",
-        "Leech Seed",
-        "Sleep Powder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Frustration",
-            "Return",
-            "Leech Seed"
-          ],
-          "score": 293.4
-        },
-        {
-          "moves": [
-            "Solar Beam",
-            "Frustration",
-            "Return",
-            "Leech Seed"
-          ],
-          "score": 291.8
-        }
-      ],
-      "per_boss_mon": {
-        "Golduck_Lv42": {
-          "best_move": "Giga Drain",
-          "score": 125.0
-        },
-        "Quagsire_Lv42": {
-          "best_move": "Giga Drain",
-          "score": 138.0
-        },
-        "Lapras_Lv44": {
-          "best_move": "Giga Drain",
-          "score": 46.5
-        },
-        "Starmie_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29",
-      "tier": "S"
-    },
-    {
       "species": "Paras",
       "evolved": "Parasect",
       "score": 295.5,
       "best_moveset": [
         "Giga Drain",
-        "Frustration",
+        "Return",
         "Spore",
         "Sludge Bomb"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
+            "Solar Beam",
             "Return",
             "Spore",
             "Sludge Bomb"
           ],
-          "score": 295.5
+          "score": 292.2
         },
         {
           "moves": [
             "Giga Drain",
-            "Frustration",
             "Return",
-            "Spore"
+            "Sludge Bomb",
+            "Stun Spore"
           ],
-          "score": 295.5
+          "score": 271.2
         }
       ],
       "per_boss_mon": {
@@ -581,7 +581,7 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
@@ -590,15 +590,15 @@
             "Petal Dance",
             "Sludge Bomb",
             "Return",
-            "Sleep Powder"
+            "Stun Spore"
           ],
-          "score": 286.1
+          "score": 153.5
         },
         {
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
+            "Sleep Powder",
             "Stun Spore"
           ],
           "score": 153.5
@@ -633,27 +633,27 @@
       "best_moveset": [
         "Giga Drain",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
+            "Solar Beam",
             "Sludge Bomb",
             "Return",
             "Sleep Powder"
           ],
-          "score": 284.9
+          "score": 281.5
         },
         {
           "moves": [
-            "Solar Beam",
+            "Razor Leaf",
+            "Vine Whip",
             "Sludge Bomb",
-            "Frustration",
             "Sleep Powder"
           ],
-          "score": 281.5
+          "score": 268.2
         }
       ],
       "per_boss_mon": {
@@ -679,6 +679,58 @@
       "tier": "S"
     },
     {
+      "species": "Tangela",
+      "evolved": "Tangela",
+      "score": 283.8,
+      "best_moveset": [
+        "Giga Drain",
+        "Sleep Powder",
+        "Return",
+        "Thief"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Solar Beam",
+            "Sleep Powder",
+            "Return",
+            "Thief"
+          ],
+          "score": 281.8
+        },
+        {
+          "moves": [
+            "Giga Drain",
+            "Sleep Powder",
+            "Stun Spore",
+            "Poison Powder"
+          ],
+          "score": 263.0
+        }
+      ],
+      "per_boss_mon": {
+        "Golduck_Lv42": {
+          "best_move": "Giga Drain",
+          "score": 125.0
+        },
+        "Quagsire_Lv42": {
+          "best_move": "Giga Drain",
+          "score": 138.0
+        },
+        "Lapras_Lv44": {
+          "best_move": "Giga Drain",
+          "score": 20.8
+        },
+        "Starmie_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 44",
+      "tier": "S"
+    },
+    {
       "species": "Exeggcute",
       "evolved": "Exeggcute",
       "score": 264.5,
@@ -686,24 +738,24 @@
         "Giga Drain",
         "Psychic",
         "Leech Seed",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
+            "Solar Beam",
             "Psychic",
             "Leech Seed",
             "Return"
           ],
-          "score": 264.5
+          "score": 263.7
         },
         {
           "moves": [
             "Giga Drain",
             "Psychic",
-            "Reflect",
-            "Leech Seed"
+            "Leech Seed",
+            "Reflect"
           ],
           "score": 204.8
         }
@@ -728,7 +780,7 @@
       },
       "variants_tested": 5,
       "first_route": "Route 29 (headbutt)",
-      "tier": "S"
+      "tier": "A"
     },
     {
       "species": "Ledyba",
@@ -754,8 +806,8 @@
           "moves": [
             "Thunder Punch",
             "Giga Drain",
-            "Reflect",
-            "Light Screen"
+            "Light Screen",
+            "Reflect"
           ],
           "score": 154.1
         }
@@ -783,42 +835,42 @@
       "tier": "A"
     },
     {
-      "species": "Tangela",
-      "evolved": "Tangela",
+      "species": "Vaporeon",
+      "evolved": "Vaporeon",
       "score": 263.0,
       "best_moveset": [
-        "Giga Drain",
-        "Sleep Powder",
-        "Stun Spore",
-        "Poison Powder"
+        "Surf",
+        "Ice Beam",
+        "Bite",
+        "Growl"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
-            "Sleep Powder",
-            "Stun Spore",
-            "Frustration"
+            "Surf",
+            "Ice Beam",
+            "Bite",
+            "Shadow Ball"
           ],
-          "score": 263.0
+          "score": 222.4
         },
         {
           "moves": [
-            "Giga Drain",
-            "Sleep Powder",
-            "Stun Spore",
+            "Surf",
+            "Ice Beam",
+            "Bite",
             "Return"
           ],
-          "score": 263.0
+          "score": 222.4
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Giga Drain",
+          "best_move": "Surf",
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Giga Drain",
+          "best_move": "Surf",
           "score": 138.0
         },
         "Lapras_Lv44": {
@@ -830,8 +882,8 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
-      "first_route": "Route 44",
+      "variants_tested": 6,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
       "tier": "A"
     },
     {
@@ -894,15 +946,15 @@
         "Surf",
         "Ice Beam",
         "Bite",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Ice Beam",
             "Bite",
-            "Return"
+            "Return",
+            "Blizzard"
           ],
           "score": 250.1
         },
@@ -910,15 +962,15 @@
           "moves": [
             "Surf",
             "Bite",
-            "Frustration",
-            "Blizzard"
+            "Return",
+            "Aurora Beam"
           ],
           "score": 250.1
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
@@ -945,7 +997,7 @@
       "best_moveset": [
         "Surf",
         "Ice Beam",
-        "Frustration",
+        "Return",
         "Double Team"
       ],
       "alt_movesets": [
@@ -953,8 +1005,8 @@
           "moves": [
             "Surf",
             "Ice Beam",
-            "Return",
-            "Double Team"
+            "Blizzard",
+            "Return"
           ],
           "score": 249.9
         },
@@ -962,8 +1014,8 @@
           "moves": [
             "Surf",
             "Ice Beam",
-            "Blizzard",
-            "Frustration"
+            "Return",
+            "Wing Attack"
           ],
           "score": 249.9
         }
@@ -995,7 +1047,7 @@
       "evolved": "Ursaring",
       "score": 224.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thunder Punch",
         "Earthquake",
         "Feint Attack"
@@ -1003,30 +1055,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Thunder Punch",
-            "Earthquake"
+            "Earthquake",
+            "Hyper Beam"
           ],
           "score": 224.3
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Thunder Punch",
             "Earthquake",
-            "Hyper Beam"
+            "Double Team"
           ],
           "score": 224.3
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 99.3
         },
         "Lapras_Lv44": {
@@ -1043,64 +1095,12 @@
       "tier": "A"
     },
     {
-      "species": "Vaporeon",
-      "evolved": "Vaporeon",
-      "score": 222.4,
-      "best_moveset": [
-        "Surf",
-        "Ice Beam",
-        "Bite",
-        "Shadow Ball"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Bite",
-            "Frustration"
-          ],
-          "score": 222.4
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Beam",
-            "Bite",
-            "Return"
-          ],
-          "score": 222.4
-        }
-      ],
-      "per_boss_mon": {
-        "Golduck_Lv42": {
-          "best_move": "Surf",
-          "score": 125.0
-        },
-        "Quagsire_Lv42": {
-          "best_move": "Surf",
-          "score": 97.4
-        },
-        "Lapras_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Starmie_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
-      "tier": "A"
-    },
-    {
       "species": "Totodile",
       "evolved": "Feraligatr",
       "score": 217.2,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Screech"
       ],
@@ -1108,7 +1108,7 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
+            "Return",
             "Earthquake",
             "Ice Beam"
           ],
@@ -1117,16 +1117,16 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Earthquake"
+            "Earthquake",
+            "Bite"
           ],
           "score": 206.2
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
@@ -1142,7 +1142,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Starter",
       "tier": "A"
     },
@@ -1203,7 +1203,7 @@
       "evolved": "Kangaskhan",
       "score": 196.7,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Thunderbolt",
         "Earthquake"
@@ -1211,30 +1211,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Thunderbolt"
+            "Earthquake",
+            "Thunder Punch"
           ],
           "score": 196.7
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Earthquake"
+            "Thunderbolt",
+            "Hyper Beam"
           ],
           "score": 196.7
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 71.7
         },
         "Lapras_Lv44": {
@@ -1257,15 +1257,15 @@
       "best_moveset": [
         "Surf",
         "Ice Beam",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Ice Beam",
             "Return",
+            "Ice Punch",
             "Screech"
           ],
           "score": 189.2
@@ -1273,16 +1273,16 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
-            "Ice Punch",
+            "Ice Beam",
+            "Strength",
             "Screech"
           ],
-          "score": 189.2
+          "score": 169.5
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
@@ -1300,6 +1300,58 @@
       },
       "variants_tested": 5,
       "first_route": "Ilex Forest",
+      "tier": "A"
+    },
+    {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 188.4,
+      "best_moveset": [
+        "Thunderbolt",
+        "Solar Beam",
+        "Return",
+        "Charm"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Solar Beam",
+            "Return",
+            "Shadow Ball"
+          ],
+          "score": 169.4
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Solar Beam",
+            "Return"
+          ],
+          "score": 169.4
+        }
+      ],
+      "per_boss_mon": {
+        "Golduck_Lv42": {
+          "best_move": "Thunderbolt",
+          "score": 125.0
+        },
+        "Quagsire_Lv42": {
+          "best_move": "Solar Beam",
+          "score": 63.4
+        },
+        "Lapras_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Starmie_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (stone)",
       "tier": "A"
     },
     {
@@ -1359,7 +1411,7 @@
       "evolved": "Granbull",
       "score": 180.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thunderbolt",
         "Charm",
         "Sludge Bomb"
@@ -1367,7 +1419,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Thunderbolt",
             "Shadow Ball",
             "Sludge Bomb"
@@ -1376,21 +1428,21 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Thunderbolt",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Thunder Punch",
+            "Sludge Bomb"
           ],
           "score": 177.1
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 55.0
         },
         "Lapras_Lv44": {
@@ -1459,58 +1511,6 @@
       "tier": "A"
     },
     {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 179.3,
-      "best_moveset": [
-        "Thunderbolt",
-        "Solar Beam",
-        "Frustration",
-        "Sing"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Solar Beam",
-            "Frustration",
-            "Shadow Ball"
-          ],
-          "score": 169.4
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Solar Beam",
-            "Frustration"
-          ],
-          "score": 169.4
-        }
-      ],
-      "per_boss_mon": {
-        "Golduck_Lv42": {
-          "best_move": "Thunderbolt",
-          "score": 125.0
-        },
-        "Quagsire_Lv42": {
-          "best_move": "Solar Beam",
-          "score": 54.3
-        },
-        "Lapras_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Starmie_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (stone)",
-      "tier": "A"
-    },
-    {
       "species": "Drowzee",
       "evolved": "Hypno",
       "score": 168.6,
@@ -1518,7 +1518,7 @@
         "Thunder Punch",
         "Psychic",
         "Shadow Ball",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1526,7 +1526,7 @@
             "Thunder Punch",
             "Psychic",
             "Shadow Ball",
-            "Return"
+            "Fire Punch"
           ],
           "score": 168.6
         },
@@ -1535,7 +1535,7 @@
             "Thunder Punch",
             "Psychic",
             "Shadow Ball",
-            "Fire Punch"
+            "Ice Punch"
           ],
           "score": 168.6
         }
@@ -1621,7 +1621,7 @@
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Frustration",
+        "Return",
         "Double Team"
       ],
       "alt_movesets": [
@@ -1630,14 +1630,14 @@
             "Ice Beam",
             "Surf",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
           "score": 163.8
         },
         {
           "moves": [
             "Ice Beam",
-            "Surf",
+            "Waterfall",
             "Blizzard",
             "Return"
           ],
@@ -1646,7 +1646,7 @@
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
@@ -1672,7 +1672,7 @@
       "score": 159.6,
       "best_moveset": [
         "Cross Chop",
-        "Frustration",
+        "Return",
         "Thunder Punch",
         "Earthquake"
       ],
@@ -1681,7 +1681,7 @@
           "moves": [
             "Cross Chop",
             "Vital Throw",
-            "Frustration",
+            "Return",
             "Thunder Punch"
           ],
           "score": 159.6
@@ -1691,7 +1691,7 @@
             "Cross Chop",
             "Vital Throw",
             "Return",
-            "Thunder Punch"
+            "Earthquake"
           ],
           "score": 159.6
         }
@@ -1723,7 +1723,7 @@
       "evolved": "Seaking",
       "score": 157.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Surf",
         "Ice Beam",
         "Double Team"
@@ -1731,26 +1731,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Surf",
-            "Ice Beam"
+            "Ice Beam",
+            "Rain Dance"
           ],
           "score": 157.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Surf",
-            "Blizzard"
+            "Blizzard",
+            "Double Team"
           ],
           "score": 157.2
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
@@ -1776,7 +1776,7 @@
       "score": 156.8,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Thunder Wave",
         "Charm"
       ],
@@ -1785,10 +1785,10 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
-            "Thunder Wave"
+            "Return",
+            "Charm"
           ],
-          "score": 140.9
+          "score": 156.8
         },
         {
           "moves": [
@@ -1806,7 +1806,7 @@
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 31.8
         },
         "Lapras_Lv44": {
@@ -1823,11 +1823,63 @@
       "tier": "A"
     },
     {
+      "species": "Jolteon",
+      "evolved": "Jolteon",
+      "score": 156.6,
+      "best_moveset": [
+        "Thunderbolt",
+        "Thunder",
+        "Bite",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Bite",
+            "Shadow Ball",
+            "Return"
+          ],
+          "score": 146.1
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Bite",
+            "Shadow Ball"
+          ],
+          "score": 146.1
+        }
+      ],
+      "per_boss_mon": {
+        "Golduck_Lv42": {
+          "best_move": "Thunderbolt",
+          "score": 125.0
+        },
+        "Quagsire_Lv42": {
+          "best_move": "Bite",
+          "score": 31.6
+        },
+        "Lapras_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Starmie_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
+      "tier": "B"
+    },
+    {
       "species": "Tauros",
       "evolved": "Tauros",
       "score": 155.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thunderbolt",
         "Earthquake",
         "Iron Tail"
@@ -1835,17 +1887,17 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Thunderbolt",
-            "Earthquake"
+            "Earthquake",
+            "Hyper Beam"
           ],
           "score": 155.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Thunderbolt",
             "Earthquake",
             "Thunder"
           ],
@@ -1854,11 +1906,11 @@
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 30.0
         },
         "Lapras_Lv44": {
@@ -1880,7 +1932,7 @@
       "score": 149.3,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Solar Beam",
         "Flamethrower"
       ],
@@ -1889,7 +1941,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
+            "Return",
             "Solar Beam"
           ],
           "score": 149.3
@@ -1898,8 +1950,8 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Return",
-            "Solar Beam"
+            "Solar Beam",
+            "Strength"
           ],
           "score": 149.3
         }
@@ -1932,7 +1984,7 @@
       "score": 148.0,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Thunder Wave",
         "Flamethrower"
       ],
@@ -1941,7 +1993,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
+            "Return",
             "Thunder Wave"
           ],
           "score": 148.0
@@ -1951,7 +2003,7 @@
             "Thunderbolt",
             "Thunder",
             "Return",
-            "Thunder Wave"
+            "Flamethrower"
           ],
           "score": 148.0
         }
@@ -1962,7 +2014,7 @@
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 23.0
         },
         "Lapras_Lv44": {
@@ -1984,7 +2036,7 @@
       "score": 147.6,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Psychic",
         "Light Screen"
       ],
@@ -1993,7 +2045,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
+            "Return",
             "Psychic"
           ],
           "score": 147.6
@@ -2003,9 +2055,9 @@
             "Thunderbolt",
             "Thunder",
             "Return",
-            "Psychic"
+            "Ice Punch"
           ],
-          "score": 147.6
+          "score": 143.7
         }
       ],
       "per_boss_mon": {
@@ -2031,58 +2083,6 @@
       "tier": "B"
     },
     {
-      "species": "Jolteon",
-      "evolved": "Jolteon",
-      "score": 146.1,
-      "best_moveset": [
-        "Thunderbolt",
-        "Bite",
-        "Shadow Ball",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Bite",
-            "Shadow Ball"
-          ],
-          "score": 146.1
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Bite",
-            "Frustration"
-          ],
-          "score": 146.1
-        }
-      ],
-      "per_boss_mon": {
-        "Golduck_Lv42": {
-          "best_move": "Thunderbolt",
-          "score": 125.0
-        },
-        "Quagsire_Lv42": {
-          "best_move": "Bite",
-          "score": 21.1
-        },
-        "Lapras_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Starmie_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
-      "tier": "B"
-    },
-    {
       "species": "Voltorb",
       "evolved": "Electrode",
       "score": 145.3,
@@ -2090,18 +2090,9 @@
         "Thunderbolt",
         "Light Screen",
         "Screech",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Screech",
-            "Frustration"
-          ],
-          "score": 145.3
-        },
         {
           "moves": [
             "Thunderbolt",
@@ -2110,6 +2101,15 @@
             "Return"
           ],
           "score": 145.3
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Light Screen",
+            "Return"
+          ],
+          "score": 135.8
         }
       ],
       "per_boss_mon": {
@@ -2118,7 +2118,7 @@
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 20.3
         },
         "Lapras_Lv44": {
@@ -2139,7 +2139,7 @@
       "evolved": "Miltank",
       "score": 144.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thunderbolt",
         "Shadow Ball",
         "Earthquake"
@@ -2147,30 +2147,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Thunderbolt",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Thunder Punch",
+            "Earthquake"
           ],
           "score": 144.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Thunderbolt",
-            "Earthquake"
+            "Shadow Ball",
+            "Earthquake",
+            "Thunder"
           ],
           "score": 144.1
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 19.1
         },
         "Lapras_Lv44": {
@@ -2191,7 +2191,7 @@
       "evolved": "Stantler",
       "score": 143.8,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Earthquake",
         "Psychic",
         "Hypnosis"
@@ -2199,30 +2199,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Earthquake",
-            "Hypnosis"
+            "Hypnosis",
+            "Double Team"
           ],
           "score": 143.8
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Earthquake",
             "Psychic",
-            "Hypnosis"
+            "Double Team"
           ],
-          "score": 143.8
+          "score": 130.3
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 18.8
         },
         "Lapras_Lv44": {
@@ -2246,7 +2246,7 @@
         "Thunderbolt",
         "Thunder Wave",
         "Screech",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2254,7 +2254,7 @@
             "Thunderbolt",
             "Thunder",
             "Screech",
-            "Frustration"
+            "Return"
           ],
           "score": 142.3
         },
@@ -2262,10 +2262,10 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Thunder Wave",
-            "Frustration"
+            "Screech",
+            "Tri Attack"
           ],
-          "score": 133.6
+          "score": 138.9
         }
       ],
       "per_boss_mon": {
@@ -2274,7 +2274,7 @@
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 17.3
         },
         "Lapras_Lv44": {
@@ -2296,7 +2296,7 @@
       "score": 142.2,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Ice Beam",
         "Psychic"
       ],
@@ -2305,7 +2305,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
+            "Return",
             "Ice Beam"
           ],
           "score": 142.2
@@ -2314,8 +2314,8 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Return",
-            "Ice Beam"
+            "Ice Beam",
+            "Tri Attack"
           ],
           "score": 142.2
         }
@@ -2343,12 +2343,64 @@
       "tier": "B"
     },
     {
+      "species": "Heracross",
+      "evolved": "Heracross",
+      "score": 141.3,
+      "best_moveset": [
+        "Return",
+        "Earthquake",
+        "Rock Smash",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Earthquake",
+            "Double Team",
+            "Leer"
+          ],
+          "score": 141.3
+        },
+        {
+          "moves": [
+            "Return",
+            "Earthquake",
+            "Double Team",
+            "Rock Smash"
+          ],
+          "score": 135.9
+        }
+      ],
+      "per_boss_mon": {
+        "Golduck_Lv42": {
+          "best_move": "Return",
+          "score": 125.0
+        },
+        "Quagsire_Lv42": {
+          "best_move": "Return",
+          "score": 16.3
+        },
+        "Lapras_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Starmie_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 33 (headbutt)",
+      "tier": "B"
+    },
+    {
       "species": "Lickitung",
       "evolved": "Lickitung",
       "score": 141.2,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Screech",
         "Flamethrower"
       ],
@@ -2356,7 +2408,7 @@
         {
           "moves": [
             "Thunderbolt",
-            "Frustration",
+            "Return",
             "Shadow Ball",
             "Flamethrower"
           ],
@@ -2366,7 +2418,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
+            "Return",
             "Shadow Ball"
           ],
           "score": 133.1
@@ -2378,7 +2430,7 @@
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 16.2
         },
         "Lapras_Lv44": {
@@ -2399,15 +2451,15 @@
       "evolved": "Noctowl",
       "score": 137.7,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Hypnosis",
-        "Thief"
+        "Thief",
+        "Confusion"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Reflect",
             "Hypnosis",
             "Thief"
@@ -2416,21 +2468,21 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Reflect",
-            "Thief"
+            "Thief",
+            "Confusion"
           ],
           "score": 127.5
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 12.7
         },
         "Lapras_Lv44": {
@@ -2453,7 +2505,7 @@
       "best_moveset": [
         "Earthquake",
         "Surf",
-        "Frustration",
+        "Return",
         "Sludge Bomb"
       ],
       "alt_movesets": [
@@ -2462,7 +2514,7 @@
             "Earthquake",
             "Surf",
             "Return",
-            "Sludge Bomb"
+            "Ice Beam"
           ],
           "score": 136.3
         },
@@ -2470,8 +2522,8 @@
           "moves": [
             "Earthquake",
             "Surf",
-            "Frustration",
-            "Ice Beam"
+            "Sludge Bomb",
+            "Strength"
           ],
           "score": 136.3
         }
@@ -2496,58 +2548,6 @@
       },
       "variants_tested": 6,
       "first_route": "Route 32",
-      "tier": "B"
-    },
-    {
-      "species": "Heracross",
-      "evolved": "Heracross",
-      "score": 135.9,
-      "best_moveset": [
-        "Frustration",
-        "Earthquake",
-        "Double Team",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Earthquake",
-            "Double Team"
-          ],
-          "score": 135.9
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Earthquake",
-            "Rock Smash"
-          ],
-          "score": 135.9
-        }
-      ],
-      "per_boss_mon": {
-        "Golduck_Lv42": {
-          "best_move": "Frustration",
-          "score": 125.0
-        },
-        "Quagsire_Lv42": {
-          "best_move": "Frustration",
-          "score": 10.9
-        },
-        "Lapras_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Starmie_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 33 (headbutt)",
       "tier": "B"
     },
     {
@@ -2627,7 +2627,7 @@
             "Giga Drain",
             "Surf",
             "Sludge Bomb",
-            "Frustration"
+            "Return"
           ],
           "score": 127.8
         }
@@ -2655,11 +2655,115 @@
       "tier": "B"
     },
     {
+      "species": "Marill",
+      "evolved": "Azumarill",
+      "score": 133.0,
+      "best_moveset": [
+        "Surf",
+        "Ice Beam",
+        "Double-Edge",
+        "Blizzard"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Return",
+            "Ice Beam",
+            "Iron Tail"
+          ],
+          "score": 114.3
+        },
+        {
+          "moves": [
+            "Surf",
+            "Return",
+            "Ice Beam",
+            "Blizzard"
+          ],
+          "score": 114.3
+        }
+      ],
+      "per_boss_mon": {
+        "Golduck_Lv42": {
+          "best_move": "Double-Edge",
+          "score": 125.0
+        },
+        "Quagsire_Lv42": {
+          "best_move": "Surf",
+          "score": 8.0
+        },
+        "Lapras_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Starmie_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 42",
+      "tier": "B"
+    },
+    {
+      "species": "Krabby",
+      "evolved": "Kingler",
+      "score": 131.2,
+      "best_moveset": [
+        "Return",
+        "Surf",
+        "Double Team",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Surf",
+            "Hyper Beam",
+            "Leer"
+          ],
+          "score": 131.2
+        },
+        {
+          "moves": [
+            "Return",
+            "Surf",
+            "Hyper Beam",
+            "Double Team"
+          ],
+          "score": 129.1
+        }
+      ],
+      "per_boss_mon": {
+        "Golduck_Lv42": {
+          "best_move": "Return",
+          "score": 125.0
+        },
+        "Quagsire_Lv42": {
+          "best_move": "Return",
+          "score": 6.2
+        },
+        "Lapras_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Starmie_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (old_rod)",
+      "tier": "B"
+    },
+    {
       "species": "Pidgey",
       "evolved": "Pidgeot",
       "score": 130.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Double Team",
         "Thief"
@@ -2667,30 +2771,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
+            "Hyper Beam",
             "Double Team"
           ],
           "score": 130.9
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
-            "Fly"
+            "Fly",
+            "Double Team"
           ],
           "score": 130.9
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 5.9
         },
         "Lapras_Lv44": {
@@ -2704,58 +2808,6 @@
       },
       "variants_tested": 5,
       "first_route": "Route 29",
-      "tier": "B"
-    },
-    {
-      "species": "Krabby",
-      "evolved": "Kingler",
-      "score": 129.1,
-      "best_moveset": [
-        "Frustration",
-        "Surf",
-        "Double Team",
-        "Rain Dance"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Surf",
-            "Double Team"
-          ],
-          "score": 129.1
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Double Team",
-            "Crabhammer"
-          ],
-          "score": 129.1
-        }
-      ],
-      "per_boss_mon": {
-        "Golduck_Lv42": {
-          "best_move": "Frustration",
-          "score": 125.0
-        },
-        "Quagsire_Lv42": {
-          "best_move": "Frustration",
-          "score": 4.1
-        },
-        "Lapras_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Starmie_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Cherrygrove City (old_rod)",
       "tier": "B"
     },
     {
@@ -2815,7 +2867,7 @@
       "evolved": "Dodrio",
       "score": 126.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Drill Peck",
         "Double Team",
         "Growl"
@@ -2823,30 +2875,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Drill Peck",
+            "Hyper Beam",
             "Double Team"
           ],
           "score": 126.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Fly",
-            "Double Team"
+            "Drill Peck",
+            "Hyper Beam",
+            "Growl"
           ],
           "score": 126.5
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 1.5
         },
         "Lapras_Lv44": {
@@ -2919,7 +2971,7 @@
       "evolved": "Aipom",
       "score": 125.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thunderbolt",
         "Shadow Ball",
         "Screech"
@@ -2927,26 +2979,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Thunderbolt",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Thunder Punch",
+            "Screech"
           ],
-          "score": 73.6
+          "score": 125.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Thunderbolt",
             "Shadow Ball",
-            "Thunder Punch"
+            "Thunder"
           ],
           "score": 73.6
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
@@ -2971,20 +3023,20 @@
       "evolved": "Arbok",
       "score": 125.0,
       "best_moveset": [
-        "Screech",
+        "Giga Drain",
         "Sludge Bomb",
-        "Frustration",
-        "Earthquake"
+        "Return",
+        "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
+            "Screech",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Earthquake"
           ],
-          "score": 88.7
+          "score": 125.0
         },
         {
           "moves": [
@@ -3033,19 +3085,19 @@
           "moves": [
             "Giga Drain",
             "Psychic",
-            "Sleep Powder",
-            "Frustration"
+            "Stun Spore",
+            "Return"
           ],
-          "score": 97.7
+          "score": 125.0
         },
         {
           "moves": [
-            "Giga Drain",
+            "Solar Beam",
             "Psychic",
-            "Sleep Powder",
+            "Stun Spore",
             "Return"
           ],
-          "score": 97.7
+          "score": 125.0
         }
       ],
       "per_boss_mon": {
@@ -3075,7 +3127,7 @@
       "evolved": "Farfetch'd",
       "score": 125.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Swords Dance",
         "Fly",
         "Iron Tail"
@@ -3083,26 +3135,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Headbutt",
+            "Slash",
             "Swords Dance",
             "Fly"
           ],
-          "score": 125.0
+          "score": 107.2
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Headbutt",
+            "Slash",
             "Swords Dance",
             "Iron Tail"
           ],
-          "score": 125.0
+          "score": 107.2
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
@@ -3128,7 +3180,7 @@
       "score": 125.0,
       "best_moveset": [
         "Screech",
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Bite"
       ],
@@ -3136,7 +3188,7 @@
         {
           "moves": [
             "Giga Drain",
-            "Frustration",
+            "Return",
             "Wing Attack",
             "Bite"
           ],
@@ -3147,14 +3199,14 @@
             "Giga Drain",
             "Return",
             "Wing Attack",
-            "Bite"
+            "Screech"
           ],
           "score": 68.1
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
@@ -3180,7 +3232,7 @@
       "score": 125.0,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Screech",
         "Iron Tail"
       ],
@@ -3188,25 +3240,25 @@
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Screech"
+            "Screech",
+            "Ice Beam"
           ],
           "score": 125.0
         },
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Iron Tail"
+            "Screech",
+            "Feint Attack"
           ],
-          "score": 86.0
+          "score": 125.0
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 125.0
         },
         "Quagsire_Lv42": {
@@ -3227,19 +3279,71 @@
       "tier": "B"
     },
     {
+      "species": "Cloyster",
+      "evolved": "Cloyster",
+      "score": 124.3,
+      "best_moveset": [
+        "Ice Beam",
+        "Surf",
+        "Return",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Double Team"
+          ],
+          "score": 82.8
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Blizzard"
+          ],
+          "score": 82.8
+        }
+      ],
+      "per_boss_mon": {
+        "Golduck_Lv42": {
+          "best_move": "Return",
+          "score": 124.3
+        },
+        "Quagsire_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lapras_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Starmie_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod) (stone)",
+      "tier": "B"
+    },
+    {
       "species": "Natu",
       "evolved": "Xatu",
       "score": 115.2,
       "best_moveset": [
         "Giga Drain",
         "Psychic",
-        "Frustration",
+        "Return",
         "Thief"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
+            "Solar Beam",
             "Psychic",
             "Return",
             "Thief"
@@ -3248,10 +3352,10 @@
         },
         {
           "moves": [
-            "Solar Beam",
+            "Giga Drain",
             "Psychic",
-            "Frustration",
-            "Thief"
+            "Return",
+            "Double Team"
           ],
           "score": 115.2
         }
@@ -3276,59 +3380,7 @@
       },
       "variants_tested": 5,
       "first_route": "Ruins of Alph Outside",
-      "tier": "B"
-    },
-    {
-      "species": "Marill",
-      "evolved": "Azumarill",
-      "score": 114.3,
-      "best_moveset": [
-        "Surf",
-        "Frustration",
-        "Ice Beam",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Ice Beam"
-          ],
-          "score": 114.3
-        },
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Ice Punch"
-          ],
-          "score": 114.3
-        }
-      ],
-      "per_boss_mon": {
-        "Golduck_Lv42": {
-          "best_move": "Frustration",
-          "score": 114.3
-        },
-        "Quagsire_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Starmie_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 42",
-      "tier": "B"
+      "tier": "C"
     },
     {
       "species": "Koffing",
@@ -3337,7 +3389,7 @@
       "best_moveset": [
         "Thunderbolt",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Flamethrower"
       ],
       "alt_movesets": [
@@ -3346,7 +3398,7 @@
             "Thunderbolt",
             "Thunder",
             "Sludge Bomb",
-            "Frustration"
+            "Return"
           ],
           "score": 112.9
         },
@@ -3355,7 +3407,7 @@
             "Thunderbolt",
             "Thunder",
             "Sludge Bomb",
-            "Return"
+            "Flamethrower"
           ],
           "score": 112.9
         }
@@ -3387,26 +3439,26 @@
       "evolved": "Skarmory",
       "score": 112.9,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Fly",
+        "Double Team",
         "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Fly",
-            "Double Team",
-            "Sand Attack"
+            "Peck",
+            "Leer"
           ],
-          "score": 75.3
+          "score": 112.9
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fly",
+            "Peck",
             "Double Team"
           ],
           "score": 75.3
@@ -3414,7 +3466,7 @@
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 112.9
         },
         "Quagsire_Lv42": {
@@ -3439,7 +3491,7 @@
       "evolved": "Fearow",
       "score": 110.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Drill Peck",
         "Double Team",
         "Growl"
@@ -3447,18 +3499,18 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Drill Peck",
+            "Hyper Beam",
             "Double Team"
           ],
           "score": 110.6
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Drill Peck",
+            "Hyper Beam",
             "Growl"
           ],
           "score": 110.6
@@ -3466,7 +3518,7 @@
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 110.6
         },
         "Quagsire_Lv42": {
@@ -3492,7 +3544,7 @@
       "score": 109.3,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Bite"
       ],
@@ -3501,7 +3553,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
+            "Return",
             "Shadow Ball"
           ],
           "score": 109.3
@@ -3511,7 +3563,7 @@
             "Thunderbolt",
             "Thunder",
             "Return",
-            "Shadow Ball"
+            "Bite"
           ],
           "score": 109.3
         }
@@ -3543,7 +3595,7 @@
       "evolved": "Raticate",
       "score": 103.7,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thunderbolt",
         "Shadow Ball",
         "Iron Tail"
@@ -3551,26 +3603,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Thunderbolt",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Thunder"
           ],
           "score": 103.7
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Thunderbolt",
             "Shadow Ball",
-            "Thunder"
+            "Hyper Beam"
           ],
           "score": 103.7
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.7
         },
         "Quagsire_Lv42": {
@@ -3595,7 +3647,7 @@
       "evolved": "Furret",
       "score": 100.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thunder Punch",
         "Shadow Ball",
         "Iron Tail"
@@ -3603,26 +3655,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Thunder Punch",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Hyper Beam"
           ],
           "score": 100.5
         },
         {
           "moves": [
-            "Frustration",
-            "Thunder Punch",
+            "Return",
+            "Double Team",
             "Shadow Ball",
-            "Hyper Beam"
+            "Iron Tail"
           ],
           "score": 100.5
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 100.5
         },
         "Quagsire_Lv42": {
@@ -3647,7 +3699,7 @@
       "evolved": "Hitmonchan",
       "score": 100.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Mach Punch",
         "Thunder Punch",
         "Double Team"
@@ -3655,18 +3707,18 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Mach Punch",
+            "Dynamic Punch",
             "Thunder Punch"
           ],
           "score": 100.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Mach Punch",
+            "Dynamic Punch",
             "Double Team"
           ],
           "score": 100.1
@@ -3674,7 +3726,7 @@
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 100.1
         },
         "Quagsire_Lv42": {
@@ -3695,13 +3747,65 @@
       "tier": "C"
     },
     {
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 99.3,
+      "best_moveset": [
+        "Giga Drain",
+        "Sludge Bomb",
+        "Return",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Return",
+            "Sleep Powder"
+          ],
+          "score": 74.5
+        },
+        {
+          "moves": [
+            "Solar Beam",
+            "Sludge Bomb",
+            "Return",
+            "Sleep Powder"
+          ],
+          "score": 73.5
+        }
+      ],
+      "per_boss_mon": {
+        "Golduck_Lv42": {
+          "best_move": "Giga Drain",
+          "score": 99.3
+        },
+        "Quagsire_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lapras_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Starmie_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 31",
+      "tier": "C"
+    },
+    {
       "species": "Cyndaquil",
       "evolved": "Typhlosion",
       "score": 95.7,
       "best_moveset": [
         "Thunder Punch",
         "Flamethrower",
-        "Frustration",
+        "Return",
         "Earthquake"
       ],
       "alt_movesets": [
@@ -3710,7 +3814,7 @@
             "Thunder Punch",
             "Flamethrower",
             "Fire Blast",
-            "Frustration"
+            "Return"
           ],
           "score": 95.7
         },
@@ -3719,7 +3823,7 @@
             "Thunder Punch",
             "Flamethrower",
             "Fire Blast",
-            "Return"
+            "Earthquake"
           ],
           "score": 95.7
         }
@@ -3752,7 +3856,7 @@
       "score": 92.9,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Ice Beam"
       ],
@@ -3760,25 +3864,25 @@
         {
           "moves": [
             "Surf",
+            "Hydro Pump",
             "Return",
-            "Earthquake",
-            "Ice Beam"
+            "Earthquake"
           ],
           "score": 92.9
         },
         {
           "moves": [
             "Surf",
-            "Hydro Pump",
-            "Frustration",
-            "Earthquake"
+            "Return",
+            "Earthquake",
+            "Dynamic Punch"
           ],
           "score": 92.9
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 92.9
         },
         "Quagsire_Lv42": {
@@ -3806,7 +3910,7 @@
         "Thunderbolt",
         "Earthquake",
         "Shadow Ball",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3823,7 +3927,7 @@
             "Thunderbolt",
             "Thunder",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 91.4
         }
@@ -3857,7 +3961,7 @@
       "best_moveset": [
         "Shadow Ball",
         "Flamethrower",
-        "Frustration",
+        "Return",
         "Bite"
       ],
       "alt_movesets": [
@@ -3866,23 +3970,23 @@
             "Shadow Ball",
             "Flamethrower",
             "Fire Blast",
-            "Frustration"
+            "Return"
           ],
           "score": 90.3
         },
         {
           "moves": [
             "Shadow Ball",
-            "Flamethrower",
             "Fire Blast",
-            "Return"
+            "Return",
+            "Bite"
           ],
           "score": 90.3
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 90.3
         },
         "Quagsire_Lv42": {
@@ -3908,7 +4012,7 @@
       "score": 90.2,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Giga Drain",
         "Twineedle"
       ],
@@ -3916,9 +4020,9 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Giga Drain"
+            "Giga Drain",
+            "Double Team"
           ],
           "score": 90.2
         },
@@ -3927,7 +4031,7 @@
             "Sludge Bomb",
             "Return",
             "Giga Drain",
-            "Twineedle"
+            "Sunny Day"
           ],
           "score": 90.2
         }
@@ -3962,7 +4066,7 @@
         "Thunderbolt",
         "Earthquake",
         "Shadow Ball",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3979,7 +4083,7 @@
             "Thunderbolt",
             "Thunder",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 86.6
         }
@@ -4022,7 +4126,7 @@
             "Giga Drain",
             "Sludge Bomb",
             "Psychic",
-            "Frustration"
+            "Return"
           ],
           "score": 86.5
         },
@@ -4030,7 +4134,7 @@
           "moves": [
             "Giga Drain",
             "Sludge Bomb",
-            "Psychic",
+            "Sleep Powder",
             "Return"
           ],
           "score": 86.5
@@ -4064,7 +4168,7 @@
       "score": 84.2,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Thunder Wave",
         "Charm"
       ],
@@ -4073,7 +4177,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
+            "Return",
             "Thunder Wave"
           ],
           "score": 84.2
@@ -4082,8 +4186,8 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Return",
-            "Thunder Wave"
+            "Thunder Wave",
+            "Strength"
           ],
           "score": 84.2
         }
@@ -4116,7 +4220,7 @@
       "score": 83.3,
       "best_moveset": [
         "Cross Chop",
-        "Frustration",
+        "Return",
         "Thunder Punch",
         "Earthquake"
       ],
@@ -4125,7 +4229,7 @@
           "moves": [
             "Cross Chop",
             "Vital Throw",
-            "Frustration",
+            "Return",
             "Thunder Punch"
           ],
           "score": 83.3
@@ -4135,7 +4239,7 @@
             "Cross Chop",
             "Vital Throw",
             "Return",
-            "Thunder Punch"
+            "Earthquake"
           ],
           "score": 83.3
         }
@@ -4163,64 +4267,12 @@
       "tier": "C"
     },
     {
-      "species": "Cloyster",
-      "evolved": "Cloyster",
-      "score": 82.8,
-      "best_moveset": [
-        "Ice Beam",
-        "Surf",
-        "Frustration",
-        "Double Team"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Frustration",
-            "Return"
-          ],
-          "score": 82.8
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Surf",
-            "Frustration",
-            "Blizzard"
-          ],
-          "score": 82.8
-        }
-      ],
-      "per_boss_mon": {
-        "Golduck_Lv42": {
-          "best_move": "Frustration",
-          "score": 82.8
-        },
-        "Quagsire_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Starmie_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "New Bark Town (good_rod) (stone)",
-      "tier": "C"
-    },
-    {
       "species": "Phanpy",
       "evolved": "Donphan",
       "score": 82.5,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Double Team",
         "Growl"
       ],
@@ -4228,8 +4280,8 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
+            "Hyper Beam",
             "Double Team"
           ],
           "score": 82.5
@@ -4237,8 +4289,8 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
+            "Hyper Beam",
             "Growl"
           ],
           "score": 82.5
@@ -4272,7 +4324,7 @@
       "score": 78.3,
       "best_moveset": [
         "Giga Drain",
-        "Frustration",
+        "Return",
         "Double Team",
         "Sunny Day"
       ],
@@ -4280,8 +4332,8 @@
         {
           "moves": [
             "Giga Drain",
-            "Frustration",
             "Return",
+            "Hyper Beam",
             "Double Team"
           ],
           "score": 78.3
@@ -4289,8 +4341,8 @@
         {
           "moves": [
             "Solar Beam",
-            "Frustration",
             "Return",
+            "Hyper Beam",
             "Double Team"
           ],
           "score": 78.3
@@ -4298,7 +4350,7 @@
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.3
         },
         "Quagsire_Lv42": {
@@ -4325,25 +4377,25 @@
       "best_moveset": [
         "Sludge Bomb",
         "Giga Drain",
-        "Frustration",
+        "Return",
         "Psychic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Giga Drain",
-            "Frustration",
-            "Return"
+            "Solar Beam",
+            "Return",
+            "Psychic"
           ],
           "score": 77.8
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Solar Beam",
-            "Frustration",
-            "Return"
+            "Giga Drain",
+            "Return",
+            "Double Team"
           ],
           "score": 77.8
         }
@@ -4376,7 +4428,7 @@
       "score": 75.0,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Ice Beam",
         "Double Team"
       ],
@@ -4384,18 +4436,18 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Ice Beam"
+            "Ice Beam",
+            "Blizzard"
           ],
           "score": 75.0
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
-            "Blizzard"
+            "Ice Beam",
+            "Strength",
+            "Double Team"
           ],
           "score": 75.0
         }
@@ -4423,39 +4475,39 @@
       "tier": "C"
     },
     {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 74.5,
+      "species": "Poliwag",
+      "evolved": "Poliwhirl",
+      "score": 72.8,
       "best_moveset": [
-        "Giga Drain",
-        "Sludge Bomb",
-        "Frustration",
-        "Sleep Powder"
+        "Surf",
+        "Return",
+        "Earthquake",
+        "Ice Beam"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
+            "Surf",
             "Return",
-            "Sleep Powder"
+            "Hydro Pump",
+            "Earthquake"
           ],
-          "score": 74.5
+          "score": 72.8
         },
         {
           "moves": [
-            "Solar Beam",
-            "Sludge Bomb",
-            "Frustration",
-            "Sleep Powder"
+            "Surf",
+            "Return",
+            "Earthquake",
+            "Hypnosis"
           ],
-          "score": 73.5
+          "score": 72.8
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Giga Drain",
-          "score": 74.5
+          "best_move": "Return",
+          "score": 72.8
         },
         "Quagsire_Lv42": {
           "best_move": "",
@@ -4471,58 +4523,6 @@
         }
       },
       "variants_tested": 5,
-      "first_route": "Route 31",
-      "tier": "C"
-    },
-    {
-      "species": "Poliwag",
-      "evolved": "Poliwhirl",
-      "score": 72.8,
-      "best_moveset": [
-        "Surf",
-        "Frustration",
-        "Earthquake",
-        "Ice Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Return",
-            "Earthquake",
-            "Ice Beam"
-          ],
-          "score": 72.8
-        },
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Earthquake"
-          ],
-          "score": 72.8
-        }
-      ],
-      "per_boss_mon": {
-        "Golduck_Lv42": {
-          "best_move": "Frustration",
-          "score": 72.8
-        },
-        "Quagsire_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Starmie_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
       "first_route": "Route 30",
       "tier": "C"
     },
@@ -4584,7 +4584,7 @@
       "score": 69.2,
       "best_moveset": [
         "Flamethrower",
-        "Frustration",
+        "Return",
         "Bite",
         "Iron Tail"
       ],
@@ -4593,7 +4593,7 @@
           "moves": [
             "Flamethrower",
             "Fire Blast",
-            "Frustration",
+            "Return",
             "Bite"
           ],
           "score": 69.2
@@ -4603,14 +4603,14 @@
             "Flamethrower",
             "Fire Blast",
             "Return",
-            "Bite"
+            "Iron Tail"
           ],
           "score": 69.2
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 69.2
         },
         "Quagsire_Lv42": {
@@ -4635,7 +4635,7 @@
       "evolved": "Eevee",
       "score": 68.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Bite",
         "Iron Tail"
@@ -4643,26 +4643,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Bite"
+            "Bite",
+            "Double Team"
           ],
           "score": 68.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Iron Tail"
+            "Iron Tail",
+            "Double Team"
           ],
           "score": 68.0
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 68.0
         },
         "Quagsire_Lv42": {
@@ -4678,7 +4678,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift)",
       "tier": "C"
     },
@@ -4688,7 +4688,7 @@
       "score": 65.6,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Ice Beam",
         "Bite"
       ],
@@ -4697,7 +4697,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
+            "Return",
             "Ice Beam"
           ],
           "score": 65.6
@@ -4707,7 +4707,7 @@
             "Thunderbolt",
             "Thunder",
             "Return",
-            "Ice Beam"
+            "Bite"
           ],
           "score": 65.6
         }
@@ -4739,7 +4739,7 @@
       "evolved": "Gligar",
       "score": 65.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Screech",
         "Iron Tail"
@@ -4747,26 +4747,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sludge Bomb",
-            "Screech"
+            "Screech",
+            "Double Team"
           ],
           "score": 65.3
         },
         {
           "moves": [
-            "Return",
             "Sludge Bomb",
+            "Strength",
             "Screech",
             "Iron Tail"
           ],
-          "score": 65.3
+          "score": 59.2
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 65.3
         },
         "Quagsire_Lv42": {
@@ -4844,7 +4844,7 @@
       "score": 61.3,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Ice Beam",
         "Iron Tail"
       ],
@@ -4853,7 +4853,7 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Frustration",
+            "Return",
             "Ice Beam"
           ],
           "score": 61.3
@@ -4863,7 +4863,7 @@
             "Thunderbolt",
             "Thunder",
             "Return",
-            "Ice Beam"
+            "Iron Tail"
           ],
           "score": 61.3
         }
@@ -4897,7 +4897,7 @@
       "best_moveset": [
         "Surf",
         "Ice Beam",
-        "Frustration",
+        "Return",
         "Dragon Breath"
       ],
       "alt_movesets": [
@@ -4906,23 +4906,23 @@
             "Surf",
             "Hydro Pump",
             "Ice Beam",
-            "Frustration"
+            "Return"
           ],
           "score": 60.4
         },
         {
           "moves": [
             "Surf",
-            "Hydro Pump",
             "Ice Beam",
-            "Return"
+            "Return",
+            "Double Team"
           ],
           "score": 60.4
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 60.4
         },
         "Quagsire_Lv42": {
@@ -4949,7 +4949,7 @@
       "best_moveset": [
         "Earthquake",
         "Thunder Punch",
-        "Frustration",
+        "Return",
         "Flamethrower"
       ],
       "alt_movesets": [
@@ -4957,8 +4957,8 @@
           "moves": [
             "Earthquake",
             "Thunder Punch",
-            "Frustration",
-            "Return"
+            "Return",
+            "Ice Beam"
           ],
           "score": 60.1
         },
@@ -4966,7 +4966,7 @@
           "moves": [
             "Earthquake",
             "Thunder Punch",
-            "Return",
+            "Thrash",
             "Flamethrower"
           ],
           "score": 60.1
@@ -5009,7 +5009,7 @@
           "moves": [
             "Surf",
             "Ancient Power",
-            "Frustration",
+            "Return",
             "Psychic"
           ],
           "score": 59.6
@@ -5019,7 +5019,7 @@
             "Surf",
             "Ancient Power",
             "Ice Beam",
-            "Frustration"
+            "Return"
           ],
           "score": 57.5
         }
@@ -5053,7 +5053,7 @@
       "best_moveset": [
         "Rock Slide",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -5061,7 +5061,7 @@
           "moves": [
             "Rock Slide",
             "Earthquake",
-            "Frustration",
+            "Return",
             "Crunch"
           ],
           "score": 29.7
@@ -5070,8 +5070,8 @@
           "moves": [
             "Rock Slide",
             "Earthquake",
-            "Return",
-            "Crunch"
+            "Crunch",
+            "Thrash"
           ],
           "score": 29.7
         }
@@ -5094,7 +5094,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Celadon Game Corner (8888 coins) (gift)",
       "tier": "F"
     },
@@ -5104,7 +5104,7 @@
       "score": 58.7,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Double Team"
       ],
@@ -5112,16 +5112,16 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
-            "Iron Tail"
+            "Strength",
+            "Iron Tail",
+            "Double Team"
           ],
           "score": 58.7
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
+            "Return",
             "Iron Tail",
             "Hyper Beam"
           ],
@@ -5156,7 +5156,7 @@
       "score": 57.7,
       "best_moveset": [
         "Giga Drain",
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Screech"
       ],
@@ -5166,16 +5166,16 @@
             "Giga Drain",
             "Return",
             "Wing Attack",
-            "Screech"
+            "Thief"
           ],
           "score": 57.7
         },
         {
           "moves": [
             "Giga Drain",
-            "Frustration",
             "Return",
-            "Wing Attack"
+            "Wing Attack",
+            "Double Team"
           ],
           "score": 57.7
         }
@@ -5208,7 +5208,7 @@
       "score": 52.6,
       "best_moveset": [
         "Flamethrower",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Double Team"
       ],
@@ -5217,8 +5217,8 @@
           "moves": [
             "Flamethrower",
             "Fire Blast",
-            "Frustration",
-            "Return"
+            "Return",
+            "Iron Tail"
           ],
           "score": 52.6
         },
@@ -5226,15 +5226,15 @@
           "moves": [
             "Flamethrower",
             "Fire Blast",
-            "Frustration",
-            "Iron Tail"
+            "Return",
+            "Double Team"
           ],
           "score": 52.6
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 52.6
         },
         "Quagsire_Lv42": {
@@ -5261,7 +5261,7 @@
       "best_moveset": [
         "Feint Attack",
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Fly"
       ],
       "alt_movesets": [
@@ -5269,8 +5269,8 @@
           "moves": [
             "Feint Attack",
             "Shadow Ball",
-            "Frustration",
-            "Return"
+            "Return",
+            "Peck"
           ],
           "score": 48.3
         },
@@ -5279,14 +5279,14 @@
             "Feint Attack",
             "Shadow Ball",
             "Return",
-            "Fly"
+            "Double Team"
           ],
           "score": 48.3
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 48.3
         },
         "Quagsire_Lv42": {
@@ -5313,7 +5313,7 @@
       "best_moveset": [
         "Thunderbolt",
         "Solar Beam",
-        "Frustration",
+        "Return",
         "Shadow Ball"
       ],
       "alt_movesets": [
@@ -5322,16 +5322,16 @@
             "Thunderbolt",
             "Thunder",
             "Solar Beam",
-            "Frustration"
+            "Return"
           ],
           "score": 46.4
         },
         {
           "moves": [
             "Thunderbolt",
-            "Thunder",
             "Solar Beam",
-            "Return"
+            "Return",
+            "Flamethrower"
           ],
           "score": 46.4
         }
@@ -5364,7 +5364,7 @@
       "score": 45.0,
       "best_moveset": [
         "Rock Slide",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Low Kick"
       ],
@@ -5372,17 +5372,17 @@
         {
           "moves": [
             "Rock Slide",
-            "Frustration",
             "Return",
-            "Earthquake"
+            "Earthquake",
+            "Thunder Punch"
           ],
           "score": 45.0
         },
         {
           "moves": [
             "Rock Slide",
-            "Return",
             "Earthquake",
+            "Strength",
             "Low Kick"
           ],
           "score": 45.0
@@ -5411,12 +5411,64 @@
       "tier": "F"
     },
     {
+      "species": "Shellder",
+      "evolved": "Shellder",
+      "score": 42.7,
+      "best_moveset": [
+        "Return",
+        "Surf",
+        "Ice Beam",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Surf",
+            "Ice Beam",
+            "Double Team"
+          ],
+          "score": 28.5
+        },
+        {
+          "moves": [
+            "Return",
+            "Surf",
+            "Ice Beam",
+            "Rain Dance"
+          ],
+          "score": 28.5
+        }
+      ],
+      "per_boss_mon": {
+        "Golduck_Lv42": {
+          "best_move": "Return",
+          "score": 42.7
+        },
+        "Quagsire_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lapras_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Starmie_Lv47": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod)",
+      "tier": "F"
+    },
+    {
       "species": "Golem",
       "evolved": "Golem",
       "score": 38.9,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rock Throw",
         "Double Team"
       ],
@@ -5424,17 +5476,17 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Rock Throw"
+            "Rock Throw",
+            "Dynamic Punch"
           ],
           "score": 38.9
         },
         {
           "moves": [
             "Earthquake",
-            "Return",
             "Rock Throw",
+            "Strength",
             "Double Team"
           ],
           "score": 38.9
@@ -5468,7 +5520,7 @@
       "score": 38.0,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Thunderbolt",
         "Iron Tail"
       ],
@@ -5476,18 +5528,18 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Thunderbolt"
+            "Thunder Punch",
+            "Iron Tail"
           ],
           "score": 38.0
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Thunder Punch"
+            "Thunder",
+            "Iron Tail"
           ],
           "score": 38.0
         }
@@ -5520,7 +5572,7 @@
       "score": 33.4,
       "best_moveset": [
         "Giga Drain",
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Double Team"
       ],
@@ -5528,18 +5580,18 @@
         {
           "moves": [
             "Giga Drain",
-            "Frustration",
             "Return",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Sunny Day"
           ],
           "score": 33.4
         },
         {
           "moves": [
             "Giga Drain",
-            "Return",
             "Sludge Bomb",
-            "Double Team"
+            "Double Team",
+            "Cut"
           ],
           "score": 33.4
         }
@@ -5572,7 +5624,7 @@
       "score": 30.0,
       "best_moveset": [
         "Ice Beam",
-        "Frustration",
+        "Return",
         "Thief",
         "Fly"
       ],
@@ -5581,7 +5633,7 @@
           "moves": [
             "Ice Beam",
             "Blizzard",
-            "Frustration",
+            "Return",
             "Thief"
           ],
           "score": 30.0
@@ -5591,14 +5643,14 @@
             "Ice Beam",
             "Blizzard",
             "Return",
-            "Thief"
+            "Fly"
           ],
           "score": 30.0
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 30.0
         },
         "Quagsire_Lv42": {
@@ -5619,63 +5671,11 @@
       "tier": "F"
     },
     {
-      "species": "Shellder",
-      "evolved": "Shellder",
-      "score": 28.5,
-      "best_moveset": [
-        "Frustration",
-        "Surf",
-        "Ice Beam",
-        "Double Team"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Surf",
-            "Ice Beam"
-          ],
-          "score": 28.5
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Surf",
-            "Double Team"
-          ],
-          "score": 28.5
-        }
-      ],
-      "per_boss_mon": {
-        "Golduck_Lv42": {
-          "best_move": "Frustration",
-          "score": 28.5
-        },
-        "Quagsire_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lapras_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Starmie_Lv47": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "New Bark Town (good_rod)",
-      "tier": "F"
-    },
-    {
       "species": "Shuckle",
       "evolved": "Shuckle",
       "score": 27.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Earthquake",
         "Encore",
         "Sludge Bomb"
@@ -5683,26 +5683,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Return",
             "Earthquake",
             "Encore",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Strength"
           ],
           "score": 27.3
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Earthquake",
-            "Encore"
+            "Encore",
+            "Sludge Bomb",
+            "Headbutt"
           ],
           "score": 27.3
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 27.3
         },
         "Quagsire_Lv42": {
@@ -5728,7 +5728,7 @@
       "score": 23.0,
       "best_moveset": [
         "Flamethrower",
-        "Frustration",
+        "Return",
         "Bite",
         "Iron Tail"
       ],
@@ -5737,7 +5737,7 @@
           "moves": [
             "Flamethrower",
             "Fire Blast",
-            "Frustration",
+            "Return",
             "Bite"
           ],
           "score": 23.0
@@ -5747,14 +5747,14 @@
             "Flamethrower",
             "Fire Blast",
             "Return",
-            "Bite"
+            "Iron Tail"
           ],
           "score": 23.0
         }
       ],
       "per_boss_mon": {
         "Golduck_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 23.0
         },
         "Quagsire_Lv42": {
@@ -5780,7 +5780,7 @@
       "score": 19.8,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rock Throw",
         "Double Team"
       ],
@@ -5788,9 +5788,9 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Rock Throw"
+            "Rock Throw",
+            "Dynamic Punch"
           ],
           "score": 19.8
         },
@@ -5799,7 +5799,7 @@
             "Earthquake",
             "Return",
             "Rock Throw",
-            "Double Team"
+            "Flamethrower"
           ],
           "score": 19.8
         }
@@ -5832,7 +5832,7 @@
       "score": 17.0,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rock Throw",
         "Screech"
       ],
@@ -5840,8 +5840,8 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
             "Rock Throw",
+            "Strength",
             "Screech"
           ],
           "score": 17.0
@@ -5849,9 +5849,9 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Rock Throw"
+            "Rock Throw",
+            "Iron Tail"
           ],
           "score": 8.5
         }
@@ -5883,8 +5883,8 @@
       "evolved": "Wobbuffet",
       "score": 7.9,
       "best_moveset": [
-        "Mirror Coat",
-        "Counter"
+        "Counter",
+        "Mirror Coat"
       ],
       "alt_movesets": [],
       "per_boss_mon": {
@@ -6114,29 +6114,18 @@
         "Red": 11.0
       }
     },
-    "Golem": {
-      "total": 88.0,
-      "bosses": {
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
-    "Rhyhorn": {
-      "total": 88.0,
-      "bosses": {
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
     "Geodude": {
+      "total": 88.0,
+      "bosses": {
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
+    "Golem": {
       "total": 88.0,
       "bosses": {
         "Janine": 23.0,
@@ -6158,7 +6147,7 @@
         "Red": 12.0
       }
     },
-    "Onix": {
+    "Larvitar": {
       "total": 88.0,
       "bosses": {
         "Janine": 23.0,
@@ -6169,7 +6158,7 @@
         "Red": 12.0
       }
     },
-    "Larvitar": {
+    "Onix": {
       "total": 88.0,
       "bosses": {
         "Janine": 23.0,
@@ -6191,7 +6180,29 @@
         "Red": 12.0
       }
     },
+    "Rhyhorn": {
+      "total": 88.0,
+      "bosses": {
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
     "Magnemite": {
+      "total": 78.0,
+      "bosses": {
+        "Janine": 23.0,
+        "Brock": 15.0,
+        "Silver - Mt Moon": 21.0,
+        "Blaine": -6.0,
+        "Blue": 14.0,
+        "Red": 11.0
+      }
+    },
+    "Magneton": {
       "total": 78.0,
       "bosses": {
         "Janine": 23.0,
@@ -6224,17 +6235,6 @@
         "Red": 12.0
       }
     },
-    "Magneton": {
-      "total": 78.0,
-      "bosses": {
-        "Janine": 23.0,
-        "Brock": 15.0,
-        "Silver - Mt Moon": 21.0,
-        "Blaine": -6.0,
-        "Blue": 14.0,
-        "Red": 11.0
-      }
-    },
     "Skarmory": {
       "total": 74.0,
       "bosses": {
@@ -6244,6 +6244,17 @@
         "Blaine": -7.0,
         "Blue": 15.0,
         "Red": 3.5
+      }
+    },
+    "Gyarados": {
+      "total": 66.0,
+      "bosses": {
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
       }
     },
     "Magikarp": {
@@ -6258,17 +6269,6 @@
       }
     },
     "Mantine": {
-      "total": 66.0,
-      "bosses": {
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
-    "Gyarados": {
       "total": 66.0,
       "bosses": {
         "Janine": 10.0,
@@ -6312,17 +6312,6 @@
         "Red": 4.0
       }
     },
-    "Starmie": {
-      "total": 58.0,
-      "bosses": {
-        "Janine": 11.5,
-        "Brock": 12.5,
-        "Silver - Mt Moon": 7.5,
-        "Blaine": 14.0,
-        "Blue": 8.5,
-        "Red": 4.0
-      }
-    },
     "Slowpoke": {
       "total": 58.0,
       "bosses": {
@@ -6334,7 +6323,18 @@
         "Red": 4.0
       }
     },
-    "Nidoqueen": {
+    "Starmie": {
+      "total": 58.0,
+      "bosses": {
+        "Janine": 11.5,
+        "Brock": 12.5,
+        "Silver - Mt Moon": 7.5,
+        "Blaine": 14.0,
+        "Blue": 8.5,
+        "Red": 4.0
+      }
+    },
+    "Nidoking": {
       "total": 56.5,
       "bosses": {
         "Janine": 13.0,
@@ -6345,7 +6345,7 @@
         "Red": 6.0
       }
     },
-    "Nidoking": {
+    "Nidoqueen": {
       "total": 56.5,
       "bosses": {
         "Janine": 13.0,
@@ -6378,7 +6378,7 @@
         "Red": 6.0
       }
     },
-    "Tentacruel": {
+    "Tentacool": {
       "total": 48.5,
       "bosses": {
         "Janine": 8.0,
@@ -6389,7 +6389,7 @@
         "Red": 1.0
       }
     },
-    "Tentacool": {
+    "Tentacruel": {
       "total": 48.5,
       "bosses": {
         "Janine": 8.0,
@@ -6422,7 +6422,7 @@
         "Red": 4.0
       }
     },
-    "Sandshrew": {
+    "Donphan": {
       "total": 43.0,
       "bosses": {
         "Janine": 9.5,

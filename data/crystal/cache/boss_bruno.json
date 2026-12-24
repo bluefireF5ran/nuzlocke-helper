@@ -9,19 +9,10 @@
       "best_moveset": [
         "Confusion",
         "Solar Beam",
-        "Reflect",
-        "Leech Seed"
+        "Leech Seed",
+        "Reflect"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Confusion",
-            "Solar Beam",
-            "Leech Seed",
-            "Frustration"
-          ],
-          "score": 531.0
-        },
         {
           "moves": [
             "Confusion",
@@ -30,6 +21,15 @@
             "Return"
           ],
           "score": 531.0
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Solar Beam",
+            "Return",
+            "Sleep Powder"
+          ],
+          "score": 493.2
         }
       ],
       "per_boss_mon": {
@@ -121,14 +121,14 @@
       "best_moveset": [
         "Sludge Bomb",
         "Solar Beam",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Solar Beam",
+            "Razor Leaf",
             "Return",
             "Sleep Powder"
           ],
@@ -137,11 +137,11 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Razor Leaf",
-            "Frustration",
-            "Sleep Powder"
+            "Solar Beam",
+            "Return",
+            "Stun Spore"
           ],
-          "score": 434.4
+          "score": 307.3
         }
       ],
       "per_boss_mon": {
@@ -177,13 +177,13 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Petal Dance",
+            "Solar Beam",
             "Sludge Bomb",
             "Return",
             "Sleep Powder"
@@ -194,7 +194,7 @@
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Stun Spore"
           ],
           "score": 309.0
@@ -283,6 +283,62 @@
       "tier": "S"
     },
     {
+      "species": "Drowzee",
+      "evolved": "Hypno",
+      "score": 416.4,
+      "best_moveset": [
+        "Psychic",
+        "Ice Punch",
+        "Return",
+        "Hypnosis"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Psychic",
+            "Hypnosis",
+            "Return",
+            "Fire Punch"
+          ],
+          "score": 406.6
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Ice Punch",
+            "Return",
+            "Fire Punch"
+          ],
+          "score": 378.8
+        }
+      ],
+      "per_boss_mon": {
+        "Hitmontop_Lv42": {
+          "best_move": "Psychic",
+          "score": 103.0
+        },
+        "Hitmonlee_Lv42": {
+          "best_move": "Psychic",
+          "score": 103.0
+        },
+        "Hitmonchan_Lv42": {
+          "best_move": "Psychic",
+          "score": 103.0
+        },
+        "Onix_Lv43": {
+          "best_move": "Ice Punch",
+          "score": 92.0
+        },
+        "Machamp_Lv46": {
+          "best_move": "Psychic",
+          "score": 15.4
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "S"
+    },
+    {
       "species": "Venonat",
       "evolved": "Venomoth",
       "score": 409.2,
@@ -344,7 +400,7 @@
       "score": 408.1,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Growl",
         "Sunny Day"
       ],
@@ -352,8 +408,8 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
+            "Strength",
+            "Take Down",
             "Growl"
           ],
           "score": 408.1
@@ -361,9 +417,9 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
-            "Growl",
-            "Sunny Day"
+            "Headbutt",
+            "Take Down",
+            "Growl"
           ],
           "score": 408.1
         }
@@ -392,62 +448,6 @@
       },
       "variants_tested": 5,
       "first_route": "Route 46",
-      "tier": "S"
-    },
-    {
-      "species": "Drowzee",
-      "evolved": "Hypno",
-      "score": 406.6,
-      "best_moveset": [
-        "Psychic",
-        "Hypnosis",
-        "Frustration",
-        "Fire Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Ice Punch",
-            "Frustration",
-            "Fire Punch"
-          ],
-          "score": 378.8
-        },
-        {
-          "moves": [
-            "Psychic",
-            "Ice Punch",
-            "Return",
-            "Fire Punch"
-          ],
-          "score": 378.8
-        }
-      ],
-      "per_boss_mon": {
-        "Hitmontop_Lv42": {
-          "best_move": "Psychic",
-          "score": 103.0
-        },
-        "Hitmonlee_Lv42": {
-          "best_move": "Psychic",
-          "score": 103.0
-        },
-        "Hitmonchan_Lv42": {
-          "best_move": "Psychic",
-          "score": 103.0
-        },
-        "Onix_Lv43": {
-          "best_move": "Psychic",
-          "score": 92.0
-        },
-        "Machamp_Lv46": {
-          "best_move": "Psychic",
-          "score": 5.6
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
       "tier": "S"
     },
     {
@@ -531,7 +531,7 @@
             "Fly",
             "Gust",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 358.0
         }
@@ -626,24 +626,24 @@
         "Future Sight",
         "Fly",
         "Solar Beam",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Future Sight",
             "Fly",
-            "Solar Beam",
-            "Return"
+            "Peck",
+            "Solar Beam"
           ],
           "score": 344.4
         },
         {
           "moves": [
             "Future Sight",
-            "Fly",
             "Peck",
-            "Solar Beam"
+            "Solar Beam",
+            "Return"
           ],
           "score": 344.4
         }
@@ -670,7 +670,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Ruins of Alph Outside",
       "tier": "S"
     },
@@ -680,7 +680,7 @@
       "score": 340.3,
       "best_moveset": [
         "Solar Beam",
-        "Frustration",
+        "Return",
         "Leech Seed",
         "Sleep Powder"
       ],
@@ -688,33 +688,33 @@
         {
           "moves": [
             "Solar Beam",
-            "Frustration",
             "Return",
-            "Leech Seed"
+            "Leech Seed",
+            "Stun Spore"
           ],
-          "score": 247.6
+          "score": 304.8
         },
         {
           "moves": [
             "Solar Beam",
-            "Frustration",
             "Return",
-            "Stun Spore"
+            "Leech Seed",
+            "Poison Powder"
           ],
-          "score": 174.5
+          "score": 247.6
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Onix_Lv43": {
@@ -736,7 +736,7 @@
       "score": 320.2,
       "best_moveset": [
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Screech",
         "Bite"
       ],
@@ -745,17 +745,17 @@
           "moves": [
             "Wing Attack",
             "Return",
-            "Screech",
-            "Bite"
+            "Bite",
+            "Confuse Ray"
           ],
           "score": 320.2
         },
         {
           "moves": [
             "Wing Attack",
-            "Frustration",
             "Return",
-            "Bite"
+            "Bite",
+            "Sunny Day"
           ],
           "score": 320.2
         }
@@ -792,7 +792,7 @@
       "score": 319.0,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Fire Blast",
         "Thunder"
       ],
@@ -800,9 +800,9 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Fire Blast"
+            "Fire Blast",
+            "Sunny Day"
           ],
           "score": 319.0
         },
@@ -811,7 +811,7 @@
             "Sludge Bomb",
             "Return",
             "Fire Blast",
-            "Thunder"
+            "Attract"
           ],
           "score": 319.0
         }
@@ -848,7 +848,7 @@
       "score": 317.2,
       "best_moveset": [
         "Drill Peck",
-        "Frustration",
+        "Return",
         "Growl",
         "Sunny Day"
       ],
@@ -856,20 +856,20 @@
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
             "Return",
-            "Growl"
+            "Growl",
+            "Attract"
           ],
           "score": 317.2
         },
         {
           "moves": [
             "Drill Peck",
-            "Return",
+            "Tri Attack",
             "Growl",
             "Sunny Day"
           ],
-          "score": 317.2
+          "score": 315.6
         }
       ],
       "per_boss_mon": {
@@ -886,7 +886,7 @@
           "score": 103.0
         },
         "Onix_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 8.2
         },
         "Machamp_Lv46": {
@@ -905,7 +905,7 @@
       "best_moveset": [
         "Cross Chop",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Ice Punch"
       ],
       "alt_movesets": [
@@ -914,7 +914,7 @@
             "Cross Chop",
             "Vital Throw",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 314.4
         },
@@ -923,7 +923,7 @@
             "Cross Chop",
             "Vital Throw",
             "Earthquake",
-            "Return"
+            "Strength"
           ],
           "score": 314.4
         }
@@ -957,28 +957,28 @@
     {
       "species": "Heracross",
       "evolved": "Heracross",
-      "score": 310.6,
+      "score": 311.5,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rock Smash",
-        "Sunny Day"
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Rock Smash"
+            "Leer",
+            "Sunny Day"
           ],
-          "score": 310.6
+          "score": 311.5
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
+            "Rock Smash",
             "Sunny Day"
           ],
           "score": 310.6
@@ -986,20 +986,20 @@
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Onix_Lv43": {
           "best_move": "Earthquake",
-          "score": 1.6
+          "score": 2.5
         },
         "Machamp_Lv46": {
           "best_move": "",
@@ -1016,28 +1016,28 @@
       "score": 309.0,
       "best_moveset": [
         "Drill Peck",
-        "Frustration",
         "Return",
+        "Growl",
         "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
-            "Growl",
+            "Return",
+            "Leer",
             "Sunny Day"
           ],
-          "score": 299.4
+          "score": 309.0
         },
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
             "Return",
-            "Growl"
+            "Leer",
+            "Attract"
           ],
-          "score": 299.4
+          "score": 309.0
         }
       ],
       "per_boss_mon": {
@@ -1067,33 +1067,89 @@
       "tier": "A"
     },
     {
-      "species": "Wooper",
-      "evolved": "Quagsire",
+      "species": "Magikarp",
+      "evolved": "Gyarados",
+      "score": 309.0,
+      "best_moveset": [
+        "Surf",
+        "Return",
+        "Hydro Pump",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Return",
+            "Blizzard",
+            "Fire Blast"
+          ],
+          "score": 280.3
+        },
+        {
+          "moves": [
+            "Surf",
+            "Return",
+            "Hydro Pump",
+            "Blizzard"
+          ],
+          "score": 280.3
+        }
+      ],
+      "per_boss_mon": {
+        "Hitmontop_Lv42": {
+          "best_move": "Return",
+          "score": 103.0
+        },
+        "Hitmonlee_Lv42": {
+          "best_move": "Return",
+          "score": 103.0
+        },
+        "Hitmonchan_Lv42": {
+          "best_move": "Return",
+          "score": 103.0
+        },
+        "Onix_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Machamp_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "New Bark Town (old_rod)",
+      "tier": "A"
+    },
+    {
+      "species": "Nidoking",
+      "evolved": "Nidoking",
       "score": 309.0,
       "best_moveset": [
         "Earthquake",
         "Surf",
-        "Frustration",
-        "Tail Whip"
+        "Leer",
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
             "Surf",
-            "Frustration",
-            "Iron Tail"
+            "Ice Punch",
+            "Return"
           ],
-          "score": 288.2
+          "score": 285.6
         },
         {
           "moves": [
             "Earthquake",
             "Surf",
             "Return",
-            "Iron Tail"
+            "Blizzard"
           ],
-          "score": 288.2
+          "score": 285.6
         }
       ],
       "per_boss_mon": {
@@ -1119,7 +1175,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 32",
+      "first_route": "National Park (stone)",
       "tier": "A"
     },
     {
@@ -1130,7 +1186,7 @@
         "Earthquake",
         "Surf",
         "Growl",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1138,7 +1194,7 @@
             "Earthquake",
             "Surf",
             "Ice Punch",
-            "Frustration"
+            "Return"
           ],
           "score": 307.1
         },
@@ -1146,8 +1202,8 @@
           "moves": [
             "Earthquake",
             "Surf",
-            "Ice Punch",
-            "Return"
+            "Return",
+            "Blizzard"
           ],
           "score": 307.1
         }
@@ -1184,7 +1240,7 @@
       "score": 305.4,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Surf"
       ],
@@ -1192,17 +1248,17 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Iron Tail"
+            "Iron Tail",
+            "Dynamic Punch"
           ],
           "score": 305.4
         },
         {
           "moves": [
             "Earthquake",
-            "Return",
             "Iron Tail",
+            "Strength",
             "Surf"
           ],
           "score": 305.4
@@ -1240,7 +1296,7 @@
       "score": 290.5,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Dynamic Punch"
       ],
@@ -1248,17 +1304,17 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
-            "Iron Tail"
+            "Iron Tail",
+            "Strength",
+            "Dynamic Punch"
           ],
           "score": 290.5
         },
         {
           "moves": [
             "Earthquake",
-            "Return",
             "Iron Tail",
+            "Headbutt",
             "Dynamic Punch"
           ],
           "score": 290.5
@@ -1297,7 +1353,7 @@
       "best_moveset": [
         "Surf",
         "Screech",
-        "Frustration",
+        "Return",
         "Iron Tail"
       ],
       "alt_movesets": [
@@ -1305,7 +1361,7 @@
           "moves": [
             "Surf",
             "Earthquake",
-            "Frustration",
+            "Return",
             "Iron Tail"
           ],
           "score": 242.7
@@ -1315,22 +1371,22 @@
             "Surf",
             "Earthquake",
             "Return",
-            "Iron Tail"
+            "Ice Punch"
           ],
           "score": 242.7
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 84.2
         },
         "Onix_Lv43": {
@@ -1347,33 +1403,33 @@
       "tier": "A"
     },
     {
-      "species": "Nidoking",
-      "evolved": "Nidoking",
-      "score": 285.6,
+      "species": "Wooper",
+      "evolved": "Quagsire",
+      "score": 288.2,
       "best_moveset": [
         "Earthquake",
         "Surf",
-        "Ice Punch",
-        "Frustration"
+        "Return",
+        "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
             "Surf",
-            "Ice Punch",
-            "Return"
+            "Return",
+            "Ice Punch"
           ],
-          "score": 285.6
+          "score": 288.2
         },
         {
           "moves": [
             "Earthquake",
             "Surf",
-            "Frustration",
-            "Blizzard"
+            "Return",
+            "Sludge Bomb"
           ],
-          "score": 285.6
+          "score": 288.2
         }
       ],
       "per_boss_mon": {
@@ -1387,7 +1443,7 @@
         },
         "Hitmonchan_Lv42": {
           "best_move": "Earthquake",
-          "score": 79.6
+          "score": 82.2
         },
         "Onix_Lv43": {
           "best_move": "",
@@ -1399,7 +1455,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "National Park (stone)",
+      "first_route": "Route 32",
       "tier": "A"
     },
     {
@@ -1408,7 +1464,7 @@
       "score": 285.3,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Solar Beam",
         "Dig"
       ],
@@ -1416,18 +1472,18 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Solar Beam"
+            "Solar Beam",
+            "Scary Face"
           ],
           "score": 285.3
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Dig"
+            "Dig",
+            "Scary Face"
           ],
           "score": 285.3
         }
@@ -1454,64 +1510,8 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 30",
-      "tier": "A"
-    },
-    {
-      "species": "Magikarp",
-      "evolved": "Gyarados",
-      "score": 280.3,
-      "best_moveset": [
-        "Surf",
-        "Frustration",
-        "Blizzard",
-        "Fire Blast"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Hydro Pump"
-          ],
-          "score": 280.3
-        },
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Blizzard"
-          ],
-          "score": 280.3
-        }
-      ],
-      "per_boss_mon": {
-        "Hitmontop_Lv42": {
-          "best_move": "Frustration",
-          "score": 103.0
-        },
-        "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
-          "score": 103.0
-        },
-        "Hitmonchan_Lv42": {
-          "best_move": "Frustration",
-          "score": 74.3
-        },
-        "Onix_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Machamp_Lv46": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "New Bark Town (old_rod)",
       "tier": "A"
     },
     {
@@ -1522,7 +1522,7 @@
         "Surf",
         "Blizzard",
         "Light Screen",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1530,16 +1530,16 @@
             "Surf",
             "Blizzard",
             "Light Screen",
-            "Return"
+            "Thunder"
           ],
           "score": 271.6
         },
         {
           "moves": [
             "Surf",
-            "Blizzard",
             "Light Screen",
-            "Thunder"
+            "Return",
+            "Icy Wind"
           ],
           "score": 271.6
         }
@@ -1577,24 +1577,24 @@
       "best_moveset": [
         "Fly",
         "Peck",
-        "Frustration",
+        "Return",
         "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Fly",
-            "Peck",
-            "Frustration",
-            "Return"
+            "Return",
+            "Leer",
+            "Sand Attack"
           ],
-          "score": 247.5
+          "score": 251.7
         },
         {
           "moves": [
             "Fly",
             "Peck",
-            "Frustration",
+            "Return",
             "Sand Attack"
           ],
           "score": 247.5
@@ -1632,7 +1632,7 @@
       "score": 266.6,
       "best_moveset": [
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Sand Attack",
         "Sunny Day"
       ],
@@ -1641,8 +1641,8 @@
           "moves": [
             "Wing Attack",
             "Fly",
-            "Frustration",
-            "Return"
+            "Return",
+            "Sand Attack"
           ],
           "score": 266.6
         },
@@ -1650,8 +1650,8 @@
           "moves": [
             "Wing Attack",
             "Fly",
-            "Frustration",
-            "Sand Attack"
+            "Return",
+            "Sunny Day"
           ],
           "score": 266.6
         }
@@ -1689,19 +1689,10 @@
       "best_moveset": [
         "Confusion",
         "Solar Beam",
-        "Reflect",
-        "Leech Seed"
+        "Leech Seed",
+        "Reflect"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Confusion",
-            "Solar Beam",
-            "Leech Seed",
-            "Frustration"
-          ],
-          "score": 229.3
-        },
         {
           "moves": [
             "Confusion",
@@ -1710,6 +1701,15 @@
             "Return"
           ],
           "score": 229.3
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Solar Beam",
+            "Reflect",
+            "Return"
+          ],
+          "score": 169.5
         }
       ],
       "per_boss_mon": {
@@ -1746,14 +1746,14 @@
         "Surf",
         "Blizzard",
         "Gust",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Blizzard",
             "Gust",
+            "Aurora Beam",
             "Return"
           ],
           "score": 260.7
@@ -1761,9 +1761,9 @@
         {
           "moves": [
             "Surf",
-            "Gust",
-            "Aurora Beam",
-            "Frustration"
+            "Blizzard",
+            "Leer",
+            "Return"
           ],
           "score": 260.7
         }
@@ -1774,7 +1774,7 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
@@ -1809,19 +1809,19 @@
           "moves": [
             "Ice Punch",
             "Fire Punch",
-            "Thunder Punch",
-            "Hypnosis"
+            "Thunder",
+            "Shadow Ball"
           ],
-          "score": 233.7
+          "score": 245.9
         },
         {
           "moves": [
             "Ice Punch",
             "Fire Punch",
             "Thunder Punch",
-            "Shadow Ball"
+            "Hypnosis"
           ],
-          "score": 222.2
+          "score": 233.7
         }
       ],
       "per_boss_mon": {
@@ -1856,7 +1856,7 @@
       "score": 258.9,
       "best_moveset": [
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Solar Beam",
         "Screech"
       ],
@@ -1864,18 +1864,18 @@
         {
           "moves": [
             "Wing Attack",
-            "Return",
             "Solar Beam",
-            "Screech"
+            "Screech",
+            "Headbutt"
           ],
           "score": 258.9
         },
         {
           "moves": [
             "Wing Attack",
-            "Frustration",
             "Return",
-            "Solar Beam"
+            "Solar Beam",
+            "Double Team"
           ],
           "score": 231.2
         }
@@ -1912,7 +1912,7 @@
       "score": 257.2,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rock Throw",
         "Dynamic Punch"
       ],
@@ -1920,18 +1920,18 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Rock Throw"
+            "Rock Throw",
+            "Fire Blast"
           ],
           "score": 257.2
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Dynamic Punch"
+            "Rock Throw",
+            "Sunny Day"
           ],
           "score": 257.2
         }
@@ -1963,30 +1963,86 @@
       "tier": "B"
     },
     {
+      "species": "Krabby",
+      "evolved": "Kingler",
+      "score": 256.1,
+      "best_moveset": [
+        "Return",
+        "Surf",
+        "Blizzard",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Surf",
+            "Leer",
+            "Rain Dance"
+          ],
+          "score": 256.1
+        },
+        {
+          "moves": [
+            "Return",
+            "Crabhammer",
+            "Blizzard",
+            "Leer"
+          ],
+          "score": 256.1
+        }
+      ],
+      "per_boss_mon": {
+        "Hitmontop_Lv42": {
+          "best_move": "Return",
+          "score": 103.0
+        },
+        "Hitmonlee_Lv42": {
+          "best_move": "Return",
+          "score": 103.0
+        },
+        "Hitmonchan_Lv42": {
+          "best_move": "Return",
+          "score": 50.1
+        },
+        "Onix_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Machamp_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (old_rod)",
+      "tier": "B"
+    },
+    {
       "species": "Chikorita",
       "evolved": "Meganium",
       "score": 250.0,
       "best_moveset": [
         "Earthquake",
         "Solar Beam",
-        "Frustration",
+        "Return",
         "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Reflect",
+            "Earthquake",
             "Solar Beam",
-            "Frustration",
+            "Return",
             "Iron Tail"
           ],
-          "score": 250.0
+          "score": 196.0
         },
         {
           "moves": [
             "Earthquake",
-            "Solar Beam",
-            "Frustration",
+            "Razor Leaf",
+            "Return",
             "Iron Tail"
           ],
           "score": 196.0
@@ -1998,11 +2054,11 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 44.0
         },
         "Onix_Lv43": {
@@ -2024,7 +2080,7 @@
       "score": 249.8,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Blizzard"
       ],
@@ -2032,17 +2088,17 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
-            "Iron Tail"
+            "Thrash",
+            "Iron Tail",
+            "Blizzard"
           ],
           "score": 249.8
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Growl",
+            "Iron Tail",
+            "Strength",
             "Blizzard"
           ],
           "score": 249.8
@@ -2079,7 +2135,7 @@
       "evolved": "Parasect",
       "score": 248.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Spore",
         "Giga Drain",
         "Sludge Bomb"
@@ -2089,32 +2145,32 @@
           "moves": [
             "Return",
             "Spore",
-            "Giga Drain",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Solar Beam"
           ],
           "score": 248.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Spore",
-            "Giga Drain"
+            "Giga Drain",
+            "Dig"
           ],
           "score": 248.1
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 42.1
         },
         "Onix_Lv43": {
@@ -2137,14 +2193,14 @@
       "best_moveset": [
         "Sludge Bomb",
         "Solar Beam",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Solar Beam",
+            "Razor Leaf",
             "Return",
             "Sleep Powder"
           ],
@@ -2153,11 +2209,11 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Razor Leaf",
-            "Frustration",
-            "Sleep Powder"
+            "Solar Beam",
+            "Return",
+            "Stun Spore"
           ],
-          "score": 244.1
+          "score": 206.7
         }
       ],
       "per_boss_mon": {
@@ -2187,67 +2243,11 @@
       "tier": "B"
     },
     {
-      "species": "Krabby",
-      "evolved": "Kingler",
-      "score": 239.4,
-      "best_moveset": [
-        "Frustration",
-        "Surf",
-        "Blizzard",
-        "Rain Dance"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Surf",
-            "Blizzard"
-          ],
-          "score": 239.4
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Surf",
-            "Rain Dance"
-          ],
-          "score": 239.4
-        }
-      ],
-      "per_boss_mon": {
-        "Hitmontop_Lv42": {
-          "best_move": "Frustration",
-          "score": 103.0
-        },
-        "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
-          "score": 103.0
-        },
-        "Hitmonchan_Lv42": {
-          "best_move": "Frustration",
-          "score": 33.4
-        },
-        "Onix_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Machamp_Lv46": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Cherrygrove City (old_rod)",
-      "tier": "B"
-    },
-    {
       "species": "Gligar",
       "evolved": "Gligar",
       "score": 238.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Sludge Bomb",
         "Screech"
@@ -2255,34 +2255,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Return",
             "Iron Tail",
             "Sludge Bomb",
+            "Strength",
             "Screech"
           ],
-          "score": 238.0
+          "score": 228.4
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Iron Tail",
+            "Sludge Bomb",
+            "Headbutt",
             "Screech"
           ],
-          "score": 238.0
+          "score": 228.4
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 32.0
         },
         "Onix_Lv43": {
@@ -2305,13 +2305,13 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Petal Dance",
+            "Solar Beam",
             "Sludge Bomb",
             "Return",
             "Sleep Powder"
@@ -2322,7 +2322,7 @@
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Stun Spore"
           ],
           "score": 206.0
@@ -2361,7 +2361,7 @@
       "best_moveset": [
         "Surf",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Hypnosis"
       ],
       "alt_movesets": [
@@ -2369,7 +2369,7 @@
           "moves": [
             "Surf",
             "Earthquake",
-            "Frustration",
+            "Return",
             "Ice Punch"
           ],
           "score": 209.0
@@ -2379,7 +2379,7 @@
             "Surf",
             "Hydro Pump",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 209.0
         }
@@ -2390,11 +2390,11 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 21.5
         },
         "Onix_Lv43": {
@@ -2415,7 +2415,7 @@
       "evolved": "Forretress",
       "score": 226.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Solar Beam",
         "Sunny Day",
         "Attract"
@@ -2423,34 +2423,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Solar Beam",
-            "Sunny Day"
+            "Sunny Day",
+            "Rock Smash"
           ],
           "score": 226.6
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Solar Beam",
-            "Attract"
+            "Attract",
+            "Rock Smash"
           ],
           "score": 226.6
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 20.6
         },
         "Onix_Lv43": {
@@ -2469,45 +2469,45 @@
     {
       "species": "Teddiursa",
       "evolved": "Ursaring",
-      "score": 218.0,
+      "score": 224.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Earthquake",
-        "Ice Punch",
+        "Leer",
         "Dynamic Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Earthquake",
-            "Ice Punch"
+            "Ice Punch",
+            "Dynamic Punch"
           ],
           "score": 218.0
         },
         {
           "moves": [
-            "Frustration",
             "Earthquake",
-            "Sunny Day",
-            "Dynamic Punch"
+            "Headbutt",
+            "Slash",
+            "Ice Punch"
           ],
-          "score": 218.0
+          "score": 172.2
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
-          "best_move": "Frustration",
-          "score": 12.0
+          "best_move": "Return",
+          "score": 18.0
         },
         "Onix_Lv43": {
           "best_move": "",
@@ -2518,7 +2518,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Dark Cave",
       "tier": "B"
     },
@@ -2537,19 +2537,19 @@
           "moves": [
             "Psybeam",
             "Gust",
-            "Solar Beam",
-            "Stun Spore"
+            "Sleep Powder",
+            "Return"
           ],
-          "score": 198.1
+          "score": 212.9
         },
         {
           "moves": [
             "Psybeam",
             "Gust",
             "Solar Beam",
-            "Poison Powder"
+            "Stun Spore"
           ],
-          "score": 174.3
+          "score": 198.1
         }
       ],
       "per_boss_mon": {
@@ -2585,7 +2585,7 @@
       "best_moveset": [
         "Earthquake",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -2593,7 +2593,7 @@
           "moves": [
             "Earthquake",
             "Sludge Bomb",
-            "Return",
+            "Strength",
             "Screech"
           ],
           "score": 209.0
@@ -2602,10 +2602,10 @@
           "moves": [
             "Earthquake",
             "Sludge Bomb",
-            "Frustration",
-            "Return"
+            "Headbutt",
+            "Screech"
           ],
-          "score": 198.6
+          "score": 209.0
         }
       ],
       "per_boss_mon": {
@@ -2640,7 +2640,7 @@
       "score": 207.9,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Bite"
       ],
@@ -2648,9 +2648,9 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
-            "Iron Tail"
+            "Iron Tail",
+            "Flame Wheel"
           ],
           "score": 207.9
         },
@@ -2659,7 +2659,7 @@
             "Fire Blast",
             "Return",
             "Iron Tail",
-            "Bite"
+            "Dig"
           ],
           "score": 207.9
         }
@@ -2670,7 +2670,7 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
@@ -2747,42 +2747,98 @@
       "tier": "B"
     },
     {
+      "species": "Cloyster",
+      "evolved": "Cloyster",
+      "score": 206.0,
+      "best_moveset": [
+        "Surf",
+        "Blizzard",
+        "Return",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Blizzard",
+            "Aurora Beam",
+            "Return"
+          ],
+          "score": 176.1
+        },
+        {
+          "moves": [
+            "Surf",
+            "Blizzard",
+            "Return",
+            "Icy Wind"
+          ],
+          "score": 176.1
+        }
+      ],
+      "per_boss_mon": {
+        "Hitmontop_Lv42": {
+          "best_move": "Surf",
+          "score": 103.0
+        },
+        "Hitmonlee_Lv42": {
+          "best_move": "Return",
+          "score": 103.0
+        },
+        "Hitmonchan_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Onix_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Machamp_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod) (stone)",
+      "tier": "B"
+    },
+    {
       "species": "Dunsparce",
       "evolved": "Dunsparce",
       "score": 206.0,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Iron Tail",
+        "Solar Beam",
         "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Screech",
-            "Solar Beam",
-            "Thunder"
+            "Return",
+            "Iron Tail",
+            "Thunder",
+            "Screech"
           ],
           "score": 206.0
         },
         {
           "moves": [
-            "Frustration",
-            "Iron Tail",
+            "Return",
+            "Screech",
             "Solar Beam",
             "Thunder"
           ],
-          "score": 155.0
+          "score": 206.0
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
@@ -2810,7 +2866,7 @@
         "Surf",
         "Screech",
         "Ice Punch",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2818,7 +2874,7 @@
             "Surf",
             "Confusion",
             "Ice Punch",
-            "Frustration"
+            "Return"
           ],
           "score": 180.6
         },
@@ -2826,7 +2882,7 @@
           "moves": [
             "Surf",
             "Confusion",
-            "Ice Punch",
+            "Blizzard",
             "Return"
           ],
           "score": 180.6
@@ -2838,7 +2894,7 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
@@ -2865,14 +2921,14 @@
       "best_moveset": [
         "Confusion",
         "Fly",
-        "Frustration",
+        "Return",
         "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Confusion",
-            "Fly",
+            "Peck",
             "Return",
             "Reflect"
           ],
@@ -2882,19 +2938,19 @@
           "moves": [
             "Confusion",
             "Fly",
-            "Frustration",
-            "Hypnosis"
+            "Peck",
+            "Reflect"
           ],
-          "score": 145.5
+          "score": 179.4
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
@@ -2919,7 +2975,7 @@
       "evolved": "Miltank",
       "score": 206.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Earthquake",
         "Iron Tail",
         "Growl"
@@ -2927,7 +2983,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Earthquake",
             "Iron Tail",
             "Shadow Ball"
@@ -2936,21 +2992,21 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Earthquake",
-            "Iron Tail"
+            "Iron Tail",
+            "Surf"
           ],
           "score": 196.9
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
@@ -2975,7 +3031,7 @@
       "evolved": "Granbull",
       "score": 206.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Shadow Ball",
         "Charm"
@@ -2983,30 +3039,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sludge Bomb",
-            "Charm"
+            "Charm",
+            "Ice Punch"
           ],
           "score": 206.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Shadow Ball",
-            "Charm"
+            "Sludge Bomb",
+            "Charm",
+            "Dynamic Punch"
           ],
           "score": 206.0
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonchan_Lv42": {
@@ -3041,19 +3097,19 @@
           "moves": [
             "Surf",
             "Sludge Bomb",
-            "Blizzard",
-            "Frustration"
+            "Return",
+            "Screech"
           ],
-          "score": 185.6
+          "score": 206.0
         },
         {
           "moves": [
             "Surf",
-            "Sludge Bomb",
             "Blizzard",
-            "Return"
+            "Return",
+            "Screech"
           ],
-          "score": 185.6
+          "score": 206.0
         }
       ],
       "per_boss_mon": {
@@ -3089,18 +3145,18 @@
       "best_moveset": [
         "Surf",
         "Blizzard",
-        "Growl",
-        "Frustration"
+        "Bite",
+        "Growl"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
             "Blizzard",
-            "Bite",
-            "Frustration"
+            "Return",
+            "Growl"
           ],
-          "score": 196.9
+          "score": 206.0
         },
         {
           "moves": [
@@ -3134,7 +3190,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
       "tier": "B"
     },
@@ -3146,7 +3202,7 @@
         "Surf",
         "Wing Attack",
         "Blizzard",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3154,7 +3210,7 @@
             "Surf",
             "Wing Attack",
             "Blizzard",
-            "Return"
+            "Rain Dance"
           ],
           "score": 203.0
         },
@@ -3163,7 +3219,7 @@
             "Surf",
             "Wing Attack",
             "Blizzard",
-            "Rain Dance"
+            "Headbutt"
           ],
           "score": 203.0
         }
@@ -3195,13 +3251,69 @@
       "tier": "B"
     },
     {
+      "species": "Cyndaquil",
+      "evolved": "Typhlosion",
+      "score": 202.9,
+      "best_moveset": [
+        "Flamethrower",
+        "Earthquake",
+        "Return",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Flamethrower",
+            "Fire Blast",
+            "Earthquake",
+            "Return"
+          ],
+          "score": 176.9
+        },
+        {
+          "moves": [
+            "Flamethrower",
+            "Fire Blast",
+            "Earthquake",
+            "Thunder Punch"
+          ],
+          "score": 176.9
+        }
+      ],
+      "per_boss_mon": {
+        "Hitmontop_Lv42": {
+          "best_move": "Flamethrower",
+          "score": 103.0
+        },
+        "Hitmonlee_Lv42": {
+          "best_move": "Return",
+          "score": 99.9
+        },
+        "Hitmonchan_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Onix_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Machamp_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Starter",
+      "tier": "B"
+    },
+    {
       "species": "Machop",
       "evolved": "Machoke",
       "score": 201.6,
       "best_moveset": [
         "Cross Chop",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Ice Punch"
       ],
       "alt_movesets": [
@@ -3210,7 +3322,7 @@
             "Cross Chop",
             "Vital Throw",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 201.6
         },
@@ -3219,7 +3331,7 @@
             "Cross Chop",
             "Vital Throw",
             "Earthquake",
-            "Return"
+            "Strength"
           ],
           "score": 201.6
         }
@@ -3248,7 +3360,7 @@
       },
       "variants_tested": 6,
       "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift)",
-      "tier": "B"
+      "tier": "C"
     },
     {
       "species": "Bellossom",
@@ -3256,7 +3368,7 @@
       "score": 201.3,
       "best_moveset": [
         "Petal Dance",
-        "Frustration",
+        "Return",
         "Sleep Powder",
         "Stun Spore"
       ],
@@ -3265,17 +3377,17 @@
           "moves": [
             "Petal Dance",
             "Return",
-            "Sleep Powder",
-            "Stun Spore"
+            "Stun Spore",
+            "Acid"
           ],
-          "score": 201.3
+          "score": 193.8
         },
         {
           "moves": [
             "Petal Dance",
-            "Frustration",
             "Return",
-            "Stun Spore"
+            "Stun Spore",
+            "Poison Powder"
           ],
           "score": 193.8
         }
@@ -3286,7 +3398,7 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 98.3
         },
         "Hitmonchan_Lv42": {
@@ -3304,14 +3416,14 @@
       },
       "variants_tested": 5,
       "first_route": "Ilex Forest (stone)",
-      "tier": "B"
+      "tier": "C"
     },
     {
       "species": "Tauros",
       "evolved": "Tauros",
       "score": 198.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Earthquake",
         "Iron Tail",
         "Surf"
@@ -3319,30 +3431,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Earthquake",
-            "Iron Tail"
+            "Iron Tail",
+            "Scary Face"
           ],
           "score": 198.6
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Earthquake",
+            "Thrash",
+            "Iron Tail",
             "Surf"
           ],
-          "score": 198.6
+          "score": 184.6
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 95.6
         },
         "Hitmonchan_Lv42": {
@@ -3368,7 +3480,7 @@
       "score": 195.9,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Blizzard",
         "Rain Dance"
       ],
@@ -3376,18 +3488,18 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Blizzard"
+            "Blizzard",
+            "Icy Wind"
           ],
           "score": 195.9
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Icy Wind"
+            "Blizzard",
+            "Powder Snow"
           ],
           "score": 195.9
         }
@@ -3419,12 +3531,68 @@
       "tier": "C"
     },
     {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 195.6,
+      "best_moveset": [
+        "Return",
+        "Charm",
+        "Fire Blast",
+        "Solar Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Ice Punch",
+            "Fire Blast",
+            "Solar Beam"
+          ],
+          "score": 142.4
+        },
+        {
+          "moves": [
+            "Return",
+            "Ice Punch",
+            "Fire Blast",
+            "Thunder Punch"
+          ],
+          "score": 142.4
+        }
+      ],
+      "per_boss_mon": {
+        "Hitmontop_Lv42": {
+          "best_move": "Return",
+          "score": 103.0
+        },
+        "Hitmonlee_Lv42": {
+          "best_move": "Return",
+          "score": 92.6
+        },
+        "Hitmonchan_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Onix_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Machamp_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (stone)",
+      "tier": "C"
+    },
+    {
       "species": "Weedle",
       "evolved": "Beedrill",
       "score": 195.1,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sunny Day",
         "Twineedle"
       ],
@@ -3432,18 +3600,18 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Sunny Day"
+            "Twineedle",
+            "Attract"
           ],
           "score": 195.1
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Twineedle"
+            "Twineedle",
+            "Focus Energy"
           ],
           "score": 195.1
         }
@@ -3480,23 +3648,23 @@
       "score": 189.9,
       "best_moveset": [
         "Surf",
-        "Tail Whip",
-        "Frustration",
-        "Blizzard"
+        "Peck",
+        "Return",
+        "Tail Whip"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
             "Peck",
-            "Frustration",
+            "Return",
             "Blizzard"
           ],
           "score": 160.9
         },
         {
           "moves": [
-            "Surf",
+            "Waterfall",
             "Peck",
             "Return",
             "Blizzard"
@@ -3506,11 +3674,11 @@
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 86.9
         },
         "Hitmonchan_Lv42": {
@@ -3536,7 +3704,7 @@
       "score": 186.3,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Screech"
       ],
@@ -3544,7 +3712,7 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
+            "Return",
             "Earthquake",
             "Ice Punch"
           ],
@@ -3555,18 +3723,18 @@
             "Surf",
             "Return",
             "Earthquake",
-            "Ice Punch"
+            "Blizzard"
           ],
           "score": 140.3
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 83.3
         },
         "Hitmonchan_Lv42": {
@@ -3594,17 +3762,17 @@
         "Solar Beam",
         "Sleep Powder",
         "Stun Spore",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Solar Beam",
-            "Sleep Powder",
             "Stun Spore",
-            "Return"
+            "Return",
+            "Sludge Bomb"
           ],
-          "score": 185.3
+          "score": 178.5
         },
         {
           "moves": [
@@ -3622,7 +3790,7 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 82.3
         },
         "Hitmonchan_Lv42": {
@@ -3648,7 +3816,7 @@
       "score": 178.6,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Growl"
       ],
@@ -3656,29 +3824,29 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
-            "Iron Tail",
-            "Shadow Ball"
+            "Return",
+            "Shadow Ball",
+            "Growl"
           ],
-          "score": 152.9
+          "score": 178.6
         },
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
-            "Iron Tail"
+            "Iron Tail",
+            "Shadow Ball"
           ],
           "score": 152.9
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 75.6
         },
         "Hitmonchan_Lv42": {
@@ -3704,7 +3872,7 @@
       "score": 178.6,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rock Throw",
         "Dynamic Punch"
       ],
@@ -3712,18 +3880,18 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Rock Throw"
+            "Rock Throw",
+            "Fire Blast"
           ],
           "score": 178.6
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Dynamic Punch"
+            "Rock Throw",
+            "Sunny Day"
           ],
           "score": 178.6
         }
@@ -3755,43 +3923,43 @@
       "tier": "C"
     },
     {
-      "species": "Cyndaquil",
-      "evolved": "Typhlosion",
-      "score": 176.9,
+      "species": "Stantler",
+      "evolved": "Stantler",
+      "score": 178.6,
       "best_moveset": [
-        "Flamethrower",
-        "Fire Blast",
+        "Return",
         "Earthquake",
-        "Frustration"
+        "Hypnosis",
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Flamethrower",
-            "Fire Blast",
             "Earthquake",
-            "Return"
+            "Headbutt",
+            "Take Down",
+            "Leer"
           ],
-          "score": 176.9
+          "score": 152.0
         },
         {
           "moves": [
-            "Flamethrower",
-            "Fire Blast",
             "Earthquake",
-            "Thunder Punch"
+            "Headbutt",
+            "Take Down",
+            "Hypnosis"
           ],
-          "score": 176.9
+          "score": 137.7
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Fire Blast",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Fire Blast",
-          "score": 73.9
+          "best_move": "Return",
+          "score": 75.6
         },
         "Hitmonchan_Lv42": {
           "best_move": "",
@@ -3806,8 +3974,8 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Starter",
+      "variants_tested": 5,
+      "first_route": "Route 37",
       "tier": "C"
     },
     {
@@ -3816,7 +3984,7 @@
       "score": 176.6,
       "best_moveset": [
         "Fly",
-        "Frustration",
+        "Return",
         "Swords Dance",
         "Iron Tail"
       ],
@@ -3825,7 +3993,7 @@
           "moves": [
             "Fly",
             "Peck",
-            "Frustration",
+            "Return",
             "Swords Dance"
           ],
           "score": 176.6
@@ -3834,19 +4002,19 @@
           "moves": [
             "Fly",
             "Peck",
-            "Return",
+            "Headbutt",
             "Swords Dance"
           ],
-          "score": 176.6
+          "score": 146.9
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 73.6
         },
         "Hitmonchan_Lv42": {
@@ -3867,68 +4035,12 @@
       "tier": "C"
     },
     {
-      "species": "Cloyster",
-      "evolved": "Cloyster",
-      "score": 176.1,
-      "best_moveset": [
-        "Surf",
-        "Blizzard",
-        "Frustration",
-        "Rain Dance"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Blizzard",
-            "Aurora Beam",
-            "Frustration"
-          ],
-          "score": 176.1
-        },
-        {
-          "moves": [
-            "Surf",
-            "Blizzard",
-            "Aurora Beam",
-            "Return"
-          ],
-          "score": 176.1
-        }
-      ],
-      "per_boss_mon": {
-        "Hitmontop_Lv42": {
-          "best_move": "Surf",
-          "score": 103.0
-        },
-        "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
-          "score": 73.1
-        },
-        "Hitmonchan_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Onix_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Machamp_Lv46": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "New Bark Town (good_rod) (stone)",
-      "tier": "C"
-    },
-    {
       "species": "Ponyta",
       "evolved": "Rapidash",
       "score": 174.7,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Growl"
       ],
@@ -3936,20 +4048,20 @@
         {
           "moves": [
             "Fire Blast",
-            "Return",
             "Iron Tail",
+            "Headbutt",
             "Growl"
           ],
-          "score": 174.7
+          "score": 155.1
         },
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
-            "Growl"
+            "Iron Tail",
+            "Sunny Day"
           ],
-          "score": 174.7
+          "score": 146.7
         }
       ],
       "per_boss_mon": {
@@ -3958,7 +4070,7 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 71.7
         },
         "Hitmonchan_Lv42": {
@@ -3985,7 +4097,7 @@
       "best_moveset": [
         "Surf",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Dragon Breath"
       ],
       "alt_movesets": [
@@ -3994,7 +4106,7 @@
             "Surf",
             "Hydro Pump",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
           "score": 172.8
         },
@@ -4003,7 +4115,7 @@
             "Surf",
             "Hydro Pump",
             "Blizzard",
-            "Return"
+            "Dragon Breath"
           ],
           "score": 172.8
         }
@@ -4040,7 +4152,7 @@
       "score": 172.3,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Screech"
       ],
@@ -4048,8 +4160,8 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
             "Iron Tail",
+            "Strength",
             "Screech"
           ],
           "score": 172.3
@@ -4057,11 +4169,11 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Iron Tail"
+            "Screech",
+            "Rock Throw"
           ],
-          "score": 129.1
+          "score": 172.3
         }
       ],
       "per_boss_mon": {
@@ -4091,67 +4203,11 @@
       "tier": "C"
     },
     {
-      "species": "Marill",
-      "evolved": "Azumarill",
-      "score": 172.1,
-      "best_moveset": [
-        "Surf",
-        "Tail Whip",
-        "Frustration",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Ice Punch",
-            "Iron Tail",
-            "Double-Edge"
-          ],
-          "score": 156.5
-        },
-        {
-          "moves": [
-            "Surf",
-            "Ice Punch",
-            "Frustration",
-            "Iron Tail"
-          ],
-          "score": 149.1
-        }
-      ],
-      "per_boss_mon": {
-        "Hitmontop_Lv42": {
-          "best_move": "Surf",
-          "score": 103.0
-        },
-        "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
-          "score": 69.1
-        },
-        "Hitmonchan_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Onix_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Machamp_Lv46": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 42",
-      "tier": "C"
-    },
-    {
       "species": "Tyrogue",
       "evolved": "Hitmonchan",
       "score": 167.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Mach Punch",
         "Sunny Day",
         "Ice Punch"
@@ -4159,30 +4215,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Mach Punch",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Sunny Day"
           ],
           "score": 167.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Mach Punch",
-            "Sunny Day"
+            "Dynamic Punch",
+            "Ice Punch"
           ],
           "score": 167.1
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 64.1
         },
         "Hitmonchan_Lv42": {
@@ -4207,24 +4263,24 @@
       "evolved": "Persian",
       "score": 161.9,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Iron Tail",
+        "Shadow Ball",
         "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Iron Tail",
-            "Shadow Ball",
+            "Icy Wind",
             "Screech"
           ],
           "score": 161.9
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Iron Tail",
             "Shadow Ball",
             "Icy Wind"
@@ -4234,11 +4290,11 @@
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 58.9
         },
         "Hitmonchan_Lv42": {
@@ -4254,7 +4310,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 38",
       "tier": "C"
     },
@@ -4264,7 +4320,7 @@
       "score": 157.8,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rock Slide",
         "Low Kick"
       ],
@@ -4272,9 +4328,9 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Rock Slide"
+            "Rock Slide",
+            "Dynamic Punch"
           ],
           "score": 157.8
         },
@@ -4282,19 +4338,19 @@
           "moves": [
             "Earthquake",
             "Return",
-            "Rock Slide",
-            "Low Kick"
+            "Low Kick",
+            "Rock Throw"
           ],
           "score": 157.8
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 54.8
         },
         "Hitmonchan_Lv42": {
@@ -4321,7 +4377,7 @@
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -4330,14 +4386,14 @@
             "Ice Beam",
             "Surf",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
           "score": 136.8
         },
         {
           "moves": [
             "Ice Beam",
-            "Surf",
+            "Waterfall",
             "Blizzard",
             "Return"
           ],
@@ -4350,7 +4406,7 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.6
         },
         "Hitmonchan_Lv42": {
@@ -4371,43 +4427,43 @@
       "tier": "C"
     },
     {
-      "species": "Stantler",
-      "evolved": "Stantler",
-      "score": 156.1,
+      "species": "Marill",
+      "evolved": "Azumarill",
+      "score": 156.5,
       "best_moveset": [
-        "Frustration",
-        "Earthquake",
-        "Hypnosis",
-        "Sand Attack"
+        "Surf",
+        "Ice Punch",
+        "Iron Tail",
+        "Double-Edge"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Surf",
+            "Ice Punch",
             "Return",
-            "Earthquake",
-            "Hypnosis"
+            "Iron Tail"
           ],
-          "score": 156.1
+          "score": 149.1
         },
         {
           "moves": [
-            "Earthquake",
-            "Headbutt",
-            "Take Down",
-            "Hypnosis"
+            "Surf",
+            "Blizzard",
+            "Return",
+            "Iron Tail"
           ],
-          "score": 137.7
+          "score": 149.1
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Surf",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
-          "score": 53.1
+          "best_move": "Double-Edge",
+          "score": 53.5
         },
         "Hitmonchan_Lv42": {
           "best_move": "",
@@ -4422,8 +4478,8 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
-      "first_route": "Route 37",
+      "variants_tested": 6,
+      "first_route": "Route 42",
       "tier": "C"
     },
     {
@@ -4434,7 +4490,7 @@
         "Surf",
         "Thunder",
         "Thunder Wave",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -4488,7 +4544,7 @@
       "score": 152.0,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Thunder Wave",
         "Iron Tail"
       ],
@@ -4498,27 +4554,27 @@
             "Surf",
             "Return",
             "Thunder Wave",
-            "Iron Tail"
+            "Blizzard"
           ],
           "score": 152.0
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
+            "Return",
             "Thunder Wave",
-            "Blizzard"
+            "Fire Blast"
           ],
           "score": 152.0
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 49.0
         },
         "Hitmonchan_Lv42": {
@@ -4543,7 +4599,7 @@
       "evolved": "Furret",
       "score": 147.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Surf",
         "Shadow Ball"
@@ -4551,30 +4607,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Iron Tail",
-            "Surf"
+            "Surf",
+            "Ice Punch"
           ],
           "score": 147.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Iron Tail",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Ice Punch"
           ],
           "score": 147.5
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 44.5
         },
         "Hitmonchan_Lv42": {
@@ -4599,38 +4655,38 @@
       "evolved": "Aipom",
       "score": 146.4,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Iron Tail",
+        "Shadow Ball",
         "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Iron Tail",
-            "Shadow Ball",
+            "Ice Punch",
             "Screech"
           ],
           "score": 146.4
         },
         {
           "moves": [
-            "Frustration",
-            "Iron Tail",
+            "Return",
             "Shadow Ball",
-            "Ice Punch"
+            "Ice Punch",
+            "Screech"
           ],
-          "score": 122.6
+          "score": 146.4
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 43.4
         },
         "Hitmonchan_Lv42": {
@@ -4646,7 +4702,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 33 (headbutt)",
       "tier": "C"
     },
@@ -4657,27 +4713,27 @@
       "best_moveset": [
         "Thunder",
         "Bite",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunder",
-            "Bite",
+            "Growl",
             "Return",
-            "Growl"
+            "Iron Tail"
           ],
           "score": 144.7
         },
         {
           "moves": [
             "Thunder",
-            "Growl",
-            "Frustration",
+            "Bite",
+            "Return",
             "Iron Tail"
           ],
-          "score": 144.7
+          "score": 129.6
         }
       ],
       "per_boss_mon": {
@@ -4707,68 +4763,12 @@
       "tier": "C"
     },
     {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 143.3,
-      "best_moveset": [
-        "Frustration",
-        "Sing",
-        "Fire Blast",
-        "Solar Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Ice Punch",
-            "Fire Blast",
-            "Solar Beam"
-          ],
-          "score": 142.4
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Punch",
-            "Fire Blast"
-          ],
-          "score": 142.4
-        }
-      ],
-      "per_boss_mon": {
-        "Hitmontop_Lv42": {
-          "best_move": "Frustration",
-          "score": 103.0
-        },
-        "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
-          "score": 40.3
-        },
-        "Hitmonchan_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Onix_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Machamp_Lv46": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (stone)",
-      "tier": "C"
-    },
-    {
       "species": "Shuckle",
       "evolved": "Shuckle",
       "score": 134.5,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Encore",
         "Sludge Bomb"
       ],
@@ -4776,25 +4776,25 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
             "Encore",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Strength"
           ],
-          "score": 134.5
+          "score": 128.9
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
-            "Encore"
+            "Encore",
+            "Sludge Bomb",
+            "Headbutt"
           ],
-          "score": 134.5
+          "score": 128.9
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
@@ -4823,38 +4823,38 @@
       "evolved": "Nidorina",
       "score": 134.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Blizzard",
-        "Growl",
-        "Thunder"
+        "Iron Tail",
+        "Growl"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Blizzard",
-            "Iron Tail",
+            "Growl",
             "Thunder"
           ],
-          "score": 100.3
+          "score": 134.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Blizzard",
-            "Iron Tail"
+            "Iron Tail",
+            "Thunder"
           ],
           "score": 100.3
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 31.1
         },
         "Hitmonchan_Lv42": {
@@ -4882,18 +4882,9 @@
         "Ice Punch",
         "Solar Beam",
         "Reflect",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Ice Punch",
-            "Solar Beam",
-            "Reflect",
-            "Return"
-          ],
-          "score": 134.0
-        },
         {
           "moves": [
             "Ice Punch",
@@ -4902,15 +4893,24 @@
             "Thunder Punch"
           ],
           "score": 115.2
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Solar Beam",
+            "Light Screen",
+            "Reflect"
+          ],
+          "score": 103.0
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 31.0
         },
         "Hitmonchan_Lv42": {
@@ -4935,7 +4935,7 @@
       "evolved": "Raticate",
       "score": 133.7,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Shadow Ball",
         "Blizzard"
@@ -4943,30 +4943,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Iron Tail",
-            "Shadow Ball"
+            "Scary Face",
+            "Blizzard"
           ],
           "score": 133.7
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Strength",
             "Iron Tail",
+            "Shadow Ball",
             "Blizzard"
           ],
-          "score": 133.7
+          "score": 121.9
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 30.7
         },
         "Hitmonchan_Lv42": {
@@ -4992,7 +4992,7 @@
       "score": 132.8,
       "best_moveset": [
         "Giga Drain",
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Sunny Day"
       ],
@@ -5000,9 +5000,9 @@
         {
           "moves": [
             "Giga Drain",
-            "Frustration",
             "Return",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Attract"
           ],
           "score": 132.8
         },
@@ -5011,7 +5011,7 @@
             "Giga Drain",
             "Return",
             "Sludge Bomb",
-            "Sunny Day"
+            "Flash"
           ],
           "score": 132.8
         }
@@ -5022,7 +5022,7 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 29.8
         },
         "Hitmonchan_Lv42": {
@@ -5049,7 +5049,7 @@
       "best_moveset": [
         "Surf",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Hypnosis"
       ],
       "alt_movesets": [
@@ -5057,7 +5057,7 @@
           "moves": [
             "Surf",
             "Earthquake",
-            "Frustration",
+            "Return",
             "Ice Punch"
           ],
           "score": 123.1
@@ -5067,7 +5067,7 @@
             "Surf",
             "Hydro Pump",
             "Earthquake",
-            "Frustration"
+            "Return"
           ],
           "score": 123.1
         }
@@ -5078,7 +5078,7 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 22.6
         },
         "Hitmonchan_Lv42": {
@@ -5103,7 +5103,7 @@
       "evolved": "Sneasel",
       "score": 120.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Shadow Ball",
         "Screech"
@@ -5111,10 +5111,10 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Iron Tail",
-            "Screech"
+            "Screech",
+            "Ice Punch"
           ],
           "score": 120.9
         },
@@ -5123,18 +5123,18 @@
             "Return",
             "Iron Tail",
             "Shadow Ball",
-            "Screech"
+            "Ice Punch"
           ],
-          "score": 120.9
+          "score": 110.3
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 17.9
         },
         "Hitmonchan_Lv42": {
@@ -5159,7 +5159,7 @@
       "evolved": "Eevee",
       "score": 120.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Shadow Ball",
         "Growl"
@@ -5167,7 +5167,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Iron Tail",
             "Shadow Ball",
             "Bite"
@@ -5176,21 +5176,21 @@
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Headbutt",
             "Iron Tail",
+            "Take Down",
             "Shadow Ball"
           ],
-          "score": 112.0
+          "score": 104.8
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 17.6
         },
         "Hitmonchan_Lv42": {
@@ -5218,7 +5218,7 @@
         "Thunder",
         "Light Screen",
         "Screech",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -5226,7 +5226,7 @@
             "Thunder",
             "Light Screen",
             "Screech",
-            "Return"
+            "Headbutt"
           ],
           "score": 116.9
         },
@@ -5234,8 +5234,8 @@
           "moves": [
             "Thunder",
             "Light Screen",
-            "Frustration",
-            "Return"
+            "Return",
+            "Rain Dance"
           ],
           "score": 116.9
         }
@@ -5273,7 +5273,7 @@
       "best_moveset": [
         "Surf",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Ancient Power"
       ],
       "alt_movesets": [
@@ -5282,7 +5282,7 @@
             "Surf",
             "Earthquake",
             "Return",
-            "Ancient Power"
+            "Rain Dance"
           ],
           "score": 113.5
         },
@@ -5290,8 +5290,8 @@
           "moves": [
             "Surf",
             "Earthquake",
-            "Frustration",
-            "Return"
+            "Return",
+            "Sunny Day"
           ],
           "score": 113.5
         }
@@ -5302,7 +5302,7 @@
           "score": 103.0
         },
         "Hitmonlee_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 10.5
         },
         "Hitmonchan_Lv42": {
@@ -5318,7 +5318,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Cherrygrove City (good_rod)",
       "tier": "C"
     },
@@ -5330,14 +5330,14 @@
         "Thunder",
         "Thunder Wave",
         "Screech",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunder",
             "Thunder Wave",
-            "Screech",
+            "Thunder Shock",
             "Return"
           ],
           "score": 111.7
@@ -5346,8 +5346,8 @@
           "moves": [
             "Thunder",
             "Thunder Wave",
-            "Thunder Shock",
-            "Frustration"
+            "Screech",
+            "Tri Attack"
           ],
           "score": 111.7
         }
@@ -5379,6 +5379,62 @@
       "tier": "C"
     },
     {
+      "species": "Jigglypuff",
+      "evolved": "Jigglypuff",
+      "score": 110.4,
+      "best_moveset": [
+        "Return",
+        "Charm",
+        "Fire Blast",
+        "Solar Beam"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Ice Punch",
+            "Fire Blast",
+            "Solar Beam"
+          ],
+          "score": 81.9
+        },
+        {
+          "moves": [
+            "Return",
+            "Ice Punch",
+            "Fire Blast",
+            "Thunder Punch"
+          ],
+          "score": 81.9
+        }
+      ],
+      "per_boss_mon": {
+        "Hitmontop_Lv42": {
+          "best_move": "Return",
+          "score": 103.0
+        },
+        "Hitmonlee_Lv42": {
+          "best_move": "Return",
+          "score": 7.4
+        },
+        "Hitmonchan_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Onix_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Machamp_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "C"
+    },
+    {
       "species": "Staryu",
       "evolved": "Staryu",
       "score": 109.3,
@@ -5394,7 +5450,7 @@
             "Surf",
             "Blizzard",
             "Light Screen",
-            "Frustration"
+            "Return"
           ],
           "score": 109.3
         },
@@ -5402,7 +5458,7 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Light Screen",
+            "Thunder",
             "Return"
           ],
           "score": 109.3
@@ -5450,7 +5506,7 @@
             "Fire Blast",
             "Encore",
             "Solar Beam",
-            "Frustration"
+            "Return"
           ],
           "score": 105.8
         },
@@ -5459,9 +5515,9 @@
             "Fire Blast",
             "Encore",
             "Solar Beam",
-            "Return"
+            "Headbutt"
           ],
-          "score": 105.8
+          "score": 105.0
         }
       ],
       "per_boss_mon": {
@@ -5491,13 +5547,125 @@
       "tier": "F"
     },
     {
+      "species": "Shellder",
+      "evolved": "Shellder",
+      "score": 103.5,
+      "best_moveset": [
+        "Surf",
+        "Return",
+        "Blizzard",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Return",
+            "Aurora Beam",
+            "Leer"
+          ],
+          "score": 103.5
+        },
+        {
+          "moves": [
+            "Surf",
+            "Return",
+            "Blizzard",
+            "Rain Dance"
+          ],
+          "score": 95.6
+        }
+      ],
+      "per_boss_mon": {
+        "Hitmontop_Lv42": {
+          "best_move": "Return",
+          "score": 103.0
+        },
+        "Hitmonlee_Lv42": {
+          "best_move": "Return",
+          "score": 0.5
+        },
+        "Hitmonchan_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Onix_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Machamp_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "New Bark Town (good_rod)",
+      "tier": "F"
+    },
+    {
+      "species": "Nidoran M",
+      "evolved": "Nidorino",
+      "score": 103.0,
+      "best_moveset": [
+        "Return",
+        "Iron Tail",
+        "Blizzard",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Leer",
+            "Blizzard",
+            "Thunder"
+          ],
+          "score": 103.0
+        },
+        {
+          "moves": [
+            "Return",
+            "Iron Tail",
+            "Blizzard",
+            "Thunder"
+          ],
+          "score": 94.4
+        }
+      ],
+      "per_boss_mon": {
+        "Hitmontop_Lv42": {
+          "best_move": "Return",
+          "score": 103.0
+        },
+        "Hitmonlee_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Hitmonchan_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Onix_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Machamp_Lv46": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park",
+      "tier": "F"
+    },
+    {
       "species": "Delibird",
       "evolved": "Delibird",
       "score": 98.9,
       "best_moveset": [
         "Fly",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Rain Dance"
       ],
       "alt_movesets": [
@@ -5506,7 +5674,7 @@
             "Fly",
             "Blizzard",
             "Icy Wind",
-            "Frustration"
+            "Return"
           ],
           "score": 98.9
         },
@@ -5515,7 +5683,7 @@
             "Fly",
             "Blizzard",
             "Icy Wind",
-            "Return"
+            "Headbutt"
           ],
           "score": 98.9
         }
@@ -5547,124 +5715,12 @@
       "tier": "F"
     },
     {
-      "species": "Shellder",
-      "evolved": "Shellder",
-      "score": 95.6,
-      "best_moveset": [
-        "Surf",
-        "Frustration",
-        "Blizzard",
-        "Rain Dance"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Blizzard"
-          ],
-          "score": 95.6
-        },
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Aurora Beam"
-          ],
-          "score": 95.6
-        }
-      ],
-      "per_boss_mon": {
-        "Hitmontop_Lv42": {
-          "best_move": "Frustration",
-          "score": 95.6
-        },
-        "Hitmonlee_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Hitmonchan_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Onix_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Machamp_Lv46": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "New Bark Town (good_rod)",
-      "tier": "F"
-    },
-    {
-      "species": "Nidoran M",
-      "evolved": "Nidorino",
-      "score": 94.4,
-      "best_moveset": [
-        "Frustration",
-        "Iron Tail",
-        "Blizzard",
-        "Thunder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Iron Tail",
-            "Blizzard"
-          ],
-          "score": 94.4
-        },
-        {
-          "moves": [
-            "Return",
-            "Iron Tail",
-            "Blizzard",
-            "Thunder"
-          ],
-          "score": 94.4
-        }
-      ],
-      "per_boss_mon": {
-        "Hitmontop_Lv42": {
-          "best_move": "Frustration",
-          "score": 94.4
-        },
-        "Hitmonlee_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Hitmonchan_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Onix_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Machamp_Lv46": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park",
-      "tier": "F"
-    },
-    {
       "species": "Growlithe",
       "evolved": "Growlithe",
       "score": 93.3,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Bite"
       ],
@@ -5672,8 +5728,8 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
+            "Flame Wheel",
             "Iron Tail"
           ],
           "score": 93.3
@@ -5683,7 +5739,7 @@
             "Fire Blast",
             "Return",
             "Iron Tail",
-            "Bite"
+            "Dragon Breath"
           ],
           "score": 93.3
         }
@@ -5715,62 +5771,6 @@
       "tier": "F"
     },
     {
-      "species": "Jigglypuff",
-      "evolved": "Jigglypuff",
-      "score": 81.9,
-      "best_moveset": [
-        "Frustration",
-        "Ice Punch",
-        "Fire Blast",
-        "Solar Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Punch",
-            "Fire Blast"
-          ],
-          "score": 81.9
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Blizzard",
-            "Fire Blast"
-          ],
-          "score": 81.9
-        }
-      ],
-      "per_boss_mon": {
-        "Hitmontop_Lv42": {
-          "best_move": "Frustration",
-          "score": 81.9
-        },
-        "Hitmonlee_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Hitmonchan_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Onix_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Machamp_Lv46": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "F"
-    },
-    {
       "species": "Gastly",
       "evolved": "Haunter",
       "score": 73.5,
@@ -5786,7 +5786,7 @@
             "Thunder",
             "Hypnosis",
             "Shadow Ball",
-            "Frustration"
+            "Return"
           ],
           "score": 73.5
         },
@@ -5795,7 +5795,7 @@
             "Thunder",
             "Hypnosis",
             "Shadow Ball",
-            "Return"
+            "Thief"
           ],
           "score": 73.5
         }
@@ -5867,7 +5867,7 @@
       "score": 27.7,
       "best_moveset": [
         "Giga Drain",
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Sunny Day"
       ],
@@ -5875,25 +5875,25 @@
         {
           "moves": [
             "Giga Drain",
-            "Frustration",
             "Return",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Attract"
           ],
           "score": 27.7
         },
         {
           "moves": [
             "Solar Beam",
-            "Frustration",
             "Return",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Sunny Day"
           ],
           "score": 27.7
         }
       ],
       "per_boss_mon": {
         "Hitmontop_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 27.7
         },
         "Hitmonlee_Lv42": {
@@ -6136,41 +6136,24 @@
         "Red": 11.0
       }
     },
-    "Golem": {
-      "total": 143.5,
-      "bosses": {
-        "Karen": 13.0,
-        "Lance": 26.0,
-        "Lt. Surge": 31.0,
-        "Sabrina": 0.0,
-        "Erika": -4.5,
-        "Misty": -10.0,
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
-    "Rhyhorn": {
-      "total": 143.5,
-      "bosses": {
-        "Karen": 13.0,
-        "Lance": 26.0,
-        "Lt. Surge": 31.0,
-        "Sabrina": 0.0,
-        "Erika": -4.5,
-        "Misty": -10.0,
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
     "Geodude": {
+      "total": 143.5,
+      "bosses": {
+        "Karen": 13.0,
+        "Lance": 26.0,
+        "Lt. Surge": 31.0,
+        "Sabrina": 0.0,
+        "Erika": -4.5,
+        "Misty": -10.0,
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
+    "Golem": {
       "total": 143.5,
       "bosses": {
         "Karen": 13.0,
@@ -6222,6 +6205,23 @@
       }
     },
     "Rhydon": {
+      "total": 143.5,
+      "bosses": {
+        "Karen": 13.0,
+        "Lance": 26.0,
+        "Lt. Surge": 31.0,
+        "Sabrina": 0.0,
+        "Erika": -4.5,
+        "Misty": -10.0,
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
+    "Rhyhorn": {
       "total": 143.5,
       "bosses": {
         "Karen": 13.0,
@@ -6340,6 +6340,23 @@
         "Red": 7.0
       }
     },
+    "Gyarados": {
+      "total": 93.5,
+      "bosses": {
+        "Karen": 9.0,
+        "Lance": 6.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 0.0,
+        "Erika": 15.0,
+        "Misty": 7.5,
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
+      }
+    },
     "Magikarp": {
       "total": 93.5,
       "bosses": {
@@ -6358,23 +6375,6 @@
       }
     },
     "Mantine": {
-      "total": 93.5,
-      "bosses": {
-        "Karen": 9.0,
-        "Lance": 6.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 0.0,
-        "Erika": 15.0,
-        "Misty": 7.5,
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
-    "Gyarados": {
       "total": 93.5,
       "bosses": {
         "Karen": 9.0,
@@ -6442,7 +6442,7 @@
         "Red": 2.0
       }
     },
-    "Nidoqueen": {
+    "Nidoking": {
       "total": 86.0,
       "bosses": {
         "Karen": 9.5,
@@ -6459,7 +6459,7 @@
         "Red": 6.0
       }
     },
-    "Nidoking": {
+    "Nidoqueen": {
       "total": 86.0,
       "bosses": {
         "Karen": 9.5,
@@ -6510,23 +6510,6 @@
         "Red": 4.0
       }
     },
-    "Starmie": {
-      "total": 60.5,
-      "bosses": {
-        "Karen": 1.0,
-        "Lance": 8.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 3.5,
-        "Erika": -5.5,
-        "Misty": 5.5,
-        "Janine": 11.5,
-        "Brock": 12.5,
-        "Silver - Mt Moon": 7.5,
-        "Blaine": 14.0,
-        "Blue": 8.5,
-        "Red": 4.0
-      }
-    },
     "Slowpoke": {
       "total": 60.5,
       "bosses": {
@@ -6544,7 +6527,24 @@
         "Red": 4.0
       }
     },
-    "Tentacruel": {
+    "Starmie": {
+      "total": 60.5,
+      "bosses": {
+        "Karen": 1.0,
+        "Lance": 8.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 3.5,
+        "Erika": -5.5,
+        "Misty": 5.5,
+        "Janine": 11.5,
+        "Brock": 12.5,
+        "Silver - Mt Moon": 7.5,
+        "Blaine": 14.0,
+        "Blue": 8.5,
+        "Red": 4.0
+      }
+    },
+    "Tentacool": {
       "total": 60.0,
       "bosses": {
         "Karen": 8.0,
@@ -6561,7 +6561,7 @@
         "Red": 1.0
       }
     },
-    "Tentacool": {
+    "Tentacruel": {
       "total": 60.0,
       "bosses": {
         "Karen": 8.0,

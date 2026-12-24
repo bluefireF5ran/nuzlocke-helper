@@ -51,7 +51,7 @@
       "evolved": "Bellossom",
       "score": 206.0,
       "best_moveset": [
-        "Solar Beam",
+        "Giga Drain",
         "Sleep Powder",
         "Toxic",
         "Sludge Bomb"
@@ -59,7 +59,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Solar Beam",
+            "Giga Drain",
             "Sleep Powder",
             "Sludge Bomb",
             "Secret Power"
@@ -68,7 +68,7 @@
         },
         {
           "moves": [
-            "Solar Beam",
+            "Giga Drain",
             "Toxic",
             "Sludge Bomb",
             "Secret Power"
@@ -78,11 +78,11 @@
       ],
       "per_boss_mon": {
         "Sharpedo_Lv37": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 103.0
         },
         "Mightyena_Lv37": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 103.0
         }
       },
@@ -97,8 +97,8 @@
       "best_moveset": [
         "Needle Arm",
         "Feint Attack",
-        "Strength",
-        "Leech Seed"
+        "Leech Seed",
+        "Strength"
       ],
       "alt_movesets": [
         {
@@ -271,16 +271,16 @@
       "evolved": "Golem",
       "score": 206.0,
       "best_moveset": [
-        "Earthquake",
         "Brick Break",
+        "Earthquake",
         "Strength",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Earthquake",
             "Brick Break",
+            "Earthquake",
             "Toxic",
             "Secret Power"
           ],
@@ -288,8 +288,8 @@
         },
         {
           "moves": [
-            "Earthquake",
             "Brick Break",
+            "Earthquake",
             "Strength",
             "Rock Throw"
           ],
@@ -298,11 +298,11 @@
       ],
       "per_boss_mon": {
         "Sharpedo_Lv37": {
-          "best_move": "Earthquake",
+          "best_move": "Brick Break",
           "score": 103.0
         },
         "Mightyena_Lv37": {
-          "best_move": "Earthquake",
+          "best_move": "Brick Break",
           "score": 103.0
         }
       },
@@ -335,7 +335,7 @@
             "Sludge Bomb",
             "Spit Up",
             "Ice Beam",
-            "Shock Wave"
+            "Giga Drain"
           ],
           "score": 178.2
         }
@@ -494,9 +494,18 @@
         "Giga Drain",
         "Toxic",
         "Sludge Bomb",
-        "Secret Power"
+        "Double Team"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Giga Drain",
+            "Toxic",
+            "Sludge Bomb",
+            "Secret Power"
+          ],
+          "score": 206.0
+        },
         {
           "moves": [
             "Giga Drain",
@@ -505,15 +514,6 @@
             "Facade"
           ],
           "score": 206.0
-        },
-        {
-          "moves": [
-            "Solar Beam",
-            "Toxic",
-            "Sludge Bomb",
-            "Double Team"
-          ],
-          "score": 198.3
         }
       ],
       "per_boss_mon": {
@@ -536,7 +536,7 @@
       "score": 206.0,
       "best_moveset": [
         "Surf",
-        "Solar Beam",
+        "Giga Drain",
         "Brick Break",
         "Ice Beam"
       ],
@@ -544,7 +544,7 @@
         {
           "moves": [
             "Surf",
-            "Giga Drain",
+            "Solar Beam",
             "Brick Break",
             "Ice Beam"
           ],
@@ -553,7 +553,7 @@
         {
           "moves": [
             "Surf",
-            "Solar Beam",
+            "Giga Drain",
             "Brick Break",
             "Toxic"
           ],
@@ -562,7 +562,7 @@
       ],
       "per_boss_mon": {
         "Sharpedo_Lv37": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 103.0
         },
         "Mightyena_Lv37": {
@@ -795,6 +795,50 @@
       "tier": "S"
     },
     {
+      "species": "Marill",
+      "evolved": "Azumarill",
+      "score": 206.0,
+      "best_moveset": [
+        "Surf",
+        "Brick Break",
+        "Ice Beam",
+        "Charm"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Brick Break",
+            "Ice Beam",
+            "Toxic"
+          ],
+          "score": 179.7
+        },
+        {
+          "moves": [
+            "Surf",
+            "Brick Break",
+            "Ice Beam",
+            "Strength"
+          ],
+          "score": 154.5
+        }
+      ],
+      "per_boss_mon": {
+        "Sharpedo_Lv37": {
+          "best_move": "Brick Break",
+          "score": 103.0
+        },
+        "Mightyena_Lv37": {
+          "best_move": "Surf",
+          "score": 103.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 104",
+      "tier": "S"
+    },
+    {
       "species": "Miltank",
       "evolved": "Miltank",
       "score": 206.0,
@@ -887,16 +931,16 @@
       "evolved": "Swampert",
       "score": 206.0,
       "best_moveset": [
-        "Earthquake",
         "Brick Break",
+        "Earthquake",
         "Surf",
         "Strength"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Earthquake",
             "Brick Break",
+            "Earthquake",
             "Surf",
             "Toxic"
           ],
@@ -904,8 +948,8 @@
         },
         {
           "moves": [
-            "Earthquake",
             "Brick Break",
+            "Earthquake",
             "Surf",
             "Ice Beam"
           ],
@@ -914,7 +958,7 @@
       ],
       "per_boss_mon": {
         "Sharpedo_Lv37": {
-          "best_move": "Earthquake",
+          "best_move": "Brick Break",
           "score": 103.0
         },
         "Mightyena_Lv37": {
@@ -1020,26 +1064,26 @@
       "score": 206.0,
       "best_moveset": [
         "Earthquake",
-        "Strength",
         "Light Screen",
-        "Reflect"
+        "Reflect",
+        "Strength"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
-            "Strength",
             "Light Screen",
-            "Solar Beam"
+            "Strength",
+            "Giga Drain"
           ],
           "score": 206.0
         },
         {
           "moves": [
             "Earthquake",
-            "Strength",
             "Light Screen",
-            "Giga Drain"
+            "Strength",
+            "Solar Beam"
           ],
           "score": 206.0
         }
@@ -1154,7 +1198,7 @@
         "Thunderbolt",
         "Brick Break",
         "Thunder Wave",
-        "Strength"
+        "Light Screen"
       ],
       "alt_movesets": [
         {
@@ -1327,16 +1371,16 @@
       "evolved": "Sandslash",
       "score": 206.0,
       "best_moveset": [
-        "Earthquake",
         "Brick Break",
+        "Earthquake",
         "Strength",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Earthquake",
             "Brick Break",
+            "Earthquake",
             "Toxic",
             "Secret Power"
           ],
@@ -1344,8 +1388,8 @@
         },
         {
           "moves": [
-            "Earthquake",
             "Brick Break",
+            "Earthquake",
             "Toxic",
             "Slash"
           ],
@@ -1372,7 +1416,7 @@
       "score": 206.0,
       "best_moveset": [
         "Brick Break",
-        "Solar Beam",
+        "Giga Drain",
         "Feint Attack",
         "Strength"
       ],
@@ -1380,7 +1424,7 @@
         {
           "moves": [
             "Brick Break",
-            "Giga Drain",
+            "Solar Beam",
             "Feint Attack",
             "Strength"
           ],
@@ -1389,7 +1433,7 @@
         {
           "moves": [
             "Brick Break",
-            "Solar Beam",
+            "Giga Drain",
             "Feint Attack",
             "Toxic"
           ],
@@ -1418,7 +1462,7 @@
         "Sky Uppercut",
         "Bulk Up",
         "Sludge Bomb",
-        "Strength"
+        "Leech Seed"
       ],
       "alt_movesets": [
         {
@@ -1514,7 +1558,7 @@
             "Brick Break",
             "Strength",
             "Earthquake",
-            "Encore"
+            "Bulk Up"
           ],
           "score": 206.0
         },
@@ -1523,7 +1567,7 @@
             "Brick Break",
             "Strength",
             "Earthquake",
-            "Yawn"
+            "Encore"
           ],
           "score": 206.0
         }
@@ -1767,7 +1811,7 @@
       "evolved": "Vileplume",
       "score": 206.0,
       "best_moveset": [
-        "Solar Beam",
+        "Giga Drain",
         "Sludge Bomb",
         "Sleep Powder",
         "Toxic"
@@ -1775,7 +1819,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Solar Beam",
+            "Giga Drain",
             "Sludge Bomb",
             "Sleep Powder",
             "Secret Power"
@@ -1784,7 +1828,7 @@
         },
         {
           "moves": [
-            "Solar Beam",
+            "Giga Drain",
             "Sludge Bomb",
             "Toxic",
             "Secret Power"
@@ -1794,11 +1838,11 @@
       ],
       "per_boss_mon": {
         "Sharpedo_Lv37": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 103.0
         },
         "Mightyena_Lv37": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 103.0
         }
       },
@@ -1907,19 +1951,19 @@
       "alt_movesets": [
         {
           "moves": [
-            "Solar Beam",
-            "Light Screen",
+            "Giga Drain",
             "Toxic",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Secret Power"
           ],
-          "score": 199.6
+          "score": 203.1
         },
         {
           "moves": [
             "Solar Beam",
+            "Light Screen",
             "Toxic",
-            "Sludge Bomb",
-            "Secret Power"
+            "Sludge Bomb"
           ],
           "score": 199.6
         }
@@ -2027,50 +2071,6 @@
       "tier": "S"
     },
     {
-      "species": "Marill",
-      "evolved": "Azumarill",
-      "score": 179.7,
-      "best_moveset": [
-        "Surf",
-        "Brick Break",
-        "Ice Beam",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Brick Break",
-            "Ice Beam",
-            "Strength"
-          ],
-          "score": 154.5
-        },
-        {
-          "moves": [
-            "Surf",
-            "Brick Break",
-            "Ice Beam",
-            "Secret Power"
-          ],
-          "score": 154.5
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Brick Break",
-          "score": 103.0
-        },
-        "Mightyena_Lv37": {
-          "best_move": "Surf",
-          "score": 76.7
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 104",
-      "tier": "A"
-    },
-    {
       "species": "Illumise",
       "evolved": "Illumise",
       "score": 179.6,
@@ -2078,7 +2078,7 @@
         "Thunderbolt",
         "Brick Break",
         "Encore",
-        "Solar Beam"
+        "Giga Drain"
       ],
       "alt_movesets": [
         {
@@ -2086,7 +2086,7 @@
             "Thunderbolt",
             "Brick Break",
             "Encore",
-            "Giga Drain"
+            "Solar Beam"
           ],
           "score": 179.6
         },
@@ -2136,12 +2136,12 @@
         },
         {
           "moves": [
-            "Solar Beam",
+            "Giga Drain",
             "Sludge Bomb",
             "Sleep Powder",
             "Toxic"
           ],
-          "score": 172.2
+          "score": 173.7
         }
       ],
       "per_boss_mon": {
@@ -2526,7 +2526,7 @@
             "Silver Wind",
             "Sludge Bomb",
             "Psychic",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 138.1
         },
@@ -2535,7 +2535,7 @@
             "Silver Wind",
             "Sludge Bomb",
             "Psychic",
-            "Giga Drain"
+            "Solar Beam"
           ],
           "score": 138.1
         }
@@ -2550,7 +2550,7 @@
           "score": 52.7
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Petalburg Woods",
       "tier": "A"
     },
@@ -2559,16 +2559,16 @@
       "evolved": "Graveler",
       "score": 152.4,
       "best_moveset": [
-        "Earthquake",
         "Brick Break",
+        "Earthquake",
         "Strength",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Earthquake",
             "Brick Break",
+            "Earthquake",
             "Toxic",
             "Secret Power"
           ],
@@ -2576,8 +2576,8 @@
         },
         {
           "moves": [
-            "Earthquake",
             "Brick Break",
+            "Earthquake",
             "Toxic",
             "Rock Throw"
           ],
@@ -2623,7 +2623,7 @@
             "Sludge Bomb",
             "Toxic",
             "Secret Power",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 152.2
         }
@@ -2913,7 +2913,7 @@
       "best_moveset": [
         "Silver Wind",
         "Psychic",
-        "Solar Beam",
+        "Giga Drain",
         "Toxic"
       ],
       "alt_movesets": [
@@ -2921,7 +2921,7 @@
           "moves": [
             "Silver Wind",
             "Psychic",
-            "Giga Drain",
+            "Solar Beam",
             "Toxic"
           ],
           "score": 120.5
@@ -2930,7 +2930,7 @@
           "moves": [
             "Silver Wind",
             "Psychic",
-            "Solar Beam",
+            "Giga Drain",
             "Stun Spore"
           ],
           "score": 119.8
@@ -2956,7 +2956,7 @@
       "score": 118.1,
       "best_moveset": [
         "Brick Break",
-        "Solar Beam",
+        "Giga Drain",
         "Strength",
         "Toxic"
       ],
@@ -2964,7 +2964,7 @@
         {
           "moves": [
             "Brick Break",
-            "Giga Drain",
+            "Solar Beam",
             "Strength",
             "Toxic"
           ],
@@ -2973,7 +2973,7 @@
         {
           "moves": [
             "Brick Break",
-            "Solar Beam",
+            "Giga Drain",
             "Strength",
             "Feint Attack"
           ],
@@ -3009,19 +3009,19 @@
           "moves": [
             "Surf",
             "Giga Drain",
-            "Brick Break",
+            "Toxic",
             "Ice Beam"
           ],
-          "score": 113.5
+          "score": 117.9
         },
         {
           "moves": [
             "Surf",
-            "Solar Beam",
+            "Giga Drain",
             "Brick Break",
-            "Toxic"
+            "Ice Beam"
           ],
-          "score": 112.5
+          "score": 113.5
         }
       ],
       "per_boss_mon": {
@@ -3264,7 +3264,7 @@
       "score": 103.0,
       "best_moveset": [
         "Brick Break",
-        "Solar Beam",
+        "Giga Drain",
         "Light Screen",
         "Reflect"
       ],
@@ -3272,7 +3272,7 @@
         {
           "moves": [
             "Brick Break",
-            "Giga Drain",
+            "Solar Beam",
             "Light Screen",
             "Reflect"
           ],
@@ -3281,7 +3281,7 @@
         {
           "moves": [
             "Brick Break",
-            "Solar Beam",
+            "Giga Drain",
             "Light Screen",
             "Toxic"
           ],
@@ -3326,8 +3326,8 @@
           "moves": [
             "Brick Break",
             "Strength",
-            "Flamethrower",
-            "Ice Beam"
+            "Overheat",
+            "Earthquake"
           ],
           "score": 102.9
         }
@@ -3353,19 +3353,10 @@
       "best_moveset": [
         "Psychic",
         "Calm Mind",
-        "Solar Beam",
+        "Giga Drain",
         "Light Screen"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Calm Mind",
-            "Solar Beam",
-            "Aerial Ace"
-          ],
-          "score": 103.0
-        },
         {
           "moves": [
             "Psychic",
@@ -3374,11 +3365,20 @@
             "Aerial Ace"
           ],
           "score": 103.0
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Calm Mind",
+            "Solar Beam",
+            "Aerial Ace"
+          ],
+          "score": 103.0
         }
       ],
       "per_boss_mon": {
         "Sharpedo_Lv37": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 103.0
         },
         "Mightyena_Lv37": {
@@ -3432,6 +3432,50 @@
       },
       "variants_tested": 5,
       "first_route": "Route 116",
+      "tier": "B"
+    },
+    {
+      "species": "Pikachu",
+      "evolved": "Pikachu",
+      "score": 103.0,
+      "best_moveset": [
+        "Thunderbolt",
+        "Brick Break",
+        "Thunder Wave",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Brick Break",
+            "Thunder Wave"
+          ],
+          "score": 101.1
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Thunder",
+            "Brick Break",
+            "Toxic"
+          ],
+          "score": 92.4
+        }
+      ],
+      "per_boss_mon": {
+        "Sharpedo_Lv37": {
+          "best_move": "Thunderbolt",
+          "score": 103.0
+        },
+        "Mightyena_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
       "tier": "B"
     },
     {
@@ -3758,7 +3802,7 @@
             "Earthquake",
             "Strength",
             "Toxic",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 103.0
         },
@@ -3767,7 +3811,7 @@
             "Earthquake",
             "Strength",
             "Toxic",
-            "Giga Drain"
+            "Solar Beam"
           ],
           "score": 103.0
         }
@@ -3784,50 +3828,6 @@
       },
       "variants_tested": 5,
       "first_route": "Route 111",
-      "tier": "B"
-    },
-    {
-      "species": "Pikachu",
-      "evolved": "Pikachu",
-      "score": 101.1,
-      "best_moveset": [
-        "Thunderbolt",
-        "Brick Break",
-        "Thunder Wave",
-        "Strength"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Brick Break",
-            "Thunder Wave"
-          ],
-          "score": 101.1
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Thunder",
-            "Brick Break",
-            "Toxic"
-          ],
-          "score": 92.4
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Thunderbolt",
-          "score": 101.1
-        },
-        "Mightyena_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
       "tier": "B"
     },
     {
@@ -4139,6 +4139,50 @@
       "tier": "C"
     },
     {
+      "species": "Sunkern",
+      "evolved": "Sunkern",
+      "score": 52.1,
+      "best_moveset": [
+        "Giga Drain",
+        "Sludge Bomb",
+        "Light Screen",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 38.0
+        },
+        {
+          "moves": [
+            "Solar Beam",
+            "Sludge Bomb",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 36.3
+        }
+      ],
+      "per_boss_mon": {
+        "Sharpedo_Lv37": {
+          "best_move": "Giga Drain",
+          "score": 52.1
+        },
+        "Mightyena_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "C"
+    },
+    {
       "species": "Spoink",
       "evolved": "Grumpig",
       "score": 51.8,
@@ -4171,50 +4215,6 @@
       },
       "variants_tested": 5,
       "first_route": "Jagged Pass",
-      "tier": "C"
-    },
-    {
-      "species": "Sunkern",
-      "evolved": "Sunkern",
-      "score": 49.9,
-      "best_moveset": [
-        "Solar Beam",
-        "Sludge Bomb",
-        "Light Screen",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Toxic",
-            "Secret Power"
-          ],
-          "score": 38.0
-        },
-        {
-          "moves": [
-            "Solar Beam",
-            "Sludge Bomb",
-            "Toxic",
-            "Secret Power"
-          ],
-          "score": 36.3
-        }
-      ],
-      "per_boss_mon": {
-        "Sharpedo_Lv37": {
-          "best_move": "Solar Beam",
-          "score": 49.9
-        },
-        "Mightyena_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
       "tier": "C"
     },
     {
@@ -4460,7 +4460,7 @@
     }
   ],
   "future_values": {
-    "Magneton": {
+    "Magnemite": {
       "total": 112.5,
       "bosses": {
         "Archie": 14.0,
@@ -4474,7 +4474,7 @@
         "Steven": 19.0
       }
     },
-    "Magnemite": {
+    "Magneton": {
       "total": 112.5,
       "bosses": {
         "Archie": 14.0,
@@ -4516,34 +4516,6 @@
         "Steven": 15.5
       }
     },
-    "Seedot": {
-      "total": 80.0,
-      "bosses": {
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
-    "Shiftry": {
-      "total": 80.0,
-      "bosses": {
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
     "Cacnea": {
       "total": 80.0,
       "bosses": {
@@ -4559,6 +4531,34 @@
       }
     },
     "Nuzleaf": {
+      "total": 80.0,
+      "bosses": {
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Seedot": {
+      "total": 80.0,
+      "bosses": {
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Shiftry": {
       "total": 80.0,
       "bosses": {
         "Archie": 4.5,
@@ -4642,20 +4642,6 @@
         "Steven": 10.5
       }
     },
-    "Ludicolo": {
-      "total": 48.5,
-      "bosses": {
-        "Archie": 2.0,
-        "Juan": 18.5,
-        "Wally - Victory Road": -5.0,
-        "Sidney": 2.0,
-        "Phoebe": 0.0,
-        "Glacia": 14.0,
-        "Drake": -6.5,
-        "Wallace": 14.0,
-        "Steven": 9.5
-      }
-    },
     "Lombre": {
       "total": 48.5,
       "bosses": {
@@ -4671,6 +4657,20 @@
       }
     },
     "Lotad": {
+      "total": 48.5,
+      "bosses": {
+        "Archie": 2.0,
+        "Juan": 18.5,
+        "Wally - Victory Road": -5.0,
+        "Sidney": 2.0,
+        "Phoebe": 0.0,
+        "Glacia": 14.0,
+        "Drake": -6.5,
+        "Wallace": 14.0,
+        "Steven": 9.5
+      }
+    },
+    "Ludicolo": {
       "total": 48.5,
       "bosses": {
         "Archie": 2.0,
@@ -4726,20 +4726,6 @@
         "Steven": 6.0
       }
     },
-    "Vileplume": {
-      "total": 39.0,
-      "bosses": {
-        "Archie": 3.0,
-        "Juan": 15.5,
-        "Wally - Victory Road": -4.0,
-        "Sidney": 12.0,
-        "Phoebe": 0.0,
-        "Glacia": 3.0,
-        "Drake": -4.0,
-        "Wallace": 19.0,
-        "Steven": -5.5
-      }
-    },
     "Gloom": {
       "total": 39.0,
       "bosses": {
@@ -4768,6 +4754,20 @@
         "Steven": -5.5
       }
     },
+    "Vileplume": {
+      "total": 39.0,
+      "bosses": {
+        "Archie": 3.0,
+        "Juan": 15.5,
+        "Wally - Victory Road": -4.0,
+        "Sidney": 12.0,
+        "Phoebe": 0.0,
+        "Glacia": 3.0,
+        "Drake": -4.0,
+        "Wallace": 19.0,
+        "Steven": -5.5
+      }
+    },
     "Electrike": {
       "total": 36.5,
       "bosses": {
@@ -4782,35 +4782,7 @@
         "Steven": 2.5
       }
     },
-    "Plusle": {
-      "total": 36.5,
-      "bosses": {
-        "Archie": 8.5,
-        "Juan": 5.0,
-        "Wally - Victory Road": 1.0,
-        "Sidney": 1.0,
-        "Phoebe": 0.0,
-        "Glacia": 10.5,
-        "Drake": -2.5,
-        "Wallace": 10.5,
-        "Steven": 2.5
-      }
-    },
-    "Mareep": {
-      "total": 36.5,
-      "bosses": {
-        "Archie": 8.5,
-        "Juan": 5.0,
-        "Wally - Victory Road": 1.0,
-        "Sidney": 1.0,
-        "Phoebe": 0.0,
-        "Glacia": 10.5,
-        "Drake": -2.5,
-        "Wallace": 10.5,
-        "Steven": 2.5
-      }
-    },
-    "Raichu": {
+    "Electrode": {
       "total": 36.5,
       "bosses": {
         "Archie": 8.5,
@@ -4825,6 +4797,20 @@
       }
     },
     "Manectric": {
+      "total": 36.5,
+      "bosses": {
+        "Archie": 8.5,
+        "Juan": 5.0,
+        "Wally - Victory Road": 1.0,
+        "Sidney": 1.0,
+        "Phoebe": 0.0,
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
+      }
+    },
+    "Mareep": {
       "total": 36.5,
       "bosses": {
         "Archie": 8.5,
@@ -4866,7 +4852,21 @@
         "Steven": 2.5
       }
     },
-    "Voltorb": {
+    "Plusle": {
+      "total": 36.5,
+      "bosses": {
+        "Archie": 8.5,
+        "Juan": 5.0,
+        "Wally - Victory Road": 1.0,
+        "Sidney": 1.0,
+        "Phoebe": 0.0,
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
+      }
+    },
+    "Raichu": {
       "total": 36.5,
       "bosses": {
         "Archie": 8.5,

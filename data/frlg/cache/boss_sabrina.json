@@ -10,18 +10,9 @@
         "Encore",
         "Flamethrower",
         "Psychic",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Flamethrower",
-            "Psychic",
-            "Frustration"
-          ],
-          "score": 333.2
-        },
         {
           "moves": [
             "Shadow Ball",
@@ -30,15 +21,24 @@
             "Return"
           ],
           "score": 333.2
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Flamethrower",
+            "Psychic",
+            "Strength"
+          ],
+          "score": 333.2
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -46,7 +46,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 100.0
         }
       },
@@ -61,7 +61,7 @@
       "best_moveset": [
         "Shadow Ball",
         "Psychic",
-        "Frustration",
+        "Return",
         "Thief"
       ],
       "alt_movesets": [
@@ -69,8 +69,8 @@
           "moves": [
             "Shadow Ball",
             "Psychic",
-            "Thief",
-            "Return"
+            "Return",
+            "Light Screen"
           ],
           "score": 355.0
         },
@@ -78,8 +78,8 @@
           "moves": [
             "Shadow Ball",
             "Psychic",
-            "Frustration",
-            "Light Screen"
+            "Return",
+            "Reflect"
           ],
           "score": 355.0
         }
@@ -113,19 +113,10 @@
       "best_moveset": [
         "Psychic",
         "Thief",
-        "Solar Beam",
-        "Light Screen"
+        "Giga Drain",
+        "Leech Seed"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Psychic",
-            "Thief",
-            "Solar Beam",
-            "Leech Seed"
-          ],
-          "score": 355.0
-        },
         {
           "moves": [
             "Psychic",
@@ -134,15 +125,24 @@
             "Light Screen"
           ],
           "score": 355.0
+        },
+        {
+          "moves": [
+            "Psychic",
+            "Thief",
+            "Solar Beam",
+            "Leech Seed"
+          ],
+          "score": 355.0
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -150,7 +150,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 100.0
         }
       },
@@ -166,7 +166,7 @@
         "Shadow Ball",
         "Flamethrower",
         "Bite",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -174,7 +174,7 @@
             "Shadow Ball",
             "Flamethrower",
             "Bite",
-            "Return"
+            "Toxic"
           ],
           "score": 355.0
         },
@@ -183,7 +183,7 @@
             "Shadow Ball",
             "Flamethrower",
             "Bite",
-            "Toxic"
+            "Secret Power"
           ],
           "score": 355.0
         }
@@ -206,7 +206,7 @@
           "score": 100.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Celadon Mansion (stone)",
       "tier": "S"
     },
@@ -215,7 +215,7 @@
       "evolved": "Gyarados",
       "score": 355.0,
       "best_moveset": [
-        "Thrash",
+        "Return",
         "Toxic",
         "Bite",
         "Flamethrower"
@@ -223,7 +223,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Thrash",
             "Toxic",
             "Bite",
             "Flamethrower"
@@ -235,26 +235,26 @@
             "Return",
             "Toxic",
             "Bite",
-            "Flamethrower"
+            "Surf"
           ],
           "score": 355.0
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Thrash",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Thrash",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Thrash",
+          "best_move": "Return",
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Thrash",
+          "best_move": "Return",
           "score": 100.0
         }
       },
@@ -320,25 +320,25 @@
       "score": 355.0,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Aerial Ace",
-        "Toxic"
+        "Brick Break"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Aerial Ace"
+            "Aerial Ace",
+            "Toxic"
           ],
           "score": 355.0
         },
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
+            "Brick Break",
             "Toxic"
           ],
           "score": 355.0
@@ -354,7 +354,7 @@
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 101.0
         },
         "Alakazam_Lv43": {
@@ -475,7 +475,7 @@
       "evolved": "Parasect",
       "score": 355.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Spore",
         "Aerial Ace",
         "Leech Life"
@@ -486,35 +486,35 @@
             "Return",
             "Spore",
             "Aerial Ace",
-            "Leech Life"
+            "Thief"
           ],
           "score": 355.0
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Spore",
-            "Aerial Ace"
+            "Aerial Ace",
+            "Leech Life",
+            "Secret Power"
           ],
-          "score": 355.0
+          "score": 260.7
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 100.0
         }
       },
@@ -580,7 +580,7 @@
       "score": 355.0,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Flamethrower",
         "Yawn"
       ],
@@ -588,18 +588,18 @@
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Flamethrower"
+            "Flamethrower",
+            "Brick Break"
           ],
           "score": 355.0
         },
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Yawn"
+            "Yawn",
+            "Brick Break"
           ],
           "score": 355.0
         }
@@ -614,7 +614,7 @@
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 101.0
         },
         "Alakazam_Lv43": {
@@ -738,7 +738,7 @@
         "Ice Beam",
         "Surf",
         "Psychic",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -746,9 +746,9 @@
             "Ice Beam",
             "Surf",
             "Psychic",
-            "Return"
+            "Toxic"
           ],
-          "score": 336.3
+          "score": 313.3
         },
         {
           "moves": [
@@ -762,11 +762,11 @@
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -774,7 +774,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 81.3
         }
       },
@@ -789,7 +789,7 @@
       "best_moveset": [
         "Wing Attack",
         "Swords Dance",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -797,28 +797,28 @@
           "moves": [
             "Wing Attack",
             "Swords Dance",
-            "Frustration",
-            "Return"
+            "Return",
+            "Steel Wing"
           ],
           "score": 326.2
         },
         {
           "moves": [
             "Wing Attack",
-            "Swords Dance",
-            "Frustration",
+            "Return",
+            "Toxic",
             "Steel Wing"
           ],
-          "score": 326.2
+          "score": 298.6
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -826,7 +826,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 79.2
         }
       },
@@ -841,36 +841,36 @@
       "best_moveset": [
         "Flamethrower",
         "Bite",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Flamethrower",
-            "Bite",
+            "Toxic",
             "Return",
-            "Toxic"
+            "Aerial Ace"
           ],
           "score": 331.2
         },
         {
           "moves": [
             "Flamethrower",
-            "Toxic",
-            "Frustration",
+            "Bite",
+            "Return",
             "Aerial Ace"
           ],
-          "score": 331.2
+          "score": 317.3
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -878,7 +878,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.2
         }
       },
@@ -893,7 +893,7 @@
       "best_moveset": [
         "Earthquake",
         "Rock Throw",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -901,7 +901,7 @@
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Return",
+            "Strength",
             "Toxic"
           ],
           "score": 327.6
@@ -909,11 +909,11 @@
         {
           "moves": [
             "Earthquake",
-            "Rock Throw",
-            "Frustration",
+            "Toxic",
+            "Return",
             "Brick Break"
           ],
-          "score": 318.0
+          "score": 327.6
         }
       ],
       "per_boss_mon": {
@@ -934,123 +934,19 @@
           "score": 72.6
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Mt. Moon (trade)",
       "tier": "S"
     },
     {
-      "species": "Tauros",
-      "evolved": "Tauros",
-      "score": 323.6,
-      "best_moveset": [
-        "Frustration",
-        "Toxic",
-        "Iron Tail",
-        "Flamethrower"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Toxic",
-            "Iron Tail"
-          ],
-          "score": 323.6
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Toxic",
-            "Flamethrower"
-          ],
-          "score": 323.6
-        }
-      ],
-      "per_boss_mon": {
-        "Kadabra_Lv38": {
-          "best_move": "Frustration",
-          "score": 78.0
-        },
-        "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
-          "score": 76.0
-        },
-        "Venomoth_Lv38": {
-          "best_move": "Frustration",
-          "score": 101.0
-        },
-        "Alakazam_Lv43": {
-          "best_move": "Frustration",
-          "score": 68.6
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
-      "tier": "S"
-    },
-    {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 319.4,
-      "best_moveset": [
-        "Light Screen",
-        "Flamethrower",
-        "Frustration",
-        "Psychic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Flamethrower",
-            "Frustration",
-            "Psychic"
-          ],
-          "score": 290.5
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Flamethrower",
-            "Return",
-            "Psychic"
-          ],
-          "score": 290.5
-        }
-      ],
-      "per_boss_mon": {
-        "Kadabra_Lv38": {
-          "best_move": "Frustration",
-          "score": 78.0
-        },
-        "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
-          "score": 76.0
-        },
-        "Venomoth_Lv38": {
-          "best_move": "Flamethrower",
-          "score": 101.0
-        },
-        "Alakazam_Lv43": {
-          "best_move": "Frustration",
-          "score": 64.4
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 3 (stone)",
-      "tier": "A"
-    },
-    {
       "species": "Seel",
       "evolved": "Dewgong",
-      "score": 312.7,
+      "score": 325.8,
       "best_moveset": [
         "Signal Beam",
         "Ice Beam",
         "Surf",
-        "Frustration"
+        "Toxic"
       ],
       "alt_movesets": [
         {
@@ -1058,7 +954,7 @@
             "Signal Beam",
             "Ice Beam",
             "Surf",
-            "Thief"
+            "Return"
           ],
           "score": 312.7
         },
@@ -1067,7 +963,7 @@
             "Signal Beam",
             "Ice Beam",
             "Surf",
-            "Return"
+            "Thief"
           ],
           "score": 312.7
         }
@@ -1087,11 +983,115 @@
         },
         "Alakazam_Lv43": {
           "best_move": "Signal Beam",
-          "score": 57.7
+          "score": 70.8
         }
       },
       "variants_tested": 6,
       "first_route": "Seafoam Islands",
+      "tier": "S"
+    },
+    {
+      "species": "Tauros",
+      "evolved": "Tauros",
+      "score": 323.6,
+      "best_moveset": [
+        "Return",
+        "Toxic",
+        "Iron Tail",
+        "Flamethrower"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Hyper Beam",
+            "Toxic",
+            "Iron Tail"
+          ],
+          "score": 323.6
+        },
+        {
+          "moves": [
+            "Return",
+            "Toxic",
+            "Iron Tail",
+            "Rock Tomb"
+          ],
+          "score": 323.6
+        }
+      ],
+      "per_boss_mon": {
+        "Kadabra_Lv38": {
+          "best_move": "Return",
+          "score": 78.0
+        },
+        "Mr. Mime_Lv37": {
+          "best_move": "Return",
+          "score": 76.0
+        },
+        "Venomoth_Lv38": {
+          "best_move": "Return",
+          "score": 101.0
+        },
+        "Alakazam_Lv43": {
+          "best_move": "Return",
+          "score": 68.6
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
+      "tier": "S"
+    },
+    {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 319.4,
+      "best_moveset": [
+        "Light Screen",
+        "Flamethrower",
+        "Return",
+        "Psychic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Flamethrower",
+            "Return",
+            "Psychic"
+          ],
+          "score": 290.5
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Flamethrower",
+            "Psychic",
+            "Strength"
+          ],
+          "score": 290.5
+        }
+      ],
+      "per_boss_mon": {
+        "Kadabra_Lv38": {
+          "best_move": "Return",
+          "score": 78.0
+        },
+        "Mr. Mime_Lv37": {
+          "best_move": "Return",
+          "score": 76.0
+        },
+        "Venomoth_Lv38": {
+          "best_move": "Flamethrower",
+          "score": 101.0
+        },
+        "Alakazam_Lv43": {
+          "best_move": "Return",
+          "score": 64.4
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 3 (stone)",
       "tier": "A"
     },
     {
@@ -1100,37 +1100,37 @@
       "score": 306.8,
       "best_moveset": [
         "Drill Peck",
-        "Frustration",
+        "Return",
         "Toxic",
         "Pursuit"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Drill Peck",
             "Return",
-            "Aerial Ace",
-            "Peck"
+            "Hyper Beam",
+            "Toxic"
           ],
-          "score": 287.5
+          "score": 306.8
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Fly",
-            "Peck"
+            "Aerial Ace",
+            "Peck",
+            "Toxic"
           ],
-          "score": 287.5
+          "score": 292.3
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -1138,7 +1138,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 51.8
         }
       },
@@ -1171,7 +1171,7 @@
             "Bite",
             "Thunderbolt",
             "Shadow Ball",
-            "Frustration"
+            "Return"
           ],
           "score": 295.8
         }
@@ -1203,7 +1203,7 @@
       "evolved": "Pidgeot",
       "score": 302.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Thief",
         "Toxic"
@@ -1211,18 +1211,18 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
+            "Fly",
             "Toxic"
           ],
           "score": 302.6
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Aerial Ace",
+            "Thief",
             "Toxic"
           ],
           "score": 295.1
@@ -1230,11 +1230,11 @@
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -1242,7 +1242,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 47.6
         }
       },
@@ -1258,18 +1258,9 @@
         "Toxic",
         "Surf",
         "Ice Beam",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Bite",
-            "Surf",
-            "Ice Beam",
-            "Frustration"
-          ],
-          "score": 291.1
-        },
         {
           "moves": [
             "Bite",
@@ -1278,15 +1269,24 @@
             "Return"
           ],
           "score": 291.1
+        },
+        {
+          "moves": [
+            "Bite",
+            "Surf",
+            "Ice Beam",
+            "Strength"
+          ],
+          "score": 270.3
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -1294,7 +1294,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 46.6
         }
       },
@@ -1309,7 +1309,7 @@
       "best_moveset": [
         "Ancient Power",
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -1317,7 +1317,7 @@
           "moves": [
             "Ancient Power",
             "Wing Attack",
-            "Frustration",
+            "Return",
             "Bite"
           ],
           "score": 291.1
@@ -1327,18 +1327,18 @@
             "Ancient Power",
             "Wing Attack",
             "Return",
-            "Bite"
+            "Flamethrower"
           ],
           "score": 291.1
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -1346,11 +1346,11 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 44.6
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Cinnabar Lab (Old Amber) (gift)",
       "tier": "A"
     },
@@ -1360,7 +1360,7 @@
       "score": 298.7,
       "best_moveset": [
         "Flamethrower",
-        "Frustration",
+        "Return",
         "Toxic",
         "Will-O-Wisp"
       ],
@@ -1368,7 +1368,7 @@
         {
           "moves": [
             "Flamethrower",
-            "Frustration",
+            "Return",
             "Toxic",
             "Iron Tail"
           ],
@@ -1378,19 +1378,19 @@
           "moves": [
             "Flamethrower",
             "Return",
-            "Toxic",
+            "Will-O-Wisp",
             "Iron Tail"
           ],
-          "score": 294.1
+          "score": 289.4
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -1398,7 +1398,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 43.7
         }
       },
@@ -1414,7 +1414,7 @@
         "Flamethrower",
         "Wing Attack",
         "Toxic",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1438,7 +1438,7 @@
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
@@ -1450,7 +1450,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 41.0
         }
       },
@@ -1464,7 +1464,7 @@
       "score": 286.9,
       "best_moveset": [
         "Drill Peck",
-        "Frustration",
+        "Return",
         "Toxic",
         "Pursuit"
       ],
@@ -1472,9 +1472,9 @@
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
             "Return",
-            "Toxic"
+            "Toxic",
+            "Thief"
           ],
           "score": 286.9
         },
@@ -1482,19 +1482,19 @@
           "moves": [
             "Drill Peck",
             "Return",
-            "Toxic",
-            "Pursuit"
+            "Hyper Beam",
+            "Toxic"
           ],
           "score": 286.9
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -1502,7 +1502,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 31.9
         }
       },
@@ -1517,7 +1517,7 @@
       "best_moveset": [
         "Thunderbolt",
         "Psychic",
-        "Frustration",
+        "Return",
         "Light Screen"
       ],
       "alt_movesets": [
@@ -1526,7 +1526,7 @@
             "Thunderbolt",
             "Psychic",
             "Thief",
-            "Frustration"
+            "Return"
           ],
           "score": 263.5
         },
@@ -1535,18 +1535,18 @@
             "Thunderbolt",
             "Psychic",
             "Thief",
-            "Return"
+            "Light Screen"
           ],
-          "score": 263.5
+          "score": 259.9
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -1554,7 +1554,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 30.4
         }
       },
@@ -1567,46 +1567,46 @@
       "evolved": "Pinsir",
       "score": 282.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Bulk Up",
-        "Toxic",
-        "Brick Break"
+        "Brick Break",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Return",
             "Bulk Up",
-            "Toxic",
-            "Brick Break"
+            "Brick Break",
+            "Rock Tomb"
           ],
-          "score": 282.9
+          "score": 279.6
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Bulk Up",
-            "Brick Break"
+            "Brick Break",
+            "Toxic",
+            "Rock Tomb"
           ],
-          "score": 279.6
+          "score": 274.7
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 27.9
         }
       },
@@ -1672,7 +1672,7 @@
       "score": 278.7,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Flamethrower",
         "Screech"
       ],
@@ -1680,7 +1680,7 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Flamethrower",
             "Toxic"
           ],
@@ -1689,8 +1689,8 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Return",
             "Flamethrower",
+            "Strength",
             "Toxic"
           ],
           "score": 268.9
@@ -1777,7 +1777,7 @@
       "best_moveset": [
         "Toxic",
         "Flamethrower",
-        "Frustration",
+        "Return",
         "Ice Beam"
       ],
       "alt_movesets": [
@@ -1785,7 +1785,7 @@
           "moves": [
             "Shadow Ball",
             "Flamethrower",
-            "Frustration",
+            "Return",
             "Ice Beam"
           ],
           "score": 272.1
@@ -1795,18 +1795,18 @@
             "Shadow Ball",
             "Flamethrower",
             "Return",
-            "Ice Beam"
+            "Thunderbolt"
           ],
           "score": 272.1
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -1814,7 +1814,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 17.2
         }
       },
@@ -1827,10 +1827,10 @@
       "evolved": "Rhydon",
       "score": 270.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Rock Tomb",
-        "Toxic",
-        "Brick Break"
+        "Brick Break",
+        "Toxic"
       ],
       "alt_movesets": [
         {
@@ -1838,27 +1838,27 @@
             "Return",
             "Rock Tomb",
             "Toxic",
-            "Brick Break"
+            "Iron Tail"
           ],
           "score": 270.9
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Rock Tomb",
-            "Toxic"
+            "Brick Break",
+            "Iron Tail"
           ],
-          "score": 270.9
+          "score": 268.3
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -1866,7 +1866,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 15.9
         }
       },
@@ -1932,7 +1932,7 @@
       "score": 269.5,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Toxic",
         "Ice Beam"
       ],
@@ -1942,35 +1942,35 @@
             "Surf",
             "Return",
             "Toxic",
-            "Ice Beam"
+            "Peck"
           ],
           "score": 269.5
         },
         {
           "moves": [
-            "Surf",
-            "Frustration",
             "Return",
-            "Toxic"
+            "Waterfall",
+            "Toxic",
+            "Ice Beam"
           ],
           "score": 269.5
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 14.5
         }
       },
@@ -1984,7 +1984,7 @@
       "score": 269.1,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Toxic",
         "Iron Tail"
       ],
@@ -1992,9 +1992,9 @@
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Toxic"
+            "Toxic",
+            "Pursuit"
           ],
           "score": 269.1
         },
@@ -2002,10 +2002,10 @@
           "moves": [
             "Shadow Ball",
             "Return",
-            "Toxic",
-            "Iron Tail"
+            "Iron Tail",
+            "Pursuit"
           ],
-          "score": 269.1
+          "score": 266.8
         }
       ],
       "per_boss_mon": {
@@ -2018,7 +2018,7 @@
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 101.0
         },
         "Alakazam_Lv43": {
@@ -2037,7 +2037,7 @@
       "best_moveset": [
         "Surf",
         "Ice Beam",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -2046,27 +2046,27 @@
             "Surf",
             "Ice Beam",
             "Return",
-            "Toxic"
+            "Confusion"
           ],
-          "score": 266.5
+          "score": 263.8
         },
         {
           "moves": [
             "Surf",
             "Ice Beam",
-            "Frustration",
-            "Confusion"
+            "Return",
+            "Aerial Ace"
           ],
           "score": 263.8
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -2074,7 +2074,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 11.5
         }
       },
@@ -2089,7 +2089,7 @@
       "best_moveset": [
         "Shadow Ball",
         "Psychic",
-        "Frustration",
+        "Return",
         "Ice Beam"
       ],
       "alt_movesets": [
@@ -2098,7 +2098,7 @@
             "Shadow Ball",
             "Psychic",
             "Return",
-            "Ice Beam"
+            "Thunderbolt"
           ],
           "score": 265.9
         },
@@ -2106,7 +2106,7 @@
           "moves": [
             "Shadow Ball",
             "Psychic",
-            "Frustration",
+            "Ice Beam",
             "Thunderbolt"
           ],
           "score": 265.9
@@ -2139,20 +2139,20 @@
       "evolved": "Kabutops",
       "score": 265.1,
       "best_moveset": [
-        "Frustration",
-        "Toxic",
-        "Surf",
-        "Rock Tomb"
+        "Return",
+        "Aerial Ace",
+        "Rock Tomb",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Aerial Ace",
+            "Return",
+            "Toxic",
             "Surf",
             "Rock Tomb"
           ],
-          "score": 263.3
+          "score": 265.1
         },
         {
           "moves": [
@@ -2166,11 +2166,11 @@
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -2178,7 +2178,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 10.1
         }
       },
@@ -2192,7 +2192,7 @@
       "score": 262.9,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Thief",
         "Light Screen"
       ],
@@ -2200,29 +2200,29 @@
         {
           "moves": [
             "Thunderbolt",
-            "Thief",
             "Return",
-            "Light Screen"
-          ],
-          "score": 262.9
-        },
-        {
-          "moves": [
-            "Thunderbolt",
-            "Frustration",
             "Thief",
             "Thunder Wave"
           ],
           "score": 255.0
+        },
+        {
+          "moves": [
+            "Thunderbolt",
+            "Return",
+            "Thief",
+            "Brick Break"
+          ],
+          "score": 248.7
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -2230,7 +2230,7 @@
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 7.9
         }
       },
@@ -2243,9 +2243,9 @@
       "evolved": "Venusaur",
       "score": 258.1,
       "best_moveset": [
-        "Solar Beam",
+        "Giga Drain",
         "Leech Seed",
-        "Frustration",
+        "Return",
         "Sleep Powder"
       ],
       "alt_movesets": [
@@ -2253,36 +2253,36 @@
           "moves": [
             "Solar Beam",
             "Leech Seed",
-            "Frustration",
-            "Toxic"
+            "Return",
+            "Sleep Powder"
           ],
-          "score": 154.0
+          "score": 258.1
         },
         {
           "moves": [
-            "Solar Beam",
             "Leech Seed",
-            "Frustration",
-            "Return"
+            "Razor Leaf",
+            "Return",
+            "Sleep Powder"
           ],
-          "score": 154.0
+          "score": 258.1
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 101.0
         },
         "Alakazam_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 3.1
         }
       },
@@ -2349,25 +2349,25 @@
       "best_moveset": [
         "Shadow Ball",
         "Bite",
-        "Frustration",
+        "Return",
         "Thunderbolt"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
-            "Bite",
-            "Frustration",
-            "Return"
+            "Feint Attack",
+            "Return",
+            "Thunderbolt"
           ],
           "score": 251.8
         },
         {
           "moves": [
             "Shadow Ball",
-            "Feint Attack",
-            "Frustration",
-            "Return"
+            "Bite",
+            "Return",
+            "Aerial Ace"
           ],
           "score": 251.8
         }
@@ -2382,7 +2382,7 @@
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 97.8
         },
         "Alakazam_Lv43": {
@@ -2395,12 +2395,64 @@
       "tier": "A"
     },
     {
+      "species": "Clefairy",
+      "evolved": "Clefairy",
+      "score": 235.1,
+      "best_moveset": [
+        "Shadow Ball",
+        "Flamethrower",
+        "Psychic",
+        "Encore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Encore",
+            "Flamethrower",
+            "Psychic",
+            "Return"
+          ],
+          "score": 209.6
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Flamethrower",
+            "Psychic",
+            "Return"
+          ],
+          "score": 163.3
+        }
+      ],
+      "per_boss_mon": {
+        "Kadabra_Lv38": {
+          "best_move": "Shadow Ball",
+          "score": 78.0
+        },
+        "Mr. Mime_Lv37": {
+          "best_move": "Shadow Ball",
+          "score": 76.0
+        },
+        "Venomoth_Lv38": {
+          "best_move": "Flamethrower",
+          "score": 81.1
+        },
+        "Alakazam_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Mt. Moon",
+      "tier": "A"
+    },
+    {
       "species": "Machamp",
       "evolved": "Machamp",
       "score": 232.7,
       "best_moveset": [
         "Brick Break",
-        "Frustration",
+        "Return",
         "Bulk Up",
         "Toxic"
       ],
@@ -2409,7 +2461,7 @@
           "moves": [
             "Brick Break",
             "Cross Chop",
-            "Frustration",
+            "Return",
             "Bulk Up"
           ],
           "score": 232.7
@@ -2417,24 +2469,24 @@
         {
           "moves": [
             "Brick Break",
-            "Cross Chop",
             "Return",
-            "Bulk Up"
+            "Bulk Up",
+            "Flamethrower"
           ],
           "score": 232.7
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.7
         },
         "Alakazam_Lv43": {
@@ -2471,7 +2523,7 @@
             "Bite",
             "Surf",
             "Ice Beam",
-            "Frustration"
+            "Return"
           ],
           "score": 225.5
         }
@@ -2503,42 +2555,42 @@
       "evolved": "Victreebel",
       "score": 218.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thief",
-        "Solar Beam",
+        "Giga Drain",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Thief",
-            "Giga Drain",
+            "Solar Beam",
             "Sleep Powder"
           ],
           "score": 218.2
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Thief",
-            "Solar Beam",
-            "Toxic"
+            "Sleep Powder",
+            "Razor Leaf"
           ],
-          "score": 122.3
+          "score": 218.2
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 64.2
         },
         "Alakazam_Lv43": {
@@ -2558,7 +2610,7 @@
         "Shadow Ball",
         "Bite",
         "Flamethrower",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2566,7 +2618,7 @@
             "Shadow Ball",
             "Bite",
             "Flamethrower",
-            "Return"
+            "Ice Beam"
           ],
           "score": 214.8
         },
@@ -2575,7 +2627,7 @@
             "Shadow Ball",
             "Bite",
             "Flamethrower",
-            "Ice Beam"
+            "Thunderbolt"
           ],
           "score": 214.8
         }
@@ -2608,7 +2660,7 @@
       "score": 211.2,
       "best_moveset": [
         "Flamethrower",
-        "Frustration",
+        "Return",
         "Thunder Wave",
         "Ice Beam"
       ],
@@ -2618,27 +2670,27 @@
             "Flamethrower",
             "Return",
             "Thunder Wave",
-            "Ice Beam"
+            "Thunderbolt"
           ],
           "score": 211.2
         },
         {
           "moves": [
             "Flamethrower",
-            "Frustration",
+            "Return",
             "Thunder Wave",
-            "Thunderbolt"
+            "Surf"
           ],
           "score": 211.2
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -2655,64 +2707,12 @@
       "tier": "B"
     },
     {
-      "species": "Clefairy",
-      "evolved": "Clefairy",
-      "score": 209.6,
-      "best_moveset": [
-        "Encore",
-        "Flamethrower",
-        "Psychic",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Flamethrower",
-            "Psychic",
-            "Frustration"
-          ],
-          "score": 163.3
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Flamethrower",
-            "Psychic",
-            "Return"
-          ],
-          "score": 163.3
-        }
-      ],
-      "per_boss_mon": {
-        "Kadabra_Lv38": {
-          "best_move": "Frustration",
-          "score": 78.0
-        },
-        "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
-          "score": 76.0
-        },
-        "Venomoth_Lv38": {
-          "best_move": "Flamethrower",
-          "score": 55.6
-        },
-        "Alakazam_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Mt. Moon",
-      "tier": "B"
-    },
-    {
       "species": "Diglett",
       "evolved": "Dugtrio",
       "score": 209.6,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Aerial Ace",
         "Toxic"
       ],
@@ -2720,7 +2720,7 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
+            "Tri Attack",
             "Aerial Ace",
             "Toxic"
           ],
@@ -2729,9 +2729,9 @@
         {
           "moves": [
             "Earthquake",
-            "Tri Attack",
+            "Return",
             "Aerial Ace",
-            "Toxic"
+            "Thief"
           ],
           "score": 209.6
         }
@@ -2815,7 +2815,7 @@
       "evolved": "Marowak",
       "score": 204.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Flamethrower",
         "Aerial Ace",
         "Bone Club"
@@ -2826,27 +2826,27 @@
             "Return",
             "Flamethrower",
             "Aerial Ace",
-            "Bone Club"
+            "Brick Break"
           ],
           "score": 204.1
         },
         {
           "moves": [
-            "Thrash",
+            "Return",
             "Flamethrower",
             "Aerial Ace",
-            "Bone Club"
+            "Toxic"
           ],
-          "score": 173.4
+          "score": 204.1
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -2869,7 +2869,7 @@
       "best_moveset": [
         "Shadow Ball",
         "Flamethrower",
-        "Frustration",
+        "Return",
         "Ice Beam"
       ],
       "alt_movesets": [
@@ -2878,7 +2878,7 @@
             "Shadow Ball",
             "Flamethrower",
             "Return",
-            "Ice Beam"
+            "Thunderbolt"
           ],
           "score": 202.3
         },
@@ -2886,8 +2886,8 @@
           "moves": [
             "Shadow Ball",
             "Flamethrower",
-            "Frustration",
-            "Thunderbolt"
+            "Return",
+            "Surf"
           ],
           "score": 202.3
         }
@@ -2919,7 +2919,7 @@
       "evolved": "Kingler",
       "score": 201.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Toxic",
         "Surf",
         "Mud Shot"
@@ -2927,34 +2927,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Toxic",
-            "Surf"
+            "Surf",
+            "Rock Tomb"
           ],
           "score": 201.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Toxic",
-            "Mud Shot"
+            "Mud Shot",
+            "Rock Tomb"
           ],
           "score": 201.2
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 47.2
         },
         "Alakazam_Lv43": {
@@ -2971,42 +2971,42 @@
       "evolved": "Sandslash",
       "score": 200.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Aerial Ace",
-        "Toxic",
-        "Brick Break"
+        "Brick Break",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Return",
             "Aerial Ace",
-            "Toxic",
-            "Brick Break"
+            "Brick Break",
+            "Iron Tail"
           ],
           "score": 200.6
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Aerial Ace",
-            "Toxic"
+            "Toxic",
+            "Iron Tail"
           ],
           "score": 200.6
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 46.6
         },
         "Alakazam_Lv43": {
@@ -3023,7 +3023,7 @@
       "evolved": "Farfetch'd",
       "score": 199.8,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Aerial Ace",
         "Swords Dance",
         "Thief"
@@ -3031,10 +3031,10 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Aerial Ace",
-            "Swords Dance"
+            "Swords Dance",
+            "Fly",
+            "Thief"
           ],
           "score": 199.8
         },
@@ -3042,23 +3042,23 @@
           "moves": [
             "Return",
             "Aerial Ace",
-            "Swords Dance",
-            "Thief"
+            "Thief",
+            "Toxic"
           ],
-          "score": 199.8
+          "score": 176.9
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 45.8
         },
         "Alakazam_Lv43": {
@@ -3077,15 +3077,15 @@
       "best_moveset": [
         "Petal Dance",
         "Sleep Powder",
-        "Frustration",
-        "Return"
+        "Return",
+        "Poison Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Petal Dance",
             "Toxic",
-            "Frustration",
+            "Return",
             "Stun Spore"
           ],
           "score": 150.8
@@ -3093,24 +3093,24 @@
         {
           "moves": [
             "Petal Dance",
-            "Toxic",
             "Sleep Powder",
-            "Frustration"
+            "Return",
+            "Stun Spore"
           ],
-          "score": 132.6
+          "score": 134.8
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 43.9
         },
         "Alakazam_Lv43": {
@@ -3138,7 +3138,7 @@
             "Thunderbolt",
             "Thief",
             "Light Screen",
-            "Frustration"
+            "Return"
           ],
           "score": 196.2
         },
@@ -3147,9 +3147,9 @@
             "Thunderbolt",
             "Thief",
             "Light Screen",
-            "Return"
+            "Toxic"
           ],
-          "score": 196.2
+          "score": 163.2
         }
       ],
       "per_boss_mon": {
@@ -3181,16 +3181,16 @@
       "best_moveset": [
         "Earthquake",
         "Rock Throw",
-        "Frustration",
-        "Toxic"
+        "Return",
+        "Brick Break"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Frustration",
-            "Brick Break"
+            "Return",
+            "Toxic"
           ],
           "score": 196.0
         },
@@ -3199,7 +3199,7 @@
             "Earthquake",
             "Rock Throw",
             "Return",
-            "Toxic"
+            "Flamethrower"
           ],
           "score": 196.0
         }
@@ -3222,7 +3222,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Mt. Moon",
       "tier": "B"
     },
@@ -3232,7 +3232,7 @@
       "score": 182.0,
       "best_moveset": [
         "Brick Break",
-        "Frustration",
+        "Return",
         "Bulk Up",
         "Toxic"
       ],
@@ -3241,7 +3241,7 @@
           "moves": [
             "Brick Break",
             "Sky Uppercut",
-            "Frustration",
+            "Return",
             "Bulk Up"
           ],
           "score": 182.0
@@ -3251,22 +3251,22 @@
             "Brick Break",
             "Sky Uppercut",
             "Return",
-            "Bulk Up"
+            "Toxic"
           ],
-          "score": 182.0
+          "score": 172.7
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 28.0
         },
         "Alakazam_Lv43": {
@@ -3284,7 +3284,7 @@
       "score": 172.5,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Bite",
         "Toxic"
       ],
@@ -3292,9 +3292,9 @@
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Bite"
+            "Bite",
+            "Iron Tail"
           ],
           "score": 172.5
         },
@@ -3303,7 +3303,7 @@
             "Shadow Ball",
             "Return",
             "Bite",
-            "Toxic"
+            "Double Team"
           ],
           "score": 172.5
         }
@@ -3318,7 +3318,7 @@
           "score": 76.0
         },
         "Venomoth_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 18.5
         },
         "Alakazam_Lv43": {
@@ -3338,7 +3338,7 @@
         "Shadow Ball",
         "Wing Attack",
         "Bite",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3346,7 +3346,7 @@
             "Shadow Ball",
             "Wing Attack",
             "Bite",
-            "Return"
+            "Poison Fang"
           ],
           "score": 158.6
         },
@@ -3355,7 +3355,7 @@
             "Shadow Ball",
             "Wing Attack",
             "Bite",
-            "Poison Fang"
+            "Toxic"
           ],
           "score": 158.6
         }
@@ -3388,7 +3388,7 @@
       "score": 154.0,
       "best_moveset": [
         "Brick Break",
-        "Frustration",
+        "Return",
         "Bulk Up",
         "Toxic"
       ],
@@ -3397,7 +3397,7 @@
           "moves": [
             "Brick Break",
             "Sky Uppercut",
-            "Frustration",
+            "Return",
             "Bulk Up"
           ],
           "score": 154.0
@@ -3407,18 +3407,18 @@
             "Brick Break",
             "Sky Uppercut",
             "Return",
-            "Bulk Up"
+            "Toxic"
           ],
           "score": 154.0
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -3442,18 +3442,9 @@
         "Surf",
         "Brick Break",
         "Bulk Up",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Brick Break",
-            "Psychic",
-            "Frustration"
-          ],
-          "score": 139.2
-        },
         {
           "moves": [
             "Surf",
@@ -3462,15 +3453,24 @@
             "Return"
           ],
           "score": 139.2
+        },
+        {
+          "moves": [
+            "Brick Break",
+            "Hydro Pump",
+            "Psychic",
+            "Return"
+          ],
+          "score": 139.2
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -3493,7 +3493,7 @@
       "best_moveset": [
         "Surf",
         "Ice Beam",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -3502,7 +3502,7 @@
             "Surf",
             "Ice Beam",
             "Thief",
-            "Frustration"
+            "Return"
           ],
           "score": 138.5
         },
@@ -3511,18 +3511,18 @@
             "Surf",
             "Ice Beam",
             "Thief",
-            "Return"
+            "Toxic"
           ],
-          "score": 138.5
+          "score": 128.6
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 76.0
         },
         "Venomoth_Lv38": {
@@ -3546,7 +3546,7 @@
         "Shadow Ball",
         "Flamethrower",
         "Sludge",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3554,7 +3554,7 @@
             "Shadow Ball",
             "Flamethrower",
             "Sludge",
-            "Return"
+            "Thunderbolt"
           ],
           "score": 151.9
         },
@@ -3563,7 +3563,7 @@
             "Shadow Ball",
             "Flamethrower",
             "Sludge",
-            "Thunderbolt"
+            "Thief"
           ],
           "score": 151.9
         }
@@ -3648,7 +3648,7 @@
       "score": 135.8,
       "best_moveset": [
         "Brick Break",
-        "Frustration",
+        "Return",
         "Bulk Up",
         "Aerial Ace"
       ],
@@ -3656,29 +3656,29 @@
         {
           "moves": [
             "Brick Break",
+            "Cross Chop",
             "Return",
-            "Bulk Up",
-            "Aerial Ace"
+            "Bulk Up"
           ],
           "score": 135.8
         },
         {
           "moves": [
-            "Brick Break",
             "Cross Chop",
-            "Frustration",
-            "Bulk Up"
+            "Return",
+            "Bulk Up",
+            "Aerial Ace"
           ],
           "score": 135.8
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 57.8
         },
         "Venomoth_Lv38": {
@@ -3700,7 +3700,7 @@
       "score": 133.8,
       "best_moveset": [
         "Brick Break",
-        "Frustration",
+        "Return",
         "Bulk Up",
         "Toxic"
       ],
@@ -3709,7 +3709,7 @@
           "moves": [
             "Brick Break",
             "Cross Chop",
-            "Frustration",
+            "Return",
             "Bulk Up"
           ],
           "score": 126.5
@@ -3717,20 +3717,20 @@
         {
           "moves": [
             "Brick Break",
-            "Cross Chop",
             "Return",
-            "Bulk Up"
+            "Bulk Up",
+            "Flamethrower"
           ],
           "score": 126.5
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 55.8
         },
         "Venomoth_Lv38": {
@@ -3760,7 +3760,7 @@
         {
           "moves": [
             "Bite",
-            "Frustration",
+            "Return",
             "Toxic",
             "Iron Tail"
           ],
@@ -3771,7 +3771,7 @@
             "Bite",
             "Return",
             "Toxic",
-            "Iron Tail"
+            "Acid"
           ],
           "score": 112.6
         }
@@ -3805,7 +3805,7 @@
       "best_moveset": [
         "Surf",
         "Psychic",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
@@ -3814,27 +3814,27 @@
             "Surf",
             "Psychic",
             "Return",
-            "Toxic"
+            "Brick Break"
           ],
-          "score": 124.0
+          "score": 112.2
         },
         {
           "moves": [
             "Surf",
             "Psychic",
-            "Frustration",
-            "Brick Break"
+            "Return",
+            "Ice Beam"
           ],
           "score": 112.2
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 46.0
         },
         "Venomoth_Lv38": {
@@ -3857,36 +3857,36 @@
       "best_moveset": [
         "Flamethrower",
         "Bite",
-        "Frustration",
+        "Return",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Flamethrower",
-            "Bite",
+            "Toxic",
             "Return",
-            "Toxic"
+            "Aerial Ace"
           ],
           "score": 123.3
         },
         {
           "moves": [
             "Flamethrower",
-            "Toxic",
-            "Frustration",
+            "Bite",
+            "Return",
             "Aerial Ace"
           ],
-          "score": 123.3
+          "score": 112.4
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 45.3
         },
         "Venomoth_Lv38": {
@@ -3959,38 +3959,38 @@
       "evolved": "Weepinbell",
       "score": 116.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thief",
-        "Solar Beam",
+        "Giga Drain",
         "Sleep Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Thief",
-            "Giga Drain",
+            "Solar Beam",
             "Sleep Powder"
           ],
           "score": 116.2
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Thief",
-            "Solar Beam",
-            "Toxic"
+            "Sleep Powder",
+            "Razor Leaf"
           ],
-          "score": 78.0
+          "score": 116.2
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 38.2
         },
         "Venomoth_Lv38": {
@@ -4013,19 +4013,10 @@
       "best_moveset": [
         "Light Screen",
         "Flamethrower",
-        "Frustration",
+        "Return",
         "Psychic"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Flamethrower",
-            "Frustration",
-            "Psychic"
-          ],
-          "score": 101.4
-        },
         {
           "moves": [
             "Shadow Ball",
@@ -4034,15 +4025,24 @@
             "Psychic"
           ],
           "score": 101.4
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Flamethrower",
+            "Psychic",
+            "Strength"
+          ],
+          "score": 101.4
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 37.4
         },
         "Venomoth_Lv38": {
@@ -4065,15 +4065,15 @@
       "best_moveset": [
         "Petal Dance",
         "Sleep Powder",
-        "Frustration",
-        "Return"
+        "Return",
+        "Poison Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Petal Dance",
             "Toxic",
-            "Frustration",
+            "Return",
             "Stun Spore"
           ],
           "score": 89.2
@@ -4081,20 +4081,20 @@
         {
           "moves": [
             "Petal Dance",
-            "Toxic",
             "Sleep Powder",
-            "Frustration"
+            "Toxic",
+            "Return"
           ],
           "score": 86.4
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 35.5
         },
         "Venomoth_Lv38": {
@@ -4116,37 +4116,37 @@
       "score": 112.0,
       "best_moveset": [
         "Thief",
-        "Solar Beam",
+        "Giga Drain",
         "Sleep Powder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thief",
             "Solar Beam",
-            "Toxic",
-            "Frustration"
+            "Sleep Powder",
+            "Return"
           ],
-          "score": 89.5
+          "score": 112.0
         },
         {
           "moves": [
             "Thief",
             "Giga Drain",
             "Toxic",
-            "Frustration"
+            "Return"
           ],
           "score": 89.5
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 34.0
         },
         "Venomoth_Lv38": {
@@ -4168,7 +4168,7 @@
       "score": 111.7,
       "best_moveset": [
         "Twineedle",
-        "Frustration",
+        "Return",
         "Aerial Ace",
         "Toxic"
       ],
@@ -4177,16 +4177,16 @@
           "moves": [
             "Twineedle",
             "Return",
-            "Aerial Ace",
+            "Brick Break",
             "Toxic"
           ],
           "score": 111.7
         },
         {
           "moves": [
-            "Twineedle",
-            "Frustration",
             "Toxic",
+            "Return",
+            "Aerial Ace",
             "Brick Break"
           ],
           "score": 111.7
@@ -4194,11 +4194,11 @@
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 33.7
         },
         "Venomoth_Lv38": {
@@ -4210,7 +4210,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Route 2",
       "tier": "C"
     },
@@ -4222,7 +4222,7 @@
         "Surf",
         "Ice Beam",
         "Toxic",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -4239,14 +4239,14 @@
             "Surf",
             "Hydro Pump",
             "Ice Beam",
-            "Frustration"
+            "Return"
           ],
           "score": 100.4
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
@@ -4272,7 +4272,7 @@
       "score": 84.5,
       "best_moveset": [
         "Flamethrower",
-        "Frustration",
+        "Return",
         "Toxic",
         "Will-O-Wisp"
       ],
@@ -4280,7 +4280,7 @@
         {
           "moves": [
             "Flamethrower",
-            "Frustration",
+            "Return",
             "Toxic",
             "Iron Tail"
           ],
@@ -4290,19 +4290,19 @@
           "moves": [
             "Flamethrower",
             "Return",
-            "Toxic",
+            "Will-O-Wisp",
             "Iron Tail"
           ],
-          "score": 83.6
+          "score": 82.6
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 6.5
         },
         "Venomoth_Lv38": {
@@ -4323,34 +4323,34 @@
       "evolved": "Nidorina",
       "score": 78.0,
       "best_moveset": [
-        "Toxic",
-        "Frustration",
+        "Bite",
+        "Return",
         "Ice Beam",
-        "Thunderbolt"
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Bite",
-            "Frustration",
-            "Ice Beam",
-            "Thunderbolt"
+            "Return",
+            "Thunderbolt",
+            "Toxic"
           ],
-          "score": 68.4
+          "score": 78.0
         },
         {
           "moves": [
-            "Bite",
+            "Toxic",
             "Return",
             "Ice Beam",
             "Thunderbolt"
           ],
-          "score": 68.4
+          "score": 78.0
         }
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
@@ -4375,7 +4375,7 @@
       "evolved": "Nidorino",
       "score": 78.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Toxic",
         "Ice Beam",
         "Thunderbolt"
@@ -4386,15 +4386,15 @@
             "Return",
             "Toxic",
             "Ice Beam",
-            "Thunderbolt"
+            "Thief"
           ],
           "score": 78.0
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Toxic",
-            "Ice Beam",
+            "Thunderbolt",
             "Thief"
           ],
           "score": 78.0
@@ -4402,7 +4402,7 @@
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
@@ -4423,12 +4423,64 @@
       "tier": "C"
     },
     {
+      "species": "Onix",
+      "evolved": "Onix",
+      "score": 78.0,
+      "best_moveset": [
+        "Rock Throw",
+        "Return",
+        "Iron Tail",
+        "Screech"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Rock Throw",
+            "Return",
+            "Toxic",
+            "Iron Tail"
+          ],
+          "score": 77.9
+        },
+        {
+          "moves": [
+            "Rock Throw",
+            "Return",
+            "Toxic",
+            "Dig"
+          ],
+          "score": 77.9
+        }
+      ],
+      "per_boss_mon": {
+        "Kadabra_Lv38": {
+          "best_move": "Return",
+          "score": 78.0
+        },
+        "Mr. Mime_Lv37": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Venomoth_Lv38": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Alakazam_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Rock Tunnel",
+      "tier": "C"
+    },
+    {
       "species": "Pikachu",
       "evolved": "Pikachu",
       "score": 78.0,
       "best_moveset": [
         "Thunderbolt",
-        "Frustration",
+        "Return",
         "Thunder Wave",
         "Light Screen"
       ],
@@ -4436,7 +4488,7 @@
         {
           "moves": [
             "Thunderbolt",
-            "Frustration",
+            "Return",
             "Thunder Wave",
             "Brick Break"
           ],
@@ -4446,7 +4498,7 @@
           "moves": [
             "Thunderbolt",
             "Return",
-            "Thunder Wave",
+            "Light Screen",
             "Brick Break"
           ],
           "score": 78.0
@@ -4454,7 +4506,7 @@
       ],
       "per_boss_mon": {
         "Kadabra_Lv38": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.0
         },
         "Mr. Mime_Lv37": {
@@ -4472,58 +4524,6 @@
       },
       "variants_tested": 5,
       "first_route": "Viridian Forest",
-      "tier": "C"
-    },
-    {
-      "species": "Onix",
-      "evolved": "Onix",
-      "score": 77.9,
-      "best_moveset": [
-        "Rock Throw",
-        "Frustration",
-        "Toxic",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Rock Throw",
-            "Frustration",
-            "Return",
-            "Toxic"
-          ],
-          "score": 77.9
-        },
-        {
-          "moves": [
-            "Rock Throw",
-            "Return",
-            "Toxic",
-            "Iron Tail"
-          ],
-          "score": 77.9
-        }
-      ],
-      "per_boss_mon": {
-        "Kadabra_Lv38": {
-          "best_move": "Frustration",
-          "score": 77.9
-        },
-        "Mr. Mime_Lv37": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Venomoth_Lv38": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Alakazam_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Rock Tunnel",
       "tier": "C"
     }
   ],
@@ -4808,19 +4808,6 @@
         "Champion": 18.0
       }
     },
-    "Rhyhorn": {
-      "total": 90.0,
-      "bosses": {
-        "Blaine": 18.0,
-        "Giovanni - Viridian Gym": 7.0,
-        "Rival - Route 22 Rematch": 18.0,
-        "Lorelei": -4.0,
-        "Bruno": -3.0,
-        "Agatha": 23.0,
-        "Lance": 13.0,
-        "Champion": 18.0
-      }
-    },
     "Golem": {
       "total": 90.0,
       "bosses": {
@@ -4847,6 +4834,19 @@
         "Champion": 18.0
       }
     },
+    "Rhyhorn": {
+      "total": 90.0,
+      "bosses": {
+        "Blaine": 18.0,
+        "Giovanni - Viridian Gym": 7.0,
+        "Rival - Route 22 Rematch": 18.0,
+        "Lorelei": -4.0,
+        "Bruno": -3.0,
+        "Agatha": 23.0,
+        "Lance": 13.0,
+        "Champion": 18.0
+      }
+    },
     "Tentacool": {
       "total": 81.0,
       "bosses": {
@@ -4857,6 +4857,19 @@
         "Bruno": 5.5,
         "Agatha": 5.5,
         "Lance": 4.0,
+        "Champion": 20.0
+      }
+    },
+    "Dewgong": {
+      "total": 80.5,
+      "bosses": {
+        "Blaine": 13.5,
+        "Giovanni - Viridian Gym": 11.5,
+        "Rival - Route 22 Rematch": 20.0,
+        "Lorelei": 5.0,
+        "Bruno": -5.0,
+        "Agatha": 3.0,
+        "Lance": 12.5,
         "Champion": 20.0
       }
     },
@@ -4886,19 +4899,6 @@
         "Champion": 20.0
       }
     },
-    "Dewgong": {
-      "total": 80.5,
-      "bosses": {
-        "Blaine": 13.5,
-        "Giovanni - Viridian Gym": 11.5,
-        "Rival - Route 22 Rematch": 20.0,
-        "Lorelei": 5.0,
-        "Bruno": -5.0,
-        "Agatha": 3.0,
-        "Lance": 12.5,
-        "Champion": 20.0
-      }
-    },
     "Jynx": {
       "total": 64.0,
       "bosses": {
@@ -4912,46 +4912,7 @@
         "Champion": 10.5
       }
     },
-    "Psyduck": {
-      "total": 58.0,
-      "bosses": {
-        "Blaine": 18.0,
-        "Giovanni - Viridian Gym": 16.5,
-        "Rival - Route 22 Rematch": 6.5,
-        "Lorelei": 5.0,
-        "Bruno": 6.0,
-        "Agatha": 0.0,
-        "Lance": -0.5,
-        "Champion": 6.5
-      }
-    },
-    "Horsea": {
-      "total": 58.0,
-      "bosses": {
-        "Blaine": 18.0,
-        "Giovanni - Viridian Gym": 16.5,
-        "Rival - Route 22 Rematch": 6.5,
-        "Lorelei": 5.0,
-        "Bruno": 6.0,
-        "Agatha": 0.0,
-        "Lance": -0.5,
-        "Champion": 6.5
-      }
-    },
-    "Vaporeon": {
-      "total": 58.0,
-      "bosses": {
-        "Blaine": 18.0,
-        "Giovanni - Viridian Gym": 16.5,
-        "Rival - Route 22 Rematch": 6.5,
-        "Lorelei": 5.0,
-        "Bruno": 6.0,
-        "Agatha": 0.0,
-        "Lance": -0.5,
-        "Champion": 6.5
-      }
-    },
-    "Poliwag": {
+    "Goldeen": {
       "total": 58.0,
       "bosses": {
         "Blaine": 18.0,
@@ -4977,6 +4938,45 @@
         "Champion": 6.5
       }
     },
+    "Horsea": {
+      "total": 58.0,
+      "bosses": {
+        "Blaine": 18.0,
+        "Giovanni - Viridian Gym": 16.5,
+        "Rival - Route 22 Rematch": 6.5,
+        "Lorelei": 5.0,
+        "Bruno": 6.0,
+        "Agatha": 0.0,
+        "Lance": -0.5,
+        "Champion": 6.5
+      }
+    },
+    "Krabby": {
+      "total": 58.0,
+      "bosses": {
+        "Blaine": 18.0,
+        "Giovanni - Viridian Gym": 16.5,
+        "Rival - Route 22 Rematch": 6.5,
+        "Lorelei": 5.0,
+        "Bruno": 6.0,
+        "Agatha": 0.0,
+        "Lance": -0.5,
+        "Champion": 6.5
+      }
+    },
+    "Poliwag": {
+      "total": 58.0,
+      "bosses": {
+        "Blaine": 18.0,
+        "Giovanni - Viridian Gym": 16.5,
+        "Rival - Route 22 Rematch": 6.5,
+        "Lorelei": 5.0,
+        "Bruno": 6.0,
+        "Agatha": 0.0,
+        "Lance": -0.5,
+        "Champion": 6.5
+      }
+    },
     "Poliwhirl": {
       "total": 58.0,
       "bosses": {
@@ -4990,7 +4990,7 @@
         "Champion": 6.5
       }
     },
-    "Goldeen": {
+    "Psyduck": {
       "total": 58.0,
       "bosses": {
         "Blaine": 18.0,
@@ -5029,7 +5029,7 @@
         "Champion": 6.5
       }
     },
-    "Krabby": {
+    "Vaporeon": {
       "total": 58.0,
       "bosses": {
         "Blaine": 18.0,
@@ -5042,7 +5042,7 @@
         "Champion": 6.5
       }
     },
-    "Farfetch'd": {
+    "Doduo": {
       "total": 45.0,
       "bosses": {
         "Blaine": 0.0,
@@ -5055,7 +5055,7 @@
         "Champion": 14.0
       }
     },
-    "Doduo": {
+    "Farfetch'd": {
       "total": 45.0,
       "bosses": {
         "Blaine": 0.0,

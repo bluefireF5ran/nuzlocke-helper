@@ -10,7 +10,7 @@
         "Shadow Ball",
         "Fire Blast",
         "Thunder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -27,7 +27,7 @@
             "Shadow Ball",
             "Fire Blast",
             "Sacred Fire",
-            "Frustration"
+            "Return"
           ],
           "score": 416.4
         }
@@ -83,7 +83,7 @@
             "Shadow Ball",
             "Aeroblast",
             "Thunder",
-            "Frustration"
+            "Return"
           ],
           "score": 392.0
         }
@@ -290,15 +290,15 @@
         "Shadow Ball",
         "Feint Attack",
         "Ice Punch",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
             "Feint Attack",
-            "Ice Punch",
-            "Return"
+            "Return",
+            "Blizzard"
           ],
           "score": 260.4
         },
@@ -306,8 +306,8 @@
           "moves": [
             "Shadow Ball",
             "Feint Attack",
-            "Frustration",
-            "Blizzard"
+            "Ice Punch",
+            "Iron Tail"
           ],
           "score": 260.4
         }
@@ -346,7 +346,7 @@
         "Shadow Ball",
         "Fire Blast",
         "Bite",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -354,7 +354,7 @@
             "Shadow Ball",
             "Fire Blast",
             "Bite",
-            "Return"
+            "Iron Tail"
           ],
           "score": 246.2
         },
@@ -363,7 +363,7 @@
             "Shadow Ball",
             "Fire Blast",
             "Bite",
-            "Iron Tail"
+            "Headbutt"
           ],
           "score": 246.2
         }
@@ -392,6 +392,62 @@
       },
       "variants_tested": 6,
       "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
+      "tier": "S"
+    },
+    {
+      "species": "Teddiursa",
+      "evolved": "Ursaring",
+      "score": 223.0,
+      "best_moveset": [
+        "Return",
+        "Leer",
+        "Ice Punch",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Feint Attack",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 196.0
+        },
+        {
+          "moves": [
+            "Return",
+            "Feint Attack",
+            "Ice Punch",
+            "Earthquake"
+          ],
+          "score": 196.0
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Return",
+          "score": 110.0
+        },
+        "Jynx_Lv41": {
+          "best_move": "Return",
+          "score": 113.0
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Dark Cave",
       "tier": "S"
     },
     {
@@ -451,6 +507,62 @@
       "tier": "S"
     },
     {
+      "species": "Suicune",
+      "evolved": "Suicune",
+      "score": 217.3,
+      "best_moveset": [
+        "Leer",
+        "Blizzard",
+        "Surf",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Bite",
+            "Blizzard",
+            "Surf",
+            "Iron Tail"
+          ],
+          "score": 213.4
+        },
+        {
+          "moves": [
+            "Bite",
+            "Blizzard",
+            "Surf",
+            "Return"
+          ],
+          "score": 181.5
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Blizzard",
+          "score": 110.0
+        },
+        "Jynx_Lv41": {
+          "best_move": "Return",
+          "score": 107.3
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Tin Tower (after Morty + Clear Bell) (gift)",
+      "tier": "S"
+    },
+    {
       "species": "Magnemite",
       "evolved": "Magneton",
       "score": 216.3,
@@ -458,7 +570,7 @@
         "Thunder",
         "Thunder Wave",
         "Screech",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -466,7 +578,7 @@
             "Thunder",
             "Thunder Shock",
             "Thunder Wave",
-            "Frustration"
+            "Return"
           ],
           "score": 216.3
         },
@@ -475,7 +587,7 @@
             "Thunder",
             "Thunder Shock",
             "Thunder Wave",
-            "Return"
+            "Tri Attack"
           ],
           "score": 216.3
         }
@@ -507,62 +619,6 @@
       "tier": "S"
     },
     {
-      "species": "Suicune",
-      "evolved": "Suicune",
-      "score": 213.4,
-      "best_moveset": [
-        "Bite",
-        "Blizzard",
-        "Surf",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Bite",
-            "Blizzard",
-            "Surf",
-            "Frustration"
-          ],
-          "score": 181.5
-        },
-        {
-          "moves": [
-            "Bite",
-            "Blizzard",
-            "Surf",
-            "Return"
-          ],
-          "score": 181.5
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Blizzard",
-          "score": 110.0
-        },
-        "Jynx_Lv41": {
-          "best_move": "Iron Tail",
-          "score": 103.4
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Tin Tower (after Morty + Clear Bell) (gift)",
-      "tier": "S"
-    },
-    {
       "species": "Starmie",
       "evolved": "Starmie",
       "score": 211.3,
@@ -570,14 +626,14 @@
         "Blizzard",
         "Thunder",
         "Surf",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Blizzard",
             "Thunder",
-            "Surf",
+            "Waterfall",
             "Return"
           ],
           "score": 211.3
@@ -586,10 +642,10 @@
           "moves": [
             "Blizzard",
             "Thunder",
-            "Waterfall",
-            "Frustration"
+            "Surf",
+            "Icy Wind"
           ],
-          "score": 211.3
+          "score": 195.8
         }
       ],
       "per_boss_mon": {
@@ -598,7 +654,7 @@
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 101.3
         },
         "Exeggutor_Lv41": {
@@ -619,43 +675,43 @@
       "tier": "S"
     },
     {
-      "species": "Teddiursa",
-      "evolved": "Ursaring",
-      "score": 196.0,
+      "species": "Magikarp",
+      "evolved": "Gyarados",
+      "score": 189.3,
       "best_moveset": [
-        "Frustration",
-        "Feint Attack",
-        "Ice Punch",
-        "Thunder Punch"
+        "Leer",
+        "Return",
+        "Fire Blast",
+        "Blizzard"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Bite",
             "Return",
-            "Feint Attack",
-            "Ice Punch"
+            "Fire Blast",
+            "Blizzard"
           ],
-          "score": 196.0
+          "score": 162.8
         },
         {
           "moves": [
-            "Frustration",
+            "Bite",
             "Return",
-            "Feint Attack",
-            "Thunder Punch"
+            "Fire Blast",
+            "Thunder"
           ],
-          "score": 196.0
+          "score": 162.8
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
-          "score": 86.0
+          "best_move": "Return",
+          "score": 79.3
         },
         "Exeggutor_Lv41": {
           "best_move": "",
@@ -671,7 +727,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Dark Cave",
+      "first_route": "New Bark Town (old_rod)",
       "tier": "S"
     },
     {
@@ -728,7 +784,63 @@
       },
       "variants_tested": 6,
       "first_route": "Route 34 (trade)",
-      "tier": "S"
+      "tier": "A"
+    },
+    {
+      "species": "Arcanine",
+      "evolved": "Arcanine",
+      "score": 183.9,
+      "best_moveset": [
+        "Fire Blast",
+        "Leer",
+        "Return",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Bite",
+            "Return",
+            "Iron Tail"
+          ],
+          "score": 159.2
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Bite",
+            "Flame Wheel",
+            "Iron Tail"
+          ],
+          "score": 159.2
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Fire Blast",
+          "score": 110.0
+        },
+        "Jynx_Lv41": {
+          "best_move": "Iron Tail",
+          "score": 73.9
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 35 (stone)",
+      "tier": "A"
     },
     {
       "species": "Jolteon",
@@ -738,7 +850,7 @@
         "Thunder",
         "Bite",
         "Shadow Ball",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -746,7 +858,7 @@
             "Thunder",
             "Bite",
             "Shadow Ball",
-            "Return"
+            "Iron Tail"
           ],
           "score": 182.5
         },
@@ -755,7 +867,7 @@
             "Thunder",
             "Bite",
             "Shadow Ball",
-            "Iron Tail"
+            "Growl"
           ],
           "score": 182.5
         }
@@ -794,26 +906,26 @@
         "Thunder",
         "Light Screen",
         "Screech",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunder",
             "Light Screen",
-            "Screech",
-            "Return"
+            "Return",
+            "Rollout"
           ],
-          "score": 172.9
+          "score": 149.8
         },
         {
           "moves": [
             "Thunder",
             "Light Screen",
-            "Frustration",
+            "Headbutt",
             "Rollout"
           ],
-          "score": 149.8
+          "score": 144.7
         }
       ],
       "per_boss_mon": {
@@ -822,7 +934,7 @@
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 62.9
         },
         "Exeggutor_Lv41": {
@@ -850,7 +962,7 @@
         "Thunder",
         "Surf",
         "Thunder Wave",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -878,7 +990,7 @@
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 59.0
         },
         "Exeggutor_Lv41": {
@@ -899,69 +1011,13 @@
       "tier": "A"
     },
     {
-      "species": "Magikarp",
-      "evolved": "Gyarados",
-      "score": 162.8,
-      "best_moveset": [
-        "Bite",
-        "Frustration",
-        "Fire Blast",
-        "Blizzard"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Bite",
-            "Return",
-            "Fire Blast",
-            "Blizzard"
-          ],
-          "score": 162.8
-        },
-        {
-          "moves": [
-            "Bite",
-            "Frustration",
-            "Fire Blast",
-            "Thunder"
-          ],
-          "score": 162.8
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Frustration",
-          "score": 110.0
-        },
-        "Jynx_Lv41": {
-          "best_move": "Frustration",
-          "score": 52.8
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "New Bark Town (old_rod)",
-      "tier": "A"
-    },
-    {
       "species": "Seel",
       "evolved": "Dewgong",
       "score": 162.7,
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -970,7 +1026,7 @@
             "Ice Beam",
             "Blizzard",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 162.7
         },
@@ -978,7 +1034,7 @@
           "moves": [
             "Ice Beam",
             "Blizzard",
-            "Surf",
+            "Waterfall",
             "Return"
           ],
           "score": 162.7
@@ -990,7 +1046,7 @@
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 52.7
         },
         "Exeggutor_Lv41": {
@@ -1017,7 +1073,7 @@
       "best_moveset": [
         "Fire Blast",
         "Thunder Punch",
-        "Frustration",
+        "Return",
         "Earthquake"
       ],
       "alt_movesets": [
@@ -1026,7 +1082,7 @@
             "Fire Blast",
             "Fire Punch",
             "Thunder Punch",
-            "Frustration"
+            "Return"
           ],
           "score": 159.6
         },
@@ -1035,7 +1091,7 @@
             "Fire Blast",
             "Fire Punch",
             "Thunder Punch",
-            "Return"
+            "Earthquake"
           ],
           "score": 159.6
         }
@@ -1067,62 +1123,6 @@
       "tier": "A"
     },
     {
-      "species": "Arcanine",
-      "evolved": "Arcanine",
-      "score": 159.2,
-      "best_moveset": [
-        "Fire Blast",
-        "Bite",
-        "Frustration",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Fire Blast",
-            "Bite",
-            "Flame Wheel",
-            "Iron Tail"
-          ],
-          "score": 159.2
-        },
-        {
-          "moves": [
-            "Fire Blast",
-            "Bite",
-            "Return",
-            "Iron Tail"
-          ],
-          "score": 159.2
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Fire Blast",
-          "score": 110.0
-        },
-        "Jynx_Lv41": {
-          "best_move": "Iron Tail",
-          "score": 49.2
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 35 (stone)",
-      "tier": "A"
-    },
-    {
       "species": "Exeggutor",
       "evolved": "Exeggutor",
       "score": 153.3,
@@ -1138,9 +1138,9 @@
             "Thief",
             "Solar Beam",
             "Sludge Bomb",
-            "Frustration"
+            "Sleep Powder"
           ],
-          "score": 130.8
+          "score": 135.9
         },
         {
           "moves": [
@@ -1179,12 +1179,68 @@
       "tier": "A"
     },
     {
+      "species": "Chikorita",
+      "evolved": "Meganium",
+      "score": 152.6,
+      "best_moveset": [
+        "Solar Beam",
+        "Return",
+        "Iron Tail",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Solar Beam",
+            "Return",
+            "Earthquake",
+            "Light Screen"
+          ],
+          "score": 138.8
+        },
+        {
+          "moves": [
+            "Solar Beam",
+            "Return",
+            "Earthquake",
+            "Iron Tail"
+          ],
+          "score": 91.7
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Return",
+          "score": 110.0
+        },
+        "Jynx_Lv41": {
+          "best_move": "Iron Tail",
+          "score": 42.6
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "A"
+    },
+    {
       "species": "Sudowoodo",
       "evolved": "Sudowoodo",
       "score": 149.6,
       "best_moveset": [
         "Rock Slide",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Feint Attack"
       ],
@@ -1192,9 +1248,9 @@
         {
           "moves": [
             "Rock Slide",
-            "Frustration",
             "Return",
-            "Earthquake"
+            "Earthquake",
+            "Ice Punch"
           ],
           "score": 149.6
         },
@@ -1203,7 +1259,7 @@
             "Rock Slide",
             "Return",
             "Earthquake",
-            "Feint Attack"
+            "Thunder Punch"
           ],
           "score": 149.6
         }
@@ -1240,7 +1296,7 @@
       "score": 148.2,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Bite"
       ],
@@ -1250,16 +1306,16 @@
             "Shadow Ball",
             "Return",
             "Sludge Bomb",
-            "Bite"
+            "Ice Punch"
           ],
           "score": 148.2
         },
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Thunder Punch"
           ],
           "score": 148.2
         }
@@ -1298,7 +1354,7 @@
         "Blizzard",
         "Surf",
         "Wing Attack",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1315,7 +1371,7 @@
             "Blizzard",
             "Surf",
             "Icy Wind",
-            "Frustration"
+            "Return"
           ],
           "score": 145.1
         }
@@ -1361,7 +1417,7 @@
           "moves": [
             "Screech",
             "Surf",
-            "Frustration",
+            "Return",
             "Iron Tail"
           ],
           "score": 132.3
@@ -1371,7 +1427,7 @@
             "Ice Punch",
             "Blizzard",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 131.8
         }
@@ -1466,14 +1522,14 @@
         "Bite",
         "Blizzard",
         "Surf",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Bite",
+            "Ice Punch",
             "Blizzard",
-            "Surf",
             "Return"
           ],
           "score": 127.7
@@ -1494,7 +1550,7 @@
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 17.7
         },
         "Exeggutor_Lv41": {
@@ -1521,7 +1577,7 @@
       "best_moveset": [
         "Blizzard",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rain Dance"
       ],
       "alt_movesets": [
@@ -1530,7 +1586,7 @@
             "Blizzard",
             "Earthquake",
             "Icy Wind",
-            "Frustration"
+            "Return"
           ],
           "score": 124.8
         },
@@ -1538,8 +1594,8 @@
           "moves": [
             "Blizzard",
             "Earthquake",
-            "Icy Wind",
-            "Return"
+            "Return",
+            "Powder Snow"
           ],
           "score": 124.8
         }
@@ -1575,7 +1631,7 @@
       "evolved": "Forretress",
       "score": 123.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Rollout",
         "Solar Beam",
         "Sunny Day"
@@ -1583,30 +1639,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Rollout",
-            "Solar Beam"
+            "Solar Beam",
+            "Attract"
           ],
           "score": 123.0
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Strength",
             "Rollout",
+            "Solar Beam",
             "Sunny Day"
           ],
-          "score": 123.0
+          "score": 93.8
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 13.0
         },
         "Exeggutor_Lv41": {
@@ -1627,12 +1683,68 @@
       "tier": "A"
     },
     {
+      "species": "Skarmory",
+      "evolved": "Skarmory",
+      "score": 117.6,
+      "best_moveset": [
+        "Return",
+        "Fly",
+        "Thief",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Fly",
+            "Peck",
+            "Leer"
+          ],
+          "score": 117.6
+        },
+        {
+          "moves": [
+            "Return",
+            "Fly",
+            "Peck",
+            "Thief"
+          ],
+          "score": 114.5
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Return",
+          "score": 110.0
+        },
+        "Jynx_Lv41": {
+          "best_move": "Return",
+          "score": 7.6
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 45",
+      "tier": "A"
+    },
+    {
       "species": "Hoppip",
       "evolved": "Jumpluff",
       "score": 117.2,
       "best_moveset": [
         "Solar Beam",
-        "Frustration",
+        "Return",
         "Leech Seed",
         "Sleep Powder"
       ],
@@ -1640,29 +1752,29 @@
         {
           "moves": [
             "Solar Beam",
-            "Frustration",
             "Return",
-            "Leech Seed"
+            "Leech Seed",
+            "Stun Spore"
           ],
-          "score": 108.1
+          "score": 110.2
         },
         {
           "moves": [
             "Solar Beam",
-            "Frustration",
             "Return",
-            "Stun Spore"
+            "Leech Seed",
+            "Poison Powder"
           ],
-          "score": 70.5
+          "score": 108.1
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 7.2
         },
         "Exeggutor_Lv41": {
@@ -1687,7 +1799,7 @@
       "evolved": "Tauros",
       "score": 116.8,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Earthquake",
         "Iron Tail",
         "Fire Blast"
@@ -1695,30 +1807,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Earthquake",
-            "Iron Tail"
+            "Iron Tail",
+            "Blizzard"
           ],
           "score": 116.8
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Earthquake",
-            "Fire Blast"
+            "Iron Tail",
+            "Thunder"
           ],
           "score": 116.8
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 6.8
         },
         "Exeggutor_Lv41": {
@@ -1743,7 +1855,7 @@
       "evolved": "Stantler",
       "score": 116.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thief",
         "Earthquake",
         "Hypnosis"
@@ -1751,30 +1863,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Thief",
-            "Hypnosis"
+            "Headbutt",
+            "Earthquake",
+            "Take Down"
           ],
-          "score": 116.0
+          "score": 75.6
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Thief",
+            "Headbutt",
             "Earthquake",
             "Hypnosis"
           ],
-          "score": 116.0
+          "score": 70.5
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 6.0
         },
         "Exeggutor_Lv41": {
@@ -1792,7 +1904,7 @@
       },
       "variants_tested": 5,
       "first_route": "Route 37",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Paras",
@@ -1800,7 +1912,7 @@
       "score": 115.7,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Spore",
         "Thief"
       ],
@@ -1810,27 +1922,27 @@
             "Sludge Bomb",
             "Return",
             "Spore",
-            "Thief"
+            "Solar Beam"
           ],
           "score": 115.7
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Spore",
-            "Solar Beam"
+            "Leech Life"
           ],
           "score": 115.7
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 5.7
         },
         "Exeggutor_Lv41": {
@@ -1848,7 +1960,7 @@
       },
       "variants_tested": 5,
       "first_route": "Ilex Forest",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Ledyba",
@@ -1865,17 +1977,17 @@
           "moves": [
             "Ice Punch",
             "Thunder Punch",
-            "Thief",
+            "Light Screen",
             "Solar Beam"
           ],
-          "score": 85.7
+          "score": 114.3
         },
         {
           "moves": [
             "Ice Punch",
             "Thunder Punch",
             "Thief",
-            "Reflect"
+            "Solar Beam"
           ],
           "score": 85.7
         }
@@ -1907,68 +2019,12 @@
       "tier": "B"
     },
     {
-      "species": "Skarmory",
-      "evolved": "Skarmory",
-      "score": 114.5,
-      "best_moveset": [
-        "Frustration",
-        "Fly",
-        "Thief",
-        "Sand Attack"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Fly",
-            "Thief"
-          ],
-          "score": 114.5
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Fly",
-            "Peck"
-          ],
-          "score": 114.5
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Frustration",
-          "score": 110.0
-        },
-        "Jynx_Lv41": {
-          "best_move": "Frustration",
-          "score": 4.5
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 45",
-      "tier": "B"
-    },
-    {
       "species": "Miltank",
       "evolved": "Miltank",
       "score": 113.1,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Ice Punch",
         "Thunder Punch"
       ],
@@ -1976,18 +2032,18 @@
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Ice Punch"
+            "Ice Punch",
+            "Earthquake"
           ],
           "score": 113.1
         },
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Thunder Punch"
+            "Thunder Punch",
+            "Earthquake"
           ],
           "score": 113.1
         }
@@ -2026,15 +2082,15 @@
         "Thief",
         "Future Sight",
         "Solar Beam",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thief",
             "Future Sight",
-            "Solar Beam",
-            "Return"
+            "Return",
+            "Fly"
           ],
           "score": 111.0
         },
@@ -2042,8 +2098,8 @@
           "moves": [
             "Thief",
             "Future Sight",
-            "Frustration",
-            "Fly"
+            "Return",
+            "Peck"
           ],
           "score": 111.0
         }
@@ -2054,7 +2110,7 @@
           "score": 110.0
         },
         "Jynx_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 1.0
         },
         "Exeggutor_Lv41": {
@@ -2080,7 +2136,7 @@
       "score": 110.0,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Screech",
         "Thunder Punch"
       ],
@@ -2088,7 +2144,7 @@
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
+            "Return",
             "Ice Punch",
             "Thunder Punch"
           ],
@@ -2099,7 +2155,7 @@
             "Shadow Ball",
             "Return",
             "Ice Punch",
-            "Thunder Punch"
+            "Thunder"
           ],
           "score": 59.5
         }
@@ -2136,7 +2192,7 @@
       "score": 110.0,
       "best_moveset": [
         "Petal Dance",
-        "Frustration",
+        "Return",
         "Sleep Powder",
         "Stun Spore"
       ],
@@ -2144,25 +2200,25 @@
         {
           "moves": [
             "Petal Dance",
-            "Frustration",
             "Return",
-            "Stun Spore"
+            "Stun Spore",
+            "Acid"
           ],
           "score": 110.0
         },
         {
           "moves": [
             "Petal Dance",
-            "Frustration",
             "Return",
-            "Sleep Powder"
+            "Sleep Powder",
+            "Acid"
           ],
           "score": 86.2
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 110.0
         },
         "Jynx_Lv41": {
@@ -2192,33 +2248,33 @@
       "score": 110.0,
       "best_moveset": [
         "Thunder",
-        "Frustration",
-        "Screech",
-        "Iron Tail"
+        "Return",
+        "Pursuit",
+        "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunder",
-            "Frustration",
-            "Pursuit",
+            "Return",
+            "Screech",
             "Iron Tail"
           ],
-          "score": 92.6
+          "score": 110.0
         },
         {
           "moves": [
             "Thunder",
-            "Frustration",
             "Return",
-            "Pursuit"
+            "Pursuit",
+            "Iron Tail"
           ],
           "score": 92.6
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 110.0
         },
         "Jynx_Lv41": {
@@ -2247,7 +2303,7 @@
       "evolved": "Farfetch'd",
       "score": 110.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thief",
         "Swords Dance",
         "Fly"
@@ -2255,26 +2311,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Thief",
-            "Swords Dance"
+            "Swords Dance",
+            "Iron Tail"
           ],
           "score": 110.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Thief",
-            "Fly"
+            "Swords Dance",
+            "Peck"
           ],
-          "score": 57.3
+          "score": 110.0
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 110.0
         },
         "Jynx_Lv41": {
@@ -2299,6 +2355,62 @@
       "tier": "B"
     },
     {
+      "species": "Spearow",
+      "evolved": "Fearow",
+      "score": 110.0,
+      "best_moveset": [
+        "Drill Peck",
+        "Return",
+        "Pursuit",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Drill Peck",
+            "Return",
+            "Thief",
+            "Leer"
+          ],
+          "score": 110.0
+        },
+        {
+          "moves": [
+            "Drill Peck",
+            "Return",
+            "Pursuit",
+            "Growl"
+          ],
+          "score": 83.9
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Return",
+          "score": 110.0
+        },
+        "Jynx_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
+      "tier": "B"
+    },
+    {
       "species": "Meowth",
       "evolved": "Persian",
       "score": 110.0,
@@ -2306,7 +2418,7 @@
         "Shadow Ball",
         "Screech",
         "Thunder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2314,14 +2426,14 @@
             "Shadow Ball",
             "Bite",
             "Thunder",
-            "Frustration"
+            "Return"
           ],
           "score": 74.4
         },
         {
           "moves": [
             "Shadow Ball",
-            "Bite",
+            "Feint Attack",
             "Thunder",
             "Return"
           ],
@@ -2361,7 +2473,7 @@
       "best_moveset": [
         "Rock Throw",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Fire Blast"
       ],
       "alt_movesets": [
@@ -2370,7 +2482,7 @@
             "Rock Throw",
             "Earthquake",
             "Return",
-            "Fire Blast"
+            "Fire Punch"
           ],
           "score": 109.4
         },
@@ -2378,8 +2490,8 @@
           "moves": [
             "Rock Throw",
             "Earthquake",
-            "Frustration",
-            "Fire Punch"
+            "Fire Blast",
+            "Strength"
           ],
           "score": 109.4
         }
@@ -2425,17 +2537,17 @@
           "moves": [
             "Thief",
             "Solar Beam",
-            "Sludge Bomb",
-            "Reflect"
+            "Leech Seed",
+            "Confusion"
           ],
-          "score": 49.5
+          "score": 107.7
         },
         {
           "moves": [
             "Thief",
             "Solar Beam",
             "Sludge Bomb",
-            "Confusion"
+            "Reflect"
           ],
           "score": 49.5
         }
@@ -2482,7 +2594,7 @@
             "Fire Blast",
             "Blizzard",
             "Thunder",
-            "Frustration"
+            "Return"
           ],
           "score": 80.2
         },
@@ -2491,7 +2603,7 @@
             "Fire Blast",
             "Blizzard",
             "Thunder",
-            "Return"
+            "Iron Tail"
           ],
           "score": 80.2
         }
@@ -2584,7 +2696,7 @@
       "score": 98.9,
       "best_moveset": [
         "Thief",
-        "Frustration",
+        "Return",
         "Reflect",
         "Hypnosis"
       ],
@@ -2592,17 +2704,17 @@
         {
           "moves": [
             "Thief",
-            "Frustration",
             "Return",
-            "Reflect"
+            "Reflect",
+            "Fly"
           ],
           "score": 98.9
         },
         {
           "moves": [
             "Thief",
-            "Frustration",
-            "Reflect",
+            "Return",
+            "Hypnosis",
             "Fly"
           ],
           "score": 98.9
@@ -2610,7 +2722,7 @@
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 98.9
         },
         "Jynx_Lv41": {
@@ -2640,7 +2752,7 @@
       "score": 97.7,
       "best_moveset": [
         "Blizzard",
-        "Frustration",
+        "Return",
         "Surf",
         "Peck"
       ],
@@ -2648,17 +2760,17 @@
         {
           "moves": [
             "Blizzard",
-            "Frustration",
             "Return",
-            "Surf"
+            "Surf",
+            "Icy Wind"
           ],
           "score": 97.7
         },
         {
           "moves": [
             "Blizzard",
-            "Frustration",
             "Return",
+            "Icy Wind",
             "Waterfall"
           ],
           "score": 97.7
@@ -2686,7 +2798,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Dark Cave (old_rod)",
       "tier": "B"
     },
@@ -2695,7 +2807,7 @@
       "evolved": "Pidgeot",
       "score": 97.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Thief",
         "Sand Attack"
@@ -2703,26 +2815,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
-            "Thief"
+            "Thief",
+            "Fly"
           ],
           "score": 97.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Thief",
-            "Fly"
+            "Fly",
+            "Gust"
           ],
           "score": 97.3
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 97.3
         },
         "Jynx_Lv41": {
@@ -2752,7 +2864,7 @@
       "score": 96.6,
       "best_moveset": [
         "Drill Peck",
-        "Frustration",
+        "Return",
         "Pursuit",
         "Growl"
       ],
@@ -2760,17 +2872,17 @@
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
             "Return",
-            "Pursuit"
+            "Thief",
+            "Growl"
           ],
           "score": 96.6
         },
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
             "Return",
+            "Pursuit",
             "Thief"
           ],
           "score": 96.6
@@ -2778,7 +2890,7 @@
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 96.6
         },
         "Jynx_Lv41": {
@@ -2808,7 +2920,7 @@
       "score": 96.3,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Growl"
       ],
@@ -2816,8 +2928,8 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
+            "Ember",
             "Iron Tail"
           ],
           "score": 96.3
@@ -2825,9 +2937,9 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
-            "Ember",
-            "Iron Tail"
+            "Return",
+            "Iron Tail",
+            "Sunny Day"
           ],
           "score": 96.3
         }
@@ -2856,6 +2968,230 @@
       },
       "variants_tested": 5,
       "first_route": "Route 27",
+      "tier": "B"
+    },
+    {
+      "species": "Machamp",
+      "evolved": "Machamp",
+      "score": 96.1,
+      "best_moveset": [
+        "Cross Chop",
+        "Return",
+        "Fire Blast",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Cross Chop",
+            "Return",
+            "Fire Blast",
+            "Ice Punch"
+          ],
+          "score": 64.1
+        },
+        {
+          "moves": [
+            "Cross Chop",
+            "Return",
+            "Fire Blast",
+            "Thunder Punch"
+          ],
+          "score": 64.1
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Return",
+          "score": 96.1
+        },
+        "Jynx_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift) (trade)",
+      "tier": "B"
+    },
+    {
+      "species": "Heracross",
+      "evolved": "Heracross",
+      "score": 94.9,
+      "best_moveset": [
+        "Return",
+        "Earthquake",
+        "Thief",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Earthquake",
+            "Leer",
+            "Sunny Day"
+          ],
+          "score": 94.9
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Strength",
+            "Thief",
+            "Leer"
+          ],
+          "score": 74.9
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Return",
+          "score": 94.9
+        },
+        "Jynx_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 33 (headbutt)",
+      "tier": "B"
+    },
+    {
+      "species": "Nidoking",
+      "evolved": "Nidoking",
+      "score": 93.3,
+      "best_moveset": [
+        "Shadow Ball",
+        "Fire Blast",
+        "Leer",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Shadow Ball",
+            "Fire Blast",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 62.2
+        },
+        {
+          "moves": [
+            "Shadow Ball",
+            "Fire Blast",
+            "Thunder Punch",
+            "Blizzard"
+          ],
+          "score": 62.2
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Shadow Ball",
+          "score": 93.3
+        },
+        "Jynx_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park (stone)",
+      "tier": "B"
+    },
+    {
+      "species": "Krabby",
+      "evolved": "Kingler",
+      "score": 93.0,
+      "best_moveset": [
+        "Return",
+        "Blizzard",
+        "Surf",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Blizzard",
+            "Surf",
+            "Thief"
+          ],
+          "score": 62.0
+        },
+        {
+          "moves": [
+            "Return",
+            "Blizzard",
+            "Thief",
+            "Crabhammer"
+          ],
+          "score": 62.0
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Return",
+          "score": 93.0
+        },
+        "Jynx_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Cherrygrove City (old_rod)",
       "tier": "B"
     },
     {
@@ -2915,62 +3251,6 @@
       "tier": "B"
     },
     {
-      "species": "Chikorita",
-      "evolved": "Meganium",
-      "score": 91.7,
-      "best_moveset": [
-        "Solar Beam",
-        "Frustration",
-        "Earthquake",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Solar Beam",
-            "Return",
-            "Earthquake",
-            "Iron Tail"
-          ],
-          "score": 91.7
-        },
-        {
-          "moves": [
-            "Razor Leaf",
-            "Frustration",
-            "Earthquake",
-            "Iron Tail"
-          ],
-          "score": 91.7
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Frustration",
-          "score": 91.7
-        },
-        "Jynx_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Starter",
-      "tier": "B"
-    },
-    {
       "species": "Marill",
       "evolved": "Azumarill",
       "score": 91.1,
@@ -2978,7 +3258,7 @@
         "Ice Punch",
         "Blizzard",
         "Surf",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2986,7 +3266,7 @@
             "Ice Punch",
             "Blizzard",
             "Surf",
-            "Return"
+            "Iron Tail"
           ],
           "score": 91.1
         },
@@ -2995,7 +3275,7 @@
             "Ice Punch",
             "Blizzard",
             "Surf",
-            "Iron Tail"
+            "Double-Edge"
           ],
           "score": 91.1
         }
@@ -3033,8 +3313,8 @@
       "best_moveset": [
         "Blizzard",
         "Surf",
-        "Frustration",
-        "Rain Dance"
+        "Return",
+        "Leer"
       ],
       "alt_movesets": [
         {
@@ -3042,7 +3322,7 @@
             "Blizzard",
             "Aurora Beam",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 88.0
         },
@@ -3051,7 +3331,7 @@
             "Blizzard",
             "Aurora Beam",
             "Surf",
-            "Return"
+            "Swift"
           ],
           "score": 88.0
         }
@@ -3080,7 +3360,7 @@
       },
       "variants_tested": 5,
       "first_route": "New Bark Town (good_rod) (stone)",
-      "tier": "B"
+      "tier": "C"
     },
     {
       "species": "Phanpy",
@@ -3088,7 +3368,7 @@
       "score": 87.7,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rollout",
         "Growl"
       ],
@@ -3096,25 +3376,25 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Rollout"
+            "Rollout",
+            "Sunny Day"
           ],
           "score": 87.7
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
+            "Strength",
+            "Rollout",
             "Growl"
           ],
-          "score": 87.7
+          "score": 69.3
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 87.7
         },
         "Jynx_Lv41": {
@@ -3136,7 +3416,7 @@
       },
       "variants_tested": 5,
       "first_route": "Route 46",
-      "tier": "B"
+      "tier": "C"
     },
     {
       "species": "Ekans",
@@ -3145,7 +3425,7 @@
       "best_moveset": [
         "Sludge Bomb",
         "Bite",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -3153,7 +3433,7 @@
           "moves": [
             "Sludge Bomb",
             "Bite",
-            "Return",
+            "Earthquake",
             "Screech"
           ],
           "score": 87.4
@@ -3162,7 +3442,7 @@
           "moves": [
             "Sludge Bomb",
             "Screech",
-            "Frustration",
+            "Return",
             "Earthquake"
           ],
           "score": 87.4
@@ -3192,7 +3472,7 @@
       },
       "variants_tested": 6,
       "first_route": "Route 32",
-      "tier": "B"
+      "tier": "C"
     },
     {
       "species": "Rattata",
@@ -3200,7 +3480,7 @@
       "score": 86.9,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Blizzard",
         "Thunder"
       ],
@@ -3210,16 +3490,16 @@
             "Shadow Ball",
             "Return",
             "Blizzard",
-            "Thunder"
+            "Iron Tail"
           ],
           "score": 86.9
         },
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Blizzard"
+            "Thunder",
+            "Iron Tail"
           ],
           "score": 86.9
         }
@@ -3248,63 +3528,7 @@
       },
       "variants_tested": 6,
       "first_route": "Route 29",
-      "tier": "B"
-    },
-    {
-      "species": "Spearow",
-      "evolved": "Fearow",
-      "score": 83.9,
-      "best_moveset": [
-        "Drill Peck",
-        "Frustration",
-        "Pursuit",
-        "Growl"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Drill Peck",
-            "Frustration",
-            "Return",
-            "Pursuit"
-          ],
-          "score": 83.9
-        },
-        {
-          "moves": [
-            "Drill Peck",
-            "Frustration",
-            "Return",
-            "Thief"
-          ],
-          "score": 83.9
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Frustration",
-          "score": 83.9
-        },
-        "Jynx_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "B"
+      "tier": "C"
     },
     {
       "species": "Tentacool",
@@ -3314,7 +3538,7 @@
         "Blizzard",
         "Sludge Bomb",
         "Surf",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3322,7 +3546,7 @@
             "Blizzard",
             "Sludge Bomb",
             "Surf",
-            "Return"
+            "Icy Wind"
           ],
           "score": 83.3
         },
@@ -3330,8 +3554,8 @@
           "moves": [
             "Blizzard",
             "Sludge Bomb",
-            "Surf",
-            "Icy Wind"
+            "Bubble Beam",
+            "Return"
           ],
           "score": 83.3
         }
@@ -3358,7 +3582,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "New Bark Town (old_rod)",
       "tier": "C"
     },
@@ -3378,7 +3602,7 @@
             "Ice Punch",
             "Earthquake",
             "Sludge Bomb",
-            "Frustration"
+            "Return"
           ],
           "score": 81.8
         },
@@ -3387,7 +3611,7 @@
             "Ice Punch",
             "Earthquake",
             "Sludge Bomb",
-            "Return"
+            "Iron Tail"
           ],
           "score": 81.8
         }
@@ -3424,7 +3648,7 @@
       "score": 80.7,
       "best_moveset": [
         "Shadow Ball",
-        "Frustration",
+        "Return",
         "Ice Punch",
         "Thunder Punch"
       ],
@@ -3434,16 +3658,16 @@
             "Shadow Ball",
             "Return",
             "Ice Punch",
-            "Thunder Punch"
+            "Fire Punch"
           ],
           "score": 80.7
         },
         {
           "moves": [
             "Shadow Ball",
-            "Frustration",
             "Return",
-            "Ice Punch"
+            "Thunder Punch",
+            "Fire Punch"
           ],
           "score": 80.7
         }
@@ -3480,7 +3704,7 @@
       "score": 78.8,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Rollout"
       ],
@@ -3490,23 +3714,23 @@
             "Earthquake",
             "Return",
             "Iron Tail",
-            "Rollout"
+            "Fire Blast"
           ],
           "score": 78.8
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Iron Tail"
+            "Iron Tail",
+            "Thunder Punch"
           ],
           "score": 78.8
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 78.8
         },
         "Jynx_Lv41": {
@@ -3592,7 +3816,7 @@
       "score": 73.3,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Rollout"
       ],
@@ -3600,18 +3824,18 @@
         {
           "moves": [
             "Surf",
-            "Return",
             "Earthquake",
-            "Rollout"
+            "Rollout",
+            "Strength"
           ],
           "score": 73.3
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
-            "Return",
-            "Earthquake"
+            "Earthquake",
+            "Rollout",
+            "Headbutt"
           ],
           "score": 73.3
         }
@@ -3638,7 +3862,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Cherrygrove City (good_rod)",
       "tier": "C"
     },
@@ -3649,7 +3873,7 @@
       "best_moveset": [
         "Solar Beam",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sunny Day"
       ],
       "alt_movesets": [
@@ -3657,8 +3881,8 @@
           "moves": [
             "Solar Beam",
             "Sludge Bomb",
-            "Frustration",
-            "Return"
+            "Return",
+            "Attract"
           ],
           "score": 70.5
         },
@@ -3667,14 +3891,14 @@
             "Solar Beam",
             "Sludge Bomb",
             "Return",
-            "Sunny Day"
+            "Flash"
           ],
           "score": 70.5
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 70.5
         },
         "Jynx_Lv41": {
@@ -3705,7 +3929,7 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Stun Spore"
       ],
       "alt_movesets": [
@@ -3714,16 +3938,16 @@
             "Petal Dance",
             "Sludge Bomb",
             "Return",
-            "Stun Spore"
+            "Sleep Powder"
           ],
-          "score": 70.1
+          "score": 52.6
         },
         {
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
-            "Sleep Powder"
+            "Return",
+            "Poison Powder"
           ],
           "score": 52.6
         }
@@ -3770,14 +3994,14 @@
             "Earthquake",
             "Fire Blast",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
           "score": 68.3
         },
         {
           "moves": [
             "Earthquake",
-            "Fire Blast",
+            "Thunder Punch",
             "Blizzard",
             "Return"
           ],
@@ -3817,7 +4041,7 @@
       "best_moveset": [
         "Blizzard",
         "Surf",
-        "Frustration",
+        "Return",
         "Dragon Breath"
       ],
       "alt_movesets": [
@@ -3826,7 +4050,7 @@
             "Blizzard",
             "Surf",
             "Icy Wind",
-            "Frustration"
+            "Return"
           ],
           "score": 67.6
         },
@@ -3835,7 +4059,7 @@
             "Blizzard",
             "Surf",
             "Icy Wind",
-            "Return"
+            "Dragon Breath"
           ],
           "score": 67.6
         }
@@ -3929,7 +4153,7 @@
       "best_moveset": [
         "Bite",
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -3938,23 +4162,23 @@
             "Bite",
             "Wing Attack",
             "Return",
-            "Screech"
+            "Leech Life"
           ],
-          "score": 66.5
+          "score": 33.3
         },
         {
           "moves": [
             "Bite",
             "Wing Attack",
-            "Frustration",
-            "Return"
+            "Return",
+            "Confuse Ray"
           ],
           "score": 33.3
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 66.5
         },
         "Jynx_Lv41": {
@@ -3979,13 +4203,69 @@
       "tier": "C"
     },
     {
+      "species": "Victreebel",
+      "evolved": "Victreebel",
+      "score": 64.5,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Solar Beam",
+        "Return",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Razor Leaf",
+            "Return",
+            "Stun Spore"
+          ],
+          "score": 64.5
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Solar Beam",
+            "Return",
+            "Sleep Powder"
+          ],
+          "score": 48.4
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Sludge Bomb",
+          "score": 64.5
+        },
+        "Jynx_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 31 (stone)",
+      "tier": "C"
+    },
+    {
       "species": "Delibird",
       "evolved": "Delibird",
       "score": 64.2,
       "best_moveset": [
         "Blizzard",
         "Thief",
-        "Frustration",
+        "Return",
         "Fly"
       ],
       "alt_movesets": [
@@ -3994,7 +4274,7 @@
             "Blizzard",
             "Icy Wind",
             "Thief",
-            "Frustration"
+            "Return"
           ],
           "score": 64.2
         },
@@ -4003,7 +4283,7 @@
             "Blizzard",
             "Icy Wind",
             "Thief",
-            "Return"
+            "Fly"
           ],
           "score": 64.2
         }
@@ -4035,118 +4315,6 @@
       "tier": "C"
     },
     {
-      "species": "Machamp",
-      "evolved": "Machamp",
-      "score": 64.1,
-      "best_moveset": [
-        "Cross Chop",
-        "Frustration",
-        "Fire Blast",
-        "Ice Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Cross Chop",
-            "Return",
-            "Fire Blast",
-            "Ice Punch"
-          ],
-          "score": 64.1
-        },
-        {
-          "moves": [
-            "Cross Chop",
-            "Frustration",
-            "Fire Blast",
-            "Thunder Punch"
-          ],
-          "score": 64.1
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Frustration",
-          "score": 64.1
-        },
-        "Jynx_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift) (trade)",
-      "tier": "C"
-    },
-    {
-      "species": "Heracross",
-      "evolved": "Heracross",
-      "score": 63.3,
-      "best_moveset": [
-        "Frustration",
-        "Earthquake",
-        "Thief",
-        "Sunny Day"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Earthquake",
-            "Thief"
-          ],
-          "score": 63.3
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Earthquake",
-            "Sunny Day"
-          ],
-          "score": 63.3
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Frustration",
-          "score": 63.3
-        },
-        "Jynx_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 33 (headbutt)",
-      "tier": "C"
-    },
-    {
       "species": "Poliwrath",
       "evolved": "Poliwrath",
       "score": 62.7,
@@ -4162,7 +4330,7 @@
             "Ice Punch",
             "Blizzard",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 62.7
         },
@@ -4170,7 +4338,7 @@
           "moves": [
             "Ice Punch",
             "Blizzard",
-            "Surf",
+            "Thief",
             "Return"
           ],
           "score": 62.7
@@ -4203,68 +4371,12 @@
       "tier": "C"
     },
     {
-      "species": "Nidoking",
-      "evolved": "Nidoking",
-      "score": 62.2,
-      "best_moveset": [
-        "Shadow Ball",
-        "Fire Blast",
-        "Ice Punch",
-        "Thunder Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Shadow Ball",
-            "Fire Blast",
-            "Thunder Punch",
-            "Blizzard"
-          ],
-          "score": 62.2
-        },
-        {
-          "moves": [
-            "Shadow Ball",
-            "Fire Blast",
-            "Ice Punch",
-            "Thunder"
-          ],
-          "score": 62.2
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Shadow Ball",
-          "score": 62.2
-        },
-        "Jynx_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park (stone)",
-      "tier": "C"
-    },
-    {
       "species": "Sandshrew",
       "evolved": "Sandslash",
       "score": 62.1,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Thief"
       ],
@@ -4272,9 +4384,9 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Iron Tail"
+            "Iron Tail",
+            "Rollout"
           ],
           "score": 62.1
         },
@@ -4283,14 +4395,14 @@
             "Earthquake",
             "Return",
             "Iron Tail",
-            "Thief"
+            "Sand Attack"
           ],
           "score": 62.1
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 62.1
         },
         "Jynx_Lv41": {
@@ -4315,68 +4427,12 @@
       "tier": "C"
     },
     {
-      "species": "Krabby",
-      "evolved": "Kingler",
-      "score": 62.0,
-      "best_moveset": [
-        "Frustration",
-        "Blizzard",
-        "Surf",
-        "Thief"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Blizzard",
-            "Surf"
-          ],
-          "score": 62.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Blizzard",
-            "Thief"
-          ],
-          "score": 62.0
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Frustration",
-          "score": 62.0
-        },
-        "Jynx_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Cherrygrove City (old_rod)",
-      "tier": "C"
-    },
-    {
       "species": "Shuckle",
       "evolved": "Shuckle",
       "score": 61.2,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Rollout",
         "Encore"
       ],
@@ -4384,11 +4440,11 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Earthquake",
+            "Rollout",
             "Encore"
           ],
-          "score": 43.3
+          "score": 61.2
         },
         {
           "moves": [
@@ -4433,7 +4489,7 @@
       "best_moveset": [
         "Shadow Ball",
         "Bite",
-        "Frustration",
+        "Return",
         "Iron Tail"
       ],
       "alt_movesets": [
@@ -4441,8 +4497,8 @@
           "moves": [
             "Shadow Ball",
             "Bite",
-            "Frustration",
-            "Return"
+            "Headbutt",
+            "Iron Tail"
           ],
           "score": 56.3
         },
@@ -4450,8 +4506,8 @@
           "moves": [
             "Shadow Ball",
             "Bite",
-            "Return",
-            "Iron Tail"
+            "Iron Tail",
+            "Swift"
           ],
           "score": 56.3
         }
@@ -4489,7 +4545,7 @@
       "best_moveset": [
         "Rock Throw",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Fire Blast"
       ],
       "alt_movesets": [
@@ -4498,7 +4554,7 @@
             "Rock Throw",
             "Earthquake",
             "Return",
-            "Fire Blast"
+            "Fire Punch"
           ],
           "score": 56.3
         },
@@ -4506,8 +4562,8 @@
           "moves": [
             "Rock Throw",
             "Earthquake",
-            "Frustration",
-            "Fire Punch"
+            "Fire Blast",
+            "Strength"
           ],
           "score": 56.3
         }
@@ -4545,7 +4601,7 @@
       "best_moveset": [
         "Fire Blast",
         "Bite",
-        "Frustration",
+        "Return",
         "Iron Tail"
       ],
       "alt_movesets": [
@@ -4554,7 +4610,7 @@
             "Fire Blast",
             "Bite",
             "Flame Wheel",
-            "Frustration"
+            "Return"
           ],
           "score": 52.2
         },
@@ -4563,7 +4619,7 @@
             "Fire Blast",
             "Bite",
             "Flame Wheel",
-            "Return"
+            "Iron Tail"
           ],
           "score": 52.2
         }
@@ -4602,18 +4658,9 @@
         "Solar Beam",
         "Psybeam",
         "Stun Spore",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Solar Beam",
-            "Sleep Powder",
-            "Psybeam",
-            "Frustration"
-          ],
-          "score": 38.7
-        },
         {
           "moves": [
             "Solar Beam",
@@ -4622,11 +4669,20 @@
             "Return"
           ],
           "score": 38.7
+        },
+        {
+          "moves": [
+            "Solar Beam",
+            "Sleep Powder",
+            "Return",
+            "Gust"
+          ],
+          "score": 38.7
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 51.6
         },
         "Jynx_Lv41": {
@@ -4651,12 +4707,68 @@
       "tier": "C"
     },
     {
+      "species": "Machop",
+      "evolved": "Machoke",
+      "score": 51.5,
+      "best_moveset": [
+        "Cross Chop",
+        "Return",
+        "Fire Blast",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Cross Chop",
+            "Return",
+            "Fire Blast",
+            "Ice Punch"
+          ],
+          "score": 34.3
+        },
+        {
+          "moves": [
+            "Cross Chop",
+            "Return",
+            "Fire Blast",
+            "Thunder Punch"
+          ],
+          "score": 34.3
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Return",
+          "score": 51.5
+        },
+        "Jynx_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift)",
+      "tier": "C"
+    },
+    {
       "species": "Gligar",
       "evolved": "Gligar",
       "score": 51.1,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Feint Attack",
         "Iron Tail"
       ],
@@ -4665,24 +4777,24 @@
           "moves": [
             "Sludge Bomb",
             "Return",
-            "Feint Attack",
-            "Iron Tail"
+            "Iron Tail",
+            "Thief"
           ],
           "score": 51.1
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Feint Attack"
+            "Sand Attack",
+            "Iron Tail"
           ],
           "score": 51.1
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 51.1
         },
         "Jynx_Lv41": {
@@ -4722,16 +4834,16 @@
             "Sludge Bomb",
             "Fire Blast",
             "Thunder",
-            "Frustration"
+            "Return"
           ],
           "score": 49.4
         },
         {
           "moves": [
-            "Sludge Bomb",
             "Fire Blast",
             "Thunder",
-            "Return"
+            "Sludge",
+            "Thief"
           ],
           "score": 49.4
         }
@@ -4760,7 +4872,7 @@
       },
       "variants_tested": 6,
       "first_route": "Burned Tower",
-      "tier": "C"
+      "tier": "F"
     },
     {
       "species": "Staryu",
@@ -4770,7 +4882,7 @@
         "Blizzard",
         "Thunder",
         "Surf",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -4786,8 +4898,8 @@
           "moves": [
             "Blizzard",
             "Thunder",
-            "Surf",
-            "Return"
+            "Icy Wind",
+            "Waterfall"
           ],
           "score": 48.9
         }
@@ -4814,16 +4926,16 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Cherrygrove City (good_rod)",
-      "tier": "C"
+      "tier": "F"
     },
     {
       "species": "Tyrogue",
       "evolved": "Hitmonchan",
       "score": 48.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Ice Punch",
         "Thunder Punch",
         "Mach Punch"
@@ -4831,26 +4943,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Ice Punch",
-            "Thunder Punch"
+            "Thunder Punch",
+            "Fire Punch"
           ],
           "score": 48.9
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Ice Punch",
-            "Mach Punch"
+            "Thunder Punch",
+            "Dynamic Punch"
           ],
           "score": 48.9
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 48.9
         },
         "Jynx_Lv41": {
@@ -4872,7 +4984,7 @@
       },
       "variants_tested": 6,
       "first_route": "Mt. Mortar (Karate King, requires Surf + Waterfall) (gift)",
-      "tier": "C"
+      "tier": "F"
     },
     {
       "species": "Onix",
@@ -4881,27 +4993,27 @@
       "best_moveset": [
         "Rock Throw",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Screech",
+            "Rock Throw",
             "Earthquake",
-            "Frustration",
-            "Iron Tail"
+            "Iron Tail",
+            "Screech"
           ],
-          "score": 35.8
+          "score": 48.4
         },
         {
           "moves": [
-            "Rock Throw",
+            "Screech",
             "Earthquake",
-            "Frustration",
+            "Return",
             "Iron Tail"
           ],
-          "score": 24.2
+          "score": 35.8
         }
       ],
       "per_boss_mon": {
@@ -4931,62 +5043,6 @@
       "tier": "F"
     },
     {
-      "species": "Victreebel",
-      "evolved": "Victreebel",
-      "score": 48.4,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Solar Beam",
-        "Frustration",
-        "Sleep Powder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Solar Beam",
-            "Return",
-            "Sleep Powder"
-          ],
-          "score": 48.4
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Razor Leaf",
-            "Frustration",
-            "Sleep Powder"
-          ],
-          "score": 48.4
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Sludge Bomb",
-          "score": 48.4
-        },
-        "Jynx_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31 (stone)",
-      "tier": "F"
-    },
-    {
       "species": "Tangela",
       "evolved": "Tangela",
       "score": 48.0,
@@ -5011,7 +5067,7 @@
             "Thief",
             "Solar Beam",
             "Sleep Powder",
-            "Frustration"
+            "Return"
           ],
           "score": 36.0
         }
@@ -5050,7 +5106,7 @@
         "Ice Punch",
         "Blizzard",
         "Surf",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -5058,7 +5114,7 @@
             "Ice Punch",
             "Blizzard",
             "Surf",
-            "Return"
+            "Thief"
           ],
           "score": 46.5
         },
@@ -5066,7 +5122,7 @@
           "moves": [
             "Ice Punch",
             "Blizzard",
-            "Surf",
+            "Return",
             "Thief"
           ],
           "score": 46.5
@@ -5099,6 +5155,62 @@
       "tier": "F"
     },
     {
+      "species": "Venonat",
+      "evolved": "Venomoth",
+      "score": 46.5,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Thief",
+        "Psychic",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Thief",
+            "Psychic",
+            "Solar Beam"
+          ],
+          "score": 34.9
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Thief",
+            "Psychic",
+            "Sleep Powder"
+          ],
+          "score": 34.9
+        }
+      ],
+      "per_boss_mon": {
+        "Xatu_Lv40": {
+          "best_move": "Sludge Bomb",
+          "score": 46.5
+        },
+        "Jynx_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Exeggutor_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slowbro_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Xatu_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Ilex Forest",
+      "tier": "F"
+    },
+    {
       "species": "Togepi",
       "evolved": "Togepi",
       "score": 44.9,
@@ -5114,7 +5226,7 @@
             "Fire Blast",
             "Shadow Ball",
             "Encore",
-            "Frustration"
+            "Return"
           ],
           "score": 44.9
         },
@@ -5123,7 +5235,7 @@
             "Fire Blast",
             "Shadow Ball",
             "Encore",
-            "Return"
+            "Double-Edge"
           ],
           "score": 44.9
         }
@@ -5179,7 +5291,7 @@
             "Thunder",
             "Shadow Ball",
             "Thief",
-            "Frustration"
+            "Return"
           ],
           "score": 44.4
         }
@@ -5216,7 +5328,7 @@
       "score": 43.7,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Twineedle",
         "Pursuit"
       ],
@@ -5226,16 +5338,16 @@
             "Sludge Bomb",
             "Return",
             "Twineedle",
-            "Pursuit"
+            "Sunny Day"
           ],
           "score": 43.7
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Twineedle"
+            "Twineedle",
+            "Attract"
           ],
           "score": 43.7
         }
@@ -5273,7 +5385,7 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Stun Spore"
       ],
       "alt_movesets": [
@@ -5282,16 +5394,16 @@
             "Petal Dance",
             "Sludge Bomb",
             "Return",
-            "Stun Spore"
+            "Sleep Powder"
           ],
-          "score": 43.1
+          "score": 32.4
         },
         {
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
-            "Sleep Powder"
+            "Return",
+            "Poison Powder"
           ],
           "score": 32.4
         }
@@ -5328,7 +5440,7 @@
       "score": 38.6,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Thief",
         "Leech Life"
       ],
@@ -5338,16 +5450,16 @@
             "Sludge Bomb",
             "Return",
             "Thief",
-            "Leech Life"
+            "Solar Beam"
           ],
           "score": 38.6
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Thief"
+            "Thief",
+            "Scary Face"
           ],
           "score": 38.6
         }
@@ -5374,44 +5486,44 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 30",
       "tier": "F"
     },
     {
-      "species": "Venonat",
-      "evolved": "Venomoth",
-      "score": 34.9,
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 37.9,
       "best_moveset": [
         "Sludge Bomb",
-        "Thief",
-        "Psychic",
-        "Solar Beam"
+        "Solar Beam",
+        "Return",
+        "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Thief",
-            "Psychic",
-            "Sleep Powder"
+            "Razor Leaf",
+            "Return",
+            "Stun Spore"
           ],
-          "score": 34.9
+          "score": 37.9
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Thief",
-            "Psychic",
-            "Frustration"
+            "Solar Beam",
+            "Return",
+            "Sleep Powder"
           ],
-          "score": 34.9
+          "score": 28.4
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
           "best_move": "Sludge Bomb",
-          "score": 34.9
+          "score": 37.9
         },
         "Jynx_Lv41": {
           "best_move": "",
@@ -5430,64 +5542,8 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
-      "first_route": "Ilex Forest",
-      "tier": "F"
-    },
-    {
-      "species": "Machop",
-      "evolved": "Machoke",
-      "score": 34.3,
-      "best_moveset": [
-        "Cross Chop",
-        "Frustration",
-        "Fire Blast",
-        "Ice Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Cross Chop",
-            "Return",
-            "Fire Blast",
-            "Ice Punch"
-          ],
-          "score": 34.3
-        },
-        {
-          "moves": [
-            "Cross Chop",
-            "Frustration",
-            "Fire Blast",
-            "Thunder Punch"
-          ],
-          "score": 34.3
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Frustration",
-          "score": 34.3
-        },
-        "Jynx_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift)",
+      "variants_tested": 5,
+      "first_route": "Route 31",
       "tier": "F"
     },
     {
@@ -5553,7 +5609,7 @@
       "best_moveset": [
         "Thief",
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Solar Beam"
       ],
       "alt_movesets": [
@@ -5562,7 +5618,7 @@
             "Thief",
             "Wing Attack",
             "Return",
-            "Solar Beam"
+            "Double Team"
           ],
           "score": 31.4
         },
@@ -5570,15 +5626,15 @@
           "moves": [
             "Thief",
             "Wing Attack",
-            "Frustration",
-            "Return"
+            "Return",
+            "Sunny Day"
           ],
           "score": 31.4
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 31.4
         },
         "Jynx_Lv41": {
@@ -5610,7 +5666,7 @@
         "Bite",
         "Blizzard",
         "Thunder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -5618,7 +5674,7 @@
             "Bite",
             "Blizzard",
             "Thunder",
-            "Return"
+            "Iron Tail"
           ],
           "score": 28.7
         },
@@ -5627,7 +5683,7 @@
             "Bite",
             "Blizzard",
             "Thunder",
-            "Iron Tail"
+            "Strength"
           ],
           "score": 28.7
         }
@@ -5659,69 +5715,13 @@
       "tier": "F"
     },
     {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 28.4,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Solar Beam",
-        "Frustration",
-        "Sleep Powder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Solar Beam",
-            "Return",
-            "Sleep Powder"
-          ],
-          "score": 28.4
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Razor Leaf",
-            "Frustration",
-            "Sleep Powder"
-          ],
-          "score": 28.4
-        }
-      ],
-      "per_boss_mon": {
-        "Xatu_Lv40": {
-          "best_move": "Sludge Bomb",
-          "score": 28.4
-        },
-        "Jynx_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Exeggutor_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slowbro_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Xatu_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31",
-      "tier": "F"
-    },
-    {
       "species": "Nidoran M",
       "evolved": "Nidorino",
       "score": 26.9,
       "best_moveset": [
         "Blizzard",
         "Thunder",
-        "Frustration",
+        "Return",
         "Thief"
       ],
       "alt_movesets": [
@@ -5730,7 +5730,7 @@
             "Blizzard",
             "Thunder",
             "Return",
-            "Thief"
+            "Iron Tail"
           ],
           "score": 26.9
         },
@@ -5738,7 +5738,7 @@
           "moves": [
             "Blizzard",
             "Thunder",
-            "Frustration",
+            "Thief",
             "Iron Tail"
           ],
           "score": 26.9
@@ -5776,16 +5776,16 @@
       "score": 16.8,
       "best_moveset": [
         "Blizzard",
-        "Frustration",
+        "Return",
         "Surf",
-        "Rain Dance"
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Blizzard",
             "Aurora Beam",
-            "Frustration",
+            "Return",
             "Surf"
           ],
           "score": 16.8
@@ -5793,9 +5793,9 @@
         {
           "moves": [
             "Blizzard",
-            "Aurora Beam",
             "Return",
-            "Surf"
+            "Surf",
+            "Icy Wind"
           ],
           "score": 16.8
         }
@@ -5833,7 +5833,7 @@
       "best_moveset": [
         "Sludge Bomb",
         "Solar Beam",
-        "Frustration",
+        "Return",
         "Sunny Day"
       ],
       "alt_movesets": [
@@ -5841,24 +5841,24 @@
           "moves": [
             "Sludge Bomb",
             "Solar Beam",
-            "Frustration",
-            "Return"
+            "Return",
+            "Attract"
           ],
           "score": 8.6
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
+            "Solar Beam",
             "Return",
-            "Mega Drain"
+            "Flash"
           ],
           "score": 8.6
         }
       ],
       "per_boss_mon": {
         "Xatu_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 8.6
         },
         "Jynx_Lv41": {
@@ -6148,45 +6148,26 @@
         "Red": 3.5
       }
     },
-    "Golem": {
-      "total": 154.0,
-      "bosses": {
-        "Koga": 17.5,
-        "Bruno": -7.0,
-        "Karen": 13.0,
-        "Lance": 26.0,
-        "Lt. Surge": 31.0,
-        "Sabrina": 0.0,
-        "Erika": -4.5,
-        "Misty": -10.0,
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
-    "Rhyhorn": {
-      "total": 154.0,
-      "bosses": {
-        "Koga": 17.5,
-        "Bruno": -7.0,
-        "Karen": 13.0,
-        "Lance": 26.0,
-        "Lt. Surge": 31.0,
-        "Sabrina": 0.0,
-        "Erika": -4.5,
-        "Misty": -10.0,
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
     "Geodude": {
+      "total": 154.0,
+      "bosses": {
+        "Koga": 17.5,
+        "Bruno": -7.0,
+        "Karen": 13.0,
+        "Lance": 26.0,
+        "Lt. Surge": 31.0,
+        "Sabrina": 0.0,
+        "Erika": -4.5,
+        "Misty": -10.0,
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
+    "Golem": {
       "total": 154.0,
       "bosses": {
         "Koga": 17.5,
@@ -6262,6 +6243,25 @@
         "Red": 12.0
       }
     },
+    "Rhyhorn": {
+      "total": 154.0,
+      "bosses": {
+        "Koga": 17.5,
+        "Bruno": -7.0,
+        "Karen": 13.0,
+        "Lance": 26.0,
+        "Lt. Surge": 31.0,
+        "Sabrina": 0.0,
+        "Erika": -4.5,
+        "Misty": -10.0,
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
     "Magnemite": {
       "total": 150.0,
       "bosses": {
@@ -6279,6 +6279,25 @@
         "Blaine": -6.0,
         "Blue": 14.0,
         "Red": 11.0
+      }
+    },
+    "Gyarados": {
+      "total": 125.5,
+      "bosses": {
+        "Koga": 10.0,
+        "Bruno": 22.0,
+        "Karen": 9.0,
+        "Lance": 6.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 0.0,
+        "Erika": 15.0,
+        "Misty": 7.5,
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
       }
     },
     "Magikarp": {
@@ -6301,25 +6320,6 @@
       }
     },
     "Mantine": {
-      "total": 125.5,
-      "bosses": {
-        "Koga": 10.0,
-        "Bruno": 22.0,
-        "Karen": 9.0,
-        "Lance": 6.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 0.0,
-        "Erika": 15.0,
-        "Misty": 7.5,
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
-    "Gyarados": {
       "total": 125.5,
       "bosses": {
         "Koga": 10.0,
@@ -6414,25 +6414,6 @@
         "Red": 7.0
       }
     },
-    "Nidoqueen": {
-      "total": 101.5,
-      "bosses": {
-        "Koga": 9.0,
-        "Bruno": 6.5,
-        "Karen": 9.5,
-        "Lance": -2.0,
-        "Lt. Surge": 33.0,
-        "Sabrina": -7.0,
-        "Erika": 12.0,
-        "Misty": -16.0,
-        "Janine": 13.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 12.0,
-        "Blaine": 11.5,
-        "Blue": 3.0,
-        "Red": 6.0
-      }
-    },
     "Nidoking": {
       "total": 101.5,
       "bosses": {
@@ -6452,22 +6433,22 @@
         "Red": 6.0
       }
     },
-    "Shuckle": {
-      "total": 97.5,
+    "Nidoqueen": {
+      "total": 101.5,
       "bosses": {
-        "Koga": 13.0,
-        "Bruno": -6.5,
-        "Karen": 12.5,
-        "Lance": 15.5,
-        "Lt. Surge": -3.0,
-        "Sabrina": 10.5,
+        "Koga": 9.0,
+        "Bruno": 6.5,
+        "Karen": 9.5,
+        "Lance": -2.0,
+        "Lt. Surge": 33.0,
+        "Sabrina": -7.0,
         "Erika": 12.0,
-        "Misty": -1.5,
-        "Janine": 16.0,
-        "Brock": -15.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 8.5,
-        "Blue": 15.5,
+        "Misty": -16.0,
+        "Janine": 13.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 12.0,
+        "Blaine": 11.5,
+        "Blue": 3.0,
         "Red": 6.0
       }
     },
@@ -6487,6 +6468,25 @@
         "Silver - Mt Moon": 13.5,
         "Blaine": 14.0,
         "Blue": 14.0,
+        "Red": 6.0
+      }
+    },
+    "Shuckle": {
+      "total": 97.5,
+      "bosses": {
+        "Koga": 13.0,
+        "Bruno": -6.5,
+        "Karen": 12.5,
+        "Lance": 15.5,
+        "Lt. Surge": -3.0,
+        "Sabrina": 10.5,
+        "Erika": 12.0,
+        "Misty": -1.5,
+        "Janine": 16.0,
+        "Brock": -15.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 8.5,
+        "Blue": 15.5,
         "Red": 6.0
       }
     },
@@ -6528,25 +6528,6 @@
         "Red": 4.0
       }
     },
-    "Starmie": {
-      "total": 90.0,
-      "bosses": {
-        "Koga": 8.5,
-        "Bruno": 21.0,
-        "Karen": 1.0,
-        "Lance": 8.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 3.5,
-        "Erika": -5.5,
-        "Misty": 5.5,
-        "Janine": 11.5,
-        "Brock": 12.5,
-        "Silver - Mt Moon": 7.5,
-        "Blaine": 14.0,
-        "Blue": 8.5,
-        "Red": 4.0
-      }
-    },
     "Slowpoke": {
       "total": 90.0,
       "bosses": {
@@ -6566,7 +6547,26 @@
         "Red": 4.0
       }
     },
-    "Tentacruel": {
+    "Starmie": {
+      "total": 90.0,
+      "bosses": {
+        "Koga": 8.5,
+        "Bruno": 21.0,
+        "Karen": 1.0,
+        "Lance": 8.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 3.5,
+        "Erika": -5.5,
+        "Misty": 5.5,
+        "Janine": 11.5,
+        "Brock": 12.5,
+        "Silver - Mt Moon": 7.5,
+        "Blaine": 14.0,
+        "Blue": 8.5,
+        "Red": 4.0
+      }
+    },
+    "Tentacool": {
       "total": 74.0,
       "bosses": {
         "Koga": 8.5,
@@ -6585,7 +6585,7 @@
         "Red": 1.0
       }
     },
-    "Tentacool": {
+    "Tentacruel": {
       "total": 74.0,
       "bosses": {
         "Koga": 8.5,

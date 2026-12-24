@@ -18,7 +18,7 @@
             "Shadow Ball",
             "Strength",
             "Feint Attack",
-            "Encore"
+            "Bulk Up"
           ],
           "score": 624.0
         },
@@ -27,7 +27,7 @@
             "Shadow Ball",
             "Strength",
             "Feint Attack",
-            "Yawn"
+            "Encore"
           ],
           "score": 624.0
         }
@@ -344,8 +344,8 @@
       "score": 554.0,
       "best_moveset": [
         "Shadow Ball",
-        "Strength",
         "Feint Attack",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
@@ -904,28 +904,28 @@
       "score": 488.6,
       "best_moveset": [
         "Shadow Ball",
-        "Calm Mind",
+        "Feint Attack",
         "Strength",
-        "Psychic"
+        "Calm Mind"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
             "Feint Attack",
-            "Strength",
-            "Psychic"
+            "Double-Edge",
+            "Calm Mind"
           ],
-          "score": 483.5
+          "score": 488.6
         },
         {
           "moves": [
             "Shadow Ball",
-            "Feint Attack",
-            "Double-Edge",
+            "Calm Mind",
+            "Strength",
             "Psychic"
           ],
-          "score": 483.5
+          "score": 488.6
         }
       ],
       "per_boss_mon": {
@@ -1016,16 +1016,16 @@
       "score": 473.3,
       "best_moveset": [
         "Earthquake",
-        "Strength",
         "Reflect",
+        "Strength",
         "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
-            "Strength",
             "Light Screen",
+            "Strength",
             "Toxic"
           ],
           "score": 458.8
@@ -1689,8 +1689,8 @@
       "best_moveset": [
         "Feint Attack",
         "Needle Arm",
-        "Strength",
-        "Leech Seed"
+        "Leech Seed",
+        "Strength"
       ],
       "alt_movesets": [
         {
@@ -1706,8 +1706,8 @@
           "moves": [
             "Feint Attack",
             "Giga Drain",
-            "Strength",
-            "Leech Seed"
+            "Leech Seed",
+            "Strength"
           ],
           "score": 388.2
         }
@@ -2800,6 +2800,62 @@
       },
       "variants_tested": 5,
       "first_route": "Victory Road",
+      "tier": "B"
+    },
+    {
+      "species": "Shroomish",
+      "evolved": "Breloom",
+      "score": 306.1,
+      "best_moveset": [
+        "Sky Uppercut",
+        "Bulk Up",
+        "Sludge Bomb",
+        "Leech Seed"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sky Uppercut",
+            "Bulk Up",
+            "Sludge Bomb",
+            "Strength"
+          ],
+          "score": 235.9
+        },
+        {
+          "moves": [
+            "Sky Uppercut",
+            "Brick Break",
+            "Bulk Up",
+            "Sludge Bomb"
+          ],
+          "score": 235.9
+        }
+      ],
+      "per_boss_mon": {
+        "Dusclops_Lv48": {
+          "best_move": "Sludge Bomb",
+          "score": 110.0
+        },
+        "Banette_Lv49": {
+          "best_move": "Sludge Bomb",
+          "score": 136.0
+        },
+        "Sableye_Lv50": {
+          "best_move": "Sludge Bomb",
+          "score": 60.1
+        },
+        "Banette #2_Lv49": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Dusclops_Lv51": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Petalburg Woods",
       "tier": "B"
     },
     {
@@ -3930,7 +3986,7 @@
         "Surf",
         "Toxic",
         "Ice Beam",
-        "Solar Beam"
+        "Giga Drain"
       ],
       "alt_movesets": [
         {
@@ -3938,7 +3994,7 @@
             "Surf",
             "Thief",
             "Ice Beam",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 232.9
         },
@@ -4651,62 +4707,6 @@
       "tier": "C"
     },
     {
-      "species": "Shroomish",
-      "evolved": "Breloom",
-      "score": 235.9,
-      "best_moveset": [
-        "Sky Uppercut",
-        "Bulk Up",
-        "Sludge Bomb",
-        "Strength"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sky Uppercut",
-            "Brick Break",
-            "Bulk Up",
-            "Sludge Bomb"
-          ],
-          "score": 235.9
-        },
-        {
-          "moves": [
-            "Brick Break",
-            "Bulk Up",
-            "Sludge Bomb",
-            "Strength"
-          ],
-          "score": 235.9
-        }
-      ],
-      "per_boss_mon": {
-        "Dusclops_Lv48": {
-          "best_move": "Sludge Bomb",
-          "score": 110.0
-        },
-        "Banette_Lv49": {
-          "best_move": "Sludge Bomb",
-          "score": 125.9
-        },
-        "Sableye_Lv50": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Banette #2_Lv49": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Dusclops_Lv51": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Petalburg Woods",
-      "tier": "C"
-    },
-    {
       "species": "Volbeat",
       "evolved": "Volbeat",
       "score": 234.9,
@@ -4890,7 +4890,7 @@
             "Thief",
             "Light Screen",
             "Reflect",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 170.0
         },
@@ -4899,7 +4899,7 @@
             "Thief",
             "Light Screen",
             "Reflect",
-            "Giga Drain"
+            "Solar Beam"
           ],
           "score": 170.0
         }
@@ -5050,15 +5050,15 @@
         "Thunderbolt",
         "Thief",
         "Thunder Wave",
-        "Strength"
+        "Light Screen"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunderbolt",
             "Thief",
-            "Thunder",
-            "Thunder Wave"
+            "Thunder Wave",
+            "Strength"
           ],
           "score": 224.7
         },
@@ -5066,8 +5066,8 @@
           "moves": [
             "Thunderbolt",
             "Thief",
-            "Thunder Wave",
-            "Secret Power"
+            "Thunder",
+            "Thunder Wave"
           ],
           "score": 224.7
         }
@@ -5223,19 +5223,19 @@
       "alt_movesets": [
         {
           "moves": [
-            "Solar Beam",
+            "Giga Drain",
             "Light Screen",
             "Toxic",
-            "Sludge Bomb"
+            "Secret Power"
           ],
-          "score": 218.6
+          "score": 220.0
         },
         {
           "moves": [
             "Solar Beam",
             "Light Screen",
             "Toxic",
-            "Secret Power"
+            "Sludge Bomb"
           ],
           "score": 218.6
         }
@@ -5554,7 +5554,7 @@
         "Surf",
         "Toxic",
         "Ice Beam",
-        "Solar Beam"
+        "Giga Drain"
       ],
       "alt_movesets": [
         {
@@ -5571,7 +5571,7 @@
             "Surf",
             "Hydro Pump",
             "Thief",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 165.4
         }
@@ -5665,8 +5665,8 @@
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
-        "Strength",
-        "Light Screen"
+        "Light Screen",
+        "Strength"
       ],
       "alt_movesets": [
         {
@@ -5721,18 +5721,18 @@
       "best_moveset": [
         "Sludge Bomb",
         "Giga Drain",
-        "Toxic",
-        "Secret Power"
+        "Light Screen",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Solar Beam",
-            "Light Screen",
-            "Toxic"
+            "Giga Drain",
+            "Toxic",
+            "Secret Power"
           ],
-          "score": 133.3
+          "score": 134.0
         },
         {
           "moves": [
@@ -5930,7 +5930,7 @@
     }
   ],
   "future_values": {
-    "Magneton": {
+    "Magnemite": {
       "total": 62.5,
       "bosses": {
         "Glacia": 22.0,
@@ -5939,7 +5939,7 @@
         "Steven": 19.0
       }
     },
-    "Magnemite": {
+    "Magneton": {
       "total": 62.5,
       "bosses": {
         "Glacia": 22.0,
@@ -5984,15 +5984,6 @@
         "Steven": 6.0
       }
     },
-    "Ludicolo": {
-      "total": 31.0,
-      "bosses": {
-        "Glacia": 14.0,
-        "Drake": -6.5,
-        "Wallace": 14.0,
-        "Steven": 9.5
-      }
-    },
     "Lombre": {
       "total": 31.0,
       "bosses": {
@@ -6003,6 +5994,15 @@
       }
     },
     "Lotad": {
+      "total": 31.0,
+      "bosses": {
+        "Glacia": 14.0,
+        "Drake": -6.5,
+        "Wallace": 14.0,
+        "Steven": 9.5
+      }
+    },
+    "Ludicolo": {
       "total": 31.0,
       "bosses": {
         "Glacia": 14.0,
@@ -6029,7 +6029,7 @@
         "Steven": 10.5
       }
     },
-    "Lairon": {
+    "Aron": {
       "total": 27.5,
       "bosses": {
         "Glacia": 15.0,
@@ -6038,7 +6038,7 @@
         "Steven": 10.0
       }
     },
-    "Aron": {
+    "Lairon": {
       "total": 27.5,
       "bosses": {
         "Glacia": 15.0,
@@ -6074,24 +6074,6 @@
         "Steven": 4.0
       }
     },
-    "Seedot": {
-      "total": 22.5,
-      "bosses": {
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
-    "Shiftry": {
-      "total": 22.5,
-      "bosses": {
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
     "Cacnea": {
       "total": 22.5,
       "bosses": {
@@ -6110,13 +6092,22 @@
         "Steven": 7.5
       }
     },
-    "Tentacruel": {
-      "total": 22.0,
+    "Seedot": {
+      "total": 22.5,
       "bosses": {
-        "Glacia": 9.0,
-        "Drake": -1.0,
-        "Wallace": 7.5,
-        "Steven": 6.5
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Shiftry": {
+      "total": 22.5,
+      "bosses": {
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
       }
     },
     "Lileep": {
@@ -6137,6 +6128,15 @@
         "Steven": 6.5
       }
     },
+    "Tentacruel": {
+      "total": 22.0,
+      "bosses": {
+        "Glacia": 9.0,
+        "Drake": -1.0,
+        "Wallace": 7.5,
+        "Steven": 6.5
+      }
+    },
     "Electrike": {
       "total": 21.0,
       "bosses": {
@@ -6146,25 +6146,7 @@
         "Steven": 2.5
       }
     },
-    "Plusle": {
-      "total": 21.0,
-      "bosses": {
-        "Glacia": 10.5,
-        "Drake": -2.5,
-        "Wallace": 10.5,
-        "Steven": 2.5
-      }
-    },
-    "Mareep": {
-      "total": 21.0,
-      "bosses": {
-        "Glacia": 10.5,
-        "Drake": -2.5,
-        "Wallace": 10.5,
-        "Steven": 2.5
-      }
-    },
-    "Raichu": {
+    "Electrode": {
       "total": 21.0,
       "bosses": {
         "Glacia": 10.5,
@@ -6174,6 +6156,15 @@
       }
     },
     "Manectric": {
+      "total": 21.0,
+      "bosses": {
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
+      }
+    },
+    "Mareep": {
       "total": 21.0,
       "bosses": {
         "Glacia": 10.5,
@@ -6192,6 +6183,15 @@
       }
     },
     "Pikachu": {
+      "total": 21.0,
+      "bosses": {
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
+      }
+    },
+    "Plusle": {
       "total": 21.0,
       "bosses": {
         "Glacia": 10.5,

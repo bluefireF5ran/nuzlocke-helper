@@ -372,17 +372,17 @@
       "score": 295.8,
       "best_moveset": [
         "Strength",
+        "Bulk Up",
         "Encore",
-        "Yawn",
-        "Bulk Up"
+        "Yawn"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Secret Power",
             "Slash",
-            "Yawn",
-            "Bulk Up"
+            "Bulk Up",
+            "Yawn"
           ],
           "score": 253.3
         },
@@ -390,8 +390,8 @@
           "moves": [
             "Secret Power",
             "Slash",
-            "Encore",
-            "Bulk Up"
+            "Bulk Up",
+            "Encore"
           ],
           "score": 252.0
         }
@@ -412,6 +412,58 @@
         "Slaking_Lv31": {
           "best_move": "Strength",
           "score": 43.8
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Petalburg Woods",
+      "tier": "A"
+    },
+    {
+      "species": "Shroomish",
+      "evolved": "Breloom",
+      "score": 279.9,
+      "best_moveset": [
+        "Mach Punch",
+        "Bulk Up",
+        "Sludge Bomb",
+        "Leech Seed"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Mach Punch",
+            "Sludge Bomb",
+            "Leech Seed",
+            "Strength"
+          ],
+          "score": 219.8
+        },
+        {
+          "moves": [
+            "Mach Punch",
+            "Bulk Up",
+            "Sludge Bomb",
+            "Strength"
+          ],
+          "score": 207.6
+        }
+      ],
+      "per_boss_mon": {
+        "Spinda_Lv27": {
+          "best_move": "Mach Punch",
+          "score": 75.0
+        },
+        "Vigoroth_Lv27": {
+          "best_move": "Mach Punch",
+          "score": 86.0
+        },
+        "Linoone_Lv29": {
+          "best_move": "Mach Punch",
+          "score": 91.0
+        },
+        "Slaking_Lv31": {
+          "best_move": "Mach Punch",
+          "score": 27.9
         }
       },
       "variants_tested": 5,
@@ -731,58 +783,6 @@
       "tier": "A"
     },
     {
-      "species": "Shroomish",
-      "evolved": "Breloom",
-      "score": 219.8,
-      "best_moveset": [
-        "Mach Punch",
-        "Sludge Bomb",
-        "Strength",
-        "Leech Seed"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Mach Punch",
-            "Bulk Up",
-            "Sludge Bomb",
-            "Strength"
-          ],
-          "score": 207.6
-        },
-        {
-          "moves": [
-            "Mach Punch",
-            "Bulk Up",
-            "Sludge Bomb",
-            "Headbutt"
-          ],
-          "score": 207.6
-        }
-      ],
-      "per_boss_mon": {
-        "Spinda_Lv27": {
-          "best_move": "Mach Punch",
-          "score": 75.0
-        },
-        "Vigoroth_Lv27": {
-          "best_move": "Mach Punch",
-          "score": 86.0
-        },
-        "Linoone_Lv29": {
-          "best_move": "Mach Punch",
-          "score": 58.8
-        },
-        "Slaking_Lv31": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Petalburg Woods",
-      "tier": "A"
-    },
-    {
       "species": "Electrike",
       "evolved": "Manectric",
       "score": 203.1,
@@ -1040,6 +1040,58 @@
       },
       "variants_tested": 5,
       "first_route": "Granite Cave",
+      "tier": "B"
+    },
+    {
+      "species": "Marill",
+      "evolved": "Azumarill",
+      "score": 161.0,
+      "best_moveset": [
+        "Ice Beam",
+        "Strength",
+        "Rock Smash",
+        "Charm"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Strength",
+            "Toxic",
+            "Rock Smash"
+          ],
+          "score": 156.3
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Strength",
+            "Toxic",
+            "Water Gun"
+          ],
+          "score": 156.3
+        }
+      ],
+      "per_boss_mon": {
+        "Spinda_Lv27": {
+          "best_move": "Ice Beam",
+          "score": 75.0
+        },
+        "Vigoroth_Lv27": {
+          "best_move": "Ice Beam",
+          "score": 86.0
+        },
+        "Linoone_Lv29": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Slaking_Lv31": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 104",
       "tier": "B"
     },
     {
@@ -1352,58 +1404,6 @@
       },
       "variants_tested": 5,
       "first_route": "Meteor Falls",
-      "tier": "B"
-    },
-    {
-      "species": "Marill",
-      "evolved": "Azumarill",
-      "score": 156.3,
-      "best_moveset": [
-        "Ice Beam",
-        "Strength",
-        "Toxic",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Strength",
-            "Toxic",
-            "Water Gun"
-          ],
-          "score": 156.3
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Toxic",
-            "Secret Power",
-            "Rock Smash"
-          ],
-          "score": 156.3
-        }
-      ],
-      "per_boss_mon": {
-        "Spinda_Lv27": {
-          "best_move": "Ice Beam",
-          "score": 75.0
-        },
-        "Vigoroth_Lv27": {
-          "best_move": "Ice Beam",
-          "score": 81.3
-        },
-        "Linoone_Lv29": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Slaking_Lv31": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 104",
       "tier": "B"
     },
     {
@@ -2046,7 +2046,7 @@
             "Psychic",
             "Toxic",
             "Stun Spore",
-            "Hidden Power"
+            "Gust"
           ],
           "score": 96.9
         },
@@ -2210,8 +2210,8 @@
           "moves": [
             "Leaf Blade",
             "Toxic",
-            "Strength",
-            "Pursuit"
+            "Secret Power",
+            "Rock Smash"
           ],
           "score": 82.6
         }
@@ -2253,8 +2253,8 @@
           "moves": [
             "Leech Seed",
             "Toxic",
-            "Hidden Power",
-            "Feint Attack"
+            "Feint Attack",
+            "Hidden Power"
           ],
           "score": 77.9
         },
@@ -2711,6 +2711,20 @@
     {
       "species": [
         "Sableye",
+        "Shroomish"
+      ],
+      "evolved": [
+        "Sableye",
+        "Breloom"
+      ],
+      "core_score": 399.0,
+      "combined_coverage": 395.0,
+      "switch_safety": 4,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Sableye",
         "Makuhita"
       ],
       "evolved": [
@@ -2828,20 +2842,6 @@
       "evolved": [
         "Sableye",
         "Solrock"
-      ],
-      "core_score": 395.0,
-      "combined_coverage": 395.0,
-      "switch_safety": 0,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Sableye",
-        "Slugma"
-      ],
-      "evolved": [
-        "Sableye",
-        "Slugma"
       ],
       "core_score": 395.0,
       "combined_coverage": 395.0,
@@ -2970,7 +2970,7 @@
         "Steven": 9.5
       }
     },
-    "Seedot": {
+    "Nuzleaf": {
       "total": 95.0,
       "bosses": {
         "Shelly - Weather Institute": 9.0,
@@ -2994,7 +2994,7 @@
         "Steven": 7.5
       }
     },
-    "Nuzleaf": {
+    "Seedot": {
       "total": 95.0,
       "bosses": {
         "Shelly - Weather Institute": 9.0,
@@ -3042,7 +3042,7 @@
         "Steven": -4.5
       }
     },
-    "Taillow": {
+    "Swellow": {
       "total": 91.5,
       "bosses": {
         "Shelly - Weather Institute": 0.0,
@@ -3066,7 +3066,7 @@
         "Steven": -4.5
       }
     },
-    "Swellow": {
+    "Taillow": {
       "total": 91.5,
       "bosses": {
         "Shelly - Weather Institute": 0.0,
@@ -3114,7 +3114,7 @@
         "Steven": 7.0
       }
     },
-    "Wurmple": {
+    "Nincada": {
       "total": 88.5,
       "bosses": {
         "Shelly - Weather Institute": 9.0,
@@ -3162,7 +3162,7 @@
         "Steven": 1.0
       }
     },
-    "Nincada": {
+    "Wurmple": {
       "total": 88.5,
       "bosses": {
         "Shelly - Weather Institute": 9.0,
@@ -3306,7 +3306,7 @@
         "Steven": 2.5
       }
     },
-    "Plusle": {
+    "Minun": {
       "total": 55.0,
       "bosses": {
         "Shelly - Weather Institute": 4.5,
@@ -3330,7 +3330,7 @@
         "Steven": 2.5
       }
     },
-    "Minun": {
+    "Plusle": {
       "total": 55.0,
       "bosses": {
         "Shelly - Weather Institute": 4.5,
@@ -3450,7 +3450,7 @@
         "Steven": 10.5
       }
     },
-    "Golem": {
+    "Geodude": {
       "total": 45.5,
       "bosses": {
         "Shelly - Weather Institute": -3.0,
@@ -3474,7 +3474,7 @@
         "Steven": 3.5
       }
     },
-    "Geodude": {
+    "Golem": {
       "total": 45.5,
       "bosses": {
         "Shelly - Weather Institute": -3.0,
@@ -3522,7 +3522,7 @@
         "Steven": 13.0
       }
     },
-    "Machop": {
+    "Machamp": {
       "total": 22.5,
       "bosses": {
         "Shelly - Weather Institute": 12.0,
@@ -3546,7 +3546,7 @@
         "Steven": 2.0
       }
     },
-    "Makuhita": {
+    "Machop": {
       "total": 22.5,
       "bosses": {
         "Shelly - Weather Institute": 12.0,

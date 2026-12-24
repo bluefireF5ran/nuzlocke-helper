@@ -3,6 +3,54 @@
   "species_count": 93,
   "rankings": [
     {
+      "species": "Arcanine",
+      "evolved": "Arcanine",
+      "score": 254.0,
+      "best_moveset": [
+        "Fire Blast",
+        "Return",
+        "Leer",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Return",
+            "Dig",
+            "Iron Tail"
+          ],
+          "score": 237.4
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Return",
+            "Dig",
+            "Bite"
+          ],
+          "score": 237.4
+        }
+      ],
+      "per_boss_mon": {
+        "Houndour_Lv33": {
+          "best_move": "Return",
+          "score": 77.0
+        },
+        "Koffing_Lv33": {
+          "best_move": "Fire Blast",
+          "score": 74.0
+        },
+        "Houndoom_Lv35": {
+          "best_move": "Return",
+          "score": 103.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 35 (stone)",
+      "tier": "S"
+    },
+    {
       "species": "Chinchou",
       "evolved": "Lanturn",
       "score": 254.0,
@@ -10,13 +58,13 @@
         "Surf",
         "Thunder",
         "Thunder Wave",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Thunder",
+            "Spark",
             "Thunder Wave",
             "Return"
           ],
@@ -25,9 +73,9 @@
         {
           "moves": [
             "Surf",
+            "Thunder",
             "Spark",
-            "Thunder Wave",
-            "Frustration"
+            "Thunder Wave"
           ],
           "score": 254.0
         }
@@ -56,7 +104,7 @@
       "score": 254.0,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Ice Punch",
         "Dig"
       ],
@@ -66,15 +114,15 @@
             "Surf",
             "Return",
             "Ice Punch",
-            "Dig"
+            "Confusion"
           ],
           "score": 254.0
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
-            "Ice Punch",
+            "Return",
+            "Dig",
             "Confusion"
           ],
           "score": 254.0
@@ -105,7 +153,7 @@
       "best_moveset": [
         "Dig",
         "Rock Throw",
-        "Frustration",
+        "Return",
         "Dynamic Punch"
       ],
       "alt_movesets": [
@@ -113,8 +161,8 @@
           "moves": [
             "Dig",
             "Rock Throw",
-            "Frustration",
-            "Return"
+            "Return",
+            "Fire Blast"
           ],
           "score": 254.0
         },
@@ -122,7 +170,7 @@
           "moves": [
             "Dig",
             "Rock Throw",
-            "Return",
+            "Strength",
             "Dynamic Punch"
           ],
           "score": 254.0
@@ -134,7 +182,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
@@ -152,7 +200,7 @@
       "score": 254.0,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Fire Blast",
         "Rock Smash"
       ],
@@ -160,18 +208,18 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Fire Blast"
+            "Fire Blast",
+            "Leer"
           ],
           "score": 254.0
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Rock Smash"
+            "Fire Blast",
+            "Rain Dance"
           ],
           "score": 254.0
         }
@@ -190,7 +238,7 @@
           "score": 103.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "New Bark Town (old_rod)",
       "tier": "S"
     },
@@ -200,7 +248,7 @@
       "score": 254.0,
       "best_moveset": [
         "Vital Throw",
-        "Frustration",
+        "Return",
         "Dig",
         "Fire Blast"
       ],
@@ -208,8 +256,8 @@
         {
           "moves": [
             "Vital Throw",
-            "Frustration",
             "Return",
+            "Dynamic Punch",
             "Dig"
           ],
           "score": 254.0
@@ -217,9 +265,9 @@
         {
           "moves": [
             "Vital Throw",
-            "Frustration",
             "Dynamic Punch",
-            "Dig"
+            "Dig",
+            "Strength"
           ],
           "score": 254.0
         }
@@ -230,7 +278,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
@@ -249,7 +297,7 @@
       "best_moveset": [
         "Surf",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Rain Dance"
       ],
       "alt_movesets": [
@@ -258,7 +306,7 @@
             "Surf",
             "Blizzard",
             "Return",
-            "Rain Dance"
+            "Attract"
           ],
           "score": 254.0
         },
@@ -296,7 +344,7 @@
       "score": 254.0,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Dynamic Punch",
         "Hypnosis"
       ],
@@ -306,16 +354,16 @@
             "Surf",
             "Return",
             "Dynamic Punch",
-            "Hypnosis"
+            "Ice Punch"
           ],
           "score": 254.0
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
-            "Return",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Body Slam",
+            "Hypnosis"
           ],
           "score": 254.0
         }
@@ -345,7 +393,7 @@
       "best_moveset": [
         "Earthquake",
         "Surf",
-        "Frustration",
+        "Return",
         "Sludge Bomb"
       ],
       "alt_movesets": [
@@ -354,7 +402,7 @@
             "Earthquake",
             "Surf",
             "Return",
-            "Sludge Bomb"
+            "Dynamic Punch"
           ],
           "score": 254.0
         },
@@ -393,7 +441,7 @@
       "best_moveset": [
         "Surf",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -401,8 +449,8 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Frustration",
-            "Return"
+            "Return",
+            "Aurora Beam"
           ],
           "score": 254.0
         },
@@ -410,8 +458,8 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Frustration",
-            "Aurora Beam"
+            "Return",
+            "Rain Dance"
           ],
           "score": 254.0
         }
@@ -440,7 +488,7 @@
       "score": 254.0,
       "best_moveset": [
         "Rock Slide",
-        "Frustration",
+        "Return",
         "Dig",
         "Low Kick"
       ],
@@ -448,18 +496,18 @@
         {
           "moves": [
             "Rock Slide",
-            "Return",
             "Dig",
-            "Low Kick"
+            "Low Kick",
+            "Strength"
           ],
           "score": 254.0
         },
         {
           "moves": [
             "Rock Slide",
-            "Frustration",
             "Return",
-            "Dig"
+            "Dig",
+            "Dynamic Punch"
           ],
           "score": 254.0
         }
@@ -487,7 +535,7 @@
       "evolved": "Ursaring",
       "score": 254.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Dig",
         "Dynamic Punch",
         "Rollout"
@@ -495,34 +543,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Dig",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Leer"
           ],
           "score": 254.0
         },
         {
           "moves": [
-            "Frustration",
             "Dig",
+            "Cut",
             "Dynamic Punch",
-            "Sunny Day"
+            "Scratch"
           ],
-          "score": 254.0
+          "score": 173.3
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.0
         }
       },
@@ -537,7 +585,7 @@
       "best_moveset": [
         "Surf",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Blizzard"
       ],
       "alt_movesets": [
@@ -546,7 +594,7 @@
             "Surf",
             "Sludge Bomb",
             "Return",
-            "Blizzard"
+            "Icy Wind"
           ],
           "score": 254.0
         },
@@ -554,8 +602,8 @@
           "moves": [
             "Surf",
             "Sludge Bomb",
-            "Frustration",
-            "Return"
+            "Return",
+            "Rain Dance"
           ],
           "score": 254.0
         }
@@ -584,7 +632,7 @@
       "score": 254.0,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Dig",
         "Dynamic Punch"
       ],
@@ -592,9 +640,9 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Dig"
+            "Dig",
+            "Iron Tail"
           ],
           "score": 254.0
         },
@@ -603,7 +651,7 @@
             "Surf",
             "Return",
             "Dig",
-            "Dynamic Punch"
+            "Ice Punch"
           ],
           "score": 254.0
         }
@@ -634,7 +682,7 @@
         "Surf",
         "Blizzard",
         "Bite",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -642,7 +690,7 @@
             "Surf",
             "Blizzard",
             "Bite",
-            "Return"
+            "Growl"
           ],
           "score": 254.0
         },
@@ -650,7 +698,7 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Bite",
+            "Return",
             "Growl"
           ],
           "score": 254.0
@@ -675,50 +723,98 @@
       "tier": "S"
     },
     {
+      "species": "Machop",
+      "evolved": "Machoke",
+      "score": 250.4,
+      "best_moveset": [
+        "Vital Throw",
+        "Return",
+        "Leer",
+        "Fire Blast"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Vital Throw",
+            "Return",
+            "Dig",
+            "Fire Blast"
+          ],
+          "score": 217.2
+        },
+        {
+          "moves": [
+            "Vital Throw",
+            "Return",
+            "Dynamic Punch",
+            "Dig"
+          ],
+          "score": 217.2
+        }
+      ],
+      "per_boss_mon": {
+        "Houndour_Lv33": {
+          "best_move": "Vital Throw",
+          "score": 77.0
+        },
+        "Koffing_Lv33": {
+          "best_move": "Return",
+          "score": 74.0
+        },
+        "Houndoom_Lv35": {
+          "best_move": "Vital Throw",
+          "score": 99.4
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift)",
+      "tier": "S"
+    },
+    {
       "species": "Snubbull",
       "evolved": "Granbull",
       "score": 249.9,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Sludge Bomb",
+        "Shadow Ball",
         "Charm"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Sludge Bomb",
-            "Charm",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Charm"
           ],
           "score": 249.9
         },
         {
           "moves": [
-            "Frustration",
-            "Sludge Bomb",
+            "Return",
             "Shadow Ball",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Charm"
           ],
-          "score": 242.8
+          "score": 249.9
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 98.9
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 34",
       "tier": "S"
     },
@@ -728,7 +824,7 @@
       "score": 244.8,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Iron Tail"
       ],
@@ -736,25 +832,25 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Mud-Slap"
           ],
           "score": 244.8
         },
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
-            "Iron Tail"
+            "Shadow Ball",
+            "Growl"
           ],
           "score": 244.8
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
@@ -762,7 +858,7 @@
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 93.8
         }
       },
@@ -776,7 +872,7 @@
       "score": 240.3,
       "best_moveset": [
         "Bone Club",
-        "Frustration",
+        "Return",
         "Dynamic Punch",
         "Iron Tail"
       ],
@@ -785,7 +881,7 @@
           "moves": [
             "Bone Club",
             "Bonemerang",
-            "Frustration",
+            "Return",
             "Dynamic Punch"
           ],
           "score": 240.3
@@ -795,7 +891,7 @@
             "Bone Club",
             "Bonemerang",
             "Return",
-            "Dynamic Punch"
+            "Iron Tail"
           ],
           "score": 240.3
         }
@@ -824,7 +920,7 @@
       "score": 240.2,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Fire Blast",
         "Shadow Ball"
       ],
@@ -834,16 +930,16 @@
             "Surf",
             "Return",
             "Fire Blast",
-            "Shadow Ball"
+            "Mud-Slap"
           ],
           "score": 240.2
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
+            "Return",
             "Fire Blast",
-            "Mud-Slap"
+            "Ice Punch"
           ],
           "score": 240.2
         }
@@ -867,60 +963,12 @@
       "tier": "S"
     },
     {
-      "species": "Arcanine",
-      "evolved": "Arcanine",
-      "score": 237.4,
-      "best_moveset": [
-        "Fire Blast",
-        "Frustration",
-        "Dig",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Fire Blast",
-            "Frustration",
-            "Return",
-            "Dig"
-          ],
-          "score": 237.4
-        },
-        {
-          "moves": [
-            "Fire Blast",
-            "Return",
-            "Dig",
-            "Iron Tail"
-          ],
-          "score": 237.4
-        }
-      ],
-      "per_boss_mon": {
-        "Houndour_Lv33": {
-          "best_move": "Frustration",
-          "score": 77.0
-        },
-        "Koffing_Lv33": {
-          "best_move": "Fire Blast",
-          "score": 74.0
-        },
-        "Houndoom_Lv35": {
-          "best_move": "Frustration",
-          "score": 86.4
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 35 (stone)",
-      "tier": "S"
-    },
-    {
       "species": "Ekans",
       "evolved": "Arbok",
       "score": 233.8,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Dig",
         "Screech"
       ],
@@ -928,20 +976,20 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Return",
             "Dig",
+            "Strength",
             "Screech"
           ],
-          "score": 233.8
+          "score": 216.9
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Screech"
+            "Dig",
+            "Leer"
           ],
-          "score": 233.8
+          "score": 203.2
         }
       ],
       "per_boss_mon": {
@@ -950,7 +998,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
@@ -968,7 +1016,7 @@
       "score": 233.7,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Rollout",
         "Rain Dance"
       ],
@@ -976,18 +1024,18 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Rollout"
+            "Rollout",
+            "Sunny Day"
           ],
           "score": 233.7
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
+            "Return",
             "Rollout",
-            "Sunny Day"
+            "Mud-Slap"
           ],
           "score": 233.7
         }
@@ -1018,7 +1066,7 @@
         "Surf",
         "Confusion",
         "Fire Blast",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1026,7 +1074,7 @@
             "Surf",
             "Confusion",
             "Fire Blast",
-            "Return"
+            "Ice Punch"
           ],
           "score": 232.9
         },
@@ -1035,7 +1083,7 @@
             "Surf",
             "Confusion",
             "Fire Blast",
-            "Ice Punch"
+            "Blizzard"
           ],
           "score": 232.9
         }
@@ -1064,7 +1112,7 @@
       "score": 232.1,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Fire Blast",
         "Shadow Ball"
       ],
@@ -1074,16 +1122,16 @@
             "Surf",
             "Return",
             "Fire Blast",
-            "Shadow Ball"
+            "Mud-Slap"
           ],
           "score": 232.1
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
+            "Return",
             "Fire Blast",
-            "Mud-Slap"
+            "Ice Punch"
           ],
           "score": 232.1
         }
@@ -1111,7 +1159,7 @@
       "evolved": "Tauros",
       "score": 224.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Surf",
         "Iron Tail",
         "Scary Face"
@@ -1119,34 +1167,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Surf",
-            "Iron Tail"
+            "Iron Tail",
+            "Rock Smash"
           ],
           "score": 224.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Surf",
-            "Scary Face"
+            "Scary Face",
+            "Rock Smash"
           ],
           "score": 224.0
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 73.0
         }
       },
@@ -1159,7 +1207,7 @@
       "evolved": "Donphan",
       "score": 222.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Mud-Slap",
         "Rollout",
         "Growl"
@@ -1167,34 +1215,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Mud-Slap",
-            "Rollout"
+            "Rollout",
+            "Rock Smash"
           ],
           "score": 222.9
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Mud-Slap",
-            "Growl"
+            "Growl",
+            "Rock Smash"
           ],
           "score": 222.9
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 71.9
         }
       },
@@ -1208,7 +1256,7 @@
       "score": 222.5,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Fire Blast",
         "Thunder"
       ],
@@ -1216,9 +1264,9 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Fire Blast"
+            "Fire Blast",
+            "Rollout"
           ],
           "score": 222.5
         },
@@ -1227,7 +1275,7 @@
             "Sludge Bomb",
             "Return",
             "Fire Blast",
-            "Thunder"
+            "Sunny Day"
           ],
           "score": 222.5
         }
@@ -1256,26 +1304,26 @@
       "score": 218.0,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Blizzard",
-        "Tail Whip"
+        "Rain Dance"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Blizzard"
+            "Blizzard",
+            "Tail Whip"
           ],
           "score": 218.0
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Tail Whip"
+            "Blizzard",
+            "Attract"
           ],
           "score": 218.0
         }
@@ -1304,7 +1352,7 @@
       "score": 217.3,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Ice Punch",
         "Dynamic Punch"
       ],
@@ -1312,18 +1360,18 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Ice Punch"
+            "Ice Punch",
+            "Blizzard"
           ],
           "score": 217.3
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
-            "Tail Whip",
-            "Dynamic Punch"
+            "Double-Edge",
+            "Ice Punch",
+            "Blizzard"
           ],
           "score": 217.3
         }
@@ -1347,59 +1395,11 @@
       "tier": "A"
     },
     {
-      "species": "Machop",
-      "evolved": "Machoke",
-      "score": 217.2,
-      "best_moveset": [
-        "Vital Throw",
-        "Frustration",
-        "Dig",
-        "Fire Blast"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Vital Throw",
-            "Frustration",
-            "Return",
-            "Dig"
-          ],
-          "score": 217.2
-        },
-        {
-          "moves": [
-            "Vital Throw",
-            "Frustration",
-            "Dynamic Punch",
-            "Dig"
-          ],
-          "score": 217.2
-        }
-      ],
-      "per_boss_mon": {
-        "Houndour_Lv33": {
-          "best_move": "Vital Throw",
-          "score": 77.0
-        },
-        "Koffing_Lv33": {
-          "best_move": "Frustration",
-          "score": 74.0
-        },
-        "Houndoom_Lv35": {
-          "best_move": "Vital Throw",
-          "score": 66.2
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Goldenrod Dept Store 5F (trade Abra) (gift)",
-      "tier": "A"
-    },
-    {
       "species": "Miltank",
       "evolved": "Miltank",
       "score": 214.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Surf",
         "Shadow Ball",
         "Dynamic Punch"
@@ -1407,34 +1407,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Surf",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Iron Tail"
           ],
           "score": 214.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Surf",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Iron Tail"
           ],
           "score": 214.5
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 63.5
         }
       },
@@ -1447,7 +1447,7 @@
       "evolved": "Dunsparce",
       "score": 204.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Dig",
         "Thunder",
         "Screech"
@@ -1455,34 +1455,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Dig",
-            "Screech"
+            "Screech",
+            "Iron Tail"
           ],
           "score": 204.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Thunder",
-            "Screech"
+            "Dig",
+            "Screech",
+            "Rollout"
           ],
           "score": 204.1
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.1
         }
       },
@@ -1497,7 +1497,7 @@
       "best_moveset": [
         "Surf",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Twister"
       ],
       "alt_movesets": [
@@ -1506,7 +1506,7 @@
             "Surf",
             "Blizzard",
             "Return",
-            "Twister"
+            "Leer"
           ],
           "score": 203.3
         },
@@ -1514,8 +1514,8 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Frustration",
-            "Return"
+            "Headbutt",
+            "Twister"
           ],
           "score": 203.3
         }
@@ -1534,7 +1534,7 @@
           "score": 52.3
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Whirl Islands (good_rod)",
       "tier": "A"
     },
@@ -1543,7 +1543,7 @@
       "evolved": "Golbat",
       "score": 202.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Screech",
         "Bite"
@@ -1551,34 +1551,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
-            "Screech"
+            "Screech",
+            "Thief"
           ],
           "score": 202.9
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
-            "Bite"
+            "Screech",
+            "Confuse Ray"
           ],
-          "score": 171.0
+          "score": 202.9
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 51.9
         }
       },
@@ -1591,42 +1591,42 @@
       "evolved": "Stantler",
       "score": 202.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Hypnosis",
         "Mud-Slap",
-        "Sand Attack"
+        "Rain Dance"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Hypnosis",
-            "Mud-Slap"
+            "Mud-Slap",
+            "Leer"
           ],
-          "score": 202.6
+          "score": 198.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Hypnosis",
-            "Sand Attack"
+            "Mud-Slap",
+            "Leer",
+            "Rain Dance"
           ],
-          "score": 202.6
+          "score": 198.3
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 51.6
         }
       },
@@ -1640,26 +1640,26 @@
       "score": 201.3,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Blizzard",
-        "Rain Dance"
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Blizzard"
+            "Blizzard",
+            "Aurora Beam"
           ],
           "score": 201.3
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Aurora Beam"
+            "Blizzard",
+            "Rain Dance"
           ],
           "score": 201.3
         }
@@ -1687,7 +1687,7 @@
       "evolved": "Noctowl",
       "score": 199.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Reflect",
         "Confusion",
         "Hypnosis"
@@ -1696,25 +1696,25 @@
         {
           "moves": [
             "Return",
-            "Reflect",
             "Confusion",
-            "Hypnosis"
+            "Hypnosis",
+            "Fly"
           ],
-          "score": 199.6
+          "score": 195.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Confusion",
-            "Hypnosis"
+            "Hypnosis",
+            "Thief"
           ],
           "score": 195.2
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
@@ -1722,7 +1722,7 @@
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 48.6
         }
       },
@@ -1736,7 +1736,7 @@
       "score": 198.9,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Blizzard",
         "Thunder"
       ],
@@ -1745,17 +1745,17 @@
           "moves": [
             "Surf",
             "Return",
-            "Blizzard",
-            "Thunder"
+            "Thunder",
+            "Icy Wind"
           ],
           "score": 198.9
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
-            "Thunder",
-            "Icy Wind"
+            "Return",
+            "Blizzard",
+            "Rain Dance"
           ],
           "score": 198.9
         }
@@ -1785,7 +1785,7 @@
       "best_moveset": [
         "Thunder",
         "Bite",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -1794,7 +1794,7 @@
             "Thunder",
             "Bite",
             "Return",
-            "Growl"
+            "Shadow Ball"
           ],
           "score": 198.1
         },
@@ -1802,8 +1802,8 @@
           "moves": [
             "Thunder",
             "Bite",
-            "Frustration",
-            "Shadow Ball"
+            "Return",
+            "Rain Dance"
           ],
           "score": 198.1
         }
@@ -1827,46 +1827,94 @@
       "tier": "A"
     },
     {
-      "species": "Heracross",
-      "evolved": "Heracross",
-      "score": 192.0,
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 195.7,
       "best_moveset": [
-        "Frustration",
-        "Rock Smash",
-        "Sunny Day",
-        "Leer"
+        "Return",
+        "Fire Blast",
+        "Charm",
+        "Thunder Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Rock Smash",
-            "Leer"
+            "Fire Blast",
+            "Ice Punch",
+            "Thunder Punch"
           ],
-          "score": 192.0
+          "score": 182.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Sunny Day",
-            "Leer"
+            "Fire Blast",
+            "Thunder Punch",
+            "Blizzard"
           ],
-          "score": 192.0
+          "score": 182.5
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Fire Blast",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
+          "score": 44.7
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Heracross",
+      "evolved": "Heracross",
+      "score": 192.0,
+      "best_moveset": [
+        "Return",
+        "Rock Smash",
+        "Leer",
+        "Sunny Day"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Strength",
+            "Rock Smash",
+            "Take Down",
+            "Leer"
+          ],
+          "score": 151.0
+        },
+        {
+          "moves": [
+            "Headbutt",
+            "Rock Smash",
+            "Take Down",
+            "Leer"
+          ],
+          "score": 151.0
+        }
+      ],
+      "per_boss_mon": {
+        "Houndour_Lv33": {
+          "best_move": "Return",
+          "score": 77.0
+        },
+        "Koffing_Lv33": {
+          "best_move": "Return",
+          "score": 74.0
+        },
+        "Houndoom_Lv35": {
+          "best_move": "Return",
           "score": 41.0
         }
       },
@@ -1880,17 +1928,17 @@
       "score": 190.8,
       "best_moveset": [
         "Mach Punch",
-        "Frustration",
         "Return",
-        "Dynamic Punch"
+        "Dynamic Punch",
+        "Mud-Slap"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Mach Punch",
-            "Frustration",
+            "Return",
             "Dynamic Punch",
-            "Mud-Slap"
+            "Sunny Day"
           ],
           "score": 190.8
         },
@@ -1898,10 +1946,10 @@
           "moves": [
             "Mach Punch",
             "Return",
-            "Dynamic Punch",
-            "Mud-Slap"
+            "Mud-Slap",
+            "Sunny Day"
           ],
-          "score": 190.8
+          "score": 177.7
         }
       ],
       "per_boss_mon": {
@@ -1910,7 +1958,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
@@ -1923,81 +1971,33 @@
       "tier": "A"
     },
     {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 190.7,
-      "best_moveset": [
-        "Frustration",
-        "Fire Blast",
-        "Sing",
-        "Thunder Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Fire Blast",
-            "Ice Punch",
-            "Thunder Punch"
-          ],
-          "score": 182.5
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Fire Blast",
-            "Ice Punch"
-          ],
-          "score": 182.5
-        }
-      ],
-      "per_boss_mon": {
-        "Houndour_Lv33": {
-          "best_move": "Frustration",
-          "score": 77.0
-        },
-        "Koffing_Lv33": {
-          "best_move": "Fire Blast",
-          "score": 74.0
-        },
-        "Houndoom_Lv35": {
-          "best_move": "Frustration",
-          "score": 39.7
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (stone)",
-      "tier": "A"
-    },
-    {
       "species": "Victreebel",
       "evolved": "Victreebel",
       "score": 188.4,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
         "Return",
-        "Sleep Powder"
+        "Sleep Powder",
+        "Vine Whip"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Sleep Powder",
-            "Stun Spore"
+            "Poison Powder"
           ],
-          "score": 153.0
+          "score": 188.4
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
+            "Sleep Powder",
             "Stun Spore"
           ],
-          "score": 151.0
+          "score": 153.0
         }
       ],
       "per_boss_mon": {
@@ -2006,7 +2006,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
@@ -2025,7 +2025,7 @@
       "best_moveset": [
         "Thunder",
         "Thunder Wave",
-        "Frustration",
+        "Return",
         "Rain Dance"
       ],
       "alt_movesets": [
@@ -2034,7 +2034,7 @@
             "Thunder",
             "Thunder Wave",
             "Thunder Shock",
-            "Frustration"
+            "Return"
           ],
           "score": 188.0
         },
@@ -2043,7 +2043,7 @@
             "Thunder",
             "Thunder Wave",
             "Thunder Shock",
-            "Return"
+            "Tri Attack"
           ],
           "score": 188.0
         }
@@ -2073,7 +2073,7 @@
       "best_moveset": [
         "Dig",
         "Rock Throw",
-        "Frustration",
+        "Return",
         "Dynamic Punch"
       ],
       "alt_movesets": [
@@ -2081,8 +2081,8 @@
           "moves": [
             "Dig",
             "Rock Throw",
-            "Frustration",
-            "Return"
+            "Return",
+            "Fire Blast"
           ],
           "score": 187.5
         },
@@ -2091,7 +2091,7 @@
             "Dig",
             "Rock Throw",
             "Return",
-            "Dynamic Punch"
+            "Rock Smash"
           ],
           "score": 187.5
         }
@@ -2102,7 +2102,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
@@ -2120,41 +2120,41 @@
       "score": 184.2,
       "best_moveset": [
         "Dig",
-        "Frustration",
+        "Return",
         "Dynamic Punch",
         "Iron Tail"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Dig",
-            "Frustration",
+            "Sand Attack",
             "Return",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Iron Tail"
           ],
           "score": 184.2
         },
         {
           "moves": [
             "Dig",
-            "Frustration",
-            "Return",
+            "Strength",
+            "Dynamic Punch",
             "Iron Tail"
           ],
-          "score": 184.2
+          "score": 181.7
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 33.2
         }
       },
@@ -2169,24 +2169,24 @@
       "best_moveset": [
         "Psybeam",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Psybeam",
             "Sludge Bomb",
+            "Confusion",
             "Return",
             "Stun Spore"
           ],
-          "score": 183.7
+          "score": 177.9
         },
         {
           "moves": [
             "Psybeam",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Poison Powder"
           ],
           "score": 175.5
@@ -2211,22 +2211,70 @@
       "tier": "A"
     },
     {
+      "species": "Krabby",
+      "evolved": "Kingler",
+      "score": 183.5,
+      "best_moveset": [
+        "Surf",
+        "Return",
+        "Mud-Slap",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Surf",
+            "Return",
+            "Rock Smash",
+            "Leer"
+          ],
+          "score": 183.5
+        },
+        {
+          "moves": [
+            "Surf",
+            "Return",
+            "Mud-Slap",
+            "Rock Smash"
+          ],
+          "score": 172.6
+        }
+      ],
+      "per_boss_mon": {
+        "Houndour_Lv33": {
+          "best_move": "Return",
+          "score": 77.0
+        },
+        "Koffing_Lv33": {
+          "best_move": "Surf",
+          "score": 74.0
+        },
+        "Houndoom_Lv35": {
+          "best_move": "Return",
+          "score": 32.5
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (old_rod)",
+      "tier": "A"
+    },
+    {
       "species": "Voltorb",
       "evolved": "Electrode",
       "score": 180.4,
       "best_moveset": [
         "Thunder",
         "Light Screen",
-        "Frustration",
-        "Return"
+        "Return",
+        "Rollout"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunder",
             "Light Screen",
-            "Frustration",
-            "Rollout"
+            "Return",
+            "Rain Dance"
           ],
           "score": 180.4
         },
@@ -2234,10 +2282,10 @@
           "moves": [
             "Thunder",
             "Light Screen",
-            "Return",
-            "Rollout"
+            "Screech",
+            "Return"
           ],
-          "score": 180.4
+          "score": 169.9
         }
       ],
       "per_boss_mon": {
@@ -2264,28 +2312,28 @@
       "score": 176.1,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
         "Return",
-        "Sleep Powder"
+        "Sleep Powder",
+        "Poison Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Sleep Powder",
-            "Stun Spore"
+            "Sunny Day"
           ],
-          "score": 151.0
+          "score": 176.1
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Stun Spore"
+            "Sleep Powder",
+            "Attract"
           ],
-          "score": 151.0
+          "score": 176.1
         }
       ],
       "per_boss_mon": {
@@ -2294,7 +2342,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
@@ -2307,67 +2355,19 @@
       "tier": "A"
     },
     {
-      "species": "Krabby",
-      "evolved": "Kingler",
-      "score": 172.6,
-      "best_moveset": [
-        "Surf",
-        "Frustration",
-        "Mud-Slap",
-        "Rock Smash"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Mud-Slap"
-          ],
-          "score": 172.6
-        },
-        {
-          "moves": [
-            "Surf",
-            "Frustration",
-            "Return",
-            "Rock Smash"
-          ],
-          "score": 172.6
-        }
-      ],
-      "per_boss_mon": {
-        "Houndour_Lv33": {
-          "best_move": "Frustration",
-          "score": 77.0
-        },
-        "Koffing_Lv33": {
-          "best_move": "Surf",
-          "score": 74.0
-        },
-        "Houndoom_Lv35": {
-          "best_move": "Frustration",
-          "score": 21.6
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Cherrygrove City (old_rod)",
-      "tier": "A"
-    },
-    {
       "species": "Spearow",
       "evolved": "Fearow",
       "score": 172.2,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Fly",
+        "Mud-Slap",
         "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Fly",
             "Mud-Slap",
             "Growl"
@@ -2376,25 +2376,25 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fly",
-            "Mud-Slap"
+            "Mud-Slap",
+            "Sunny Day"
           ],
           "score": 165.2
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 21.2
         }
       },
@@ -2403,12 +2403,60 @@
       "tier": "A"
     },
     {
+      "species": "Exeggutor",
+      "evolved": "Exeggutor",
+      "score": 165.5,
+      "best_moveset": [
+        "Confusion",
+        "Return",
+        "Hypnosis",
+        "Sludge Bomb"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Confusion",
+            "Leech Seed",
+            "Reflect",
+            "Return"
+          ],
+          "score": 154.6
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Leech Seed",
+            "Return",
+            "Sludge Bomb"
+          ],
+          "score": 154.6
+        }
+      ],
+      "per_boss_mon": {
+        "Houndour_Lv33": {
+          "best_move": "Return",
+          "score": 77.0
+        },
+        "Koffing_Lv33": {
+          "best_move": "Confusion",
+          "score": 74.0
+        },
+        "Houndoom_Lv35": {
+          "best_move": "Return",
+          "score": 14.5
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29 (headbutt) (stone)",
+      "tier": "A"
+    },
+    {
       "species": "Poliwag",
       "evolved": "Poliwhirl",
       "score": 165.0,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Hypnosis",
         "Ice Punch"
       ],
@@ -2416,16 +2464,16 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Hypnosis"
+            "Hypnosis",
+            "Blizzard"
           ],
           "score": 165.0
         },
         {
           "moves": [
             "Surf",
-            "Return",
+            "Body Slam",
             "Hypnosis",
             "Ice Punch"
           ],
@@ -2456,7 +2504,7 @@
       "score": 164.6,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Dig",
         "Scary Face"
       ],
@@ -2464,9 +2512,9 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Dig"
+            "Dig",
+            "Sunny Day"
           ],
           "score": 164.6
         },
@@ -2475,7 +2523,7 @@
             "Sludge Bomb",
             "Return",
             "Dig",
-            "Scary Face"
+            "Attract"
           ],
           "score": 164.6
         }
@@ -2486,7 +2534,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
@@ -2504,7 +2552,7 @@
       "score": 160.3,
       "best_moveset": [
         "Confusion",
-        "Frustration",
+        "Return",
         "Fire Punch",
         "Ice Punch"
       ],
@@ -2514,15 +2562,15 @@
             "Confusion",
             "Return",
             "Fire Punch",
-            "Ice Punch"
+            "Thunder Punch"
           ],
           "score": 160.3
         },
         {
           "moves": [
             "Confusion",
-            "Frustration",
-            "Fire Punch",
+            "Return",
+            "Ice Punch",
             "Thunder Punch"
           ],
           "score": 160.3
@@ -2530,7 +2578,7 @@
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
@@ -2538,7 +2586,7 @@
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 9.3
         }
       },
@@ -2551,7 +2599,7 @@
       "evolved": "Furret",
       "score": 159.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Surf",
         "Dig",
         "Shadow Ball"
@@ -2559,34 +2607,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Surf",
-            "Dig"
+            "Dig",
+            "Dynamic Punch"
           ],
           "score": 159.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Surf",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Dynamic Punch"
           ],
           "score": 159.2
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 8.2
         }
       },
@@ -2618,10 +2666,10 @@
           "moves": [
             "Fire Punch",
             "Ice Punch",
-            "Thunder Punch",
-            "Frustration"
+            "Thunder",
+            "Shadow Ball"
           ],
-          "score": 79.0
+          "score": 133.1
         }
       ],
       "per_boss_mon": {
@@ -2647,7 +2695,7 @@
       "evolved": "Parasect",
       "score": 155.4,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Spore",
         "Dig",
         "Sludge Bomb"
@@ -2658,84 +2706,36 @@
             "Return",
             "Spore",
             "Dig",
-            "Sludge Bomb"
+            "Rock Smash"
           ],
           "score": 155.4
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Spore",
-            "Dig"
+            "Dig",
+            "Sludge Bomb",
+            "Slash"
           ],
-          "score": 155.4
+          "score": 107.2
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 4.4
         }
       },
       "variants_tested": 5,
       "first_route": "Ilex Forest",
-      "tier": "B"
-    },
-    {
-      "species": "Exeggutor",
-      "evolved": "Exeggutor",
-      "score": 154.6,
-      "best_moveset": [
-        "Confusion",
-        "Reflect",
-        "Leech Seed",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Confusion",
-            "Leech Seed",
-            "Frustration",
-            "Sludge Bomb"
-          ],
-          "score": 154.6
-        },
-        {
-          "moves": [
-            "Confusion",
-            "Leech Seed",
-            "Return",
-            "Sludge Bomb"
-          ],
-          "score": 154.6
-        }
-      ],
-      "per_boss_mon": {
-        "Houndour_Lv33": {
-          "best_move": "Frustration",
-          "score": 77.0
-        },
-        "Koffing_Lv33": {
-          "best_move": "Confusion",
-          "score": 74.0
-        },
-        "Houndoom_Lv35": {
-          "best_move": "Frustration",
-          "score": 3.6
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29 (headbutt) (stone)",
       "tier": "B"
     },
     {
@@ -2746,15 +2746,15 @@
         "Psybeam",
         "Sleep Powder",
         "Poison Powder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Psybeam",
             "Sleep Powder",
-            "Poison Powder",
-            "Return"
+            "Return",
+            "Gust"
           ],
           "score": 151.1
         },
@@ -2763,14 +2763,14 @@
             "Psybeam",
             "Sleep Powder",
             "Stun Spore",
-            "Frustration"
+            "Return"
           ],
           "score": 105.0
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
@@ -2778,7 +2778,7 @@
           "score": 74.0
         },
         "Houndoom_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 0.1
         }
       },
@@ -2791,7 +2791,7 @@
       "evolved": "Meganium",
       "score": 151.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Reflect",
         "Razor Leaf",
         "Poison Powder"
@@ -2799,30 +2799,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Reflect",
-            "Razor Leaf"
+            "Razor Leaf",
+            "Iron Tail"
           ],
           "score": 151.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Reflect",
-            "Iron Tail"
+            "Razor Leaf",
+            "Mud-Slap"
           ],
           "score": 151.0
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
@@ -2839,7 +2839,7 @@
       "evolved": "Farfetch'd",
       "score": 151.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Swords Dance",
         "Fly",
         "Iron Tail"
@@ -2847,30 +2847,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Swords Dance",
-            "Fly"
+            "Iron Tail",
+            "Peck"
           ],
           "score": 151.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Swords Dance",
-            "Iron Tail"
+            "Fly",
+            "Mud-Slap"
           ],
           "score": 151.0
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
@@ -2887,7 +2887,7 @@
       "evolved": "Persian",
       "score": 151.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Thunder",
         "Screech"
@@ -2895,30 +2895,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Screech"
+            "Screech",
+            "Iron Tail"
           ],
           "score": 151.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Thunder",
-            "Screech"
+            "Shadow Ball",
+            "Screech",
+            "Bite"
           ],
           "score": 151.0
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 74.0
         },
         "Houndoom_Lv35": {
@@ -2935,7 +2935,7 @@
       "evolved": "Nidorina",
       "score": 151.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Blizzard",
         "Thunder",
         "Growl"
@@ -2943,7 +2943,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Blizzard",
             "Thunder",
             "Double Kick"
@@ -2952,17 +2952,17 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Blizzard",
-            "Thunder"
+            "Thunder",
+            "Iron Tail"
           ],
           "score": 139.4
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
@@ -2984,7 +2984,7 @@
       "score": 147.4,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Dig",
         "Iron Tail"
       ],
@@ -2993,7 +2993,7 @@
           "moves": [
             "Fire Blast",
             "Flame Wheel",
-            "Frustration",
+            "Return",
             "Dig"
           ],
           "score": 147.4
@@ -3003,14 +3003,14 @@
             "Fire Blast",
             "Flame Wheel",
             "Return",
-            "Dig"
+            "Iron Tail"
           ],
           "score": 147.4
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
@@ -3027,59 +3027,11 @@
       "tier": "B"
     },
     {
-      "species": "Aipom",
-      "evolved": "Aipom",
-      "score": 146.0,
-      "best_moveset": [
-        "Frustration",
-        "Tail Whip",
-        "Dynamic Punch",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Shadow Ball",
-            "Dynamic Punch",
-            "Iron Tail"
-          ],
-          "score": 123.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Shadow Ball",
-            "Dynamic Punch"
-          ],
-          "score": 123.0
-        }
-      ],
-      "per_boss_mon": {
-        "Houndour_Lv33": {
-          "best_move": "Frustration",
-          "score": 77.0
-        },
-        "Koffing_Lv33": {
-          "best_move": "Frustration",
-          "score": 69.0
-        },
-        "Houndoom_Lv35": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 33 (headbutt)",
-      "tier": "B"
-    },
-    {
       "species": "Rattata",
       "evolved": "Raticate",
       "score": 143.4,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Dig",
         "Shadow Ball",
         "Iron Tail"
@@ -3087,30 +3039,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Dig",
-            "Shadow Ball"
-          ],
-          "score": 143.4
-        },
-        {
-          "moves": [
-            "Frustration",
             "Scary Face",
             "Shadow Ball",
             "Iron Tail"
           ],
           "score": 143.4
+        },
+        {
+          "moves": [
+            "Strength",
+            "Dig",
+            "Shadow Ball",
+            "Iron Tail"
+          ],
+          "score": 123.7
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 66.4
         },
         "Houndoom_Lv35": {
@@ -3130,24 +3082,24 @@
         "Surf",
         "Blizzard",
         "Thunder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Blizzard",
             "Thunder",
-            "Return"
+            "Return",
+            "Icy Wind"
           ],
           "score": 141.8
         },
         {
           "moves": [
             "Surf",
+            "Blizzard",
             "Thunder",
-            "Frustration",
-            "Icy Wind"
+            "Rain Dance"
           ],
           "score": 141.8
         }
@@ -3176,7 +3128,7 @@
       "score": 136.9,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sunny Day",
         "Twineedle"
       ],
@@ -3184,18 +3136,18 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Sunny Day"
+            "Twineedle",
+            "Attract"
           ],
           "score": 136.9
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Twineedle"
+            "Twineedle",
+            "Focus Energy"
           ],
           "score": 136.9
         }
@@ -3206,7 +3158,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 59.9
         },
         "Houndoom_Lv35": {
@@ -3223,7 +3175,7 @@
       "evolved": "Nidorino",
       "score": 132.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Double Kick",
         "Iron Tail",
         "Blizzard"
@@ -3231,18 +3183,18 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Double Kick",
-            "Blizzard"
+            "Iron Tail",
+            "Thunder"
           ],
           "score": 132.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Double Kick",
+            "Blizzard",
             "Thunder"
           ],
           "score": 132.2
@@ -3250,7 +3202,7 @@
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
@@ -3271,7 +3223,7 @@
       "evolved": "Jumpluff",
       "score": 131.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Leech Seed",
         "Sleep Powder",
         "Stun Spore"
@@ -3279,30 +3231,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Leech Seed",
-            "Sleep Powder"
+            "Sleep Powder",
+            "Mega Drain"
           ],
           "score": 115.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Leech Seed",
+            "Stun Spore",
             "Mega Drain"
           ],
-          "score": 97.5
+          "score": 110.7
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 54.0
         },
         "Houndoom_Lv35": {
@@ -3320,25 +3272,25 @@
       "score": 128.4,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
         "Return",
-        "Sleep Powder"
+        "Sleep Powder",
+        "Vine Whip"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Sleep Powder",
-            "Stun Spore"
+            "Poison Powder"
           ],
-          "score": 114.0
+          "score": 128.4
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
+            "Sleep Powder",
             "Stun Spore"
           ],
           "score": 114.0
@@ -3350,7 +3302,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 51.4
         },
         "Houndoom_Lv35": {
@@ -3367,7 +3319,7 @@
       "evolved": "Eevee",
       "score": 125.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Iron Tail",
         "Growl"
@@ -3375,7 +3327,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Shadow Ball",
             "Iron Tail",
             "Bite"
@@ -3384,21 +3336,21 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Iron Tail"
+            "Iron Tail",
+            "Mud-Slap"
           ],
           "score": 109.3
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 48.5
         },
         "Houndoom_Lv35": {
@@ -3415,7 +3367,7 @@
       "evolved": "Shuckle",
       "score": 125.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Dig",
         "Encore",
         "Sludge Bomb"
@@ -3426,27 +3378,27 @@
             "Return",
             "Dig",
             "Encore",
-            "Sludge Bomb"
+            "Rollout"
           ],
           "score": 125.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Dig",
-            "Encore"
+            "Encore",
+            "Sludge Bomb",
+            "Rollout"
           ],
           "score": 125.3
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 48.3
         },
         "Houndoom_Lv35": {
@@ -3459,33 +3411,81 @@
       "tier": "B"
     },
     {
+      "species": "Aipom",
+      "evolved": "Aipom",
+      "score": 123.0,
+      "best_moveset": [
+        "Return",
+        "Shadow Ball",
+        "Dynamic Punch",
+        "Iron Tail"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Sand Attack",
+            "Dynamic Punch",
+            "Iron Tail"
+          ],
+          "score": 123.0
+        },
+        {
+          "moves": [
+            "Strength",
+            "Shadow Ball",
+            "Dynamic Punch",
+            "Iron Tail"
+          ],
+          "score": 106.6
+        }
+      ],
+      "per_boss_mon": {
+        "Houndour_Lv33": {
+          "best_move": "Return",
+          "score": 77.0
+        },
+        "Koffing_Lv33": {
+          "best_move": "Return",
+          "score": 46.0
+        },
+        "Houndoom_Lv35": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 33 (headbutt)",
+      "tier": "B"
+    },
+    {
       "species": "Oddish",
       "evolved": "Gloom",
       "score": 121.3,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
         "Return",
-        "Sleep Powder"
+        "Sleep Powder",
+        "Poison Powder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Sleep Powder",
-            "Stun Spore"
+            "Sunny Day"
           ],
-          "score": 116.1
+          "score": 121.3
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Stun Spore"
+            "Sleep Powder",
+            "Attract"
           ],
-          "score": 116.1
+          "score": 121.3
         }
       ],
       "per_boss_mon": {
@@ -3494,7 +3494,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 44.3
         },
         "Houndoom_Lv35": {
@@ -3511,7 +3511,7 @@
       "evolved": "Pidgeotto",
       "score": 115.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Mud-Slap",
         "Sand Attack"
@@ -3519,30 +3519,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
+            "Fly",
             "Mud-Slap"
           ],
           "score": 115.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
-            "Fly"
+            "Fly",
+            "Sand Attack"
           ],
           "score": 115.5
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 38.5
         },
         "Houndoom_Lv35": {
@@ -3559,7 +3559,7 @@
       "evolved": "Bellossom",
       "score": 114.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sleep Powder",
         "Stun Spore",
         "Poison Powder"
@@ -3567,30 +3567,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
-            "Stun Spore"
+            "Stun Spore",
+            "Acid"
           ],
           "score": 114.9
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Stun Spore",
-            "Poison Powder"
+            "Poison Powder",
+            "Acid"
           ],
           "score": 114.9
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 37.9
         },
         "Houndoom_Lv35": {
@@ -3608,7 +3608,7 @@
       "score": 114.3,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Dig",
         "Bite"
       ],
@@ -3616,8 +3616,8 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
+            "Flame Wheel",
             "Dig"
           ],
           "score": 114.3
@@ -3627,14 +3627,14 @@
             "Fire Blast",
             "Return",
             "Dig",
-            "Bite"
+            "Iron Tail"
           ],
           "score": 114.3
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
@@ -3656,33 +3656,33 @@
       "score": 105.0,
       "best_moveset": [
         "Future Sight",
-        "Frustration",
+        "Return",
         "Fly",
-        "Sunny Day"
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Future Sight",
-            "Frustration",
             "Return",
-            "Fly"
+            "Fly",
+            "Sunny Day"
           ],
           "score": 105.0
         },
         {
           "moves": [
             "Future Sight",
-            "Frustration",
             "Return",
-            "Peck"
+            "Fly",
+            "Thief"
           ],
           "score": 105.0
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
@@ -3754,7 +3754,7 @@
         "Light Screen",
         "Ice Punch",
         "Thunder Punch",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3762,23 +3762,23 @@
             "Light Screen",
             "Ice Punch",
             "Thunder Punch",
-            "Return"
+            "Dig"
           ],
-          "score": 95.9
+          "score": 89.2
         },
         {
           "moves": [
             "Reflect",
             "Ice Punch",
             "Thunder Punch",
-            "Frustration"
+            "Return"
           ],
           "score": 84.7
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
@@ -3795,38 +3795,86 @@
       "tier": "C"
     },
     {
+      "species": "Jigglypuff",
+      "evolved": "Jigglypuff",
+      "score": 95.1,
+      "best_moveset": [
+        "Return",
+        "Fire Blast",
+        "Charm",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Fire Blast",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 86.0
+        },
+        {
+          "moves": [
+            "Return",
+            "Fire Blast",
+            "Ice Punch",
+            "Shadow Ball"
+          ],
+          "score": 86.0
+        }
+      ],
+      "per_boss_mon": {
+        "Houndour_Lv33": {
+          "best_move": "Return",
+          "score": 77.0
+        },
+        "Koffing_Lv33": {
+          "best_move": "Fire Blast",
+          "score": 18.1
+        },
+        "Houndoom_Lv35": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "C"
+    },
+    {
       "species": "Togepi",
       "evolved": "Togepi",
       "score": 95.1,
       "best_moveset": [
         "Fire Blast",
         "Encore",
-        "Frustration",
-        "Return"
+        "Return",
+        "Shadow Ball"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Fire Blast",
             "Encore",
-            "Frustration",
-            "Charm"
+            "Return",
+            "Rain Dance"
           ],
-          "score": 77.0
+          "score": 95.1
         },
         {
           "moves": [
             "Fire Blast",
             "Encore",
             "Return",
-            "Charm"
+            "Sunny Day"
           ],
-          "score": 77.0
+          "score": 95.1
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
@@ -3849,7 +3897,7 @@
       "best_moveset": [
         "Dig",
         "Rock Throw",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -3857,17 +3905,17 @@
           "moves": [
             "Dig",
             "Rock Throw",
-            "Return",
+            "Strength",
             "Screech"
           ],
-          "score": 94.8
+          "score": 93.4
         },
         {
           "moves": [
             "Dig",
             "Rock Throw",
-            "Frustration",
-            "Return"
+            "Return",
+            "Iron Tail"
           ],
           "score": 85.9
         }
@@ -3878,7 +3926,7 @@
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 17.8
         },
         "Houndoom_Lv35": {
@@ -3895,7 +3943,7 @@
       "evolved": "Sunflora",
       "score": 93.4,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Mega Drain",
         "Sludge Bomb",
         "Sunny Day"
@@ -3903,10 +3951,10 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Mega Drain",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Attract"
           ],
           "score": 93.4
         },
@@ -3915,18 +3963,18 @@
             "Return",
             "Mega Drain",
             "Sludge Bomb",
-            "Sunny Day"
+            "Flash"
           ],
           "score": 93.4
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 77.0
         },
         "Koffing_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 16.4
         },
         "Houndoom_Lv35": {
@@ -3939,60 +3987,12 @@
       "tier": "C"
     },
     {
-      "species": "Jigglypuff",
-      "evolved": "Jigglypuff",
-      "score": 88.6,
-      "best_moveset": [
-        "Frustration",
-        "Fire Blast",
-        "Sing",
-        "Thunder Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Fire Blast",
-            "Ice Punch",
-            "Thunder Punch"
-          ],
-          "score": 86.0
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Fire Blast",
-            "Ice Punch"
-          ],
-          "score": 86.0
-        }
-      ],
-      "per_boss_mon": {
-        "Houndour_Lv33": {
-          "best_move": "Frustration",
-          "score": 77.0
-        },
-        "Koffing_Lv33": {
-          "best_move": "Fire Blast",
-          "score": 11.6
-        },
-        "Houndoom_Lv35": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "C"
-    },
-    {
       "species": "Slowpoke",
       "evolved": "Slowpoke",
       "score": 74.9,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Dig",
         "Shadow Ball"
       ],
@@ -4002,16 +4002,16 @@
             "Surf",
             "Return",
             "Dig",
-            "Shadow Ball"
+            "Confusion"
           ],
           "score": 74.9
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
+            "Return",
             "Dig",
-            "Confusion"
+            "Iron Tail"
           ],
           "score": 74.9
         }
@@ -4039,7 +4039,7 @@
       "evolved": "Yanma",
       "score": 73.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Double Team",
         "Sunny Day",
         "Thief"
@@ -4047,26 +4047,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Double Team",
-            "Thief"
+            "Thief",
+            "Attract"
           ],
           "score": 73.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Sunny Day",
-            "Thief"
+            "Double Team",
+            "Thief",
+            "Flash"
           ],
           "score": 73.0
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 73.0
         },
         "Koffing_Lv33": {
@@ -4088,26 +4088,26 @@
       "score": 67.4,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Blizzard",
-        "Rain Dance"
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Blizzard"
+            "Blizzard",
+            "Rain Dance"
           ],
           "score": 67.4
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Aurora Beam"
+            "Aurora Beam",
+            "Leer"
           ],
           "score": 67.4
         }
@@ -4135,7 +4135,7 @@
       "evolved": "Forretress",
       "score": 67.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Rollout",
         "Rock Smash",
         "Sunny Day"
@@ -4143,26 +4143,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Rollout",
-            "Rock Smash"
+            "Rock Smash",
+            "Attract"
           ],
           "score": 67.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Rollout",
-            "Sunny Day"
+            "Sunny Day",
+            "Attract"
           ],
           "score": 67.3
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 67.3
         },
         "Koffing_Lv33": {
@@ -4242,7 +4242,7 @@
             "Thunder",
             "Hypnosis",
             "Shadow Ball",
-            "Frustration"
+            "Return"
           ],
           "score": 48.7
         },
@@ -4251,7 +4251,7 @@
             "Thunder",
             "Hypnosis",
             "Shadow Ball",
-            "Return"
+            "Thief"
           ],
           "score": 48.7
         }
@@ -4280,33 +4280,33 @@
       "score": 46.4,
       "best_moveset": [
         "Confusion",
-        "Reflect",
         "Leech Seed",
-        "Frustration"
+        "Reflect",
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Confusion",
-            "Reflect",
             "Leech Seed",
-            "Return"
+            "Return",
+            "Sludge Bomb"
           ],
           "score": 46.4
         },
         {
           "moves": [
             "Confusion",
-            "Reflect",
-            "Frustration",
-            "Sludge Bomb"
+            "Leech Seed",
+            "Hypnosis",
+            "Return"
           ],
-          "score": 32.3
+          "score": 46.4
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 46.4
         },
         "Koffing_Lv33": {
@@ -4327,7 +4327,7 @@
       "evolved": "Sunkern",
       "score": 21.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Mega Drain",
         "Sunny Day"
@@ -4335,26 +4335,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sludge Bomb",
-            "Mega Drain"
+            "Mega Drain",
+            "Attract"
           ],
           "score": 21.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sludge Bomb",
-            "Sunny Day"
+            "Mega Drain",
+            "Flash"
           ],
           "score": 21.1
         }
       ],
       "per_boss_mon": {
         "Houndour_Lv33": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 21.1
         },
         "Koffing_Lv33": {
@@ -4499,19 +4499,17 @@
     },
     {
       "species": [
-        "Golem",
-        "Tentacool"
+        "Arcanine",
+        "Poliwrath"
       ],
       "evolved": [
-        "Golem",
-        "Tentacruel"
+        "Arcanine",
+        "Poliwrath"
       ],
-      "core_score": 261.0,
+      "core_score": 260.0,
       "combined_coverage": 254.0,
-      "switch_safety": 10,
-      "shared_weaknesses": [
-        "Ground"
-      ]
+      "switch_safety": 6,
+      "shared_weaknesses": []
     },
     {
       "species": [
@@ -4531,6 +4529,34 @@
     },
     {
       "species": [
+        "Arcanine",
+        "Psyduck"
+      ],
+      "evolved": [
+        "Arcanine",
+        "Golduck"
+      ],
+      "core_score": 258.0,
+      "combined_coverage": 254.0,
+      "switch_safety": 4,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Arcanine",
+        "Wooper"
+      ],
+      "evolved": [
+        "Arcanine",
+        "Quagsire"
+      ],
+      "core_score": 258.0,
+      "combined_coverage": 254.0,
+      "switch_safety": 4,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
         "Magikarp",
         "Wooper"
       ],
@@ -4542,36 +4568,6 @@
       "combined_coverage": 254.0,
       "switch_safety": 4,
       "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Mantine",
-        "Wooper"
-      ],
-      "evolved": [
-        "Mantine",
-        "Quagsire"
-      ],
-      "core_score": 258.0,
-      "combined_coverage": 254.0,
-      "switch_safety": 4,
-      "shared_weaknesses": []
-    },
-    {
-      "species": [
-        "Poliwrath",
-        "Sudowoodo"
-      ],
-      "evolved": [
-        "Poliwrath",
-        "Sudowoodo"
-      ],
-      "core_score": 257.0,
-      "combined_coverage": 254.0,
-      "switch_safety": 6,
-      "shared_weaknesses": [
-        "Grass"
-      ]
     }
   ],
   "future_values": {
@@ -4597,7 +4593,7 @@
         "Red": 11.0
       }
     },
-    "Golem": {
+    "Geodude": {
       "total": 180.0,
       "bosses": {
         "Clair": -3.0,
@@ -4619,7 +4615,7 @@
         "Red": 12.0
       }
     },
-    "Geodude": {
+    "Golem": {
       "total": 180.0,
       "bosses": {
         "Clair": -3.0,
@@ -4751,6 +4747,28 @@
         "Red": 12.0
       }
     },
+    "Gyarados": {
+      "total": 140.0,
+      "bosses": {
+        "Clair": 1.5,
+        "Silver - Victory road": 9.0,
+        "Will": 4.0,
+        "Koga": 10.0,
+        "Bruno": 22.0,
+        "Karen": 9.0,
+        "Lance": 6.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 0.0,
+        "Erika": 15.0,
+        "Misty": 7.5,
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
+      }
+    },
     "Magikarp": {
       "total": 140.0,
       "bosses": {
@@ -4774,28 +4792,6 @@
       }
     },
     "Mantine": {
-      "total": 140.0,
-      "bosses": {
-        "Clair": 1.5,
-        "Silver - Victory road": 9.0,
-        "Will": 4.0,
-        "Koga": 10.0,
-        "Bruno": 22.0,
-        "Karen": 9.0,
-        "Lance": 6.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 0.0,
-        "Erika": 15.0,
-        "Misty": 7.5,
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
-    "Gyarados": {
       "total": 140.0,
       "bosses": {
         "Clair": 1.5,
@@ -4883,7 +4879,7 @@
         "Red": 2.0
       }
     },
-    "Nidoqueen": {
+    "Nidoking": {
       "total": 110.5,
       "bosses": {
         "Clair": -3.0,
@@ -4905,7 +4901,7 @@
         "Red": 6.0
       }
     },
-    "Nidoking": {
+    "Nidoqueen": {
       "total": 110.5,
       "bosses": {
         "Clair": -3.0,
@@ -4949,28 +4945,6 @@
         "Red": 4.0
       }
     },
-    "Starmie": {
-      "total": 100.5,
-      "bosses": {
-        "Clair": 1.5,
-        "Silver - Victory road": 5.5,
-        "Will": 3.5,
-        "Koga": 8.5,
-        "Bruno": 21.0,
-        "Karen": 1.0,
-        "Lance": 8.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 3.5,
-        "Erika": -5.5,
-        "Misty": 5.5,
-        "Janine": 11.5,
-        "Brock": 12.5,
-        "Silver - Mt Moon": 7.5,
-        "Blaine": 14.0,
-        "Blue": 8.5,
-        "Red": 4.0
-      }
-    },
     "Slowpoke": {
       "total": 100.5,
       "bosses": {
@@ -4993,7 +4967,29 @@
         "Red": 4.0
       }
     },
-    "Tentacruel": {
+    "Starmie": {
+      "total": 100.5,
+      "bosses": {
+        "Clair": 1.5,
+        "Silver - Victory road": 5.5,
+        "Will": 3.5,
+        "Koga": 8.5,
+        "Bruno": 21.0,
+        "Karen": 1.0,
+        "Lance": 8.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 3.5,
+        "Erika": -5.5,
+        "Misty": 5.5,
+        "Janine": 11.5,
+        "Brock": 12.5,
+        "Silver - Mt Moon": 7.5,
+        "Blaine": 14.0,
+        "Blue": 8.5,
+        "Red": 4.0
+      }
+    },
+    "Tentacool": {
       "total": 79.5,
       "bosses": {
         "Clair": 1.5,
@@ -5015,7 +5011,7 @@
         "Red": 1.0
       }
     },
-    "Tentacool": {
+    "Tentacruel": {
       "total": 79.5,
       "bosses": {
         "Clair": 1.5,
@@ -5103,28 +5099,6 @@
         "Red": 1.0
       }
     },
-    "Gengar": {
-      "total": 64.5,
-      "bosses": {
-        "Clair": 0.0,
-        "Silver - Victory road": 5.0,
-        "Will": 6.5,
-        "Koga": 6.5,
-        "Bruno": 11.5,
-        "Karen": -3.0,
-        "Lance": 0.0,
-        "Lt. Surge": -1.0,
-        "Sabrina": 3.5,
-        "Erika": 17.0,
-        "Misty": -0.5,
-        "Janine": 8.0,
-        "Brock": -7.0,
-        "Silver - Mt Moon": 7.0,
-        "Blaine": 0.0,
-        "Blue": 5.0,
-        "Red": 6.0
-      }
-    },
     "Gastly": {
       "total": 64.5,
       "bosses": {
@@ -5147,7 +5121,29 @@
         "Red": 6.0
       }
     },
-    "Voltorb": {
+    "Gengar": {
+      "total": 64.5,
+      "bosses": {
+        "Clair": 0.0,
+        "Silver - Victory road": 5.0,
+        "Will": 6.5,
+        "Koga": 6.5,
+        "Bruno": 11.5,
+        "Karen": -3.0,
+        "Lance": 0.0,
+        "Lt. Surge": -1.0,
+        "Sabrina": 3.5,
+        "Erika": 17.0,
+        "Misty": -0.5,
+        "Janine": 8.0,
+        "Brock": -7.0,
+        "Silver - Mt Moon": 7.0,
+        "Blaine": 0.0,
+        "Blue": 5.0,
+        "Red": 6.0
+      }
+    },
+    "Jolteon": {
       "total": 59.5,
       "bosses": {
         "Clair": -3.0,
@@ -5169,7 +5165,7 @@
         "Red": 6.0
       }
     },
-    "Jolteon": {
+    "Voltorb": {
       "total": 59.5,
       "bosses": {
         "Clair": -3.0,

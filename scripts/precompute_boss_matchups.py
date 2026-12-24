@@ -1083,7 +1083,7 @@ def _compute_future_values(
     future_bosses = {name: BOSSES[name] for name in future_names}
 
     results: dict[str, dict] = {}
-    for sp in obtainable_species:
+    for sp in sorted(obtainable_species):
         evolved = project_evolution(sp, level_cap)
         sp_data = SPECIES_DATA.get(evolved) or SPECIES_DATA.get(sp)
         if not sp_data:

@@ -10,7 +10,7 @@
         "Thunder",
         "Thunder Wave",
         "Screech",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -18,7 +18,7 @@
             "Thunder",
             "Thunder Shock",
             "Thunder Wave",
-            "Frustration"
+            "Return"
           ],
           "score": 644.0
         },
@@ -27,7 +27,7 @@
             "Thunder",
             "Thunder Shock",
             "Thunder Wave",
-            "Return"
+            "Tri Attack"
           ],
           "score": 644.0
         }
@@ -66,7 +66,7 @@
         "Fire Blast",
         "Earthquake",
         "Fly",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -115,25 +115,72 @@
       "tier": "S"
     },
     {
+      "species": "Lugia",
+      "evolved": "Lugia",
+      "score": 512.7,
+      "best_moveset": [
+        "Aeroblast",
+        "Earthquake",
+        "Blizzard",
+        "Surf"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Aeroblast",
+            "Earthquake",
+            "Thunder",
+            "Surf"
+          ],
+          "score": 512.7
+        },
+        {
+          "moves": [
+            "Aeroblast",
+            "Earthquake",
+            "Blizzard",
+            "Thunder"
+          ],
+          "score": 499.6
+        }
+      ],
+      "per_boss_mon": {
+        "Ariados_Lv40": {
+          "best_move": "Aeroblast",
+          "score": 114.0
+        },
+        "Venomoth_Lv41": {
+          "best_move": "Aeroblast",
+          "score": 117.0
+        },
+        "Forretress_Lv43": {
+          "best_move": "Surf",
+          "score": 126.0
+        },
+        "Muk_Lv42": {
+          "best_move": "Earthquake",
+          "score": 149.0
+        },
+        "Crobat_Lv44": {
+          "best_move": "Blizzard",
+          "score": 6.7
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Whirl Islands B2F (requires Silver Wing from Radio Tower director) (gift)",
+      "tier": "S"
+    },
+    {
       "species": "Exeggutor",
       "evolved": "Exeggutor",
       "score": 506.0,
       "best_moveset": [
         "Confusion",
         "Solar Beam",
-        "Reflect",
-        "Leech Seed"
+        "Leech Seed",
+        "Reflect"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Confusion",
-            "Solar Beam",
-            "Leech Seed",
-            "Frustration"
-          ],
-          "score": 420.6
-        },
         {
           "moves": [
             "Confusion",
@@ -142,6 +189,15 @@
             "Return"
           ],
           "score": 420.6
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Solar Beam",
+            "Reflect",
+            "Return"
+          ],
+          "score": 364.6
         }
       ],
       "per_boss_mon": {
@@ -171,51 +227,51 @@
       "tier": "S"
     },
     {
-      "species": "Lugia",
-      "evolved": "Lugia",
-      "score": 499.6,
+      "species": "Cyndaquil",
+      "evolved": "Typhlosion",
+      "score": 485.6,
       "best_moveset": [
-        "Aeroblast",
+        "Fire Blast",
+        "Leer",
         "Earthquake",
-        "Blizzard",
-        "Thunder"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Aeroblast",
+            "Fire Blast",
+            "Thunder Punch",
             "Earthquake",
-            "Thunder",
-            "Frustration"
+            "Return"
           ],
-          "score": 499.6
+          "score": 442.7
         },
         {
           "moves": [
-            "Aeroblast",
-            "Earthquake",
-            "Thunder",
-            "Return"
+            "Fire Blast",
+            "Fire Punch",
+            "Thunder Punch",
+            "Earthquake"
           ],
-          "score": 499.6
+          "score": 442.7
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Aeroblast",
+          "best_move": "Fire Blast",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Aeroblast",
+          "best_move": "Fire Blast",
           "score": 117.0
         },
         "Forretress_Lv43": {
-          "best_move": "Thunder",
+          "best_move": "Fire Blast",
           "score": 126.0
         },
         "Muk_Lv42": {
           "best_move": "Earthquake",
-          "score": 142.6
+          "score": 128.6
         },
         "Crobat_Lv44": {
           "best_move": "",
@@ -223,7 +279,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Whirl Islands B2F (requires Silver Wing from Radio Tower director) (gift)",
+      "first_route": "Starter",
       "tier": "S"
     },
     {
@@ -250,10 +306,10 @@
           "moves": [
             "Fire Blast",
             "Confusion",
-            "Surf",
-            "Ice Punch"
+            "Ice Punch",
+            "Earthquake"
           ],
-          "score": 424.3
+          "score": 442.2
         }
       ],
       "per_boss_mon": {
@@ -283,68 +339,12 @@
       "tier": "S"
     },
     {
-      "species": "Cyndaquil",
-      "evolved": "Typhlosion",
-      "score": 442.7,
-      "best_moveset": [
-        "Fire Blast",
-        "Thunder Punch",
-        "Earthquake",
-        "Frustration"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Fire Blast",
-            "Fire Punch",
-            "Thunder Punch",
-            "Earthquake"
-          ],
-          "score": 442.7
-        },
-        {
-          "moves": [
-            "Fire Blast",
-            "Fire Punch",
-            "Earthquake",
-            "Frustration"
-          ],
-          "score": 442.7
-        }
-      ],
-      "per_boss_mon": {
-        "Ariados_Lv40": {
-          "best_move": "Fire Blast",
-          "score": 114.0
-        },
-        "Venomoth_Lv41": {
-          "best_move": "Fire Blast",
-          "score": 117.0
-        },
-        "Forretress_Lv43": {
-          "best_move": "Fire Blast",
-          "score": 126.0
-        },
-        "Muk_Lv42": {
-          "best_move": "Earthquake",
-          "score": 85.7
-        },
-        "Crobat_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Starter",
-      "tier": "S"
-    },
-    {
       "species": "Arcanine",
       "evolved": "Arcanine",
       "score": 424.9,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Bite"
       ],
@@ -353,7 +353,7 @@
           "moves": [
             "Fire Blast",
             "Flame Wheel",
-            "Frustration",
+            "Return",
             "Iron Tail"
           ],
           "score": 424.9
@@ -363,7 +363,7 @@
             "Fire Blast",
             "Flame Wheel",
             "Return",
-            "Iron Tail"
+            "Bite"
           ],
           "score": 424.9
         }
@@ -400,7 +400,7 @@
       "score": 422.1,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Growl"
       ],
@@ -408,16 +408,16 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
-            "Growl",
-            "Iron Tail"
+            "Return",
+            "Iron Tail",
+            "Growl"
           ],
           "score": 422.1
         },
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
+            "Return",
             "Shadow Ball",
             "Iron Tail"
           ],
@@ -438,7 +438,7 @@
           "score": 126.0
         },
         "Muk_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 65.1
         },
         "Crobat_Lv44": {
@@ -446,7 +446,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
       "tier": "S"
     },
@@ -466,7 +466,7 @@
             "Psychic",
             "Fire Punch",
             "Ice Punch",
-            "Frustration"
+            "Return"
           ],
           "score": 415.2
         },
@@ -474,7 +474,7 @@
           "moves": [
             "Psychic",
             "Fire Punch",
-            "Ice Punch",
+            "Thunder Punch",
             "Return"
           ],
           "score": 415.2
@@ -513,19 +513,10 @@
       "best_moveset": [
         "Confusion",
         "Solar Beam",
-        "Reflect",
-        "Leech Seed"
+        "Leech Seed",
+        "Reflect"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Confusion",
-            "Solar Beam",
-            "Leech Seed",
-            "Frustration"
-          ],
-          "score": 358.6
-        },
         {
           "moves": [
             "Confusion",
@@ -534,6 +525,15 @@
             "Return"
           ],
           "score": 358.6
+        },
+        {
+          "moves": [
+            "Confusion",
+            "Solar Beam",
+            "Sleep Powder",
+            "Return"
+          ],
+          "score": 237.9
         }
       ],
       "per_boss_mon": {
@@ -567,7 +567,7 @@
       "evolved": "Ursaring",
       "score": 413.8,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Earthquake",
         "Fire Punch",
         "Ice Punch"
@@ -575,30 +575,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Earthquake",
-            "Fire Punch"
+            "Fire Punch",
+            "Thunder Punch"
           ],
           "score": 413.8
         },
         {
           "moves": [
-            "Return",
             "Earthquake",
+            "Strength",
             "Fire Punch",
             "Ice Punch"
           ],
-          "score": 413.8
+          "score": 383.8
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -680,7 +680,7 @@
       "score": 400.1,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Growl"
       ],
@@ -689,7 +689,7 @@
           "moves": [
             "Fire Blast",
             "Ember",
-            "Frustration",
+            "Return",
             "Growl"
           ],
           "score": 400.1
@@ -698,7 +698,7 @@
           "moves": [
             "Fire Blast",
             "Ember",
-            "Frustration",
+            "Return",
             "Iron Tail"
           ],
           "score": 385.7
@@ -718,7 +718,7 @@
           "score": 126.0
         },
         "Muk_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 43.1
         },
         "Crobat_Lv44": {
@@ -736,7 +736,7 @@
       "score": 382.8,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Surf",
         "Blizzard"
       ],
@@ -744,18 +744,18 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
-            "Surf"
+            "Surf",
+            "Thunder"
           ],
           "score": 382.8
         },
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
-            "Hydro Pump"
+            "Hydro Pump",
+            "Blizzard"
           ],
           "score": 382.8
         }
@@ -766,7 +766,7 @@
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -774,7 +774,7 @@
           "score": 126.0
         },
         "Muk_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 25.8
         },
         "Crobat_Lv44": {
@@ -791,38 +791,38 @@
       "evolved": "Granbull",
       "score": 379.5,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Fire Punch",
+        "Sludge Bomb",
         "Charm"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Fire Punch",
-            "Sludge Bomb",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Charm"
           ],
-          "score": 363.2
+          "score": 379.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Punch",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Shadow Ball"
           ],
           "score": 363.2
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -830,7 +830,7 @@
           "score": 126.0
         },
         "Muk_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 22.5
         },
         "Crobat_Lv44": {
@@ -847,7 +847,7 @@
       "evolved": "Jumpluff",
       "score": 373.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Solar Beam",
         "Leech Seed",
         "Sleep Powder"
@@ -855,38 +855,38 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Solar Beam",
-            "Leech Seed"
+            "Leech Seed",
+            "Stun Spore"
           ],
-          "score": 313.2
+          "score": 370.9
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Solar Beam",
-            "Stun Spore"
+            "Leech Seed",
+            "Poison Powder"
           ],
-          "score": 231.0
+          "score": 313.2
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 126.0
         },
         "Muk_Lv42": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 16.0
         },
         "Crobat_Lv44": {
@@ -913,7 +913,7 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Frustration",
+            "Return",
             "Growl"
           ],
           "score": 368.6
@@ -923,7 +923,7 @@
             "Surf",
             "Blizzard",
             "Bite",
-            "Frustration"
+            "Return"
           ],
           "score": 364.7
         }
@@ -1013,18 +1013,18 @@
     {
       "species": "Wigglytuff",
       "evolved": "Wigglytuff",
-      "score": 366.7,
+      "score": 365.3,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
-        "Sing",
+        "Return",
+        "Charm",
         "Thunder Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
+            "Return",
             "Ice Punch",
             "Thunder Punch"
           ],
@@ -1034,7 +1034,7 @@
           "moves": [
             "Fire Blast",
             "Fire Punch",
-            "Frustration",
+            "Return",
             "Ice Punch"
           ],
           "score": 361.2
@@ -1054,8 +1054,8 @@
           "score": 126.0
         },
         "Muk_Lv42": {
-          "best_move": "Frustration",
-          "score": 9.7
+          "best_move": "Return",
+          "score": 8.3
         },
         "Crobat_Lv44": {
           "best_move": "",
@@ -1073,7 +1073,7 @@
       "best_moveset": [
         "Surf",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Gust"
       ],
       "alt_movesets": [
@@ -1082,7 +1082,7 @@
             "Surf",
             "Blizzard",
             "Aurora Beam",
-            "Frustration"
+            "Return"
           ],
           "score": 362.7
         },
@@ -1090,8 +1090,8 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Aurora Beam",
-            "Return"
+            "Return",
+            "Bite"
           ],
           "score": 362.7
         }
@@ -1185,24 +1185,24 @@
       "best_moveset": [
         "Fly",
         "Peck",
-        "Frustration",
+        "Return",
         "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Fly",
-            "Peck",
-            "Frustration",
-            "Return"
+            "Return",
+            "Leer",
+            "Sand Attack"
           ],
-          "score": 303.5
+          "score": 314.9
         },
         {
           "moves": [
             "Fly",
             "Peck",
-            "Frustration",
+            "Return",
             "Sand Attack"
           ],
           "score": 303.5
@@ -1239,7 +1239,7 @@
       "evolved": "Tauros",
       "score": 337.4,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Earthquake",
         "Fire Blast",
         "Iron Tail"
@@ -1247,30 +1247,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Earthquake",
-            "Fire Blast"
+            "Scary Face",
+            "Fire Blast",
+            "Iron Tail"
           ],
           "score": 337.4
         },
         {
           "moves": [
-            "Return",
             "Earthquake",
+            "Thrash",
             "Fire Blast",
             "Iron Tail"
           ],
-          "score": 337.4
+          "score": 290.8
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -1296,7 +1296,7 @@
       "score": 333.8,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Bite",
         "Iron Tail"
       ],
@@ -1305,7 +1305,7 @@
           "moves": [
             "Fire Blast",
             "Flame Wheel",
-            "Frustration",
+            "Return",
             "Bite"
           ],
           "score": 333.8
@@ -1315,7 +1315,7 @@
             "Fire Blast",
             "Flame Wheel",
             "Return",
-            "Bite"
+            "Iron Tail"
           ],
           "score": 333.8
         }
@@ -1352,7 +1352,7 @@
       "score": 327.5,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Thunder Wave",
         "Blizzard"
       ],
@@ -1362,16 +1362,16 @@
             "Fire Blast",
             "Return",
             "Thunder Wave",
-            "Blizzard"
+            "Thunder"
           ],
           "score": 327.5
         },
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
+            "Return",
             "Thunder Wave",
-            "Thunder"
+            "Surf"
           ],
           "score": 327.5
         }
@@ -1403,13 +1403,69 @@
       "tier": "A"
     },
     {
+      "species": "Spearow",
+      "evolved": "Fearow",
+      "score": 325.9,
+      "best_moveset": [
+        "Drill Peck",
+        "Return",
+        "Growl",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Drill Peck",
+            "Return",
+            "Growl",
+            "Sunny Day"
+          ],
+          "score": 294.3
+        },
+        {
+          "moves": [
+            "Drill Peck",
+            "Return",
+            "Growl",
+            "Attract"
+          ],
+          "score": 294.3
+        }
+      ],
+      "per_boss_mon": {
+        "Ariados_Lv40": {
+          "best_move": "Drill Peck",
+          "score": 114.0
+        },
+        "Venomoth_Lv41": {
+          "best_move": "Drill Peck",
+          "score": 117.0
+        },
+        "Forretress_Lv43": {
+          "best_move": "Drill Peck",
+          "score": 94.9
+        },
+        "Muk_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Crobat_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
+      "tier": "A"
+    },
+    {
       "species": "Sudowoodo",
       "evolved": "Sudowoodo",
       "score": 325.8,
       "best_moveset": [
         "Rock Slide",
         "Earthquake",
-        "Frustration",
+        "Return",
         "Fire Punch"
       ],
       "alt_movesets": [
@@ -1417,7 +1473,7 @@
           "moves": [
             "Rock Slide",
             "Earthquake",
-            "Return",
+            "Strength",
             "Fire Punch"
           ],
           "score": 325.8
@@ -1426,7 +1482,7 @@
           "moves": [
             "Rock Slide",
             "Earthquake",
-            "Strength",
+            "Headbutt",
             "Fire Punch"
           ],
           "score": 325.8
@@ -1464,7 +1520,7 @@
       "score": 318.0,
       "best_moveset": [
         "Drill Peck",
-        "Frustration",
+        "Return",
         "Growl",
         "Sunny Day"
       ],
@@ -1472,16 +1528,16 @@
         {
           "moves": [
             "Drill Peck",
-            "Frustration",
             "Return",
-            "Growl"
+            "Growl",
+            "Attract"
           ],
           "score": 318.0
         },
         {
           "moves": [
             "Drill Peck",
-            "Return",
+            "Tri Attack",
             "Growl",
             "Sunny Day"
           ],
@@ -1520,7 +1576,7 @@
       "score": 313.9,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Earthquake",
         "Ice Punch"
       ],
@@ -1529,7 +1585,7 @@
           "moves": [
             "Fire Blast",
             "Fire Punch",
-            "Frustration",
+            "Return",
             "Earthquake"
           ],
           "score": 313.9
@@ -1539,7 +1595,7 @@
             "Fire Blast",
             "Fire Punch",
             "Return",
-            "Earthquake"
+            "Ice Punch"
           ],
           "score": 313.9
         }
@@ -1585,10 +1641,10 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Thunder",
-            "Frustration"
+            "Light Screen",
+            "Return"
           ],
-          "score": 288.8
+          "score": 313.5
         },
         {
           "moves": [
@@ -1631,7 +1687,7 @@
       "evolved": "Miltank",
       "score": 307.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Earthquake",
         "Fire Punch",
         "Shadow Ball"
@@ -1639,10 +1695,10 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Earthquake",
-            "Fire Punch"
+            "Fire Punch",
+            "Iron Tail"
           ],
           "score": 307.9
         },
@@ -1651,18 +1707,18 @@
             "Return",
             "Earthquake",
             "Fire Punch",
-            "Shadow Ball"
+            "Rollout"
           ],
           "score": 307.9
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -1690,7 +1746,7 @@
         "Surf",
         "Blizzard",
         "Wing Attack",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -1698,7 +1754,7 @@
             "Surf",
             "Blizzard",
             "Wing Attack",
-            "Return"
+            "Icy Wind"
           ],
           "score": 305.8
         },
@@ -1707,7 +1763,7 @@
             "Surf",
             "Blizzard",
             "Wing Attack",
-            "Icy Wind"
+            "Rain Dance"
           ],
           "score": 305.8
         }
@@ -1743,7 +1799,7 @@
       "evolved": "Forretress",
       "score": 301.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Rollout",
         "Sunny Day",
         "Solar Beam"
@@ -1751,34 +1807,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Rollout",
-            "Sunny Day"
+            "Solar Beam",
+            "Attract"
           ],
           "score": 301.9
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Rollout",
-            "Solar Beam"
+            "Sunny Day",
+            "Attract"
           ],
           "score": 301.9
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 70.9
         },
         "Muk_Lv42": {
@@ -1801,7 +1857,7 @@
       "best_moveset": [
         "Thunder",
         "Bite",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -1810,16 +1866,16 @@
             "Thunder",
             "Bite",
             "Return",
-            "Growl"
+            "Shadow Ball"
           ],
-          "score": 301.5
+          "score": 278.0
         },
         {
           "moves": [
             "Thunder",
             "Bite",
-            "Frustration",
-            "Shadow Ball"
+            "Return",
+            "Rain Dance"
           ],
           "score": 278.0
         }
@@ -1848,7 +1904,7 @@
       },
       "variants_tested": 5,
       "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift) (stone)",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Jynx",
@@ -1907,69 +1963,13 @@
       "tier": "B"
     },
     {
-      "species": "Spearow",
-      "evolved": "Fearow",
-      "score": 294.3,
-      "best_moveset": [
-        "Drill Peck",
-        "Frustration",
-        "Growl",
-        "Sunny Day"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Drill Peck",
-            "Frustration",
-            "Return",
-            "Growl"
-          ],
-          "score": 294.3
-        },
-        {
-          "moves": [
-            "Drill Peck",
-            "Frustration",
-            "Return",
-            "Leer"
-          ],
-          "score": 294.3
-        }
-      ],
-      "per_boss_mon": {
-        "Ariados_Lv40": {
-          "best_move": "Drill Peck",
-          "score": 114.0
-        },
-        "Venomoth_Lv41": {
-          "best_move": "Drill Peck",
-          "score": 117.0
-        },
-        "Forretress_Lv43": {
-          "best_move": "Drill Peck",
-          "score": 63.3
-        },
-        "Muk_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Crobat_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "B"
-    },
-    {
       "species": "Natu",
       "evolved": "Xatu",
       "score": 291.0,
       "best_moveset": [
         "Future Sight",
         "Fly",
-        "Frustration",
+        "Return",
         "Solar Beam"
       ],
       "alt_movesets": [
@@ -1978,7 +1978,7 @@
             "Future Sight",
             "Fly",
             "Return",
-            "Solar Beam"
+            "Confuse Ray"
           ],
           "score": 291.0
         },
@@ -1986,8 +1986,8 @@
           "moves": [
             "Future Sight",
             "Fly",
-            "Frustration",
-            "Confuse Ray"
+            "Peck",
+            "Return"
           ],
           "score": 291.0
         }
@@ -2024,7 +2024,7 @@
       "score": 275.3,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Solar Beam",
         "Reflect"
       ],
@@ -2033,28 +2033,28 @@
           "moves": [
             "Earthquake",
             "Return",
-            "Solar Beam",
-            "Reflect"
+            "Reflect",
+            "Razor Leaf"
           ],
           "score": 275.3
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Reflect",
-            "Razor Leaf"
+            "Return",
+            "Solar Beam",
+            "Light Screen"
           ],
-          "score": 275.3
+          "score": 259.8
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -2080,7 +2080,7 @@
       "score": 265.2,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rollout",
         "Growl"
       ],
@@ -2088,8 +2088,8 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
+            "Strength",
+            "Rollout",
             "Growl"
           ],
           "score": 265.2
@@ -2097,7 +2097,7 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
+            "Headbutt",
             "Rollout",
             "Growl"
           ],
@@ -2136,7 +2136,7 @@
       "score": 263.3,
       "best_moveset": [
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Sand Attack",
         "Sunny Day"
       ],
@@ -2144,18 +2144,18 @@
         {
           "moves": [
             "Wing Attack",
-            "Frustration",
             "Return",
-            "Fly"
+            "Fly",
+            "Sand Attack"
           ],
           "score": 263.3
         },
         {
           "moves": [
             "Wing Attack",
-            "Frustration",
             "Return",
-            "Sand Attack"
+            "Fly",
+            "Sunny Day"
           ],
           "score": 263.3
         }
@@ -2187,68 +2187,12 @@
       "tier": "B"
     },
     {
-      "species": "Stantler",
-      "evolved": "Stantler",
-      "score": 251.2,
-      "best_moveset": [
-        "Frustration",
-        "Earthquake",
-        "Hypnosis",
-        "Sand Attack"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Earthquake",
-            "Hypnosis"
-          ],
-          "score": 251.2
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Headbutt",
-            "Take Down",
-            "Hypnosis"
-          ],
-          "score": 213.1
-        }
-      ],
-      "per_boss_mon": {
-        "Ariados_Lv40": {
-          "best_move": "Frustration",
-          "score": 114.0
-        },
-        "Venomoth_Lv41": {
-          "best_move": "Frustration",
-          "score": 117.0
-        },
-        "Forretress_Lv43": {
-          "best_move": "Earthquake",
-          "score": 20.2
-        },
-        "Muk_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Crobat_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 37",
-      "tier": "B"
-    },
-    {
       "species": "Hoothoot",
       "evolved": "Noctowl",
       "score": 250.4,
       "best_moveset": [
         "Confusion",
-        "Frustration",
+        "Return",
         "Fly",
         "Reflect"
       ],
@@ -2257,19 +2201,19 @@
           "moves": [
             "Confusion",
             "Return",
-            "Fly",
-            "Reflect"
+            "Reflect",
+            "Peck"
           ],
           "score": 250.4
         },
         {
           "moves": [
             "Confusion",
-            "Frustration",
+            "Return",
             "Fly",
-            "Hypnosis"
+            "Growl"
           ],
-          "score": 242.7
+          "score": 245.5
         }
       ],
       "per_boss_mon": {
@@ -2278,11 +2222,11 @@
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 19.4
         },
         "Muk_Lv42": {
@@ -2304,7 +2248,7 @@
       "score": 248.9,
       "best_moveset": [
         "Petal Dance",
-        "Frustration",
+        "Return",
         "Sleep Powder",
         "Stun Spore"
       ],
@@ -2314,27 +2258,27 @@
             "Petal Dance",
             "Return",
             "Sleep Powder",
-            "Stun Spore"
+            "Poison Powder"
           ],
-          "score": 248.9
+          "score": 247.7
         },
         {
           "moves": [
             "Petal Dance",
-            "Frustration",
             "Return",
-            "Sleep Powder"
+            "Sleep Powder",
+            "Acid"
           ],
           "score": 247.7
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -2361,15 +2305,15 @@
       "best_moveset": [
         "Thunder",
         "Light Screen",
-        "Frustration",
-        "Return"
+        "Return",
+        "Rollout"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunder",
             "Light Screen",
-            "Frustration",
+            "Headbutt",
             "Rollout"
           ],
           "score": 247.7
@@ -2378,10 +2322,10 @@
           "moves": [
             "Thunder",
             "Light Screen",
-            "Return",
-            "Rollout"
+            "Screech",
+            "Return"
           ],
-          "score": 247.7
+          "score": 231.0
         }
       ],
       "per_boss_mon": {
@@ -2411,6 +2355,62 @@
       "tier": "B"
     },
     {
+      "species": "Stantler",
+      "evolved": "Stantler",
+      "score": 247.5,
+      "best_moveset": [
+        "Return",
+        "Earthquake",
+        "Hypnosis",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Headbutt",
+            "Take Down",
+            "Leer"
+          ],
+          "score": 231.0
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Headbutt",
+            "Take Down",
+            "Hypnosis"
+          ],
+          "score": 213.1
+        }
+      ],
+      "per_boss_mon": {
+        "Ariados_Lv40": {
+          "best_move": "Return",
+          "score": 114.0
+        },
+        "Venomoth_Lv41": {
+          "best_move": "Return",
+          "score": 117.0
+        },
+        "Forretress_Lv43": {
+          "best_move": "Earthquake",
+          "score": 16.5
+        },
+        "Muk_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Crobat_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 37",
+      "tier": "B"
+    },
+    {
       "species": "Venonat",
       "evolved": "Venomoth",
       "score": 244.4,
@@ -2418,7 +2418,7 @@
         "Psychic",
         "Sludge Bomb",
         "Sleep Powder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2426,7 +2426,7 @@
             "Psychic",
             "Sludge Bomb",
             "Sleep Powder",
-            "Return"
+            "Gust"
           ],
           "score": 244.4
         },
@@ -2434,7 +2434,7 @@
           "moves": [
             "Psychic",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Stun Spore"
           ],
           "score": 231.0
@@ -2471,7 +2471,7 @@
       "evolved": "Sneasel",
       "score": 243.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Screech",
         "Ice Punch"
@@ -2479,34 +2479,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Screech"
+            "Screech",
+            "Iron Tail"
           ],
           "score": 243.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Ice Punch"
+            "Screech",
+            "Blizzard"
           ],
-          "score": 234.8
+          "score": 243.2
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 12.2
         },
         "Muk_Lv42": {
@@ -2527,18 +2527,18 @@
       "evolved": "Parasect",
       "score": 242.5,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Spore",
-        "Sludge Bomb"
+        "Sludge Bomb",
+        "Giga Drain"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Spore",
             "Sludge Bomb",
-            "Giga Drain"
+            "Dig"
           ],
           "score": 242.5
         },
@@ -2547,22 +2547,22 @@
             "Return",
             "Spore",
             "Sludge Bomb",
-            "Giga Drain"
+            "Solar Beam"
           ],
           "score": 242.5
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 11.5
         },
         "Muk_Lv42": {
@@ -2583,7 +2583,7 @@
       "evolved": "Dunsparce",
       "score": 238.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thunder",
         "Screech",
         "Iron Tail"
@@ -2591,30 +2591,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Thunder",
-            "Screech"
+            "Screech",
+            "Rollout"
           ],
           "score": 238.9
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Thunder",
             "Screech",
-            "Iron Tail"
+            "Dig"
           ],
-          "score": 238.5
+          "score": 238.9
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -2642,18 +2642,9 @@
         "Psybeam",
         "Sleep Powder",
         "Gust",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Psybeam",
-            "Sleep Powder",
-            "Gust",
-            "Return"
-          ],
-          "score": 238.7
-        },
         {
           "moves": [
             "Psybeam",
@@ -2662,6 +2653,15 @@
             "Solar Beam"
           ],
           "score": 238.7
+        },
+        {
+          "moves": [
+            "Psybeam",
+            "Sleep Powder",
+            "Gust",
+            "Stun Spore"
+          ],
+          "score": 236.3
         }
       ],
       "per_boss_mon": {
@@ -2698,7 +2698,7 @@
         "Thunder",
         "Surf",
         "Thunder Wave",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -2714,10 +2714,10 @@
           "moves": [
             "Thunder",
             "Spark",
-            "Surf",
-            "Hydro Pump"
+            "Hydro Pump",
+            "Thunder Wave"
           ],
-          "score": 226.6
+          "score": 231.0
         }
       ],
       "per_boss_mon": {
@@ -2751,7 +2751,7 @@
       "evolved": "Farfetch'd",
       "score": 231.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Fly",
         "Swords Dance",
         "Iron Tail"
@@ -2759,30 +2759,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fly",
+            "Peck",
             "Swords Dance"
           ],
           "score": 231.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Peck",
-            "Swords Dance"
+            "Swords Dance",
+            "Iron Tail"
           ],
           "score": 231.0
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -2808,7 +2808,7 @@
       "score": 231.0,
       "best_moveset": [
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Screech",
         "Bite"
       ],
@@ -2816,9 +2816,9 @@
         {
           "moves": [
             "Wing Attack",
-            "Frustration",
             "Return",
-            "Screech"
+            "Screech",
+            "Thief"
           ],
           "score": 231.0
         },
@@ -2826,10 +2826,10 @@
           "moves": [
             "Wing Attack",
             "Return",
-            "Screech",
-            "Bite"
+            "Bite",
+            "Confuse Ray"
           ],
-          "score": 231.0
+          "score": 226.9
         }
       ],
       "per_boss_mon": {
@@ -2864,16 +2864,16 @@
       "score": 231.0,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
-        "Sunny Day",
-        "Leer"
+        "Return",
+        "Leer",
+        "Sunny Day"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
+            "Strength",
+            "Take Down",
             "Leer"
           ],
           "score": 231.0
@@ -2881,8 +2881,8 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
-            "Sunny Day",
+            "Headbutt",
+            "Take Down",
             "Leer"
           ],
           "score": 231.0
@@ -2890,11 +2890,11 @@
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -2919,24 +2919,24 @@
       "evolved": "Persian",
       "score": 231.0,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Thunder",
+        "Shadow Ball",
         "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Thunder",
-            "Shadow Ball",
+            "Icy Wind",
             "Screech"
           ],
           "score": 231.0
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Thunder",
             "Shadow Ball",
             "Icy Wind"
@@ -2946,11 +2946,11 @@
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -2966,7 +2966,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 38",
       "tier": "B"
     },
@@ -2977,7 +2977,7 @@
       "best_moveset": [
         "Earthquake",
         "Surf",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -2985,7 +2985,7 @@
           "moves": [
             "Earthquake",
             "Surf",
-            "Frustration",
+            "Return",
             "Ice Punch"
           ],
           "score": 213.3
@@ -2995,7 +2995,7 @@
             "Earthquake",
             "Surf",
             "Return",
-            "Ice Punch"
+            "Blizzard"
           ],
           "score": 213.3
         }
@@ -3006,7 +3006,7 @@
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 117.0
         },
         "Forretress_Lv43": {
@@ -3022,7 +3022,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Starter",
       "tier": "B"
     },
@@ -3032,7 +3032,7 @@
       "score": 231.0,
       "best_moveset": [
         "Wing Attack",
-        "Frustration",
+        "Return",
         "Screech",
         "Solar Beam"
       ],
@@ -3040,17 +3040,17 @@
         {
           "moves": [
             "Wing Attack",
-            "Frustration",
             "Return",
-            "Screech"
+            "Screech",
+            "Thief"
           ],
           "score": 231.0
         },
         {
           "moves": [
             "Wing Attack",
-            "Return",
             "Screech",
+            "Headbutt",
             "Solar Beam"
           ],
           "score": 231.0
@@ -3088,7 +3088,7 @@
       "score": 227.1,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Blizzard",
         "Rain Dance"
       ],
@@ -3096,18 +3096,18 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Blizzard"
+            "Blizzard",
+            "Icy Wind"
           ],
           "score": 227.1
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
             "Return",
-            "Icy Wind"
+            "Blizzard",
+            "Powder Snow"
           ],
           "score": 227.1
         }
@@ -3143,38 +3143,38 @@
       "evolved": "Aipom",
       "score": 225.7,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Fire Punch",
+        "Shadow Ball",
         "Screech"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Screech",
-            "Shadow Ball",
-            "Ice Punch"
+            "Return",
+            "Fire Punch",
+            "Ice Punch",
+            "Screech"
           ],
           "score": 225.7
         },
         {
           "moves": [
-            "Frustration",
-            "Fire Punch",
+            "Return",
+            "Screech",
             "Shadow Ball",
             "Ice Punch"
           ],
-          "score": 167.5
+          "score": 225.7
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 111.7
         },
         "Forretress_Lv43": {
@@ -3255,7 +3255,7 @@
       "evolved": "Gligar",
       "score": 220.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Screech",
         "Iron Tail"
@@ -3263,30 +3263,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Sludge Bomb",
-            "Screech"
-          ],
-          "score": 220.9
-        },
-        {
-          "moves": [
-            "Return",
-            "Sludge Bomb",
+            "Strength",
             "Screech",
             "Iron Tail"
           ],
-          "score": 220.9
+          "score": 185.9
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Headbutt",
+            "Screech",
+            "Iron Tail"
+          ],
+          "score": 178.7
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 106.9
         },
         "Forretress_Lv43": {
@@ -3314,14 +3314,14 @@
         "Confusion",
         "Surf",
         "Ice Punch",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Confusion",
             "Surf",
-            "Ice Punch",
+            "Blizzard",
             "Return"
           ],
           "score": 218.3
@@ -3330,8 +3330,8 @@
           "moves": [
             "Confusion",
             "Surf",
-            "Blizzard",
-            "Frustration"
+            "Ice Punch",
+            "Blizzard"
           ],
           "score": 218.3
         }
@@ -3367,7 +3367,7 @@
       "evolved": "Raticate",
       "score": 217.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Blizzard",
         "Thunder"
@@ -3375,30 +3375,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Shadow Ball",
-            "Blizzard"
+            "Scary Face",
+            "Blizzard",
+            "Thunder"
           ],
           "score": 217.6
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Strength",
             "Shadow Ball",
+            "Blizzard",
             "Thunder"
           ],
-          "score": 217.6
+          "score": 182.9
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.6
         },
         "Forretress_Lv43": {
@@ -3424,7 +3424,7 @@
       "score": 217.1,
       "best_moveset": [
         "Solar Beam",
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Sunny Day"
       ],
@@ -3432,9 +3432,9 @@
         {
           "moves": [
             "Solar Beam",
-            "Frustration",
             "Return",
-            "Sludge Bomb"
+            "Sludge Bomb",
+            "Attract"
           ],
           "score": 217.1
         },
@@ -3443,18 +3443,18 @@
             "Solar Beam",
             "Return",
             "Sludge Bomb",
-            "Sunny Day"
+            "Flash"
           ],
           "score": 217.1
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 103.1
         },
         "Forretress_Lv43": {
@@ -3481,7 +3481,7 @@
       "best_moveset": [
         "Earthquake",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -3489,28 +3489,28 @@
           "moves": [
             "Earthquake",
             "Sludge Bomb",
-            "Return",
+            "Strength",
             "Screech"
           ],
-          "score": 216.9
+          "score": 214.3
         },
         {
           "moves": [
             "Earthquake",
             "Sludge Bomb",
-            "Frustration",
-            "Return"
+            "Headbutt",
+            "Screech"
           ],
-          "score": 163.4
+          "score": 214.3
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 102.9
         },
         "Forretress_Lv43": {
@@ -3538,24 +3538,24 @@
         "Earthquake",
         "Fire Blast",
         "Cross Chop",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
             "Fire Blast",
-            "Cross Chop",
+            "Vital Throw",
             "Return"
           ],
           "score": 216.4
         },
         {
           "moves": [
-            "Earthquake",
+            "Scary Face",
             "Fire Blast",
-            "Vital Throw",
-            "Frustration"
+            "Cross Chop",
+            "Return"
           ],
           "score": 216.4
         }
@@ -3566,7 +3566,7 @@
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 102.4
         },
         "Forretress_Lv43": {
@@ -3594,7 +3594,7 @@
         "Surf",
         "Sludge Bomb",
         "Blizzard",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3602,7 +3602,7 @@
             "Surf",
             "Sludge Bomb",
             "Blizzard",
-            "Return"
+            "Screech"
           ],
           "score": 213.7
         },
@@ -3610,8 +3610,8 @@
           "moves": [
             "Surf",
             "Sludge Bomb",
-            "Blizzard",
-            "Screech"
+            "Return",
+            "Icy Wind"
           ],
           "score": 213.7
         }
@@ -3705,7 +3705,7 @@
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -3714,7 +3714,7 @@
             "Ice Beam",
             "Blizzard",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 209.0
         },
@@ -3722,7 +3722,7 @@
           "moves": [
             "Ice Beam",
             "Blizzard",
-            "Surf",
+            "Waterfall",
             "Return"
           ],
           "score": 209.0
@@ -3761,15 +3761,15 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Petal Dance",
             "Sludge Bomb",
             "Return",
+            "Solar Beam",
             "Stun Spore"
           ],
           "score": 208.7
@@ -3778,7 +3778,7 @@
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Sleep Powder"
           ],
           "score": 186.2
@@ -3786,11 +3786,11 @@
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 94.7
         },
         "Forretress_Lv43": {
@@ -3815,7 +3815,7 @@
       "evolved": "Furret",
       "score": 207.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Fire Punch",
         "Shadow Ball",
         "Ice Punch"
@@ -3823,30 +3823,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Punch",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Thunder Punch"
           ],
           "score": 207.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Punch",
-            "Ice Punch"
+            "Ice Punch",
+            "Thunder Punch"
           ],
           "score": 207.1
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 93.1
         },
         "Forretress_Lv43": {
@@ -3873,19 +3873,10 @@
       "best_moveset": [
         "Ice Punch",
         "Thunder Punch",
-        "Reflect",
-        "Light Screen"
+        "Light Screen",
+        "Reflect"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Ice Punch",
-            "Thunder Punch",
-            "Reflect",
-            "Frustration"
-          ],
-          "score": 180.5
-        },
         {
           "moves": [
             "Ice Punch",
@@ -3894,6 +3885,15 @@
             "Return"
           ],
           "score": 180.5
+        },
+        {
+          "moves": [
+            "Ice Punch",
+            "Thunder Punch",
+            "Reflect",
+            "Solar Beam"
+          ],
+          "score": 174.2
         }
       ],
       "per_boss_mon": {
@@ -3929,25 +3929,25 @@
       "best_moveset": [
         "Fire Blast",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Thunder"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Fire Blast",
-            "Sludge Bomb",
             "Return",
-            "Thunder"
+            "Thunder",
+            "Sludge"
           ],
           "score": 203.5
         },
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
-            "Thunder",
-            "Sludge"
+            "Sludge Bomb",
+            "Return",
+            "Rollout"
           ],
           "score": 203.5
         }
@@ -3979,13 +3979,69 @@
       "tier": "C"
     },
     {
+      "species": "Victreebel",
+      "evolved": "Victreebel",
+      "score": 200.0,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Return",
+        "Solar Beam",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Return",
+            "Razor Leaf",
+            "Stun Spore"
+          ],
+          "score": 200.0
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Return",
+            "Solar Beam",
+            "Sleep Powder"
+          ],
+          "score": 180.1
+        }
+      ],
+      "per_boss_mon": {
+        "Ariados_Lv40": {
+          "best_move": "Return",
+          "score": 114.0
+        },
+        "Venomoth_Lv41": {
+          "best_move": "Return",
+          "score": 86.0
+        },
+        "Forretress_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Muk_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Crobat_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 31 (stone)",
+      "tier": "C"
+    },
+    {
       "species": "Togepi",
       "evolved": "Togepi",
       "score": 199.5,
       "best_moveset": [
         "Fire Blast",
         "Encore",
-        "Frustration",
+        "Return",
         "Solar Beam"
       ],
       "alt_movesets": [
@@ -3993,7 +4049,7 @@
           "moves": [
             "Fire Blast",
             "Encore",
-            "Return",
+            "Double-Edge",
             "Solar Beam"
           ],
           "score": 199.5
@@ -4002,8 +4058,8 @@
           "moves": [
             "Fire Blast",
             "Encore",
-            "Frustration",
-            "Return"
+            "Solar Beam",
+            "Headbutt"
           ],
           "score": 199.5
         }
@@ -4039,7 +4095,7 @@
       "evolved": "Seaking",
       "score": 196.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Surf",
         "Blizzard",
         "Tail Whip"
@@ -4047,7 +4103,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Surf",
             "Blizzard",
             "Peck"
@@ -4056,10 +4112,10 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Surf",
-            "Blizzard"
+            "Peck",
+            "Icy Wind"
           ],
           "score": 168.7
         }
@@ -4070,7 +4126,7 @@
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 82.0
         },
         "Forretress_Lv43": {
@@ -4086,7 +4142,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Dark Cave (old_rod)",
       "tier": "C"
     },
@@ -4095,7 +4151,7 @@
       "evolved": "Hitmonchan",
       "score": 181.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Fire Punch",
         "Mach Punch",
         "Sunny Day"
@@ -4103,18 +4159,18 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Punch",
-            "Mach Punch"
+            "Mach Punch",
+            "Ice Punch"
           ],
           "score": 181.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Punch",
+            "Mach Punch",
             "Dynamic Punch"
           ],
           "score": 181.5
@@ -4122,11 +4178,11 @@
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 67.5
         },
         "Forretress_Lv43": {
@@ -4147,68 +4203,12 @@
       "tier": "C"
     },
     {
-      "species": "Victreebel",
-      "evolved": "Victreebel",
-      "score": 180.1,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Solar Beam",
-        "Sleep Powder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Solar Beam",
-            "Sleep Powder"
-          ],
-          "score": 180.1
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Sleep Powder"
-          ],
-          "score": 180.1
-        }
-      ],
-      "per_boss_mon": {
-        "Ariados_Lv40": {
-          "best_move": "Frustration",
-          "score": 114.0
-        },
-        "Venomoth_Lv41": {
-          "best_move": "Frustration",
-          "score": 66.1
-        },
-        "Forretress_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Muk_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Crobat_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31 (stone)",
-      "tier": "C"
-    },
-    {
       "species": "Sandshrew",
       "evolved": "Sandslash",
       "score": 177.4,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Iron Tail",
         "Rollout"
       ],
@@ -4216,17 +4216,17 @@
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
-            "Iron Tail"
+            "Strength",
+            "Iron Tail",
+            "Rollout"
           ],
           "score": 177.4
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
+            "Headbutt",
+            "Iron Tail",
             "Rollout"
           ],
           "score": 177.4
@@ -4265,7 +4265,7 @@
       "best_moveset": [
         "Earthquake",
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Thunder Punch"
       ],
       "alt_movesets": [
@@ -4274,7 +4274,7 @@
             "Earthquake",
             "Fire Blast",
             "Fire Punch",
-            "Frustration"
+            "Return"
           ],
           "score": 171.1
         },
@@ -4283,7 +4283,7 @@
             "Earthquake",
             "Fire Blast",
             "Fire Punch",
-            "Return"
+            "Thrash"
           ],
           "score": 171.1
         }
@@ -4320,7 +4320,7 @@
       "score": 171.0,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Sunny Day",
         "Twineedle"
       ],
@@ -4328,29 +4328,29 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Sunny Day"
+            "Twineedle",
+            "Attract"
           ],
           "score": 171.0
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Twineedle"
+            "Twineedle",
+            "Focus Energy"
           ],
           "score": 171.0
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 57.0
         },
         "Forretress_Lv43": {
@@ -4377,14 +4377,14 @@
       "best_moveset": [
         "Petal Dance",
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Stun Spore"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Petal Dance",
             "Sludge Bomb",
+            "Solar Beam",
             "Return",
             "Stun Spore"
           ],
@@ -4394,7 +4394,7 @@
           "moves": [
             "Petal Dance",
             "Sludge Bomb",
-            "Frustration",
+            "Return",
             "Sleep Powder"
           ],
           "score": 157.1
@@ -4402,11 +4402,11 @@
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 56.3
         },
         "Forretress_Lv43": {
@@ -4432,7 +4432,7 @@
       "score": 164.4,
       "best_moveset": [
         "Sludge Bomb",
-        "Frustration",
+        "Return",
         "Dig",
         "Scary Face"
       ],
@@ -4440,29 +4440,29 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Dig"
+            "Dig",
+            "Sunny Day"
           ],
           "score": 164.4
         },
         {
           "moves": [
             "Sludge Bomb",
-            "Frustration",
             "Return",
-            "Scary Face"
+            "Dig",
+            "Solar Beam"
           ],
           "score": 164.4
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 50.4
         },
         "Forretress_Lv43": {
@@ -4487,7 +4487,7 @@
       "evolved": "Eevee",
       "score": 162.8,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Iron Tail",
         "Bite"
@@ -4495,30 +4495,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Iron Tail"
+            "Iron Tail",
+            "Growl"
           ],
           "score": 162.8
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Headbutt",
+            "Take Down",
             "Shadow Ball",
-            "Bite"
+            "Iron Tail"
           ],
-          "score": 162.8
+          "score": 134.7
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 48.8
         },
         "Forretress_Lv43": {
@@ -4539,13 +4539,69 @@
       "tier": "C"
     },
     {
+      "species": "Bellsprout",
+      "evolved": "Weepinbell",
+      "score": 162.1,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Return",
+        "Solar Beam",
+        "Stun Spore"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Return",
+            "Razor Leaf",
+            "Stun Spore"
+          ],
+          "score": 162.1
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Return",
+            "Solar Beam",
+            "Sleep Powder"
+          ],
+          "score": 151.5
+        }
+      ],
+      "per_boss_mon": {
+        "Ariados_Lv40": {
+          "best_move": "Return",
+          "score": 114.0
+        },
+        "Venomoth_Lv41": {
+          "best_move": "Return",
+          "score": 48.1
+        },
+        "Forretress_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Muk_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Crobat_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 31",
+      "tier": "C"
+    },
+    {
       "species": "Poliwrath",
       "evolved": "Poliwrath",
       "score": 160.9,
       "best_moveset": [
         "Earthquake",
         "Surf",
-        "Frustration",
+        "Return",
         "Hypnosis"
       ],
       "alt_movesets": [
@@ -4553,7 +4609,7 @@
           "moves": [
             "Earthquake",
             "Hydro Pump",
-            "Frustration",
+            "Return",
             "Ice Punch"
           ],
           "score": 157.0
@@ -4561,11 +4617,11 @@
         {
           "moves": [
             "Earthquake",
-            "Surf",
-            "Frustration",
-            "Ice Punch"
+            "Hydro Pump",
+            "Return",
+            "Blizzard"
           ],
-          "score": 156.4
+          "score": 157.0
         }
       ],
       "per_boss_mon": {
@@ -4574,7 +4630,7 @@
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 46.9
         },
         "Forretress_Lv43": {
@@ -4602,24 +4658,24 @@
         "Earthquake",
         "Fire Blast",
         "Cross Chop",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Earthquake",
             "Fire Blast",
-            "Cross Chop",
+            "Vital Throw",
             "Return"
           ],
           "score": 157.8
         },
         {
           "moves": [
-            "Earthquake",
+            "Scary Face",
             "Fire Blast",
-            "Vital Throw",
-            "Frustration"
+            "Cross Chop",
+            "Return"
           ],
           "score": 157.8
         }
@@ -4630,7 +4686,7 @@
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 43.8
         },
         "Forretress_Lv43": {
@@ -4651,12 +4707,68 @@
       "tier": "C"
     },
     {
+      "species": "Nidoran M",
+      "evolved": "Nidorino",
+      "score": 153.9,
+      "best_moveset": [
+        "Return",
+        "Blizzard",
+        "Thunder",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Blizzard",
+            "Thunder",
+            "Iron Tail"
+          ],
+          "score": 140.3
+        },
+        {
+          "moves": [
+            "Return",
+            "Blizzard",
+            "Thunder",
+            "Rain Dance"
+          ],
+          "score": 140.3
+        }
+      ],
+      "per_boss_mon": {
+        "Ariados_Lv40": {
+          "best_move": "Return",
+          "score": 114.0
+        },
+        "Venomoth_Lv41": {
+          "best_move": "Return",
+          "score": 39.9
+        },
+        "Forretress_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Muk_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Crobat_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "National Park",
+      "tier": "C"
+    },
+    {
       "species": "Shuckle",
       "evolved": "Shuckle",
       "score": 153.9,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rollout",
         "Encore"
       ],
@@ -4664,20 +4776,20 @@
         {
           "moves": [
             "Earthquake",
-            "Return",
             "Rollout",
-            "Encore"
+            "Encore",
+            "Sludge Bomb"
           ],
           "score": 153.9
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
+            "Rollout",
             "Encore",
-            "Sludge Bomb"
+            "Strength"
           ],
-          "score": 134.9
+          "score": 153.9
         }
       ],
       "per_boss_mon": {
@@ -4707,69 +4819,13 @@
       "tier": "C"
     },
     {
-      "species": "Bellsprout",
-      "evolved": "Weepinbell",
-      "score": 151.5,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Frustration",
-        "Solar Beam",
-        "Sleep Powder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Return",
-            "Solar Beam",
-            "Sleep Powder"
-          ],
-          "score": 151.5
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Frustration",
-            "Return",
-            "Sleep Powder"
-          ],
-          "score": 151.5
-        }
-      ],
-      "per_boss_mon": {
-        "Ariados_Lv40": {
-          "best_move": "Frustration",
-          "score": 114.0
-        },
-        "Venomoth_Lv41": {
-          "best_move": "Frustration",
-          "score": 37.5
-        },
-        "Forretress_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Muk_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Crobat_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 31",
-      "tier": "C"
-    },
-    {
       "species": "Marill",
       "evolved": "Azumarill",
       "score": 150.0,
       "best_moveset": [
         "Surf",
         "Ice Punch",
-        "Frustration",
+        "Return",
         "Iron Tail"
       ],
       "alt_movesets": [
@@ -4778,7 +4834,7 @@
             "Surf",
             "Ice Punch",
             "Blizzard",
-            "Frustration"
+            "Return"
           ],
           "score": 150.0
         },
@@ -4787,7 +4843,7 @@
             "Surf",
             "Ice Punch",
             "Blizzard",
-            "Return"
+            "Double-Edge"
           ],
           "score": 150.0
         }
@@ -4826,23 +4882,23 @@
         "Solar Beam",
         "Sleep Powder",
         "Stun Spore",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Solar Beam",
-            "Sleep Powder",
             "Stun Spore",
-            "Return"
+            "Return",
+            "Sludge Bomb"
           ],
-          "score": 147.6
+          "score": 143.9
         },
         {
           "moves": [
             "Solar Beam",
             "Sleep Powder",
-            "Frustration",
+            "Return",
             "Sludge Bomb"
           ],
           "score": 138.3
@@ -4850,11 +4906,11 @@
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 33.6
         },
         "Forretress_Lv43": {
@@ -4881,7 +4937,7 @@
       "best_moveset": [
         "Blizzard",
         "Fly",
-        "Frustration",
+        "Return",
         "Rain Dance"
       ],
       "alt_movesets": [
@@ -4890,7 +4946,7 @@
             "Blizzard",
             "Icy Wind",
             "Fly",
-            "Frustration"
+            "Return"
           ],
           "score": 147.4
         },
@@ -4899,7 +4955,7 @@
             "Blizzard",
             "Icy Wind",
             "Fly",
-            "Return"
+            "Headbutt"
           ],
           "score": 147.4
         }
@@ -4946,7 +5002,7 @@
             "Thunder",
             "Hypnosis",
             "Shadow Ball",
-            "Frustration"
+            "Return"
           ],
           "score": 141.2
         },
@@ -4955,7 +5011,7 @@
             "Thunder",
             "Hypnosis",
             "Shadow Ball",
-            "Return"
+            "Thief"
           ],
           "score": 141.2
         }
@@ -4987,11 +5043,11 @@
       "tier": "C"
     },
     {
-      "species": "Nidoran M",
-      "evolved": "Nidorino",
-      "score": 140.3,
+      "species": "Nidoran F",
+      "evolved": "Nidorina",
+      "score": 137.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Blizzard",
         "Thunder",
         "Iron Tail"
@@ -4999,31 +5055,31 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Blizzard",
-            "Thunder"
+            "Thunder",
+            "Bite"
           ],
-          "score": 140.3
+          "score": 137.3
         },
         {
           "moves": [
             "Return",
             "Blizzard",
             "Thunder",
-            "Iron Tail"
+            "Growl"
           ],
-          "score": 140.3
+          "score": 137.3
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 114.0
         },
         "Venomoth_Lv41": {
-          "best_move": "Frustration",
-          "score": 26.3
+          "best_move": "Return",
+          "score": 23.3
         },
         "Forretress_Lv43": {
           "best_move": "",
@@ -5038,27 +5094,27 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "National Park",
       "tier": "C"
     },
     {
       "species": "Jigglypuff",
       "evolved": "Jigglypuff",
-      "score": 137.9,
+      "score": 135.8,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
-        "Sing",
+        "Return",
+        "Ice Punch",
         "Thunder Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
-            "Ice Punch",
-            "Thunder Punch"
+            "Fire Punch",
+            "Return",
+            "Ice Punch"
           ],
           "score": 135.8
         },
@@ -5066,8 +5122,8 @@
           "moves": [
             "Fire Blast",
             "Fire Punch",
-            "Frustration",
-            "Ice Punch"
+            "Return",
+            "Thunder Punch"
           ],
           "score": 135.8
         }
@@ -5079,7 +5135,7 @@
         },
         "Venomoth_Lv41": {
           "best_move": "Fire Blast",
-          "score": 23.9
+          "score": 21.8
         },
         "Forretress_Lv43": {
           "best_move": "",
@@ -5099,62 +5155,6 @@
       "tier": "C"
     },
     {
-      "species": "Nidoran F",
-      "evolved": "Nidorina",
-      "score": 137.3,
-      "best_moveset": [
-        "Frustration",
-        "Blizzard",
-        "Thunder",
-        "Iron Tail"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Blizzard",
-            "Thunder"
-          ],
-          "score": 137.3
-        },
-        {
-          "moves": [
-            "Return",
-            "Blizzard",
-            "Thunder",
-            "Iron Tail"
-          ],
-          "score": 137.3
-        }
-      ],
-      "per_boss_mon": {
-        "Ariados_Lv40": {
-          "best_move": "Frustration",
-          "score": 114.0
-        },
-        "Venomoth_Lv41": {
-          "best_move": "Frustration",
-          "score": 23.3
-        },
-        "Forretress_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Muk_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Crobat_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park",
-      "tier": "C"
-    },
-    {
       "species": "Horsea",
       "evolved": "Seadra",
       "score": 122.3,
@@ -5162,7 +5162,7 @@
         "Surf",
         "Hydro Pump",
         "Blizzard",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -5170,7 +5170,7 @@
             "Surf",
             "Hydro Pump",
             "Blizzard",
-            "Return"
+            "Dragon Breath"
           ],
           "score": 122.3
         },
@@ -5179,7 +5179,7 @@
             "Surf",
             "Hydro Pump",
             "Blizzard",
-            "Dragon Breath"
+            "Headbutt"
           ],
           "score": 122.3
         }
@@ -5208,6 +5208,62 @@
       },
       "variants_tested": 6,
       "first_route": "Whirl Islands (good_rod)",
+      "tier": "F"
+    },
+    {
+      "species": "Krabby",
+      "evolved": "Kingler",
+      "score": 119.2,
+      "best_moveset": [
+        "Return",
+        "Surf",
+        "Blizzard",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Blizzard",
+            "Crabhammer",
+            "Leer"
+          ],
+          "score": 119.2
+        },
+        {
+          "moves": [
+            "Return",
+            "Surf",
+            "Leer",
+            "Rain Dance"
+          ],
+          "score": 119.2
+        }
+      ],
+      "per_boss_mon": {
+        "Ariados_Lv40": {
+          "best_move": "Return",
+          "score": 114.0
+        },
+        "Venomoth_Lv41": {
+          "best_move": "Return",
+          "score": 5.2
+        },
+        "Forretress_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Muk_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Crobat_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (old_rod)",
       "tier": "F"
     },
     {
@@ -5267,124 +5323,12 @@
       "tier": "F"
     },
     {
-      "species": "Krabby",
-      "evolved": "Kingler",
-      "score": 117.5,
-      "best_moveset": [
-        "Frustration",
-        "Surf",
-        "Blizzard",
-        "Rain Dance"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Surf",
-            "Blizzard"
-          ],
-          "score": 117.5
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Surf",
-            "Rain Dance"
-          ],
-          "score": 117.5
-        }
-      ],
-      "per_boss_mon": {
-        "Ariados_Lv40": {
-          "best_move": "Frustration",
-          "score": 114.0
-        },
-        "Venomoth_Lv41": {
-          "best_move": "Frustration",
-          "score": 3.5
-        },
-        "Forretress_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Muk_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Crobat_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Cherrygrove City (old_rod)",
-      "tier": "F"
-    },
-    {
-      "species": "Wooper",
-      "evolved": "Quagsire",
-      "score": 114.0,
-      "best_moveset": [
-        "Earthquake",
-        "Surf",
-        "Frustration",
-        "Tail Whip"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Earthquake",
-            "Surf",
-            "Frustration",
-            "Ice Punch"
-          ],
-          "score": 98.3
-        },
-        {
-          "moves": [
-            "Earthquake",
-            "Surf",
-            "Return",
-            "Ice Punch"
-          ],
-          "score": 98.3
-        }
-      ],
-      "per_boss_mon": {
-        "Ariados_Lv40": {
-          "best_move": "Earthquake",
-          "score": 114.0
-        },
-        "Venomoth_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Forretress_Lv43": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Muk_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Crobat_Lv44": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 32",
-      "tier": "F"
-    },
-    {
       "species": "Rhyhorn",
       "evolved": "Rhydon",
       "score": 113.2,
       "best_moveset": [
         "Earthquake",
-        "Frustration",
+        "Return",
         "Rollout",
         "Fire Blast"
       ],
@@ -5394,16 +5338,16 @@
             "Earthquake",
             "Return",
             "Rollout",
-            "Fire Blast"
+            "Fire Punch"
           ],
           "score": 113.2
         },
         {
           "moves": [
             "Earthquake",
-            "Frustration",
-            "Return",
-            "Rollout"
+            "Rollout",
+            "Fire Blast",
+            "Strength"
           ],
           "score": 113.2
         }
@@ -5442,7 +5386,7 @@
         "Earthquake",
         "Rock Throw",
         "Fire Blast",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -5450,7 +5394,7 @@
             "Earthquake",
             "Rock Throw",
             "Fire Blast",
-            "Return"
+            "Strength"
           ],
           "score": 113.1
         },
@@ -5458,8 +5402,8 @@
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Fire Blast",
-            "Strength"
+            "Return",
+            "Fire Punch"
           ],
           "score": 113.1
         }
@@ -5497,8 +5441,8 @@
       "best_moveset": [
         "Blizzard",
         "Surf",
-        "Frustration",
-        "Rain Dance"
+        "Return",
+        "Leer"
       ],
       "alt_movesets": [
         {
@@ -5506,16 +5450,16 @@
             "Blizzard",
             "Aurora Beam",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 107.1
         },
         {
           "moves": [
             "Blizzard",
-            "Aurora Beam",
             "Surf",
-            "Return"
+            "Return",
+            "Icy Wind"
           ],
           "score": 107.1
         }
@@ -5547,13 +5491,13 @@
       "tier": "F"
     },
     {
-      "species": "Poliwag",
-      "evolved": "Poliwhirl",
-      "score": 86.1,
+      "species": "Wooper",
+      "evolved": "Quagsire",
+      "score": 98.3,
       "best_moveset": [
         "Earthquake",
         "Surf",
-        "Frustration",
+        "Return",
         "Ice Punch"
       ],
       "alt_movesets": [
@@ -5562,7 +5506,63 @@
             "Earthquake",
             "Surf",
             "Return",
-            "Ice Punch"
+            "Sludge Bomb"
+          ],
+          "score": 98.3
+        },
+        {
+          "moves": [
+            "Earthquake",
+            "Surf",
+            "Ice Punch",
+            "Sludge Bomb"
+          ],
+          "score": 98.3
+        }
+      ],
+      "per_boss_mon": {
+        "Ariados_Lv40": {
+          "best_move": "Earthquake",
+          "score": 98.3
+        },
+        "Venomoth_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Forretress_Lv43": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Muk_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Crobat_Lv44": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 32",
+      "tier": "F"
+    },
+    {
+      "species": "Poliwag",
+      "evolved": "Poliwhirl",
+      "score": 86.1,
+      "best_moveset": [
+        "Earthquake",
+        "Surf",
+        "Return",
+        "Ice Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Earthquake",
+            "Surf",
+            "Return",
+            "Blizzard"
           ],
           "score": 86.1
         },
@@ -5570,8 +5570,8 @@
           "moves": [
             "Earthquake",
             "Surf",
-            "Frustration",
-            "Blizzard"
+            "Ice Punch",
+            "Body Slam"
           ],
           "score": 86.1
         }
@@ -5610,7 +5610,7 @@
         "Ancient Power",
         "Surf",
         "Earthquake",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -5618,7 +5618,7 @@
             "Ancient Power",
             "Surf",
             "Earthquake",
-            "Return"
+            "Strength"
           ],
           "score": 76.5
         },
@@ -5627,7 +5627,7 @@
             "Ancient Power",
             "Surf",
             "Earthquake",
-            "Strength"
+            "Headbutt"
           ],
           "score": 76.5
         }
@@ -5663,7 +5663,7 @@
       "evolved": "Sunkern",
       "score": 68.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sludge Bomb",
         "Solar Beam",
         "Sunny Day"
@@ -5671,26 +5671,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sludge Bomb",
-            "Solar Beam"
+            "Solar Beam",
+            "Attract"
           ],
           "score": 68.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sludge Bomb",
-            "Mega Drain"
+            "Solar Beam",
+            "Flash"
           ],
           "score": 68.3
         }
       ],
       "per_boss_mon": {
         "Ariados_Lv40": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 68.3
         },
         "Venomoth_Lv41": {
@@ -5722,7 +5722,7 @@
         "Earthquake",
         "Rock Throw",
         "Fire Blast",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -5730,7 +5730,7 @@
             "Earthquake",
             "Rock Throw",
             "Fire Blast",
-            "Return"
+            "Strength"
           ],
           "score": 58.3
         },
@@ -5738,8 +5738,8 @@
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Fire Blast",
-            "Strength"
+            "Return",
+            "Fire Punch"
           ],
           "score": 58.3
         }
@@ -5812,7 +5812,7 @@
       "best_moveset": [
         "Earthquake",
         "Rock Throw",
-        "Frustration",
+        "Return",
         "Screech"
       ],
       "alt_movesets": [
@@ -5820,7 +5820,7 @@
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Return",
+            "Strength",
             "Screech"
           ],
           "score": 48.4
@@ -5829,10 +5829,10 @@
           "moves": [
             "Earthquake",
             "Rock Throw",
-            "Frustration",
-            "Return"
+            "Headbutt",
+            "Screech"
           ],
-          "score": 24.2
+          "score": 48.4
         }
       ],
       "per_boss_mon": {
@@ -5866,27 +5866,27 @@
       "evolved": "Shellder",
       "score": 30.8,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Surf",
         "Blizzard",
-        "Rain Dance"
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Surf",
-            "Blizzard"
+            "Blizzard",
+            "Aurora Beam"
           ],
           "score": 30.8
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Surf",
-            "Aurora Beam"
+            "Blizzard",
+            "Rain Dance"
           ],
           "score": 30.8
         }
@@ -6123,43 +6123,25 @@
         "Red": 11.0
       }
     },
-    "Golem": {
-      "total": 136.5,
-      "bosses": {
-        "Bruno": -7.0,
-        "Karen": 13.0,
-        "Lance": 26.0,
-        "Lt. Surge": 31.0,
-        "Sabrina": 0.0,
-        "Erika": -4.5,
-        "Misty": -10.0,
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
-    "Rhyhorn": {
-      "total": 136.5,
-      "bosses": {
-        "Bruno": -7.0,
-        "Karen": 13.0,
-        "Lance": 26.0,
-        "Lt. Surge": 31.0,
-        "Sabrina": 0.0,
-        "Erika": -4.5,
-        "Misty": -10.0,
-        "Janine": 23.0,
-        "Brock": 11.0,
-        "Silver - Mt Moon": 14.0,
-        "Blaine": 15.0,
-        "Blue": 13.0,
-        "Red": 12.0
-      }
-    },
     "Geodude": {
+      "total": 136.5,
+      "bosses": {
+        "Bruno": -7.0,
+        "Karen": 13.0,
+        "Lance": 26.0,
+        "Lt. Surge": 31.0,
+        "Sabrina": 0.0,
+        "Erika": -4.5,
+        "Misty": -10.0,
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
+    "Golem": {
       "total": 136.5,
       "bosses": {
         "Bruno": -7.0,
@@ -6214,6 +6196,24 @@
       }
     },
     "Rhydon": {
+      "total": 136.5,
+      "bosses": {
+        "Bruno": -7.0,
+        "Karen": 13.0,
+        "Lance": 26.0,
+        "Lt. Surge": 31.0,
+        "Sabrina": 0.0,
+        "Erika": -4.5,
+        "Misty": -10.0,
+        "Janine": 23.0,
+        "Brock": 11.0,
+        "Silver - Mt Moon": 14.0,
+        "Blaine": 15.0,
+        "Blue": 13.0,
+        "Red": 12.0
+      }
+    },
+    "Rhyhorn": {
       "total": 136.5,
       "bosses": {
         "Bruno": -7.0,
@@ -6303,6 +6303,24 @@
         "Red": 12.0
       }
     },
+    "Gyarados": {
+      "total": 115.5,
+      "bosses": {
+        "Bruno": 22.0,
+        "Karen": 9.0,
+        "Lance": 6.0,
+        "Lt. Surge": -10.0,
+        "Sabrina": 0.0,
+        "Erika": 15.0,
+        "Misty": 7.5,
+        "Janine": 10.0,
+        "Brock": 12.0,
+        "Silver - Mt Moon": 11.0,
+        "Blaine": 12.0,
+        "Blue": 16.0,
+        "Red": 5.0
+      }
+    },
     "Magikarp": {
       "total": 115.5,
       "bosses": {
@@ -6322,24 +6340,6 @@
       }
     },
     "Mantine": {
-      "total": 115.5,
-      "bosses": {
-        "Bruno": 22.0,
-        "Karen": 9.0,
-        "Lance": 6.0,
-        "Lt. Surge": -10.0,
-        "Sabrina": 0.0,
-        "Erika": 15.0,
-        "Misty": 7.5,
-        "Janine": 10.0,
-        "Brock": 12.0,
-        "Silver - Mt Moon": 11.0,
-        "Blaine": 12.0,
-        "Blue": 16.0,
-        "Red": 5.0
-      }
-    },
-    "Gyarados": {
       "total": 115.5,
       "bosses": {
         "Bruno": 22.0,
@@ -6393,7 +6393,7 @@
         "Red": 7.0
       }
     },
-    "Nidoqueen": {
+    "Nidoking": {
       "total": 92.5,
       "bosses": {
         "Bruno": 6.5,
@@ -6411,7 +6411,7 @@
         "Red": 6.0
       }
     },
-    "Nidoking": {
+    "Nidoqueen": {
       "total": 92.5,
       "bosses": {
         "Bruno": 6.5,
@@ -6483,7 +6483,7 @@
         "Red": 4.0
       }
     },
-    "Starmie": {
+    "Slowpoke": {
       "total": 81.5,
       "bosses": {
         "Bruno": 21.0,
@@ -6501,7 +6501,7 @@
         "Red": 4.0
       }
     },
-    "Slowpoke": {
+    "Starmie": {
       "total": 81.5,
       "bosses": {
         "Bruno": 21.0,
@@ -6555,7 +6555,7 @@
         "Red": 7.0
       }
     },
-    "Tentacruel": {
+    "Tentacool": {
       "total": 65.5,
       "bosses": {
         "Bruno": 5.5,
@@ -6573,7 +6573,7 @@
         "Red": 1.0
       }
     },
-    "Tentacool": {
+    "Tentacruel": {
       "total": 65.5,
       "bosses": {
         "Bruno": 5.5,

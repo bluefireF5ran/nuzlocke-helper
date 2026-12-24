@@ -3,30 +3,74 @@
   "species_count": 50,
   "rankings": [
     {
+      "species": "Chikorita",
+      "evolved": "Bayleef",
+      "score": 121.0,
+      "best_moveset": [
+        "Return",
+        "Reflect",
+        "Razor Leaf",
+        "Growl"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Reflect",
+            "Razor Leaf",
+            "Poison Powder"
+          ],
+          "score": 116.6
+        },
+        {
+          "moves": [
+            "Return",
+            "Reflect",
+            "Razor Leaf",
+            "Mud-Slap"
+          ],
+          "score": 116.6
+        }
+      ],
+      "per_boss_mon": {
+        "Clefairy_Lv18": {
+          "best_move": "Return",
+          "score": 53.0
+        },
+        "Miltank_Lv20": {
+          "best_move": "Razor Leaf",
+          "score": 68.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "S"
+    },
+    {
       "species": "Exeggcute",
       "evolved": "Exeggcute",
       "score": 121.0,
       "best_moveset": [
-        "Reflect",
         "Leech Seed",
+        "Reflect",
         "Confusion",
         "Hypnosis"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Reflect",
             "Leech Seed",
+            "Reflect",
             "Confusion",
-            "Frustration"
+            "Return"
           ],
           "score": 121.0
         },
         {
           "moves": [
-            "Reflect",
             "Leech Seed",
             "Confusion",
+            "Hypnosis",
             "Return"
           ],
           "score": 121.0
@@ -53,29 +97,10 @@
       "best_moveset": [
         "Thunder",
         "Hypnosis",
-        "Frustration",
+        "Return",
         "Lick"
       ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Thunder",
-            "Hypnosis",
-            "Frustration",
-            "Return"
-          ],
-          "score": 121.0
-        },
-        {
-          "moves": [
-            "Thunder",
-            "Hypnosis",
-            "Return",
-            "Lick"
-          ],
-          "score": 121.0
-        }
-      ],
+      "alt_movesets": [],
       "per_boss_mon": {
         "Clefairy_Lv18": {
           "best_move": "Thunder",
@@ -86,7 +111,7 @@
           "score": 68.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 1,
       "first_route": "Route 31",
       "tier": "S"
     },
@@ -95,7 +120,7 @@
       "evolved": "Geodude",
       "score": 121.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Rock Throw",
         "Fire Blast",
         "Mud-Slap"
@@ -103,18 +128,18 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Rock Throw",
-            "Fire Blast"
+            "Fire Punch",
+            "Mud-Slap"
           ],
           "score": 121.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Rock Throw",
+            "Fire Blast",
             "Fire Punch"
           ],
           "score": 121.0
@@ -122,11 +147,11 @@
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 68.0
         }
       },
@@ -139,19 +164,19 @@
       "evolved": "Heracross",
       "score": 121.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Leer",
         "Fury Cutter",
-        "Return"
+        "Headbutt"
       ],
       "alt_movesets": [],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 68.0
         }
       },
@@ -164,42 +189,23 @@
       "evolved": "Skiploom",
       "score": 121.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Leech Seed",
         "Sleep Powder",
         "Stun Spore"
       ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Leech Seed",
-            "Stun Spore"
-          ],
-          "score": 119.9
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Leech Seed",
-            "Sleep Powder"
-          ],
-          "score": 96.7
-        }
-      ],
+      "alt_movesets": [],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 68.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 1,
       "first_route": "Route 29",
       "tier": "S"
     },
@@ -208,7 +214,7 @@
       "evolved": "Onix",
       "score": 121.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Screech",
         "Rock Throw",
         "Mud-Slap"
@@ -216,18 +222,18 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Headbutt",
             "Screech",
-            "Rock Throw"
+            "Rock Throw",
+            "Mud-Slap"
           ],
           "score": 121.0
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Screech",
+            "Rock Throw",
+            "Tackle",
             "Mud-Slap"
           ],
           "score": 121.0
@@ -235,15 +241,15 @@
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 68.0
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 4,
       "first_route": "Violet City (trade Bellsprout) (gift)",
       "tier": "S"
     },
@@ -252,7 +258,7 @@
       "evolved": "Snubbull",
       "score": 121.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Charm",
         "Scary Face",
         "Tail Whip"
@@ -260,30 +266,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Charm",
+            "Fire Punch",
             "Ice Punch"
           ],
           "score": 121.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Charm",
-            "Fire Punch"
+            "Fire Punch",
+            "Thunder Punch"
           ],
           "score": 121.0
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 68.0
         }
       },
@@ -296,7 +302,7 @@
       "evolved": "Fearow",
       "score": 121.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Peck",
         "Growl",
         "Leer"
@@ -304,30 +310,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Peck",
-            "Growl"
+            "Growl",
+            "Mud-Slap"
           ],
           "score": 121.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Peck",
-            "Leer"
+            "Leer",
+            "Mud-Slap"
           ],
           "score": 121.0
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 68.0
         }
       },
@@ -336,11 +342,55 @@
       "tier": "S"
     },
     {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 121.0,
+      "best_moveset": [
+        "Return",
+        "Fire Blast",
+        "Ice Punch",
+        "Charm"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Fire Blast",
+            "Charm",
+            "Thunder Punch"
+          ],
+          "score": 121.0
+        },
+        {
+          "moves": [
+            "Return",
+            "Fire Blast",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 102.4
+        }
+      ],
+      "per_boss_mon": {
+        "Clefairy_Lv18": {
+          "best_move": "Return",
+          "score": 53.0
+        },
+        "Miltank_Lv20": {
+          "best_move": "Return",
+          "score": 68.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (stone)",
+      "tier": "S"
+    },
+    {
       "species": "Wooper",
       "evolved": "Quagsire",
       "score": 121.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Ice Punch",
         "Water Gun",
         "Tail Whip"
@@ -348,30 +398,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Ice Punch",
-            "Tail Whip"
+            "Tail Whip",
+            "Mud-Slap"
           ],
           "score": 121.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Ice Punch",
-            "Water Gun"
+            "Water Gun",
+            "Flash"
           ],
           "score": 100.5
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 68.0
         }
       },
@@ -384,7 +434,7 @@
       "evolved": "Gyarados",
       "score": 117.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Fire Blast",
         "Blizzard",
         "Thunder"
@@ -392,30 +442,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Blast",
-            "Blizzard"
+            "Blizzard",
+            "Bite"
           ],
           "score": 117.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Blast",
-            "Thunder"
+            "Thunder",
+            "Bite"
           ],
           "score": 117.3
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 64.3
         }
       },
@@ -424,56 +474,12 @@
       "tier": "S"
     },
     {
-      "species": "Chikorita",
-      "evolved": "Bayleef",
-      "score": 116.6,
-      "best_moveset": [
-        "Frustration",
-        "Reflect",
-        "Razor Leaf",
-        "Poison Powder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Reflect",
-            "Razor Leaf"
-          ],
-          "score": 116.6
-        },
-        {
-          "moves": [
-            "Return",
-            "Reflect",
-            "Razor Leaf",
-            "Poison Powder"
-          ],
-          "score": 116.6
-        }
-      ],
-      "per_boss_mon": {
-        "Clefairy_Lv18": {
-          "best_move": "Frustration",
-          "score": 53.0
-        },
-        "Miltank_Lv20": {
-          "best_move": "Razor Leaf",
-          "score": 63.6
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "S"
-    },
-    {
       "species": "Machop",
       "evolved": "Machop",
       "score": 116.1,
       "best_moveset": [
         "Karate Chop",
-        "Frustration",
+        "Return",
         "Fire Blast",
         "Leer"
       ],
@@ -481,18 +487,18 @@
         {
           "moves": [
             "Karate Chop",
-            "Frustration",
             "Return",
-            "Leer"
+            "Leer",
+            "Fire Punch"
           ],
           "score": 116.1
         },
         {
           "moves": [
             "Karate Chop",
-            "Frustration",
             "Return",
-            "Fire Blast"
+            "Fire Blast",
+            "Focus Energy"
           ],
           "score": 95.1
         }
@@ -516,19 +522,19 @@
       "evolved": "Dunsparce",
       "score": 111.7,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Thunder",
         "Mud-Slap",
-        "Return"
+        "Headbutt"
       ],
       "alt_movesets": [],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 58.7
         }
       },
@@ -541,7 +547,7 @@
       "evolved": "Krabby",
       "score": 109.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Leer",
         "Mud-Slap",
         "Blizzard"
@@ -549,30 +555,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Leer",
-            "Mud-Slap"
+            "Mud-Slap",
+            "Fury Cutter"
           ],
           "score": 109.6
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Leer",
-            "Blizzard"
+            "Mud-Slap",
+            "Bubble"
           ],
           "score": 109.6
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 56.6
         }
       },
@@ -585,42 +591,42 @@
       "evolved": "Teddiursa",
       "score": 107.7,
       "best_moveset": [
-        "Frustration",
         "Return",
+        "Fire Punch",
         "Ice Punch",
         "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Leer",
+            "Return",
             "Fire Punch",
-            "Thunder Punch"
+            "Thunder Punch",
+            "Leer"
           ],
           "score": 107.7
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Ice Punch",
-            "Fire Punch",
-            "Thunder Punch"
+            "Thunder Punch",
+            "Leer"
           ],
-          "score": 89.5
+          "score": 107.7
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 54.7
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Dark Cave",
       "tier": "A"
     },
@@ -630,7 +636,7 @@
       "score": 107.1,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Charm",
         "Growl"
       ],
@@ -638,25 +644,25 @@
         {
           "moves": [
             "Fire Blast",
-            "Return",
             "Charm",
+            "Headbutt",
             "Growl"
           ],
-          "score": 107.1
+          "score": 105.8
         },
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
-            "Charm"
+            "Charm",
+            "Flash"
           ],
           "score": 87.4
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
@@ -673,42 +679,42 @@
       "evolved": "Croconaw",
       "score": 106.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Ice Punch",
-        "Leer",
-        "Water Gun"
+        "Bite",
+        "Leer"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Ice Punch",
-            "Bite",
-            "Water Gun"
+            "Water Gun",
+            "Leer"
           ],
-          "score": 88.7
+          "score": 106.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Ice Punch",
-            "Bite"
+            "Blizzard",
+            "Bite",
+            "Leer"
           ],
-          "score": 88.7
+          "score": 106.5
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.5
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Starter",
       "tier": "A"
     },
@@ -718,7 +724,7 @@
       "score": 104.2,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Leer",
         "Smokescreen"
       ],
@@ -726,8 +732,8 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
+            "Ember",
             "Leer"
           ],
           "score": 104.2
@@ -735,8 +741,8 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
+            "Ember",
             "Smokescreen"
           ],
           "score": 104.2
@@ -761,7 +767,7 @@
       "evolved": "Noctowl",
       "score": 103.4,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Hypnosis",
         "Growl",
         "Flash"
@@ -769,30 +775,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Hypnosis",
-            "Growl"
+            "Growl",
+            "Peck"
           ],
           "score": 103.4
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Hypnosis",
-            "Peck"
+            "Growl",
+            "Mud-Slap"
           ],
-          "score": 87.0
+          "score": 103.4
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 50.4
         }
       },
@@ -801,134 +807,46 @@
       "tier": "A"
     },
     {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 102.7,
-      "best_moveset": [
-        "Frustration",
-        "Fire Blast",
-        "Sing",
-        "Thunder Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Fire Blast",
-            "Ice Punch",
-            "Thunder Punch"
-          ],
-          "score": 102.4
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Fire Blast",
-            "Ice Punch"
-          ],
-          "score": 102.4
-        }
-      ],
-      "per_boss_mon": {
-        "Clefairy_Lv18": {
-          "best_move": "Frustration",
-          "score": 53.0
-        },
-        "Miltank_Lv20": {
-          "best_move": "Frustration",
-          "score": 49.7
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34 (stone)",
-      "tier": "A"
-    },
-    {
-      "species": "Aipom",
-      "evolved": "Aipom",
-      "score": 102.2,
-      "best_moveset": [
-        "Frustration",
-        "Tail Whip",
-        "Fire Punch",
-        "Thunder Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Ice Punch",
-            "Fire Punch",
-            "Thunder Punch"
-          ],
-          "score": 85.8
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Ice Punch",
-            "Fire Punch"
-          ],
-          "score": 85.8
-        }
-      ],
-      "per_boss_mon": {
-        "Clefairy_Lv18": {
-          "best_move": "Frustration",
-          "score": 53.0
-        },
-        "Miltank_Lv20": {
-          "best_move": "Frustration",
-          "score": 49.2
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 33 (headbutt)",
-      "tier": "A"
-    },
-    {
       "species": "Sentret",
       "evolved": "Furret",
       "score": 102.1,
       "best_moveset": [
-        "Frustration",
-        "Ice Punch",
+        "Return",
         "Fire Punch",
+        "Ice Punch",
         "Thunder Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Headbutt",
+            "Fire Punch",
             "Ice Punch",
-            "Fire Punch"
+            "Thunder Punch"
           ],
-          "score": 102.1
+          "score": 84.9
         },
         {
           "moves": [
-            "Cut",
-            "Quick Attack",
+            "Swift",
+            "Fire Punch",
             "Ice Punch",
-            "Fire Punch"
+            "Thunder Punch"
           ],
-          "score": 75.9
+          "score": 81.0
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 49.1
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 6,
       "first_route": "Route 29",
       "tier": "A"
     },
@@ -937,7 +855,7 @@
       "evolved": "Slowpoke",
       "score": 96.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Fire Blast",
         "Confusion",
         "Growl"
@@ -945,30 +863,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Blast",
-            "Growl"
+            "Growl",
+            "Blizzard"
           ],
           "score": 96.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Blast",
-            "Confusion"
+            "Growl",
+            "Water Gun"
           ],
-          "score": 81.5
+          "score": 96.0
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 43.0
         }
       },
@@ -981,7 +899,7 @@
       "evolved": "Cubone",
       "score": 94.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Bone Club",
         "Fire Blast",
         "Growl"
@@ -989,7 +907,7 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Bone Club",
             "Fire Blast",
             "Thunder Punch"
@@ -998,17 +916,17 @@
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Bone Club",
-            "Fire Blast"
+            "Fire Blast",
+            "Blizzard"
           ],
           "score": 80.3
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
@@ -1016,7 +934,7 @@
           "score": 41.6
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Goldenrod Game Corner (800 coins) (gift)",
       "tier": "A"
     },
@@ -1025,21 +943,12 @@
       "evolved": "Raticate",
       "score": 94.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Scary Face",
         "Blizzard",
         "Thunder"
       ],
       "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Scary Face",
-            "Blizzard"
-          ],
-          "score": 94.0
-        },
         {
           "moves": [
             "Headbutt",
@@ -1048,15 +957,24 @@
             "Blizzard"
           ],
           "score": 80.9
+        },
+        {
+          "moves": [
+            "Headbutt",
+            "Hyper Fang",
+            "Scary Face",
+            "Thunder"
+          ],
+          "score": 80.9
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 41.0
         }
       },
@@ -1069,10 +987,10 @@
       "evolved": "Phanpy",
       "score": 91.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Growl",
         "Mud-Slap",
-        "Return"
+        "Headbutt"
       ],
       "alt_movesets": [
         {
@@ -1087,11 +1005,11 @@
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 38.6
         }
       },
@@ -1104,7 +1022,7 @@
       "evolved": "Golbat",
       "score": 89.8,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Bite",
         "Confuse Ray",
         "Supersonic"
@@ -1112,30 +1030,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Bite",
-            "Confuse Ray"
+            "Confuse Ray",
+            "Leech Life"
           ],
           "score": 89.8
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Bite",
-            "Supersonic"
+            "Supersonic",
+            "Leech Life"
           ],
           "score": 89.8
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 36.8
         }
       },
@@ -1144,29 +1062,117 @@
       "tier": "A"
     },
     {
+      "species": "Jigglypuff",
+      "evolved": "Jigglypuff",
+      "score": 87.2,
+      "best_moveset": [
+        "Return",
+        "Fire Blast",
+        "Ice Punch",
+        "Charm"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Fire Blast",
+            "Charm",
+            "Thunder Punch"
+          ],
+          "score": 87.2
+        },
+        {
+          "moves": [
+            "Return",
+            "Fire Blast",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 69.3
+        }
+      ],
+      "per_boss_mon": {
+        "Clefairy_Lv18": {
+          "best_move": "Return",
+          "score": 53.0
+        },
+        "Miltank_Lv20": {
+          "best_move": "Return",
+          "score": 34.2
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34",
+      "tier": "A"
+    },
+    {
+      "species": "Aipom",
+      "evolved": "Aipom",
+      "score": 85.8,
+      "best_moveset": [
+        "Return",
+        "Fire Punch",
+        "Ice Punch",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Fire Punch",
+            "Ice Punch",
+            "Thunder"
+          ],
+          "score": 85.8
+        },
+        {
+          "moves": [
+            "Return",
+            "Fire Punch",
+            "Ice Punch",
+            "Sand Attack"
+          ],
+          "score": 85.8
+        }
+      ],
+      "per_boss_mon": {
+        "Clefairy_Lv18": {
+          "best_move": "Return",
+          "score": 53.0
+        },
+        "Miltank_Lv20": {
+          "best_move": "Return",
+          "score": 32.8
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 33 (headbutt)",
+      "tier": "A"
+    },
+    {
       "species": "Alakazam",
       "evolved": "Alakazam",
       "score": 85.2,
       "best_moveset": [
-        "Ice Punch",
         "Fire Punch",
+        "Ice Punch",
         "Thunder Punch",
         "Confusion"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Punch",
             "Fire Punch",
+            "Ice Punch",
             "Confusion",
-            "Frustration"
+            "Return"
           ],
           "score": 85.2
         },
         {
           "moves": [
-            "Ice Punch",
             "Fire Punch",
+            "Thunder Punch",
             "Confusion",
             "Return"
           ],
@@ -1192,7 +1198,7 @@
       "evolved": "Sandshrew",
       "score": 84.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sand Attack",
         "Mud-Slap",
         "Poison Sting"
@@ -1200,30 +1206,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sand Attack",
-            "Mud-Slap"
+            "Mud-Slap",
+            "Fury Cutter"
           ],
           "score": 84.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sand Attack",
-            "Poison Sting"
+            "Poison Sting",
+            "Fury Cutter"
           ],
           "score": 84.3
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 31.3
         }
       },
@@ -1236,7 +1242,7 @@
       "evolved": "Pidgeotto",
       "score": 82.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Gust",
         "Sand Attack",
         "Mud-Slap"
@@ -1244,34 +1250,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Swift",
             "Gust",
-            "Sand Attack"
+            "Sand Attack",
+            "Mud-Slap"
           ],
-          "score": 82.3
+          "score": 69.6
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Gust",
+            "Quick Attack",
+            "Sand Attack",
             "Mud-Slap"
           ],
-          "score": 82.3
+          "score": 63.8
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 29.3
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 4,
       "first_route": "Route 29",
       "tier": "A"
     },
@@ -1280,19 +1286,19 @@
       "evolved": "Pineco",
       "score": 81.7,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Headbutt",
-        "Take Down"
+        "Take Down",
+        "Tackle"
       ],
       "alt_movesets": [],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 28.7
         }
       },
@@ -1305,7 +1311,7 @@
       "evolved": "Goldeen",
       "score": 80.3,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Tail Whip",
         "Blizzard",
         "Peck"
@@ -1313,30 +1319,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Tail Whip",
-            "Blizzard"
+            "Blizzard",
+            "Supersonic"
           ],
           "score": 80.3
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Tail Whip",
-            "Peck"
+            "Peck",
+            "Supersonic"
           ],
           "score": 80.3
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 27.3
         }
       },
@@ -1349,7 +1355,7 @@
       "evolved": "Paras",
       "score": 74.7,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Stun Spore",
         "Poison Powder",
         "Flash"
@@ -1357,30 +1363,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Stun Spore",
-            "Poison Powder"
+            "Poison Powder",
+            "Leech Life"
           ],
           "score": 74.7
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Stun Spore",
-            "Leech Life"
+            "Poison Powder",
+            "Fury Cutter"
           ],
           "score": 74.7
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 21.7
         }
       },
@@ -1393,7 +1399,7 @@
       "evolved": "Beedrill",
       "score": 72.8,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Twineedle",
         "Focus Energy",
         "Poison Sting"
@@ -1401,30 +1407,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Twineedle",
-            "Focus Energy"
+            "Focus Energy",
+            "Poison Sting",
+            "Fury Cutter"
           ],
           "score": 72.8
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Swift",
             "Twineedle",
+            "Focus Energy",
             "Poison Sting"
           ],
-          "score": 72.8
+          "score": 62.8
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 19.8
         }
       },
@@ -1437,7 +1443,7 @@
       "evolved": "Bellsprout",
       "score": 72.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sleep Powder",
         "Stun Spore",
         "Poison Powder"
@@ -1445,18 +1451,18 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
-            "Stun Spore"
+            "Stun Spore",
+            "Vine Whip"
           ],
           "score": 72.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Stun Spore",
+            "Poison Powder",
             "Vine Whip"
           ],
           "score": 72.3
@@ -1464,11 +1470,11 @@
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 19.5
         }
       },
@@ -1482,7 +1488,7 @@
       "score": 72.0,
       "best_moveset": [
         "Sleep Powder",
-        "Frustration",
+        "Return",
         "Stun Spore",
         "Poison Powder"
       ],
@@ -1490,29 +1496,29 @@
         {
           "moves": [
             "Sleep Powder",
-            "Frustration",
             "Return",
-            "Stun Spore"
+            "Stun Spore",
+            "Absorb"
           ],
           "score": 72.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Stun Spore",
-            "Poison Powder"
+            "Poison Powder",
+            "Absorb"
           ],
           "score": 71.3
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 19.0
         }
       },
@@ -1525,7 +1531,7 @@
       "evolved": "Ekans",
       "score": 70.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Bite",
         "Leer",
         "Poison Sting"
@@ -1533,34 +1539,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Headbutt",
             "Bite",
-            "Leer"
-          ],
-          "score": 70.6
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
             "Leer",
             "Poison Sting"
           ],
-          "score": 70.6
+          "score": 64.6
+        },
+        {
+          "moves": [
+            "Bite",
+            "Leer",
+            "Poison Sting",
+            "Wrap"
+          ],
+          "score": 56.9
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 17.6
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 3,
       "first_route": "Route 32",
       "tier": "B"
     },
@@ -1569,16 +1575,16 @@
       "evolved": "Kadabra",
       "score": 70.4,
       "best_moveset": [
-        "Ice Punch",
         "Fire Punch",
+        "Ice Punch",
         "Thunder Punch",
         "Confusion"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Ice Punch",
             "Fire Punch",
+            "Ice Punch",
             "Confusion",
             "Flash"
           ],
@@ -1586,7 +1592,7 @@
         },
         {
           "moves": [
-            "Ice Punch",
+            "Fire Punch",
             "Thunder Punch",
             "Confusion",
             "Flash"
@@ -1600,7 +1606,7 @@
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Ice Punch",
+          "best_move": "Fire Punch",
           "score": 17.4
         }
       },
@@ -1615,32 +1621,32 @@
       "best_moveset": [
         "Sleep Powder",
         "Stun Spore",
-        "Frustration",
+        "Return",
         "Confusion"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Sleep Powder",
             "Stun Spore",
+            "Poison Powder",
             "Return",
             "Confusion"
           ],
-          "score": 70.0
+          "score": 69.3
         },
         {
           "moves": [
             "Sleep Powder",
             "Stun Spore",
             "Poison Powder",
-            "Frustration"
+            "Return"
           ],
           "score": 68.4
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
@@ -1657,7 +1663,7 @@
       "evolved": "Venonat",
       "score": 69.8,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Poison Powder",
         "Confusion",
         "Supersonic"
@@ -1665,34 +1671,34 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Poison Powder",
-            "Confusion"
+            "Swift",
+            "Confusion",
+            "Supersonic"
           ],
-          "score": 69.8
+          "score": 60.8
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Poison Powder",
+            "Confusion",
+            "Tackle",
             "Supersonic"
           ],
-          "score": 69.8
+          "score": 57.2
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 16.8
         }
       },
-      "variants_tested": 5,
+      "variants_tested": 3,
       "first_route": "Ilex Forest",
       "tier": "B"
     },
@@ -1701,34 +1707,34 @@
       "evolved": "Psyduck",
       "score": 69.7,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Ice Punch",
-        "Blizzard"
+        "Blizzard",
+        "Confusion"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Ice Punch",
             "Blizzard",
-            "Confusion"
+            "Tail Whip"
           ],
           "score": 69.7
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Ice Punch",
-            "Confusion",
-            "Tail Whip"
+            "Blizzard",
+            "Flash"
           ],
-          "score": 67.9
+          "score": 69.7
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
@@ -1741,74 +1747,30 @@
       "tier": "B"
     },
     {
-      "species": "Jigglypuff",
-      "evolved": "Jigglypuff",
-      "score": 69.4,
-      "best_moveset": [
-        "Frustration",
-        "Fire Blast",
-        "Sing",
-        "Thunder Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Fire Blast",
-            "Ice Punch",
-            "Thunder Punch"
-          ],
-          "score": 69.3
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Fire Blast",
-            "Ice Punch"
-          ],
-          "score": 69.3
-        }
-      ],
-      "per_boss_mon": {
-        "Clefairy_Lv18": {
-          "best_move": "Frustration",
-          "score": 53.0
-        },
-        "Miltank_Lv20": {
-          "best_move": "Frustration",
-          "score": 16.4
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "B"
-    },
-    {
       "species": "Drowzee",
       "evolved": "Drowzee",
       "score": 67.0,
       "best_moveset": [
-        "Frustration",
         "Return",
         "Hypnosis",
+        "Fire Punch",
         "Confusion"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Hypnosis",
             "Ice Punch",
-            "Fire Punch"
+            "Confusion"
           ],
-          "score": 65.7
+          "score": 67.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Hypnosis",
+            "Fire Punch",
             "Ice Punch"
           ],
           "score": 65.7
@@ -1816,7 +1778,7 @@
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
@@ -1835,7 +1797,7 @@
       "best_moveset": [
         "Ice Punch",
         "Thunder Punch",
-        "Frustration",
+        "Return",
         "Flash"
       ],
       "alt_movesets": [
@@ -1843,8 +1805,8 @@
           "moves": [
             "Ice Punch",
             "Thunder Punch",
-            "Frustration",
-            "Return"
+            "Return",
+            "Supersonic"
           ],
           "score": 64.9
         },
@@ -1852,15 +1814,15 @@
           "moves": [
             "Ice Punch",
             "Thunder Punch",
-            "Return",
+            "Headbutt",
             "Flash"
           ],
-          "score": 64.9
+          "score": 64.1
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
@@ -1877,7 +1839,7 @@
       "evolved": "Spinarak",
       "score": 64.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Scary Face",
         "Flash",
         "Poison Sting"
@@ -1885,30 +1847,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Scary Face",
-            "Poison Sting"
+            "Poison Sting",
+            "Night Shade"
           ],
           "score": 64.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Scary Face",
-            "Flash"
+            "Flash",
+            "Night Shade"
           ],
           "score": 64.1
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 11.1
         }
       },
@@ -1921,7 +1883,7 @@
       "evolved": "Poliwag",
       "score": 62.9,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Hypnosis",
         "Blizzard",
         "Water Gun"
@@ -1929,30 +1891,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Hypnosis",
-            "Blizzard"
+            "Blizzard",
+            "Bubble"
           ],
           "score": 62.9
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Headbutt",
             "Hypnosis",
+            "Blizzard",
             "Water Gun"
           ],
-          "score": 62.9
+          "score": 60.6
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 9.9
         }
       },
@@ -1965,7 +1927,7 @@
       "evolved": "Tentacool",
       "score": 61.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Blizzard",
         "Acid",
         "Supersonic"
@@ -1973,26 +1935,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Blizzard",
-            "Acid"
+            "Supersonic",
+            "Poison Sting"
           ],
           "score": 61.6
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Blizzard",
+            "Acid",
+            "Cut",
             "Supersonic"
           ],
-          "score": 61.6
+          "score": 60.0
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
@@ -2009,7 +1971,7 @@
       "evolved": "Zubat",
       "score": 60.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Confuse Ray",
         "Bite",
         "Supersonic"
@@ -2017,30 +1979,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Confuse Ray",
-            "Bite"
+            "Bite",
+            "Leech Life"
           ],
           "score": 60.6
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Bite",
-            "Supersonic"
+            "Supersonic",
+            "Leech Life"
           ],
           "score": 60.6
         }
       ],
       "per_boss_mon": {
         "Clefairy_Lv18": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 53.0
         },
         "Miltank_Lv20": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 7.6
         }
       },
@@ -2217,12 +2179,12 @@
     },
     {
       "species": [
-        "Geodude",
-        "Chikorita"
+        "Chikorita",
+        "Geodude"
       ],
       "evolved": [
-        "Geodude",
-        "Bayleef"
+        "Bayleef",
+        "Geodude"
       ],
       "core_score": 130.0,
       "combined_coverage": 121.0,
@@ -2233,12 +2195,12 @@
     },
     {
       "species": [
-        "Onix",
-        "Chikorita"
+        "Chikorita",
+        "Onix"
       ],
       "evolved": [
-        "Onix",
-        "Bayleef"
+        "Bayleef",
+        "Onix"
       ],
       "core_score": 130.0,
       "combined_coverage": 121.0,
@@ -2249,7 +2211,7 @@
     }
   ],
   "future_values": {
-    "Onix": {
+    "Geodude": {
       "total": 305.5,
       "bosses": {
         "Silver - Burned tower": 13.0,
@@ -2284,7 +2246,7 @@
         "Red": 12.0
       }
     },
-    "Geodude": {
+    "Onix": {
       "total": 305.5,
       "bosses": {
         "Silver - Burned tower": 13.0,
@@ -2494,7 +2456,7 @@
         "Red": 4.0
       }
     },
-    "Sandshrew": {
+    "Phanpy": {
       "total": 138.0,
       "bosses": {
         "Silver - Burned tower": 6.0,
@@ -2529,7 +2491,7 @@
         "Red": 4.0
       }
     },
-    "Phanpy": {
+    "Sandshrew": {
       "total": 138.0,
       "bosses": {
         "Silver - Burned tower": 6.0,
@@ -2599,42 +2561,7 @@
         "Red": 6.0
       }
     },
-    "Spearow": {
-      "total": 84.0,
-      "bosses": {
-        "Silver - Burned tower": 6.0,
-        "Morty": 13.5,
-        "Eusine": 0.0,
-        "Chuck": 7.5,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": 0.0,
-        "Executive Ariana & Grunt": 4.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 3.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": 0.0,
-        "Executive Ariana": 6.0,
-        "Executive Archer": 0.0,
-        "Clair": 0.0,
-        "Silver - Victory road": -2.0,
-        "Will": 2.0,
-        "Koga": 9.0,
-        "Bruno": 13.5,
-        "Karen": 7.0,
-        "Lance": -3.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 0.0,
-        "Erika": 20.0,
-        "Misty": 1.0,
-        "Janine": 10.0,
-        "Brock": -6.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": -3.0,
-        "Blue": 6.0,
-        "Red": 1.0
-      }
-    },
-    "Pidgey": {
+    "Hoothoot": {
       "total": 84.0,
       "bosses": {
         "Silver - Burned tower": 6.0,
@@ -2704,7 +2631,7 @@
         "Red": 1.0
       }
     },
-    "Hoothoot": {
+    "Pidgey": {
       "total": 84.0,
       "bosses": {
         "Silver - Burned tower": 6.0,
@@ -2739,39 +2666,39 @@
         "Red": 1.0
       }
     },
-    "Zubat": {
-      "total": 69.5,
+    "Spearow": {
+      "total": 84.0,
       "bosses": {
-        "Silver - Burned tower": 5.0,
-        "Morty": 4.5,
-        "Eusine": -4.0,
-        "Chuck": 10.0,
+        "Silver - Burned tower": 6.0,
+        "Morty": 13.5,
+        "Eusine": 0.0,
+        "Chuck": 7.5,
         "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": 2.0,
-        "Executive Ariana & Grunt": 6.0,
+        "Executive Petrel - Rocket Hideout": 0.0,
+        "Executive Ariana & Grunt": 4.0,
         "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": 2.0,
-        "Executive Petrel - Goldenrod Radio Tower": 6.5,
-        "Executive Proton": 1.5,
-        "Executive Ariana": 9.0,
-        "Executive Archer": 1.0,
+        "Silver - Goldenrod tunnel": 3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": 0.0,
+        "Executive Ariana": 6.0,
+        "Executive Archer": 0.0,
         "Clair": 0.0,
-        "Silver - Victory road": -5.0,
-        "Will": -9.0,
-        "Koga": 13.5,
-        "Bruno": 18.0,
-        "Karen": 6.0,
+        "Silver - Victory road": -2.0,
+        "Will": 2.0,
+        "Koga": 9.0,
+        "Bruno": 13.5,
+        "Karen": 7.0,
         "Lance": -3.0,
         "Lt. Surge": -12.0,
-        "Sabrina": -7.0,
-        "Erika": 21.5,
-        "Misty": -2.0,
-        "Janine": 15.5,
+        "Sabrina": 0.0,
+        "Erika": 20.0,
+        "Misty": 1.0,
+        "Janine": 10.0,
         "Brock": -6.0,
-        "Silver - Mt Moon": 1.0,
+        "Silver - Mt Moon": 4.0,
         "Blaine": -3.0,
-        "Blue": 1.0,
-        "Red": 0.0
+        "Blue": 6.0,
+        "Red": 1.0
       }
     },
     "Golbat": {
@@ -2809,7 +2736,42 @@
         "Red": 0.0
       }
     },
-    "Alakazam": {
+    "Zubat": {
+      "total": 69.5,
+      "bosses": {
+        "Silver - Burned tower": 5.0,
+        "Morty": 4.5,
+        "Eusine": -4.0,
+        "Chuck": 10.0,
+        "Jasmine": -3.0,
+        "Executive Petrel - Rocket Hideout": 2.0,
+        "Executive Ariana & Grunt": 6.0,
+        "Pryce": -0.5,
+        "Silver - Goldenrod tunnel": 2.0,
+        "Executive Petrel - Goldenrod Radio Tower": 6.5,
+        "Executive Proton": 1.5,
+        "Executive Ariana": 9.0,
+        "Executive Archer": 1.0,
+        "Clair": 0.0,
+        "Silver - Victory road": -5.0,
+        "Will": -9.0,
+        "Koga": 13.5,
+        "Bruno": 18.0,
+        "Karen": 6.0,
+        "Lance": -3.0,
+        "Lt. Surge": -12.0,
+        "Sabrina": -7.0,
+        "Erika": 21.5,
+        "Misty": -2.0,
+        "Janine": 15.5,
+        "Brock": -6.0,
+        "Silver - Mt Moon": 1.0,
+        "Blaine": -3.0,
+        "Blue": 1.0,
+        "Red": 0.0
+      }
+    },
+    "Abra": {
       "total": 66.5,
       "bosses": {
         "Silver - Burned tower": 3.0,
@@ -2844,7 +2806,7 @@
         "Red": 3.0
       }
     },
-    "Abra": {
+    "Alakazam": {
       "total": 66.5,
       "bosses": {
         "Silver - Burned tower": 3.0,
@@ -2914,7 +2876,7 @@
         "Red": 3.0
       }
     },
-    "Wobbuffet": {
+    "Unown": {
       "total": 66.5,
       "bosses": {
         "Silver - Burned tower": 3.0,
@@ -2949,7 +2911,7 @@
         "Red": 3.0
       }
     },
-    "Unown": {
+    "Wobbuffet": {
       "total": 66.5,
       "bosses": {
         "Silver - Burned tower": 3.0,
@@ -3089,77 +3051,7 @@
         "Red": 4.5
       }
     },
-    "Ledyba": {
-      "total": 29.5,
-      "bosses": {
-        "Silver - Burned tower": -2.0,
-        "Morty": 0.0,
-        "Eusine": 0.0,
-        "Chuck": 10.0,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": -2.0,
-        "Executive Ariana & Grunt": 1.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": -0.5,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": -3.0,
-        "Executive Ariana": 3.0,
-        "Executive Archer": -5.0,
-        "Clair": 0.0,
-        "Silver - Victory road": -4.0,
-        "Will": 3.0,
-        "Koga": 6.0,
-        "Bruno": 19.0,
-        "Karen": 2.0,
-        "Lance": -18.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 10.5,
-        "Erika": 18.0,
-        "Misty": 5.5,
-        "Janine": 8.0,
-        "Brock": -0.5,
-        "Silver - Mt Moon": 2.0,
-        "Blaine": -10.0,
-        "Blue": 2.0,
-        "Red": 0.0
-      }
-    },
     "Butterfree": {
-      "total": 29.5,
-      "bosses": {
-        "Silver - Burned tower": -2.0,
-        "Morty": 0.0,
-        "Eusine": 0.0,
-        "Chuck": 10.0,
-        "Jasmine": -3.0,
-        "Executive Petrel - Rocket Hideout": -2.0,
-        "Executive Ariana & Grunt": 1.0,
-        "Pryce": -0.5,
-        "Silver - Goldenrod tunnel": -0.5,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": -3.0,
-        "Executive Ariana": 3.0,
-        "Executive Archer": -5.0,
-        "Clair": 0.0,
-        "Silver - Victory road": -4.0,
-        "Will": 3.0,
-        "Koga": 6.0,
-        "Bruno": 19.0,
-        "Karen": 2.0,
-        "Lance": -18.0,
-        "Lt. Surge": -12.0,
-        "Sabrina": 10.5,
-        "Erika": 18.0,
-        "Misty": 5.5,
-        "Janine": 8.0,
-        "Brock": -0.5,
-        "Silver - Mt Moon": 2.0,
-        "Blaine": -10.0,
-        "Blue": 2.0,
-        "Red": 0.0
-      }
-    },
-    "Metapod": {
       "total": 29.5,
       "bosses": {
         "Silver - Burned tower": -2.0,
@@ -3229,7 +3121,77 @@
         "Red": 0.0
       }
     },
-    "Poliwag": {
+    "Ledyba": {
+      "total": 29.5,
+      "bosses": {
+        "Silver - Burned tower": -2.0,
+        "Morty": 0.0,
+        "Eusine": 0.0,
+        "Chuck": 10.0,
+        "Jasmine": -3.0,
+        "Executive Petrel - Rocket Hideout": -2.0,
+        "Executive Ariana & Grunt": 1.0,
+        "Pryce": -0.5,
+        "Silver - Goldenrod tunnel": -0.5,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": -3.0,
+        "Executive Ariana": 3.0,
+        "Executive Archer": -5.0,
+        "Clair": 0.0,
+        "Silver - Victory road": -4.0,
+        "Will": 3.0,
+        "Koga": 6.0,
+        "Bruno": 19.0,
+        "Karen": 2.0,
+        "Lance": -18.0,
+        "Lt. Surge": -12.0,
+        "Sabrina": 10.5,
+        "Erika": 18.0,
+        "Misty": 5.5,
+        "Janine": 8.0,
+        "Brock": -0.5,
+        "Silver - Mt Moon": 2.0,
+        "Blaine": -10.0,
+        "Blue": 2.0,
+        "Red": 0.0
+      }
+    },
+    "Metapod": {
+      "total": 29.5,
+      "bosses": {
+        "Silver - Burned tower": -2.0,
+        "Morty": 0.0,
+        "Eusine": 0.0,
+        "Chuck": 10.0,
+        "Jasmine": -3.0,
+        "Executive Petrel - Rocket Hideout": -2.0,
+        "Executive Ariana & Grunt": 1.0,
+        "Pryce": -0.5,
+        "Silver - Goldenrod tunnel": -0.5,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": -3.0,
+        "Executive Ariana": 3.0,
+        "Executive Archer": -5.0,
+        "Clair": 0.0,
+        "Silver - Victory road": -4.0,
+        "Will": 3.0,
+        "Koga": 6.0,
+        "Bruno": 19.0,
+        "Karen": 2.0,
+        "Lance": -18.0,
+        "Lt. Surge": -12.0,
+        "Sabrina": 10.5,
+        "Erika": 18.0,
+        "Misty": 5.5,
+        "Janine": 8.0,
+        "Brock": -0.5,
+        "Silver - Mt Moon": 2.0,
+        "Blaine": -10.0,
+        "Blue": 2.0,
+        "Red": 0.0
+      }
+    },
+    "Goldeen": {
       "total": 25.5,
       "bosses": {
         "Silver - Burned tower": 0.5,
@@ -3264,7 +3226,7 @@
         "Red": -2.0
       }
     },
-    "Goldeen": {
+    "Krabby": {
       "total": 25.5,
       "bosses": {
         "Silver - Burned tower": 0.5,

@@ -9,8 +9,8 @@
       "best_moveset": [
         "Sludge Bomb",
         "Bulk Up",
-        "Strength",
-        "Leech Seed"
+        "Leech Seed",
+        "Strength"
       ],
       "alt_movesets": [
         {
@@ -186,7 +186,7 @@
             "Thunderbolt",
             "Encore",
             "Toxic",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 350.5
         },
@@ -195,7 +195,7 @@
             "Thunderbolt",
             "Encore",
             "Toxic",
-            "Giga Drain"
+            "Solar Beam"
           ],
           "score": 350.5
         }
@@ -681,7 +681,7 @@
       "best_moveset": [
         "Ice Beam",
         "Surf",
-        "Solar Beam",
+        "Giga Drain",
         "Toxic"
       ],
       "alt_movesets": [
@@ -689,7 +689,7 @@
           "moves": [
             "Ice Beam",
             "Surf",
-            "Giga Drain",
+            "Solar Beam",
             "Toxic"
           ],
           "score": 327.7
@@ -784,62 +784,6 @@
       },
       "variants_tested": 5,
       "first_route": "Route 120",
-      "tier": "A"
-    },
-    {
-      "species": "Slakoth",
-      "evolved": "Vigoroth",
-      "score": 315.3,
-      "best_moveset": [
-        "Encore",
-        "Thunderbolt",
-        "Flamethrower",
-        "Strength"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Flamethrower",
-            "Strength"
-          ],
-          "score": 305.6
-        },
-        {
-          "moves": [
-            "Ice Beam",
-            "Thunderbolt",
-            "Flamethrower",
-            "Secret Power"
-          ],
-          "score": 305.6
-        }
-      ],
-      "per_boss_mon": {
-        "Swablu_Lv29": {
-          "best_move": "Strength",
-          "score": 72.0
-        },
-        "Tropius_Lv29": {
-          "best_move": "Flamethrower",
-          "score": 103.0
-        },
-        "Pelipper_Lv30": {
-          "best_move": "Thunderbolt",
-          "score": 83.0
-        },
-        "Skarmory_Lv31": {
-          "best_move": "Thunderbolt",
-          "score": 57.3
-        },
-        "Altaria_Lv33": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Petalburg Woods",
       "tier": "A"
     },
     {
@@ -955,33 +899,89 @@
       "tier": "A"
     },
     {
+      "species": "Slakoth",
+      "evolved": "Vigoroth",
+      "score": 305.6,
+      "best_moveset": [
+        "Ice Beam",
+        "Thunderbolt",
+        "Flamethrower",
+        "Strength"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Flamethrower",
+            "Secret Power"
+          ],
+          "score": 305.6
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Flamethrower",
+            "Slash"
+          ],
+          "score": 305.6
+        }
+      ],
+      "per_boss_mon": {
+        "Swablu_Lv29": {
+          "best_move": "Strength",
+          "score": 72.0
+        },
+        "Tropius_Lv29": {
+          "best_move": "Ice Beam",
+          "score": 103.0
+        },
+        "Pelipper_Lv30": {
+          "best_move": "Thunderbolt",
+          "score": 83.0
+        },
+        "Skarmory_Lv31": {
+          "best_move": "Thunderbolt",
+          "score": 47.6
+        },
+        "Altaria_Lv33": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Petalburg Woods",
+      "tier": "A"
+    },
+    {
       "species": "Cacnea",
       "evolved": "Cacturne",
       "score": 296.4,
       "best_moveset": [
         "Feint Attack",
         "Giga Drain",
-        "Strength",
-        "Leech Seed"
+        "Leech Seed",
+        "Strength"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Feint Attack",
             "Solar Beam",
-            "Strength",
-            "Leech Seed"
+            "Leech Seed",
+            "Strength"
           ],
           "score": 296.3
         },
         {
           "moves": [
             "Feint Attack",
-            "Solar Beam",
+            "Giga Drain",
             "Leech Seed",
             "Secret Power"
           ],
-          "score": 288.3
+          "score": 288.0
         }
       ],
       "per_boss_mon": {
@@ -1349,10 +1349,10 @@
     {
       "species": "Vileplume",
       "evolved": "Vileplume",
-      "score": 280.8,
+      "score": 281.5,
       "best_moveset": [
         "Sludge Bomb",
-        "Solar Beam",
+        "Giga Drain",
         "Sleep Powder",
         "Toxic"
       ],
@@ -1390,8 +1390,8 @@
           "score": 83.0
         },
         "Skarmory_Lv31": {
-          "best_move": "Solar Beam",
-          "score": 22.8
+          "best_move": "Giga Drain",
+          "score": 23.5
         },
         "Altaria_Lv33": {
           "best_move": "",
@@ -1688,7 +1688,7 @@
       "score": 271.4,
       "best_moveset": [
         "Sludge Bomb",
-        "Solar Beam",
+        "Giga Drain",
         "Sleep Powder",
         "Toxic"
       ],
@@ -1722,11 +1722,11 @@
           "score": 103.0
         },
         "Pelipper_Lv30": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 83.0
         },
         "Skarmory_Lv31": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 13.4
         },
         "Altaria_Lv33": {
@@ -1875,7 +1875,7 @@
             "Sludge Bomb",
             "Psychic",
             "Toxic",
-            "Hidden Power"
+            "Gust"
           ],
           "score": 264.9
         }
@@ -2099,7 +2099,7 @@
             "Psychic",
             "Toxic",
             "Gust",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 258.0
         }
@@ -2418,9 +2418,18 @@
         "Sludge Bomb",
         "Giga Drain",
         "Toxic",
-        "Secret Power"
+        "Double Team"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Giga Drain",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 248.8
+        },
         {
           "moves": [
             "Sludge Bomb",
@@ -2429,15 +2438,6 @@
             "Facade"
           ],
           "score": 248.8
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Solar Beam",
-            "Toxic",
-            "Double Team"
-          ],
-          "score": 247.3
         }
       ],
       "per_boss_mon": {
@@ -3769,48 +3769,6 @@
         "Steven": 10.0
       }
     },
-    "Seedot": {
-      "total": 93.5,
-      "bosses": {
-        "Tabitha - Team Magma Hideout": -5.5,
-        "Maxie": -4.5,
-        "May - Lilycove": -1.5,
-        "Matt": -4.5,
-        "Tate & Liza": 29.0,
-        "Maxie & Tabitha": -8.5,
-        "Shelly - Seafloor Cavern": 9.0,
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
-    "Shiftry": {
-      "total": 93.5,
-      "bosses": {
-        "Tabitha - Team Magma Hideout": -5.5,
-        "Maxie": -4.5,
-        "May - Lilycove": -1.5,
-        "Matt": -4.5,
-        "Tate & Liza": 29.0,
-        "Maxie & Tabitha": -8.5,
-        "Shelly - Seafloor Cavern": 9.0,
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
     "Cacnea": {
       "total": 93.5,
       "bosses": {
@@ -3833,6 +3791,48 @@
       }
     },
     "Nuzleaf": {
+      "total": 93.5,
+      "bosses": {
+        "Tabitha - Team Magma Hideout": -5.5,
+        "Maxie": -4.5,
+        "May - Lilycove": -1.5,
+        "Matt": -4.5,
+        "Tate & Liza": 29.0,
+        "Maxie & Tabitha": -8.5,
+        "Shelly - Seafloor Cavern": 9.0,
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Seedot": {
+      "total": 93.5,
+      "bosses": {
+        "Tabitha - Team Magma Hideout": -5.5,
+        "Maxie": -4.5,
+        "May - Lilycove": -1.5,
+        "Matt": -4.5,
+        "Tate & Liza": 29.0,
+        "Maxie & Tabitha": -8.5,
+        "Shelly - Seafloor Cavern": 9.0,
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Shiftry": {
       "total": 93.5,
       "bosses": {
         "Tabitha - Team Magma Hideout": -5.5,
@@ -3937,7 +3937,7 @@
         "Steven": -3.5
       }
     },
-    "Wurmple": {
+    "Nincada": {
       "total": 68.0,
       "bosses": {
         "Tabitha - Team Magma Hideout": 3.5,
@@ -3979,7 +3979,7 @@
         "Steven": 1.0
       }
     },
-    "Nincada": {
+    "Wurmple": {
       "total": 68.0,
       "bosses": {
         "Tabitha - Team Magma Hideout": 3.5,
@@ -4021,7 +4021,7 @@
         "Steven": -4.5
       }
     },
-    "Taillow": {
+    "Swellow": {
       "total": 61.5,
       "bosses": {
         "Tabitha - Team Magma Hideout": 7.5,
@@ -4042,7 +4042,7 @@
         "Steven": -4.5
       }
     },
-    "Swellow": {
+    "Taillow": {
       "total": 61.5,
       "bosses": {
         "Tabitha - Team Magma Hideout": 7.5,
@@ -4084,7 +4084,7 @@
         "Steven": 18.0
       }
     },
-    "Mightyena": {
+    "Absol": {
       "total": 60.0,
       "bosses": {
         "Tabitha - Team Magma Hideout": 0.0,
@@ -4105,7 +4105,7 @@
         "Steven": 6.5
       }
     },
-    "Absol": {
+    "Mightyena": {
       "total": 60.0,
       "bosses": {
         "Tabitha - Team Magma Hideout": 0.0,
@@ -4189,27 +4189,6 @@
         "Steven": 10.5
       }
     },
-    "Golem": {
-      "total": 42.5,
-      "bosses": {
-        "Tabitha - Team Magma Hideout": 10.0,
-        "Maxie": 8.0,
-        "May - Lilycove": 0.0,
-        "Matt": 7.5,
-        "Tate & Liza": 14.0,
-        "Maxie & Tabitha": 15.0,
-        "Shelly - Seafloor Cavern": -3.0,
-        "Archie": 2.0,
-        "Juan": -12.0,
-        "Wally - Victory Road": 8.0,
-        "Sidney": -6.0,
-        "Phoebe": 0.0,
-        "Glacia": -1.5,
-        "Drake": 6.0,
-        "Wallace": -9.0,
-        "Steven": 3.5
-      }
-    },
     "Geodude": {
       "total": 42.5,
       "bosses": {
@@ -4231,7 +4210,28 @@
         "Steven": 3.5
       }
     },
-    "Voltorb": {
+    "Golem": {
+      "total": 42.5,
+      "bosses": {
+        "Tabitha - Team Magma Hideout": 10.0,
+        "Maxie": 8.0,
+        "May - Lilycove": 0.0,
+        "Matt": 7.5,
+        "Tate & Liza": 14.0,
+        "Maxie & Tabitha": 15.0,
+        "Shelly - Seafloor Cavern": -3.0,
+        "Archie": 2.0,
+        "Juan": -12.0,
+        "Wally - Victory Road": 8.0,
+        "Sidney": -6.0,
+        "Phoebe": 0.0,
+        "Glacia": -1.5,
+        "Drake": 6.0,
+        "Wallace": -9.0,
+        "Steven": 3.5
+      }
+    },
+    "Electrike": {
       "total": 38.5,
       "bosses": {
         "Tabitha - Team Magma Hideout": -6.0,

@@ -6,8 +6,6 @@ pre-computation.
 """
 from __future__ import annotations
 
-import json
-import os
 from itertools import combinations
 
 from core.game_logic import (
@@ -15,6 +13,7 @@ from core.game_logic import (
 )
 from core.pokemon_data import SPECIES_DATA, MOVE_DATA
 from core.game_registry import registry
+from core.move_names import canonical_move
 from core.mechanics import get_effectiveness
 from core.gen_mechanics import GEN
 
@@ -133,40 +132,17 @@ _SECONDARY_EFFECT_VALUES: dict[str, tuple[float, str]] = {
     "EFFECT_TRI_ATTACK": (0.08, "status"),
 }
 
-# Lazy-loaded move effects DB (from data/move_effects.json)
-_MOVE_EFFECTS_DB: dict | None = None
-
-
-def _get_move_effect_data(move_name: str) -> dict:
-    """Look up effect data for a move from move_effects.json."""
-    global _MOVE_EFFECTS_DB
-    if _MOVE_EFFECTS_DB is None:
-        _MOVE_EFFECTS_DB = {}
-        path = os.path.join(os.path.dirname(__file__), "..", "data", "move_effects.json")
-        path = os.path.normpath(path)
-        if os.path.exists(path):
-            with open(path) as f:
-                data = json.load(f)
-                _MOVE_EFFECTS_DB = data.get("moves", {})
-    entry = _MOVE_EFFECTS_DB.get(move_name)
-    if entry:
-        return entry
-    # Title-case normalization
-    norm = move_name.replace("-", " ").title()
-    return _MOVE_EFFECTS_DB.get(norm, {})
-
-
 def _secondary_effect_bonus(move_name: str) -> float:
     """Compute bonus multiplier (0.0–0.3) for a move's secondary effect.
 
     Factors in:
-      - Proc chance from move_effects.json (secondary_chance)
+      - Proc chance (secondary_chance)
       - Intrinsic value of the effect type
       - Diminishing returns for low-impact effects
 
     Returns an additive bonus (e.g., 0.05 means +5% value over raw power).
     """
-    mdata = _get_move_effect_data(move_name)
+    mdata = registry.battle_moves().get(canonical_move(move_name))
     if not mdata:
         return 0.0
 
@@ -299,6 +275,9 @@ def candidate_moves(species, current_moves, level_cap,
             continue
         if mv in renewable or mv in single or mv in tutors or mv in hm_set:
             pool.add(mv)
+    # Same move as Return, but only strong when the mon dislikes its trainer
+    if "Return" in pool and "Frustration" not in current_moves:
+        pool.discard("Frustration")
     return pool
 
 
@@ -320,7 +299,7 @@ def optimize_moveset(species, current_moves, level_cap, boss_list,
                            renewable, single, tutors, excluded,
                            available_hms=available_hms)
     scored = []
-    for mv in pool:
+    for mv in sorted(pool):  # ties must not depend on the set's order
         md = MOVE_DATA.get(mv)
         if not md:
             continue
@@ -423,7 +402,7 @@ def generate_moveset_candidates(species, current_moves, level_cap, boss_list,
                            available_hms=available_hms)
     scored: list[tuple[str, str, float]] = []
     status_moves: list[tuple[str, float]] = []
-    for mv in pool:
+    for mv in sorted(pool):  # ties must not depend on the set's order
         md = MOVE_DATA.get(mv)
         if not md:
             continue

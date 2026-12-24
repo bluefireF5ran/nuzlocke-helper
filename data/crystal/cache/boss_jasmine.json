@@ -8,7 +8,7 @@
       "score": 221.0,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Dig",
         "Bite"
       ],
@@ -17,7 +17,7 @@
           "moves": [
             "Fire Blast",
             "Flame Wheel",
-            "Frustration",
+            "Return",
             "Dig"
           ],
           "score": 221.0
@@ -26,8 +26,8 @@
           "moves": [
             "Fire Blast",
             "Flame Wheel",
-            "Return",
-            "Dig"
+            "Dig",
+            "Headbutt"
           ],
           "score": 221.0
         }
@@ -58,13 +58,13 @@
         "Surf",
         "Thunder",
         "Thunder Wave",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Thunder",
+            "Spark",
             "Thunder Wave",
             "Return"
           ],
@@ -73,9 +73,9 @@
         {
           "moves": [
             "Surf",
+            "Thunder",
             "Spark",
-            "Thunder Wave",
-            "Frustration"
+            "Thunder Wave"
           ],
           "score": 221.0
         }
@@ -105,7 +105,7 @@
       "best_moveset": [
         "Bone Club",
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Dynamic Punch"
       ],
       "alt_movesets": [
@@ -114,7 +114,7 @@
             "Bone Club",
             "Bonemerang",
             "Fire Blast",
-            "Frustration"
+            "Return"
           ],
           "score": 221.0
         },
@@ -123,7 +123,7 @@
             "Bone Club",
             "Bonemerang",
             "Fire Blast",
-            "Return"
+            "Dynamic Punch"
           ],
           "score": 221.0
         }
@@ -152,7 +152,7 @@
       "score": 221.0,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Mud-Slap"
       ],
@@ -160,9 +160,9 @@
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Growl"
           ],
           "score": 221.0
         },
@@ -171,7 +171,7 @@
             "Fire Blast",
             "Return",
             "Shadow Ball",
-            "Mud-Slap"
+            "Bite"
           ],
           "score": 221.0
         }
@@ -201,7 +201,7 @@
       "best_moveset": [
         "Fire Blast",
         "Surf",
-        "Frustration",
+        "Return",
         "Dynamic Punch"
       ],
       "alt_movesets": [
@@ -210,7 +210,7 @@
             "Fire Blast",
             "Fire Punch",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 221.0
         },
@@ -219,7 +219,7 @@
             "Fire Blast",
             "Fire Punch",
             "Surf",
-            "Return"
+            "Dynamic Punch"
           ],
           "score": 221.0
         }
@@ -249,7 +249,7 @@
       "best_moveset": [
         "Fire Blast",
         "Surf",
-        "Frustration",
+        "Return",
         "Dynamic Punch"
       ],
       "alt_movesets": [
@@ -258,7 +258,7 @@
             "Fire Blast",
             "Fire Punch",
             "Surf",
-            "Frustration"
+            "Return"
           ],
           "score": 221.0
         },
@@ -267,7 +267,7 @@
             "Fire Blast",
             "Fire Punch",
             "Surf",
-            "Return"
+            "Dynamic Punch"
           ],
           "score": 221.0
         }
@@ -297,7 +297,7 @@
       "best_moveset": [
         "Earthquake",
         "Surf",
-        "Frustration",
+        "Return",
         "Dynamic Punch"
       ],
       "alt_movesets": [
@@ -305,8 +305,8 @@
           "moves": [
             "Earthquake",
             "Surf",
-            "Return",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Strength"
           ],
           "score": 221.0
         },
@@ -314,8 +314,8 @@
           "moves": [
             "Earthquake",
             "Surf",
-            "Dynamic Punch",
-            "Strength"
+            "Return",
+            "Ice Punch"
           ],
           "score": 221.0
         }
@@ -345,7 +345,7 @@
       "best_moveset": [
         "Fire Blast",
         "Surf",
-        "Frustration",
+        "Return",
         "Ice Punch"
       ],
       "alt_movesets": [
@@ -354,7 +354,7 @@
             "Fire Blast",
             "Surf",
             "Return",
-            "Ice Punch"
+            "Confusion"
           ],
           "score": 221.0
         },
@@ -362,7 +362,7 @@
           "moves": [
             "Fire Blast",
             "Surf",
-            "Frustration",
+            "Ice Punch",
             "Confusion"
           ],
           "score": 221.0
@@ -387,31 +387,79 @@
       "tier": "S"
     },
     {
+      "species": "Wigglytuff",
+      "evolved": "Wigglytuff",
+      "score": 221.0,
+      "best_moveset": [
+        "Fire Blast",
+        "Return",
+        "Charm",
+        "Thunder Punch"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Fire Blast",
+            "Return",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 172.6
+        },
+        {
+          "moves": [
+            "Fire Blast",
+            "Fire Punch",
+            "Return",
+            "Ice Punch"
+          ],
+          "score": 172.6
+        }
+      ],
+      "per_boss_mon": {
+        "Magnemite_Lv30": {
+          "best_move": "Fire Blast",
+          "score": 59.0
+        },
+        "Magnemite #2_Lv30": {
+          "best_move": "Fire Blast",
+          "score": 59.0
+        },
+        "Steelix_Lv35": {
+          "best_move": "Fire Blast",
+          "score": 103.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 34 (stone)",
+      "tier": "S"
+    },
+    {
       "species": "Machamp",
       "evolved": "Machamp",
       "score": 218.2,
       "best_moveset": [
         "Vital Throw",
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Dig"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Vital Throw",
+            "Dynamic Punch",
             "Fire Blast",
-            "Return",
-            "Dig"
+            "Return"
           ],
           "score": 218.2
         },
         {
           "moves": [
             "Vital Throw",
-            "Dynamic Punch",
             "Fire Blast",
-            "Frustration"
+            "Dig",
+            "Strength"
           ],
           "score": 218.2
         }
@@ -440,7 +488,7 @@
       "score": 212.1,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Dig",
         "Rock Smash"
       ],
@@ -449,7 +497,7 @@
           "moves": [
             "Fire Blast",
             "Flame Wheel",
-            "Frustration",
+            "Return",
             "Dig"
           ],
           "score": 212.1
@@ -458,8 +506,8 @@
           "moves": [
             "Fire Blast",
             "Flame Wheel",
-            "Return",
-            "Dig"
+            "Dig",
+            "Strength"
           ],
           "score": 212.1
         }
@@ -489,7 +537,7 @@
       "best_moveset": [
         "Dig",
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Dynamic Punch"
       ],
       "alt_movesets": [
@@ -498,7 +546,7 @@
             "Dig",
             "Fire Blast",
             "Return",
-            "Dynamic Punch"
+            "Rock Throw"
           ],
           "score": 211.4
         },
@@ -506,8 +554,8 @@
           "moves": [
             "Dig",
             "Fire Blast",
-            "Frustration",
-            "Return"
+            "Return",
+            "Fire Punch"
           ],
           "score": 211.4
         }
@@ -584,7 +632,7 @@
       "score": 197.4,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Sludge",
         "Thunder"
       ],
@@ -594,16 +642,16 @@
             "Fire Blast",
             "Return",
             "Sludge",
-            "Thunder"
+            "Attract"
           ],
           "score": 197.4
         },
         {
           "moves": [
             "Fire Blast",
-            "Frustration",
             "Return",
-            "Sludge"
+            "Sludge",
+            "Smokescreen"
           ],
           "score": 197.4
         }
@@ -622,7 +670,7 @@
           "score": 79.4
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Burned Tower",
       "tier": "A"
     },
@@ -631,7 +679,7 @@
       "evolved": "Donphan",
       "score": 194.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Mud-Slap",
         "Rock Smash",
         "Growl"
@@ -639,16 +687,16 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Strength",
             "Mud-Slap",
+            "Rock Smash",
             "Growl"
           ],
           "score": 194.1
         },
         {
           "moves": [
-            "Return",
+            "Headbutt",
             "Mud-Slap",
             "Rock Smash",
             "Growl"
@@ -675,51 +723,99 @@
       "tier": "A"
     },
     {
-      "species": "Wigglytuff",
-      "evolved": "Wigglytuff",
-      "score": 184.6,
+      "species": "Chikorita",
+      "evolved": "Meganium",
+      "score": 189.4,
       "best_moveset": [
-        "Fire Blast",
-        "Frustration",
-        "Sing",
-        "Thunder Punch"
+        "Return",
+        "Reflect",
+        "Razor Leaf",
+        "Mud-Slap"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Fire Blast",
-            "Frustration",
-            "Ice Punch",
-            "Thunder Punch"
+            "Body Slam",
+            "Reflect",
+            "Razor Leaf",
+            "Mud-Slap"
           ],
-          "score": 172.6
+          "score": 189.4
         },
         {
           "moves": [
-            "Fire Blast",
-            "Fire Punch",
-            "Frustration",
-            "Return"
+            "Return",
+            "Reflect",
+            "Razor Leaf",
+            "Poison Powder"
           ],
-          "score": 172.6
+          "score": 113.2
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Fire Blast",
+          "best_move": "Mud-Slap",
           "score": 59.0
         },
         "Magnemite #2_Lv30": {
-          "best_move": "Fire Blast",
+          "best_move": "Mud-Slap",
           "score": 59.0
         },
         "Steelix_Lv35": {
-          "best_move": "Fire Blast",
-          "score": 66.6
+          "best_move": "Razor Leaf",
+          "score": 71.4
         }
       },
-      "variants_tested": 6,
-      "first_route": "Route 34 (stone)",
+      "variants_tested": 5,
+      "first_route": "Starter",
+      "tier": "A"
+    },
+    {
+      "species": "Exeggutor",
+      "evolved": "Exeggutor",
+      "score": 183.7,
+      "best_moveset": [
+        "Leech Seed",
+        "Return",
+        "Confusion",
+        "Hypnosis"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Leech Seed",
+            "Return",
+            "Confusion",
+            "Stun Spore"
+          ],
+          "score": 157.4
+        },
+        {
+          "moves": [
+            "Leech Seed",
+            "Reflect",
+            "Return",
+            "Confusion"
+          ],
+          "score": 118.0
+        }
+      ],
+      "per_boss_mon": {
+        "Magnemite_Lv30": {
+          "best_move": "Confusion",
+          "score": 59.0
+        },
+        "Magnemite #2_Lv30": {
+          "best_move": "Confusion",
+          "score": 59.0
+        },
+        "Steelix_Lv35": {
+          "best_move": "Confusion",
+          "score": 65.7
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29 (headbutt) (stone)",
       "tier": "A"
     },
     {
@@ -729,7 +825,7 @@
       "best_moveset": [
         "Dig",
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Dynamic Punch"
       ],
       "alt_movesets": [
@@ -738,7 +834,7 @@
             "Dig",
             "Fire Blast",
             "Return",
-            "Dynamic Punch"
+            "Rock Throw"
           ],
           "score": 174.8
         },
@@ -746,8 +842,8 @@
           "moves": [
             "Dig",
             "Fire Blast",
-            "Frustration",
-            "Return"
+            "Dynamic Punch",
+            "Strength"
           ],
           "score": 174.8
         }
@@ -776,7 +872,7 @@
       "score": 169.5,
       "best_moveset": [
         "Dig",
-        "Frustration",
+        "Return",
         "Dynamic Punch",
         "Sand Attack"
       ],
@@ -784,18 +880,18 @@
         {
           "moves": [
             "Dig",
-            "Frustration",
             "Return",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Rock Smash"
           ],
           "score": 169.5
         },
         {
           "moves": [
             "Dig",
-            "Frustration",
             "Dynamic Punch",
-            "Rock Smash"
+            "Headbutt",
+            "Slash"
           ],
           "score": 169.5
         }
@@ -824,7 +920,7 @@
       "score": 168.3,
       "best_moveset": [
         "Fire Punch",
-        "Frustration",
+        "Return",
         "Dynamic Punch",
         "Ice Punch"
       ],
@@ -834,16 +930,16 @@
             "Fire Punch",
             "Return",
             "Dynamic Punch",
-            "Ice Punch"
+            "Thunder Punch"
           ],
           "score": 168.3
         },
         {
           "moves": [
             "Fire Punch",
-            "Frustration",
+            "Return",
             "Dynamic Punch",
-            "Thunder Punch"
+            "Confusion"
           ],
           "score": 168.3
         }
@@ -919,7 +1015,7 @@
       "evolved": "Ursaring",
       "score": 156.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Fire Punch",
         "Dig",
         "Dynamic Punch"
@@ -927,17 +1023,17 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Strength",
             "Fire Punch",
-            "Dig"
+            "Dig",
+            "Dynamic Punch"
           ],
           "score": 156.6
         },
         {
           "moves": [
-            "Return",
             "Fire Punch",
+            "Headbutt",
             "Dig",
             "Dynamic Punch"
           ],
@@ -968,7 +1064,7 @@
       "score": 155.1,
       "best_moveset": [
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Dig",
         "Bite"
       ],
@@ -977,7 +1073,7 @@
           "moves": [
             "Fire Blast",
             "Flame Wheel",
-            "Frustration",
+            "Return",
             "Dig"
           ],
           "score": 155.1
@@ -987,7 +1083,7 @@
             "Fire Blast",
             "Flame Wheel",
             "Return",
-            "Dig"
+            "Bite"
           ],
           "score": 155.1
         }
@@ -1017,25 +1113,25 @@
       "best_moveset": [
         "Vital Throw",
         "Fire Blast",
-        "Frustration",
+        "Return",
         "Dig"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Vital Throw",
+            "Dynamic Punch",
             "Fire Blast",
-            "Return",
-            "Dig"
+            "Return"
           ],
           "score": 152.8
         },
         {
           "moves": [
             "Vital Throw",
-            "Dynamic Punch",
             "Fire Blast",
-            "Frustration"
+            "Dig",
+            "Strength"
           ],
           "score": 152.8
         }
@@ -1063,7 +1159,7 @@
       "evolved": "Parasect",
       "score": 145.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Spore",
         "Dig",
         "Stun Spore"
@@ -1071,19 +1167,19 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Spore",
-            "Dig"
+            "Dig",
+            "Rock Smash"
           ],
           "score": 138.6
         },
         {
           "moves": [
-            "Frustration",
+            "Return",
             "Spore",
             "Dig",
-            "Rock Smash"
+            "Poison Powder"
           ],
           "score": 138.6
         }
@@ -1113,7 +1209,7 @@
       "best_moveset": [
         "Thunder",
         "Bite",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -1122,16 +1218,16 @@
             "Thunder",
             "Bite",
             "Return",
-            "Growl"
+            "Shadow Ball"
           ],
-          "score": 145.2
+          "score": 136.2
         },
         {
           "moves": [
             "Thunder",
             "Bite",
-            "Frustration",
-            "Shadow Ball"
+            "Return",
+            "Rain Dance"
           ],
           "score": 136.2
         }
@@ -1160,7 +1256,7 @@
       "score": 143.2,
       "best_moveset": [
         "Dig",
-        "Frustration",
+        "Return",
         "Screech",
         "Rock Throw"
       ],
@@ -1168,16 +1264,16 @@
         {
           "moves": [
             "Dig",
-            "Frustration",
             "Return",
-            "Screech"
+            "Screech",
+            "Rock Smash"
           ],
           "score": 143.2
         },
         {
           "moves": [
             "Dig",
-            "Return",
+            "Strength",
             "Screech",
             "Rock Throw"
           ],
@@ -1200,55 +1296,7 @@
       },
       "variants_tested": 5,
       "first_route": "Violet City (trade Bellsprout) (gift)",
-      "tier": "A"
-    },
-    {
-      "species": "Exeggutor",
-      "evolved": "Exeggutor",
-      "score": 142.5,
-      "best_moveset": [
-        "Leech Seed",
-        "Frustration",
-        "Return",
-        "Confusion"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Reflect",
-            "Leech Seed",
-            "Frustration",
-            "Confusion"
-          ],
-          "score": 118.0
-        },
-        {
-          "moves": [
-            "Reflect",
-            "Leech Seed",
-            "Return",
-            "Confusion"
-          ],
-          "score": 118.0
-        }
-      ],
-      "per_boss_mon": {
-        "Magnemite_Lv30": {
-          "best_move": "Confusion",
-          "score": 59.0
-        },
-        "Magnemite #2_Lv30": {
-          "best_move": "Confusion",
-          "score": 59.0
-        },
-        "Steelix_Lv35": {
-          "best_move": "Confusion",
-          "score": 24.5
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29 (headbutt) (stone)",
-      "tier": "A"
+      "tier": "B"
     },
     {
       "species": "Abra",
@@ -1305,7 +1353,7 @@
       "best_moveset": [
         "Thunder",
         "Thunder Wave",
-        "Frustration",
+        "Return",
         "Rain Dance"
       ],
       "alt_movesets": [
@@ -1314,7 +1362,7 @@
             "Thunder",
             "Thunder Wave",
             "Thunder Shock",
-            "Frustration"
+            "Return"
           ],
           "score": 126.0
         },
@@ -1322,8 +1370,8 @@
           "moves": [
             "Thunder",
             "Thunder Wave",
-            "Thunder Shock",
-            "Return"
+            "Return",
+            "Flash"
           ],
           "score": 126.0
         }
@@ -1338,7 +1386,7 @@
           "score": 59.0
         },
         "Steelix_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 8.0
         }
       },
@@ -1353,18 +1401,18 @@
       "best_moveset": [
         "Thunder",
         "Light Screen",
-        "Frustration",
-        "Return"
+        "Return",
+        "Rain Dance"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Thunder",
             "Light Screen",
-            "Screech",
-            "Frustration"
+            "Return",
+            "Flash"
           ],
-          "score": 118.7
+          "score": 122.5
         },
         {
           "moves": [
@@ -1386,7 +1434,7 @@
           "score": 59.0
         },
         "Steelix_Lv35": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 4.5
         }
       },
@@ -1397,45 +1445,45 @@
     {
       "species": "Bellossom",
       "evolved": "Bellossom",
-      "score": 119.9,
+      "score": 121.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sleep Powder",
         "Stun Spore",
-        "Poison Powder"
+        "Absorb"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
-            "Stun Spore"
+            "Poison Powder",
+            "Absorb"
           ],
-          "score": 119.9
+          "score": 120.6
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
-            "Acid"
+            "Stun Spore",
+            "Poison Powder"
           ],
-          "score": 119.4
+          "score": 119.9
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 59.0
         },
         "Magnemite #2_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 59.0
         },
         "Steelix_Lv35": {
-          "best_move": "Frustration",
-          "score": 1.9
+          "best_move": "Absorb",
+          "score": 3.5
         }
       },
       "variants_tested": 5,
@@ -1447,7 +1495,7 @@
       "evolved": "Dunsparce",
       "score": 118.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Dig",
         "Thunder",
         "Screech"
@@ -1455,21 +1503,21 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Dig",
-            "Screech"
+            "Screech",
+            "Rock Smash"
           ],
           "score": 118.0
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Strength",
             "Dig",
-            "Thunder"
+            "Thunder",
+            "Screech"
           ],
-          "score": 91.3
+          "score": 118.0
         }
       ],
       "per_boss_mon": {
@@ -1495,7 +1543,7 @@
       "evolved": "Arbok",
       "score": 118.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Dig",
         "Screech",
         "Bite"
@@ -1503,21 +1551,21 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Dig",
-            "Screech"
+            "Strength",
+            "Screech",
+            "Bite"
           ],
           "score": 118.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Dig",
-            "Leer"
+            "Screech",
+            "Poison Sting"
           ],
-          "score": 117.9
+          "score": 118.0
         }
       ],
       "per_boss_mon": {
@@ -1543,7 +1591,7 @@
       "evolved": "Heracross",
       "score": 118.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Rock Smash",
         "Leer",
         "Attract"
@@ -1551,17 +1599,17 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Strength",
             "Rock Smash",
+            "Take Down",
             "Leer"
           ],
           "score": 118.0
         },
         {
           "moves": [
-            "Strength",
             "Rock Smash",
+            "Headbutt",
             "Take Down",
             "Leer"
           ],
@@ -1587,60 +1635,12 @@
       "tier": "B"
     },
     {
-      "species": "Chikorita",
-      "evolved": "Meganium",
-      "score": 113.2,
-      "best_moveset": [
-        "Frustration",
-        "Reflect",
-        "Razor Leaf",
-        "Poison Powder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Reflect",
-            "Razor Leaf"
-          ],
-          "score": 113.2
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Razor Leaf",
-            "Poison Powder"
-          ],
-          "score": 113.2
-        }
-      ],
-      "per_boss_mon": {
-        "Magnemite_Lv30": {
-          "best_move": "Frustration",
-          "score": 59.0
-        },
-        "Magnemite #2_Lv30": {
-          "best_move": "Frustration",
-          "score": 54.2
-        },
-        "Steelix_Lv35": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Starter",
-      "tier": "B"
-    },
-    {
       "species": "Tentacool",
       "evolved": "Tentacruel",
       "score": 110.6,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Blizzard",
         "Acid"
       ],
@@ -1648,9 +1648,9 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Blizzard"
+            "Blizzard",
+            "Rain Dance"
           ],
           "score": 110.6
         },
@@ -1659,7 +1659,7 @@
             "Surf",
             "Return",
             "Blizzard",
-            "Acid"
+            "Attract"
           ],
           "score": 110.6
         }
@@ -1687,7 +1687,7 @@
       "evolved": "Vileplume",
       "score": 106.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sleep Powder",
         "Stun Spore",
         "Poison Powder"
@@ -1695,30 +1695,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
+            "Stun Spore",
             "Acid"
           ],
           "score": 106.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
-            "Stun Spore"
+            "Poison Powder",
+            "Acid"
           ],
           "score": 106.2
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 59.0
         },
         "Magnemite #2_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 47.2
         },
         "Steelix_Lv35": {
@@ -1735,7 +1735,7 @@
       "evolved": "Granbull",
       "score": 106.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Fire Punch",
         "Dynamic Punch",
         "Shadow Ball"
@@ -1743,17 +1743,17 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Punch",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Charm"
           ],
           "score": 106.0
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Strength",
+            "Fire Punch",
             "Dynamic Punch",
             "Shadow Ball"
           ],
@@ -1783,7 +1783,7 @@
       "evolved": "Tauros",
       "score": 103.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Fire Blast",
         "Surf",
         "Rock Smash"
@@ -1791,19 +1791,19 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Blast",
-            "Surf"
+            "Surf",
+            "Scary Face"
           ],
           "score": 103.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Blast",
-            "Rock Smash"
+            "Rock Smash",
+            "Scary Face"
           ],
           "score": 103.5
         }
@@ -1822,7 +1822,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 38",
       "tier": "B"
     },
@@ -1832,7 +1832,7 @@
       "score": 102.3,
       "best_moveset": [
         "Low Kick",
-        "Frustration",
+        "Return",
         "Rock Slide",
         "Dig"
       ],
@@ -1840,18 +1840,18 @@
         {
           "moves": [
             "Low Kick",
-            "Return",
             "Rock Slide",
-            "Dig"
+            "Dig",
+            "Strength"
           ],
           "score": 102.3
         },
         {
           "moves": [
-            "Low Kick",
+            "Return",
             "Rock Slide",
             "Dig",
-            "Strength"
+            "Dynamic Punch"
           ],
           "score": 102.3
         }
@@ -1879,7 +1879,7 @@
       "evolved": "Victreebel",
       "score": 99.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sleep Powder",
         "Stun Spore",
         "Acid"
@@ -1887,30 +1887,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
-            "Acid"
+            "Acid",
+            "Vine Whip"
           ],
           "score": 99.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
-            "Vine Whip"
+            "Acid",
+            "Poison Powder"
           ],
           "score": 99.2
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 59.0
         },
         "Magnemite #2_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 40.2
         },
         "Steelix_Lv35": {
@@ -1928,7 +1928,7 @@
       "score": 88.8,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Ice Punch",
         "Dig"
       ],
@@ -1937,17 +1937,17 @@
           "moves": [
             "Surf",
             "Return",
-            "Ice Punch",
-            "Dig"
+            "Dig",
+            "Blizzard"
           ],
           "score": 88.8
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
-            "Dig",
-            "Blizzard"
+            "Return",
+            "Ice Punch",
+            "Dynamic Punch"
           ],
           "score": 88.8
         }
@@ -1975,27 +1975,27 @@
       "evolved": "Ariados",
       "score": 87.4,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Dig",
         "Scary Face",
-        "Flash"
+        "Attract"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Dig",
-            "Scary Face"
+            "Scary Face",
+            "Leech Life"
           ],
           "score": 87.4
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Dig",
-            "Flash"
+            "Scary Face",
+            "Poison Sting"
           ],
           "score": 87.4
         }
@@ -2023,7 +2023,7 @@
       "evolved": "Miltank",
       "score": 87.4,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Fire Punch",
         "Dynamic Punch",
         "Shadow Ball"
@@ -2031,19 +2031,19 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Punch",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Surf"
           ],
           "score": 87.4
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Punch",
-            "Shadow Ball"
+            "Shadow Ball",
+            "Surf"
           ],
           "score": 87.4
         }
@@ -2071,26 +2071,26 @@
       "evolved": "Sunflora",
       "score": 87.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Mega Drain",
         "Sunny Day",
-        "Flash"
+        "Attract"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Mega Drain",
-            "Sunny Day"
+            "Sunny Day",
+            "Flash"
           ],
           "score": 87.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Mega Drain",
+            "Attract",
             "Flash"
           ],
           "score": 87.1
@@ -2098,11 +2098,11 @@
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 59.0
         },
         "Magnemite #2_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 28.1
         },
         "Steelix_Lv35": {
@@ -2121,15 +2121,15 @@
       "best_moveset": [
         "Fire Blast",
         "Encore",
-        "Frustration",
-        "Return"
+        "Return",
+        "Shadow Ball"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Fire Blast",
             "Encore",
-            "Frustration",
+            "Headbutt",
             "Shadow Ball"
           ],
           "score": 85.5
@@ -2139,9 +2139,9 @@
             "Fire Blast",
             "Encore",
             "Return",
-            "Shadow Ball"
+            "Charm"
           ],
-          "score": 85.5
+          "score": 76.7
         }
       ],
       "per_boss_mon": {
@@ -2169,7 +2169,7 @@
       "best_moveset": [
         "Surf",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Growl"
       ],
       "alt_movesets": [
@@ -2177,8 +2177,8 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Frustration",
-            "Return"
+            "Return",
+            "Aurora Beam"
           ],
           "score": 84.8
         },
@@ -2186,8 +2186,8 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Frustration",
-            "Aurora Beam"
+            "Return",
+            "Rain Dance"
           ],
           "score": 84.8
         }
@@ -2216,7 +2216,7 @@
       "score": 80.6,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Dig",
         "Dynamic Punch"
       ],
@@ -2224,18 +2224,18 @@
         {
           "moves": [
             "Surf",
-            "Return",
             "Dig",
-            "Dynamic Punch"
+            "Dynamic Punch",
+            "Strength"
           ],
           "score": 80.6
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Dig"
+            "Dig",
+            "Ice Punch"
           ],
           "score": 80.6
         }
@@ -2263,7 +2263,7 @@
       "evolved": "Raticate",
       "score": 78.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Dig",
         "Shadow Ball",
         "Rock Smash"
@@ -2271,8 +2271,8 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Headbutt",
+            "Hyper Fang",
             "Dig",
             "Shadow Ball"
           ],
@@ -2280,9 +2280,9 @@
         },
         {
           "moves": [
-            "Headbutt",
             "Hyper Fang",
             "Dig",
+            "Swift",
             "Shadow Ball"
           ],
           "score": 78.1
@@ -2311,18 +2311,18 @@
       "evolved": "Stantler",
       "score": 77.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Hypnosis",
         "Mud-Slap",
-        "Sand Attack"
+        "Rain Dance"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Headbutt",
             "Hypnosis",
-            "Mud-Slap"
+            "Mud-Slap",
+            "Rain Dance"
           ],
           "score": 77.0
         },
@@ -2331,9 +2331,9 @@
             "Return",
             "Hypnosis",
             "Mud-Slap",
-            "Sand Attack"
+            "Leer"
           ],
-          "score": 77.0
+          "score": 75.0
         }
       ],
       "per_boss_mon": {
@@ -2359,7 +2359,7 @@
       "evolved": "Furret",
       "score": 76.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Fire Punch",
         "Dig",
         "Surf"
@@ -2367,19 +2367,19 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fire Punch",
-            "Dig"
+            "Dig",
+            "Dynamic Punch"
           ],
           "score": 76.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
+            "Fire Punch",
             "Dig",
-            "Surf"
+            "Shadow Ball"
           ],
           "score": 76.2
         }
@@ -2407,7 +2407,7 @@
       "evolved": "Jumpluff",
       "score": 73.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Leech Seed",
         "Sleep Powder",
         "Stun Spore"
@@ -2415,18 +2415,18 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Leech Seed",
-            "Sleep Powder"
+            "Sleep Powder",
+            "Mega Drain"
           ],
           "score": 73.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Leech Seed",
+            "Stun Spore",
             "Mega Drain"
           ],
           "score": 59.0
@@ -2434,11 +2434,11 @@
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 59.0
         },
         "Magnemite #2_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 14.1
         },
         "Steelix_Lv35": {
@@ -2451,11 +2451,59 @@
       "tier": "C"
     },
     {
+      "species": "Exeggcute",
+      "evolved": "Exeggcute",
+      "score": 71.8,
+      "best_moveset": [
+        "Leech Seed",
+        "Confusion",
+        "Hypnosis",
+        "Return"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Leech Seed",
+            "Reflect",
+            "Confusion",
+            "Hypnosis"
+          ],
+          "score": 59.0
+        },
+        {
+          "moves": [
+            "Leech Seed",
+            "Reflect",
+            "Confusion",
+            "Return"
+          ],
+          "score": 59.0
+        }
+      ],
+      "per_boss_mon": {
+        "Magnemite_Lv30": {
+          "best_move": "Confusion",
+          "score": 59.0
+        },
+        "Magnemite #2_Lv30": {
+          "best_move": "Confusion",
+          "score": 12.8
+        },
+        "Steelix_Lv35": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 29 (headbutt)",
+      "tier": "C"
+    },
+    {
       "species": "Oddish",
       "evolved": "Gloom",
       "score": 69.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sleep Powder",
         "Stun Spore",
         "Poison Powder"
@@ -2463,30 +2511,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
+            "Stun Spore",
             "Acid"
           ],
           "score": 69.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
-            "Stun Spore"
+            "Poison Powder",
+            "Acid"
           ],
           "score": 69.0
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 59.0
         },
         "Magnemite #2_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 10.0
         },
         "Steelix_Lv35": {
@@ -2503,7 +2551,7 @@
       "evolved": "Shuckle",
       "score": 67.7,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Dig",
         "Encore",
         "Rock Smash"
@@ -2511,18 +2559,18 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Dig",
-            "Encore"
+            "Encore",
+            "Strength",
+            "Rock Smash"
           ],
           "score": 67.7
         },
         {
           "moves": [
-            "Return",
             "Dig",
             "Encore",
+            "Headbutt",
             "Rock Smash"
           ],
           "score": 67.7
@@ -2547,59 +2595,11 @@
       "tier": "C"
     },
     {
-      "species": "Jigglypuff",
-      "evolved": "Jigglypuff",
-      "score": 64.6,
-      "best_moveset": [
-        "Fire Blast",
-        "Frustration",
-        "Dynamic Punch",
-        "Sing"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Fire Blast",
-            "Frustration",
-            "Dynamic Punch",
-            "Ice Punch"
-          ],
-          "score": 59.3
-        },
-        {
-          "moves": [
-            "Fire Blast",
-            "Fire Punch",
-            "Frustration",
-            "Return"
-          ],
-          "score": 59.3
-        }
-      ],
-      "per_boss_mon": {
-        "Magnemite_Lv30": {
-          "best_move": "Fire Blast",
-          "score": 59.0
-        },
-        "Magnemite #2_Lv30": {
-          "best_move": "Fire Blast",
-          "score": 5.6
-        },
-        "Steelix_Lv35": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 34",
-      "tier": "C"
-    },
-    {
       "species": "Bellsprout",
       "evolved": "Weepinbell",
       "score": 64.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Sleep Powder",
         "Stun Spore",
         "Acid"
@@ -2607,30 +2607,30 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
-            "Acid"
+            "Acid",
+            "Vine Whip"
           ],
           "score": 64.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Sleep Powder",
-            "Vine Whip"
+            "Acid",
+            "Poison Powder"
           ],
           "score": 64.5
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 59.0
         },
         "Magnemite #2_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 5.5
         },
         "Steelix_Lv35": {
@@ -2648,26 +2648,26 @@
       "score": 63.9,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Blizzard",
-        "Tail Whip"
+        "Rain Dance"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Blizzard"
+            "Blizzard",
+            "Tail Whip"
           ],
           "score": 63.9
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Tail Whip"
+            "Blizzard",
+            "Attract"
           ],
           "score": 63.9
         }
@@ -2691,43 +2691,43 @@
       "tier": "C"
     },
     {
-      "species": "Aipom",
-      "evolved": "Aipom",
-      "score": 59.0,
+      "species": "Jigglypuff",
+      "evolved": "Jigglypuff",
+      "score": 59.3,
       "best_moveset": [
-        "Frustration",
-        "Tail Whip",
+        "Fire Blast",
+        "Return",
         "Dynamic Punch",
-        "Shadow Ball"
+        "Ice Punch"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
+            "Fire Blast",
             "Fire Punch",
-            "Dynamic Punch",
-            "Shadow Ball"
+            "Return",
+            "Dynamic Punch"
           ],
-          "score": 52.9
+          "score": 59.3
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Fire Blast",
             "Fire Punch",
-            "Dynamic Punch"
+            "Return",
+            "Ice Punch"
           ],
-          "score": 52.9
+          "score": 59.3
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Dynamic Punch",
+          "best_move": "Fire Blast",
           "score": 59.0
         },
         "Magnemite #2_Lv30": {
-          "best_move": "",
-          "score": 0.0
+          "best_move": "Fire Blast",
+          "score": 0.3
         },
         "Steelix_Lv35": {
           "best_move": "",
@@ -2735,55 +2735,7 @@
         }
       },
       "variants_tested": 6,
-      "first_route": "Route 33 (headbutt)",
-      "tier": "C"
-    },
-    {
-      "species": "Exeggcute",
-      "evolved": "Exeggcute",
-      "score": 59.0,
-      "best_moveset": [
-        "Reflect",
-        "Leech Seed",
-        "Confusion",
-        "Hypnosis"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Reflect",
-            "Leech Seed",
-            "Confusion",
-            "Frustration"
-          ],
-          "score": 59.0
-        },
-        {
-          "moves": [
-            "Reflect",
-            "Leech Seed",
-            "Confusion",
-            "Return"
-          ],
-          "score": 59.0
-        }
-      ],
-      "per_boss_mon": {
-        "Magnemite_Lv30": {
-          "best_move": "Confusion",
-          "score": 59.0
-        },
-        "Magnemite #2_Lv30": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Steelix_Lv35": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 29 (headbutt)",
+      "first_route": "Route 34",
       "tier": "C"
     },
     {
@@ -2791,7 +2743,7 @@
       "evolved": "Persian",
       "score": 59.0,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Thunder",
         "Screech"
@@ -2799,26 +2751,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Screech"
+            "Screech",
+            "Bite"
           ],
           "score": 59.0
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Thunder",
-            "Screech"
+            "Shadow Ball",
+            "Screech",
+            "Feint Attack"
           ],
           "score": 59.0
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 59.0
         },
         "Magnemite #2_Lv30": {
@@ -2835,13 +2787,61 @@
       "tier": "C"
     },
     {
+      "species": "Ledyba",
+      "evolved": "Ledian",
+      "score": 57.5,
+      "best_moveset": [
+        "Light Screen",
+        "Ice Punch",
+        "Thunder Punch",
+        "Dig"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Light Screen",
+            "Reflect",
+            "Ice Punch",
+            "Thunder Punch"
+          ],
+          "score": 31.4
+        },
+        {
+          "moves": [
+            "Light Screen",
+            "Ice Punch",
+            "Thunder Punch",
+            "Return"
+          ],
+          "score": 31.4
+        }
+      ],
+      "per_boss_mon": {
+        "Magnemite_Lv30": {
+          "best_move": "Dig",
+          "score": 57.5
+        },
+        "Magnemite #2_Lv30": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Steelix_Lv35": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 30",
+      "tier": "C"
+    },
+    {
       "species": "Magikarp",
       "evolved": "Gyarados",
       "score": 55.2,
       "best_moveset": [
         "Fire Blast",
         "Surf",
-        "Frustration",
+        "Return",
         "Rock Smash"
       ],
       "alt_movesets": [
@@ -2849,8 +2849,8 @@
           "moves": [
             "Fire Blast",
             "Surf",
-            "Frustration",
-            "Return"
+            "Return",
+            "Leer"
           ],
           "score": 55.2
         },
@@ -2859,7 +2859,7 @@
             "Fire Blast",
             "Surf",
             "Return",
-            "Rock Smash"
+            "Rain Dance"
           ],
           "score": 55.2
         }
@@ -2888,7 +2888,7 @@
       "score": 54.5,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Rock Smash",
         "Rain Dance"
       ],
@@ -2896,18 +2896,18 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Rock Smash"
+            "Rock Smash",
+            "Mud-Slap"
           ],
           "score": 54.5
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Rain Dance"
+            "Rain Dance",
+            "Mud-Slap"
           ],
           "score": 54.5
         }
@@ -2937,7 +2937,7 @@
       "best_moveset": [
         "Surf",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Rain Dance"
       ],
       "alt_movesets": [
@@ -2946,7 +2946,7 @@
             "Surf",
             "Blizzard",
             "Return",
-            "Rain Dance"
+            "Attract"
           ],
           "score": 54.4
         },
@@ -2954,8 +2954,8 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Frustration",
-            "Attract"
+            "Return",
+            "Supersonic"
           ],
           "score": 54.4
         }
@@ -2979,39 +2979,135 @@
       "tier": "C"
     },
     {
-      "species": "Nidoran M",
-      "evolved": "Nidorino",
-      "score": 44.2,
+      "species": "Aipom",
+      "evolved": "Aipom",
+      "score": 52.9,
       "best_moveset": [
-        "Frustration",
         "Return",
-        "Double Kick",
-        "Mud-Slap"
+        "Fire Punch",
+        "Dynamic Punch",
+        "Shadow Ball"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Double Kick",
-            "Blizzard",
-            "Thunder"
+            "Strength",
+            "Fire Punch",
+            "Dynamic Punch",
+            "Shadow Ball"
           ],
-          "score": 33.0
+          "score": 52.9
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
-            "Double Kick",
-            "Blizzard"
+            "Fire Punch",
+            "Headbutt",
+            "Dynamic Punch",
+            "Shadow Ball"
           ],
-          "score": 33.0
+          "score": 52.9
+        }
+      ],
+      "per_boss_mon": {
+        "Magnemite_Lv30": {
+          "best_move": "Fire Punch",
+          "score": 52.9
+        },
+        "Magnemite #2_Lv30": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Steelix_Lv35": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 33 (headbutt)",
+      "tier": "C"
+    },
+    {
+      "species": "Krabby",
+      "evolved": "Kingler",
+      "score": 51.5,
+      "best_moveset": [
+        "Return",
+        "Surf",
+        "Mud-Slap",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Surf",
+            "Rock Smash",
+            "Mud-Slap"
+          ],
+          "score": 34.3
+        },
+        {
+          "moves": [
+            "Return",
+            "Surf",
+            "Mud-Slap",
+            "Rain Dance"
+          ],
+          "score": 34.3
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
           "best_move": "Mud-Slap",
+          "score": 51.5
+        },
+        "Magnemite #2_Lv30": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Steelix_Lv35": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Cherrygrove City (old_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Nidoran M",
+      "evolved": "Nidorino",
+      "score": 49.5,
+      "best_moveset": [
+        "Return",
+        "Double Kick",
+        "Blizzard",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Double Kick",
+            "Thunder",
+            "Leer"
+          ],
+          "score": 49.5
+        },
+        {
+          "moves": [
+            "Return",
+            "Double Kick",
+            "Blizzard",
+            "Mud-Slap"
+          ],
           "score": 44.2
+        }
+      ],
+      "per_boss_mon": {
+        "Magnemite_Lv30": {
+          "best_move": "Double Kick",
+          "score": 49.5
         },
         "Magnemite #2_Lv30": {
           "best_move": "",
@@ -3027,13 +3123,109 @@
       "tier": "C"
     },
     {
+      "species": "Nidoran F",
+      "evolved": "Nidorina",
+      "score": 47.8,
+      "best_moveset": [
+        "Return",
+        "Double Kick",
+        "Blizzard",
+        "Mud-Slap"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Double Kick",
+            "Thunder",
+            "Mud-Slap"
+          ],
+          "score": 47.8
+        },
+        {
+          "moves": [
+            "Return",
+            "Double Kick",
+            "Blizzard",
+            "Thunder"
+          ],
+          "score": 32.4
+        }
+      ],
+      "per_boss_mon": {
+        "Magnemite_Lv30": {
+          "best_move": "Mud-Slap",
+          "score": 47.8
+        },
+        "Magnemite #2_Lv30": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Steelix_Lv35": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "National Park",
+      "tier": "C"
+    },
+    {
+      "species": "Spearow",
+      "evolved": "Fearow",
+      "score": 46.2,
+      "best_moveset": [
+        "Return",
+        "Fly",
+        "Mud-Slap",
+        "Leer"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Return",
+            "Fly",
+            "Mud-Slap",
+            "Growl"
+          ],
+          "score": 30.8
+        },
+        {
+          "moves": [
+            "Return",
+            "Fly",
+            "Mud-Slap",
+            "Attract"
+          ],
+          "score": 30.8
+        }
+      ],
+      "per_boss_mon": {
+        "Magnemite_Lv30": {
+          "best_move": "Mud-Slap",
+          "score": 46.2
+        },
+        "Magnemite #2_Lv30": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Steelix_Lv35": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 46",
+      "tier": "C"
+    },
+    {
       "species": "Horsea",
       "evolved": "Seadra",
       "score": 43.7,
       "best_moveset": [
         "Surf",
         "Blizzard",
-        "Frustration",
+        "Return",
         "Twister"
       ],
       "alt_movesets": [
@@ -3042,7 +3234,7 @@
             "Surf",
             "Blizzard",
             "Return",
-            "Twister"
+            "Leer"
           ],
           "score": 43.7
         },
@@ -3050,7 +3242,7 @@
           "moves": [
             "Surf",
             "Blizzard",
-            "Frustration",
+            "Return",
             "Rain Dance"
           ],
           "score": 43.7
@@ -3079,7 +3271,7 @@
       "evolved": "Eevee",
       "score": 41.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Shadow Ball",
         "Bite",
         "Mud-Slap"
@@ -3087,19 +3279,19 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Shadow Ball",
-            "Mud-Slap"
+            "Mud-Slap",
+            "Growl"
           ],
           "score": 41.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Bite",
-            "Mud-Slap"
+            "Mud-Slap",
+            "Growl"
           ],
           "score": 41.5
         }
@@ -3118,7 +3310,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Goldenrod City (Bill's house, after meeting Bill in Ecruteak) (gift)",
       "tier": "C"
     },
@@ -3127,7 +3319,7 @@
       "evolved": "Golbat",
       "score": 40.6,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Screech",
         "Bite"
@@ -3135,10 +3327,10 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
-            "Screech"
+            "Screech",
+            "Confuse Ray"
           ],
           "score": 40.6
         },
@@ -3147,14 +3339,14 @@
             "Return",
             "Wing Attack",
             "Screech",
-            "Bite"
+            "Leech Life"
           ],
           "score": 40.6
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 40.6
         },
         "Magnemite #2_Lv30": {
@@ -3168,41 +3360,41 @@
       },
       "variants_tested": 5,
       "first_route": "Route 30",
-      "tier": "C"
+      "tier": "F"
     },
     {
       "species": "Weedle",
       "evolved": "Beedrill",
       "score": 40.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Twineedle",
-        "Focus Energy",
-        "Attract"
+        "Attract",
+        "Focus Energy"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Twineedle",
-            "Focus Energy"
+            "Attract",
+            "Poison Sting"
           ],
           "score": 40.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Twineedle",
-            "Attract"
+            "Focus Energy",
+            "Poison Sting"
           ],
           "score": 40.1
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 40.1
         },
         "Magnemite #2_Lv30": {
@@ -3216,62 +3408,14 @@
       },
       "variants_tested": 5,
       "first_route": "Route 30",
-      "tier": "C"
-    },
-    {
-      "species": "Spearow",
-      "evolved": "Fearow",
-      "score": 38.1,
-      "best_moveset": [
-        "Frustration",
-        "Return",
-        "Fly",
-        "Leer"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Fly",
-            "Mud-Slap",
-            "Growl"
-          ],
-          "score": 30.8
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Fly",
-            "Mud-Slap"
-          ],
-          "score": 30.8
-        }
-      ],
-      "per_boss_mon": {
-        "Magnemite_Lv30": {
-          "best_move": "Frustration",
-          "score": 38.1
-        },
-        "Magnemite #2_Lv30": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Steelix_Lv35": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 46",
-      "tier": "C"
+      "tier": "F"
     },
     {
       "species": "Pineco",
       "evolved": "Forretress",
       "score": 37.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Rock Smash",
         "Attract",
         "Rollout"
@@ -3279,26 +3423,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Strength",
             "Rock Smash",
+            "Take Down",
             "Attract"
           ],
-          "score": 37.2
+          "score": 33.5
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
+            "Headbutt",
             "Rock Smash",
-            "Rollout"
+            "Take Down",
+            "Attract"
           ],
-          "score": 37.2
+          "score": 33.5
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 37.2
         },
         "Magnemite #2_Lv30": {
@@ -3312,7 +3456,7 @@
       },
       "variants_tested": 5,
       "first_route": "Route 29 (headbutt)",
-      "tier": "C"
+      "tier": "F"
     },
     {
       "species": "Slowpoke",
@@ -3321,7 +3465,7 @@
       "best_moveset": [
         "Fire Blast",
         "Surf",
-        "Frustration",
+        "Return",
         "Dig"
       ],
       "alt_movesets": [
@@ -3330,7 +3474,7 @@
             "Fire Blast",
             "Surf",
             "Return",
-            "Dig"
+            "Shadow Ball"
           ],
           "score": 35.5
         },
@@ -3338,8 +3482,8 @@
           "moves": [
             "Fire Blast",
             "Surf",
-            "Frustration",
-            "Shadow Ball"
+            "Dig",
+            "Strength"
           ],
           "score": 35.5
         }
@@ -3363,59 +3507,11 @@
       "tier": "F"
     },
     {
-      "species": "Krabby",
-      "evolved": "Kingler",
-      "score": 34.3,
-      "best_moveset": [
-        "Frustration",
-        "Surf",
-        "Rock Smash",
-        "Mud-Slap"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Surf",
-            "Mud-Slap"
-          ],
-          "score": 34.3
-        },
-        {
-          "moves": [
-            "Return",
-            "Surf",
-            "Rock Smash",
-            "Mud-Slap"
-          ],
-          "score": 34.3
-        }
-      ],
-      "per_boss_mon": {
-        "Magnemite_Lv30": {
-          "best_move": "Mud-Slap",
-          "score": 34.3
-        },
-        "Magnemite #2_Lv30": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Steelix_Lv35": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Cherrygrove City (old_rod)",
-      "tier": "F"
-    },
-    {
       "species": "Venonat",
       "evolved": "Venomoth",
       "score": 33.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Psybeam",
         "Stun Spore",
         "Poison Powder"
@@ -3423,26 +3519,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Psybeam",
-            "Stun Spore"
+            "Stun Spore",
+            "Gust"
           ],
           "score": 33.1
         },
         {
           "moves": [
-            "Frustration",
             "Return",
-            "Psybeam",
-            "Poison Powder"
+            "Stun Spore",
+            "Poison Powder",
+            "Confusion"
           ],
           "score": 33.1
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 33.1
         },
         "Magnemite #2_Lv30": {
@@ -3474,7 +3570,7 @@
             "Thunder",
             "Hypnosis",
             "Shadow Ball",
-            "Frustration"
+            "Return"
           ],
           "score": 33.0
         },
@@ -3482,7 +3578,7 @@
           "moves": [
             "Thunder",
             "Hypnosis",
-            "Shadow Ball",
+            "Confuse Ray",
             "Return"
           ],
           "score": 33.0
@@ -3507,54 +3603,6 @@
       "tier": "F"
     },
     {
-      "species": "Nidoran F",
-      "evolved": "Nidorina",
-      "score": 32.4,
-      "best_moveset": [
-        "Frustration",
-        "Double Kick",
-        "Blizzard",
-        "Thunder"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Double Kick",
-            "Blizzard"
-          ],
-          "score": 32.4
-        },
-        {
-          "moves": [
-            "Frustration",
-            "Return",
-            "Double Kick",
-            "Thunder"
-          ],
-          "score": 32.4
-        }
-      ],
-      "per_boss_mon": {
-        "Magnemite_Lv30": {
-          "best_move": "Double Kick",
-          "score": 32.4
-        },
-        "Magnemite #2_Lv30": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Steelix_Lv35": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "National Park",
-      "tier": "F"
-    },
-    {
       "species": "Staryu",
       "evolved": "Staryu",
       "score": 32.0,
@@ -3562,7 +3610,7 @@
         "Surf",
         "Blizzard",
         "Thunder",
-        "Frustration"
+        "Return"
       ],
       "alt_movesets": [
         {
@@ -3570,7 +3618,7 @@
             "Surf",
             "Blizzard",
             "Thunder",
-            "Return"
+            "Rain Dance"
           ],
           "score": 32.0
         },
@@ -3579,7 +3627,7 @@
             "Surf",
             "Blizzard",
             "Thunder",
-            "Rain Dance"
+            "Attract"
           ],
           "score": 32.0
         }
@@ -3603,60 +3651,12 @@
       "tier": "F"
     },
     {
-      "species": "Ledyba",
-      "evolved": "Ledian",
-      "score": 31.4,
-      "best_moveset": [
-        "Reflect",
-        "Light Screen",
-        "Ice Punch",
-        "Thunder Punch"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Light Screen",
-            "Ice Punch",
-            "Thunder Punch",
-            "Frustration"
-          ],
-          "score": 31.4
-        },
-        {
-          "moves": [
-            "Light Screen",
-            "Ice Punch",
-            "Thunder Punch",
-            "Return"
-          ],
-          "score": 31.4
-        }
-      ],
-      "per_boss_mon": {
-        "Magnemite_Lv30": {
-          "best_move": "Ice Punch",
-          "score": 31.4
-        },
-        "Magnemite #2_Lv30": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Steelix_Lv35": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 30",
-      "tier": "F"
-    },
-    {
       "species": "Poliwag",
       "evolved": "Poliwhirl",
       "score": 30.0,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Hypnosis",
         "Ice Punch"
       ],
@@ -3664,18 +3664,18 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Hypnosis"
+            "Hypnosis",
+            "Blizzard"
           ],
           "score": 30.0
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Ice Punch"
+            "Hypnosis",
+            "Rock Smash"
           ],
           "score": 30.0
         }
@@ -3703,7 +3703,7 @@
       "evolved": "Noctowl",
       "score": 29.5,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Reflect",
         "Hypnosis",
         "Confusion"
@@ -3711,26 +3711,26 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Reflect",
-            "Confusion"
+            "Confusion",
+            "Fly"
           ],
           "score": 29.5
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Reflect",
-            "Hypnosis"
+            "Hypnosis",
+            "Fly"
           ],
           "score": 29.5
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 29.5
         },
         "Magnemite #2_Lv30": {
@@ -3752,7 +3752,7 @@
       "score": 26.3,
       "best_moveset": [
         "Future Sight",
-        "Frustration",
+        "Return",
         "Fly",
         "Leer"
       ],
@@ -3760,18 +3760,18 @@
         {
           "moves": [
             "Future Sight",
-            "Frustration",
             "Return",
-            "Fly"
+            "Fly",
+            "Attract"
           ],
           "score": 26.3
         },
         {
           "moves": [
             "Future Sight",
-            "Frustration",
             "Return",
-            "Peck"
+            "Fly",
+            "Flash"
           ],
           "score": 26.3
         }
@@ -3799,7 +3799,7 @@
       "evolved": "Pidgeotto",
       "score": 18.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Wing Attack",
         "Mud-Slap",
         "Sand Attack"
@@ -3807,19 +3807,19 @@
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Wing Attack",
+            "Fly",
             "Mud-Slap"
           ],
           "score": 18.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Fly",
-            "Mud-Slap"
+            "Mud-Slap",
+            "Sand Attack"
           ],
           "score": 18.2
         }
@@ -3858,7 +3858,7 @@
             "Sleep Powder",
             "Psybeam",
             "Stun Spore",
-            "Frustration"
+            "Return"
           ],
           "score": 15.2
         },
@@ -3866,7 +3866,7 @@
           "moves": [
             "Sleep Powder",
             "Psybeam",
-            "Stun Spore",
+            "Poison Powder",
             "Return"
           ],
           "score": 15.2
@@ -3896,7 +3896,7 @@
       "score": 11.3,
       "best_moveset": [
         "Surf",
-        "Frustration",
+        "Return",
         "Blizzard",
         "Leer"
       ],
@@ -3904,18 +3904,18 @@
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Blizzard"
+            "Blizzard",
+            "Rain Dance"
           ],
           "score": 11.3
         },
         {
           "moves": [
             "Surf",
-            "Frustration",
             "Return",
-            "Aurora Beam"
+            "Aurora Beam",
+            "Leer"
           ],
           "score": 11.3
         }
@@ -3943,26 +3943,26 @@
       "evolved": "Sunkern",
       "score": 11.2,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Mega Drain",
         "Sunny Day",
-        "Flash"
+        "Attract"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
             "Return",
             "Mega Drain",
-            "Sunny Day"
+            "Sunny Day",
+            "Flash"
           ],
           "score": 11.2
         },
         {
           "moves": [
-            "Frustration",
             "Return",
             "Mega Drain",
+            "Attract",
             "Flash"
           ],
           "score": 11.2
@@ -3970,7 +3970,7 @@
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 11.2
         },
         "Magnemite #2_Lv30": {
@@ -4018,34 +4018,34 @@
       "evolved": "Yanma",
       "score": 10.1,
       "best_moveset": [
-        "Frustration",
+        "Return",
         "Double Team",
-        "Flash",
-        "Attract"
+        "Attract",
+        "Flash"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Double Team",
-            "Flash"
+            "Attract",
+            "Quick Attack",
+            "Snore"
           ],
-          "score": 10.1
+          "score": 3.9
         },
         {
           "moves": [
-            "Frustration",
-            "Return",
             "Double Team",
-            "Attract"
+            "Flash",
+            "Quick Attack",
+            "Snore"
           ],
-          "score": 10.1
+          "score": 3.9
         }
       ],
       "per_boss_mon": {
         "Magnemite_Lv30": {
-          "best_move": "Frustration",
+          "best_move": "Return",
           "score": 10.1
         },
         "Magnemite #2_Lv30": {
@@ -4263,7 +4263,7 @@
         "Red": 11.0
       }
     },
-    "Golem": {
+    "Geodude": {
       "total": 263.0,
       "bosses": {
         "Executive Petrel - Rocket Hideout": 10.5,
@@ -4293,7 +4293,7 @@
         "Red": 12.0
       }
     },
-    "Geodude": {
+    "Golem": {
       "total": 263.0,
       "bosses": {
         "Executive Petrel - Rocket Hideout": 10.5,
@@ -4593,7 +4593,7 @@
         "Red": 6.0
       }
     },
-    "Nidoqueen": {
+    "Nidoking": {
       "total": 165.5,
       "bosses": {
         "Executive Petrel - Rocket Hideout": 4.0,
@@ -4623,7 +4623,7 @@
         "Red": 6.0
       }
     },
-    "Nidoking": {
+    "Nidoqueen": {
       "total": 165.5,
       "bosses": {
         "Executive Petrel - Rocket Hideout": 4.0,
@@ -4713,7 +4713,7 @@
         "Red": 4.0
       }
     },
-    "Tentacruel": {
+    "Tentacool": {
       "total": 126.0,
       "bosses": {
         "Executive Petrel - Rocket Hideout": 2.0,
@@ -4743,7 +4743,7 @@
         "Red": 1.0
       }
     },
-    "Tentacool": {
+    "Tentacruel": {
       "total": 126.0,
       "bosses": {
         "Executive Petrel - Rocket Hideout": 2.0,
@@ -4893,36 +4893,6 @@
         "Red": 4.0
       }
     },
-    "Sandshrew": {
-      "total": 87.5,
-      "bosses": {
-        "Executive Petrel - Rocket Hideout": 3.0,
-        "Executive Ariana & Grunt": 0.0,
-        "Pryce": -9.0,
-        "Silver - Goldenrod tunnel": 3.0,
-        "Executive Petrel - Goldenrod Radio Tower": 26.0,
-        "Executive Proton": -1.5,
-        "Executive Ariana": 1.5,
-        "Executive Archer": 11.5,
-        "Clair": -3.0,
-        "Silver - Victory road": 16.0,
-        "Will": -12.0,
-        "Koga": 4.5,
-        "Bruno": 4.0,
-        "Karen": 5.5,
-        "Lance": -14.0,
-        "Lt. Surge": 33.0,
-        "Sabrina": 0.0,
-        "Erika": -13.0,
-        "Misty": -11.0,
-        "Janine": 9.5,
-        "Brock": 18.0,
-        "Silver - Mt Moon": 4.0,
-        "Blaine": 11.5,
-        "Blue": -4.0,
-        "Red": 4.0
-      }
-    },
     "Phanpy": {
       "total": 87.5,
       "bosses": {
@@ -4953,34 +4923,34 @@
         "Red": 4.0
       }
     },
-    "Voltorb": {
-      "total": 87.0,
+    "Sandshrew": {
+      "total": 87.5,
       "bosses": {
-        "Executive Petrel - Rocket Hideout": 4.0,
-        "Executive Ariana & Grunt": 5.0,
-        "Pryce": 0.0,
-        "Silver - Goldenrod tunnel": 8.0,
-        "Executive Petrel - Goldenrod Radio Tower": 0.0,
-        "Executive Proton": 6.0,
-        "Executive Ariana": 4.5,
-        "Executive Archer": 0.0,
+        "Executive Petrel - Rocket Hideout": 3.0,
+        "Executive Ariana & Grunt": 0.0,
+        "Pryce": -9.0,
+        "Silver - Goldenrod tunnel": 3.0,
+        "Executive Petrel - Goldenrod Radio Tower": 26.0,
+        "Executive Proton": -1.5,
+        "Executive Ariana": 1.5,
+        "Executive Archer": 11.5,
         "Clair": -3.0,
-        "Silver - Victory road": 10.0,
-        "Will": 12.0,
-        "Koga": 7.0,
-        "Bruno": -4.0,
-        "Karen": 3.0,
-        "Lance": 15.5,
-        "Lt. Surge": 1.0,
+        "Silver - Victory road": 16.0,
+        "Will": -12.0,
+        "Koga": 4.5,
+        "Bruno": 4.0,
+        "Karen": 5.5,
+        "Lance": -14.0,
+        "Lt. Surge": 33.0,
         "Sabrina": 0.0,
-        "Erika": -3.0,
-        "Misty": 6.5,
-        "Janine": 4.0,
-        "Brock": -8.0,
-        "Silver - Mt Moon": 8.0,
-        "Blaine": 0.0,
-        "Blue": 4.5,
-        "Red": 6.0
+        "Erika": -13.0,
+        "Misty": -11.0,
+        "Janine": 9.5,
+        "Brock": 18.0,
+        "Silver - Mt Moon": 4.0,
+        "Blaine": 11.5,
+        "Blue": -4.0,
+        "Red": 4.0
       }
     },
     "Jolteon": {
@@ -5013,33 +4983,33 @@
         "Red": 6.0
       }
     },
-    "Gengar": {
-      "total": 78.5,
+    "Voltorb": {
+      "total": 87.0,
       "bosses": {
-        "Executive Petrel - Rocket Hideout": 6.5,
-        "Executive Ariana & Grunt": 0.0,
-        "Pryce": -3.0,
-        "Silver - Goldenrod tunnel": 5.0,
-        "Executive Petrel - Goldenrod Radio Tower": 6.5,
-        "Executive Proton": 1.5,
-        "Executive Ariana": 1.5,
-        "Executive Archer": -4.0,
-        "Clair": 0.0,
-        "Silver - Victory road": 5.0,
-        "Will": 6.5,
-        "Koga": 6.5,
-        "Bruno": 11.5,
-        "Karen": -3.0,
-        "Lance": 0.0,
-        "Lt. Surge": -1.0,
-        "Sabrina": 3.5,
-        "Erika": 17.0,
-        "Misty": -0.5,
-        "Janine": 8.0,
-        "Brock": -7.0,
-        "Silver - Mt Moon": 7.0,
+        "Executive Petrel - Rocket Hideout": 4.0,
+        "Executive Ariana & Grunt": 5.0,
+        "Pryce": 0.0,
+        "Silver - Goldenrod tunnel": 8.0,
+        "Executive Petrel - Goldenrod Radio Tower": 0.0,
+        "Executive Proton": 6.0,
+        "Executive Ariana": 4.5,
+        "Executive Archer": 0.0,
+        "Clair": -3.0,
+        "Silver - Victory road": 10.0,
+        "Will": 12.0,
+        "Koga": 7.0,
+        "Bruno": -4.0,
+        "Karen": 3.0,
+        "Lance": 15.5,
+        "Lt. Surge": 1.0,
+        "Sabrina": 0.0,
+        "Erika": -3.0,
+        "Misty": 6.5,
+        "Janine": 4.0,
+        "Brock": -8.0,
+        "Silver - Mt Moon": 8.0,
         "Blaine": 0.0,
-        "Blue": 5.0,
+        "Blue": 4.5,
         "Red": 6.0
       }
     },
@@ -5073,7 +5043,37 @@
         "Red": 6.0
       }
     },
-    "Pidgey": {
+    "Gengar": {
+      "total": 78.5,
+      "bosses": {
+        "Executive Petrel - Rocket Hideout": 6.5,
+        "Executive Ariana & Grunt": 0.0,
+        "Pryce": -3.0,
+        "Silver - Goldenrod tunnel": 5.0,
+        "Executive Petrel - Goldenrod Radio Tower": 6.5,
+        "Executive Proton": 1.5,
+        "Executive Ariana": 1.5,
+        "Executive Archer": -4.0,
+        "Clair": 0.0,
+        "Silver - Victory road": 5.0,
+        "Will": 6.5,
+        "Koga": 6.5,
+        "Bruno": 11.5,
+        "Karen": -3.0,
+        "Lance": 0.0,
+        "Lt. Surge": -1.0,
+        "Sabrina": 3.5,
+        "Erika": 17.0,
+        "Misty": -0.5,
+        "Janine": 8.0,
+        "Brock": -7.0,
+        "Silver - Mt Moon": 7.0,
+        "Blaine": 0.0,
+        "Blue": 5.0,
+        "Red": 6.0
+      }
+    },
+    "Hoothoot": {
       "total": 60.0,
       "bosses": {
         "Executive Petrel - Rocket Hideout": 0.0,

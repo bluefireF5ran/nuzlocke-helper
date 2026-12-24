@@ -195,6 +195,70 @@
       "tier": "S"
     },
     {
+      "species": "Gulpin",
+      "evolved": "Swalot",
+      "score": 362.5,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Ice Beam",
+        "Shock Wave",
+        "Giga Drain"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Ice Beam",
+            "Shock Wave",
+            "Encore"
+          ],
+          "score": 357.7
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Ice Beam",
+            "Encore",
+            "Spit Up"
+          ],
+          "score": 357.7
+        }
+      ],
+      "per_boss_mon": {
+        "Tropius_Lv31": {
+          "best_move": "Ice Beam",
+          "score": 107.0
+        },
+        "Slugma_Lv32": {
+          "best_move": "Sludge Bomb",
+          "score": 73.0
+        },
+        "Pelipper_Lv32": {
+          "best_move": "Ice Beam",
+          "score": 86.0
+        },
+        "Grovyle_Lv34": {
+          "best_move": "Sludge Bomb",
+          "score": 86.0
+        },
+        "Ludicolo_Lv32": {
+          "best_move": "Sludge Bomb",
+          "score": 98.0
+        },
+        "Marshtomp_Lv34": {
+          "best_move": "Giga Drain",
+          "score": 74.5
+        },
+        "Combusken_Lv34": {
+          "best_move": "Sludge Bomb",
+          "score": 92.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Route 110",
+      "tier": "S"
+    },
+    {
       "species": "Torkoal",
       "evolved": "Torkoal",
       "score": 361.9,
@@ -256,70 +320,6 @@
       },
       "variants_tested": 5,
       "first_route": "Fiery Path",
-      "tier": "S"
-    },
-    {
-      "species": "Gulpin",
-      "evolved": "Swalot",
-      "score": 361.1,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Ice Beam",
-        "Shock Wave",
-        "Solar Beam"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Ice Beam",
-            "Shock Wave",
-            "Encore"
-          ],
-          "score": 357.7
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Ice Beam",
-            "Encore",
-            "Spit Up"
-          ],
-          "score": 357.7
-        }
-      ],
-      "per_boss_mon": {
-        "Tropius_Lv31": {
-          "best_move": "Ice Beam",
-          "score": 107.0
-        },
-        "Slugma_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 73.0
-        },
-        "Pelipper_Lv32": {
-          "best_move": "Ice Beam",
-          "score": 86.0
-        },
-        "Grovyle_Lv34": {
-          "best_move": "Sludge Bomb",
-          "score": 86.0
-        },
-        "Ludicolo_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 98.0
-        },
-        "Marshtomp_Lv34": {
-          "best_move": "Solar Beam",
-          "score": 70.3
-        },
-        "Combusken_Lv34": {
-          "best_move": "Sludge Bomb",
-          "score": 92.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Route 110",
       "tier": "S"
     },
     {
@@ -965,10 +965,10 @@
     {
       "species": "Vileplume",
       "evolved": "Vileplume",
-      "score": 318.6,
+      "score": 319.0,
       "best_moveset": [
         "Sludge Bomb",
-        "Solar Beam",
+        "Giga Drain",
         "Sleep Powder",
         "Toxic"
       ],
@@ -1002,7 +1002,7 @@
           "score": 73.0
         },
         "Pelipper_Lv32": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 86.0
         },
         "Grovyle_Lv34": {
@@ -1014,12 +1014,12 @@
           "score": 98.0
         },
         "Marshtomp_Lv34": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 99.0
         },
         "Combusken_Lv34": {
           "best_move": "Sludge Bomb",
-          "score": 37.8
+          "score": 38.6
         }
       },
       "variants_tested": 5,
@@ -1487,21 +1487,21 @@
       "alt_movesets": [
         {
           "moves": [
-            "Encore",
-            "Flamethrower",
-            "Ice Beam",
-            "Thunderbolt"
-          ],
-          "score": 297.2
-        },
-        {
-          "moves": [
             "Aerial Ace",
             "Flamethrower",
             "Ice Beam",
             "Strength"
           ],
           "score": 259.8
+        },
+        {
+          "moves": [
+            "Aerial Ace",
+            "Flamethrower",
+            "Thunderbolt",
+            "Strength"
+          ],
+          "score": 258.1
         }
       ],
       "per_boss_mon": {
@@ -2193,7 +2193,7 @@
           "moves": [
             "Aerial Ace",
             "Psychic",
-            "Solar Beam",
+            "Giga Drain",
             "Light Screen"
           ],
           "score": 202.9
@@ -2203,7 +2203,7 @@
             "Aerial Ace",
             "Psychic",
             "Peck",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 202.9
         }
@@ -2376,26 +2376,26 @@
       "score": 279.6,
       "best_moveset": [
         "Dig",
-        "Strength",
         "Light Screen",
-        "Reflect"
+        "Reflect",
+        "Strength"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Dig",
-            "Strength",
             "Light Screen",
-            "Solar Beam"
+            "Strength",
+            "Giga Drain"
           ],
           "score": 265.0
         },
         {
           "moves": [
             "Dig",
-            "Strength",
             "Light Screen",
-            "Giga Drain"
+            "Strength",
+            "Solar Beam"
           ],
           "score": 265.0
         }
@@ -2634,9 +2634,18 @@
         "Sludge Bomb",
         "Giga Drain",
         "Toxic",
-        "Secret Power"
+        "Double Team"
       ],
       "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Giga Drain",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 266.3
+        },
         {
           "moves": [
             "Sludge Bomb",
@@ -2645,15 +2654,6 @@
             "Facade"
           ],
           "score": 266.3
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Solar Beam",
-            "Toxic",
-            "Double Team"
-          ],
-          "score": 264.9
         }
       ],
       "per_boss_mon": {
@@ -2947,78 +2947,14 @@
       "tier": "A"
     },
     {
-      "species": "Oddish",
-      "evolved": "Gloom",
-      "score": 247.6,
-      "best_moveset": [
-        "Sludge Bomb",
-        "Giga Drain",
-        "Sleep Powder",
-        "Secret Power"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Solar Beam",
-            "Sleep Powder",
-            "Secret Power"
-          ],
-          "score": 246.8
-        },
-        {
-          "moves": [
-            "Sludge Bomb",
-            "Solar Beam",
-            "Sleep Powder",
-            "Toxic"
-          ],
-          "score": 224.7
-        }
-      ],
-      "per_boss_mon": {
-        "Tropius_Lv31": {
-          "best_move": "Sludge Bomb",
-          "score": 107.0
-        },
-        "Slugma_Lv32": {
-          "best_move": "Sludge Bomb",
-          "score": 73.0
-        },
-        "Pelipper_Lv32": {
-          "best_move": "Giga Drain",
-          "score": 49.4
-        },
-        "Grovyle_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Ludicolo_Lv32": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Marshtomp_Lv34": {
-          "best_move": "Giga Drain",
-          "score": 99.0
-        },
-        "Combusken_Lv34": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Route 110",
-      "tier": "A"
-    },
-    {
       "species": "Raichu",
       "evolved": "Raichu",
-      "score": 245.4,
+      "score": 248.3,
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
         "Dig",
-        "Strength"
+        "Light Screen"
       ],
       "alt_movesets": [
         {
@@ -3054,12 +2990,12 @@
           "score": 86.0
         },
         "Grovyle_Lv34": {
-          "best_move": "Strength",
-          "score": 4.8
+          "best_move": "Thunderbolt",
+          "score": 6.1
         },
         "Ludicolo_Lv32": {
           "best_move": "Thunderbolt",
-          "score": 75.0
+          "score": 82.5
         },
         "Marshtomp_Lv34": {
           "best_move": "",
@@ -3072,6 +3008,70 @@
       },
       "variants_tested": 5,
       "first_route": "Safari Zone (stone)",
+      "tier": "A"
+    },
+    {
+      "species": "Oddish",
+      "evolved": "Gloom",
+      "score": 247.6,
+      "best_moveset": [
+        "Sludge Bomb",
+        "Giga Drain",
+        "Sleep Powder",
+        "Secret Power"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Solar Beam",
+            "Sleep Powder",
+            "Secret Power"
+          ],
+          "score": 246.8
+        },
+        {
+          "moves": [
+            "Sludge Bomb",
+            "Giga Drain",
+            "Sleep Powder",
+            "Toxic"
+          ],
+          "score": 225.5
+        }
+      ],
+      "per_boss_mon": {
+        "Tropius_Lv31": {
+          "best_move": "Sludge Bomb",
+          "score": 107.0
+        },
+        "Slugma_Lv32": {
+          "best_move": "Sludge Bomb",
+          "score": 73.0
+        },
+        "Pelipper_Lv32": {
+          "best_move": "Giga Drain",
+          "score": 49.4
+        },
+        "Grovyle_Lv34": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Ludicolo_Lv32": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Marshtomp_Lv34": {
+          "best_move": "Giga Drain",
+          "score": 99.0
+        },
+        "Combusken_Lv34": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Route 110",
       "tier": "A"
     },
     {
@@ -3209,8 +3209,8 @@
       "best_moveset": [
         "Sludge Bomb",
         "Bulk Up",
-        "Strength",
-        "Leech Seed"
+        "Leech Seed",
+        "Strength"
       ],
       "alt_movesets": [
         {
@@ -3409,8 +3409,8 @@
           "moves": [
             "Sludge Bomb",
             "Psychic",
-            "Toxic",
-            "Leech Life"
+            "Leech Life",
+            "Toxic"
           ],
           "score": 233.4
         },
@@ -4169,7 +4169,7 @@
       "best_moveset": [
         "Surf",
         "Ice Beam",
-        "Solar Beam",
+        "Giga Drain",
         "Toxic"
       ],
       "alt_movesets": [
@@ -4177,7 +4177,7 @@
           "moves": [
             "Surf",
             "Ice Beam",
-            "Giga Drain",
+            "Solar Beam",
             "Toxic"
           ],
           "score": 207.4
@@ -4187,7 +4187,7 @@
             "Surf",
             "Ice Beam",
             "Blizzard",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 168.0
         }
@@ -4250,10 +4250,10 @@
           "moves": [
             "Aerial Ace",
             "Gust",
-            "Solar Beam",
+            "Giga Drain",
             "Strength"
           ],
-          "score": 187.6
+          "score": 188.0
         }
       ],
       "per_boss_mon": {
@@ -4570,8 +4570,8 @@
           "moves": [
             "Giga Drain",
             "Feint Attack",
-            "Strength",
-            "Leech Seed"
+            "Leech Seed",
+            "Strength"
           ],
           "score": 163.8
         }
@@ -4682,7 +4682,7 @@
         "Thunderbolt",
         "Aerial Ace",
         "Encore",
-        "Solar Beam"
+        "Giga Drain"
       ],
       "alt_movesets": [
         {
@@ -4699,7 +4699,7 @@
             "Thunderbolt",
             "Thunder",
             "Aerial Ace",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 84.0
         }
@@ -4933,11 +4933,11 @@
     {
       "species": "Shiftry",
       "evolved": "Shiftry",
-      "score": 158.4,
+      "score": 158.6,
       "best_moveset": [
         "Aerial Ace",
         "Rock Tomb",
-        "Solar Beam",
+        "Giga Drain",
         "Strength"
       ],
       "alt_movesets": [
@@ -4970,8 +4970,8 @@
           "score": 7.6
         },
         "Pelipper_Lv32": {
-          "best_move": "Solar Beam",
-          "score": 18.2
+          "best_move": "Giga Drain",
+          "score": 19.0
         },
         "Grovyle_Lv34": {
           "best_move": "",
@@ -5135,21 +5135,21 @@
       "alt_movesets": [
         {
           "moves": [
-            "Toxic",
-            "Silver Wind",
-            "Psychic",
-            "Solar Beam"
-          ],
-          "score": 141.7
-        },
-        {
-          "moves": [
             "Aerial Ace",
             "Silver Wind",
             "Gust",
             "Psychic"
           ],
           "score": 119.0
+        },
+        {
+          "moves": [
+            "Aerial Ace",
+            "Silver Wind",
+            "Psychic",
+            "Giga Drain"
+          ],
+          "score": 85.8
         }
       ],
       "per_boss_mon": {
@@ -5182,7 +5182,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 101",
       "tier": "C"
     },
@@ -5253,10 +5253,10 @@
     {
       "species": "Seedot",
       "evolved": "Nuzleaf",
-      "score": 109.4,
+      "score": 109.5,
       "best_moveset": [
         "Rock Tomb",
-        "Solar Beam",
+        "Giga Drain",
         "Dig",
         "Toxic"
       ],
@@ -5264,7 +5264,7 @@
         {
           "moves": [
             "Toxic",
-            "Solar Beam",
+            "Giga Drain",
             "Dig",
             "Strength"
           ],
@@ -5273,7 +5273,7 @@
         {
           "moves": [
             "Rock Tomb",
-            "Solar Beam",
+            "Giga Drain",
             "Dig",
             "Strength"
           ],
@@ -5290,7 +5290,7 @@
           "score": 0.0
         },
         "Pelipper_Lv32": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 0.8
         },
         "Grovyle_Lv34": {
@@ -5512,7 +5512,7 @@
       "score": 74.8,
       "best_moveset": [
         "Sludge Bomb",
-        "Solar Beam",
+        "Giga Drain",
         "Light Screen",
         "Toxic"
       ],
@@ -5520,7 +5520,7 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Solar Beam",
+            "Giga Drain",
             "Toxic",
             "Secret Power"
           ],
@@ -5529,7 +5529,7 @@
         {
           "moves": [
             "Sludge Bomb",
-            "Giga Drain",
+            "Solar Beam",
             "Toxic",
             "Secret Power"
           ],
@@ -5578,7 +5578,7 @@
         "Thunderbolt",
         "Thunder Wave",
         "Dig",
-        "Strength"
+        "Light Screen"
       ],
       "alt_movesets": [
         {
@@ -5641,18 +5641,18 @@
       "best_moveset": [
         "Aerial Ace",
         "Giga Drain",
-        "Reflect",
-        "Dig"
+        "Light Screen",
+        "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Aerial Ace",
-            "Solar Beam",
-            "Light Screen",
-            "Reflect"
+            "Giga Drain",
+            "Reflect",
+            "Dig"
           ],
-          "score": 15.2
+          "score": 16.9
         },
         {
           "moves": [
@@ -5842,7 +5842,7 @@
     }
   ],
   "future_values": {
-    "Magneton": {
+    "Magnemite": {
       "total": 154.5,
       "bosses": {
         "Matt": 12.0,
@@ -5860,7 +5860,7 @@
         "Steven": 19.0
       }
     },
-    "Magnemite": {
+    "Magneton": {
       "total": 154.5,
       "bosses": {
         "Matt": 12.0,
@@ -5914,42 +5914,6 @@
         "Steven": 15.5
       }
     },
-    "Seedot": {
-      "total": 105.0,
-      "bosses": {
-        "Matt": -4.5,
-        "Tate & Liza": 29.0,
-        "Maxie & Tabitha": -8.5,
-        "Shelly - Seafloor Cavern": 9.0,
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
-    "Shiftry": {
-      "total": 105.0,
-      "bosses": {
-        "Matt": -4.5,
-        "Tate & Liza": 29.0,
-        "Maxie & Tabitha": -8.5,
-        "Shelly - Seafloor Cavern": 9.0,
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
     "Cacnea": {
       "total": 105.0,
       "bosses": {
@@ -5969,6 +5933,42 @@
       }
     },
     "Nuzleaf": {
+      "total": 105.0,
+      "bosses": {
+        "Matt": -4.5,
+        "Tate & Liza": 29.0,
+        "Maxie & Tabitha": -8.5,
+        "Shelly - Seafloor Cavern": 9.0,
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Seedot": {
+      "total": 105.0,
+      "bosses": {
+        "Matt": -4.5,
+        "Tate & Liza": 29.0,
+        "Maxie & Tabitha": -8.5,
+        "Shelly - Seafloor Cavern": 9.0,
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Shiftry": {
       "total": 105.0,
       "bosses": {
         "Matt": -4.5,
@@ -6094,7 +6094,7 @@
         "Steven": -5.0
       }
     },
-    "Mightyena": {
+    "Absol": {
       "total": 64.5,
       "bosses": {
         "Matt": 0.0,
@@ -6112,7 +6112,7 @@
         "Steven": 6.5
       }
     },
-    "Absol": {
+    "Mightyena": {
       "total": 64.5,
       "bosses": {
         "Matt": 0.0,
@@ -6256,7 +6256,7 @@
         "Steven": 1.0
       }
     },
-    "Wurmple": {
+    "Nincada": {
       "total": 46.5,
       "bosses": {
         "Matt": 1.5,
@@ -6292,7 +6292,7 @@
         "Steven": 1.0
       }
     },
-    "Nincada": {
+    "Wurmple": {
       "total": 46.5,
       "bosses": {
         "Matt": 1.5,
@@ -6328,7 +6328,25 @@
         "Steven": 2.5
       }
     },
-    "Plusle": {
+    "Electrode": {
+      "total": 45.0,
+      "bosses": {
+        "Matt": 6.0,
+        "Tate & Liza": 0.0,
+        "Maxie & Tabitha": -2.0,
+        "Shelly - Seafloor Cavern": 4.5,
+        "Archie": 8.5,
+        "Juan": 5.0,
+        "Wally - Victory Road": 1.0,
+        "Sidney": 1.0,
+        "Phoebe": 0.0,
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
+      }
+    },
+    "Manectric": {
       "total": 45.0,
       "bosses": {
         "Matt": 6.0,
@@ -6347,24 +6365,6 @@
       }
     },
     "Mareep": {
-      "total": 45.0,
-      "bosses": {
-        "Matt": 6.0,
-        "Tate & Liza": 0.0,
-        "Maxie & Tabitha": -2.0,
-        "Shelly - Seafloor Cavern": 4.5,
-        "Archie": 8.5,
-        "Juan": 5.0,
-        "Wally - Victory Road": 1.0,
-        "Sidney": 1.0,
-        "Phoebe": 0.0,
-        "Glacia": 10.5,
-        "Drake": -2.5,
-        "Wallace": 10.5,
-        "Steven": 2.5
-      }
-    },
-    "Raichu": {
       "total": 45.0,
       "bosses": {
         "Matt": 6.0,

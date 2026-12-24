@@ -9,8 +9,8 @@
       "best_moveset": [
         "Feint Attack",
         "Needle Arm",
-        "Strength",
-        "Leech Seed"
+        "Leech Seed",
+        "Strength"
       ],
       "alt_movesets": [
         {
@@ -57,11 +57,11 @@
     {
       "species": "Shiftry",
       "evolved": "Shiftry",
-      "score": 406.3,
+      "score": 409.8,
       "best_moveset": [
         "Feint Attack",
         "Shadow Ball",
-        "Solar Beam",
+        "Giga Drain",
         "Toxic"
       ],
       "alt_movesets": [
@@ -69,24 +69,24 @@
           "moves": [
             "Feint Attack",
             "Toxic",
-            "Solar Beam",
+            "Giga Drain",
             "Strength"
           ],
-          "score": 406.3
+          "score": 409.8
         },
         {
           "moves": [
             "Feint Attack",
             "Shadow Ball",
             "Giga Drain",
-            "Thief"
+            "Strength"
           ],
           "score": 395.5
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 112.0
         },
         "Xatu_Lv41": {
@@ -98,8 +98,8 @@
           "score": 123.0
         },
         "Solrock_Lv42": {
-          "best_move": "Solar Beam",
-          "score": 55.3
+          "best_move": "Giga Drain",
+          "score": 58.8
         }
       },
       "variants_tested": 6,
@@ -161,12 +161,12 @@
     {
       "species": "Slakoth",
       "evolved": "Slaking",
-      "score": 291.3,
+      "score": 228.0,
       "best_moveset": [
         "Shadow Ball",
         "Strength",
         "Ice Beam",
-        "Encore"
+        "Bulk Up"
       ],
       "alt_movesets": [
         {
@@ -198,8 +198,8 @@
           "score": 116.0
         },
         "Lunatone_Lv42": {
-          "best_move": "Shadow Ball",
-          "score": 63.3
+          "best_move": "",
+          "score": 0.0
         },
         "Solrock_Lv42": {
           "best_move": "",
@@ -523,6 +523,58 @@
       "tier": "S"
     },
     {
+      "species": "Lileep",
+      "evolved": "Cradily",
+      "score": 135.5,
+      "best_moveset": [
+        "Giga Drain",
+        "Astonish",
+        "Sludge Bomb",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Giga Drain",
+            "Toxic",
+            "Sludge Bomb",
+            "Strength"
+          ],
+          "score": 135.5
+        },
+        {
+          "moves": [
+            "Giga Drain",
+            "Astonish",
+            "Sludge Bomb",
+            "Rock Tomb"
+          ],
+          "score": 129.1
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Giga Drain",
+          "score": 112.0
+        },
+        "Xatu_Lv41": {
+          "best_move": "Sludge Bomb",
+          "score": 23.5
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 6,
+      "first_route": "Rustboro City (revive Root Fossil) (gift)",
+      "tier": "S"
+    },
+    {
       "species": "Shuppet",
       "evolved": "Banette",
       "score": 135.5,
@@ -575,58 +627,6 @@
       "tier": "S"
     },
     {
-      "species": "Lileep",
-      "evolved": "Cradily",
-      "score": 132.7,
-      "best_moveset": [
-        "Solar Beam",
-        "Astonish",
-        "Sludge Bomb",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Solar Beam",
-            "Toxic",
-            "Sludge Bomb",
-            "Strength"
-          ],
-          "score": 132.7
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Astonish",
-            "Sludge Bomb",
-            "Rock Tomb"
-          ],
-          "score": 129.1
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Solar Beam",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "Sludge Bomb",
-          "score": 20.7
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 6,
-      "first_route": "Rustboro City (revive Root Fossil) (gift)",
-      "tier": "S"
-    },
-    {
       "species": "Duskull",
       "evolved": "Dusclops",
       "score": 131.2,
@@ -676,6 +676,58 @@
       },
       "variants_tested": 6,
       "first_route": "Mt. Pyre",
+      "tier": "A"
+    },
+    {
+      "species": "Pineco",
+      "evolved": "Forretress",
+      "score": 127.6,
+      "best_moveset": [
+        "Giga Drain",
+        "Light Screen",
+        "Reflect",
+        "Strength"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Giga Drain",
+            "Reflect",
+            "Strength",
+            "Dig"
+          ],
+          "score": 90.5
+        },
+        {
+          "moves": [
+            "Giga Drain",
+            "Light Screen",
+            "Strength",
+            "Dig"
+          ],
+          "score": 87.6
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Giga Drain",
+          "score": 112.0
+        },
+        "Xatu_Lv41": {
+          "best_move": "Strength",
+          "score": 15.6
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
       "tier": "A"
     },
     {
@@ -832,58 +884,6 @@
       },
       "variants_tested": 5,
       "first_route": "Route 104",
-      "tier": "A"
-    },
-    {
-      "species": "Pineco",
-      "evolved": "Forretress",
-      "score": 122.6,
-      "best_moveset": [
-        "Solar Beam",
-        "Strength",
-        "Light Screen",
-        "Reflect"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Strength",
-            "Reflect",
-            "Dig"
-          ],
-          "score": 90.5
-        },
-        {
-          "moves": [
-            "Giga Drain",
-            "Strength",
-            "Light Screen",
-            "Dig"
-          ],
-          "score": 87.6
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Solar Beam",
-          "score": 112.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "Strength",
-          "score": 10.6
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
       "tier": "A"
     },
     {
@@ -1100,7 +1100,7 @@
       "score": 112.0,
       "best_moveset": [
         "Surf",
-        "Solar Beam",
+        "Giga Drain",
         "Ice Beam",
         "Toxic"
       ],
@@ -1108,7 +1108,7 @@
         {
           "moves": [
             "Surf",
-            "Solar Beam",
+            "Giga Drain",
             "Ice Beam",
             "Thief"
           ],
@@ -1117,7 +1117,7 @@
         {
           "moves": [
             "Surf",
-            "Giga Drain",
+            "Solar Beam",
             "Ice Beam",
             "Thief"
           ],
@@ -1361,7 +1361,7 @@
       "best_moveset": [
         "Feint Attack",
         "Shadow Ball",
-        "Solar Beam",
+        "Giga Drain",
         "Toxic"
       ],
       "alt_movesets": [
@@ -1369,7 +1369,7 @@
           "moves": [
             "Feint Attack",
             "Toxic",
-            "Solar Beam",
+            "Giga Drain",
             "Strength"
           ],
           "score": 112.0
@@ -1379,14 +1379,14 @@
             "Feint Attack",
             "Shadow Ball",
             "Giga Drain",
-            "Thief"
+            "Strength"
           ],
           "score": 80.0
         }
       ],
       "per_boss_mon": {
         "Claydol_Lv41": {
-          "best_move": "Solar Beam",
+          "best_move": "Giga Drain",
           "score": 112.0
         },
         "Xatu_Lv41": {
@@ -1413,15 +1413,15 @@
       "best_moveset": [
         "Bulk Up",
         "Strength",
-        "Toxic",
-        "Brick Break"
+        "Brick Break",
+        "Toxic"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Strength",
-            "Toxic",
             "Brick Break",
+            "Toxic",
             "Dig"
           ],
           "score": 92.6
@@ -1682,7 +1682,7 @@
             "Signal Beam",
             "Shadow Ball",
             "Thunderbolt",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 81.7
         },
@@ -1691,7 +1691,7 @@
             "Signal Beam",
             "Shadow Ball",
             "Thunderbolt",
-            "Giga Drain"
+            "Solar Beam"
           ],
           "score": 81.7
         }
@@ -1714,7 +1714,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 117",
       "tier": "A"
     },
@@ -1775,9 +1775,9 @@
       "evolved": "Swalot",
       "score": 110.1,
       "best_moveset": [
-        "Encore",
+        "Shadow Ball",
         "Ice Beam",
-        "Solar Beam",
+        "Encore",
         "Sludge Bomb"
       ],
       "alt_movesets": [
@@ -1785,7 +1785,7 @@
           "moves": [
             "Shadow Ball",
             "Ice Beam",
-            "Solar Beam",
+            "Giga Drain",
             "Sludge Bomb"
           ],
           "score": 55.0
@@ -1794,7 +1794,7 @@
           "moves": [
             "Shadow Ball",
             "Ice Beam",
-            "Giga Drain",
+            "Solar Beam",
             "Sludge Bomb"
           ],
           "score": 55.0
@@ -1933,16 +1933,16 @@
       "best_moveset": [
         "Shadow Ball",
         "Ice Beam",
-        "Strength",
-        "Toxic"
+        "Toxic",
+        "Strength"
       ],
       "alt_movesets": [
         {
           "moves": [
             "Shadow Ball",
             "Ice Beam",
-            "Strength",
-            "Feint Attack"
+            "Feint Attack",
+            "Strength"
           ],
           "score": 67.7
         },
@@ -2661,7 +2661,7 @@
       "best_moveset": [
         "Shadow Ball",
         "Psychic",
-        "Solar Beam",
+        "Giga Drain",
         "Thief"
       ],
       "alt_movesets": [
@@ -2669,7 +2669,7 @@
           "moves": [
             "Shadow Ball",
             "Psychic",
-            "Giga Drain",
+            "Solar Beam",
             "Thief"
           ],
           "score": 74.9
@@ -2678,7 +2678,7 @@
           "moves": [
             "Shadow Ball",
             "Psychic",
-            "Solar Beam",
+            "Giga Drain",
             "Steel Wing"
           ],
           "score": 74.9
@@ -3344,11 +3344,11 @@
         {
           "moves": [
             "Crunch",
-            "Toxic",
+            "Steel Wing",
             "Dig",
-            "Solar Beam"
+            "Giga Drain"
           ],
-          "score": 62.5
+          "score": 35.4
         },
         {
           "moves": [
@@ -3378,7 +3378,7 @@
           "score": 0.0
         }
       },
-      "variants_tested": 6,
+      "variants_tested": 5,
       "first_route": "Route 111",
       "tier": "C"
     },
@@ -3658,7 +3658,7 @@
             "Shadow Ball",
             "Swords Dance",
             "Metal Claw",
-            "Solar Beam"
+            "Giga Drain"
           ],
           "score": 56.4
         },
@@ -3667,7 +3667,7 @@
             "Shadow Ball",
             "Swords Dance",
             "Metal Claw",
-            "Giga Drain"
+            "Solar Beam"
           ],
           "score": 56.4
         }
@@ -3744,6 +3744,58 @@
       },
       "variants_tested": 6,
       "first_route": "Route 114",
+      "tier": "C"
+    },
+    {
+      "species": "Sunkern",
+      "evolved": "Sunkern",
+      "score": 53.4,
+      "best_moveset": [
+        "Giga Drain",
+        "Sludge Bomb",
+        "Light Screen",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 29.6
+        },
+        {
+          "moves": [
+            "Solar Beam",
+            "Sludge Bomb",
+            "Toxic",
+            "Secret Power"
+          ],
+          "score": 27.7
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Giga Drain",
+          "score": 53.4
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Safari Zone",
       "tier": "C"
     },
     {
@@ -3848,7 +3900,7 @@
       },
       "variants_tested": 5,
       "first_route": "Mt. Pyre",
-      "tier": "C"
+      "tier": "F"
     },
     {
       "species": "Geodude",
@@ -3900,58 +3952,6 @@
       },
       "variants_tested": 5,
       "first_route": "Granite Cave",
-      "tier": "F"
-    },
-    {
-      "species": "Sunkern",
-      "evolved": "Sunkern",
-      "score": 50.0,
-      "best_moveset": [
-        "Solar Beam",
-        "Sludge Bomb",
-        "Light Screen",
-        "Toxic"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Giga Drain",
-            "Sludge Bomb",
-            "Toxic",
-            "Secret Power"
-          ],
-          "score": 29.6
-        },
-        {
-          "moves": [
-            "Solar Beam",
-            "Sludge Bomb",
-            "Toxic",
-            "Secret Power"
-          ],
-          "score": 27.7
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Solar Beam",
-          "score": 50.0
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Safari Zone",
       "tier": "F"
     },
     {
@@ -4007,13 +4007,65 @@
       "tier": "F"
     },
     {
+      "species": "Shroomish",
+      "evolved": "Breloom",
+      "score": 46.2,
+      "best_moveset": [
+        "Sky Uppercut",
+        "Giga Drain",
+        "Sludge Bomb",
+        "Leech Seed"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Sky Uppercut",
+            "Giga Drain",
+            "Bulk Up",
+            "Sludge Bomb"
+          ],
+          "score": 29.5
+        },
+        {
+          "moves": [
+            "Sky Uppercut",
+            "Giga Drain",
+            "Bulk Up",
+            "Strength"
+          ],
+          "score": 29.5
+        }
+      ],
+      "per_boss_mon": {
+        "Claydol_Lv41": {
+          "best_move": "Giga Drain",
+          "score": 46.2
+        },
+        "Xatu_Lv41": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Lunatone_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        },
+        "Solrock_Lv42": {
+          "best_move": "",
+          "score": 0.0
+        }
+      },
+      "variants_tested": 5,
+      "first_route": "Petalburg Woods",
+      "tier": "F"
+    },
+    {
       "species": "Cascoon",
       "evolved": "Dustox",
       "score": 46.0,
       "best_moveset": [
         "Silver Wind",
+        "Shadow Ball",
         "Light Screen",
-        "Solar Beam",
         "Sludge Bomb"
       ],
       "alt_movesets": [
@@ -4021,7 +4073,7 @@
           "moves": [
             "Silver Wind",
             "Shadow Ball",
-            "Solar Beam",
+            "Giga Drain",
             "Sludge Bomb"
           ],
           "score": 32.6
@@ -4030,7 +4082,7 @@
           "moves": [
             "Silver Wind",
             "Shadow Ball",
-            "Giga Drain",
+            "Solar Beam",
             "Sludge Bomb"
           ],
           "score": 32.6
@@ -4065,7 +4117,7 @@
       "best_moveset": [
         "Silver Wind",
         "Shadow Ball",
-        "Solar Beam",
+        "Giga Drain",
         "Toxic"
       ],
       "alt_movesets": [
@@ -4073,7 +4125,7 @@
           "moves": [
             "Silver Wind",
             "Shadow Ball",
-            "Solar Beam",
+            "Giga Drain",
             "Thief"
           ],
           "score": 29.5
@@ -4082,7 +4134,7 @@
           "moves": [
             "Silver Wind",
             "Shadow Ball",
-            "Giga Drain",
+            "Solar Beam",
             "Thief"
           ],
           "score": 29.5
@@ -4273,8 +4325,8 @@
       "best_moveset": [
         "Sludge Bomb",
         "Giga Drain",
-        "Toxic",
-        "Leech Life"
+        "Leech Life",
+        "Toxic"
       ],
       "alt_movesets": [
         {
@@ -4290,8 +4342,8 @@
           "moves": [
             "Sludge Bomb",
             "Solar Beam",
-            "Toxic",
-            "Leech Life"
+            "Leech Life",
+            "Toxic"
           ],
           "score": 38.9
         }
@@ -4377,18 +4429,18 @@
       "best_moveset": [
         "Giga Drain",
         "Thief",
-        "Reflect",
-        "Aerial Ace"
+        "Light Screen",
+        "Reflect"
       ],
       "alt_movesets": [
         {
           "moves": [
-            "Solar Beam",
+            "Giga Drain",
             "Thief",
-            "Light Screen",
-            "Reflect"
+            "Reflect",
+            "Aerial Ace"
           ],
-          "score": 31.3
+          "score": 32.4
         },
         {
           "moves": [
@@ -4438,7 +4490,7 @@
             "Thunderbolt",
             "Thief",
             "Thunder Wave",
-            "Strength"
+            "Light Screen"
           ],
           "score": 16.4
         },
@@ -4472,58 +4524,6 @@
       },
       "variants_tested": 5,
       "first_route": "Safari Zone (stone)",
-      "tier": "F"
-    },
-    {
-      "species": "Shroomish",
-      "evolved": "Breloom",
-      "score": 29.5,
-      "best_moveset": [
-        "Sky Uppercut",
-        "Giga Drain",
-        "Bulk Up",
-        "Sludge Bomb"
-      ],
-      "alt_movesets": [
-        {
-          "moves": [
-            "Sky Uppercut",
-            "Giga Drain",
-            "Bulk Up",
-            "Strength"
-          ],
-          "score": 29.5
-        },
-        {
-          "moves": [
-            "Sky Uppercut",
-            "Solar Beam",
-            "Bulk Up",
-            "Sludge Bomb"
-          ],
-          "score": 28.3
-        }
-      ],
-      "per_boss_mon": {
-        "Claydol_Lv41": {
-          "best_move": "Giga Drain",
-          "score": 29.5
-        },
-        "Xatu_Lv41": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Lunatone_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        },
-        "Solrock_Lv42": {
-          "best_move": "",
-          "score": 0.0
-        }
-      },
-      "variants_tested": 5,
-      "first_route": "Petalburg Woods",
       "tier": "F"
     },
     {
@@ -4703,8 +4703,8 @@
       "best_moveset": [
         "Thunderbolt",
         "Thunder Wave",
-        "Strength",
-        "Light Screen"
+        "Light Screen",
+        "Strength"
       ],
       "alt_movesets": [
         {
@@ -4720,8 +4720,8 @@
           "moves": [
             "Thunderbolt",
             "Thunder",
-            "Strength",
-            "Light Screen"
+            "Light Screen",
+            "Strength"
           ],
           "score": 4.1
         }
@@ -4913,7 +4913,7 @@
     }
   ],
   "future_values": {
-    "Magneton": {
+    "Magnemite": {
       "total": 123.5,
       "bosses": {
         "Maxie & Tabitha": 3.5,
@@ -4929,7 +4929,7 @@
         "Steven": 19.0
       }
     },
-    "Magnemite": {
+    "Magneton": {
       "total": 123.5,
       "bosses": {
         "Maxie & Tabitha": 3.5,
@@ -5009,38 +5009,6 @@
         "Steven": 7.0
       }
     },
-    "Seedot": {
-      "total": 80.5,
-      "bosses": {
-        "Maxie & Tabitha": -8.5,
-        "Shelly - Seafloor Cavern": 9.0,
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
-    "Shiftry": {
-      "total": 80.5,
-      "bosses": {
-        "Maxie & Tabitha": -8.5,
-        "Shelly - Seafloor Cavern": 9.0,
-        "Archie": 4.5,
-        "Juan": 17.5,
-        "Wally - Victory Road": 6.0,
-        "Sidney": 9.5,
-        "Phoebe": 20.0,
-        "Glacia": 3.0,
-        "Drake": -3.0,
-        "Wallace": 15.0,
-        "Steven": 7.5
-      }
-    },
     "Cacnea": {
       "total": 80.5,
       "bosses": {
@@ -5058,6 +5026,38 @@
       }
     },
     "Nuzleaf": {
+      "total": 80.5,
+      "bosses": {
+        "Maxie & Tabitha": -8.5,
+        "Shelly - Seafloor Cavern": 9.0,
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Seedot": {
+      "total": 80.5,
+      "bosses": {
+        "Maxie & Tabitha": -8.5,
+        "Shelly - Seafloor Cavern": 9.0,
+        "Archie": 4.5,
+        "Juan": 17.5,
+        "Wally - Victory Road": 6.0,
+        "Sidney": 9.5,
+        "Phoebe": 20.0,
+        "Glacia": 3.0,
+        "Drake": -3.0,
+        "Wallace": 15.0,
+        "Steven": 7.5
+      }
+    },
+    "Shiftry": {
       "total": 80.5,
       "bosses": {
         "Maxie & Tabitha": -8.5,
@@ -5105,22 +5105,6 @@
         "Steven": 10.5
       }
     },
-    "Relicanth": {
-      "total": 57.0,
-      "bosses": {
-        "Maxie & Tabitha": 15.0,
-        "Shelly - Seafloor Cavern": 0.0,
-        "Archie": 5.0,
-        "Juan": 2.0,
-        "Wally - Victory Road": 2.0,
-        "Sidney": -4.0,
-        "Phoebe": 0.0,
-        "Glacia": 22.0,
-        "Drake": 8.0,
-        "Wallace": 1.0,
-        "Steven": 6.0
-      }
-    },
     "Aron": {
       "total": 57.0,
       "bosses": {
@@ -5135,6 +5119,22 @@
         "Drake": 11.5,
         "Wallace": -9.0,
         "Steven": 10.0
+      }
+    },
+    "Relicanth": {
+      "total": 57.0,
+      "bosses": {
+        "Maxie & Tabitha": 15.0,
+        "Shelly - Seafloor Cavern": 0.0,
+        "Archie": 5.0,
+        "Juan": 2.0,
+        "Wally - Victory Road": 2.0,
+        "Sidney": -4.0,
+        "Phoebe": 0.0,
+        "Glacia": 22.0,
+        "Drake": 8.0,
+        "Wallace": 1.0,
+        "Steven": 6.0
       }
     },
     "Lombre": {
@@ -5249,7 +5249,7 @@
         "Steven": 2.0
       }
     },
-    "Makuhita": {
+    "Machop": {
       "total": 44.5,
       "bosses": {
         "Maxie & Tabitha": 2.0,
@@ -5265,7 +5265,7 @@
         "Steven": 2.0
       }
     },
-    "Machop": {
+    "Makuhita": {
       "total": 44.5,
       "bosses": {
         "Maxie & Tabitha": 2.0,
@@ -5297,39 +5297,7 @@
         "Steven": 2.5
       }
     },
-    "Plusle": {
-      "total": 39.0,
-      "bosses": {
-        "Maxie & Tabitha": -2.0,
-        "Shelly - Seafloor Cavern": 4.5,
-        "Archie": 8.5,
-        "Juan": 5.0,
-        "Wally - Victory Road": 1.0,
-        "Sidney": 1.0,
-        "Phoebe": 0.0,
-        "Glacia": 10.5,
-        "Drake": -2.5,
-        "Wallace": 10.5,
-        "Steven": 2.5
-      }
-    },
-    "Mareep": {
-      "total": 39.0,
-      "bosses": {
-        "Maxie & Tabitha": -2.0,
-        "Shelly - Seafloor Cavern": 4.5,
-        "Archie": 8.5,
-        "Juan": 5.0,
-        "Wally - Victory Road": 1.0,
-        "Sidney": 1.0,
-        "Phoebe": 0.0,
-        "Glacia": 10.5,
-        "Drake": -2.5,
-        "Wallace": 10.5,
-        "Steven": 2.5
-      }
-    },
-    "Raichu": {
+    "Electrode": {
       "total": 39.0,
       "bosses": {
         "Maxie & Tabitha": -2.0,
@@ -5346,6 +5314,22 @@
       }
     },
     "Manectric": {
+      "total": 39.0,
+      "bosses": {
+        "Maxie & Tabitha": -2.0,
+        "Shelly - Seafloor Cavern": 4.5,
+        "Archie": 8.5,
+        "Juan": 5.0,
+        "Wally - Victory Road": 1.0,
+        "Sidney": 1.0,
+        "Phoebe": 0.0,
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
+      }
+    },
+    "Mareep": {
       "total": 39.0,
       "bosses": {
         "Maxie & Tabitha": -2.0,
@@ -5378,6 +5362,22 @@
       }
     },
     "Pikachu": {
+      "total": 39.0,
+      "bosses": {
+        "Maxie & Tabitha": -2.0,
+        "Shelly - Seafloor Cavern": 4.5,
+        "Archie": 8.5,
+        "Juan": 5.0,
+        "Wally - Victory Road": 1.0,
+        "Sidney": 1.0,
+        "Phoebe": 0.0,
+        "Glacia": 10.5,
+        "Drake": -2.5,
+        "Wallace": 10.5,
+        "Steven": 2.5
+      }
+    },
+    "Plusle": {
       "total": 39.0,
       "bosses": {
         "Maxie & Tabitha": -2.0,
