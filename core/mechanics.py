@@ -216,12 +216,12 @@ def _exp_slow(n):
 
 def _exp_fluctuating(n):
     """Fluctuating growth rate: piecewise formula."""
-    if n % 3 == 0:
+    if n <= 15:
         return n ** 3 * (24 + (n + 1) // 3) // 50
-    elif n % 3 == 1:
+    elif n <= 35:
         return n ** 3 * (14 + n) // 50
     else:
-        return n ** 3 * (24 + (n + 2) // 3) // 50
+        return n ** 3 * (32 + n // 2) // 50
 
 
 def _get_growth_fn(species):

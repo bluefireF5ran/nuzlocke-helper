@@ -48,7 +48,7 @@ def compute_readiness(party, boss_name, boss_data, boss_cache=None):
         })
 
     if underleveled:
-        worst = max(s for _, _, s in underleveled)
+        worst = "crit" if any(s == "crit" for _, _, s in underleveled) else "warn"
         names = ", ".join(f"{sp} Lv{lv}" for sp, lv, _ in underleveled)
         checks.append({
             "category": "levels",

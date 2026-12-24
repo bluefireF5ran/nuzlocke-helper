@@ -71,8 +71,9 @@ def _load_boss_matchup_cache(game_id: str) -> dict:
     1. Per-boss files in ``data/{game}/cache/`` (preferred).
     2. Monolithic ``data/{game}/boss_matchup_cache.json`` (legacy fallback).
     """
-    data_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)),
-                            "data", game_id)
+    project_root = os.path.dirname(os.path.dirname(os.path.dirname(
+        os.path.abspath(__file__))))
+    data_dir = os.path.join(project_root, "data", game_id)
     cache_dir = os.path.join(data_dir, "cache")
 
     # ── Try per-boss files first ──

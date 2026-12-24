@@ -138,7 +138,7 @@ def enrich_mon(mon, is_pc=False):
         "ivs": mon.get("ivs", {}),
         "types": types,
         "bst": bst,
-        "held_item": mon.get("held_item", ""),
+        "held_item": mon.get("held_item") or mon.get("item") or "",
         "sprite": species_to_sprite(sp) + ".png",
         "is_pc": is_pc,
     }

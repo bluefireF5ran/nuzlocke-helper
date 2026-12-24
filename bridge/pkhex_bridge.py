@@ -40,23 +40,30 @@ def _ensure_bridge():
     )
 
 
+def _run_bridge(args: list) -> str:
+    """Run the bridge and return its decoded stdout.
+
+    When its output is redirected on Windows, .NET encodes it with the console
+    (OEM) code page rather than UTF-8, which garbles names like "Poké Ball".
+    """
+    result = subprocess.run(_ensure_bridge() + args, capture_output=True, timeout=30)
+    if result.returncode != 0:
+        err = result.stderr.decode("utf-8", errors="replace").strip()
+        raise RuntimeError(f"PKHeX Bridge error: {err}")
+    try:
+        return result.stdout.decode("utf-8")
+    except UnicodeDecodeError:
+        encoding = "oem" if platform.system() == "Windows" else "latin-1"
+        return result.stdout.decode(encoding, errors="replace")
+
+
 def read_save_pkhex(sav_path: str) -> dict:
     """Parse a save file via PKHeX.Bridge and return standardized game state.
 
     Returns dict with keys: trainer, gender, tid, player_otid, playtime,
     money, coins, badges, badge_list, bag, party, pc.
     """
-    cmd = _ensure_bridge() + [str(sav_path)]
-    result = subprocess.run(
-        cmd,
-        capture_output=True,
-        text=True,
-        timeout=30,
-    )
-    if result.returncode != 0:
-        raise RuntimeError(f"PKHeX Bridge error: {result.stderr.strip()}")
-
-    data = json.loads(result.stdout)
+    data = json.loads(_run_bridge([str(sav_path)]))
 
     # Convert bag from PKHeX format {PouchName: [{name, id, count}]}
     # to our format {pouchname: [(item_name, count), ...]}
@@ -89,16 +96,7 @@ def get_met_locations(sav_path: str) -> dict:
 
     Returns dict mapping location_id (str) -> location_name (str).
     """
-    cmd = _ensure_bridge() + [str(sav_path), "--met-locations"]
-    result = subprocess.run(
-        cmd,
-        capture_output=True,
-        text=True,
-        timeout=30,
-    )
-    if result.returncode != 0:
-        raise RuntimeError(f"PKHeX Bridge error: {result.stderr.strip()}")
-    return json.loads(result.stdout)
+    return json.loads(_run_bridge([str(sav_path), "--met-locations"]))
 
 
 def _convert_pokemon(p: dict) -> dict:

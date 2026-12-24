@@ -197,7 +197,8 @@ def ai_simulate(m, incoming, combat_hp, worst_case, boss_types=None):
     p_hp = combat_hp
     b_hp = boss_hp_max
     boss_stages = {"atk": 0, "spa": 0, "def": 0, "spd": 0}
-    player_stages = {"def": 0.0, "spd": 0.0, "atk": 0.0, "spa": 0.0}
+    player_stages = {"def": 0.0, "spd": 0.0, "atk": 0.0, "spa": 0.0,
+                     "spe": 0.0}
     has_screen_state = {"physical": False, "special": False}
     total_dmg = 0
     status_inflicted = False
@@ -368,8 +369,7 @@ def _move_accuracy(move_name: str) -> float:
     info = get_move_info(move_name)
     if not info:
         return 1.0
-    # info[0] = move dict with keys like 'accuracy'
-    acc = info[0].get("accuracy", 0)
+    acc = info[2]  # (type, power, accuracy)
     if acc == 0 or acc is None:
         return 1.0  # Sure-hit moves (Swift, Aerial Ace) have accuracy 0 or None
     return min(1.0, max(0.0, acc / 100.0))

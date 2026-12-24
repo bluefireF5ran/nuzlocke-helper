@@ -599,15 +599,7 @@ def api_bosses():
 
     # Build boss ordering to determine which are defeated
     boss_list = list(BOSSES.items())
-    defeated_bosses = set()
-    try:
-        from core.run_state import load_state as _load_state
-        sav_path = state.get("sav_path", "")
-        if sav_path:
-            rs = _load_state(sav_path)
-            defeated_bosses = set(rs.get("defeated_trainers", []))
-    except Exception:
-        pass
+    defeated_bosses = set(run_state.get("defeated_trainers", []))
 
     for name, data in boss_list:
         team = []
