@@ -39,6 +39,7 @@ _SITUATIONAL = {re.sub(r"[^a-z0-9]", "", m.lower()) for m in UNUSABLE_MOVES} | {
 
 _ITEM_METHODS = {"item", "useItem"}
 _FRIENDSHIP_METHODS = {"friendship", "levelFriendship"}
+_SPECIAL_METHODS = {"levelMove", "levelHold", "levelExtra"}
 
 # Conditions the data only names by method
 _METHOD_NOTES = {
@@ -274,6 +275,22 @@ def _mon_stats(mon, species, level):
             for i, (label, key) in enumerate(_STATS)}
 
 
+def _special_level_up(mon, entry, method, ctx):
+    """How to evolve on a level-up that needs a move, a held item or a place."""
+    condition = f" {entry['condition']}" if entry.get("condition") else ""
+    if method == "levelMove":
+        move = entry.get("move")
+        knows = move and _norm(move) in {_norm(m) for m in mon.get("moves") or []}
+        return f"Level up knowing {move or 'a move the data does not name'}" + (" (it does)" if knows else "")
+    if method == "levelHold":
+        item = _stone_entry(entry["item"])[0]
+        now, later = _sources(item, ctx["badges"])
+        place = f" ({(now or later)[0]['source']})" if now or later else ""
+        have = ctx["items"].get(_norm(item)) or _norm(mon.get("item")) == _norm(item)
+        return f"Level up holding {item}{condition}" + ("" if have else place)
+    return f"Level up{condition}"
+
+
 def _branch_excluded(mon, method, target, level):
     """Reason this mon can never/currently not take a stat- or PID-based branch."""
     if method in ("personality_high", "personality_low") and mon.get("pid"):
@@ -355,6 +372,8 @@ def _describe_option(mon, entry, ctx):
                 opt["how"] += f" ({entry['condition']})"
         elif method == "beauty":
             opt["how"] = f"Level up with Beauty {entry.get('threshold', '?')}+"
+        elif method in _SPECIAL_METHODS:
+            opt["how"] = _special_level_up(mon, entry, method, ctx)
         else:
             opt.update(status="unknown", how=f"Unrecognised method: {method}")
             return opt
@@ -363,6 +382,10 @@ def _describe_option(mon, entry, ctx):
             opt["how"] += f"; needs a level-up but the cap is {cap}"
 
     blocked = _branch_excluded(mon, method, target, opt["evolve_level"])
+    if entry.get("gender") and mon.get("gender") in ("M", "F") and mon["gender"] != entry["gender"]:
+        blocked = f"Only {'females' if entry['gender'] == 'F' else 'males'} evolve into {target}"
+    if entry.get("unavailable"):
+        blocked = f"Not possible in this game: {opt['how'][0].lower()}{opt['how'][1:]}"
     if blocked:
         opt.update(status="locked", how=blocked)
     elif _outside_regional_dex(target) and opt["status"] != "locked":

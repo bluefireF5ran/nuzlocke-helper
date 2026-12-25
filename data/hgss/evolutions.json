@@ -228,8 +228,9 @@
   },
   "Magneton": {
     "evolves_to": "Magnezone",
-    "method": "useItem",
-    "item": "Thunder Stone"
+    "method": "levelExtra",
+    "condition": "near a special magnetic field",
+    "unavailable": true
   },
   "Doduo": {
     "evolves_to": "Dodrio",
@@ -284,7 +285,8 @@
   },
   "Lickitung": {
     "evolves_to": "Lickilicky",
-    "method": "levelMove"
+    "method": "levelMove",
+    "move": "Rollout"
   },
   "Koffing": {
     "evolves_to": "Weezing",
@@ -305,7 +307,8 @@
   },
   "Tangela": {
     "evolves_to": "Tangrowth",
-    "method": "levelMove"
+    "method": "levelMove",
+    "move": "Ancient Power"
   },
   "Horsea": {
     "evolves_to": "Seadra",
@@ -372,13 +375,15 @@
     },
     {
       "evolves_to": "Leafeon",
-      "method": "useItem",
-      "item": "Leaf Stone"
+      "method": "levelExtra",
+      "condition": "near the Moss Rock",
+      "unavailable": true
     },
     {
       "evolves_to": "Glaceon",
-      "method": "useItem",
-      "item": "Ice Stone"
+      "method": "levelExtra",
+      "condition": "near the Ice Rock",
+      "unavailable": true
     }
   ],
   "Porygon": {
@@ -493,7 +498,8 @@
   },
   "Aipom": {
     "evolves_to": "Ambipom",
-    "method": "levelMove"
+    "method": "levelMove",
+    "move": "Double Hit"
   },
   "Sunkern": {
     "evolves_to": "Sunflora",
@@ -502,7 +508,8 @@
   },
   "Yanma": {
     "evolves_to": "Yanmega",
-    "method": "levelMove"
+    "method": "levelMove",
+    "move": "Ancient Power"
   },
   "Wooper": {
     "evolves_to": "Quagsire",
@@ -552,7 +559,8 @@
   },
   "Piloswine": {
     "evolves_to": "Mamoswine",
-    "method": "levelMove"
+    "method": "levelMove",
+    "move": "Ancient Power"
   },
   "Remoraid": {
     "evolves_to": "Octillery",
@@ -693,7 +701,8 @@
     {
       "evolves_to": "Gallade",
       "method": "useItem",
-      "item": "Dawn Stone"
+      "item": "Dawn Stone",
+      "gender": "M"
     }
   ],
   "Surskit": {
@@ -741,7 +750,8 @@
   "Nosepass": {
     "evolves_to": "Probopass",
     "method": "levelExtra",
-    "condition": "near a special magnetic field"
+    "condition": "near a special magnetic field",
+    "unavailable": true
   },
   "Skitty": {
     "evolves_to": "Delcatty",
@@ -828,7 +838,6 @@
   "Feebas": {
     "evolves_to": "Milotic",
     "method": "levelExtra",
-    "item": "Prism Scale",
     "condition": "with high Beauty"
   },
   "Shuppet": {
@@ -856,7 +865,8 @@
     {
       "evolves_to": "Froslass",
       "method": "useItem",
-      "item": "Dawn Stone"
+      "item": "Dawn Stone",
+      "gender": "F"
     }
   ],
   "Spheal": {
@@ -959,16 +969,19 @@
   "Burmy": [
     {
       "evolves_to": "Wormadam",
-      "level": 20
+      "level": 20,
+      "gender": "F"
     },
     {
       "evolves_to": "Mothim",
-      "level": 20
+      "level": 20,
+      "gender": "M"
     }
   ],
   "Combee": {
     "evolves_to": "Vespiquen",
-    "level": 21
+    "level": 21,
+    "gender": "F"
   },
   "Buizel": {
     "evolves_to": "Floatzel",
@@ -1009,11 +1022,13 @@
   },
   "Bonsly": {
     "evolves_to": "Sudowoodo",
-    "method": "levelMove"
+    "method": "levelMove",
+    "move": "Mimic"
   },
   "Mime Jr.": {
     "evolves_to": "Mr. Mime",
-    "method": "levelMove"
+    "method": "levelMove",
+    "move": "Mimic"
   },
   "Happiny": {
     "evolves_to": "Chansey",
