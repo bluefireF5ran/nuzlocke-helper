@@ -179,7 +179,7 @@ GAUNTLETS = {
         "Radio Tower": ("Goldenrod City", "Goldenrod City"),
         "Dragon's Den": ("Blackthorn City", "Blackthorn City"),
         "S.S. Aqua": ("Olivine City", "Vermillion City"),
-         "Viridian Forest": ("Pewter City", "Viridian City"),
+        "Viridian Forest": ("Pewter City", "Viridian City"),
         "Seafoam Islands": ("Cinnabar Island", "Cinnabar Island")},
 }
 

@@ -1,6 +1,6 @@
 {
   "level_cap": 63,
-  "species_count": 93,
+  "species_count": 97,
   "is_gauntlet": true,
   "e4_sequence": [
     "Lorelei",
@@ -397,7 +397,202 @@
       },
       "coverage": 5,
       "variants_tested": 6,
-      "first_route": "Seafoam Islands",
+      "first_route": "Pallet Town (super_rod)",
+      "tier": "S"
+    },
+    {
+      "species": "Starmie",
+      "evolved": "Starmie",
+      "score": 3090.8,
+      "best_moveset": [
+        "Light Screen",
+        "Psychic",
+        "Thunderbolt",
+        "Surf"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Psychic",
+            "Thunderbolt",
+            "Hydro Pump"
+          ],
+          "score": 2977.6
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Psychic",
+            "Thunderbolt",
+            "Surf"
+          ],
+          "score": 2973.8
+        }
+      ],
+      "per_boss": {
+        "Lorelei": {
+          "score": 681.8,
+          "per_boss_mon": {
+            "Dewgong_Lv52": {
+              "best_move": "Thunderbolt",
+              "score": 171.0
+            },
+            "Cloyster_Lv51": {
+              "best_move": "Thunderbolt",
+              "score": 127.0
+            },
+            "Slowbro_Lv52": {
+              "best_move": "Thunderbolt",
+              "score": 176.0
+            },
+            "Jynx_Lv54": {
+              "best_move": "Surf",
+              "score": 150.0
+            },
+            "Lapras_Lv54": {
+              "best_move": "Thunderbolt",
+              "score": 57.8
+            }
+          },
+          "tier": "A"
+        },
+        "Bruno": {
+          "score": 675.0,
+          "per_boss_mon": {
+            "Onix_Lv51": {
+              "best_move": "Surf",
+              "score": 112.0
+            },
+            "Hitmonchan_Lv53": {
+              "best_move": "Psychic",
+              "score": 131.0
+            },
+            "Hitmonlee_Lv53": {
+              "best_move": "Psychic",
+              "score": 131.0
+            },
+            "Onix_Lv54": {
+              "best_move": "Surf",
+              "score": 118.0
+            },
+            "Machamp_Lv56": {
+              "best_move": "Psychic",
+              "score": 183.0
+            }
+          },
+          "tier": "S"
+        },
+        "Agatha": {
+          "score": 678.2,
+          "per_boss_mon": {
+            "Gengar_Lv54": {
+              "best_move": "Psychic",
+              "score": 145.0
+            },
+            "Golbat_Lv54": {
+              "best_move": "Psychic",
+              "score": 161.0
+            },
+            "Haunter_Lv53": {
+              "best_move": "Psychic",
+              "score": 126.0
+            },
+            "Arbok_Lv56": {
+              "best_move": "Psychic",
+              "score": 150.0
+            },
+            "Gengar_Lv58": {
+              "best_move": "Psychic",
+              "score": 96.2
+            }
+          },
+          "tier": "S"
+        },
+        "Lance": {
+          "score": 437.3,
+          "per_boss_mon": {
+            "Gyarados_Lv56": {
+              "best_move": "Thunderbolt",
+              "score": 189.0
+            },
+            "Dragonair_Lv54": {
+              "best_move": "Psychic",
+              "score": 146.0
+            },
+            "Dragonair #2_Lv54": {
+              "best_move": "Psychic",
+              "score": 102.3
+            },
+            "Aerodactyl_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv60": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Champion": {
+          "score": 618.5,
+          "per_boss_mon": {
+            "Pidgeot_Lv59": {
+              "best_move": "Thunderbolt",
+              "score": 185.0
+            },
+            "Alakazam_Lv57": {
+              "best_move": "Surf",
+              "score": 147.0
+            },
+            "Rhydon_Lv59": {
+              "best_move": "Surf",
+              "score": 211.0
+            },
+            "Gyarados_Lv59": {
+              "best_move": "Thunderbolt",
+              "score": 94.5
+            },
+            "Arcanine_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv59": {
+              "best_move": "Surf",
+              "score": 107.7
+            },
+            "Exeggutor_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Blastoise_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv59": {
+              "best_move": "Surf",
+              "score": 24.4
+            },
+            "Gyarados_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        }
+      },
+      "coverage": 5,
+      "variants_tested": 6,
+      "first_route": "Pallet Town (super_rod) (stone)",
       "tier": "S"
     },
     {
@@ -2348,7 +2543,7 @@
       "coverage": 5,
       "variants_tested": 6,
       "first_route": "Starter",
-      "tier": "S"
+      "tier": "A"
     },
     {
       "species": "Seel",
@@ -5272,7 +5467,7 @@
       },
       "coverage": 5,
       "variants_tested": 6,
-      "first_route": "Seafoam Islands",
+      "first_route": "Pallet Town (super_rod)",
       "tier": "A"
     },
     {
@@ -5663,7 +5858,7 @@
       "coverage": 5,
       "variants_tested": 6,
       "first_route": "Pokemon Mansion",
-      "tier": "B"
+      "tier": "A"
     },
     {
       "species": "Rhyhorn",
@@ -9371,6 +9566,201 @@
       "tier": "B"
     },
     {
+      "species": "Cloyster",
+      "evolved": "Cloyster",
+      "score": 1732.5,
+      "best_moveset": [
+        "Ice Beam",
+        "Surf",
+        "Return",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Blizzard",
+            "Surf",
+            "Return"
+          ],
+          "score": 1606.3
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Blizzard",
+            "Water Pulse",
+            "Return"
+          ],
+          "score": 1584.2
+        }
+      ],
+      "per_boss": {
+        "Lorelei": {
+          "score": 298.0,
+          "per_boss_mon": {
+            "Dewgong_Lv52": {
+              "best_move": "Return",
+              "score": 171.0
+            },
+            "Cloyster_Lv51": {
+              "best_move": "Surf",
+              "score": 127.0
+            },
+            "Slowbro_Lv52": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Jynx_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Lapras_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Bruno": {
+          "score": 249.1,
+          "per_boss_mon": {
+            "Onix_Lv51": {
+              "best_move": "Surf",
+              "score": 112.0
+            },
+            "Hitmonchan_Lv53": {
+              "best_move": "Return",
+              "score": 131.0
+            },
+            "Hitmonlee_Lv53": {
+              "best_move": "Return",
+              "score": 6.1
+            },
+            "Onix_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Machamp_Lv56": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Agatha": {
+          "score": 658.5,
+          "per_boss_mon": {
+            "Gengar_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 145.0
+            },
+            "Golbat_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 161.0
+            },
+            "Haunter_Lv53": {
+              "best_move": "Ice Beam",
+              "score": 126.0
+            },
+            "Arbok_Lv56": {
+              "best_move": "Ice Beam",
+              "score": 150.0
+            },
+            "Gengar_Lv58": {
+              "best_move": "Ice Beam",
+              "score": 76.5
+            }
+          },
+          "tier": "A"
+        },
+        "Lance": {
+          "score": 252.2,
+          "per_boss_mon": {
+            "Gyarados_Lv56": {
+              "best_move": "Ice Beam",
+              "score": 189.0
+            },
+            "Dragonair_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 63.2
+            },
+            "Dragonair #2_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv60": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Champion": {
+          "score": 274.7,
+          "per_boss_mon": {
+            "Pidgeot_Lv59": {
+              "best_move": "Ice Beam",
+              "score": 185.0
+            },
+            "Alakazam_Lv57": {
+              "best_move": "Return",
+              "score": 89.7
+            },
+            "Rhydon_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Blastoise_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        }
+      },
+      "coverage": 5,
+      "variants_tested": 5,
+      "first_route": "Pallet Town (super_rod) (stone)",
+      "tier": "B"
+    },
+    {
       "species": "Raichu",
       "evolved": "Raichu",
       "score": 1722.2,
@@ -11513,6 +11903,201 @@
       "coverage": 5,
       "variants_tested": 5,
       "first_route": "Pallet Town (good_rod)",
+      "tier": "C"
+    },
+    {
+      "species": "Staryu",
+      "evolved": "Staryu",
+      "score": 1568.8,
+      "best_moveset": [
+        "Ice Beam",
+        "Thunderbolt",
+        "Surf",
+        "Light Screen"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Hydro Pump",
+            "Psychic"
+          ],
+          "score": 1412.2
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Surf",
+            "Psychic"
+          ],
+          "score": 1411.7
+        }
+      ],
+      "per_boss": {
+        "Lorelei": {
+          "score": 435.2,
+          "per_boss_mon": {
+            "Dewgong_Lv52": {
+              "best_move": "Thunderbolt",
+              "score": 171.0
+            },
+            "Cloyster_Lv51": {
+              "best_move": "Thunderbolt",
+              "score": 127.0
+            },
+            "Slowbro_Lv52": {
+              "best_move": "Thunderbolt",
+              "score": 137.2
+            },
+            "Jynx_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Lapras_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Bruno": {
+          "score": 164.3,
+          "per_boss_mon": {
+            "Onix_Lv51": {
+              "best_move": "Surf",
+              "score": 112.0
+            },
+            "Hitmonchan_Lv53": {
+              "best_move": "Surf",
+              "score": 52.3
+            },
+            "Hitmonlee_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Onix_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Machamp_Lv56": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Agatha": {
+          "score": 450.7,
+          "per_boss_mon": {
+            "Gengar_Lv54": {
+              "best_move": "Surf",
+              "score": 145.0
+            },
+            "Golbat_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 161.0
+            },
+            "Haunter_Lv53": {
+              "best_move": "Surf",
+              "score": 126.0
+            },
+            "Arbok_Lv56": {
+              "best_move": "Surf",
+              "score": 18.7
+            },
+            "Gengar_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "B"
+        },
+        "Lance": {
+          "score": 253.4,
+          "per_boss_mon": {
+            "Gyarados_Lv56": {
+              "best_move": "Thunderbolt",
+              "score": 189.0
+            },
+            "Dragonair_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 64.4
+            },
+            "Dragonair #2_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv60": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Champion": {
+          "score": 265.2,
+          "per_boss_mon": {
+            "Pidgeot_Lv59": {
+              "best_move": "Ice Beam",
+              "score": 185.0
+            },
+            "Alakazam_Lv57": {
+              "best_move": "Surf",
+              "score": 80.2
+            },
+            "Rhydon_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Blastoise_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        }
+      },
+      "coverage": 5,
+      "variants_tested": 6,
+      "first_route": "Pallet Town (super_rod)",
       "tier": "C"
     },
     {
@@ -17561,6 +18146,201 @@
       "tier": "C"
     },
     {
+      "species": "Shellder",
+      "evolved": "Shellder",
+      "score": 939.2,
+      "best_moveset": [
+        "Ice Beam",
+        "Surf",
+        "Return",
+        "Toxic"
+      ],
+      "alt_movesets": [
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Blizzard",
+            "Toxic"
+          ],
+          "score": 851.8
+        },
+        {
+          "moves": [
+            "Ice Beam",
+            "Surf",
+            "Blizzard",
+            "Return"
+          ],
+          "score": 782.5
+        }
+      ],
+      "per_boss": {
+        "Lorelei": {
+          "score": 110.1,
+          "per_boss_mon": {
+            "Dewgong_Lv52": {
+              "best_move": "Return",
+              "score": 110.1
+            },
+            "Cloyster_Lv51": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Slowbro_Lv52": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Jynx_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Lapras_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "F"
+        },
+        "Bruno": {
+          "score": 238.5,
+          "per_boss_mon": {
+            "Onix_Lv51": {
+              "best_move": "Surf",
+              "score": 112.0
+            },
+            "Hitmonchan_Lv53": {
+              "best_move": "Return",
+              "score": 126.5
+            },
+            "Hitmonlee_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Onix_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Machamp_Lv56": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Agatha": {
+          "score": 256.7,
+          "per_boss_mon": {
+            "Gengar_Lv54": {
+              "best_move": "Surf",
+              "score": 145.0
+            },
+            "Golbat_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 111.7
+            },
+            "Haunter_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arbok_Lv56": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gengar_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "C"
+        },
+        "Lance": {
+          "score": 115.9,
+          "per_boss_mon": {
+            "Gyarados_Lv56": {
+              "best_move": "Return",
+              "score": 115.9
+            },
+            "Dragonair_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonair #2_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv60": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "F"
+        },
+        "Champion": {
+          "score": 218.0,
+          "per_boss_mon": {
+            "Pidgeot_Lv59": {
+              "best_move": "Ice Beam",
+              "score": 185.0
+            },
+            "Alakazam_Lv57": {
+              "best_move": "Return",
+              "score": 33.0
+            },
+            "Rhydon_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Blastoise_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "tier": "F"
+        }
+      },
+      "coverage": 2,
+      "variants_tested": 5,
+      "first_route": "Pallet Town (super_rod)",
+      "tier": "C"
+    },
+    {
       "species": "Jigglypuff",
       "evolved": "Jigglypuff",
       "score": 887.5,
@@ -18174,6 +18954,19 @@
       "coverage": 5
     },
     {
+      "species": "Starmie",
+      "evolved": "Starmie",
+      "score": 3090.8,
+      "tier": "S",
+      "best_moveset": [
+        "Light Screen",
+        "Psychic",
+        "Thunderbolt",
+        "Surf"
+      ],
+      "coverage": 5
+    },
+    {
       "species": "Lapras",
       "evolved": "Lapras",
       "score": 2920.6,
@@ -18209,19 +19002,6 @@
         "Dragon Dance",
         "Thunderbolt",
         "Surf"
-      ],
-      "coverage": 5
-    },
-    {
-      "species": "Exeggutor",
-      "evolved": "Exeggutor",
-      "score": 2722.2,
-      "tier": "S",
-      "best_moveset": [
-        "Psychic",
-        "Giga Drain",
-        "Thief",
-        "Leech Seed"
       ],
       "coverage": 5
     }

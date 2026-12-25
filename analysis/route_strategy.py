@@ -293,9 +293,13 @@ def _method_pools(route, gifts):
 
     method = enc.get("method", "wild")
     if not enc.get("gift") and (method == "wild" or not _version_lists(water, method)):
-        add(method, _version_lists(enc, "wild"), enc.get("encounter_rates"),
-            [method] if enc.get("rates_vary") else ())
-    add("headbutt", enc.get("headbutt", []), None)
+        species, needs = _version_lists(enc, "wild"), enc.get("needs", {})
+        for item in [None, *dict.fromkeys(needs.values())]:  # one more table per part of the place that opens later
+            add(method, [sp for sp in species if needs.get(sp) in (None, item)], enc.get("encounter_rates"),
+                [method] if enc.get("rates_vary") else ())
+            if item:
+                pools[-1]["needs"] = item
+    add("headbutt", _version_lists(enc, "headbutt"), None)
     for method in WATER_METHODS:
         add(method, _version_lists(water, method), water.get(f"{method}_rates"),
             water.get("rates_vary", []))
@@ -308,9 +312,11 @@ def _headbutt_stage(stage_of):
     return NO_ROUTE if gate is None else gate + 1
 
 
-def _method_stage(route, method, route_stage, item_stage, stage_of):
-    """Stage from which *method* works on *route*."""
+def _method_stage(route, method, route_stage, item_stage, stage_of, needs=None):
+    """Stage from which *method* works on *route* (in the part that takes the item *needs*)."""
     items = set(ROUTE_ACCESS_REQUIREMENTS.get(route, []))
+    if needs:
+        items.add(needs)
     if route in SURF_ONLY_ROUTES:
         items.add("surf")
     if method in WATER_METHODS:
@@ -375,7 +381,10 @@ def _boss_at(stage):
 
 
 def _label(option):
-    return METHOD_LABELS.get(option["method"], option["method"])
+    label = METHOD_LABELS.get(option["method"], option["method"])
+    if needs := option.get("needs"):
+        label += " (after the league)" if needs == "postgame" else f" (with {needs.replace('_', ' ').title()})"
+    return label
 
 
 def _describe(option, pools, now):
@@ -612,7 +621,7 @@ def _collect_areas(gifts, stage_of, item_stage, used):
             "rates_known": all(sp in table["rates"] for sp in table["species"]),
             "rates_vary": table["rates_vary"],
             "stage": _method_stage(route, table["method"], route_stage[route],
-                                   item_stage, stage_of),
+                                   item_stage, stage_of, table.get("needs")),
         } for table in tables]
     for gift in gifts:
         if gift["kind"] == "trade" or resolve_species(gift["species"]) not in SPECIES_DATA:

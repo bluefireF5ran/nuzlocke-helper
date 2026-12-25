@@ -378,6 +378,12 @@ def get_available_key_items(boss_name):
     return available
 
 
+def within_reach(encounters, species, available_items):
+    """Whether the maps of the location where *species* lives are open ("needs" of the data)."""
+    needed = encounters.get("needs", {}).get(species)
+    return needed is None or needed in available_items
+
+
 def get_accessible_encounters(route_name, available_items):
     """Get the full encounter pool for a route, filtered by available key items
     and the active game version (version exclusives are data-driven)."""
@@ -397,6 +403,7 @@ def get_accessible_encounters(route_name, available_items):
     # Add version-exclusive pokemon matching the active version
     for suffix in include_suffixes:
         grass += enc.get(suffix, [])
+    grass = [sp for sp in grass if within_reach(enc, sp, available_items)]
     grass += enc.get("static", [])
 
     if route_name in SURF_ONLY_ROUTES:

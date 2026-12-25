@@ -95,7 +95,9 @@ from config import ACTIVE_GAME, SAVE_PATHS       # Runtime configuration
 | `emerald` | Emerald | 3 | Full support |
 | `crystal` | Crystal | 2 | Full support (gen2 save parser) |
 | `rs` | Ruby/Sapphire | 3 | Data only |
-| `dp`, `platinum`, `hgss` | Gen 4 | 4 | Data only + PKHeX save parsing |
+| `platinum` | Platinum | 4 | Full support (PKHeX save parsing) |
+| `hgss` | HeartGold/SoulSilver | 4 | Full support + version exclusives (PKHeX save parsing) |
+| `dp` | Diamond/Pearl | 4 | Data only + PKHeX save parsing |
 | `bw`, `b2w2` | Gen 5 | 5 | Data only + PKHeX save parsing |
 
 ## Generation Differences

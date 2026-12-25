@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "frlg",
-    "generated": "2026-12-24",
+    "generated": "2026-12-25",
     "version": 1
   },
   "bosses": {
@@ -19515,7 +19515,7 @@
     },
     "Erika": {
       "level_cap": 29,
-      "species_count": 78,
+      "species_count": 85,
       "rankings": [
         {
           "species": "Abra",
@@ -21438,6 +21438,54 @@
           "tier": "A"
         },
         {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 169.0,
+          "best_moveset": [
+            "Psychic",
+            "Ice Beam",
+            "Bubble Beam",
+            "Light Screen"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Psychic",
+                "Ice Beam",
+                "Thunderbolt",
+                "Light Screen"
+              ],
+              "score": 169.0
+            },
+            {
+              "moves": [
+                "Psychic",
+                "Ice Beam",
+                "Bubble Beam",
+                "Thunderbolt"
+              ],
+              "score": 159.5
+            }
+          ],
+          "per_boss_mon": {
+            "Victreebel_Lv29": {
+              "best_move": "Psychic",
+              "score": 85.0
+            },
+            "Tangela_Lv24": {
+              "best_move": "Ice Beam",
+              "score": 65.0
+            },
+            "Vileplume_Lv29": {
+              "best_move": "Psychic",
+              "score": 19.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "A"
+        },
+        {
           "species": "Lickitung",
           "evolved": "Lickitung",
           "score": 168.5,
@@ -22158,6 +22206,54 @@
           "tier": "B"
         },
         {
+          "species": "Slowpoke",
+          "evolved": "Slowpoke",
+          "score": 97.5,
+          "best_moveset": [
+            "Psychic",
+            "Flamethrower",
+            "Ice Beam",
+            "Yawn"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Psychic",
+                "Yawn",
+                "Ice Beam",
+                "Return"
+              ],
+              "score": 97.5
+            },
+            {
+              "moves": [
+                "Psychic",
+                "Flamethrower",
+                "Ice Beam",
+                "Return"
+              ],
+              "score": 43.9
+            }
+          ],
+          "per_boss_mon": {
+            "Victreebel_Lv29": {
+              "best_move": "Psychic",
+              "score": 85.0
+            },
+            "Tangela_Lv24": {
+              "best_move": "Flamethrower",
+              "score": 12.5
+            },
+            "Vileplume_Lv29": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "B"
+        },
+        {
           "species": "Bulbasaur",
           "evolved": "Ivysaur",
           "score": 96.7,
@@ -22446,6 +22542,54 @@
           "tier": "C"
         },
         {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 77.7,
+          "best_moveset": [
+            "Ice Beam",
+            "Psychic",
+            "Bubble Beam",
+            "Light Screen"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Psychic",
+                "Thunderbolt",
+                "Light Screen"
+              ],
+              "score": 77.7
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Light Screen",
+                "Bubble Beam",
+                "Thunderbolt"
+              ],
+              "score": 77.7
+            }
+          ],
+          "per_boss_mon": {
+            "Victreebel_Lv29": {
+              "best_move": "Ice Beam",
+              "score": 77.7
+            },
+            "Tangela_Lv24": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Vileplume_Lv29": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "C"
+        },
+        {
           "species": "Jigglypuff",
           "evolved": "Jigglypuff",
           "score": 75.6,
@@ -22542,6 +22686,54 @@
           "tier": "C"
         },
         {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 73.9,
+          "best_moveset": [
+            "Ice Beam",
+            "Return",
+            "Water Pulse",
+            "Attract"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Return",
+                "Water Pulse",
+                "Supersonic"
+              ],
+              "score": 73.9
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Water Pulse",
+                "Secret Power",
+                "Attract"
+              ],
+              "score": 73.9
+            }
+          ],
+          "per_boss_mon": {
+            "Victreebel_Lv29": {
+              "best_move": "Ice Beam",
+              "score": 73.9
+            },
+            "Tangela_Lv24": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Vileplume_Lv29": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "C"
+        },
+        {
           "species": "Squirtle",
           "evolved": "Wartortle",
           "score": 64.8,
@@ -22587,6 +22779,54 @@
           },
           "variants_tested": 6,
           "first_route": "Starter",
+          "tier": "C"
+        },
+        {
+          "species": "Seadra",
+          "evolved": "Seadra",
+          "score": 56.6,
+          "best_moveset": [
+            "Ice Beam",
+            "Water Pulse",
+            "Return",
+            "Twister"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Water Pulse",
+                "Return",
+                "Leer"
+              ],
+              "score": 56.6
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Water Pulse",
+                "Return",
+                "Attract"
+              ],
+              "score": 56.6
+            }
+          ],
+          "per_boss_mon": {
+            "Victreebel_Lv29": {
+              "best_move": "Ice Beam",
+              "score": 56.6
+            },
+            "Tangela_Lv24": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Vileplume_Lv29": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
           "tier": "C"
         },
         {
@@ -22732,6 +22972,54 @@
           "variants_tested": 6,
           "first_route": "Safari Zone",
           "tier": "C"
+        },
+        {
+          "species": "Psyduck",
+          "evolved": "Psyduck",
+          "score": 42.2,
+          "best_moveset": [
+            "Ice Beam",
+            "Aerial Ace",
+            "Confusion",
+            "Water Pulse"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Aerial Ace",
+                "Confusion",
+                "Return"
+              ],
+              "score": 42.2
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Aerial Ace",
+                "Confusion",
+                "Screech"
+              ],
+              "score": 42.2
+            }
+          ],
+          "per_boss_mon": {
+            "Victreebel_Lv29": {
+              "best_move": "Ice Beam",
+              "score": 42.2
+            },
+            "Tangela_Lv24": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Vileplume_Lv29": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "F"
         },
         {
           "species": "Pikachu",
@@ -23166,6 +23454,54 @@
           "tier": "F"
         },
         {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 14.7,
+          "best_moveset": [
+            "Ice Beam",
+            "Return",
+            "Water Pulse",
+            "Attract"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Return",
+                "Water Pulse",
+                "Supersonic"
+              ],
+              "score": 14.7
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Secret Power",
+                "Water Pulse",
+                "Attract"
+              ],
+              "score": 14.7
+            }
+          ],
+          "per_boss_mon": {
+            "Victreebel_Lv29": {
+              "best_move": "Ice Beam",
+              "score": 14.7
+            },
+            "Tangela_Lv24": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Vileplume_Lv29": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "F"
+        },
+        {
           "species": "Onix",
           "evolved": "Onix",
           "score": 11.3,
@@ -23439,6 +23775,40 @@
             "Champion": 32.0
           }
         },
+        "Slowpoke": {
+          "total": 165.5,
+          "bosses": {
+            "Rival - Silph Co.": 18.0,
+            "Giovanni - Silph Co.": 10.5,
+            "Koga": 13.5,
+            "Sabrina": 4.5,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 21.0,
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
+        "Starmie": {
+          "total": 165.5,
+          "bosses": {
+            "Rival - Silph Co.": 18.0,
+            "Giovanni - Silph Co.": 10.5,
+            "Koga": 13.5,
+            "Sabrina": 4.5,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 21.0,
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
         "Geodude": {
           "total": 138.0,
           "bosses": {
@@ -23505,6 +23875,23 @@
             "Agatha": 23.0,
             "Lance": 13.0,
             "Champion": 18.0
+          }
+        },
+        "Cloyster": {
+          "total": 105.0,
+          "bosses": {
+            "Rival - Silph Co.": 19.0,
+            "Giovanni - Silph Co.": 5.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 13.5,
+            "Giovanni - Viridian Gym": 11.5,
+            "Rival - Route 22 Rematch": 20.0,
+            "Lorelei": 5.0,
+            "Bruno": -5.0,
+            "Agatha": 3.0,
+            "Lance": 12.5,
+            "Champion": 20.0
           }
         },
         "Jynx": {
@@ -23575,6 +23962,23 @@
             "Champion": 6.5
           }
         },
+        "Kingler": {
+          "total": 69.0,
+          "bosses": {
+            "Rival - Silph Co.": 3.5,
+            "Giovanni - Silph Co.": 7.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Krabby": {
           "total": 69.0,
           "bosses": {
@@ -23626,6 +24030,40 @@
             "Champion": 6.5
           }
         },
+        "Psyduck": {
+          "total": 69.0,
+          "bosses": {
+            "Rival - Silph Co.": 3.5,
+            "Giovanni - Silph Co.": 7.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
+        "Seadra": {
+          "total": 69.0,
+          "bosses": {
+            "Rival - Silph Co.": 3.5,
+            "Giovanni - Silph Co.": 7.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Seaking": {
           "total": 69.0,
           "bosses": {
@@ -23643,7 +24081,41 @@
             "Champion": 6.5
           }
         },
+        "Shellder": {
+          "total": 69.0,
+          "bosses": {
+            "Rival - Silph Co.": 3.5,
+            "Giovanni - Silph Co.": 7.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Squirtle": {
+          "total": 69.0,
+          "bosses": {
+            "Rival - Silph Co.": 3.5,
+            "Giovanni - Silph Co.": 7.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
+        "Staryu": {
           "total": 69.0,
           "bosses": {
             "Rival - Silph Co.": 3.5,
@@ -23778,148 +24250,12 @@
             "Lance": -3.0,
             "Champion": 14.0
           }
-        },
-        "Abra": {
-          "total": 65.0,
-          "bosses": {
-            "Rival - Silph Co.": 4.5,
-            "Giovanni - Silph Co.": 7.5,
-            "Koga": 13.5,
-            "Sabrina": 1.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 6.0,
-            "Rival - Route 22 Rematch": 4.5,
-            "Lorelei": 0.0,
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
-        },
-        "Alakazam": {
-          "total": 65.0,
-          "bosses": {
-            "Rival - Silph Co.": 4.5,
-            "Giovanni - Silph Co.": 7.5,
-            "Koga": 13.5,
-            "Sabrina": 1.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 6.0,
-            "Rival - Route 22 Rematch": 4.5,
-            "Lorelei": 0.0,
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
-        },
-        "Drowzee": {
-          "total": 65.0,
-          "bosses": {
-            "Rival - Silph Co.": 4.5,
-            "Giovanni - Silph Co.": 7.5,
-            "Koga": 13.5,
-            "Sabrina": 1.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 6.0,
-            "Rival - Route 22 Rematch": 4.5,
-            "Lorelei": 0.0,
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
-        },
-        "Mr. Mime": {
-          "total": 65.0,
-          "bosses": {
-            "Rival - Silph Co.": 4.5,
-            "Giovanni - Silph Co.": 7.5,
-            "Koga": 13.5,
-            "Sabrina": 1.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 6.0,
-            "Rival - Route 22 Rematch": 4.5,
-            "Lorelei": 0.0,
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
-        },
-        "Exeggcute": {
-          "total": 53.0,
-          "bosses": {
-            "Rival - Silph Co.": 0.0,
-            "Giovanni - Silph Co.": 8.0,
-            "Koga": 4.5,
-            "Sabrina": 2.5,
-            "Blaine": -9.0,
-            "Giovanni - Viridian Gym": 18.0,
-            "Rival - Route 22 Rematch": 4.0,
-            "Lorelei": 10.5,
-            "Bruno": 22.0,
-            "Agatha": -3.5,
-            "Lance": -6.0,
-            "Champion": 2.0
-          }
-        },
-        "Exeggutor": {
-          "total": 53.0,
-          "bosses": {
-            "Rival - Silph Co.": 0.0,
-            "Giovanni - Silph Co.": 8.0,
-            "Koga": 4.5,
-            "Sabrina": 2.5,
-            "Blaine": -9.0,
-            "Giovanni - Viridian Gym": 18.0,
-            "Rival - Route 22 Rematch": 4.0,
-            "Lorelei": 10.5,
-            "Bruno": 22.0,
-            "Agatha": -3.5,
-            "Lance": -6.0,
-            "Champion": 2.0
-          }
-        },
-        "Gastly": {
-          "total": 52.5,
-          "bosses": {
-            "Rival - Silph Co.": 13.0,
-            "Giovanni - Silph Co.": 0.5,
-            "Koga": 4.5,
-            "Sabrina": 5.5,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": -9.0,
-            "Rival - Route 22 Rematch": 11.0,
-            "Lorelei": 2.5,
-            "Bruno": 6.5,
-            "Agatha": 9.0,
-            "Lance": 0.0,
-            "Champion": 9.0
-          }
-        },
-        "Gengar": {
-          "total": 52.5,
-          "bosses": {
-            "Rival - Silph Co.": 13.0,
-            "Giovanni - Silph Co.": 0.5,
-            "Koga": 4.5,
-            "Sabrina": 5.5,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": -9.0,
-            "Rival - Route 22 Rematch": 11.0,
-            "Lorelei": 2.5,
-            "Bruno": 6.5,
-            "Agatha": 9.0,
-            "Lance": 0.0,
-            "Champion": 9.0
-          }
         }
       }
     },
     "Rival - Silph Co.": {
       "level_cap": 40,
-      "species_count": 75,
+      "species_count": 81,
       "rankings": [
         {
           "species": "Snorlax",
@@ -24002,6 +24338,86 @@
           "tier": "S"
         },
         {
+          "species": "Slowpoke",
+          "evolved": "Slowbro",
+          "score": 467.5,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Flamethrower",
+            "Yawn"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Shadow Ball",
+                "Psychic"
+              ],
+              "score": 404.9
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Flamethrower",
+                "Psychic"
+              ],
+              "score": 388.1
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv37": {
+              "best_move": "Ice Beam",
+              "score": 112.0
+            },
+            "Gyarados_Lv38": {
+              "best_move": "Ice Beam",
+              "score": 124.0
+            },
+            "Growlithe_Lv35": {
+              "best_move": "Surf",
+              "score": 87.0
+            },
+            "Alakazam_Lv35": {
+              "best_move": "Surf",
+              "score": 87.0
+            },
+            "Venusaur_Lv40": {
+              "best_move": "Ice Beam",
+              "score": 27.0
+            },
+            "Growlithe_Lv38": {
+              "best_move": "Surf",
+              "score": 94.0
+            },
+            "Exeggcute_Lv35": {
+              "best_move": "Ice Beam",
+              "score": 91.0
+            },
+            "Blastoise_Lv40": {
+              "best_move": "Surf",
+              "score": 50.5
+            },
+            "Exeggcute_Lv38": {
+              "best_move": "Ice Beam",
+              "score": 98.0
+            },
+            "Gyarados_Lv35": {
+              "best_move": "Ice Beam",
+              "score": 115.0
+            },
+            "Charizard_Lv40": {
+              "best_move": "Surf",
+              "score": 119.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "S"
+        },
+        {
           "species": "Vaporeon",
           "evolved": "Vaporeon",
           "score": 436.9,
@@ -24079,6 +24495,86 @@
           },
           "variants_tested": 6,
           "first_route": "Celadon Mansion (stone)",
+          "tier": "S"
+        },
+        {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 430.7,
+          "best_moveset": [
+            "Surf",
+            "Thunderbolt",
+            "Ice Beam",
+            "Light Screen"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Thunderbolt",
+                "Ice Beam",
+                "Reflect"
+              ],
+              "score": 417.7
+            },
+            {
+              "moves": [
+                "Surf",
+                "Thunderbolt",
+                "Ice Beam",
+                "Return"
+              ],
+              "score": 411.5
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv37": {
+              "best_move": "Thunderbolt",
+              "score": 112.0
+            },
+            "Gyarados_Lv38": {
+              "best_move": "Thunderbolt",
+              "score": 124.0
+            },
+            "Growlithe_Lv35": {
+              "best_move": "Surf",
+              "score": 87.0
+            },
+            "Alakazam_Lv35": {
+              "best_move": "Surf",
+              "score": 87.0
+            },
+            "Venusaur_Lv40": {
+              "best_move": "Ice Beam",
+              "score": 5.1
+            },
+            "Growlithe_Lv38": {
+              "best_move": "Surf",
+              "score": 94.0
+            },
+            "Exeggcute_Lv35": {
+              "best_move": "Ice Beam",
+              "score": 91.0
+            },
+            "Blastoise_Lv40": {
+              "best_move": "Thunderbolt",
+              "score": 58.3
+            },
+            "Exeggcute_Lv38": {
+              "best_move": "Ice Beam",
+              "score": 98.0
+            },
+            "Gyarados_Lv35": {
+              "best_move": "Thunderbolt",
+              "score": 115.0
+            },
+            "Charizard_Lv40": {
+              "best_move": "Surf",
+              "score": 22.7
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "S"
         },
         {
@@ -24562,6 +25058,86 @@
           "tier": "S"
         },
         {
+          "species": "Psyduck",
+          "evolved": "Golduck",
+          "score": 378.2,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Screech",
+            "Return"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Aerial Ace",
+                "Return"
+              ],
+              "score": 350.6
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Aerial Ace",
+                "Confusion"
+              ],
+              "score": 344.9
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv37": {
+              "best_move": "Ice Beam",
+              "score": 112.0
+            },
+            "Gyarados_Lv38": {
+              "best_move": "Return",
+              "score": 124.0
+            },
+            "Growlithe_Lv35": {
+              "best_move": "Surf",
+              "score": 87.0
+            },
+            "Alakazam_Lv35": {
+              "best_move": "Return",
+              "score": 61.3
+            },
+            "Venusaur_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Growlithe_Lv38": {
+              "best_move": "Surf",
+              "score": 94.0
+            },
+            "Exeggcute_Lv35": {
+              "best_move": "Ice Beam",
+              "score": 91.0
+            },
+            "Blastoise_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggcute_Lv38": {
+              "best_move": "Ice Beam",
+              "score": 98.0
+            },
+            "Gyarados_Lv35": {
+              "best_move": "Return",
+              "score": 115.0
+            },
+            "Charizard_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "A"
+        },
+        {
           "species": "Squirtle",
           "evolved": "Blastoise",
           "score": 377.8,
@@ -24639,7 +25215,7 @@
           },
           "variants_tested": 6,
           "first_route": "Starter",
-          "tier": "S"
+          "tier": "A"
         },
         {
           "species": "Voltorb",
@@ -25759,7 +26335,7 @@
           },
           "variants_tested": 6,
           "first_route": "Route 19",
-          "tier": "A"
+          "tier": "B"
         },
         {
           "species": "Porygon",
@@ -25999,6 +26575,86 @@
           },
           "variants_tested": 6,
           "first_route": "Mt. Moon",
+          "tier": "B"
+        },
+        {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 309.8,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Leer"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Return",
+                "Double Team"
+              ],
+              "score": 305.1
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Secret Power",
+                "Double Team"
+              ],
+              "score": 302.1
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv37": {
+              "best_move": "Ice Beam",
+              "score": 112.0
+            },
+            "Gyarados_Lv38": {
+              "best_move": "Ice Beam",
+              "score": 124.0
+            },
+            "Growlithe_Lv35": {
+              "best_move": "Surf",
+              "score": 28.9
+            },
+            "Alakazam_Lv35": {
+              "best_move": "Return",
+              "score": 3.0
+            },
+            "Venusaur_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Growlithe_Lv38": {
+              "best_move": "Surf",
+              "score": 94.0
+            },
+            "Exeggcute_Lv35": {
+              "best_move": "Ice Beam",
+              "score": 91.0
+            },
+            "Blastoise_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggcute_Lv38": {
+              "best_move": "Ice Beam",
+              "score": 98.0
+            },
+            "Gyarados_Lv35": {
+              "best_move": "Return",
+              "score": 115.0
+            },
+            "Charizard_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "B"
         },
         {
@@ -27682,6 +28338,86 @@
           "tier": "C"
         },
         {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 201.7,
+          "best_moveset": [
+            "Surf",
+            "Thunderbolt",
+            "Ice Beam",
+            "Reflect"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Thunderbolt",
+                "Ice Beam",
+                "Light Screen"
+              ],
+              "score": 172.3
+            },
+            {
+              "moves": [
+                "Surf",
+                "Thunderbolt",
+                "Ice Beam",
+                "Psychic"
+              ],
+              "score": 148.3
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv37": {
+              "best_move": "Thunderbolt",
+              "score": 112.0
+            },
+            "Gyarados_Lv38": {
+              "best_move": "Thunderbolt",
+              "score": 108.6
+            },
+            "Growlithe_Lv35": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Alakazam_Lv35": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Growlithe_Lv38": {
+              "best_move": "Surf",
+              "score": 94.0
+            },
+            "Exeggcute_Lv35": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Blastoise_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggcute_Lv38": {
+              "best_move": "Ice Beam",
+              "score": 66.6
+            },
+            "Gyarados_Lv35": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "C"
+        },
+        {
           "species": "Ekans",
           "evolved": "Arbok",
           "score": 188.8,
@@ -28319,6 +29055,86 @@
           },
           "variants_tested": 5,
           "first_route": "Vermilion City (trade Spearow) (gift)",
+          "tier": "C"
+        },
+        {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 134.2,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Return",
+            "Leer"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Return",
+                "Double Team"
+              ],
+              "score": 132.4
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Return",
+                "Rain Dance"
+              ],
+              "score": 132.4
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv37": {
+              "best_move": "Ice Beam",
+              "score": 112.0
+            },
+            "Gyarados_Lv38": {
+              "best_move": "Return",
+              "score": 16.1
+            },
+            "Growlithe_Lv35": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Alakazam_Lv35": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Growlithe_Lv38": {
+              "best_move": "Surf",
+              "score": 34.1
+            },
+            "Exeggcute_Lv35": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Blastoise_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggcute_Lv38": {
+              "best_move": "Ice Beam",
+              "score": 16.5
+            },
+            "Gyarados_Lv35": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv40": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
           "tier": "C"
         },
         {
@@ -29926,11 +30742,25 @@
         {
           "species": [
             "Snorlax",
-            "Mr. Mime"
+            "Slowpoke"
           ],
           "evolved": [
             "Snorlax",
-            "Mr. Mime"
+            "Slowbro"
+          ],
+          "core_score": 1172.0,
+          "combined_coverage": 1168.0,
+          "switch_safety": 4,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Snorlax",
+            "Starmie"
+          ],
+          "evolved": [
+            "Snorlax",
+            "Starmie"
           ],
           "core_score": 1141.6,
           "combined_coverage": 1137.6,
@@ -29996,39 +30826,25 @@
         {
           "species": [
             "Snorlax",
+            "Psyduck"
+          ],
+          "evolved": [
+            "Snorlax",
+            "Golduck"
+          ],
+          "core_score": 1137.6,
+          "combined_coverage": 1137.6,
+          "switch_safety": 0,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Snorlax",
             "Squirtle"
           ],
           "evolved": [
             "Snorlax",
             "Blastoise"
-          ],
-          "core_score": 1137.6,
-          "combined_coverage": 1137.6,
-          "switch_safety": 0,
-          "shared_weaknesses": []
-        },
-        {
-          "species": [
-            "Snorlax",
-            "Voltorb"
-          ],
-          "evolved": [
-            "Snorlax",
-            "Electrode"
-          ],
-          "core_score": 1137.6,
-          "combined_coverage": 1137.6,
-          "switch_safety": 0,
-          "shared_weaknesses": []
-        },
-        {
-          "species": [
-            "Snorlax",
-            "Arcanine"
-          ],
-          "evolved": [
-            "Snorlax",
-            "Arcanine"
           ],
           "core_score": 1137.6,
           "combined_coverage": 1137.6,
@@ -30099,6 +30915,38 @@
             "Agatha": 0.0,
             "Lance": 2.0,
             "Champion": 32.0
+          }
+        },
+        "Slowpoke": {
+          "total": 147.5,
+          "bosses": {
+            "Giovanni - Silph Co.": 10.5,
+            "Koga": 13.5,
+            "Sabrina": 4.5,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 21.0,
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
+        "Starmie": {
+          "total": 147.5,
+          "bosses": {
+            "Giovanni - Silph Co.": 10.5,
+            "Koga": 13.5,
+            "Sabrina": 4.5,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 21.0,
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
           }
         },
         "Geodude": {
@@ -30181,6 +31029,22 @@
             "Champion": 10.5
           }
         },
+        "Cloyster": {
+          "total": 86.0,
+          "bosses": {
+            "Giovanni - Silph Co.": 5.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 13.5,
+            "Giovanni - Viridian Gym": 11.5,
+            "Rival - Route 22 Rematch": 20.0,
+            "Lorelei": 5.0,
+            "Bruno": -5.0,
+            "Agatha": 3.0,
+            "Lance": 12.5,
+            "Champion": 20.0
+          }
+        },
         "Tentacool": {
           "total": 85.5,
           "bosses": {
@@ -30214,6 +31078,22 @@
           }
         },
         "Horsea": {
+          "total": 65.5,
+          "bosses": {
+            "Giovanni - Silph Co.": 7.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
+        "Kingler": {
           "total": 65.5,
           "bosses": {
             "Giovanni - Silph Co.": 7.5,
@@ -30277,6 +31157,38 @@
             "Champion": 6.5
           }
         },
+        "Psyduck": {
+          "total": 65.5,
+          "bosses": {
+            "Giovanni - Silph Co.": 7.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
+        "Seadra": {
+          "total": 65.5,
+          "bosses": {
+            "Giovanni - Silph Co.": 7.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Seaking": {
           "total": 65.5,
           "bosses": {
@@ -30293,7 +31205,39 @@
             "Champion": 6.5
           }
         },
+        "Shellder": {
+          "total": 65.5,
+          "bosses": {
+            "Giovanni - Silph Co.": 7.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Squirtle": {
+          "total": 65.5,
+          "bosses": {
+            "Giovanni - Silph Co.": 7.5,
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
+        "Staryu": {
           "total": 65.5,
           "bosses": {
             "Giovanni - Silph Co.": 7.5,
@@ -30420,140 +31364,12 @@
             "Lance": -3.0,
             "Champion": 14.0
           }
-        },
-        "Fearow": {
-          "total": 53.5,
-          "bosses": {
-            "Giovanni - Silph Co.": 4.5,
-            "Koga": 0.0,
-            "Sabrina": 4.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
-        },
-        "Pidgeotto": {
-          "total": 53.5,
-          "bosses": {
-            "Giovanni - Silph Co.": 4.5,
-            "Koga": 0.0,
-            "Sabrina": 4.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
-        },
-        "Pidgey": {
-          "total": 53.5,
-          "bosses": {
-            "Giovanni - Silph Co.": 4.5,
-            "Koga": 0.0,
-            "Sabrina": 4.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
-        },
-        "Spearow": {
-          "total": 53.5,
-          "bosses": {
-            "Giovanni - Silph Co.": 4.5,
-            "Koga": 0.0,
-            "Sabrina": 4.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
-        },
-        "Exeggcute": {
-          "total": 53.0,
-          "bosses": {
-            "Giovanni - Silph Co.": 8.0,
-            "Koga": 4.5,
-            "Sabrina": 2.5,
-            "Blaine": -9.0,
-            "Giovanni - Viridian Gym": 18.0,
-            "Rival - Route 22 Rematch": 4.0,
-            "Lorelei": 10.5,
-            "Bruno": 22.0,
-            "Agatha": -3.5,
-            "Lance": -6.0,
-            "Champion": 2.0
-          }
-        },
-        "Exeggutor": {
-          "total": 53.0,
-          "bosses": {
-            "Giovanni - Silph Co.": 8.0,
-            "Koga": 4.5,
-            "Sabrina": 2.5,
-            "Blaine": -9.0,
-            "Giovanni - Viridian Gym": 18.0,
-            "Rival - Route 22 Rematch": 4.0,
-            "Lorelei": 10.5,
-            "Bruno": 22.0,
-            "Agatha": -3.5,
-            "Lance": -6.0,
-            "Champion": 2.0
-          }
-        },
-        "Charmander": {
-          "total": 47.5,
-          "bosses": {
-            "Giovanni - Silph Co.": 4.5,
-            "Koga": 0.0,
-            "Sabrina": 4.0,
-            "Blaine": 4.5,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 10.5,
-            "Lorelei": -4.5,
-            "Bruno": 14.0,
-            "Agatha": 0.0,
-            "Lance": -5.0,
-            "Champion": 10.5
-          }
-        },
-        "Nidoking": {
-          "total": 43.0,
-          "bosses": {
-            "Giovanni - Silph Co.": 9.0,
-            "Koga": 18.0,
-            "Sabrina": -5.0,
-            "Blaine": 13.5,
-            "Giovanni - Viridian Gym": 7.0,
-            "Rival - Route 22 Rematch": -1.5,
-            "Lorelei": -24.0,
-            "Bruno": 7.5,
-            "Agatha": 18.0,
-            "Lance": -2.0,
-            "Champion": 2.5
-          }
         }
       }
     },
     "Giovanni - Silph Co.": {
       "level_cap": 41,
-      "species_count": 76,
+      "species_count": 82,
       "rankings": [
         {
           "species": "Bulbasaur",
@@ -30868,6 +31684,58 @@
           "tier": "S"
         },
         {
+          "species": "Slowpoke",
+          "evolved": "Slowbro",
+          "score": 486.0,
+          "best_moveset": [
+            "Surf",
+            "Psychic",
+            "Ice Beam",
+            "Brick Break"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Psychic",
+                "Ice Beam",
+                "Flamethrower"
+              ],
+              "score": 486.0
+            },
+            {
+              "moves": [
+                "Surf",
+                "Psychic",
+                "Ice Beam",
+                "Yawn"
+              ],
+              "score": 486.0
+            }
+          ],
+          "per_boss_mon": {
+            "Nidorino_Lv37": {
+              "best_move": "Psychic",
+              "score": 103.0
+            },
+            "Kangaskhan_Lv35": {
+              "best_move": "Surf",
+              "score": 129.0
+            },
+            "Rhyhorn_Lv37": {
+              "best_move": "Surf",
+              "score": 117.0
+            },
+            "Nidoqueen_Lv41": {
+              "best_move": "Surf",
+              "score": 137.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "S"
+        },
+        {
           "species": "Snorlax",
           "evolved": "Snorlax",
           "score": 486.0,
@@ -30917,6 +31785,110 @@
           },
           "variants_tested": 6,
           "first_route": "Route 12 / Route 16 (static x2) (gift)",
+          "tier": "S"
+        },
+        {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 477.0,
+          "best_moveset": [
+            "Surf",
+            "Psychic",
+            "Ice Beam",
+            "Reflect"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Psychic",
+                "Ice Beam",
+                "Thunderbolt"
+              ],
+              "score": 355.0
+            },
+            {
+              "moves": [
+                "Surf",
+                "Psychic",
+                "Ice Beam",
+                "Light Screen"
+              ],
+              "score": 355.0
+            }
+          ],
+          "per_boss_mon": {
+            "Nidorino_Lv37": {
+              "best_move": "Psychic",
+              "score": 103.0
+            },
+            "Kangaskhan_Lv35": {
+              "best_move": "Surf",
+              "score": 129.0
+            },
+            "Rhyhorn_Lv37": {
+              "best_move": "Surf",
+              "score": 117.0
+            },
+            "Nidoqueen_Lv41": {
+              "best_move": "Surf",
+              "score": 128.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "S"
+        },
+        {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 474.4,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Double Team"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Return",
+                "Leer"
+              ],
+              "score": 474.4
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Return",
+                "Rain Dance"
+              ],
+              "score": 474.4
+            }
+          ],
+          "per_boss_mon": {
+            "Nidorino_Lv37": {
+              "best_move": "Ice Beam",
+              "score": 103.0
+            },
+            "Kangaskhan_Lv35": {
+              "best_move": "Ice Beam",
+              "score": 129.0
+            },
+            "Rhyhorn_Lv37": {
+              "best_move": "Surf",
+              "score": 117.0
+            },
+            "Nidoqueen_Lv41": {
+              "best_move": "Ice Beam",
+              "score": 125.4
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "S"
         },
         {
@@ -31073,7 +32045,7 @@
           },
           "variants_tested": 6,
           "first_route": "Silph Co. 7F (gift) (gift)",
-          "tier": "S"
+          "tier": "A"
         },
         {
           "species": "Vaporeon",
@@ -32321,6 +33293,58 @@
           },
           "variants_tested": 5,
           "first_route": "Celadon Game Corner (5500 coins FR / 2500 coins LG) (gift)",
+          "tier": "B"
+        },
+        {
+          "species": "Psyduck",
+          "evolved": "Golduck",
+          "score": 230.7,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Brick Break",
+            "Confusion"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Brick Break",
+                "Iron Tail"
+              ],
+              "score": 230.7
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Brick Break",
+                "Dig"
+              ],
+              "score": 230.7
+            }
+          ],
+          "per_boss_mon": {
+            "Nidorino_Lv37": {
+              "best_move": "Surf",
+              "score": 103.0
+            },
+            "Kangaskhan_Lv35": {
+              "best_move": "Surf",
+              "score": 127.7
+            },
+            "Rhyhorn_Lv37": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Nidoqueen_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
           "tier": "B"
         },
         {
@@ -33572,6 +34596,58 @@
           "tier": "C"
         },
         {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 165.1,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Psychic",
+            "Reflect"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Psychic",
+                "Thunderbolt"
+              ],
+              "score": 127.4
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Psychic",
+                "Light Screen"
+              ],
+              "score": 127.4
+            }
+          ],
+          "per_boss_mon": {
+            "Nidorino_Lv37": {
+              "best_move": "Psychic",
+              "score": 103.0
+            },
+            "Kangaskhan_Lv35": {
+              "best_move": "Surf",
+              "score": 62.1
+            },
+            "Rhyhorn_Lv37": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Nidoqueen_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "C"
+        },
+        {
           "species": "Farfetch'd",
           "evolved": "Farfetch'd",
           "score": 164.2,
@@ -34144,6 +35220,58 @@
           "tier": "C"
         },
         {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 129.2,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Return",
+            "Double Team"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Return",
+                "Leer"
+              ],
+              "score": 129.2
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Return",
+                "Rain Dance"
+              ],
+              "score": 129.2
+            }
+          ],
+          "per_boss_mon": {
+            "Nidorino_Lv37": {
+              "best_move": "Return",
+              "score": 103.0
+            },
+            "Kangaskhan_Lv35": {
+              "best_move": "Surf",
+              "score": 26.2
+            },
+            "Rhyhorn_Lv37": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Nidoqueen_Lv41": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "C"
+        },
+        {
           "species": "Nidoran F",
           "evolved": "Nidorina",
           "score": 123.9,
@@ -34511,34 +35639,6 @@
       "team_cores": [
         {
           "species": [
-            "Geodude",
-            "Pinsir"
-          ],
-          "evolved": [
-            "Graveler",
-            "Pinsir"
-          ],
-          "core_score": 498.0,
-          "combined_coverage": 486.0,
-          "switch_safety": 12,
-          "shared_weaknesses": []
-        },
-        {
-          "species": [
-            "Golem",
-            "Pinsir"
-          ],
-          "evolved": [
-            "Golem",
-            "Pinsir"
-          ],
-          "core_score": 498.0,
-          "combined_coverage": 486.0,
-          "switch_safety": 12,
-          "shared_weaknesses": []
-        },
-        {
-          "species": [
             "Exeggutor",
             "Geodude"
           ],
@@ -34588,25 +35688,39 @@
         {
           "species": [
             "Bulbasaur",
-            "Lapras"
+            "Slowpoke"
           ],
           "evolved": [
             "Venusaur",
-            "Lapras"
+            "Slowbro"
           ],
-          "core_score": 494.0,
+          "core_score": 496.0,
           "combined_coverage": 486.0,
-          "switch_safety": 8,
+          "switch_safety": 10,
           "shared_weaknesses": []
         },
         {
           "species": [
             "Bulbasaur",
-            "Vaporeon"
+            "Starmie"
           ],
           "evolved": [
             "Venusaur",
-            "Vaporeon"
+            "Starmie"
+          ],
+          "core_score": 496.0,
+          "combined_coverage": 486.0,
+          "switch_safety": 10,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Bulbasaur",
+            "Cloyster"
+          ],
+          "evolved": [
+            "Venusaur",
+            "Cloyster"
           ],
           "core_score": 494.0,
           "combined_coverage": 486.0,
@@ -34616,25 +35730,11 @@
         {
           "species": [
             "Exeggutor",
-            "Lapras"
+            "Cloyster"
           ],
           "evolved": [
             "Exeggutor",
-            "Lapras"
-          ],
-          "core_score": 494.0,
-          "combined_coverage": 486.0,
-          "switch_safety": 8,
-          "shared_weaknesses": []
-        },
-        {
-          "species": [
-            "Exeggutor",
-            "Vaporeon"
-          ],
-          "evolved": [
-            "Exeggutor",
-            "Vaporeon"
+            "Cloyster"
           ],
           "core_score": 494.0,
           "combined_coverage": 486.0,
@@ -34655,6 +35755,38 @@
           "switch_safety": 10,
           "shared_weaknesses": [
             "Ice"
+          ]
+        },
+        {
+          "species": [
+            "Bulbasaur",
+            "Golem"
+          ],
+          "evolved": [
+            "Venusaur",
+            "Golem"
+          ],
+          "core_score": 493.0,
+          "combined_coverage": 486.0,
+          "switch_safety": 10,
+          "shared_weaknesses": [
+            "Ice"
+          ]
+        },
+        {
+          "species": [
+            "Geodude",
+            "Slowpoke"
+          ],
+          "evolved": [
+            "Graveler",
+            "Slowbro"
+          ],
+          "core_score": 493.0,
+          "combined_coverage": 486.0,
+          "switch_safety": 10,
+          "shared_weaknesses": [
+            "Grass"
           ]
         }
       ],
@@ -34687,6 +35819,36 @@
             "Agatha": 0.0,
             "Lance": 2.0,
             "Champion": 32.0
+          }
+        },
+        "Slowpoke": {
+          "total": 137.0,
+          "bosses": {
+            "Koga": 13.5,
+            "Sabrina": 4.5,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 21.0,
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
+        "Starmie": {
+          "total": 137.0,
+          "bosses": {
+            "Koga": 13.5,
+            "Sabrina": 4.5,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 21.0,
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
           }
         },
         "Geodude": {
@@ -34764,6 +35926,21 @@
             "Champion": 10.5
           }
         },
+        "Cloyster": {
+          "total": 80.5,
+          "bosses": {
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 13.5,
+            "Giovanni - Viridian Gym": 11.5,
+            "Rival - Route 22 Rematch": 20.0,
+            "Lorelei": 5.0,
+            "Bruno": -5.0,
+            "Agatha": 3.0,
+            "Lance": 12.5,
+            "Champion": 20.0
+          }
+        },
         "Lapras": {
           "total": 80.5,
           "bosses": {
@@ -34824,6 +36001,21 @@
             "Champion": 6.5
           }
         },
+        "Kingler": {
+          "total": 58.0,
+          "bosses": {
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Krabby": {
           "total": 58.0,
           "bosses": {
@@ -34869,6 +36061,36 @@
             "Champion": 6.5
           }
         },
+        "Psyduck": {
+          "total": 58.0,
+          "bosses": {
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
+        "Seadra": {
+          "total": 58.0,
+          "bosses": {
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Seaking": {
           "total": 58.0,
           "bosses": {
@@ -34884,7 +36106,37 @@
             "Champion": 6.5
           }
         },
+        "Shellder": {
+          "total": 58.0,
+          "bosses": {
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Squirtle": {
+          "total": 58.0,
+          "bosses": {
+            "Koga": 0.0,
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
+        "Staryu": {
           "total": 58.0,
           "bosses": {
             "Koga": 0.0,
@@ -34988,132 +36240,12 @@
             "Lance": -3.0,
             "Champion": 14.0
           }
-        },
-        "Farfetch'd": {
-          "total": 49.0,
-          "bosses": {
-            "Koga": 0.0,
-            "Sabrina": 4.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
-        },
-        "Fearow": {
-          "total": 49.0,
-          "bosses": {
-            "Koga": 0.0,
-            "Sabrina": 4.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
-        },
-        "Pidgeotto": {
-          "total": 49.0,
-          "bosses": {
-            "Koga": 0.0,
-            "Sabrina": 4.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
-        },
-        "Pidgey": {
-          "total": 49.0,
-          "bosses": {
-            "Koga": 0.0,
-            "Sabrina": 4.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
-        },
-        "Spearow": {
-          "total": 49.0,
-          "bosses": {
-            "Koga": 0.0,
-            "Sabrina": 4.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
-        },
-        "Exeggcute": {
-          "total": 45.0,
-          "bosses": {
-            "Koga": 4.5,
-            "Sabrina": 2.5,
-            "Blaine": -9.0,
-            "Giovanni - Viridian Gym": 18.0,
-            "Rival - Route 22 Rematch": 4.0,
-            "Lorelei": 10.5,
-            "Bruno": 22.0,
-            "Agatha": -3.5,
-            "Lance": -6.0,
-            "Champion": 2.0
-          }
-        },
-        "Exeggutor": {
-          "total": 45.0,
-          "bosses": {
-            "Koga": 4.5,
-            "Sabrina": 2.5,
-            "Blaine": -9.0,
-            "Giovanni - Viridian Gym": 18.0,
-            "Rival - Route 22 Rematch": 4.0,
-            "Lorelei": 10.5,
-            "Bruno": 22.0,
-            "Agatha": -3.5,
-            "Lance": -6.0,
-            "Champion": 2.0
-          }
-        },
-        "Charmander": {
-          "total": 43.0,
-          "bosses": {
-            "Koga": 0.0,
-            "Sabrina": 4.0,
-            "Blaine": 4.5,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 10.5,
-            "Lorelei": -4.5,
-            "Bruno": 14.0,
-            "Agatha": 0.0,
-            "Lance": -5.0,
-            "Champion": 10.5
-          }
         }
       }
     },
     "Koga": {
       "level_cap": 43,
-      "species_count": 76,
+      "species_count": 82,
       "rankings": [
         {
           "species": "Alakazam",
@@ -35269,6 +36401,58 @@
           },
           "variants_tested": 6,
           "first_route": "Mt. Moon (stone)",
+          "tier": "S"
+        },
+        {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 390.0,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Double Team"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Return",
+                "Leer"
+              ],
+              "score": 390.0
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Return",
+                "Rain Dance"
+              ],
+              "score": 390.0
+            }
+          ],
+          "per_boss_mon": {
+            "Koffing_Lv37": {
+              "best_move": "Ice Beam",
+              "score": 76.0
+            },
+            "Muk_Lv39": {
+              "best_move": "Return",
+              "score": 130.0
+            },
+            "Koffing #2_Lv37": {
+              "best_move": "Ice Beam",
+              "score": 76.0
+            },
+            "Weezing_Lv43": {
+              "best_move": "Ice Beam",
+              "score": 108.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "S"
         },
         {
@@ -36000,6 +37184,58 @@
           "tier": "S"
         },
         {
+          "species": "Slowpoke",
+          "evolved": "Slowbro",
+          "score": 390.0,
+          "best_moveset": [
+            "Psychic",
+            "Surf",
+            "Flamethrower",
+            "Ice Beam"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Psychic",
+                "Surf",
+                "Flamethrower",
+                "Dig"
+              ],
+              "score": 390.0
+            },
+            {
+              "moves": [
+                "Psychic",
+                "Surf",
+                "Ice Beam",
+                "Dig"
+              ],
+              "score": 390.0
+            }
+          ],
+          "per_boss_mon": {
+            "Koffing_Lv37": {
+              "best_move": "Psychic",
+              "score": 76.0
+            },
+            "Muk_Lv39": {
+              "best_move": "Psychic",
+              "score": 130.0
+            },
+            "Koffing #2_Lv37": {
+              "best_move": "Psychic",
+              "score": 76.0
+            },
+            "Weezing_Lv43": {
+              "best_move": "Psychic",
+              "score": 108.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "S"
+        },
+        {
           "species": "Snorlax",
           "evolved": "Snorlax",
           "score": 390.0,
@@ -36049,6 +37285,58 @@
           },
           "variants_tested": 5,
           "first_route": "Route 12 / Route 16 (static x2) (gift)",
+          "tier": "S"
+        },
+        {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 390.0,
+          "best_moveset": [
+            "Psychic",
+            "Surf",
+            "Ice Beam",
+            "Thunderbolt"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Psychic",
+                "Surf",
+                "Ice Beam",
+                "Light Screen"
+              ],
+              "score": 390.0
+            },
+            {
+              "moves": [
+                "Psychic",
+                "Surf",
+                "Ice Beam",
+                "Reflect"
+              ],
+              "score": 390.0
+            }
+          ],
+          "per_boss_mon": {
+            "Koffing_Lv37": {
+              "best_move": "Psychic",
+              "score": 76.0
+            },
+            "Muk_Lv39": {
+              "best_move": "Psychic",
+              "score": 130.0
+            },
+            "Koffing #2_Lv37": {
+              "best_move": "Psychic",
+              "score": 76.0
+            },
+            "Weezing_Lv43": {
+              "best_move": "Psychic",
+              "score": 108.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "S"
         },
         {
@@ -36985,6 +38273,58 @@
           },
           "variants_tested": 5,
           "first_route": "Pallet Town (good_rod)",
+          "tier": "A"
+        },
+        {
+          "species": "Psyduck",
+          "evolved": "Golduck",
+          "score": 292.9,
+          "best_moveset": [
+            "Confusion",
+            "Surf",
+            "Dig",
+            "Ice Beam"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Confusion",
+                "Surf",
+                "Dig",
+                "Return"
+              ],
+              "score": 292.9
+            },
+            {
+              "moves": [
+                "Confusion",
+                "Surf",
+                "Ice Beam",
+                "Return"
+              ],
+              "score": 292.9
+            }
+          ],
+          "per_boss_mon": {
+            "Koffing_Lv37": {
+              "best_move": "Surf",
+              "score": 76.0
+            },
+            "Muk_Lv39": {
+              "best_move": "Surf",
+              "score": 130.0
+            },
+            "Koffing #2_Lv37": {
+              "best_move": "Surf",
+              "score": 76.0
+            },
+            "Weezing_Lv43": {
+              "best_move": "Surf",
+              "score": 10.9
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
           "tier": "A"
         },
         {
@@ -38080,6 +39420,58 @@
           "tier": "B"
         },
         {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 199.7,
+          "best_moveset": [
+            "Psychic",
+            "Surf",
+            "Ice Beam",
+            "Reflect"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Psychic",
+                "Surf",
+                "Thunderbolt",
+                "Reflect"
+              ],
+              "score": 199.7
+            },
+            {
+              "moves": [
+                "Psychic",
+                "Surf",
+                "Ice Beam",
+                "Thunderbolt"
+              ],
+              "score": 137.8
+            }
+          ],
+          "per_boss_mon": {
+            "Koffing_Lv37": {
+              "best_move": "Psychic",
+              "score": 76.0
+            },
+            "Muk_Lv39": {
+              "best_move": "Psychic",
+              "score": 123.7
+            },
+            "Koffing #2_Lv37": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Weezing_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "B"
+        },
+        {
           "species": "Lickitung",
           "evolved": "Lickitung",
           "score": 196.6,
@@ -38285,6 +39677,58 @@
           },
           "variants_tested": 6,
           "first_route": "Mt. Moon",
+          "tier": "B"
+        },
+        {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 177.4,
+          "best_moveset": [
+            "Surf",
+            "Return",
+            "Ice Beam",
+            "Leer"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Return",
+                "Ice Beam",
+                "Double Team"
+              ],
+              "score": 143.6
+            },
+            {
+              "moves": [
+                "Surf",
+                "Return",
+                "Ice Beam",
+                "Rain Dance"
+              ],
+              "score": 143.6
+            }
+          ],
+          "per_boss_mon": {
+            "Koffing_Lv37": {
+              "best_move": "Surf",
+              "score": 76.0
+            },
+            "Muk_Lv39": {
+              "best_move": "Return",
+              "score": 101.4
+            },
+            "Koffing #2_Lv37": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Weezing_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
           "tier": "B"
         },
         {
@@ -39104,11 +40548,39 @@
         {
           "species": [
             "Bulbasaur",
+            "Cloyster"
+          ],
+          "evolved": [
+            "Venusaur",
+            "Cloyster"
+          ],
+          "core_score": 398.0,
+          "combined_coverage": 390.0,
+          "switch_safety": 8,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Bulbasaur",
             "Lapras"
           ],
           "evolved": [
             "Venusaur",
             "Lapras"
+          ],
+          "core_score": 398.0,
+          "combined_coverage": 390.0,
+          "switch_safety": 8,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Cloyster",
+            "Exeggutor"
+          ],
+          "evolved": [
+            "Cloyster",
+            "Exeggutor"
           ],
           "core_score": 398.0,
           "combined_coverage": 390.0,
@@ -39188,34 +40660,6 @@
           "combined_coverage": 390.0,
           "switch_safety": 4,
           "shared_weaknesses": []
-        },
-        {
-          "species": [
-            "Clefable",
-            "Exeggutor"
-          ],
-          "evolved": [
-            "Clefable",
-            "Exeggutor"
-          ],
-          "core_score": 394.0,
-          "combined_coverage": 390.0,
-          "switch_safety": 4,
-          "shared_weaknesses": []
-        },
-        {
-          "species": [
-            "Clefable",
-            "Gastly"
-          ],
-          "evolved": [
-            "Clefable",
-            "Haunter"
-          ],
-          "core_score": 394.0,
-          "combined_coverage": 390.0,
-          "switch_safety": 4,
-          "shared_weaknesses": []
         }
       ],
       "future_values": {
@@ -39245,6 +40689,34 @@
             "Agatha": 0.0,
             "Lance": 2.0,
             "Champion": 32.0
+          }
+        },
+        "Slowpoke": {
+          "total": 123.5,
+          "bosses": {
+            "Sabrina": 4.5,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 21.0,
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
+        "Starmie": {
+          "total": 123.5,
+          "bosses": {
+            "Sabrina": 4.5,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 21.0,
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
           }
         },
         "Geodude": {
@@ -39301,6 +40773,20 @@
             "Agatha": 23.0,
             "Lance": 13.0,
             "Champion": 18.0
+          }
+        },
+        "Cloyster": {
+          "total": 80.5,
+          "bosses": {
+            "Sabrina": 0.0,
+            "Blaine": 13.5,
+            "Giovanni - Viridian Gym": 11.5,
+            "Rival - Route 22 Rematch": 20.0,
+            "Lorelei": 5.0,
+            "Bruno": -5.0,
+            "Agatha": 3.0,
+            "Lance": 12.5,
+            "Champion": 20.0
           }
         },
         "Lapras": {
@@ -39373,6 +40859,20 @@
             "Champion": 6.5
           }
         },
+        "Kingler": {
+          "total": 58.0,
+          "bosses": {
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Krabby": {
           "total": 58.0,
           "bosses": {
@@ -39415,6 +40915,34 @@
             "Champion": 6.5
           }
         },
+        "Psyduck": {
+          "total": 58.0,
+          "bosses": {
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
+        "Seadra": {
+          "total": 58.0,
+          "bosses": {
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Seaking": {
           "total": 58.0,
           "bosses": {
@@ -39429,7 +40957,35 @@
             "Champion": 6.5
           }
         },
+        "Shellder": {
+          "total": 58.0,
+          "bosses": {
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Squirtle": {
+          "total": 58.0,
+          "bosses": {
+            "Sabrina": 0.0,
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
+        "Staryu": {
           "total": 58.0,
           "bosses": {
             "Sabrina": 0.0,
@@ -39526,124 +41082,12 @@
             "Lance": -3.0,
             "Champion": 14.0
           }
-        },
-        "Spearow": {
-          "total": 49.0,
-          "bosses": {
-            "Sabrina": 4.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
-        },
-        "Charmander": {
-          "total": 43.0,
-          "bosses": {
-            "Sabrina": 4.0,
-            "Blaine": 4.5,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 10.5,
-            "Lorelei": -4.5,
-            "Bruno": 14.0,
-            "Agatha": 0.0,
-            "Lance": -5.0,
-            "Champion": 10.5
-          }
-        },
-        "Exeggcute": {
-          "total": 40.5,
-          "bosses": {
-            "Sabrina": 2.5,
-            "Blaine": -9.0,
-            "Giovanni - Viridian Gym": 18.0,
-            "Rival - Route 22 Rematch": 4.0,
-            "Lorelei": 10.5,
-            "Bruno": 22.0,
-            "Agatha": -3.5,
-            "Lance": -6.0,
-            "Champion": 2.0
-          }
-        },
-        "Exeggutor": {
-          "total": 40.5,
-          "bosses": {
-            "Sabrina": 2.5,
-            "Blaine": -9.0,
-            "Giovanni - Viridian Gym": 18.0,
-            "Rival - Route 22 Rematch": 4.0,
-            "Lorelei": 10.5,
-            "Bruno": 22.0,
-            "Agatha": -3.5,
-            "Lance": -6.0,
-            "Champion": 2.0
-          }
-        },
-        "Abra": {
-          "total": 39.5,
-          "bosses": {
-            "Sabrina": 1.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 6.0,
-            "Rival - Route 22 Rematch": 4.5,
-            "Lorelei": 0.0,
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
-        },
-        "Alakazam": {
-          "total": 39.5,
-          "bosses": {
-            "Sabrina": 1.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 6.0,
-            "Rival - Route 22 Rematch": 4.5,
-            "Lorelei": 0.0,
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
-        },
-        "Drowzee": {
-          "total": 39.5,
-          "bosses": {
-            "Sabrina": 1.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 6.0,
-            "Rival - Route 22 Rematch": 4.5,
-            "Lorelei": 0.0,
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
-        },
-        "Mr. Mime": {
-          "total": 39.5,
-          "bosses": {
-            "Sabrina": 1.0,
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 6.0,
-            "Rival - Route 22 Rematch": 4.5,
-            "Lorelei": 0.0,
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
         }
       }
     },
     "Sabrina": {
       "level_cap": 43,
-      "species_count": 87,
+      "species_count": 91,
       "rankings": [
         {
           "species": "Clefable",
@@ -40214,7 +41658,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "S"
         },
         {
@@ -40267,6 +41711,58 @@
           },
           "variants_tested": 5,
           "first_route": "Route 12 / Route 16 (static x2) (gift)",
+          "tier": "S"
+        },
+        {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 355.0,
+          "best_moveset": [
+            "Psychic",
+            "Surf",
+            "Ice Beam",
+            "Light Screen"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Psychic",
+                "Surf",
+                "Thunderbolt",
+                "Light Screen"
+              ],
+              "score": 355.0
+            },
+            {
+              "moves": [
+                "Psychic",
+                "Surf",
+                "Ice Beam",
+                "Thunderbolt"
+              ],
+              "score": 342.9
+            }
+          ],
+          "per_boss_mon": {
+            "Kadabra_Lv38": {
+              "best_move": "Surf",
+              "score": 78.0
+            },
+            "Mr. Mime_Lv37": {
+              "best_move": "Surf",
+              "score": 76.0
+            },
+            "Venomoth_Lv38": {
+              "best_move": "Psychic",
+              "score": 101.0
+            },
+            "Alakazam_Lv43": {
+              "best_move": "Surf",
+              "score": 100.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "S"
         },
         {
@@ -41722,7 +43218,7 @@
             }
           },
           "variants_tested": 5,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "A"
         },
         {
@@ -43338,6 +44834,58 @@
           "tier": "C"
         },
         {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 135.7,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Return",
+                "Blizzard"
+              ],
+              "score": 124.5
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Return",
+                "Double Team"
+              ],
+              "score": 124.5
+            }
+          ],
+          "per_boss_mon": {
+            "Kadabra_Lv38": {
+              "best_move": "Return",
+              "score": 78.0
+            },
+            "Mr. Mime_Lv37": {
+              "best_move": "Return",
+              "score": 57.7
+            },
+            "Venomoth_Lv38": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Alakazam_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "C"
+        },
+        {
           "species": "Machop",
           "evolved": "Machoke",
           "score": 133.8,
@@ -43962,6 +45510,58 @@
           "tier": "C"
         },
         {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 81.3,
+          "best_moveset": [
+            "Surf",
+            "Psychic",
+            "Ice Beam",
+            "Light Screen"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Psychic",
+                "Thunderbolt",
+                "Light Screen"
+              ],
+              "score": 81.3
+            },
+            {
+              "moves": [
+                "Surf",
+                "Light Screen",
+                "Ice Beam",
+                "Thunderbolt"
+              ],
+              "score": 81.3
+            }
+          ],
+          "per_boss_mon": {
+            "Kadabra_Lv38": {
+              "best_move": "Surf",
+              "score": 78.0
+            },
+            "Mr. Mime_Lv37": {
+              "best_move": "Surf",
+              "score": 3.3
+            },
+            "Venomoth_Lv38": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Alakazam_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "C"
+        },
+        {
           "species": "Nidoran F",
           "evolved": "Nidorina",
           "score": 78.0,
@@ -44168,6 +45768,58 @@
           "variants_tested": 5,
           "first_route": "Viridian Forest",
           "tier": "C"
+        },
+        {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 58.6,
+          "best_moveset": [
+            "Surf",
+            "Return",
+            "Toxic",
+            "Ice Beam"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Return",
+                "Toxic",
+                "Aurora Beam"
+              ],
+              "score": 58.6
+            },
+            {
+              "moves": [
+                "Surf",
+                "Return",
+                "Toxic",
+                "Blizzard"
+              ],
+              "score": 58.6
+            }
+          ],
+          "per_boss_mon": {
+            "Kadabra_Lv38": {
+              "best_move": "Return",
+              "score": 58.6
+            },
+            "Mr. Mime_Lv37": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venomoth_Lv38": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Alakazam_Lv43": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "F"
         }
       ],
       "team_cores": [
@@ -44386,6 +46038,19 @@
             "Champion": 19.0
           }
         },
+        "Starmie": {
+          "total": 119.0,
+          "bosses": {
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 21.0,
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
         "Magnemite": {
           "total": 117.5,
           "bosses": {
@@ -44503,6 +46168,19 @@
             "Champion": 20.0
           }
         },
+        "Cloyster": {
+          "total": 80.5,
+          "bosses": {
+            "Blaine": 13.5,
+            "Giovanni - Viridian Gym": 11.5,
+            "Rival - Route 22 Rematch": 20.0,
+            "Lorelei": 5.0,
+            "Bruno": -5.0,
+            "Agatha": 3.0,
+            "Lance": 12.5,
+            "Champion": 20.0
+          }
+        },
         "Dewgong": {
           "total": 80.5,
           "bosses": {
@@ -44594,6 +46272,19 @@
             "Champion": 6.5
           }
         },
+        "Kingler": {
+          "total": 58.0,
+          "bosses": {
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Krabby": {
           "total": 58.0,
           "bosses": {
@@ -44646,6 +46337,19 @@
             "Champion": 6.5
           }
         },
+        "Seadra": {
+          "total": 58.0,
+          "bosses": {
+            "Blaine": 18.0,
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 6.5,
+            "Lorelei": 5.0,
+            "Bruno": 6.0,
+            "Agatha": 0.0,
+            "Lance": -0.5,
+            "Champion": 6.5
+          }
+        },
         "Seaking": {
           "total": 58.0,
           "bosses": {
@@ -44658,64 +46362,12 @@
             "Lance": -0.5,
             "Champion": 6.5
           }
-        },
-        "Squirtle": {
-          "total": 58.0,
-          "bosses": {
-            "Blaine": 18.0,
-            "Giovanni - Viridian Gym": 16.5,
-            "Rival - Route 22 Rematch": 6.5,
-            "Lorelei": 5.0,
-            "Bruno": 6.0,
-            "Agatha": 0.0,
-            "Lance": -0.5,
-            "Champion": 6.5
-          }
-        },
-        "Vaporeon": {
-          "total": 58.0,
-          "bosses": {
-            "Blaine": 18.0,
-            "Giovanni - Viridian Gym": 16.5,
-            "Rival - Route 22 Rematch": 6.5,
-            "Lorelei": 5.0,
-            "Bruno": 6.0,
-            "Agatha": 0.0,
-            "Lance": -0.5,
-            "Champion": 6.5
-          }
-        },
-        "Doduo": {
-          "total": 45.0,
-          "bosses": {
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
-        },
-        "Farfetch'd": {
-          "total": 45.0,
-          "bosses": {
-            "Blaine": 0.0,
-            "Giovanni - Viridian Gym": 9.0,
-            "Rival - Route 22 Rematch": 14.0,
-            "Lorelei": -10.0,
-            "Bruno": 10.5,
-            "Agatha": 10.5,
-            "Lance": -3.0,
-            "Champion": 14.0
-          }
         }
       }
     },
     "Blaine": {
       "level_cap": 47,
-      "species_count": 87,
+      "species_count": 91,
       "rankings": [
         {
           "species": "Aerodactyl",
@@ -44870,7 +46522,7 @@
             }
           },
           "variants_tested": 5,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "S"
         },
         {
@@ -45234,7 +46886,7 @@
             }
           },
           "variants_tested": 5,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "S"
         },
         {
@@ -45339,6 +46991,58 @@
           },
           "variants_tested": 6,
           "first_route": "Starter",
+          "tier": "S"
+        },
+        {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 435.0,
+          "best_moveset": [
+            "Surf",
+            "Psychic",
+            "Ice Beam",
+            "Thunderbolt"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Psychic",
+                "Ice Beam"
+              ],
+              "score": 435.0
+            },
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Psychic",
+                "Thunderbolt"
+              ],
+              "score": 435.0
+            }
+          ],
+          "per_boss_mon": {
+            "Growlithe_Lv42": {
+              "best_move": "Surf",
+              "score": 98.0
+            },
+            "Ponyta_Lv40": {
+              "best_move": "Surf",
+              "score": 90.0
+            },
+            "Rapidash_Lv42": {
+              "best_move": "Surf",
+              "score": 106.0
+            },
+            "Arcanine_Lv47": {
+              "best_move": "Surf",
+              "score": 141.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "S"
         },
         {
@@ -46119,6 +47823,58 @@
           },
           "variants_tested": 5,
           "first_route": "Pallet Town (good_rod)",
+          "tier": "A"
+        },
+        {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 313.4,
+          "best_moveset": [
+            "Surf",
+            "Hydro Pump",
+            "Ice Beam",
+            "Thunderbolt"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Ice Beam",
+                "Psychic"
+              ],
+              "score": 313.4
+            },
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Thunderbolt",
+                "Psychic"
+              ],
+              "score": 313.4
+            }
+          ],
+          "per_boss_mon": {
+            "Growlithe_Lv42": {
+              "best_move": "Hydro Pump",
+              "score": 98.0
+            },
+            "Ponyta_Lv40": {
+              "best_move": "Hydro Pump",
+              "score": 90.0
+            },
+            "Rapidash_Lv42": {
+              "best_move": "Hydro Pump",
+              "score": 106.0
+            },
+            "Arcanine_Lv47": {
+              "best_move": "Hydro Pump",
+              "score": 19.4
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
           "tier": "A"
         },
         {
@@ -47266,6 +49022,58 @@
           "tier": "B"
         },
         {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 244.2,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Toxic",
+                "Secret Power"
+              ],
+              "score": 244.2
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Toxic",
+                "Hyper Beam"
+              ],
+              "score": 244.2
+            }
+          ],
+          "per_boss_mon": {
+            "Growlithe_Lv42": {
+              "best_move": "Surf",
+              "score": 98.0
+            },
+            "Ponyta_Lv40": {
+              "best_move": "Surf",
+              "score": 90.0
+            },
+            "Rapidash_Lv42": {
+              "best_move": "Surf",
+              "score": 56.2
+            },
+            "Arcanine_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "B"
+        },
+        {
           "species": "Abra",
           "evolved": "Kadabra",
           "score": 243.6,
@@ -48410,6 +50218,58 @@
           "tier": "B"
         },
         {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 168.2,
+          "best_moveset": [
+            "Surf",
+            "Return",
+            "Toxic",
+            "Ice Beam"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Return",
+                "Toxic",
+                "Aurora Beam"
+              ],
+              "score": 168.2
+            },
+            {
+              "moves": [
+                "Surf",
+                "Toxic",
+                "Secret Power",
+                "Ice Beam"
+              ],
+              "score": 168.2
+            }
+          ],
+          "per_boss_mon": {
+            "Growlithe_Lv42": {
+              "best_move": "Surf",
+              "score": 98.0
+            },
+            "Ponyta_Lv40": {
+              "best_move": "Surf",
+              "score": 70.2
+            },
+            "Rapidash_Lv42": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "C"
+        },
+        {
           "species": "Magnemite",
           "evolved": "Magneton",
           "score": 165.5,
@@ -49485,6 +51345,18 @@
             "Champion": 19.0
           }
         },
+        "Starmie": {
+          "total": 101.0,
+          "bosses": {
+            "Giovanni - Viridian Gym": 16.5,
+            "Rival - Route 22 Rematch": 21.0,
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
         "Kabuto": {
           "total": 94.0,
           "bosses": {
@@ -49567,6 +51439,18 @@
             "Agatha": 23.0,
             "Lance": 13.0,
             "Champion": 18.0
+          }
+        },
+        "Cloyster": {
+          "total": 67.0,
+          "bosses": {
+            "Giovanni - Viridian Gym": 11.5,
+            "Rival - Route 22 Rematch": 20.0,
+            "Lorelei": 5.0,
+            "Bruno": -5.0,
+            "Agatha": 3.0,
+            "Lance": 12.5,
+            "Champion": 20.0
           }
         },
         "Dewgong": {
@@ -49736,36 +51620,12 @@
             "Lance": -0.5,
             "Champion": 6.5
           }
-        },
-        "Horsea": {
-          "total": 40.0,
-          "bosses": {
-            "Giovanni - Viridian Gym": 16.5,
-            "Rival - Route 22 Rematch": 6.5,
-            "Lorelei": 5.0,
-            "Bruno": 6.0,
-            "Agatha": 0.0,
-            "Lance": -0.5,
-            "Champion": 6.5
-          }
-        },
-        "Krabby": {
-          "total": 40.0,
-          "bosses": {
-            "Giovanni - Viridian Gym": 16.5,
-            "Rival - Route 22 Rematch": 6.5,
-            "Lorelei": 5.0,
-            "Bruno": 6.0,
-            "Agatha": 0.0,
-            "Lance": -0.5,
-            "Champion": 6.5
-          }
         }
       }
     },
     "Giovanni - Viridian Gym": {
       "level_cap": 50,
-      "species_count": 93,
+      "species_count": 97,
       "rankings": [
         {
           "species": "Articuno",
@@ -49877,6 +51737,62 @@
           },
           "variants_tested": 5,
           "first_route": "Starter",
+          "tier": "S"
+        },
+        {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 608.0,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Return"
+              ],
+              "score": 608.0
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Toxic"
+              ],
+              "score": 608.0
+            }
+          ],
+          "per_boss_mon": {
+            "Rhyhorn_Lv45": {
+              "best_move": "Surf",
+              "score": 127.0
+            },
+            "Dugtrio_Lv42": {
+              "best_move": "Ice Beam",
+              "score": 81.0
+            },
+            "Nidoqueen_Lv44": {
+              "best_move": "Ice Beam",
+              "score": 133.0
+            },
+            "Nidoking_Lv45": {
+              "best_move": "Ice Beam",
+              "score": 127.0
+            },
+            "Rhyhorn_Lv50": {
+              "best_move": "Surf",
+              "score": 140.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "S"
         },
         {
@@ -50156,7 +52072,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "S"
         },
         {
@@ -50492,7 +52408,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "S"
         },
         {
@@ -50605,6 +52521,62 @@
           },
           "variants_tested": 6,
           "first_route": "Starter",
+          "tier": "S"
+        },
+        {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 608.0,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Psychic",
+            "Thunderbolt"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Ice Beam",
+                "Psychic"
+              ],
+              "score": 608.0
+            },
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Psychic",
+                "Blizzard"
+              ],
+              "score": 608.0
+            }
+          ],
+          "per_boss_mon": {
+            "Rhyhorn_Lv45": {
+              "best_move": "Surf",
+              "score": 127.0
+            },
+            "Dugtrio_Lv42": {
+              "best_move": "Surf",
+              "score": 81.0
+            },
+            "Nidoqueen_Lv44": {
+              "best_move": "Surf",
+              "score": 133.0
+            },
+            "Nidoking_Lv45": {
+              "best_move": "Surf",
+              "score": 127.0
+            },
+            "Rhyhorn_Lv50": {
+              "best_move": "Surf",
+              "score": 140.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "S"
         },
         {
@@ -52456,6 +54428,62 @@
           "tier": "B"
         },
         {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 296.1,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Blizzard",
+                "Return"
+              ],
+              "score": 296.1
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Blizzard",
+                "Toxic"
+              ],
+              "score": 296.1
+            }
+          ],
+          "per_boss_mon": {
+            "Rhyhorn_Lv45": {
+              "best_move": "Surf",
+              "score": 127.0
+            },
+            "Dugtrio_Lv42": {
+              "best_move": "Surf",
+              "score": 81.0
+            },
+            "Nidoqueen_Lv44": {
+              "best_move": "Surf",
+              "score": 88.1
+            },
+            "Nidoking_Lv45": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Rhyhorn_Lv50": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "B"
+        },
+        {
           "species": "Cubone",
           "evolved": "Marowak",
           "score": 295.0,
@@ -52789,6 +54817,62 @@
           },
           "variants_tested": 5,
           "first_route": "Route 22",
+          "tier": "B"
+        },
+        {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 269.6,
+          "best_moveset": [
+            "Surf",
+            "Hydro Pump",
+            "Ice Beam",
+            "Psychic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Ice Beam",
+                "Blizzard"
+              ],
+              "score": 269.6
+            },
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Ice Beam",
+                "Thunderbolt"
+              ],
+              "score": 269.6
+            }
+          ],
+          "per_boss_mon": {
+            "Rhyhorn_Lv45": {
+              "best_move": "Hydro Pump",
+              "score": 127.0
+            },
+            "Dugtrio_Lv42": {
+              "best_move": "Hydro Pump",
+              "score": 81.0
+            },
+            "Nidoqueen_Lv44": {
+              "best_move": "Hydro Pump",
+              "score": 61.6
+            },
+            "Nidoking_Lv45": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Rhyhorn_Lv50": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
           "tier": "B"
         },
         {
@@ -54979,51 +57063,17 @@
       "team_cores": [
         {
           "species": [
-            "Exeggcute",
-            "Poliwrath"
+            "Bulbasaur",
+            "Cloyster"
           ],
           "evolved": [
-            "Exeggcute",
-            "Poliwrath"
+            "Venusaur",
+            "Cloyster"
           ],
-          "core_score": 619.0,
+          "core_score": 616.0,
           "combined_coverage": 608.0,
-          "switch_safety": 14,
-          "shared_weaknesses": [
-            "Flying"
-          ]
-        },
-        {
-          "species": [
-            "Exeggutor",
-            "Poliwrath"
-          ],
-          "evolved": [
-            "Exeggutor",
-            "Poliwrath"
-          ],
-          "core_score": 619.0,
-          "combined_coverage": 608.0,
-          "switch_safety": 14,
-          "shared_weaknesses": [
-            "Flying"
-          ]
-        },
-        {
-          "species": [
-            "Paras",
-            "Poliwrath"
-          ],
-          "evolved": [
-            "Parasect",
-            "Poliwrath"
-          ],
-          "core_score": 617.0,
-          "combined_coverage": 608.0,
-          "switch_safety": 12,
-          "shared_weaknesses": [
-            "Flying"
-          ]
+          "switch_safety": 8,
+          "shared_weaknesses": []
         },
         {
           "species": [
@@ -55061,6 +57111,34 @@
           "evolved": [
             "Venusaur",
             "Lapras"
+          ],
+          "core_score": 616.0,
+          "combined_coverage": 608.0,
+          "switch_safety": 8,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Cloyster",
+            "Exeggcute"
+          ],
+          "evolved": [
+            "Cloyster",
+            "Exeggcute"
+          ],
+          "core_score": 616.0,
+          "combined_coverage": 608.0,
+          "switch_safety": 8,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Cloyster",
+            "Exeggutor"
+          ],
+          "evolved": [
+            "Cloyster",
+            "Exeggutor"
           ],
           "core_score": 616.0,
           "combined_coverage": 608.0,
@@ -55235,6 +57313,17 @@
             "Champion": 19.0
           }
         },
+        "Starmie": {
+          "total": 84.5,
+          "bosses": {
+            "Rival - Route 22 Rematch": 21.0,
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
         "Slugma": {
           "total": 70.5,
           "bosses": {
@@ -55310,6 +57399,17 @@
             "Agatha": 3.0,
             "Lance": 11.5,
             "Champion": 14.0
+          }
+        },
+        "Cloyster": {
+          "total": 55.5,
+          "bosses": {
+            "Rival - Route 22 Rematch": 20.0,
+            "Lorelei": 5.0,
+            "Bruno": -5.0,
+            "Agatha": 3.0,
+            "Lance": 12.5,
+            "Champion": 20.0
           }
         },
         "Dewgong": {
@@ -55432,34 +57532,12 @@
             "Lance": 7.5,
             "Champion": 15.0
           }
-        },
-        "Gastly": {
-          "total": 38.0,
-          "bosses": {
-            "Rival - Route 22 Rematch": 11.0,
-            "Lorelei": 2.5,
-            "Bruno": 6.5,
-            "Agatha": 9.0,
-            "Lance": 0.0,
-            "Champion": 9.0
-          }
-        },
-        "Gengar": {
-          "total": 38.0,
-          "bosses": {
-            "Rival - Route 22 Rematch": 11.0,
-            "Lorelei": 2.5,
-            "Bruno": 6.5,
-            "Agatha": 9.0,
-            "Lance": 0.0,
-            "Champion": 9.0
-          }
         }
       }
     },
     "Rival - Route 22 Rematch": {
       "level_cap": 53,
-      "species_count": 93,
+      "species_count": 97,
       "rankings": [
         {
           "species": "Snorlax",
@@ -55602,7 +57680,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "S"
         },
         {
@@ -55822,6 +57900,78 @@
           "tier": "S"
         },
         {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 611.1,
+          "best_moveset": [
+            "Surf",
+            "Hydro Pump",
+            "Ice Beam",
+            "Thunderbolt"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Hydro Pump",
+                "Ice Beam",
+                "Thunderbolt",
+                "Bubble Beam"
+              ],
+              "score": 610.8
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Thunderbolt",
+                "Psychic"
+              ],
+              "score": 610.3
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv47": {
+              "best_move": "Ice Beam",
+              "score": 143.0
+            },
+            "Rhyhorn_Lv45": {
+              "best_move": "Hydro Pump",
+              "score": 135.0
+            },
+            "Gyarados_Lv45": {
+              "best_move": "Thunderbolt",
+              "score": 148.0
+            },
+            "Growlithe_Lv45": {
+              "best_move": "Hydro Pump",
+              "score": 112.0
+            },
+            "Alakazam_Lv47": {
+              "best_move": "Surf",
+              "score": 57.4
+            },
+            "Venusaur_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggcute_Lv45": {
+              "best_move": "Ice Beam",
+              "score": 117.0
+            },
+            "Blastoise_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "S"
+        },
+        {
           "species": "Magikarp",
           "evolved": "Gyarados",
           "score": 608.6,
@@ -56034,7 +58184,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "S"
         },
         {
@@ -56323,7 +58473,7 @@
           },
           "variants_tested": 6,
           "first_route": "Route 19",
-          "tier": "S"
+          "tier": "A"
         },
         {
           "species": "Gengar",
@@ -56827,6 +58977,78 @@
           },
           "variants_tested": 6,
           "first_route": "Route 3 (stone)",
+          "tier": "A"
+        },
+        {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 521.8,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Toxic"
+              ],
+              "score": 520.2
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Return"
+              ],
+              "score": 498.4
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv47": {
+              "best_move": "Ice Beam",
+              "score": 143.0
+            },
+            "Rhyhorn_Lv45": {
+              "best_move": "Surf",
+              "score": 135.0
+            },
+            "Gyarados_Lv45": {
+              "best_move": "Ice Beam",
+              "score": 115.7
+            },
+            "Growlithe_Lv45": {
+              "best_move": "Surf",
+              "score": 112.0
+            },
+            "Alakazam_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggcute_Lv45": {
+              "best_move": "Ice Beam",
+              "score": 117.0
+            },
+            "Blastoise_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "A"
         },
         {
@@ -59782,6 +62004,78 @@
           "tier": "C"
         },
         {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 306.2,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Blizzard",
+                "Toxic"
+              ],
+              "score": 304.7
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Blizzard",
+                "Return"
+              ],
+              "score": 293.5
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv47": {
+              "best_move": "Ice Beam",
+              "score": 143.0
+            },
+            "Rhyhorn_Lv45": {
+              "best_move": "Surf",
+              "score": 135.0
+            },
+            "Gyarados_Lv45": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Growlithe_Lv45": {
+              "best_move": "Surf",
+              "score": 53.5
+            },
+            "Alakazam_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggcute_Lv45": {
+              "best_move": "Ice Beam",
+              "score": 10.7
+            },
+            "Blastoise_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "C"
+        },
+        {
           "species": "Doduo",
           "evolved": "Dodrio",
           "score": 303.0,
@@ -59995,6 +62289,78 @@
           },
           "variants_tested": 5,
           "first_route": "Route 24 (stone)",
+          "tier": "C"
+        },
+        {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 284.4,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Thunderbolt",
+            "Light Screen"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Ice Beam",
+                "Thunderbolt"
+              ],
+              "score": 282.6
+            },
+            {
+              "moves": [
+                "Hydro Pump",
+                "Ice Beam",
+                "Thunderbolt",
+                "Bubble Beam"
+              ],
+              "score": 282.6
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv47": {
+              "best_move": "Ice Beam",
+              "score": 143.0
+            },
+            "Rhyhorn_Lv45": {
+              "best_move": "Surf",
+              "score": 135.0
+            },
+            "Gyarados_Lv45": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Growlithe_Lv45": {
+              "best_move": "Surf",
+              "score": 5.1
+            },
+            "Alakazam_Lv47": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggcute_Lv45": {
+              "best_move": "Ice Beam",
+              "score": 3.3
+            },
+            "Blastoise_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
           "tier": "C"
         },
         {
@@ -62176,25 +64542,25 @@
         {
           "species": [
             "Snorlax",
-            "Magikarp"
+            "Starmie"
           ],
           "evolved": [
             "Snorlax",
-            "Gyarados"
+            "Starmie"
           ],
-          "core_score": 1260.0,
+          "core_score": 1262.0,
           "combined_coverage": 1258.0,
-          "switch_safety": 2,
+          "switch_safety": 4,
           "shared_weaknesses": []
         },
         {
           "species": [
             "Snorlax",
-            "Tentacool"
+            "Magikarp"
           ],
           "evolved": [
             "Snorlax",
-            "Tentacruel"
+            "Gyarados"
           ],
           "core_score": 1260.0,
           "combined_coverage": 1258.0,
@@ -62357,6 +64723,16 @@
             "Champion": 19.0
           }
         },
+        "Starmie": {
+          "total": 63.5,
+          "bosses": {
+            "Lorelei": 11.0,
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
         "Kabuto": {
           "total": 62.5,
           "bosses": {
@@ -62497,6 +64873,16 @@
             "Champion": 20.0
           }
         },
+        "Cloyster": {
+          "total": 35.5,
+          "bosses": {
+            "Lorelei": 5.0,
+            "Bruno": -5.0,
+            "Agatha": 3.0,
+            "Lance": 12.5,
+            "Champion": 20.0
+          }
+        },
         "Dewgong": {
           "total": 35.5,
           "bosses": {
@@ -62586,32 +64972,12 @@
             "Lance": 7.5,
             "Champion": 15.0
           }
-        },
-        "Abra": {
-          "total": 28.0,
-          "bosses": {
-            "Lorelei": 0.0,
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
-        },
-        "Alakazam": {
-          "total": 28.0,
-          "bosses": {
-            "Lorelei": 0.0,
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
         }
       }
     },
     "Lorelei": {
       "level_cap": 54,
-      "species_count": 93,
+      "species_count": 97,
       "rankings": [
         {
           "species": "Lapras",
@@ -63002,7 +65368,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "S"
         },
         {
@@ -63174,6 +65540,62 @@
           "tier": "S"
         },
         {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 434.7,
+          "best_moveset": [
+            "Thunderbolt",
+            "Surf",
+            "Psychic",
+            "Ice Beam"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Thunderbolt",
+                "Thunder",
+                "Surf",
+                "Psychic"
+              ],
+              "score": 434.7
+            },
+            {
+              "moves": [
+                "Thunderbolt",
+                "Thunder",
+                "Hydro Pump",
+                "Psychic"
+              ],
+              "score": 434.7
+            }
+          ],
+          "per_boss_mon": {
+            "Dewgong_Lv52": {
+              "best_move": "Thunderbolt",
+              "score": 171.0
+            },
+            "Cloyster_Lv51": {
+              "best_move": "Thunderbolt",
+              "score": 127.0
+            },
+            "Slowbro_Lv52": {
+              "best_move": "Thunderbolt",
+              "score": 136.7
+            },
+            "Jynx_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Lapras_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "S"
+        },
+        {
           "species": "Clefable",
           "evolved": "Clefable",
           "score": 410.3,
@@ -63283,7 +65705,7 @@
           },
           "variants_tested": 5,
           "first_route": "Power Plant (static Lv50) (gift)",
-          "tier": "S"
+          "tier": "A"
         },
         {
           "species": "Raichu",
@@ -63450,7 +65872,7 @@
             }
           },
           "variants_tested": 5,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "A"
         },
         {
@@ -64235,7 +66657,7 @@
           },
           "variants_tested": 6,
           "first_route": "Viridian City (good_rod)",
-          "tier": "B"
+          "tier": "A"
         },
         {
           "species": "Exeggutor",
@@ -64574,6 +66996,62 @@
           "tier": "B"
         },
         {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 298.0,
+          "best_moveset": [
+            "Thunderbolt",
+            "Thunder",
+            "Surf",
+            "Light Screen"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Thunderbolt",
+                "Surf",
+                "Ice Beam",
+                "Light Screen"
+              ],
+              "score": 298.0
+            },
+            {
+              "moves": [
+                "Thunderbolt",
+                "Surf",
+                "Ice Beam",
+                "Psychic"
+              ],
+              "score": 128.8
+            }
+          ],
+          "per_boss_mon": {
+            "Dewgong_Lv52": {
+              "best_move": "Thunderbolt",
+              "score": 171.0
+            },
+            "Cloyster_Lv51": {
+              "best_move": "Thunderbolt",
+              "score": 127.0
+            },
+            "Slowbro_Lv52": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Jynx_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Lapras_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "B"
+        },
+        {
           "species": "Mankey",
           "evolved": "Primeape",
           "score": 294.5,
@@ -64851,6 +67329,62 @@
           },
           "variants_tested": 6,
           "first_route": "Mt. Moon",
+          "tier": "B"
+        },
+        {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 171.0,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Toxic",
+                "Secret Power"
+              ],
+              "score": 146.8
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Toxic"
+              ],
+              "score": 130.7
+            }
+          ],
+          "per_boss_mon": {
+            "Dewgong_Lv52": {
+              "best_move": "Return",
+              "score": 171.0
+            },
+            "Cloyster_Lv51": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Slowbro_Lv52": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Jynx_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Lapras_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "B"
         },
         {
@@ -65523,7 +68057,7 @@
           },
           "variants_tested": 6,
           "first_route": "Pokemon Tower",
-          "tier": "B"
+          "tier": "C"
         },
         {
           "species": "Meowth",
@@ -67262,6 +69796,62 @@
           "tier": "F"
         },
         {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 73.5,
+          "best_moveset": [
+            "Surf",
+            "Return",
+            "Toxic",
+            "Ice Beam"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Return",
+                "Toxic",
+                "Aurora Beam"
+              ],
+              "score": 73.5
+            },
+            {
+              "moves": [
+                "Surf",
+                "Return",
+                "Toxic",
+                "Blizzard"
+              ],
+              "score": 73.5
+            }
+          ],
+          "per_boss_mon": {
+            "Dewgong_Lv52": {
+              "best_move": "Return",
+              "score": 73.5
+            },
+            "Cloyster_Lv51": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Slowbro_Lv52": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Jynx_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Lapras_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "F"
+        },
+        {
           "species": "Diglett",
           "evolved": "Dugtrio",
           "score": 65.7,
@@ -67826,22 +70416,6 @@
         {
           "species": [
             "Lapras",
-            "Zapdos"
-          ],
-          "evolved": [
-            "Lapras",
-            "Zapdos"
-          ],
-          "core_score": 804.6,
-          "combined_coverage": 801.6,
-          "switch_safety": 6,
-          "shared_weaknesses": [
-            "Rock"
-          ]
-        },
-        {
-          "species": [
-            "Lapras",
             "Electabuzz"
           ],
           "evolved": [
@@ -67968,6 +70542,23 @@
         {
           "species": [
             "Lapras",
+            "Starmie"
+          ],
+          "evolved": [
+            "Lapras",
+            "Starmie"
+          ],
+          "core_score": 797.6,
+          "combined_coverage": 801.6,
+          "switch_safety": 2,
+          "shared_weaknesses": [
+            "Electric",
+            "Grass"
+          ]
+        },
+        {
+          "species": [
+            "Lapras",
             "Vaporeon"
           ],
           "evolved": [
@@ -68048,6 +70639,15 @@
           }
         },
         "Slowpoke": {
+          "total": 52.5,
+          "bosses": {
+            "Bruno": 20.0,
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
+        "Starmie": {
           "total": 52.5,
           "bosses": {
             "Bruno": 20.0,
@@ -68209,6 +70809,15 @@
             "Champion": 28.5
           }
         },
+        "Cloyster": {
+          "total": 30.5,
+          "bosses": {
+            "Bruno": -5.0,
+            "Agatha": 3.0,
+            "Lance": 12.5,
+            "Champion": 20.0
+          }
+        },
         "Dewgong": {
           "total": 30.5,
           "bosses": {
@@ -68235,30 +70844,12 @@
             "Lance": 12.5,
             "Champion": 20.0
           }
-        },
-        "Abra": {
-          "total": 28.0,
-          "bosses": {
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
-        },
-        "Alakazam": {
-          "total": 28.0,
-          "bosses": {
-            "Bruno": 14.0,
-            "Agatha": 9.5,
-            "Lance": 0.0,
-            "Champion": 4.5
-          }
         }
       }
     },
     "Bruno": {
       "level_cap": 56,
-      "species_count": 93,
+      "species_count": 97,
       "rankings": [
         {
           "species": "Exeggcute",
@@ -68481,7 +71072,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "S"
         },
         {
@@ -68650,6 +71241,62 @@
           },
           "variants_tested": 6,
           "first_route": "Route 12 / Route 16 (static x2) (gift)",
+          "tier": "S"
+        },
+        {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 460.4,
+          "best_moveset": [
+            "Psychic",
+            "Surf",
+            "Hydro Pump",
+            "Ice Beam"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Psychic",
+                "Surf",
+                "Hydro Pump",
+                "Blizzard"
+              ],
+              "score": 460.4
+            },
+            {
+              "moves": [
+                "Psychic",
+                "Surf",
+                "Hydro Pump",
+                "Thunderbolt"
+              ],
+              "score": 460.4
+            }
+          ],
+          "per_boss_mon": {
+            "Onix_Lv51": {
+              "best_move": "Hydro Pump",
+              "score": 112.0
+            },
+            "Hitmonchan_Lv53": {
+              "best_move": "Psychic",
+              "score": 131.0
+            },
+            "Hitmonlee_Lv53": {
+              "best_move": "Psychic",
+              "score": 131.0
+            },
+            "Onix_Lv54": {
+              "best_move": "Surf",
+              "score": 86.4
+            },
+            "Machamp_Lv56": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "S"
         },
         {
@@ -68930,7 +71577,7 @@
           },
           "variants_tested": 6,
           "first_route": "Route 3 (stone)",
-          "tier": "S"
+          "tier": "A"
         },
         {
           "species": "Poliwrath",
@@ -69882,7 +72529,7 @@
           },
           "variants_tested": 5,
           "first_route": "Route 24",
-          "tier": "B"
+          "tier": "A"
         },
         {
           "species": "Tentacool",
@@ -70217,7 +72864,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "B"
         },
         {
@@ -70498,6 +73145,62 @@
           },
           "variants_tested": 5,
           "first_route": "Power Plant (static Lv50) (gift)",
+          "tier": "B"
+        },
+        {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 239.2,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Toxic"
+              ],
+              "score": 236.6
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Return"
+              ],
+              "score": 197.0
+            }
+          ],
+          "per_boss_mon": {
+            "Onix_Lv51": {
+              "best_move": "Surf",
+              "score": 112.0
+            },
+            "Hitmonchan_Lv53": {
+              "best_move": "Return",
+              "score": 127.2
+            },
+            "Hitmonlee_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Onix_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Machamp_Lv56": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "B"
         },
         {
@@ -70893,6 +73596,62 @@
           "tier": "B"
         },
         {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 194.1,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Toxic",
+                "Secret Power"
+              ],
+              "score": 183.8
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Blizzard",
+                "Toxic"
+              ],
+              "score": 183.8
+            }
+          ],
+          "per_boss_mon": {
+            "Onix_Lv51": {
+              "best_move": "Surf",
+              "score": 112.0
+            },
+            "Hitmonchan_Lv53": {
+              "best_move": "Return",
+              "score": 82.1
+            },
+            "Hitmonlee_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Onix_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Machamp_Lv56": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "B"
+        },
+        {
           "species": "Poliwag",
           "evolved": "Poliwhirl",
           "score": 193.9,
@@ -71170,7 +73929,7 @@
           },
           "variants_tested": 6,
           "first_route": "Seafoam Islands",
-          "tier": "B"
+          "tier": "C"
         },
         {
           "species": "Kangaskhan",
@@ -71845,6 +74604,62 @@
           "tier": "C"
         },
         {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 150.9,
+          "best_moveset": [
+            "Surf",
+            "Hydro Pump",
+            "Psychic",
+            "Ice Beam"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Psychic",
+                "Blizzard"
+              ],
+              "score": 150.9
+            },
+            {
+              "moves": [
+                "Hydro Pump",
+                "Psychic",
+                "Bubble Beam",
+                "Ice Beam"
+              ],
+              "score": 150.9
+            }
+          ],
+          "per_boss_mon": {
+            "Onix_Lv51": {
+              "best_move": "Hydro Pump",
+              "score": 112.0
+            },
+            "Hitmonchan_Lv53": {
+              "best_move": "Psychic",
+              "score": 38.9
+            },
+            "Hitmonlee_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Onix_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Machamp_Lv56": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "C"
+        },
+        {
           "species": "Caterpie",
           "evolved": "Butterfree",
           "score": 150.6,
@@ -72458,7 +75273,7 @@
           },
           "variants_tested": 6,
           "first_route": "Route 3",
-          "tier": "C"
+          "tier": "F"
         },
         {
           "species": "Jigglypuff",
@@ -73500,52 +76315,6 @@
         },
         {
           "species": [
-            "Slowpoke",
-            "Nidoqueen"
-          ],
-          "evolved": [
-            "Slowbro",
-            "Nidoqueen"
-          ],
-          "core_score": 685.0,
-          "combined_coverage": 675.0,
-          "switch_safety": 10,
-          "shared_weaknesses": []
-        },
-        {
-          "species": [
-            "Exeggcute",
-            "Nidoqueen"
-          ],
-          "evolved": [
-            "Exeggcute",
-            "Nidoqueen"
-          ],
-          "core_score": 682.0,
-          "combined_coverage": 675.0,
-          "switch_safety": 10,
-          "shared_weaknesses": [
-            "Ice"
-          ]
-        },
-        {
-          "species": [
-            "Exeggutor",
-            "Nidoqueen"
-          ],
-          "evolved": [
-            "Exeggutor",
-            "Nidoqueen"
-          ],
-          "core_score": 682.0,
-          "combined_coverage": 675.0,
-          "switch_safety": 10,
-          "shared_weaknesses": [
-            "Ice"
-          ]
-        },
-        {
-          "species": [
             "Exeggcute",
             "Magikarp"
           ],
@@ -73608,6 +76377,48 @@
           "evolved": [
             "Exeggutor",
             "Snorlax"
+          ],
+          "core_score": 679.0,
+          "combined_coverage": 675.0,
+          "switch_safety": 4,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Gengar",
+            "Snorlax"
+          ],
+          "evolved": [
+            "Gengar",
+            "Snorlax"
+          ],
+          "core_score": 679.0,
+          "combined_coverage": 675.0,
+          "switch_safety": 4,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Slowpoke",
+            "Snorlax"
+          ],
+          "evolved": [
+            "Slowbro",
+            "Snorlax"
+          ],
+          "core_score": 679.0,
+          "combined_coverage": 675.0,
+          "switch_safety": 4,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Slowpoke",
+            "Pinsir"
+          ],
+          "evolved": [
+            "Slowbro",
+            "Pinsir"
           ],
           "core_score": 679.0,
           "combined_coverage": 675.0,
@@ -73704,6 +76515,14 @@
             "Champion": 24.0
           }
         },
+        "Cloyster": {
+          "total": 35.5,
+          "bosses": {
+            "Agatha": 3.0,
+            "Lance": 12.5,
+            "Champion": 20.0
+          }
+        },
         "Dewgong": {
           "total": 35.5,
           "bosses": {
@@ -73753,6 +76572,14 @@
           }
         },
         "Slowpoke": {
+          "total": 32.5,
+          "bosses": {
+            "Agatha": 9.5,
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
+        "Starmie": {
           "total": 32.5,
           "bosses": {
             "Agatha": 9.5,
@@ -73839,28 +76666,12 @@
             "Lance": 7.5,
             "Champion": 15.0
           }
-        },
-        "Dragonair": {
-          "total": 24.5,
-          "bosses": {
-            "Agatha": 0.0,
-            "Lance": 2.5,
-            "Champion": 22.0
-          }
-        },
-        "Dratini": {
-          "total": 24.5,
-          "bosses": {
-            "Agatha": 0.0,
-            "Lance": 2.5,
-            "Champion": 22.0
-          }
         }
       }
     },
     "Agatha": {
       "level_cap": 58,
-      "species_count": 88,
+      "species_count": 92,
       "rankings": [
         {
           "species": "Magnemite",
@@ -74027,7 +76838,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "S"
         },
         {
@@ -74927,6 +77738,62 @@
           "tier": "A"
         },
         {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 606.1,
+          "best_moveset": [
+            "Psychic",
+            "Ice Beam",
+            "Thunderbolt",
+            "Surf"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Psychic",
+                "Ice Beam",
+                "Thunderbolt",
+                "Hydro Pump"
+              ],
+              "score": 606.1
+            },
+            {
+              "moves": [
+                "Psychic",
+                "Ice Beam",
+                "Thunderbolt",
+                "Bubble Beam"
+              ],
+              "score": 606.1
+            }
+          ],
+          "per_boss_mon": {
+            "Gengar_Lv54": {
+              "best_move": "Psychic",
+              "score": 145.0
+            },
+            "Golbat_Lv54": {
+              "best_move": "Psychic",
+              "score": 161.0
+            },
+            "Haunter_Lv53": {
+              "best_move": "Psychic",
+              "score": 126.0
+            },
+            "Arbok_Lv56": {
+              "best_move": "Psychic",
+              "score": 150.0
+            },
+            "Gengar_Lv58": {
+              "best_move": "Psychic",
+              "score": 24.1
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "A"
+        },
+        {
           "species": "Cubone",
           "evolved": "Marowak",
           "score": 600.3,
@@ -75707,7 +78574,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "A"
         },
         {
@@ -75876,6 +78743,62 @@
           },
           "variants_tested": 6,
           "first_route": "Celadon Mansion (stone)",
+          "tier": "A"
+        },
+        {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 559.2,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Blizzard",
+                "Surf",
+                "Return"
+              ],
+              "score": 559.2
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Blizzard",
+                "Surf",
+                "Toxic"
+              ],
+              "score": 559.2
+            }
+          ],
+          "per_boss_mon": {
+            "Gengar_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 145.0
+            },
+            "Golbat_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 161.0
+            },
+            "Haunter_Lv53": {
+              "best_move": "Ice Beam",
+              "score": 126.0
+            },
+            "Arbok_Lv56": {
+              "best_move": "Ice Beam",
+              "score": 127.2
+            },
+            "Gengar_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "A"
         },
         {
@@ -77839,6 +80762,62 @@
           "tier": "B"
         },
         {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 432.2,
+          "best_moveset": [
+            "Psychic",
+            "Ice Beam",
+            "Thunderbolt",
+            "Surf"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Psychic",
+                "Ice Beam",
+                "Thunderbolt",
+                "Hydro Pump"
+              ],
+              "score": 432.2
+            },
+            {
+              "moves": [
+                "Psychic",
+                "Ice Beam",
+                "Thunderbolt",
+                "Bubble Beam"
+              ],
+              "score": 432.2
+            }
+          ],
+          "per_boss_mon": {
+            "Gengar_Lv54": {
+              "best_move": "Psychic",
+              "score": 145.0
+            },
+            "Golbat_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 161.0
+            },
+            "Haunter_Lv53": {
+              "best_move": "Psychic",
+              "score": 126.0
+            },
+            "Arbok_Lv56": {
+              "best_move": "Psychic",
+              "score": 0.2
+            },
+            "Gengar_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "B"
+        },
+        {
           "species": "Bulbasaur",
           "evolved": "Venusaur",
           "score": 306.0,
@@ -78558,6 +81537,62 @@
           "tier": "C"
         },
         {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 229.3,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Toxic",
+                "Secret Power"
+              ],
+              "score": 229.3
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Return",
+                "Double Team"
+              ],
+              "score": 229.3
+            }
+          ],
+          "per_boss_mon": {
+            "Gengar_Lv54": {
+              "best_move": "Surf",
+              "score": 145.0
+            },
+            "Golbat_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 84.3
+            },
+            "Haunter_Lv53": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arbok_Lv56": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gengar_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "C"
+        },
+        {
           "species": "Chansey",
           "evolved": "Chansey",
           "score": 214.0,
@@ -78983,6 +82018,13 @@
             "Champion": 32.0
           }
         },
+        "Cloyster": {
+          "total": 32.5,
+          "bosses": {
+            "Lance": 12.5,
+            "Champion": 20.0
+          }
+        },
         "Dewgong": {
           "total": 32.5,
           "bosses": {
@@ -79081,6 +82123,13 @@
             "Champion": 19.0
           }
         },
+        "Starmie": {
+          "total": 23.0,
+          "bosses": {
+            "Lance": 4.0,
+            "Champion": 19.0
+          }
+        },
         "Electabuzz": {
           "total": 22.5,
           "bosses": {
@@ -79115,26 +82164,12 @@
             "Lance": 7.5,
             "Champion": 15.0
           }
-        },
-        "Voltorb": {
-          "total": 22.5,
-          "bosses": {
-            "Lance": 7.5,
-            "Champion": 15.0
-          }
-        },
-        "Jynx": {
-          "total": 22.0,
-          "bosses": {
-            "Lance": 11.5,
-            "Champion": 10.5
-          }
         }
       }
     },
     "Lance": {
       "level_cap": 60,
-      "species_count": 93,
+      "species_count": 97,
       "rankings": [
         {
           "species": "Snorlax",
@@ -79753,6 +82788,62 @@
           "tier": "S"
         },
         {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 399.6,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Thunderbolt",
+            "Psychic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Hydro Pump",
+                "Thunderbolt"
+              ],
+              "score": 399.6
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Thunderbolt"
+              ],
+              "score": 399.6
+            }
+          ],
+          "per_boss_mon": {
+            "Gyarados_Lv56": {
+              "best_move": "Thunderbolt",
+              "score": 189.0
+            },
+            "Dragonair_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 146.0
+            },
+            "Dragonair #2_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 64.6
+            },
+            "Aerodactyl_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv60": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "S"
+        },
+        {
           "species": "Magikarp",
           "evolved": "Gyarados",
           "score": 389.5,
@@ -79806,7 +82897,7 @@
           },
           "variants_tested": 5,
           "first_route": "Route 4 Pokemon Center (500) (gift)",
-          "tier": "S"
+          "tier": "A"
         },
         {
           "species": "Nidoking",
@@ -80141,7 +83232,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "A"
         },
         {
@@ -82102,7 +85193,7 @@
           },
           "variants_tested": 5,
           "first_route": "Route 1",
-          "tier": "C"
+          "tier": "B"
         },
         {
           "species": "Clefairy",
@@ -82777,6 +85868,118 @@
           "tier": "C"
         },
         {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 218.6,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Blizzard",
+                "Surf",
+                "Toxic"
+              ],
+              "score": 218.6
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Blizzard",
+                "Surf",
+                "Return"
+              ],
+              "score": 183.4
+            }
+          ],
+          "per_boss_mon": {
+            "Gyarados_Lv56": {
+              "best_move": "Ice Beam",
+              "score": 189.0
+            },
+            "Dragonair_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 29.6
+            },
+            "Dragonair #2_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv60": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "C"
+        },
+        {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 215.2,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Thunderbolt",
+            "Light Screen"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Thunderbolt",
+                "Psychic"
+              ],
+              "score": 204.1
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Hydro Pump",
+                "Thunderbolt"
+              ],
+              "score": 204.1
+            }
+          ],
+          "per_boss_mon": {
+            "Gyarados_Lv56": {
+              "best_move": "Thunderbolt",
+              "score": 189.0
+            },
+            "Dragonair_Lv54": {
+              "best_move": "Ice Beam",
+              "score": 26.2
+            },
+            "Dragonair #2_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv60": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "C"
+        },
+        {
           "species": "Spearow",
           "evolved": "Fearow",
           "score": 205.6,
@@ -83445,7 +86648,7 @@
             }
           },
           "variants_tested": 5,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "C"
         },
         {
@@ -84289,6 +87492,62 @@
           "tier": "F"
         },
         {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 105.2,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Toxic",
+                "Secret Power"
+              ],
+              "score": 88.1
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Toxic"
+              ],
+              "score": 84.6
+            }
+          ],
+          "per_boss_mon": {
+            "Gyarados_Lv56": {
+              "best_move": "Return",
+              "score": 105.2
+            },
+            "Dragonair_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonair #2_Lv54": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Aerodactyl_Lv58": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Dragonite_Lv60": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "F"
+        },
+        {
           "species": "Chansey",
           "evolved": "Chansey",
           "score": 98.0,
@@ -84363,6 +87622,20 @@
         {
           "species": [
             "Snorlax",
+            "Starmie"
+          ],
+          "evolved": [
+            "Snorlax",
+            "Starmie"
+          ],
+          "core_score": 860.0,
+          "combined_coverage": 856.0,
+          "switch_safety": 4,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Snorlax",
             "Bulbasaur"
           ],
           "evolved": [
@@ -84424,20 +87697,6 @@
           "evolved": [
             "Snorlax",
             "Nidoqueen"
-          ],
-          "core_score": 858.0,
-          "combined_coverage": 856.0,
-          "switch_safety": 2,
-          "shared_weaknesses": []
-        },
-        {
-          "species": [
-            "Snorlax",
-            "Magikarp"
-          ],
-          "evolved": [
-            "Snorlax",
-            "Gyarados"
           ],
           "core_score": 858.0,
           "combined_coverage": 856.0,
@@ -84558,6 +87817,12 @@
             "Champion": 22.0
           }
         },
+        "Cloyster": {
+          "total": 20.0,
+          "bosses": {
+            "Champion": 20.0
+          }
+        },
         "Dewgong": {
           "total": 20.0,
           "bosses": {
@@ -84595,6 +87860,12 @@
           }
         },
         "Slowpoke": {
+          "total": 19.0,
+          "bosses": {
+            "Champion": 19.0
+          }
+        },
+        "Starmie": {
           "total": 19.0,
           "bosses": {
             "Champion": 19.0
@@ -84659,24 +87930,12 @@
           "bosses": {
             "Champion": 15.0
           }
-        },
-        "Articuno": {
-          "total": 14.0,
-          "bosses": {
-            "Champion": 14.0
-          }
-        },
-        "Doduo": {
-          "total": 14.0,
-          "bosses": {
-            "Champion": 14.0
-          }
         }
       }
     },
     "Champion": {
       "level_cap": 63,
-      "species_count": 93,
+      "species_count": 97,
       "rankings": [
         {
           "species": "Snorlax",
@@ -84843,7 +88102,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "S"
         },
         {
@@ -85012,6 +88271,90 @@
           },
           "variants_tested": 6,
           "first_route": "Celadon Mansion (stone)",
+          "tier": "S"
+        },
+        {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 618.5,
+          "best_moveset": [
+            "Surf",
+            "Light Screen",
+            "Thunderbolt",
+            "Psychic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Ice Beam",
+                "Thunderbolt"
+              ],
+              "score": 560.2
+            },
+            {
+              "moves": [
+                "Hydro Pump",
+                "Ice Beam",
+                "Thunderbolt",
+                "Bubble Beam"
+              ],
+              "score": 560.2
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv59": {
+              "best_move": "Thunderbolt",
+              "score": 185.0
+            },
+            "Alakazam_Lv57": {
+              "best_move": "Surf",
+              "score": 147.0
+            },
+            "Rhydon_Lv59": {
+              "best_move": "Surf",
+              "score": 211.0
+            },
+            "Gyarados_Lv59": {
+              "best_move": "Thunderbolt",
+              "score": 94.5
+            },
+            "Arcanine_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv59": {
+              "best_move": "Surf",
+              "score": 107.7
+            },
+            "Exeggutor_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Blastoise_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv59": {
+              "best_move": "Surf",
+              "score": 24.4
+            },
+            "Gyarados_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "S"
         },
         {
@@ -85684,7 +89027,7 @@
           },
           "variants_tested": 6,
           "first_route": "Cerulean City (trade Poliwhirl) (gift)",
-          "tier": "S"
+          "tier": "A"
         },
         {
           "species": "Lapras",
@@ -86607,7 +89950,7 @@
             }
           },
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "A"
         },
         {
@@ -87112,7 +90455,7 @@
           },
           "variants_tested": 6,
           "first_route": "Route 3 (stone)",
-          "tier": "B"
+          "tier": "A"
         },
         {
           "species": "Cubone",
@@ -90895,6 +94238,90 @@
           "tier": "C"
         },
         {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 274.7,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Toxic"
+              ],
+              "score": 256.0
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Return"
+              ],
+              "score": 253.2
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv59": {
+              "best_move": "Ice Beam",
+              "score": 185.0
+            },
+            "Alakazam_Lv57": {
+              "best_move": "Return",
+              "score": 89.7
+            },
+            "Rhydon_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Blastoise_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "C"
+        },
+        {
           "species": "Growlithe",
           "evolved": "Growlithe",
           "score": 273.3,
@@ -91312,6 +94739,90 @@
           },
           "variants_tested": 6,
           "first_route": "Route 12",
+          "tier": "C"
+        },
+        {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 265.2,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Thunderbolt",
+            "Light Screen"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Ice Beam",
+                "Thunderbolt"
+              ],
+              "score": 225.6
+            },
+            {
+              "moves": [
+                "Surf",
+                "Hydro Pump",
+                "Thunderbolt",
+                "Blizzard"
+              ],
+              "score": 225.6
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv59": {
+              "best_move": "Ice Beam",
+              "score": 185.0
+            },
+            "Alakazam_Lv57": {
+              "best_move": "Surf",
+              "score": 80.2
+            },
+            "Rhydon_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Blastoise_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
           "tier": "C"
         },
         {
@@ -92407,6 +95918,90 @@
           "tier": "F"
         },
         {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 218.0,
+          "best_moveset": [
+            "Surf",
+            "Ice Beam",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Blizzard",
+                "Toxic"
+              ],
+              "score": 208.7
+            },
+            {
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Blizzard",
+                "Return"
+              ],
+              "score": 207.7
+            }
+          ],
+          "per_boss_mon": {
+            "Pidgeot_Lv59": {
+              "best_move": "Ice Beam",
+              "score": 185.0
+            },
+            "Alakazam_Lv57": {
+              "best_move": "Return",
+              "score": 33.0
+            },
+            "Rhydon_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Venusaur_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Arcanine_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Blastoise_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Exeggutor_Lv59": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Gyarados_Lv61": {
+              "best_move": "",
+              "score": 0.0
+            },
+            "Charizard_Lv63": {
+              "best_move": "",
+              "score": 0.0
+            }
+          },
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "F"
+        },
+        {
           "species": "Pikachu",
           "evolved": "Pikachu",
           "score": 216.7,
@@ -92509,6 +96104,20 @@
         {
           "species": [
             "Snorlax",
+            "Starmie"
+          ],
+          "evolved": [
+            "Snorlax",
+            "Starmie"
+          ],
+          "core_score": 1462.4,
+          "combined_coverage": 1458.4,
+          "switch_safety": 4,
+          "shared_weaknesses": []
+        },
+        {
+          "species": [
+            "Snorlax",
             "Exeggutor"
           ],
           "evolved": [
@@ -92579,20 +96188,6 @@
         {
           "species": [
             "Snorlax",
-            "Jynx"
-          ],
-          "evolved": [
-            "Snorlax",
-            "Jynx"
-          ],
-          "core_score": 1460.4,
-          "combined_coverage": 1458.4,
-          "switch_safety": 2,
-          "shared_weaknesses": []
-        },
-        {
-          "species": [
-            "Snorlax",
             "Vaporeon"
           ],
           "evolved": [
@@ -92637,7 +96232,7 @@
     },
     "E4 Gauntlet": {
       "level_cap": 63,
-      "species_count": 93,
+      "species_count": 97,
       "is_gauntlet": true,
       "e4_sequence": [
         "Lorelei",
@@ -93034,7 +96629,202 @@
           },
           "coverage": 5,
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "S"
+        },
+        {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 3090.8,
+          "best_moveset": [
+            "Light Screen",
+            "Psychic",
+            "Thunderbolt",
+            "Surf"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Psychic",
+                "Thunderbolt",
+                "Hydro Pump"
+              ],
+              "score": 2977.6
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Psychic",
+                "Thunderbolt",
+                "Surf"
+              ],
+              "score": 2973.8
+            }
+          ],
+          "per_boss": {
+            "Lorelei": {
+              "score": 681.8,
+              "per_boss_mon": {
+                "Dewgong_Lv52": {
+                  "best_move": "Thunderbolt",
+                  "score": 171.0
+                },
+                "Cloyster_Lv51": {
+                  "best_move": "Thunderbolt",
+                  "score": 127.0
+                },
+                "Slowbro_Lv52": {
+                  "best_move": "Thunderbolt",
+                  "score": 176.0
+                },
+                "Jynx_Lv54": {
+                  "best_move": "Surf",
+                  "score": 150.0
+                },
+                "Lapras_Lv54": {
+                  "best_move": "Thunderbolt",
+                  "score": 57.8
+                }
+              },
+              "tier": "A"
+            },
+            "Bruno": {
+              "score": 675.0,
+              "per_boss_mon": {
+                "Onix_Lv51": {
+                  "best_move": "Surf",
+                  "score": 112.0
+                },
+                "Hitmonchan_Lv53": {
+                  "best_move": "Psychic",
+                  "score": 131.0
+                },
+                "Hitmonlee_Lv53": {
+                  "best_move": "Psychic",
+                  "score": 131.0
+                },
+                "Onix_Lv54": {
+                  "best_move": "Surf",
+                  "score": 118.0
+                },
+                "Machamp_Lv56": {
+                  "best_move": "Psychic",
+                  "score": 183.0
+                }
+              },
+              "tier": "S"
+            },
+            "Agatha": {
+              "score": 678.2,
+              "per_boss_mon": {
+                "Gengar_Lv54": {
+                  "best_move": "Psychic",
+                  "score": 145.0
+                },
+                "Golbat_Lv54": {
+                  "best_move": "Psychic",
+                  "score": 161.0
+                },
+                "Haunter_Lv53": {
+                  "best_move": "Psychic",
+                  "score": 126.0
+                },
+                "Arbok_Lv56": {
+                  "best_move": "Psychic",
+                  "score": 150.0
+                },
+                "Gengar_Lv58": {
+                  "best_move": "Psychic",
+                  "score": 96.2
+                }
+              },
+              "tier": "S"
+            },
+            "Lance": {
+              "score": 437.3,
+              "per_boss_mon": {
+                "Gyarados_Lv56": {
+                  "best_move": "Thunderbolt",
+                  "score": 189.0
+                },
+                "Dragonair_Lv54": {
+                  "best_move": "Psychic",
+                  "score": 146.0
+                },
+                "Dragonair #2_Lv54": {
+                  "best_move": "Psychic",
+                  "score": 102.3
+                },
+                "Aerodactyl_Lv58": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Dragonite_Lv60": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "B"
+            },
+            "Champion": {
+              "score": 618.5,
+              "per_boss_mon": {
+                "Pidgeot_Lv59": {
+                  "best_move": "Thunderbolt",
+                  "score": 185.0
+                },
+                "Alakazam_Lv57": {
+                  "best_move": "Surf",
+                  "score": 147.0
+                },
+                "Rhydon_Lv59": {
+                  "best_move": "Surf",
+                  "score": 211.0
+                },
+                "Gyarados_Lv59": {
+                  "best_move": "Thunderbolt",
+                  "score": 94.5
+                },
+                "Arcanine_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Venusaur_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Arcanine_Lv59": {
+                  "best_move": "Surf",
+                  "score": 107.7
+                },
+                "Exeggutor_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Blastoise_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Exeggutor_Lv59": {
+                  "best_move": "Surf",
+                  "score": 24.4
+                },
+                "Gyarados_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Charizard_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "B"
+            }
+          },
+          "coverage": 5,
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod) (stone)",
           "tier": "S"
         },
         {
@@ -94985,7 +98775,7 @@
           "coverage": 5,
           "variants_tested": 6,
           "first_route": "Starter",
-          "tier": "S"
+          "tier": "A"
         },
         {
           "species": "Seel",
@@ -97909,7 +101699,7 @@
           },
           "coverage": 5,
           "variants_tested": 6,
-          "first_route": "Seafoam Islands",
+          "first_route": "Pallet Town (super_rod)",
           "tier": "A"
         },
         {
@@ -98300,7 +102090,7 @@
           "coverage": 5,
           "variants_tested": 6,
           "first_route": "Pokemon Mansion",
-          "tier": "B"
+          "tier": "A"
         },
         {
           "species": "Rhyhorn",
@@ -102008,6 +105798,201 @@
           "tier": "B"
         },
         {
+          "species": "Cloyster",
+          "evolved": "Cloyster",
+          "score": 1732.5,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Blizzard",
+                "Surf",
+                "Return"
+              ],
+              "score": 1606.3
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Blizzard",
+                "Water Pulse",
+                "Return"
+              ],
+              "score": 1584.2
+            }
+          ],
+          "per_boss": {
+            "Lorelei": {
+              "score": 298.0,
+              "per_boss_mon": {
+                "Dewgong_Lv52": {
+                  "best_move": "Return",
+                  "score": 171.0
+                },
+                "Cloyster_Lv51": {
+                  "best_move": "Surf",
+                  "score": 127.0
+                },
+                "Slowbro_Lv52": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Jynx_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Lapras_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "C"
+            },
+            "Bruno": {
+              "score": 249.1,
+              "per_boss_mon": {
+                "Onix_Lv51": {
+                  "best_move": "Surf",
+                  "score": 112.0
+                },
+                "Hitmonchan_Lv53": {
+                  "best_move": "Return",
+                  "score": 131.0
+                },
+                "Hitmonlee_Lv53": {
+                  "best_move": "Return",
+                  "score": 6.1
+                },
+                "Onix_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Machamp_Lv56": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "C"
+            },
+            "Agatha": {
+              "score": 658.5,
+              "per_boss_mon": {
+                "Gengar_Lv54": {
+                  "best_move": "Ice Beam",
+                  "score": 145.0
+                },
+                "Golbat_Lv54": {
+                  "best_move": "Ice Beam",
+                  "score": 161.0
+                },
+                "Haunter_Lv53": {
+                  "best_move": "Ice Beam",
+                  "score": 126.0
+                },
+                "Arbok_Lv56": {
+                  "best_move": "Ice Beam",
+                  "score": 150.0
+                },
+                "Gengar_Lv58": {
+                  "best_move": "Ice Beam",
+                  "score": 76.5
+                }
+              },
+              "tier": "A"
+            },
+            "Lance": {
+              "score": 252.2,
+              "per_boss_mon": {
+                "Gyarados_Lv56": {
+                  "best_move": "Ice Beam",
+                  "score": 189.0
+                },
+                "Dragonair_Lv54": {
+                  "best_move": "Ice Beam",
+                  "score": 63.2
+                },
+                "Dragonair #2_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Aerodactyl_Lv58": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Dragonite_Lv60": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "C"
+            },
+            "Champion": {
+              "score": 274.7,
+              "per_boss_mon": {
+                "Pidgeot_Lv59": {
+                  "best_move": "Ice Beam",
+                  "score": 185.0
+                },
+                "Alakazam_Lv57": {
+                  "best_move": "Return",
+                  "score": 89.7
+                },
+                "Rhydon_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Gyarados_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Arcanine_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Venusaur_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Arcanine_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Exeggutor_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Blastoise_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Exeggutor_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Gyarados_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Charizard_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "C"
+            }
+          },
+          "coverage": 5,
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod) (stone)",
+          "tier": "B"
+        },
+        {
           "species": "Raichu",
           "evolved": "Raichu",
           "score": 1722.2,
@@ -104150,6 +108135,201 @@
           "coverage": 5,
           "variants_tested": 5,
           "first_route": "Pallet Town (good_rod)",
+          "tier": "C"
+        },
+        {
+          "species": "Staryu",
+          "evolved": "Staryu",
+          "score": 1568.8,
+          "best_moveset": [
+            "Ice Beam",
+            "Thunderbolt",
+            "Surf",
+            "Light Screen"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Thunderbolt",
+                "Hydro Pump",
+                "Psychic"
+              ],
+              "score": 1412.2
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Thunderbolt",
+                "Surf",
+                "Psychic"
+              ],
+              "score": 1411.7
+            }
+          ],
+          "per_boss": {
+            "Lorelei": {
+              "score": 435.2,
+              "per_boss_mon": {
+                "Dewgong_Lv52": {
+                  "best_move": "Thunderbolt",
+                  "score": 171.0
+                },
+                "Cloyster_Lv51": {
+                  "best_move": "Thunderbolt",
+                  "score": 127.0
+                },
+                "Slowbro_Lv52": {
+                  "best_move": "Thunderbolt",
+                  "score": 137.2
+                },
+                "Jynx_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Lapras_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "B"
+            },
+            "Bruno": {
+              "score": 164.3,
+              "per_boss_mon": {
+                "Onix_Lv51": {
+                  "best_move": "Surf",
+                  "score": 112.0
+                },
+                "Hitmonchan_Lv53": {
+                  "best_move": "Surf",
+                  "score": 52.3
+                },
+                "Hitmonlee_Lv53": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Onix_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Machamp_Lv56": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "C"
+            },
+            "Agatha": {
+              "score": 450.7,
+              "per_boss_mon": {
+                "Gengar_Lv54": {
+                  "best_move": "Surf",
+                  "score": 145.0
+                },
+                "Golbat_Lv54": {
+                  "best_move": "Ice Beam",
+                  "score": 161.0
+                },
+                "Haunter_Lv53": {
+                  "best_move": "Surf",
+                  "score": 126.0
+                },
+                "Arbok_Lv56": {
+                  "best_move": "Surf",
+                  "score": 18.7
+                },
+                "Gengar_Lv58": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "B"
+            },
+            "Lance": {
+              "score": 253.4,
+              "per_boss_mon": {
+                "Gyarados_Lv56": {
+                  "best_move": "Thunderbolt",
+                  "score": 189.0
+                },
+                "Dragonair_Lv54": {
+                  "best_move": "Ice Beam",
+                  "score": 64.4
+                },
+                "Dragonair #2_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Aerodactyl_Lv58": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Dragonite_Lv60": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "C"
+            },
+            "Champion": {
+              "score": 265.2,
+              "per_boss_mon": {
+                "Pidgeot_Lv59": {
+                  "best_move": "Ice Beam",
+                  "score": 185.0
+                },
+                "Alakazam_Lv57": {
+                  "best_move": "Surf",
+                  "score": 80.2
+                },
+                "Rhydon_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Gyarados_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Arcanine_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Venusaur_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Arcanine_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Exeggutor_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Blastoise_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Exeggutor_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Gyarados_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Charizard_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "C"
+            }
+          },
+          "coverage": 5,
+          "variants_tested": 6,
+          "first_route": "Pallet Town (super_rod)",
           "tier": "C"
         },
         {
@@ -110198,6 +114378,201 @@
           "tier": "C"
         },
         {
+          "species": "Shellder",
+          "evolved": "Shellder",
+          "score": 939.2,
+          "best_moveset": [
+            "Ice Beam",
+            "Surf",
+            "Return",
+            "Toxic"
+          ],
+          "alt_movesets": [
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Toxic"
+              ],
+              "score": 851.8
+            },
+            {
+              "moves": [
+                "Ice Beam",
+                "Surf",
+                "Blizzard",
+                "Return"
+              ],
+              "score": 782.5
+            }
+          ],
+          "per_boss": {
+            "Lorelei": {
+              "score": 110.1,
+              "per_boss_mon": {
+                "Dewgong_Lv52": {
+                  "best_move": "Return",
+                  "score": 110.1
+                },
+                "Cloyster_Lv51": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Slowbro_Lv52": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Jynx_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Lapras_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "F"
+            },
+            "Bruno": {
+              "score": 238.5,
+              "per_boss_mon": {
+                "Onix_Lv51": {
+                  "best_move": "Surf",
+                  "score": 112.0
+                },
+                "Hitmonchan_Lv53": {
+                  "best_move": "Return",
+                  "score": 126.5
+                },
+                "Hitmonlee_Lv53": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Onix_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Machamp_Lv56": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "C"
+            },
+            "Agatha": {
+              "score": 256.7,
+              "per_boss_mon": {
+                "Gengar_Lv54": {
+                  "best_move": "Surf",
+                  "score": 145.0
+                },
+                "Golbat_Lv54": {
+                  "best_move": "Ice Beam",
+                  "score": 111.7
+                },
+                "Haunter_Lv53": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Arbok_Lv56": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Gengar_Lv58": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "C"
+            },
+            "Lance": {
+              "score": 115.9,
+              "per_boss_mon": {
+                "Gyarados_Lv56": {
+                  "best_move": "Return",
+                  "score": 115.9
+                },
+                "Dragonair_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Dragonair #2_Lv54": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Aerodactyl_Lv58": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Dragonite_Lv60": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "F"
+            },
+            "Champion": {
+              "score": 218.0,
+              "per_boss_mon": {
+                "Pidgeot_Lv59": {
+                  "best_move": "Ice Beam",
+                  "score": 185.0
+                },
+                "Alakazam_Lv57": {
+                  "best_move": "Return",
+                  "score": 33.0
+                },
+                "Rhydon_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Gyarados_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Arcanine_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Venusaur_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Arcanine_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Exeggutor_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Blastoise_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Exeggutor_Lv59": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Gyarados_Lv61": {
+                  "best_move": "",
+                  "score": 0.0
+                },
+                "Charizard_Lv63": {
+                  "best_move": "",
+                  "score": 0.0
+                }
+              },
+              "tier": "F"
+            }
+          },
+          "coverage": 2,
+          "variants_tested": 5,
+          "first_route": "Pallet Town (super_rod)",
+          "tier": "C"
+        },
+        {
           "species": "Jigglypuff",
           "evolved": "Jigglypuff",
           "score": 887.5,
@@ -110811,6 +115186,19 @@
           "coverage": 5
         },
         {
+          "species": "Starmie",
+          "evolved": "Starmie",
+          "score": 3090.8,
+          "tier": "S",
+          "best_moveset": [
+            "Light Screen",
+            "Psychic",
+            "Thunderbolt",
+            "Surf"
+          ],
+          "coverage": 5
+        },
+        {
           "species": "Lapras",
           "evolved": "Lapras",
           "score": 2920.6,
@@ -110846,19 +115234,6 @@
             "Dragon Dance",
             "Thunderbolt",
             "Surf"
-          ],
-          "coverage": 5
-        },
-        {
-          "species": "Exeggutor",
-          "evolved": "Exeggutor",
-          "score": 2722.2,
-          "tier": "S",
-          "best_moveset": [
-            "Psychic",
-            "Giga Drain",
-            "Thief",
-            "Leech Seed"
           ],
           "coverage": 5
         }

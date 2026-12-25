@@ -2,7 +2,7 @@
 
 This document describes every JSON data file used by the Nuzlocke Helper. Data files live in two locations:
 
-- **Game-specific**: `data/{game_id}/` — one directory per supported game (e.g. `emerald`, `frlg`, `crystal`)
+- **Game-specific**: `data/{game_id}/` — one directory per supported game (e.g. `emerald`, `frlg`, `crystal`, `platinum`, `hgss`)
 - **Shared**: `data/shared/` — cross-generation data used by all games
 
 All files are loaded by [`core/data_loader.py`](../core/data_loader.py) via `load_game_file()` and `load_shared_file()`, then exposed through the [`GameRegistry`](../core/game_registry.py) singleton and the module-level facade in [`core/game_data.py`](../core/game_data.py).
@@ -51,11 +51,11 @@ The entry point file. Loaded first by `GameRegistry.load()`.
 | `e4_sequence` | string[] | Ordered Elite Four + champion boss names |
 | `starter_met` | object | `{location_id, level}` — identifies the starter Pokemon in save data |
 | `gift_location_ids` | int[] | Met location IDs that indicate gift/trade Pokemon |
-| `water_gates` | object | Optional. Maps fishing/surf method to boss name that unlocks it |
+| `water_gates` | object | Optional. Maps fishing/surf/headbutt method to the boss that unlocks it. The boss tier lists only include the methods listed here |
 | `version_exclusives` | object | Optional. See [Version Exclusives](#version-exclusives) |
 | `regional_dex_size` | int | Optional. Regional Pokedex size (e.g. 151 for FRLG) |
 
-#### Version Exclusives (FRLG only)
+#### Version Exclusives (FRLG and HGSS)
 
 ```json
 {
@@ -254,6 +254,7 @@ Maps route/location name to available wild Pokemon.
 | `lg_only` | string[] | Optional. LeafGreen-exclusive encounters |
 | `hg_only`, `ss_only` | string[] | Optional. HeartGold / SoulSilver-exclusive encounters |
 | `headbutt`, `honey`, `bug_contest` | string[] | Optional. Trees and the Bug-Catching Contest |
+| `needs` | object | Optional. `{species: key item}` for species found only in the parts of the place that take that item (`"postgame"`: after the league) |
 | `swarm`, `radar`, `dual_slot`, `radio` | string[] | Optional. Gen 4: species that need that extra; not part of the normal pool |
 | `levels` | string | Optional. Level range string (informational) |
 | `notes` | string | Optional. Strategy notes |
@@ -318,6 +319,11 @@ Maps species name to evolution target and method.
 | `trade` | bool | Trade evolution |
 | `friendship` | bool | Friendship evolution |
 | `other` | string | Other evolution method description |
+| `method` | string | Optional. Special method: `levelMove`, `levelExtra`... |
+| `move` | string | Optional. Move it must know (`levelMove`) |
+| `gender` | string | Optional. Only this gender evolves this way |
+| `condition` | string | Optional. Place or condition, shown to the player |
+| `unavailable` | bool | Optional. The evolution cannot happen in this game |
 
 **Note**: For species with multiple evolution paths (e.g. Eevee), only one entry can exist per species in the current format. The system uses `evolution_stones.json` for stone-based branching.
 
@@ -466,7 +472,7 @@ Maps route name to water encounter pools by method.
 }
 ```
 
-Methods: `surf`, `old_rod`, `good_rod`, `super_rod`. Supports version-exclusive suffixes (e.g. `surf_fr_only`).
+Methods: `surf`, `old_rod`, `good_rod`, `super_rod`. Version exclusives carry the version in front (e.g. `fr_only_surf`, `hg_only_headbutt`).
 
 ---
 
@@ -1119,37 +1125,37 @@ Extended TM data with additional fields for Gen 2 games.
 
 ## File Presence by Game
 
-| File | Emerald | FRLG | Crystal | RSE (shared) |
-|------|---------|------|---------|--------------|
-| `game.json` | ✅ | ✅ | ✅ | ✅ |
-| `species.json` | ✅ | ✅ | ✅ | ✅ |
-| `moves.json` | ✅ | ✅ | ✅ | ✅ |
-| `bosses.json` | ✅ | ✅ | ✅ | ✅ |
-| `encounters.json` | ✅ | ✅ | ✅ | ✅ |
-| `learnsets.json` | ✅ | ✅ | ✅ | ✅ |
-| `evolutions.json` | ✅ | ✅ | ✅ | ✅ |
-| `tms.json` | ✅ | ✅ | ✅ | ✅ |
-| `items.json` | ✅ | ✅ | ✅ | ✅ |
-| `route_progression.json` | ✅ | ✅ | ✅ | ✅ |
-| `key_item_progression.json` | ✅ | ✅ | ✅ | ✅ |
-| `route_access_requirements.json` | ✅ | ✅ | ✅ | ✅ |
-| `water_encounters.json` | ✅ | ✅ | ✅ | ✅ |
-| `surf_only_routes.json` | ✅ | ✅ | ✅ | ✅ |
-| `gifts.json` | ✅ | ✅ | ✅ | ✅ |
-| `catch_rates.json` | ✅ | ✅ | ✅ | ✅ |
-| `starter_families.json` | ✅ | ✅ | ✅ | ✅ |
-| `evolution_stones.json` | ✅ | ✅ | ✅ | ✅ |
-| `growth_rates.json` | ✅ | ✅ | ✅ | ✅ |
-| `move_tutors.json` | ✅ | ✅ | ✅ | — |
-| `tm_compat.json` | ✅ | ✅ | ✅ | ✅ |
-| `pret_tutor_compat.json` | ✅ | ✅ | ✅ | — |
-| `met_locations.json` | ✅ | ✅ | ✅ | ✅ |
-| `encounter_met_ids.json` | ✅ | ✅ | ✅ | ✅ |
-| `rival_fights.json` | ✅ | ✅ | ✅ | — |
-| `gauntlets.json` | ✅ | ✅ | ✅ | ✅ |
-| `gym_leaders.json` | ✅ | ✅ | ✅ | — |
-| `boss_matchup_cache.json` | ✅ | ✅ | ✅ | ✅ |
-| `shops.json` | — | ✅ | ✅ | — |
-| `trainer_map.json` | — | ✅ | — | — |
-| `encounters_extra.json` | — | ✅ | — | — |
-| `items_extra.json` | — | ✅ | — | — |
+| File | Emerald | FRLG | Crystal | RSE (shared) | Platinum, HGSS |
+|------|---------|------|---------|--------------|----------------|
+| `game.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `species.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `moves.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `bosses.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `encounters.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `learnsets.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `evolutions.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `tms.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `items.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `route_progression.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `key_item_progression.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `route_access_requirements.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `water_encounters.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `surf_only_routes.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `gifts.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `catch_rates.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `starter_families.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `evolution_stones.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `growth_rates.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `move_tutors.json` | ✅ | ✅ | ✅ | — | ✅ |
+| `tm_compat.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `pret_tutor_compat.json` | ✅ | ✅ | ✅ | — | ✅ |
+| `met_locations.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `encounter_met_ids.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rival_fights.json` | ✅ | ✅ | ✅ | — | ✅ |
+| `gauntlets.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `gym_leaders.json` | ✅ | ✅ | ✅ | — | ✅ |
+| `boss_matchup_cache.json` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `shops.json` | — | ✅ | ✅ | — | ✅ |
+| `trainer_map.json` | — | ✅ | — | — | — |
+| `encounters_extra.json` | — | ✅ | — | — | — |
+| `items_extra.json` | — | ✅ | — | — | — |

@@ -62,6 +62,21 @@ HONEY_PLACES = ("Floaroma Meadow", "Valley Windworks", "Eterna Forest", "Fuego I
     f"Route {n}" for n in (205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 218, 221, 222)))
 
 
+# Maps of a location that need a key item the rest of it does not: the species found only there
+# go to "needs". The item stands for the moment they open (Route 210 and 211 with Celestic Town).
+NEEDS = {
+    "platinum": {
+        "oreburgh_gate_b1f": "rock_smash", "route_210_north": "surf", "route_211_east": "surf",
+        "mt_coronet_1f_north_room_2": "strength", "mt_coronet_b1f": "strength",
+        **dict.fromkeys(("mt_coronet_1f_tunnel_room", "mt_coronet_2f", "mt_coronet_3f", "mt_coronet_4f_rooms_1_and_2",
+                         "mt_coronet_4f_room_3", "mt_coronet_5f", "mt_coronet_6f", "mt_coronet_outside_north",
+                         "mt_coronet_outside_south"), "rock_climb"),
+        "victory_road_1f_room_2": "postgame"},
+    "hgss": {  # Union Cave B2F, Slowpoke Well B2F, Mt. Mortar 2F, Dark Cave from Route 45
+        "D25R0103": "surf", "D26R0103": "surf", "D38R0103": "waterfall", "D42R0101": "whirlpool"},
+}
+
+
 def read(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
@@ -78,7 +93,7 @@ def table(mons, weights):
     return dict(out)
 
 
-# ─── Sources: [(location, method, version, {species id: percent})] ───────────
+# ─── Sources: [(location, method, version, {species id: percent}, map)] ───────────
 
 def platinum_tables(src):
     names = {m["id"]: m["en_US"] for m in read(src / "res/text/location_names.json")["messages"]}
@@ -88,7 +103,7 @@ def platinum_tables(src):
         if data["land_rate"]:
             base = [m["species"] for m in data["land_encounters"]]
             for time in (base[2:4], data["day"], data["night"]):
-                yield place, "wild", "", table(base[:2] + time + base[4:], LAND)
+                yield place, "wild", "", table(base[:2] + time + base[4:], LAND), path.parent.name
             yield place, "swarm", "", table(data["swarms"], (1, 1))
             yield place, "radar", "", table(data["radar"], (1, 1, 1, 1))
             for cartridge in ("ruby", "sapphire", "emerald", "firered", "leafgreen"):
@@ -138,7 +153,7 @@ def hgss_tables(src):
             if data["land"]["rate"]:
                 for time in ("morn", "day", "nite"):
                     yield place, "wild", version, table(
-                        [pick(m["species"], version, time) for m in data["land"]["mons"]], LAND)
+                        [pick(m["species"], version, time) for m in data["land"]["mons"]], LAND), data["map"]
                 yield place, "swarm", version, table([pick(data.get("landSwarm"), version)], (1,))
                 for sound in ("hoenn", "sinnoh"):
                     yield place, "radio", version, table([pick(s, version) for s in data.get(sound, [])], (1, 1))
@@ -181,9 +196,13 @@ def rebuild(game, src, write):
     folder = ROOT / "data" / game
     known = {norm(s): s for s in read(folder / "species.json")}
     found = defaultdict(lambda: defaultdict(list))
-    for place, method, version, mons in {"platinum": platinum_tables, "hgss": hgss_tables}[game](src):
+    needs, order = defaultdict(lambda: defaultdict(set)), [*read(folder / "key_item_progression.json"), "postgame"]
+    for place, method, version, mons, *area in {"platinum": platinum_tables, "hgss": hgss_tables}[game](src):
         if mons:
-            found[ALIASES[game].get(place, place), method][version].append(mons)
+            place = ALIASES[game].get(place, place)
+            found[place, method][version].append(mons)
+            for mon in mons if method == "wild" else ():
+                needs[place][known[norm(mon[8:])]].add(NEEDS[game].get(area[0]))
     before = read(folder / "encounters.json")
     land = {place: {k: v for k, v in entry.items() if k in ("static", "notes")} for place, entry in before.items()}
     for place, species in STATIC[game].items():
@@ -224,6 +243,8 @@ def rebuild(game, src, write):
         elif not entry.get("pokemon"):
             entry["pokemon"] = old.get("pokemon", []) if place == "Starter" else []
         entry.setdefault("pokemon", [])
+        if later := {s: min(items, key=order.index) for s, items in needs[place].items() if None not in items}:
+            entry["needs"] = later
         plain = {s for k in ("pokemon", "hg_only", "ss_only") for s in entry.get(k, [])}
         for key in ("swarm", "radar", "dual_slot", "radio"):
             for name in [k for k in entry if k.endswith(key)]:

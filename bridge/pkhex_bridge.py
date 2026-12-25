@@ -133,6 +133,10 @@ def _convert_pokemon(p: dict) -> dict:
     }
     if p.get("is_shiny"):
         mon["is_shiny"] = True
+    if p.get("is_egg"):
+        mon["is_egg"] = True
+    if p.get("gender"):
+        mon["gender"] = p["gender"]
     if p.get("from_pc"):
         mon["from_pc"] = True
         mon["box"] = p.get("box", 0)

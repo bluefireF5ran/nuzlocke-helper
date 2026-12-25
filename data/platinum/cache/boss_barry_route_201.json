@@ -1,0 +1,519 @@
+{
+  "level_cap": 5,
+  "species_count": 5,
+  "rankings": [
+    {
+      "species": "Bidoof",
+      "evolved": "Bidoof",
+      "score": 19.7,
+      "best_moveset": [
+        "Tackle",
+        "Growl",
+        "Rock Smash"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Turtwig_Lv5": {
+          "best_move": "Tackle",
+          "score": 20.0
+        },
+        "Piplup_Lv5": {
+          "best_move": "Tackle",
+          "score": 20.0
+        },
+        "Chimchar_Lv5": {
+          "best_move": "Tackle",
+          "score": 19.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Route 201",
+      "tier": "S"
+    },
+    {
+      "species": "Chimchar",
+      "evolved": "Chimchar",
+      "score": 19.7,
+      "best_moveset": [
+        "Rock Smash",
+        "Leer",
+        "Scratch"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Turtwig_Lv5": {
+          "best_move": "Rock Smash",
+          "score": 20.0
+        },
+        "Piplup_Lv5": {
+          "best_move": "Rock Smash",
+          "score": 20.0
+        },
+        "Chimchar_Lv5": {
+          "best_move": "Rock Smash",
+          "score": 19.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Starter",
+      "tier": "S"
+    },
+    {
+      "species": "Piplup",
+      "evolved": "Piplup",
+      "score": 19.7,
+      "best_moveset": [
+        "Growl",
+        "Pound"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Turtwig_Lv5": {
+          "best_move": "Pound",
+          "score": 20.0
+        },
+        "Piplup_Lv5": {
+          "best_move": "Pound",
+          "score": 20.0
+        },
+        "Chimchar_Lv5": {
+          "best_move": "Pound",
+          "score": 19.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Starter",
+      "tier": "S"
+    },
+    {
+      "species": "Starly",
+      "evolved": "Starly",
+      "score": 19.7,
+      "best_moveset": [
+        "Quick Attack",
+        "Tackle",
+        "Growl"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Turtwig_Lv5": {
+          "best_move": "Quick Attack",
+          "score": 20.0
+        },
+        "Piplup_Lv5": {
+          "best_move": "Quick Attack",
+          "score": 20.0
+        },
+        "Chimchar_Lv5": {
+          "best_move": "Quick Attack",
+          "score": 19.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Route 201",
+      "tier": "S"
+    },
+    {
+      "species": "Turtwig",
+      "evolved": "Turtwig",
+      "score": 19.7,
+      "best_moveset": [
+        "Rock Smash",
+        "Tackle"
+      ],
+      "alt_movesets": [],
+      "per_boss_mon": {
+        "Turtwig_Lv5": {
+          "best_move": "Rock Smash",
+          "score": 20.0
+        },
+        "Piplup_Lv5": {
+          "best_move": "Rock Smash",
+          "score": 20.0
+        },
+        "Chimchar_Lv5": {
+          "best_move": "Rock Smash",
+          "score": 19.0
+        }
+      },
+      "variants_tested": 1,
+      "first_route": "Starter",
+      "tier": "S"
+    }
+  ],
+  "team_cores": [
+    {
+      "species": [
+        "Chimchar",
+        "Turtwig"
+      ],
+      "evolved": [
+        "Chimchar",
+        "Turtwig"
+      ],
+      "core_score": 69.0,
+      "combined_coverage": 59.0,
+      "switch_safety": 10,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Piplup",
+        "Turtwig"
+      ],
+      "evolved": [
+        "Piplup",
+        "Turtwig"
+      ],
+      "core_score": 67.0,
+      "combined_coverage": 59.0,
+      "switch_safety": 8,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Chimchar",
+        "Piplup"
+      ],
+      "evolved": [
+        "Chimchar",
+        "Piplup"
+      ],
+      "core_score": 63.0,
+      "combined_coverage": 59.0,
+      "switch_safety": 4,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Chimchar",
+        "Starly"
+      ],
+      "evolved": [
+        "Chimchar",
+        "Starly"
+      ],
+      "core_score": 60.0,
+      "combined_coverage": 59.0,
+      "switch_safety": 4,
+      "shared_weaknesses": [
+        "Rock"
+      ]
+    },
+    {
+      "species": [
+        "Piplup",
+        "Starly"
+      ],
+      "evolved": [
+        "Piplup",
+        "Starly"
+      ],
+      "core_score": 60.0,
+      "combined_coverage": 59.0,
+      "switch_safety": 4,
+      "shared_weaknesses": [
+        "Electric"
+      ]
+    },
+    {
+      "species": [
+        "Starly",
+        "Turtwig"
+      ],
+      "evolved": [
+        "Starly",
+        "Turtwig"
+      ],
+      "core_score": 60.0,
+      "combined_coverage": 59.0,
+      "switch_safety": 4,
+      "shared_weaknesses": [
+        "Ice"
+      ]
+    },
+    {
+      "species": [
+        "Bidoof",
+        "Chimchar"
+      ],
+      "evolved": [
+        "Bidoof",
+        "Chimchar"
+      ],
+      "core_score": 59.0,
+      "combined_coverage": 59.0,
+      "switch_safety": 0,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Bidoof",
+        "Piplup"
+      ],
+      "evolved": [
+        "Bidoof",
+        "Piplup"
+      ],
+      "core_score": 59.0,
+      "combined_coverage": 59.0,
+      "switch_safety": 0,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Bidoof",
+        "Starly"
+      ],
+      "evolved": [
+        "Bidoof",
+        "Starly"
+      ],
+      "core_score": 59.0,
+      "combined_coverage": 59.0,
+      "switch_safety": 0,
+      "shared_weaknesses": []
+    },
+    {
+      "species": [
+        "Bidoof",
+        "Turtwig"
+      ],
+      "evolved": [
+        "Bidoof",
+        "Turtwig"
+      ],
+      "core_score": 59.0,
+      "combined_coverage": 59.0,
+      "switch_safety": 0,
+      "shared_weaknesses": []
+    }
+  ],
+  "future_values": {
+    "Starly": {
+      "total": 164.0,
+      "bosses": {
+        "Barry - Route 203": 6.0,
+        "Roark": -4.5,
+        "Mars - valley windworks post": 0.0,
+        "Gardenia": 14.0,
+        "Jupiter": 0.0,
+        "Fantina": 10.5,
+        "Barry - Hearthome City": 18.5,
+        "Maylene": 6.0,
+        "Barry - Pastoria City": 18.5,
+        "Crasher Wake": 3.0,
+        "Cyrus - Celestic Town": -2.0,
+        "Barry - Canalave City": 33.5,
+        "Byron": -5.5,
+        "Saturn - Vallor Cavern": 3.5,
+        "Mars - Lake Verity": -1.0,
+        "Candice": 2.5,
+        "Cyrus - Galactic Headquarters": -2.0,
+        "Saturn - Galactic HQ": 3.5,
+        "Mars & Jupiter": -2.0,
+        "Cyrus - Distortion World": -3.0,
+        "Volkner": -9.0,
+        "Barry - Victory Road": 33.5,
+        "Aaron": 13.0,
+        "Bertha": 9.0,
+        "Flint": 3.0,
+        "Lucian": 3.5,
+        "Cynthia": 11.5
+      }
+    },
+    "Chimchar": {
+      "total": 85.0,
+      "bosses": {
+        "Barry - Route 203": 1.5,
+        "Roark": -14.5,
+        "Mars - valley windworks post": 0.0,
+        "Gardenia": 14.0,
+        "Jupiter": 0.0,
+        "Fantina": 0.0,
+        "Barry - Hearthome City": 3.5,
+        "Maylene": 6.0,
+        "Barry - Pastoria City": 3.5,
+        "Crasher Wake": -12.5,
+        "Cyrus - Celestic Town": 4.0,
+        "Barry - Canalave City": 15.5,
+        "Byron": 4.5,
+        "Saturn - Vallor Cavern": 4.0,
+        "Mars - Lake Verity": 4.0,
+        "Candice": 17.0,
+        "Cyrus - Galactic Headquarters": 4.0,
+        "Saturn - Galactic HQ": 4.0,
+        "Mars & Jupiter": 8.0,
+        "Cyrus - Distortion World": 3.0,
+        "Volkner": 0.0,
+        "Barry - Victory Road": 15.5,
+        "Aaron": 17.0,
+        "Bertha": -21.5,
+        "Flint": 0.0,
+        "Lucian": 4.0,
+        "Cynthia": 0.5
+      }
+    },
+    "Magikarp": {
+      "total": 77.5,
+      "bosses": {
+        "Barry - Route 203": 1.5,
+        "Roark": 10.5,
+        "Mars - valley windworks post": 0.0,
+        "Gardenia": -10.5,
+        "Jupiter": 0.0,
+        "Fantina": 0.0,
+        "Barry - Hearthome City": 3.5,
+        "Maylene": 1.5,
+        "Barry - Pastoria City": 3.5,
+        "Crasher Wake": 1.0,
+        "Cyrus - Celestic Town": 1.0,
+        "Barry - Canalave City": 6.5,
+        "Byron": 9.0,
+        "Saturn - Vallor Cavern": 1.0,
+        "Mars - Lake Verity": 1.0,
+        "Candice": 4.5,
+        "Cyrus - Galactic Headquarters": 1.0,
+        "Saturn - Galactic HQ": 1.0,
+        "Mars & Jupiter": 2.0,
+        "Cyrus - Distortion World": 5.5,
+        "Volkner": -9.0,
+        "Barry - Victory Road": 6.5,
+        "Aaron": 1.0,
+        "Bertha": 14.5,
+        "Flint": 22.0,
+        "Lucian": 1.0,
+        "Cynthia": -2.0
+      }
+    },
+    "Piplup": {
+      "total": 77.5,
+      "bosses": {
+        "Barry - Route 203": 1.5,
+        "Roark": 10.5,
+        "Mars - valley windworks post": 0.0,
+        "Gardenia": -10.5,
+        "Jupiter": 0.0,
+        "Fantina": 0.0,
+        "Barry - Hearthome City": 3.5,
+        "Maylene": 1.5,
+        "Barry - Pastoria City": 3.5,
+        "Crasher Wake": 1.0,
+        "Cyrus - Celestic Town": 1.0,
+        "Barry - Canalave City": 6.5,
+        "Byron": 9.0,
+        "Saturn - Vallor Cavern": 1.0,
+        "Mars - Lake Verity": 1.0,
+        "Candice": 4.5,
+        "Cyrus - Galactic Headquarters": 1.0,
+        "Saturn - Galactic HQ": 1.0,
+        "Mars & Jupiter": 2.0,
+        "Cyrus - Distortion World": 5.5,
+        "Volkner": -9.0,
+        "Barry - Victory Road": 6.5,
+        "Aaron": 1.0,
+        "Bertha": 14.5,
+        "Flint": 22.0,
+        "Lucian": 1.0,
+        "Cynthia": -2.0
+      }
+    },
+    "Bidoof": {
+      "total": -62.0,
+      "bosses": {
+        "Barry - Route 203": 0.0,
+        "Roark": -3.5,
+        "Mars - valley windworks post": 0.0,
+        "Gardenia": 0.0,
+        "Jupiter": 0.0,
+        "Fantina": 3.5,
+        "Barry - Hearthome City": -3.0,
+        "Maylene": -8.5,
+        "Barry - Pastoria City": -3.0,
+        "Crasher Wake": 0.0,
+        "Cyrus - Celestic Town": 0.0,
+        "Barry - Canalave City": -10.5,
+        "Byron": -3.5,
+        "Saturn - Vallor Cavern": -4.0,
+        "Mars - Lake Verity": -1.0,
+        "Candice": 1.5,
+        "Cyrus - Galactic Headquarters": 0.0,
+        "Saturn - Galactic HQ": -4.0,
+        "Mars & Jupiter": -2.0,
+        "Cyrus - Distortion World": 0.0,
+        "Volkner": 0.0,
+        "Barry - Victory Road": -10.5,
+        "Aaron": -3.0,
+        "Bertha": -2.5,
+        "Flint": -2.0,
+        "Lucian": -4.0,
+        "Cynthia": -2.0
+      }
+    },
+    "Kricketot": {
+      "total": -93.0,
+      "bosses": {
+        "Barry - Route 203": -7.5,
+        "Roark": -5.0,
+        "Mars - valley windworks post": -3.0,
+        "Gardenia": 9.5,
+        "Jupiter": -3.0,
+        "Fantina": -3.5,
+        "Barry - Hearthome City": -10.0,
+        "Maylene": 1.0,
+        "Barry - Pastoria City": -10.0,
+        "Crasher Wake": -2.0,
+        "Cyrus - Celestic Town": -3.0,
+        "Barry - Canalave City": -10.0,
+        "Byron": -5.5,
+        "Saturn - Vallor Cavern": -3.0,
+        "Mars - Lake Verity": -3.0,
+        "Candice": 6.5,
+        "Cyrus - Galactic Headquarters": -3.0,
+        "Saturn - Galactic HQ": -3.0,
+        "Mars & Jupiter": -6.0,
+        "Cyrus - Distortion World": -5.5,
+        "Volkner": 0.0,
+        "Barry - Victory Road": -10.0,
+        "Aaron": -7.0,
+        "Bertha": -2.5,
+        "Flint": -14.5,
+        "Lucian": 10.5,
+        "Cynthia": -0.5
+      }
+    },
+    "Turtwig": {
+      "total": -167.5,
+      "bosses": {
+        "Barry - Route 203": -7.5,
+        "Roark": 12.5,
+        "Mars - valley windworks post": -5.0,
+        "Gardenia": -3.0,
+        "Jupiter": -9.5,
+        "Fantina": -3.0,
+        "Barry - Hearthome City": -9.5,
+        "Maylene": -1.5,
+        "Barry - Pastoria City": -9.5,
+        "Crasher Wake": 10.0,
+        "Cyrus - Celestic Town": -11.5,
+        "Barry - Canalave City": -20.0,
+        "Byron": 1.0,
+        "Saturn - Vallor Cavern": -10.5,
+        "Mars - Lake Verity": -6.0,
+        "Candice": -5.0,
+        "Cyrus - Galactic Headquarters": -11.5,
+        "Saturn - Galactic HQ": -10.5,
+        "Mars & Jupiter": -16.5,
+        "Cyrus - Distortion World": -15.0,
+        "Volkner": 4.5,
+        "Barry - Victory Road": -20.0,
+        "Aaron": -20.5,
+        "Bertha": 18.0,
+        "Flint": -16.5,
+        "Lucian": -1.0,
+        "Cynthia": -0.5
+      }
+    }
+  },
+  "boss_name": "Barry - Route 201"
+}

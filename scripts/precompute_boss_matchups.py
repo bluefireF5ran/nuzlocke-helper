@@ -29,7 +29,7 @@ from core.game_logic import (
     BOSSES, ENCOUNTERS, GIFTS, ROUTE_PROGRESSION,
     TMS, TM_COMPAT, MOVE_TUTORS, LEARNSETS, HM_MOVES,
     STARTER_FAMILIES, GYM_LEADERS, get_rival_starter, reload_game,
-    WATER_ENCOUNTERS, EVOLUTION_STONES, WATER_GATES,
+    WATER_ENCOUNTERS, EVOLUTION_STONES, WATER_GATES, KEY_ITEM_PROGRESSION,
 )
 from core.boss_team import applies, mon_ivs, mon_key, number_repeats
 from core.pokemon_data import SPECIES_DATA, MOVE_DATA
@@ -91,6 +91,31 @@ def _stone_evo_map(badge_count: int) -> dict[str, list[str]]:
     return result
 
 
+def _route_pools(route: str) -> list[tuple[str, str | None, list[str]]]:
+    """[(label, boss that opens it or None, species)] of a route, both versions included."""
+    from core.game_registry import registry as _reg
+    suffixes = [s for names in _reg.version_exclusive_config().get("versions", {}).values() for s in names]
+
+    def both(table, method):
+        keys = [method] + [k for s in suffixes for k in (f"{s}_{method}", f"{method}_{s}")]
+        return [sp for key in keys for sp in table.get(key, [])]
+
+    enc, water = ENCOUNTERS.get(route, {}), WATER_ENCOUNTERS.get(route, {})
+    wild = [sp for key in ("pokemon", *suffixes) for sp in enc.get(key, [])]
+    needs = enc.get("needs", {})  # species of the parts that need a key item
+    pools = [("", None, [sp for sp in wild if sp not in needs])]
+    pools += [("", KEY_ITEM_PROGRESSION.get(needs[sp], "never"), [sp]) for sp in wild if sp in needs]
+    for method, gate in WATER_GATES.items():
+        pools.append((f" ({method})", gate, both(enc if method == "headbutt" else water, method)))
+    return pools
+
+
+def _gate_index(gate: str | None, boss_order: list[str]) -> int:
+    if gate is None:
+        return -1
+    return boss_order.index(gate) if gate in boss_order else 999
+
+
 def _obtainable_species_at_boss(boss_name: str,
                                 badge_count: int = 0,
                                 level_cap: int = 100) -> set[str]:
@@ -107,60 +132,12 @@ def _obtainable_species_at_boss(boss_name: str,
     except ValueError:
         return set()
 
-    # Cumulative routes available up to and including this boss
-    available_routes: set[str] = set()
-    for i in range(target_idx + 1):
-        _, routes = ROUTE_PROGRESSION[i]
-        available_routes.update(routes)
-
     species: set[str] = set()
-
-    # Wild encounters (land / grass)
-    for route in available_routes:
-        enc = ENCOUNTERS.get(route, {})
-        for name in enc.get("pokemon", []):
-            species.add(name)
-        for name in enc.get("fr_only", []):
-            species.add(name)
-        for name in enc.get("lg_only", []):
-            species.add(name)
-
-    # Water encounters — gated by rod / surf progression (from game.json)
-    _water_gates = dict(WATER_GATES)  # e.g. {"old_rod": "Misty", ...}
-    _rod_keys: dict[str, str] = {}
-    from core.game_registry import registry as _reg
-    ve_cfg = _reg.version_exclusive_config()
-    for method, gate_boss in _water_gates.items():
-        _rod_keys[method] = gate_boss
-        # Add version-exclusive variants (fr_only/lg_only) when applicable
-        if ve_cfg:
-            for _ver, suffixes in ve_cfg.get("versions", {}).items():
-                for suffix in suffixes:
-                    _rod_keys[f"{method}_{suffix}"] = gate_boss
-
-    _gate_indices: dict[str, int] = {}
-    for gate_boss in set(_water_gates.values()):
-        try:
-            _gate_indices[gate_boss] = boss_order.index(gate_boss)
-        except ValueError:
-            _gate_indices[gate_boss] = 999
-
-    for route in available_routes:
-        water = WATER_ENCOUNTERS.get(route, {})
-        for key, gate_boss in _rod_keys.items():
-            if target_idx >= _gate_indices.get(gate_boss, 999):
-                for name in water.get(key, []):
-                    species.add(name)
-
-    # Headbutt encounters — gated like water (gate boss from water_gates["headbutt"])
-    headbutt_boss = _water_gates.get("headbutt")
-    if headbutt_boss:
-        hb_idx = _gate_indices.get(headbutt_boss, 999)
-        if target_idx >= hb_idx:
-            for route in available_routes:
-                enc = ENCOUNTERS.get(route, {})
-                for name in enc.get("headbutt", []):
-                    species.add(name)
+    for _, routes in ROUTE_PROGRESSION[:target_idx + 1]:
+        for route in routes:
+            for _label, gate, names in _route_pools(route):
+                if _gate_index(gate, boss_order) <= target_idx:
+                    species.update(names)
 
     # Gift / trade Pokemon
     bosses_available = set(boss_order[: target_idx + 1])
@@ -212,101 +189,27 @@ def _species_first_route(boss_name: str,
     except ValueError:
         return {}
 
-    _water_gates = dict(WATER_GATES)
-    _gate_indices: dict[str, int] = {}
-    for gate_boss in set(_water_gates.values()):
-        try:
-            _gate_indices[gate_boss] = boss_order.index(gate_boss)
-        except ValueError:
-            _gate_indices[gate_boss] = 999
-
-    # Build expanded water method keys including version-exclusive variants
-    # e.g. surf → surf, surf_fr_only, surf_lg_only  (all same gate)
-    from core.game_registry import registry as _reg
-    _water_keys: dict[str, str] = {}  # method_key → gate_boss
-    ve_cfg = _reg.version_exclusive_config()
-    for method, gate_boss in _water_gates.items():
-        if method == "headbutt":
-            continue
-        _water_keys[method] = gate_boss
-        if ve_cfg:
-            for _ver, suffixes in ve_cfg.get("versions", {}).items():
-                for suffix in suffixes:
-                    _water_keys[f"{method}_{suffix}"] = gate_boss
-
-    headbutt_boss = _water_gates.get("headbutt")
-    hb_idx = _gate_indices.get(headbutt_boss, 999) if headbutt_boss else 999
-
     first: dict[str, str] = {}
 
     # Starters — always available from "Starter"
     for family_base in STARTER_FAMILIES:
         first.setdefault(family_base, "Starter")
 
-    # Track which gated methods have already been scanned across
-    # accumulated routes so we don't re-scan them every step.
-    _scanned_methods: set[str] = set()
     accumulated_routes: list[str] = []  # preserves insertion order
 
     # Walk route_progression in order
     for i in range(target_idx + 1):
         boss_at_i, routes = ROUTE_PROGRESSION[i]
-
-        # -- Land / grass encounters for NEW routes at this step --
-        for route in routes:
-            accumulated_routes.append(route)
-            enc = ENCOUNTERS.get(route, {})
-            for sp in enc.get("pokemon", []):
-                first.setdefault(sp, route)
-            for sp in enc.get("fr_only", []):
-                first.setdefault(sp, route)
-            for sp in enc.get("lg_only", []):
-                first.setdefault(sp, route)
-
-        # -- Check gated methods that just unlocked at this step --
-        # When a gate unlocks, scan ALL accumulated routes for that method.
-        # For methods already unlocked, scan only the NEW routes.
-        newly_unlocked: list[tuple[str, str]] = []  # (method, source_key)
-
-        # Headbutt
-        if i >= hb_idx and "headbutt" not in _scanned_methods:
-            newly_unlocked.append(("headbutt", "enc"))
-            _scanned_methods.add("headbutt")
-
-        # Water methods
-        for method, gate_boss in _water_keys.items():
-            if i >= _gate_indices.get(gate_boss, 999) and method not in _scanned_methods:
-                newly_unlocked.append((method, "water"))
-                _scanned_methods.add(method)
-
-        # For newly unlocked methods, scan ALL accumulated routes
-        for method, source in newly_unlocked:
-            # Use base method name for display (e.g. surf_fr_only → surf)
-            base_method = method if method in _water_gates else next((m for m in _water_gates if method.startswith(m + "_")), method)
-            for route in accumulated_routes:
-                if source == "enc":
-                    enc = ENCOUNTERS.get(route, {})
-                    for sp in enc.get("headbutt", []):
-                        first.setdefault(sp, f"{route} (headbutt)")
-                else:
-                    water = WATER_ENCOUNTERS.get(route, {})
-                    for sp in water.get(method, []):
-                        first.setdefault(sp, f"{route} ({base_method})")
-
-        # For already-unlocked methods, scan only NEW routes from this step
-        for route in routes:
-            if "headbutt" in _scanned_methods and ("headbutt", "enc") not in newly_unlocked:
-                enc = ENCOUNTERS.get(route, {})
-                for sp in enc.get("headbutt", []):
-                    first.setdefault(sp, f"{route} (headbutt)")
-            for method in _scanned_methods:
-                if method == "headbutt":
-                    continue
-                if (method, "water") not in newly_unlocked:
-                    base_method = method if method in _water_gates else next((m for m in _water_gates if method.startswith(m + "_")), method)
-                    water = WATER_ENCOUNTERS.get(route, {})
-                    for sp in water.get(method, []):
-                        first.setdefault(sp, f"{route} ({base_method})")
+        accumulated_routes += routes
+        opened = []  # (label, route, species) that open at this step
+        for route in accumulated_routes:
+            for label, gate, names in _route_pools(route):
+                gate_idx = _gate_index(gate, boss_order)
+                if gate_idx <= i and (route in routes or gate_idx == i):
+                    opened.append((label, route, names))
+        for label, route, names in sorted(opened, key=lambda o: o[0] != ""):  # grass first
+            for sp in names:
+                first.setdefault(sp, route + label)
 
         # Gifts at this boss
         bosses_seen = set(boss_order[:i + 1])
@@ -1492,19 +1395,22 @@ def precompute(game_id: str, boss_filter: str | None = None,
 
 
 def _is_cache_fresh(game_id: str) -> bool:
-    """Check if per-boss cache exists and was generated today."""
-    meta_path = os.path.join(_ROOT, "data", game_id, "cache", "_meta.json")
+    """Check if the per-boss cache was generated today, after the last change to the game's data."""
+    folder = os.path.join(_ROOT, "data", game_id)
+    meta_path = os.path.join(folder, "cache", "_meta.json")
     if not os.path.exists(meta_path):
         return False
     try:
         with open(meta_path, encoding="utf-8") as f:
             meta = json.load(f)
-        return meta.get("generated") == date.today().isoformat()
+        changed = max(e.stat().st_mtime for e in os.scandir(folder)
+                      if e.name.endswith(".json") and not e.name.startswith("boss_matchup_cache"))
+        return meta.get("generated") == date.today().isoformat() and changed <= os.path.getmtime(meta_path)
     except (json.JSONDecodeError, OSError):
         return False
 
 
-_ALL_GAMES = ["frlg", "crystal", "emerald"]
+_ALL_GAMES = ["frlg", "crystal", "emerald", "platinum", "hgss"]
 
 
 def main():

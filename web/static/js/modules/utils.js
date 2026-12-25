@@ -73,14 +73,12 @@ export function statColor(val) {
 
 export function speciesNameToSprite(name) {
   const mapping = {
-    "Mr. Mime": "mrmime",
-    "Farfetch'd": "farfetchd",
-    "Nidoran F": "nidoran-f",
-    "Nidoran M": "nidoran",
+    "mr-mime": "mrmime", "mime-jr": "mimejr", "ho-oh": "hooh", "porygon-z": "porygonz",
+    "nidoran-m": "nidoran",
   };
   name = name.split(" → ").pop();  // "Magikarp → Gyarados" shows the evolution
-  if (mapping[name]) return mapping[name];
-  return name.toLowerCase().replace(/ /g, "-").replace(/\./g, "").replace(/'/g, "");
+  name = name.toLowerCase().replace("♀", "-f").replace("♂", "-m").replace(/ /g, "-").replace(/[.'’]/g, "");
+  return mapping[name] || name;
 }
 
 // ── Move type lookup ─────────────────────────────────────────────────────────

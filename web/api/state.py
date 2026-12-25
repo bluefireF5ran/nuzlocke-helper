@@ -15,7 +15,7 @@ from core.run_state import (
 
 import config
 from web.helpers import (
-    _HERE, ENABLED_GAMES, load_state_full, get_sav_path, species_to_sprite,
+    _HERE, ENABLED_GAMES, has_save, load_state_full, get_sav_path, species_to_sprite,
     api_error,
 )
 
@@ -43,8 +43,9 @@ def api_games():
                 "name": gdata.get("name", gdata["id"]),
                 "region": gdata.get("region", ""),
                 "generation": gdata.get("generation", 0),
-                "has_save": bool(config.SAVE_PATHS.get(gdata["id"])),
-                "versions": list(ve.get("versions", {}).keys()) if ve else [],
+                "has_save": has_save(gdata["id"]),
+                "versions": [{"id": version, "label": ve.get("labels", {}).get(suffixes[0], version)}
+                             for version, suffixes in ve.get("versions", {}).items()],
             })
         except Exception:
             pass
@@ -72,7 +73,7 @@ def api_switch_game():
         "game_id": registry.game_id,
         "game_name": registry.game_name,
         "region": registry.region,
-        "has_save": bool(config.SAVE_PATHS.get(game_id)),
+        "has_save": has_save(game_id),
     })
 
 

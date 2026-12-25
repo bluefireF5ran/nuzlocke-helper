@@ -13,6 +13,7 @@ from analysis.encounter_tracker import (
     enrich_route_boss_relevance, enrich_coverage_gaps,
 )
 from analysis.context import build_context
+from core.game_logic import within_reach
 from web.helpers import load_state_full, species_to_sprite, api_error
 
 bp = Blueprint("tracker", __name__)
@@ -62,6 +63,7 @@ def api_tracker():
                 grass = list(enc.get("pokemon", []))
                 for suffix in include_suffixes:
                     grass += enc.get(suffix, [])
+                grass = [sp for sp in grass if within_reach(enc, sp, available_items_set)]
                 grass += enc.get("static", [])
 
                 # Encounter rates from data (may not exist for all games)

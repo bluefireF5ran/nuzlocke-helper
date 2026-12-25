@@ -30,6 +30,7 @@ from core.game_logic._core import compute_learnset_projection
 from core.game_logic._core import detect_player_starter
 from core.game_logic._core import format_encounter_context
 from core.game_logic._core import get_accessible_encounters
+from core.game_logic._core import within_reach
 from core.game_logic._core import get_all_routes_up_to
 from core.game_logic._core import get_available_key_items
 from core.game_logic._core import get_available_routes
@@ -73,6 +74,7 @@ __all__ = [
     "detect_player_starter",
     "format_encounter_context",
     "get_accessible_encounters",
+    "within_reach",
     "get_all_routes_up_to",
     "get_available_key_items",
     "get_available_routes",

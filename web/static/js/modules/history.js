@@ -3,7 +3,7 @@
    ═══════════════════════════════════════════════════════════════════ */
 
 import { $ } from "./utils.js";
-import { speciesNameToSprite } from "./utils.js";
+import { speciesNameToSprite, spriteUrl } from "./utils.js";
 import { safeApi } from "./api.js";
 
 export async function loadHistory() {
@@ -60,7 +60,7 @@ export async function loadHistory() {
       const partyHTML = (evt.party || []).map(m => {
         const sp = speciesNameToSprite(m.species || "?");
         return `<span class="history-entry-mon">
-          <img src="/sprites/pokemon/firered-leafgreen/normal/${sp}.png" alt="${m.species}" loading="lazy"
+          <img src="${spriteUrl(sp + ".png")}" alt="${m.species}" loading="lazy"
                onerror="this.style.display='none'">
           ${m.species} Lv.${m.level}
         </span>`;

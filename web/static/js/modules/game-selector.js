@@ -26,7 +26,7 @@ export async function loadGameSelector() {
   applyGameTheme(data.current);
 }
 
-// ── Version Toggle (FR/LG) ─────────────────────────────────────────────────
+// ── Version Toggle (FR/LG, HG/SS) ─────────────────────────────────────────────────
 
 function updateVersionToggle(gameInfo, activeVersion) {
   const container = $("#version-toggle");
@@ -35,8 +35,13 @@ function updateVersionToggle(gameInfo, activeVersion) {
     return;
   }
   container.style.display = "";
-  container.querySelectorAll(".version-btn").forEach(btn => {
-    btn.classList.toggle("active", btn.dataset.version === activeVersion);
+  container.innerHTML = "";
+  gameInfo.versions.forEach(version => {
+    const btn = document.createElement("button");
+    btn.className = "version-btn" + (version.id === activeVersion ? " active" : "");
+    btn.dataset.version = version.id;
+    btn.textContent = version.label;
+    container.append(btn);
   });
 }
 
@@ -53,20 +58,17 @@ export function applyGameTheme(gameId) {
 
 export function initGameSelectorEvents() {
   // Version toggle buttons
-  document.querySelectorAll(".version-btn").forEach(btn => {
-    btn.addEventListener("click", async () => {
-      const version = btn.dataset.version;
-      if (btn.classList.contains("active")) return;
-      document.querySelectorAll(".version-btn").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      await fetch("/api/set_version", {
-        method: "POST",
-        headers: {"Content-Type": "application/json"},
-        body: JSON.stringify({version}),
-      });
-      // Reset cached state so tabs refresh with new version data
-      resetAndReloadAll();
+  $("#version-toggle").addEventListener("click", async (e) => {
+    const btn = e.target.closest(".version-btn");
+    if (!btn || btn.classList.contains("active")) return;
+    document.querySelectorAll(".version-btn").forEach(b => b.classList.toggle("active", b === btn));
+    await fetch("/api/set_version", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({version: btn.dataset.version}),
     });
+    // Reset cached state so tabs refresh with new version data
+    resetAndReloadAll();
   });
 
   // Game select dropdown

@@ -19,13 +19,13 @@
 .game-select {
   background: var(--bg-card); color: var(--text); border: 1px solid var(--border);
   border-radius: 6px; padding: 5px 10px; font-family: var(--font-main);
-  font-size: 12px; cursor: pointer;
+  font-size: 12px; cursor: pointer; max-width: 200px;
 }
 .game-select:focus { outline: 1px solid var(--accent); }
 
-/* Version toggle (FR/LG) */
+/* Version toggle (FR/LG, HG/SS) */
 .version-toggle {
-  display: inline-flex; gap: 0; border: 1px solid var(--border); border-radius: 6px; overflow: hidden;
+  display: inline-flex; flex-shrink: 0; gap: 0; border: 1px solid var(--border); border-radius: 6px; overflow: hidden;
 }
 .version-btn {
   background: var(--bg-card); color: var(--text-dim); border: none;
@@ -36,7 +36,7 @@
 .version-btn.active {
   background: var(--accent); color: #fff;
 }
-.version-btn.active[data-version="leafgreen"] {
+.version-btn.active:last-child {
   background: var(--safe); color: #fff;
 }
 .version-btn:hover:not(.active) { background: var(--bg-card-alt); }

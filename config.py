@@ -26,12 +26,21 @@ _ROMS_DIR = os.path.normpath(os.path.join(PROJECT_ROOT, "..", "Emulator", "ROMs"
 # Available: frlg, rs, emerald, dp, platinum, hgss, bw, b2w2
 ACTIVE_GAME = "frlg"
 
+def _ds_save(*rom_names):
+    """The first DS save that exists (melonDS writes .sav, DeSmuME .dsv), or the first expected path."""
+    paths = [os.path.join(_ROMS_DIR, "DS", name + ext) for name in rom_names for ext in (".sav", ".dsv")]
+    return next((p for p in paths if os.path.exists(p)), paths[0])
+
+
 # Save file paths per game — dynamically resolved for both Linux and Windows.
 # Override individual entries with absolute paths if your layout differs.
 SAVE_PATHS = {
     "frlg":    os.path.join(_ROMS_DIR, "Pokemon - FireRed Version (USA).sav"),
     "emerald": os.path.join(_ROMS_DIR, "Pokemon - Emerald Version (USA, Europe).sav"),
     "crystal": os.path.join(_ROMS_DIR, "Pokemon - Crystal Version (USA, Europe) (Rev A).sav"),
+    "platinum": _ds_save("3787 - Pokemon - Edicion Platino (Spain)"),
+    "hgss":    _ds_save("4832 - Pokemon - Edicion Oro HeartGold (S)",
+                        "4833 - Pokemon - Edicion Plata SoulSilver (Spain)"),
 }
 
 # Legacy alias — uses ACTIVE_GAME's path or first available

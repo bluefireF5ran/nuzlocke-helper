@@ -11,7 +11,7 @@ from analysis.death_recovery import living_state
 from analysis.readiness import compute_readiness
 from core.run_state import get_boss_notes, get_undo_count, get_team_history
 from web.helpers import (
-    _HERE, load_state_full, enrich_mon, species_to_sprite,
+    _HERE, game_look, load_state_full, enrich_mon, species_to_sprite,
     filter_boss_team, sprite_dir, badge_dir, badge_list,
 )
 
@@ -46,11 +46,7 @@ def api_dashboard():
         g["sprite"] = species_to_sprite(g["species"]) + ".png"
 
     version = config.get_game_version()
-    version_names = {"firered": "Pokemon Fire Red", "leafgreen": "Pokemon Leaf Green"}
-    display_name = version_names.get(version, registry.game_name)
-    _game_logos = {"frlg": "charizard", "emerald": "rayquaza", "crystal": "suicune"}
-    logo_sprites = {"firered": "charizard", "leafgreen": "venusaur"}
-    logo_sprite = logo_sprites.get(version, _game_logos.get(registry.game_id, "charizard"))
+    display_name, logo_sprite = game_look()
 
     # Readiness checklist for next boss
     readiness = []
@@ -144,9 +140,7 @@ def api_export_report():
     collected = run_state.get("collected_items", [])
     boss_notes = get_boss_notes(run_state)
 
-    version = config.get_game_version()
-    version_names = {"firered": "Pokemon Fire Red", "leafgreen": "Pokemon Leaf Green"}
-    display_name = version_names.get(version, registry.game_name)
+    display_name = game_look()[0]
 
     badges_count = state.get("badges", 0)
     badge_names = badge_list()

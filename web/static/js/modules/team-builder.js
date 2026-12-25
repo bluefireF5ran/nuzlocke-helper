@@ -3,7 +3,7 @@
    ═══════════════════════════════════════════════════════════════════ */
 
 import { $ } from "./utils.js";
-import { speciesNameToSprite, typeBadges } from "./utils.js";
+import { speciesNameToSprite, spriteUrl, typeBadges } from "./utils.js";
 import { api, safeApi, showToast } from "./api.js";
 import { TYPE_COLORS } from "./config.js";
 
@@ -50,7 +50,7 @@ function renderTeamBuilderSlots(container) {
       const types = mon.types || [];
       slot.innerHTML = `
         <button class="team-builder-slot-remove" title="Remove">&times;</button>
-        <img src="/sprites/pokemon/firered-leafgreen/normal/${sp}.png" alt="${mon.species}" loading="lazy"
+        <img src="${spriteUrl(sp + ".png")}" alt="${mon.species}" loading="lazy"
              onerror="this.style.display='none'">
         <div class="team-builder-slot-name">${mon.species}</div>
         <div class="team-builder-slot-level">Lv.${mon.level || "?"}</div>
@@ -75,7 +75,7 @@ function renderTeamBuilderPC(container) {
     el.className = "team-builder-pc-mon";
     const sp = speciesNameToSprite(mon.species || "?");
     el.innerHTML = `
-      <img src="/sprites/pokemon/firered-leafgreen/normal/${sp}.png" alt="${mon.species}" loading="lazy"
+      <img src="${spriteUrl(sp + ".png")}" alt="${mon.species}" loading="lazy"
            onerror="this.style.display='none'">
       <div>${mon.species}</div>
       <div style="color:var(--text-dim)">Lv.${mon.level || "?"}</div>`;

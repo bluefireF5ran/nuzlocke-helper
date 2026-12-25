@@ -3,7 +3,7 @@
    ═══════════════════════════════════════════════════════════════════ */
 
 import { $ } from "./utils.js";
-import { speciesNameToSprite, hpClass, formatAction } from "./utils.js";
+import { speciesNameToSprite, spriteUrl, hpClass, formatAction } from "./utils.js";
 
 let _replayState = null;
 
@@ -66,12 +66,12 @@ export function renderReplayUI(container, plan) {
   // Set initial mon info
   if (plan.player_mon) {
     const sp = speciesNameToSprite(plan.player_mon);
-    $("#replay-player-img").src = `/sprites/pokemon/firered-leafgreen/normal/${sp}.png`;
+    $("#replay-player-img").src = spriteUrl(sp + ".png");
     $("#replay-player-name").textContent = plan.player_mon;
   }
   if (plan.boss_mon) {
     const sp = speciesNameToSprite(plan.boss_mon);
-    $("#replay-boss-img").src = `/sprites/pokemon/firered-leafgreen/normal/${sp}.png`;
+    $("#replay-boss-img").src = spriteUrl(sp + ".png");
     $("#replay-boss-name").textContent = plan.boss_mon;
   }
 

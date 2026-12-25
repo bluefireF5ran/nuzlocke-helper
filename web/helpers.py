@@ -59,12 +59,33 @@ REGION_BADGES = {
 }
 
 # Games that are fully set up with complete data
-ENABLED_GAMES = {"frlg", "emerald", "crystal"}
+ENABLED_GAMES = {"frlg", "emerald", "crystal", "platinum", "hgss"}
+
+
+def has_save(game_id):
+    """Whether the game's save file is there to read."""
+    return os.path.exists(config.SAVE_PATHS.get(game_id) or "")
 
 
 def get_sav_path():
     """Get the active save file path from config."""
     return config.SAVE_PATHS.get(config.ACTIVE_GAME, "")
+
+
+VERSION_LOOKS = {  # version → (title, logo)
+    "firered": ("Pokemon Fire Red", "charizard"),
+    "leafgreen": ("Pokemon Leaf Green", "venusaur"),
+    "heartgold": ("Pokemon HeartGold", "Ho-Oh"),
+    "soulsilver": ("Pokemon SoulSilver", "Lugia"),
+}
+GAME_LOGOS = {"emerald": "rayquaza", "crystal": "suicune", "platinum": "giratina", "hgss": "Ho-Oh"}
+
+
+def game_look():
+    """(title, logo sprite) of the active game or version."""
+    title, logo = VERSION_LOOKS.get(
+        config.get_game_version(), (registry.game_name, GAME_LOGOS.get(registry.game_id, "charizard")))
+    return title, species_to_sprite(logo)
 
 
 def sprite_dir():
@@ -84,16 +105,12 @@ def badge_list():
 
 def species_to_sprite(species):
     """Convert code species name to sprite filename."""
-    mapping = {
-        "Mr. Mime": "mrmime",
-        "Farfetch'd": "farfetchd",
-        "Nidoran F": "nidoran-f",
-        "Nidoran M": "nidoran",
-    }
+    mapping = {"mr-mime": "mrmime", "mime-jr": "mimejr", "ho-oh": "hooh", "porygon-z": "porygonz",
+               "nidoran-m": "nidoran"}
     species = species.split(" → ")[-1]  # "Magikarp → Gyarados" shows the evolution
-    if species in mapping:
-        return mapping[species]
-    return species.lower().replace(" ", "-").replace(".", "").replace("'", "")
+    name = species.lower().replace("♀", "-f").replace("♂", "-m").replace(" ", "-")
+    name = name.replace(".", "").replace("'", "").replace("’", "")
+    return mapping.get(name, name)
 
 
 def badge_to_sprite(badge_name):

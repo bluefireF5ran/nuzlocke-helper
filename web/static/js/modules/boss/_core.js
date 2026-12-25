@@ -1115,7 +1115,7 @@ function renderResourceTradeoffs(tradeoffs) {
     const card = document.createElement("div");
     card.className = "tradeoff-card";
 
-    const sackSprite = spriteUrl(t.sack_species.toLowerCase().replace(/[^a-z0-9-]/g, "") + ".png");
+    const sackSprite = spriteUrl(speciesNameToSprite(t.sack_species) + ".png");
 
     let optionsHtml = "";
     (t.tm_options || []).forEach(opt => {
