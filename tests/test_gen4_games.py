@@ -58,7 +58,8 @@ def test_every_species_has_its_sprite(client, game):
         pytest.skip("sprites not installed")
     client.post("/api/switch_game", json={"game_id": game})
     species = json.loads((ROOT / "data" / game / "species.json").read_text(encoding="utf-8"))
-    missing = [s for s in species if not (folder / sprite_dir() / "normal" / f"{species_to_sprite(s)}.png").exists()]
+    url = f"/sprites/pokemon/{sprite_dir()}/normal/"
+    missing = [s for s in species if client.get(f"{url}{species_to_sprite(s)}.png").status_code != 200]
     assert missing == []
 
 

@@ -10,6 +10,10 @@ import { state } from "../state.js";
 import { restoreCollapse } from "../ui/index.js";
 import { loadDeepEncounters, buildBestSection } from "../deep-encounters.js";
 
+// "after_x" marks a point of the story, not an item
+const keyItemNames = (items) =>
+  (items || []).filter(i => !i.startsWith("after_")).map(i => i.replace(/_/g, " ")).join(", ");
+
 // ── Tracker Card Builder ────────────────────────────────────────────────────
 
 function buildTrackerCard(route, info, status) {
@@ -122,10 +126,13 @@ function buildTrackerCard(route, info, status) {
 
     // Water sprites by method + optional rate bars
     // Fixed order: old_rod → good_rod → super_rod → surf (matches in-game progression)
-    const METHOD_ORDER = { old_rod: 0, good_rod: 1, super_rod: 2, surf: 3 };
+    const METHOD_ORDER = { dark_grass: -2, shaking: -1, old_rod: 0, good_rod: 1, super_rod: 2, surf: 3 };
     const water = info.water || {};
     const waterRates = info.water_rates || {};
-    const methodLabels = { surf: "🌊", old_rod: "🎣", good_rod: "🎣", super_rod: "🎣" };
+    const methodLabels = {
+      surf: "🌊", old_rod: "🎣", good_rod: "🎣", super_rod: "🎣",
+      dark_grass: "🌿", shaking: "🍃", rippling: "🌊", rippling_rod: "🎣",
+    };
     const sortedWaterEntries = Object.entries(water).sort(
       (a, b) => (METHOD_ORDER[a[0]] ?? 99) - (METHOD_ORDER[b[0]] ?? 99)
     );
@@ -275,8 +282,9 @@ export async function loadTracker() {
   sugList.innerHTML = "";
   if (data.suggestions && data.suggestions.length) {
     sugCard.style.display = "block";
-    const itemsHtml = data.available_items && data.available_items.length
-      ? `<span class="key-items-badge" title="Available: ${data.available_items.join(', ')}">🔑 ${data.available_items.join(', ')}</span>`
+    const keyItems = keyItemNames(data.available_items);
+    const itemsHtml = keyItems
+      ? `<span class="key-items-badge" title="Available: ${keyItems}">🔑 ${keyItems}</span>`
       : '';
     $("#route-suggest-title").textContent =
       `Priority Catches (vs ${data.boss_name || "?"})`;
@@ -604,8 +612,9 @@ async function loadProgression() {
     if (step.routes.length) {
       details += `<div class="prog-routes">Routes: ${step.routes.join(", ")}</div>`;
     }
-    if (step.unlocks.length) {
-      details += `<div class="prog-unlocks">🔑 Unlocks: ${step.unlocks.join(", ")}</div>`;
+    const unlocks = keyItemNames(step.unlocks);
+    if (unlocks) {
+      details += `<div class="prog-unlocks">🔑 Unlocks: ${unlocks}</div>`;
     }
     if (step.opens.length) {
       details += `<div class="prog-opens">🗺️ Opens: ${step.opens.join(", ")}</div>`;

@@ -40,21 +40,31 @@ def _boost(exp):
     return exp * 3 // 2
 
 
-def exp_gain(base, level, trainer=False, traded=False, lucky_egg=False, split=1):
-    """EXP one mon gets for one KO in Gen 2-4; None if the data or formula is missing.
+def _boosted(exp, *active):
+    for _ in filter(None, active):
+        exp = _boost(exp)
+    return exp
+
+
+def exp_gain(base, level, trainer=False, traded=False, lucky_egg=False, split=1, own_level=None):
+    """EXP one mon gets for one KO in Gen 2-5; None if the data or formula is missing.
+
+    In Gen 5 it also depends on *own_level*, the level of the mon that gets it.
 
     *split* 2 is half the EXP: two participants, or one side of an Exp. Share.
     """
-    if not base or not 2 <= GEN.generation <= 4:
+    if not base or not 2 <= GEN.generation <= 5:
         return None
+    if GEN.generation == 5:
+        exp = base * level // 5 * (3 if trainer else 2) // 2 // split
+        gap = (2 * level + 10) / (level + (own_level or level) + 10)
+        exp, trainer = int(exp * gap ** 2.5) + 1, False
+        return _boosted(exp, lucky_egg, traded)
     if GEN.generation == 2:  # the game divides the base yield, not the result
         exp = base // split * level // 7
     else:
         exp = max(1, base * level // 7 // split)
-    for active in (lucky_egg, trainer, traded):
-        if active:
-            exp = _boost(exp)
-    return exp
+    return _boosted(exp, lucky_egg, trainer, traded)
 
 
 def _base_exp_index():
@@ -422,7 +432,8 @@ def build_grinding_plan(party, pc, boss_name, boss_data, starter="", bag=None,
         # The save marks a traded mon by its trainer id.
         row["traded"] = (player_otid is not None and mon.get("otid") is not None
                          and mon["otid"] != player_otid)
-        bonus = {"traded": row["traded"], "lucky_egg": row["mon"] in lucky["holders"]}
+        bonus = {"traded": row["traded"], "lucky_egg": row["mon"] in lucky["holders"],
+                 "own_level": row["level"]}
         ranked_wild, ranked_trainers = _spot_rows(
             row, ratings[row["mon"]], sections[row["mon"]], duels.get(row["mon"], {}),
             clean_moves(mon.get("moves")), bonus, base_exp)
@@ -442,7 +453,7 @@ def build_grinding_plan(party, pc, boss_name, boss_data, starter="", bag=None,
     counts = {_name_id(name): qty for name, qty in bag_counts(bag).items()}
     candies = counts.get("rarecandy", 0)
     unknown = []
-    if not 2 <= GEN.generation <= 4:
+    if not 2 <= GEN.generation <= 5:
         unknown.append(f"EXP formula for generation {GEN.generation}")
     if not base_exp:
         unknown.append("Base EXP yields for this game, so EXP per battle cannot be computed")

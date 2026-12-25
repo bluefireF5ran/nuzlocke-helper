@@ -43,6 +43,8 @@ SAVE_PATHS = {
     "platinum": _ds_save("3787 - Pokemon - Edicion Platino (Spain)"),
     "hgss":    _ds_save("4832 - Pokemon - Edicion Oro HeartGold (S)",
                         "4833 - Pokemon - Edicion Plata SoulSilver (Spain)"),
+    "bw":      _ds_save("5585 - Pokemon - Black Version (DSi Enhanced)(USA) (E)(SweeTnDs)",
+                        "5586 - Pokemon - White Version (DSi Enhanced)(USA) (E)(SweeTnDs)"),
 }
 
 # Legacy alias — uses ACTIVE_GAME's path or first available
@@ -68,6 +70,10 @@ def detect_game_version():
         return "heartgold"
     if "soulsilver" in path or "soul silver" in path:
         return "soulsilver"
+    if "black version" in path or "pokemon black" in path:
+        return "black"
+    if "white version" in path or "pokemon white" in path:
+        return "white"
     if "ruby" in path:
         return "ruby"
     if "sapphire" in path:

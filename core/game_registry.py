@@ -44,7 +44,7 @@ class GameRegistry:
 
         # Game-specific data
         game = load_game_file(d, game_id, "game.json")
-        # HeartGold/SoulSilver's battles are the same as Platinum's; Gen 5 has none of its own
+        # HeartGold/SoulSilver's battles are the same as Platinum's. Gen 5 has its own moves, but not its own AI
         battle_game = game_id if game.get("generation", 3) <= 3 else "platinum"
         self._game_data = {
             "game": game,
@@ -79,7 +79,8 @@ class GameRegistry:
             "berry_locations": load_game_file(d, game_id, "berry_locations.json"),
             "battle_ai": load_game_file(d, battle_game, "battle_ai.json")
             or load_game_file(d, "emerald", "battle_ai.json"),
-            "battle_moves": (load_game_file(d, battle_game, "battle_moves.json")
+            "battle_moves": (load_game_file(d, game_id, "battle_moves.json")
+                             or load_game_file(d, battle_game, "battle_moves.json")
                              or load_game_file(d, "", "move_effects.json"))["moves"],
         }
 
@@ -96,7 +97,7 @@ class GameRegistry:
         game["moves"] = canonical_keys(game["moves"])
         game["battle_moves"] = canonical_keys(game["battle_moves"])
         if self.generation >= 4:
-            # The effects are Platinum's: take the rest, and the newer moves, from the game
+            # The effects can be Platinum's: take the rest from the game
             effects = game["battle_moves"]
             for name, move in game["moves"].items():
                 known = effects.get(name, {"effect": "EFFECT_HIT", "secondary_chance": 0, "priority": 0})

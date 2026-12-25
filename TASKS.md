@@ -54,8 +54,8 @@
 - [ ] **Pokelink integration**: Connect to existing Pokelink WebSocket for live tracker sync
 
 ### Data Quality
-- [ ] **TM locations**: Gen 5 TM locations + badge requirements
-- [ ] **Evolution stone locations**: Gen 5 stone locations by game
+- [ ] **TM locations**: Black 2/White 2 TM locations + badge requirements (Black/White done)
+- [ ] **Evolution stone locations**: Black 2/White 2 stone locations (Black/White done)
 - [ ] **Encounter met IDs**: Non-FRLG encounter→met_location mappings (needed for save parsing)
 - [ ] **Gym leader data**: `gym_leaders.json` enrichment for all games (boss badge grouping)
 - [ ] `extract_pret_met_locations.py` — MAP_ labels from wild_encounters.json → met_locations.json
@@ -64,4 +64,4 @@
 - [ ] TM locations + badge requirements per game (embedded in map scripts)
 - [ ] Item physical locations per game
 - [ ] Evolution stone locations per game
-- [ ] Gen 5 trainer data (no pret decomp exists)
+- [ ] Black 2/White 2 trainer data (Black/White is read from the ROM by `scripts/pret_gen5.py`)

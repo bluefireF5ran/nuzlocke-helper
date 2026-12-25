@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import random
 
-from analysis.battle.battle_state import gen4
+from analysis.battle.battle_state import gen4, gen5
 from analysis.battle.battle_state.effects import (
     confuse, cure_status, cure_with_item, try_inflict_status, use_up_item,
 )
@@ -29,6 +29,9 @@ def _heal(fighter: FighterState, divisor: int):
 
 def _weather_damage(state, fighter: FighterState):
     weather = state.active_weather
+    if GEN.generation >= 5 and (fighter.ability == "Overcoat" or weather == Weather.SANDSTORM
+                                and fighter.ability in gen5.SAND_PROOF):
+        return
     if fighter.semi_invulnerable and state.charging_name(fighter) in ("Dig", "Dive"):
         return
     if weather == Weather.SANDSTORM:
@@ -92,7 +95,7 @@ def _trapping(fighter: FighterState):
     if fighter.trap_turns and fighter.alive:
         fighter.trap_turns -= 1
         if fighter.trap_turns:
-            _hurt(fighter, 16)
+            _hurt(fighter, 8 if held(fighter.held_by or fighter) == "bindingband" else 16)
 
 
 def _timers(state, fighter: FighterState):

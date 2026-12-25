@@ -29,7 +29,7 @@ def try_inflict_status(state, target: FighterState, status: Status, by_self: boo
     """Give *target* a primary status. True if it is left with it."""
     if target.status != Status.NONE or not target.alive:
         return False
-    if not by_self and (target.substitute_hp or state.side_of(target).safeguard_turns):
+    if not by_self and (target.substitute_hp or state.safeguarded(target)):
         return False
     ability = target.ability if GEN.has_abilities else ""
     if GEN.immune_to_status(status.name.lower(), target.types, ability):
@@ -45,6 +45,7 @@ def try_inflict_status(state, target: FighterState, status: Status, by_self: boo
     target.status = status
     if status == Status.SLEEP:
         target.sleep_turns = 1 + (GEN.rest_sleep_turns if by_self else random.randint(*GEN.sleep_turns))
+        target.sleep_total = target.sleep_turns
         target.interrupt()
     target.toxic_counter = 0
     cure_with_item(target)
@@ -60,7 +61,7 @@ def try_inflict_status(state, target: FighterState, status: Status, by_self: boo
 def confuse(state, target: FighterState, by_self: bool = False) -> bool:
     if target.confusion_turns or not target.alive:
         return False
-    if not by_self and (target.substitute_hp or state.side_of(target).safeguard_turns):
+    if not by_self and (target.substitute_hp or state.safeguarded(target)):
         return False
     if GEN.has_abilities and target.ability == "Own Tempo":
         target.ability_known = True
@@ -309,7 +310,8 @@ def _rapid_spin(state, user, target, dealt):
 def _trap(state, user, target, dealt):
     if not target.trap_turns and not target.substitute_hp:
         target.held_by = user
-        target.trap_turns = 6 if held(user) == "gripclaw" else random.randint(3, 6)
+        long, turns = (6, (3, 6)) if GEN.generation <= 4 else (8, (5, 6))
+        target.trap_turns = long if held(user) == "gripclaw" else random.randint(*turns)
 
 
 def _attract(state, user, target, dealt):
@@ -333,18 +335,26 @@ def _psych_up(state, user, target, dealt):
     user.stages = dict(target.stages)
 
 
+def _three_turns(state, user) -> int:
+    """Since Gen 5 Encore and Taunt cover three turns of the target, whether it has already moved or not."""
+    return 3 + state.is_last(user)
+
+
 def _encore(state, user, target, dealt):
     move = target.last_move
     if move and not target.encored_move and target.pp_left(move) > 0 and move["effect"] not in (
             "EFFECT_ENCORE", "EFFECT_MIRROR_MOVE", "EFFECT_MIMIC", "EFFECT_SKETCH", "EFFECT_TRANSFORM"):
-        target.encored_move, target.encore_turns = move, random.randint(3, 7 if GEN.generation >= 4 else 6)
+        target.encored_move = move
+        target.encore_turns = _three_turns(state, user) if GEN.generation >= 5 else \
+            random.randint(3, 7 if GEN.generation >= 4 else 6)
 
 
 def _disable(state, user, target, dealt):
     move = target.last_move
     if move and not target.disabled_move and target.pp_left(move) > 0:
         turns = (2, 8) if GEN.generation <= 2 else (2, 5) if GEN.generation == 3 else (3, 6)
-        target.disabled_move, target.disable_turns = move["name"], random.randint(*turns)
+        target.disabled_move = move["name"]
+        target.disable_turns = 1 + _three_turns(state, user) if GEN.generation >= 5 else random.randint(*turns)
 
 
 def _spite(state, user, target, dealt):
@@ -365,7 +375,7 @@ def _protect(kind):
         last = user.last_move or {}
         if last.get("effect") not in ("EFFECT_PROTECT", "EFFECT_ENDURE"):
             user.protect_uses = 0
-        if not state.is_last(user) and random.random() < 0.5 ** min(user.protect_uses, 3 if GEN.has_abilities else 8):
+        if not state.is_last(user) and random.random() < 0.5 ** min(user.protect_uses, 3 if 3 <= GEN.generation <= 4 else 8):
             setattr(user, kind, True)
             user.protect_uses += 1
         else:
@@ -375,7 +385,7 @@ def _protect(kind):
 
 def _yawn(state, user, target, dealt):
     if target.status == Status.NONE and not target.yawn_turns and not target.substitute_hp \
-            and not state.side_of(target).safeguard_turns \
+            and not state.safeguarded(target) \
             and target.ability not in ("Insomnia", "Vital Spirit"):
         target.yawn_turns = 2
 
@@ -460,7 +470,10 @@ def _charge(state, user, target, dealt):
 
 
 def _taunt(state, user, target, dealt):
-    target.taunt_turns = 2 if GEN.generation <= 3 else random.randint(3, 5)
+    if GEN.generation >= 5:
+        target.taunt_turns = _three_turns(state, user)
+    else:
+        target.taunt_turns = 2 if GEN.generation <= 3 else random.randint(3, 5)
 
 
 def _roar(state, user, target, dealt):
@@ -672,7 +685,7 @@ def _minimize(state, user, target, dealt):
 EFFECTS["EFFECT_DEFENSE_CURL"] = _defense_curl
 EFFECTS["EFFECT_MINIMIZE"] = _minimize
 
-from analysis.battle.battle_state import gen4  # noqa: E402  (adds its moves to EFFECTS)
+from analysis.battle.battle_state import gen4, gen5  # noqa: E402  (they add their moves to EFFECTS)
 
 # Effects on the user or the field: no accuracy roll, Protect does not stop them
 SELF_EFFECTS = frozenset(
@@ -682,12 +695,12 @@ SELF_EFFECTS = frozenset(
         "MUD_SPORT WATER_SPORT DESTINY_BOND PERISH_SONG SPIKES REFLECT LIGHT_SCREEN SAFEGUARD MIST RAIN_DANCE "
         "SUNNY_DAY SANDSTORM HAIL PROTECT ENDURE RESTORE_HP SOFTBOILED MOONLIGHT MORNING_SUN SYNTHESIS REST "
         "WISH SUBSTITUTE HEAL_BELL REFRESH STOCKPILE SWALLOW DEFENSE_CURL MINIMIZE SPLASH TELEPORT BATON_PASS "
-        "CONVERSION CONVERSION_2 CAMOUFLAGE RECYCLE GRUDGE SNATCH IMPRISON MAGIC_COAT FOLLOW_ME HELPING_HAND").split()]) | gen4.SELF
+        "CONVERSION CONVERSION_2 CAMOUFLAGE RECYCLE GRUDGE SNATCH IMPRISON MAGIC_COAT FOLLOW_ME HELPING_HAND").split()]) | gen4.SELF | gen5.SELF
 
 # Secondary effects that change the user: Shield Dust does not stop them
-_ON_USER = frozenset("EFFECT_" + e for e in (
+ON_USER = frozenset("EFFECT_" + e for e in (
     "ATTACK_UP_HIT DEFENSE_UP_HIT ALL_STATS_UP_HIT OVERHEAT SUPERPOWER ABSORB DREAM_EATER RECOIL "
-    "DOUBLE_EDGE RAPID_SPIN RAGE THIEF").split()) | gen4.ON_USER
+    "DOUBLE_EDGE RAPID_SPIN RAGE THIEF").split()) | gen4.ON_USER | gen5.ON_USER
 
 
 def apply_move_effects(state, attacker: FighterState, defender: FighterState, move: dict,
@@ -698,13 +711,15 @@ def apply_move_effects(state, attacker: FighterState, defender: FighterState, mo
     if handler is None:
         return
     chance = 0 if effect in gen4.OWN_CHANCE else move.get("secondary_chance", 0)
-    on_user = effect in _ON_USER or effect in SELF_EFFECTS
+    on_user = effect in ON_USER or effect in SELF_EFFECTS
     if move.get("power") and not on_user:
         if not defender.alive or defender.substitute_hp:
             return
         if chance and GEN.has_abilities and defender.ability == "Shield Dust":
             return
     if chance:
+        if GEN.generation >= 5 and gen5.uses_sheer_force(attacker, move):
+            return  # it gave up the effect for more damage
         if GEN.has_abilities and attacker.ability == "Serene Grace":
             chance *= 2
         if random.random() * 100 >= chance:

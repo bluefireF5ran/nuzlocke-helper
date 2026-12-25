@@ -97,6 +97,7 @@ _VOLATILE = {
     "first_turn": True,         # has not had a turn since it came in
     "turns_out": 0,             # turns it has tried to move
     "just_arrived": False,      # came in this turn instead of moving
+    "rooted_down": False,       # Smack Down (Gen 5)
 }
 
 
@@ -113,6 +114,7 @@ class FighterState:
     stats: dict[str, int] = field(default_factory=dict)  # real atk, def, spa, spd, spe
     status: Status = Status.NONE
     sleep_turns: int = 0          # turns left; it acts on the turn this reaches 0
+    sleep_total: int = 0          # turns it fell asleep for: Gen 5 starts again when it switches out
     toxic_counter: int = 0        # last N in N/16
     index: int = 0                # position in its party
     is_boss: bool = False
@@ -183,6 +185,7 @@ class FieldSide:
     tailwind_turns: int = 0
     lucky_chant_turns: int = 0
     healing_wish: bool = False
+    fell_on: int = 0                          # turn in which the last mon fainted, for Retaliate
     wish: tuple[int, int] = (0, 0)            # turns left, HP
     future_sight: tuple[int, int] = (0, 0)    # turns left, damage
 

@@ -59,7 +59,7 @@ REGION_BADGES = {
 }
 
 # Games that are fully set up with complete data
-ENABLED_GAMES = {"frlg", "emerald", "crystal", "dp", "platinum", "hgss"}
+ENABLED_GAMES = {"frlg", "emerald", "crystal", "dp", "platinum", "hgss", "bw"}
 
 
 def has_save(game_id):
@@ -79,8 +79,10 @@ VERSION_LOOKS = {  # version → (title, logo)
     "pearl": ("Pokemon Pearl", "palkia"),
     "heartgold": ("Pokemon HeartGold", "Ho-Oh"),
     "soulsilver": ("Pokemon SoulSilver", "Lugia"),
+    "black": ("Pokemon Black", "Reshiram"),
+    "white": ("Pokemon White", "Zekrom"),
 }
-GAME_LOGOS = {"emerald": "rayquaza", "crystal": "suicune", "dp": "dialga", "platinum": "giratina", "hgss": "Ho-Oh"}
+GAME_LOGOS = {"emerald": "rayquaza", "crystal": "suicune", "dp": "dialga", "platinum": "giratina", "hgss": "Ho-Oh", "bw": "Reshiram"}
 
 
 def game_look():

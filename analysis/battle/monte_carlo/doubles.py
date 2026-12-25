@@ -115,7 +115,7 @@ class _DoubleBattle(_Battle):
         user, _, move, _ = action
         quick = held(user) == "quickclaw" and random.random() < 0.2
         tier, speed = (1, 0) if quick else self.state.speed_rank(user)
-        return -move.get("priority", 0), -tier, -speed, random.random()
+        return -self.state.priority(user, move), -tier, -speed, random.random()
 
     def _now_in_place_of(self, target):
         """Moves follow the place on the field, not the mon that was there."""

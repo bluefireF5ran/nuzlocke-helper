@@ -13,7 +13,7 @@ from analysis.encounter_tracker import (
     enrich_route_boss_relevance, enrich_coverage_gaps,
 )
 from analysis.context import build_context
-from core.game_logic import within_reach
+from core.game_logic import METHOD_ITEMS, method_species, within_reach
 from web.helpers import load_state_full, species_to_sprite, api_error
 
 bp = Blueprint("tracker", __name__)
@@ -75,10 +75,8 @@ def api_tracker():
                 water = WATER_ENCOUNTERS.get(route, {})
                 water_by_method = {}
                 water_rates_by_method = {}
-                for method in ["surf", "old_rod", "good_rod", "super_rod"]:
-                    species = list(water.get(method, []))
-                    for suffix in include_suffixes:
-                        species += water.get(f"{suffix}_{method}", [])
+                for method in METHOD_ITEMS:
+                    species = method_species(water, method, include_suffixes, available_items_set)
                     if not species:
                         continue
                     water_by_method[method] = species
@@ -88,8 +86,8 @@ def api_tracker():
                         water_rates_by_method[method] = method_rates
 
                 pool = list(grass)
-                for method_species in water_by_method.values():
-                    for sp in method_species:
+                for of_method in water_by_method.values():
+                    for sp in of_method:
                         if sp not in pool:
                             pool.append(sp)
 

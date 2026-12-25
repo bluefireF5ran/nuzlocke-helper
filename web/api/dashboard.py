@@ -11,7 +11,7 @@ from analysis.death_recovery import living_state
 from analysis.readiness import compute_readiness
 from core.run_state import get_boss_notes, get_undo_count, get_team_history
 from web.helpers import (
-    _HERE, game_look, load_state_full, enrich_mon, species_to_sprite,
+    _HERE, REGION_SPRITE_DIRS, game_look, load_state_full, enrich_mon, species_to_sprite,
     filter_boss_team, sprite_dir, badge_dir, badge_list,
 )
 
@@ -25,7 +25,10 @@ def index():
 
 @bp.route("/sprites/<path:filename>")
 def serve_sprites(filename):
-    return send_from_directory(os.path.join(_HERE, "..", "sprites"), filename)
+    folder = os.path.join(_HERE, "..", "sprites")
+    if not os.path.exists(os.path.join(folder, filename)):  # the set of Black and White has gaps
+        filename = filename.replace(REGION_SPRITE_DIRS["Unova"], REGION_SPRITE_DIRS["Sinnoh"])
+    return send_from_directory(folder, filename)
 
 
 @bp.route("/api/dashboard")

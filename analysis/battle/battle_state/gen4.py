@@ -15,6 +15,7 @@ from analysis.battle.battle_state.effects import (
 )
 from analysis.battle.battle_state.moves import RESIST_BERRIES, known_moves
 from analysis.battle.battle_state.types import CURING_ITEMS, STAT_NAMES, FighterState, Status, Weather, held, item_id
+from core.gen_mechanics import GEN
 from core.mechanics import get_effectiveness
 
 # Abilities that Mold Breaker does not see
@@ -33,9 +34,9 @@ GROUNDED_MOVES = frozenset({"Fly", "Bounce", "Jump Kick", "High Jump Kick", "Spl
 
 
 def grounded(state, fighter: FighterState) -> bool:
-    if state.gravity_turns or fighter.rooted or held(fighter) == "ironball":
+    if state.gravity_turns or fighter.rooted or fighter.rooted_down or held(fighter) == "ironball":
         return True
-    return "Flying" not in fighter.types and fighter.ability != "Levitate" and not fighter.magnet_rise_turns
+    return held(fighter) != "airballoon" and "Flying" not in fighter.types and fighter.ability != "Levitate" and not fighter.magnet_rise_turns
 
 
 def is_barred(state, fighter: FighterState, move: dict) -> bool:
@@ -170,11 +171,12 @@ def after_hit(state, attacker: FighterState, defender: FighterState, move: dict,
         attacker.hp = max(0, attacker.hp - max(1, attacker.max_hp // 4))
 
 
-def after_move(attacker: FighterState, dealt: int):
+def after_move(attacker: FighterState, dealt: int, move: dict):
     if not dealt or not attacker.alive:
         return
     item = held(attacker)
-    if item == "lifeorb" and attacker.ability != "Magic Guard":
+    free = attacker.ability == "Magic Guard" or GEN.generation >= 5 and gen5.uses_sheer_force(attacker, move)
+    if item == "lifeorb" and not free:
         attacker.item_known = True
         attacker.hp = max(0, attacker.hp - max(1, attacker.max_hp // 10))
     elif item == "shellbell":
@@ -183,7 +185,7 @@ def after_move(attacker: FighterState, dealt: int):
 
 def eat_when_hurt(state, fighter: FighterState):
     """Berries that wait for its HP to fall. Gen 4 does not wait for the end of the turn."""
-    if not fighter.alive or not fighter.item:
+    if not fighter.alive or not fighter.item or GEN.generation >= 5 and not gen5.can_eat(state, fighter):
         return
     item = held(fighter)
     amount = {"sitrusberry": fighter.max_hp // 4, "oranberry": 10, "berryjuice": 20}.get(item)
@@ -457,3 +459,5 @@ OWN_CHANCE = frozenset("EFFECT_" + e for e in (
 ON_USER = frozenset("EFFECT_" + e for e in (
     "USER_SPEED_DOWN_HIT NATURAL_GIFT SWITCH_HIT DEF_SP_DEF_DOWN_HIT RECOIL_BURN_HIT RECOIL_PARALYZE_HIT RECOIL_HALF "
     "STRUGGLE RAISE_SP_ATK_HIT").split())
+
+from analysis.battle.battle_state import gen5  # noqa: E402  (it builds on this module)

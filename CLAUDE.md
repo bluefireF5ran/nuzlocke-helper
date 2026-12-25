@@ -101,7 +101,8 @@ each chunk of trials has its own seed, so the result is the same with any number
 | `platinum` | Platinum | 4 | Full support (PKHeX save parsing) |
 | `hgss` | HeartGold/SoulSilver | 4 | Full support + version exclusives (PKHeX save parsing) |
 | `dp` | Diamond/Pearl | 4 | Full support + version exclusives (PKHeX save parsing) |
-| `bw`, `b2w2` | Gen 5 | 5 | Data only + PKHeX save parsing |
+| `bw` | Black/White | 5 | Full support + version exclusives (PKHeX save parsing); the enemy AI is Platinum's |
+| `b2w2` | Black 2/White 2 | 5 | Data only + PKHeX save parsing |
 
 ## Generation Differences
 
@@ -112,7 +113,7 @@ each chunk of trials has its own seed, so the result is the same with any number
 | Phys/Special split | By type | By type | Per-move |
 | Crit rate | Speed-based | Fixed base | Fixed base |
 | DVs vs IVs | DVs (0-15) | IVs (0-31) | IVs (0-31) |
-| Sleep turns | 1-7 | 2-4 | 2-4 |
+| Sleep turns | 1-7 | 2-4 | 2-4 (Gen 5: 1-3, starts again on switching out) |
 
 ## Documentation
 

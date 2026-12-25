@@ -20,7 +20,7 @@ USUAL_POWER = {"EFFECT_RETURN": 102, "EFFECT_FRUSTRATION": 1, "EFFECT_LOW_KICK":
                "EFFECT_FLAIL": 80, "EFFECT_ERUPTION": 150, "EFFECT_MAGNITUDE": 71, "EFFECT_PRESENT": 52,
                "EFFECT_POWER_BASED_ON_LOW_SPEED": 26, "EFFECT_NATURAL_GIFT": 60, "EFFECT_FLING": 50,
                "EFFECT_INCREASE_POWER_WITH_MORE_HP": 121, "EFFECT_INCREASE_POWER_WITH_MORE_STAT_UP": 60,
-               "EFFECT_HIGHER_POWER_WHEN_LOW_PP": 80}
+               "EFFECT_HIGHER_POWER_WHEN_LOW_PP": 80, "EFFECT_HEAVY_SLAM": 60, "EFFECT_ELECTRO_BALL": 60}
 RESIST_BERRIES = {
     "occaberry": "Fire", "passhoberry": "Water", "wacanberry": "Electric", "rindoberry": "Grass", "yacheberry": "Ice",
     "chopleberry": "Fighting", "kebiaberry": "Poison", "shucaberry": "Ground", "cobaberry": "Flying",
@@ -72,7 +72,9 @@ def with_damage(state, move: dict, user: FighterState, target: FighterState) -> 
         power = USUAL_POWER.get(effect, power) if power <= 1 or effect in USUAL_POWER else power
         physical = move["category"] == "Physical"
         attack = state.stat(user, "atk" if physical else "spa")
-        defense = state.stat(target, "def" if physical else "spd")
+        defense = state.stat(target, "def" if physical or effect == "EFFECT_PSYSHOCK" else "spd")
+        if effect == "EFFECT_FOUL_PLAY":
+            attack = state.stat(target, "atk")
         if GEN.has_abilities:
             if physical and user.ability in ("Huge Power", "Pure Power"):
                 attack *= 2
@@ -86,7 +88,10 @@ def with_damage(state, move: dict, user: FighterState, target: FighterState) -> 
             attack = attack * 3 // 2
         if GEN.generation >= 4:
             power = int(power * _gen4_factor(user, target, move, power, physical, rate))
-        if effect == "EFFECT_EXPLOSION":
+        if GEN.generation >= 5:
+            from analysis.battle.battle_state import gen5
+            power = int(power * gen5.own_factor(user, move))
+        if effect == "EFFECT_EXPLOSION" and GEN.generation <= 4:
             defense = max(1, defense // 2)
         low, high = GEN.calc_damage(user.level, power, attack, defense, stab=move["type"] in user.types,
                                     effectiveness=rate)

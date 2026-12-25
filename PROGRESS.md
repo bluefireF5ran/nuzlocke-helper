@@ -38,7 +38,7 @@ Save File (.sav)
 | **Diamond / Pearl** | `dp` | 4 | Sinnoh | Full (tested with generated saves) | PKHeX Bridge |
 | **Platinum** | `platinum` | 4 | Sinnoh | Full (tested with generated saves) | PKHeX Bridge |
 | **HeartGold / SoulSilver** | `hgss` | 4 | Johto | Full (tested with generated saves) | PKHeX Bridge |
-| Black / White | `bw` | 5 | Unova | Data only | PKHeX Bridge |
+| Black / White | `bw` | 5 | Unova | Full support | PKHeX Bridge |
 | Black 2 / White 2 | `b2w2` | 5 | Unova | Data only | PKHeX Bridge |
 
 ### Data Files Per Game
@@ -121,7 +121,8 @@ PKHeX.Bridge.exe <save_path> --met-locations → Location string table (Gen 2-5)
 | DP | No pret extraction, no extras |
 | Platinum | Has pret trainers/encounters, missing items/stones/tutors/gauntlets |
 | HGSS | No pret extraction (71% ASM), no extras |
-| BW / B2W2 | No pret decomp exists, data-only |
+| BW | Read from the ROM. Missing: White Forest wild Pokemon, roaming Tornadus/Thundurus, move tutors, own AI scripts (Platinum's are used), triple and rotation battles |
+| B2W2 | Data only |
 
 ### Pending Features (see `TASKS.md` for details)
 - DSPRE Bridge testing and integration

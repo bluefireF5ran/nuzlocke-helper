@@ -339,10 +339,11 @@ class _Battle:
         fighting = True
         order = state.turn_order(*actions.values()) if all(actions.values()) else ["player", "boss"]
         state.pending = {id(getattr(state, who)): move for who, move in actions.items() if move}
+        actors = {who: getattr(state, who) for who in order}
         for who in order:
-            if not actions[who]:
-                continue
             fighter = getattr(state, who)
+            if not actions[who] or fighter is not actors[who]:
+                continue  # sent away before its turn: whoever came in does not move
             if not (state.player.alive and state.boss.alive):
                 # Crystal ends the turn here; in Gen 3 there is nobody left to hit
                 break
