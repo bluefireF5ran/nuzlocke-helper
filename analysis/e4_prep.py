@@ -8,6 +8,7 @@ per-boss battle plans.  All six are projected to Champion's level cap.
 from __future__ import annotations
 
 import logging
+from itertools import islice
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
@@ -27,7 +28,7 @@ from bridge.smogon_bridge_client import (
     call_smogon_bridge, build_smogon_boss_team,
 )
 from analysis.battle.planner import find_best_plan
-from analysis.battle.monte_carlo import simulate_battle
+from analysis.battle.monte_carlo import simulate_battles
 from analysis.moveset_utils import (
     STATUS_WHITELIST as _STATUS_WHITELIST,
     STATUS_SCORES as _STATUS_SCORES,
@@ -356,9 +357,8 @@ def _get_hp_from_matchups(matchups, species, boss_team, is_player=True,
     return 100  # fallback
 
 
-def _run_e4_monte_carlo(smogon_party, boss_team, matchups, boss_data,
-                        plans, n_trials=1000):
-    """Run MC simulation for a single E4 boss fight."""
+def _e4_fight(smogon_party, boss_team, matchups, boss_data, plans, n_trials):
+    """Arguments of the simulation of a single boss fight."""
     ai_flags = boss_data.get("ai_layers") or boss_data.get("ai_flags", 7)
     trainer_items = boss_data.get("trainer_items", [])
 
@@ -401,18 +401,19 @@ def _run_e4_monte_carlo(smogon_party, boss_team, matchups, boss_data,
         if order:
             plan_order = order
 
+    return dict(player_mons=player_mons, boss_mons=boss_mons, matchups=matchups, ai_flags=ai_flags,
+                trainer_items=trainer_items, plan_order=plan_order, n_trials=n_trials)
+
+
+def _simulate(fights):
+    """Results of several fights, with None for each one that fails."""
     try:
-        results = simulate_battle(
-            player_mons, boss_mons, matchups,
-            ai_flags=ai_flags,
-            trainer_items=trainer_items,
-            plan_order=plan_order,
-            n_trials=n_trials,
-        )
-        return results.to_dict()
+        return [r.to_dict() for r in simulate_battles(fights)]
     except Exception:
-        _log.exception("The simulation of the fight failed")
-        return None
+        if len(fights) == 1:
+            _log.exception("The simulation of the fight failed")
+            return [None]
+        return [result for fight in fights for result in _simulate([fight])]
 
 
 # — MC moveset optimisation ——————————————————————————————————————————————————
@@ -436,8 +437,8 @@ def _mc_optimize_movesets(team, e4_bosses, starter, boss_list,
     Every candidate gets a short screening run; only the best ones are compared
     again with SCORING_TRIALS per boss.
     """
-    def score_moves(entry, moves, fights, trials):
-        """5 * wins - deaths over the bosses: wins first, deaths as tiebreaker."""
+    def set_up(entry, moves, fights):
+        """Damage of every fight of the team with *moves*, remembered in *fights*."""
         entry["optimized_moves"] = moves
         key = tuple(moves)
         if key not in fights:
@@ -449,12 +450,15 @@ def _mc_optimize_movesets(team, e4_bosses, starter, boss_list,
                     "mode": "batch", "party": smogon, "boss_team": boss_team,
                 })
                 fights[key].append((smogon, boss_team, res.get("matchups", {}), bdata))
-        score = 0.0
-        for smogon, boss_team, matchups, bdata in fights[key]:
-            mc = _run_e4_monte_carlo(smogon, boss_team, matchups, bdata, [], n_trials=trials)
-            if mc:
-                score += mc["win_rate"] * 5.0 - mc["expected_deaths"]
-        return score
+        return fights[key]
+
+    def rank(entry, options, fights, trials):
+        """*options* by 5 * wins - deaths over the bosses: wins first, deaths as tiebreaker."""
+        played = iter(_simulate([_e4_fight(*fight, [], trials)
+                                 for moves in options for fight in set_up(entry, moves, fights)]))
+        scores = [sum(mc["win_rate"] * 5.0 - mc["expected_deaths"] for mc in islice(played, len(e4_bosses)) if mc)
+                  for _ in options]
+        return [options[i] for i in sorted(range(len(options)), key=lambda i: -scores[i])]
 
     shared_moves = set(single.keys()) | {
         t["move"] for t in MOVE_TUTORS if t.get("one_time")
@@ -492,13 +496,10 @@ def _mc_optimize_movesets(team, e4_bosses, starter, boss_list,
         fights = {}
         finalists = max(MIN_FINALISTS, len(candidates) // 3)
         if len(candidates) > finalists:
-            ranked = sorted(candidates, reverse=True,
-                            key=lambda m: score_moves(
-                                entry, m, fights, _trials(SCREENING_TRIALS, len(e4_bosses), 10)))
-            candidates = ranked[:finalists]
-        best_moves = list(max(candidates, key=lambda m: score_moves(
-            entry, m, fights, _trials(SCORING_TRIALS, len(e4_bosses), 40))))
-        entry["optimized_moves"] = best_moves
+            candidates = rank(entry, candidates, fights,
+                              _trials(SCREENING_TRIALS, len(e4_bosses), 10))[:finalists]
+        entry["optimized_moves"] = list(rank(entry, candidates, fights,
+                                             _trials(SCORING_TRIALS, len(e4_bosses), 40))[0])
 
 
 def _upgrade_inferior_moves(team, renewable, single, tutors, level_cap):
@@ -818,10 +819,8 @@ def compute_boss_prep(party, pc, starter, run_state, boss_names,
         # Monte Carlo stress-test
         trials = _trials(1000, len(target_bosses), 200)
         cb(f"Simulating {bname} ({trials} trials)...")
-        mc_result = _run_e4_monte_carlo(
-            fm["smogon_party"], fm["boss_team"],
-            fm["matchups"], bdata, plans, n_trials=trials,
-        )
+        mc_result = _simulate([_e4_fight(
+            fm["smogon_party"], fm["boss_team"], fm["matchups"], bdata, plans, trials)])[0]
         gauntlet_mc.append(mc_result)
 
         # Incorporate MC win rate into verdict

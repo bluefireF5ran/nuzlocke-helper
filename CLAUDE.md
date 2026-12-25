@@ -87,6 +87,9 @@ from config import ACTIVE_GAME, SAVE_PATHS       # Runtime configuration
 3. Add to `_ENABLED_GAMES` in `web/helpers.py`
 4. Validate with `scripts/_validate_registry.py`
 
+The simulations run in helper processes (`analysis/battle/monte_carlo/pool.py`, `config.SIMULATION_WORKERS`);
+each chunk of trials has its own seed, so the result is the same with any number of them.
+
 ## Supported Games
 
 | Game ID | Name | Gen | Status |

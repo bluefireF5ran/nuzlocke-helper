@@ -77,5 +77,8 @@ def set_game_version(version):
     global GAME_VERSION
     GAME_VERSION = version
 
+# Processes that play the battle simulations at the same time (1: none besides the app)
+SIMULATION_WORKERS = min(4, max(1, (os.cpu_count() or 1) // 2))
+
 # Smogon bridge
 SMOGON_CALC_DIR = os.path.join(os.path.dirname(PROJECT_ROOT), "repos", "damage-calc", "calc", "dist")

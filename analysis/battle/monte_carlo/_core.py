@@ -448,9 +448,24 @@ def simulate_battle(
     -------
     BattleResults with aggregate statistics
     """
-    if trainer_items is None:
-        trainer_items = []
+    return simulate_battles([dict(
+        player_mons=player_mons, boss_mons=boss_mons, matchups=matchups, ai_flags=ai_flags,
+        trainer_items=trainer_items, plan_order=plan_order, n_trials=n_trials, doubles=doubles)])[0]
 
+
+def simulate_battles(fights: list[dict]) -> list[BattleResults]:
+    """simulate_battle for several fights at once (its arguments, one dict each)."""
+    from analysis.battle.monte_carlo.pool import play_fights
+    jobs = []
+    for fight in fights:
+        args = {"ai_flags": 7, **fight, "trainer_items": fight.get("trainer_items") or []}
+        jobs.append((args, args.pop("n_trials", 1000)))
+    return [_aggregate(played) for played in play_fights(jobs)]
+
+
+def _aggregate(played: list[dict]) -> BattleResults:
+    """Statistics of the trials of a fight."""
+    n_trials = len(played)
     results = BattleResults(n_trials=n_trials)
     death_counts: dict[int, int] = {}
     total_deaths = 0
@@ -469,14 +484,7 @@ def simulate_battle(
     # Accumulate per-boss-mon move usage across all trials
     all_boss_move_freq: dict[str, dict[str, int]] = {}
 
-    move_templates: dict = {}
-    for trial in range(n_trials):
-        result = _simulate_one_battle(
-            player_mons, boss_mons, matchups, ai_flags,
-            trainer_items, plan_order, doubles=doubles,
-            move_templates=move_templates,
-        )
-
+    for result in played:
         d = result["deaths"]
         death_counts[d] = death_counts.get(d, 0) + 1
         total_deaths += d
