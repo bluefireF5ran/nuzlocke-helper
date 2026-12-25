@@ -10,7 +10,7 @@ from analysis.evolution_timing import (
 )
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-GAMES = ["frlg", "emerald", "crystal", "platinum", "hgss"]
+GAMES = ["frlg", "emerald", "crystal", "dp", "platinum", "hgss"]
 BOSS = {"level_cap": 30, "pokemon": [
     {"name": "Oddish", "level": 28, "types": ["Grass", "Poison"], "moves": ["Absorb"]}]}
 

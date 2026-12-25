@@ -19,7 +19,7 @@ def _platinum(load_game):
 # ── Data ─────────────────────────────────────────────────────────────────
 
 @pytest.mark.parametrize("before", ["emerald", "crystal", None])
-@pytest.mark.parametrize("game", ["platinum", "hgss"])
+@pytest.mark.parametrize("game", ["dp", "platinum", "hgss"])
 def test_gen4_scripts_load_whatever_was_loaded_before(before, game):
     reg = GameRegistry()
     if before:
@@ -162,7 +162,7 @@ def test_each_generation_uses_its_own_scripts(load_game):
 
 
 def test_every_boss_move_of_gen4_can_be_used(load_game):
-    for game in ("platinum", "hgss"):
+    for game in ("dp", "platinum", "hgss"):
         load_game(game)
         names = {m for boss in registry.bosses().values() for p in boss["pokemon"] for m in p["moves"]}
         missing = names - set(registry.battle_moves())
@@ -175,7 +175,7 @@ def test_every_boss_move_of_gen4_can_be_used(load_game):
 
 # ── Game data ────────────────────────────────────────────────────────────
 
-@pytest.mark.parametrize("game", ["platinum", "hgss"])
+@pytest.mark.parametrize("game", ["dp", "platinum", "hgss"])
 def test_encounter_rates_add_up_and_every_species_exists(load_game, game):
     load_game(game)
     from core.game_data import ENCOUNTERS, SPECIES_DATA, WATER_ENCOUNTERS
@@ -183,7 +183,7 @@ def test_encounter_rates_add_up_and_every_species_exists(load_game, game):
         for place, entry in book.items():
             for key, value in entry.items():
                 if key.endswith("_rates"):
-                    only = {s for k, v in entry.items() if k.startswith("ss_only") for s in v}
+                    only = {s for k, v in entry.items() if k.startswith(("ss_only", "p_only")) for s in v}
                     total = sum(rate for s, rate in value.items() if s not in only)
                     assert total == pytest.approx(100, abs=1), (place, key)
                 elif isinstance(value, list) and key != "rates_vary":

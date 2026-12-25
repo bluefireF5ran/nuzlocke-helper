@@ -39,8 +39,12 @@ def barry(place):
     return by_starter(f"RIVAL_{place}", ("TURTWIG", "CHIMCHAR", "PIPLUP"))
 
 
+def numbered(name, *numbers):
+    return [f"{name} {n}" for n in numbers]
+
+
 def silver(*numbers):
-    return [f"SILVER {n}" for n in numbers]
+    return numbered("SILVER", *numbers)
 
 
 def ai_fields(trainers):
@@ -113,6 +117,19 @@ BOSSES = {
         "Barry - Victory Road": barry("POKEMON_LEAGUE"), "Aaron": ["ELITE_FOUR_AARON"],
         "Bertha": ["ELITE_FOUR_BERTHA"], "Flint": ["ELITE_FOUR_FLINT"], "Lucian": ["ELITE_FOUR_LUCIAN"],
         "Cynthia": ["CHAMPION_CYNTHIA"],
+    },
+    "dp": {  # the rival is called Cedric in the data
+        "Barry - Route 203": numbered("CEDRIC", 247, 248, 249), "Roark": ["ROARK 246"],
+        "Mars - valley windworks post": ["MARS 295"], "Gardenia": ["GARDENIA 315"], "Jupiter": ["JUPITER 406"],
+        "Barry - Hearthome City": numbered("CEDRIC", 470, 471, 472), "Maylene": ["MAYLENE 317"],
+        "Crasher Wake": ["WAKE 316"], "Barry - Pastoria City": numbered("CEDRIC", 473, 474, 475),
+        "Fantina": ["FANTINA 318"], "Barry - Canalave City": numbered("CEDRIC", 476, 477, 478),
+        "Byron": ["BYRON 250"], "Saturn - Vallor Cavern": ["SATURN 408"], "Mars - Lake Verity": ["MARS 405"],
+        "Candice": ["CANDICE 319"], "Cyrus - Galactic Headquarters": ["CYRUS 403"],
+        "Saturn - Galactic HQ": ["SATURN 409"], "Mars & Jupiter": ["MARS 528", "JUPITER 407"],
+        "Cyrus - Spear Pillar": ["CYRUS 404"], "Volkner": ["VOLKNER 320"],
+        "Barry - Victory Road": numbered("CEDRIC", 479, 480, 481), "Aaron": ["AARON 261"], "Bertha": ["BERTHA 262"],
+        "Flint": ["FLINT 263"], "Lucian": ["LUCIAN 264"], "Cynthia": ["CYNTHIA 267"],
     },
     "hgss": {
         # Silver's teams by the player's starter: Chikorita, Cyndaquil, Totodile

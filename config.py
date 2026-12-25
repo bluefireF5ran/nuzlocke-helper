@@ -38,6 +38,8 @@ SAVE_PATHS = {
     "frlg":    os.path.join(_ROMS_DIR, "Pokemon - FireRed Version (USA).sav"),
     "emerald": os.path.join(_ROMS_DIR, "Pokemon - Emerald Version (USA, Europe).sav"),
     "crystal": os.path.join(_ROMS_DIR, "Pokemon - Crystal Version (USA, Europe) (Rev A).sav"),
+    "dp":      _ds_save("1284 - Pokemon Diamond Version (v1.13) (E)(Independent)",
+                        "1016 - Pokemon - Pearl Version (USA) (Rev 5)"),
     "platinum": _ds_save("3787 - Pokemon - Edicion Platino (Spain)"),
     "hgss":    _ds_save("4832 - Pokemon - Edicion Oro HeartGold (S)",
                         "4833 - Pokemon - Edicion Plata SoulSilver (Spain)"),
@@ -58,6 +60,10 @@ def detect_game_version():
         return "firered"
     if "leafgreen" in path or "leaf green" in path:
         return "leafgreen"
+    if "diamond" in path:
+        return "diamond"
+    if "pearl" in path:
+        return "pearl"
     if "heartgold" in path or "heart gold" in path:
         return "heartgold"
     if "soulsilver" in path or "soul silver" in path:

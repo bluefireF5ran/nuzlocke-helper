@@ -1,12 +1,13 @@
-"""Fill Platinum and HeartGold/SoulSilver's item, shop, stone, met location and trainer lists from pret.
+"""Fill Diamond/Pearl, Platinum and HeartGold/SoulSilver's item, shop, stone, met location and trainer lists from pret.
 
-Writes items, shops, evolution_stones, gauntlets, met_locations and encounter_met_ids. The
+Writes items, shops, evolution_stones, gauntlets, met_locations and encounter_met_ids, and
+the machines of Diamond/Pearl. The
 badge of each place comes from route_progression.json; PLACE_BADGE and MAP_BADGE hold the
 places it does not list and the maps that need a later field move (post-game places are 9 in
-Platinum, whose league has 8 badges; Kanto counts to 16 in HeartGold/SoulSilver).
+Sinnoh, whose league has 8 badges; Kanto counts to 16 in HeartGold/SoulSilver).
 
-Usage: python -X utf8 scripts/build_gen4_lists.py SOURCE_DIR platinum|hgss [--write]
-SOURCE_DIR holds pokeplatinum and pokeheartgold.
+Usage: python -X utf8 scripts/build_gen4_lists.py SOURCE_DIR dp|platinum|hgss [--write]
+SOURCE_DIR holds pokediamond, pokeplatinum and pokeheartgold.
 """
 
 import json
@@ -16,6 +17,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from item_sources_gen4 import sources
+from pret_dp import Maps
 from pret_gen4 import load
 from rebuild_encounters_gen4 import ALIASES, hgss_places, norm, read
 
@@ -122,6 +124,12 @@ PLACE_BADGE = {
         "Goldenrod Tunnel": 2, "Radio Tower": 7, "Pokéathlon Dome": 3, "Lighthouse": 4, "Lavender Town": 12,
         "S.S. Aqua": 9, "Battle Frontier": 9, "Cinnabar Island": 15, "Sinjoh Ruins": NEVER},
 }
+PLACE_BADGE["dp"] = {
+    "Jubilife City": 0, "Jubilife TV": 0, "Trainers' School": 0, "Sandgem Town": 0, "Oreburgh City": 0,
+    "Floaroma Town": 1, "Flower Shop": 1, "T.G. Eterna Bldg": 1, "Cycle Shop": 1, "Amity Square": 2, "Contest Hall": 2,
+    "Solaceon Town": 2, "Cafe": 2, "Game Corner": 2, "Veilstone Store": 2, "Grand Lake": 3, "Restaurant": 3,
+    "The Old Chateau": 2, "Pokémon Mansion": 4, "Galactic HQ": 7, "Snowpoint City": 6, "Sunyshore Market": 7, "Vista Lighthouse": 7,
+    "Spear Pillar": 7, "Verity Lakefront": 0, "Valor Cavern": 6, "Verity Cavern": 6, "Acuity Cavern": 7}
 MAP_BADGE = {
     "platinum": {  # Surf 5, Rock Climb 7, Waterfall 8
         "oreburgh_gate_b1f": 5, "route_204_south": 5, "fuego_ironworks_building": 5,
@@ -134,17 +142,28 @@ MAP_BADGE = {
         "D42R0101": 7, "D26R0103": 5, "R29": 1, "D37R0103": 7, "D37R0104": 7, "T07R0205": 10,
         "D24R0213": 5, "D24R0214": 5, "D24R0215": 5, "D25R0102": 5, "D25R0103": 5, "T20R0101": 1},
 }
+MAP_BADGE["dp"] = {
+    "oreburgh_gate_b1f": 5, "route_204_south": 5, "fuego_ironworks_interior": 5, "ravaged_path": 5,
+    "route_210_north": 5, "route_211_east": 5, "eterna_forest_exterior": 2, "mount_coronet_4f_room_1": 7,
+    "mount_coronet_b1f": 7, "mount_coronet_north_mountainside": 7, "mount_coronet_north_1f_room_1": 7,
+    "mount_coronet_south_2f": 7, "veilstone_galactic_warehouse_entrance": 4,
+    "sandgem_rowans_lab": 9, "hearthome_bebe_house": 9, **{f"victory_road_1f_back_{n}": 9 for n in (1, 2, 3)}}
+VERSION_LABELS = {"dp": {"d_only": "Diamond", "p_only": "Pearl"}}
+# Machines that need more than the way to their map
+TM_BADGE = {"TM01": 6, "TM05": 7, "TM09": 2, "TM38": 5, "TM39": 1, "TM46": 2, "TM51": 4, "TM77": 4}
 # Items out of reach in maps that are otherwise open
-ITEM_BADGE = {"valley_windworks_outside": 5}
+ITEM_BADGE = {"valley_windworks_outside": 5, "valley_windworks_exterior": 5}
 # Fights and wild Pokemon that wait for the story in places that open earlier
 FIGHT_BADGE = {"platinum": {"Lake Verity": 6, "Lake Valor": 6, "Mt. Coronet": 7}, "hgss": {}}
 WILD_BADGE = {"platinum": {"Mt. Coronet": 7}, "hgss": {}}
+FIGHT_BADGE["dp"], WILD_BADGE["dp"] = FIGHT_BADGE["platinum"], WILD_BADGE["platinum"]
 # Lists of the encounter files besides the grass, and the badges they need
 METHODS = {"platinum": {"honey": 1, "surf": 5, "good_rod": 2, "super_rod": 9},
            "hgss": {"headbutt": 2, "bug_contest": 3, "surf": 4, "old_rod": 1, "good_rod": 4, "super_rod": 12}}
+METHODS["dp"] = METHODS["platinum"]
 LABEL_OF = {"honey": "honey trees", "surf": "surfing", "old_rod": "Old Rod", "good_rod": "Good Rod",
             "super_rod": "Super Rod", "headbutt": "headbutt", "bug_contest": "Bug-Catching Contest"}
-ROAMING = {"platinum": {}, "hgss": {"Route 11": ["Snorlax"], "Lake of Rage": ["Gyarados"]}}
+ROAMING = {"platinum": {}, "dp": {}, "hgss": {"Route 11": ["Snorlax"], "Lake of Rage": ["Gyarados"]}}
 # Gifts of the scripts that a normal game does not give
 SKIP_MAPS = {"T22", "pal_park_lobby", "D51R0201"}
 LABELS = {
@@ -156,6 +175,7 @@ LABELS = {
         "T25R1101": "Goldenrod Game Corner prize", "T25SP0101": "", "T07R0501": "Celadon Game Corner prize",
         "D24R0213": "Ruins of Alph (item room)", "D24R0214": "Ruins of Alph (item room)",
         "D24R0215": "Ruins of Alph (item room)", "D22R0102": ""},
+    "dp": {"canalave": "Canalave City"},
 }
 
 # ── Trainers ─────────────────────────────────────────────────────────────────
@@ -183,6 +203,10 @@ GAUNTLETS = {
         "Seafoam Islands": ("Cinnabar Island", "Cinnabar Island")},
 }
 
+GAUNTLETS["dp"] = GAUNTLETS["platinum"]
+TITLES = {"dp": "Diamond/Pearl", "platinum": "Platinum", "hgss": "HeartGold/SoulSilver"}
+SOURCES = {"dp": "pokediamond", "platinum": "pokeplatinum", "hgss": "pokeheartgold"}
+
 
 def counted(badges):
     return f"{badges} badge{'s' if badges > 1 else ''}"
@@ -191,12 +215,15 @@ def counted(badges):
 class Builder:
     def __init__(self, root, game):
         self.game, self.folder = game, DATA / game
-        self.src = Path(root) / ("pokeplatinum" if game == "platinum" else "pokeheartgold")
+        self.src = Path(root) / SOURCES[game]
+        self.maps = Maps(root) if game == "dp" else None
         self.pret = load(root, game)
         self.names = {norm(k): k for k in read(self.folder / "species.json")}
         self.item_names = {form: v["name"].replace("é", "e") for k, v in self.pret.items().items()
                            for form in (k, norm(v["name"].replace("é", "e")))}
-        self.item_names.update({norm(k.split()[0]): k for k in read(self.folder / "tms.json")})
+        moves = {norm(name): name for name in read(self.folder / "moves.json")}
+        self.machine_names = {key: f"{key} {moves[move]}" for key, move in self.pret.tms().items()}
+        self.item_names.update({norm(key): name for key, name in self.machine_names.items()})
         self.badges = dict(PLACE_BADGE[game])
         leaders, won = read(self.folder / "gym_leaders.json"), 0
         for boss, routes in read(self.folder / "route_progression.json"):
@@ -218,7 +245,7 @@ class Builder:
         if self.game == "platinum":
             held = {norm(p.parent.name): list(read(p).get("held_items", {}).values())
                     for p in self.src.glob("res/pokemon/*/data.json")}
-        else:
+        else:  # Diamond's; only the Electabuzz and Magmar families hold their items less often in Pearl
             stats = read(self.src / "files/poketool/personal/personal.json")["baseStats"]
             held = {norm(d["species"]): d["items"] for d in stats}
         where = defaultdict(set)
@@ -229,7 +256,9 @@ class Builder:
             for route, entry in read(self.folder / f"{table}.json").items():
                 if route == "Starter":
                     continue
-                add(route, 0, entry.get("pokemon", []) if table == "encounters" else [])
+                for key in ("pokemon", *VERSION_LABELS.get(self.game, ())) if table == "encounters" else ():
+                    label = VERSION_LABELS.get(self.game, {}).get(key)
+                    add(route, 0, entry.get(key, []), f", {label} only" if label else "")
                 for method, badge in METHODS[self.game].items():
                     add(route, badge, entry.get(method, []), ", " + LABEL_OF[method])
         for route, species in ROAMING[self.game].items():
@@ -260,23 +289,27 @@ class Builder:
                 continue
             place = self.place(place)
             if how == "bp":
-                badge, label = 9, f"Battle Frontier ({area.split()[-1]} BP)"
+                where = "Battle Park" if self.game == "dp" else "Battle Frontier"
+                badge, label = 9, f"{where} ({area.split()[-1]} BP)"
             elif how == "prize":
                 label = "Veilstone Game Corner prize"
             elif how == "athlete":
                 badge, label = 3, "Pokéathlon Dome (points, changes each day)"
             elif how == "shop":
                 continue
+            elif self.game == "dp" and "_gym" in area:  # the leader hands it over
+                badge, label = badge + 1, f"{place} Gym"
             label = label or (f"{place} (hidden)" if how == "hidden" else place)
             rows[label] = min(badge, rows.get(label, NEVER))
         for badge, shop in self.sold.get(norm(name), []):
             rows[f"{shop} (buy)"] = badge
-        if self.game == "platinum" and norm(name) in self.underground():
+        if self.game != "hgss" and norm(name) in self.underground():
             rows["Underground digging (Explorer Kit from Eterna City)"] = 1
         return sorted((badge, label) for label, badge in rows.items() if badge < NEVER)
 
     def underground(self):
-        text = (self.src / "src/underground/mining.c").read_text(encoding="utf-8")
+        # The same treasures in the three games
+        text = (self.src.parent / "pokeplatinum/src/underground/mining.c").read_text(encoding="utf-8")
         return {norm(name) for name, odd, even in re.findall(
             r"MINING_TREASURE_(\w+), \.oddTIDWeight = (\d+), \.evenTIDWeight = (\d+)", text) if int(odd) + int(even)}
 
@@ -290,9 +323,8 @@ class Builder:
                 spots = sorted(spots + [wild[norm(name)]])
             badge = spots[0][0] if spots else NEVER
             places = [label if at == badge else f"{label}, from {counted(at)}" for at, label in spots[:4]]
-            title = "HeartGold/SoulSilver" if self.game == "hgss" else "Platinum"
             out[name] = {"effect": effect,
-                         "location": (places if len(places) > 1 else places[0]) if places else f"No known source in {title}",
+                         "location": (places if len(places) > 1 else places[0]) if places else f"No known source in {TITLES[self.game]}",
                          "badge_req": badge, "hold_effect": hold}
         return out
 
@@ -318,7 +350,14 @@ class Builder:
         """[(name, badge, [items])]"""
         def listed(body):
             return [self.item_names.get(norm(i), i.replace("_", " ").title()) for i in re.findall(r"ITEM_(\w+)", body) if i != "END"]
-        if self.game == "platinum":
+        if self.game == "dp":
+            rows, tiers = self.maps.marts()
+            for area, items in rows:
+                town, floor = self.place(self.maps.maps[area][0]), re.search(r"_(B?\d+)f$", area, re.I)
+                name = f"Veilstone Dept. Store {floor[1].upper()}F" if "department" in area else \
+                    f"{town} (herb shop)" if "herb" in area else town
+                yield name, self.badge(town), listed(" ".join(f"ITEM_{i}" for i in items))
+        elif self.game == "platinum":
             text = (self.src / "include/data/mart_items.h").read_text(encoding="utf-8")
             tiers = re.findall(r"\{\s*ITEM_(\w+),\s*(?:0x)?(\d)\s*\}", text)
             for name, body in re.findall(r"const u16 (\w+)\[\] = \{(.*?)\};", text, re.S):
@@ -362,7 +401,9 @@ class Builder:
     # ── Met locations ────────────────────────────────────────────────────────
 
     def met(self):
-        if self.game == "platinum":
+        if self.game == "dp":
+            rows = [{"en_US": name} for name in self.maps.locations]
+        elif self.game == "platinum":
             rows = read(self.src / "res/text/location_names.json")["messages"]
         else:
             rows = read(self.src / "files/msgdata/msg/msg_0279.json")["messages"]
@@ -371,7 +412,7 @@ class Builder:
         for n, name in named.items():
             by_place[self.place(name)].append(n)
         routes = [r for r in read(self.folder / "encounters.json") if r != "Starter"]
-        if self.game == "platinum":  # its floors carry the name of the route outside
+        if self.game != "hgss":  # its floors carry the name of the route outside
             by_place["The Lost Tower"] = by_place["Route 209"]
         missing = [r for r in routes if r not in by_place]
         assert not missing, missing
@@ -381,7 +422,11 @@ class Builder:
 
     def trainer_places(self):
         """[(location, trainer constant, map)] in map order."""
-        if self.game == "platinum":
+        if self.game == "dp":
+            by_id = {int(key.split()[-1]): key for key in self.pret.trainers()}
+            for place, number, area in self.maps.trainer_places():
+                yield self.place(place), by_id.get(number, ""), area
+        elif self.game == "platinum":
             names = {m["id"]: m["en_US"] for m in read(self.src / "res/text/location_names.json")["messages"]}
             for folder in sorted((self.src / "res/field/maps").iterdir()):
                 if folder.name.startswith("unused") or not (folder / "header.json").exists():
@@ -409,6 +454,8 @@ class Builder:
                                   (self.src / "include/constants/trainers.h").read_text(encoding="utf-8")))
             by_id = {key.split()[-1]: value for key, value in trainers.items()}
             find = {key: by_id[n] for key, n in ids.items() if n in by_id}
+        elif self.game == "dp":
+            find = {k: t for k, t in trainers.items() if not t["class"].startswith(("PKMN_TRAINER", "LEADER"))}
         else:
             find = trainers
             for key, value in trainers.items():
@@ -439,10 +486,26 @@ class Builder:
         assert not missing, missing
         return out
 
+    # ── Machines ─────────────────────────────────────────────────
+
+    def machines(self):
+        moves, out = read(self.folder / "moves.json"), {}
+        for key, name in sorted(self.machine_names.items(), key=lambda kv: (kv[0][0] == "H", kv[0])):
+            move = name.split(" ", 1)[1]
+            spots = self.spots(key) + self.spots(name)  # shops use the whole name
+            spots = sorted((max(badge, TM_BADGE.get(key, 0)) if "(" not in label else badge, label)
+                           for badge, label in spots)
+            sold = any(word in label for word in ("(buy)", "prize", " BP)") for _, label in spots)
+            out[name] = {
+                "move": move, "type": moves[move]["type"], "location": " / ".join(label for _, label in spots[:3]),
+                "badge_req": spots[0][0], "renewable": sold}
+        return out
+
     def build(self):
         shops = self.shops()  # first: the other lists look up what is sold
         met, ids = self.met()
-        return {"shops": shops, "items": self.items(), "evolution_stones": self.stones(),
+        machines = {"tms": self.machines()} if self.game == "dp" else {}
+        return {**machines, "shops": shops, "items": self.items(), "evolution_stones": self.stones(),
                 "met_locations": met, "encounter_met_ids": ids, "gauntlets": self.gauntlets()}
 
 

@@ -275,5 +275,68 @@ class HeartGold(Gen4):
         return out
 
 
+class Diamond(HeartGold):
+    """Diamond and Pearl: both keep the same files but for the wild tables."""
+
+    def __init__(self, root):
+        self.dir = Path(root) / "pokediamond"
+        self.platinum = Platinum(root)  # names, genders and items
+        self.learnsets = {norm(d["species"]): [(m["level"], norm(m["move"])) for m in d["moves"]]
+                          for d in self._rows("personal/wotbl")}
+
+    def _rows(self, name):
+        rows = read(self.dir / f"files/poketool/{name}.json")
+        return rows[next(iter(rows))]
+
+    @cached_property
+    def _species(self):
+        out = {}
+        for d in self._rows("personal/personal"):
+            sp = norm(d["species"])
+            if sp not in self.platinum.species():
+                continue
+            out[sp] = {
+                "stats": [d[k] for k in ("hp", "atk", "def", "spatk", "spdef", "speed")],
+                "types": sorted({norm(t[5:]) for t in d["types"]}),
+                "abilities": [norm(a[8:]) for a in dict.fromkeys(d["abilities"]) if a != "ABILITY_NONE"],
+                "catch": d["catchRate"], "exp": d["expYield"], "growth": norm(d["growthRate"]),
+                "gender": self.platinum.species()[sp]["gender"], "items": [norm(i[5:]) for i in d["items"]],
+                "tmhm": {f"TM{n:02d}" for n in d["tms"]} | {f"HM{n:02d}" for n in d["hms"]}, "tutor": set()}
+        return out
+
+    def moves(self):
+        return {norm(d["name"][5:]): {
+            "type": norm(d["type"][5:]), "power": d["power"], "accuracy": d["accuracy"], "pp": d["pp"],
+            "priority": d["priority"], "chance": d["effectChance"], "effect": d["effect"],
+            "category": d["class"][6:].title()} for d in self._rows("waza/waza_tbl")[1:468]}
+
+    def evolutions(self):
+        return {norm(d["species"]): [
+            (norm(e["method"][4:]), norm(re.sub(r"^(ITEM|MOVE|SPECIES)_", "", str(e.get("param", 0)))), norm(e["target"]))
+            for e in d["evos"] if e["method"] != "EVO_NONE"] for d in self._rows("personal/evo")}
+
+    def tms(self):
+        return self.platinum.tms()
+
+    def trainers(self):
+        """{"ROARK 246": ...}: the number is the trainer's own."""
+        text = (self.dir / "arm9/src/trainer_data.c").read_text(encoding="utf-8")
+        genders = re.findall(r"\*/\s*(\d)",
+                             text.split("sTrainerClassGenderCountTbl[] = {")[1].split("};")[0], re.M)
+        classes = self.define("trainer_classes", "TRAINER_CLASS")
+        out = {}
+        for d in self._rows("trainer/trdata"):
+            name = re.sub(r"\{.*?\}", "", d["name"])
+            class_id = classes[d["class"]]
+            party = self._party(d["index"], class_id, genders[class_id] == "1", [
+                {"species": norm(m["species"][8:]), "level": m["level"], "iv": m["difficulty"],
+                 "item": norm(m.get("item", "ITEM_NONE")[5:]).replace("none", ""),
+                 "moves": [norm(v[5:]) for v in m.get("moves", []) if v != "MOVE_NONE"]} for m in d["party"]])
+            out[f"{name.upper()} {d['index']}"] = {
+                "party": party, "class": d["class"][14:], "double": bool(d["doubleBattle"]), "name": name,
+                "items": [norm(i[5:]) for i in d["items"] if i != "ITEM_NONE"], "ai_flags": d["unkC"]}
+        return out
+
+
 def load(root, game):
-    return Platinum(root) if game == "platinum" else HeartGold(root)
+    return {"platinum": Platinum, "hgss": HeartGold, "dp": Diamond}[game](root)

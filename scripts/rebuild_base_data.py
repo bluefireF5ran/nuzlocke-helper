@@ -5,7 +5,7 @@ In Gen 4 also growth rates, base experience and what each species learns from
 machines and tutors. The display names already used in data/ are kept. Run
 audit_game_data.py after.
 
-Usage: python scripts/rebuild_base_data.py PRET_DIR (emerald|platinum|hgss)
+Usage: python scripts/rebuild_base_data.py PRET_DIR (emerald|platinum|hgss|dp)
 """
 
 import json
@@ -38,7 +38,7 @@ def main():
     ability_names = {norm(a): a for g in ("emerald", "frlg", game) for v in read(g, "species").values()
                      for a in v["abilities"]}
     real, real_moves = src.species(), src.moves()
-    gen4 = game in ("platinum", "hgss")
+    gen4 = game in ("platinum", "hgss", "dp")
     if gen4:
         moves.update({name: {"category": ""} for name in ("Destiny Bond", "Encore", "Lock-On", "Worry Seed")
                       if name not in moves})

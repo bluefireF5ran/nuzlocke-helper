@@ -100,7 +100,7 @@ each chunk of trials has its own seed, so the result is the same with any number
 | `rs` | Ruby/Sapphire | 3 | Data only |
 | `platinum` | Platinum | 4 | Full support (PKHeX save parsing) |
 | `hgss` | HeartGold/SoulSilver | 4 | Full support + version exclusives (PKHeX save parsing) |
-| `dp` | Diamond/Pearl | 4 | Data only + PKHeX save parsing |
+| `dp` | Diamond/Pearl | 4 | Full support + version exclusives (PKHeX save parsing) |
 | `bw`, `b2w2` | Gen 5 | 5 | Data only + PKHeX save parsing |
 
 ## Generation Differences

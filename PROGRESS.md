@@ -35,7 +35,7 @@ Save File (.sav)
 | **Emerald** | `emerald` | 3 | Hoenn | Full | PKHeX |
 | **Crystal** | `crystal` | 2 | Johto | Full | PKHeX |
 | Ruby / Sapphire | `rs` | 3 | Hoenn | Data only | - |
-| Diamond / Pearl | `dp` | 4 | Sinnoh | Data only | PKHeX Bridge |
+| **Diamond / Pearl** | `dp` | 4 | Sinnoh | Full (tested with generated saves) | PKHeX Bridge |
 | **Platinum** | `platinum` | 4 | Sinnoh | Full (tested with generated saves) | PKHeX Bridge |
 | **HeartGold / SoulSilver** | `hgss` | 4 | Johto | Full (tested with generated saves) | PKHeX Bridge |
 | Black / White | `bw` | 5 | Unova | Data only | PKHeX Bridge |

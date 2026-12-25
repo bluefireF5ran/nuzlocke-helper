@@ -22,6 +22,7 @@ VARIANTS = {
     # Silver's teams come as Meganium's, Typhlosion's and Feraligatr's line
     "crystal": [f"If player chose {s}" for s in ("Totodile", "Chikorita", "Cyndaquil")],
     "platinum": [f"If player chose {s}" for s in ("Turtwig", "Chimchar", "Piplup")],
+    "dp": [f"If player chose {s}" for s in ("Turtwig", "Chimchar", "Piplup")],
     "hgss": [f"If player chose {s}" for s in ("Chikorita", "Cyndaquil", "Totodile")],
 }
 # Several trainers in one fight; Lance and the Kimono Girls' player stand alone in the app
@@ -31,6 +32,7 @@ PARTNERS = {
     "Mars & Jupiter": ("Barry", [f"RIVAL_SPEAR_PILLAR_{s}" for s in ("TURTWIG", "CHIMCHAR", "PIPLUP")]),
     "Executive Ariana & Grunt": ("Lance", ["LANCE 675"]),
 }
+DP_BARRY = ["CEDRIC 607", "CEDRIC 619", "CEDRIC 620"]  # at the Spear Pillar
 NEW = {"platinum": {"Cyrus - Celestic Town": "Barry - Canalave City"}}  # {boss: the next one}
 ITEM_NAMES = {"fullrestore": "Full Restore", "hyperpotion": "Hyper Potion", "superpotion": "Super Potion",
               "maxpotion": "Max Potion", "fullheal": "Full Heal", "potion": "Potion", "direhit": "Dire Hit"}
@@ -58,7 +60,7 @@ def main(root, game):
     src, bosses = load(root, game), read(game, "bosses")
     trainers, base = src.trainers(), src.species()
     species, moves, items = read(game, "species"), read(game, "moves"), read(game, "items")
-    gen4 = game in ("platinum", "hgss")
+    gen4 = game in ("platinum", "hgss", "dp")
     names, move_names = {norm(k): k for k in species}, {norm(k): k for k in moves}
     held = {norm(p["item"]): p["item"] for b in bosses.values() for p in b["pokemon"] if p.get("item")}
 
@@ -111,6 +113,7 @@ def main(root, game):
         data["level_cap"] = max(m["level"] for m in data["pokemon"]) if gen4 else data["level_cap"]
         if gen4 and boss in PARTNERS:
             partner, teams = PARTNERS[boss]
+            teams = DP_BARRY if game == "dp" else teams
             data["partner"] = {"name": partner, "pokemon": fill(partner, teams, {})["pokemon"]}
             data["team_size"] = 6
         if boss.startswith("May"):

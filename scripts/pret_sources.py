@@ -296,7 +296,7 @@ class Gen2:
 
 
 def load(root, game):
-    if game in ("platinum", "hgss"):
+    if game in ("platinum", "hgss", "dp"):
         import pret_gen4
         return pret_gen4.load(root, game)
     return Gen2(root) if game == "crystal" else Gen3(root, game)

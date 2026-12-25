@@ -1,4 +1,4 @@
-"""Rebuild the encounters of Platinum and HeartGold/SoulSilver from the pret decompilations.
+"""Rebuild the encounters of Diamond/Pearl, Platinum and HeartGold/SoulSilver from the pret decompilations.
 
 "pokemon" holds what appears with no special means, at any time of day. Species that
 need a swarm, the Poke Radar, a GBA cartridge or the radio are kept apart ("swarm",
@@ -8,8 +8,8 @@ Contest. STATIC lists gifts, prizes and fixed battles, from the scripts. Notes s
 A location that covers several maps, or whose table depends on the time of day, gets
 the plain average of its tables and is listed in "rates_vary".
 
-Usage: python scripts/rebuild_encounters_gen4.py SOURCE_DIR platinum|hgss [--write]
-SOURCE_DIR holds pokeplatinum and pokeheartgold.
+Usage: python scripts/rebuild_encounters_gen4.py SOURCE_DIR dp|platinum|hgss [--write]
+SOURCE_DIR holds pokediamond, pokeplatinum and pokeheartgold.
 """
 
 import json
@@ -18,17 +18,20 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+from pret_dp import Maps
+
 ROOT = Path(__file__).resolve().parent.parent
 LAND = (20, 20, 10, 10, 10, 10, 5, 5, 4, 4, 1, 1)
 SURF = (60, 30, 5, 4, 1)
 RODS = {"platinum": {"old_rod": SURF, "good_rod": (40, 40, 15, 4, 1), "super_rod": (40, 40, 15, 4, 1)},
         "hgss": dict.fromkeys(("old_rod", "good_rod", "super_rod"), (40, 30, 15, 10, 5))}
+RODS["dp"] = RODS["platinum"]
 ROCK_SMASH = (80, 20)
 HEADBUTT = (50, 15, 15, 10, 5, 5)
 WATER_METHODS = ("surf", "old_rod", "good_rod", "super_rod", "rock_smash")
 SPECIAL = ("headbutt", "honey", "bug_contest", "swarm", "radar", "dual_slot", "radio")
-VERSIONS = {"platinum": ("",), "hgss": ("HEARTGOLD", "SOULSILVER")}
-ONLY = {"HEARTGOLD": "hg_only", "SOULSILVER": "ss_only"}
+VERSIONS = {"platinum": ("",), "dp": ("DIAMOND", "PEARL"), "hgss": ("HEARTGOLD", "SOULSILVER")}
+ONLY = {"HEARTGOLD": "hg_only", "SOULSILVER": "ss_only", "DIAMOND": "d_only", "PEARL": "p_only"}
 # Spellings the app already uses for some locations
 ALIASES = {
     "platinum": {"Route 219": "Routes 219", "Old Chateau": "The Old Chateau", "Lost Tower": "The Lost Tower",
@@ -37,6 +40,7 @@ ALIASES = {
              "Dragon’s Den": "Dragon's Den", "Team Rocket HQ": "Rocket Hideout",
              "SLOWPOKE Well": "Slowpoke Well", "Mt. Silver Cave": "Mt. Silver"},
 }
+ALIASES["dp"] = ALIASES["platinum"]
 # Gifts, prizes and fixed battles (GivePokemon, StartWildBattle... in the scripts of the maps)
 STATIC = {
     "platinum": {
@@ -56,7 +60,13 @@ STATIC = {
         "Pallet Town": ["Bulbasaur", "Charmander", "Squirtle"],
         "Saffron City": ["Treecko", "Torchic", "Mudkip"]},
 }
-STATIC_ONLY = {"hgss": {"Goldenrod City": {"hg_only": ["Ekans"], "ss_only": ["Sandshrew"]}}}
+STATIC["dp"] = {
+    **{place: STATIC["platinum"][place] for place in (
+        "Oreburgh City", "Valley Windworks", "The Old Chateau", "Route 209", "Iron Island", "Snowpoint Temple",
+        "Lake Acuity", "Lake Valor", "Mt. Coronet", "Stark Mountain", "Turnback Cave")},
+    "Hearthome City": ["Happiny", "Eevee"]}
+STATIC_ONLY = {"dp": {"Mt. Coronet": {"d_only": ["Dialga"], "p_only": ["Palkia"]}},
+               "hgss": {"Goldenrod City": {"hg_only": ["Ekans"], "ss_only": ["Sandshrew"]}}}
 HONEY = ["Combee", "Wurmple", "Burmy", "Cherubi", "Aipom", "Heracross", "Munchlax"]
 HONEY_PLACES = ("Floaroma Meadow", "Valley Windworks", "Eterna Forest", "Fuego Ironworks", *(
     f"Route {n}" for n in (205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 218, 221, 222)))
@@ -75,6 +85,14 @@ NEEDS = {
     "hgss": {  # Union Cave B2F, Slowpoke Well B2F, Mt. Mortar 2F, Dark Cave from Route 45
         "D25R0103": "surf", "D26R0103": "surf", "D38R0103": "waterfall", "D42R0101": "whirlpool"},
 }
+
+NEEDS["dp"] = {
+    "oreburgh_gate_b1f": "rock_smash", "route_210_north": "surf", "route_211_east": "surf",
+    "mount_coronet_north_1f_room_2": "strength", "mount_coronet_b1f": "strength",
+    **{f"mount_coronet_{part}": "rock_climb" for part in (
+        "tunnel_room", "south_2f", "south_3f", "4f_room_1", "4f_room_3", "5f", "6f", "north_mountainside",
+        "south_mountainside")},
+    **{f"victory_road_1f_back_{n}": "postgame" for n in (1, 2, 3)}}
 
 
 def read(path):
@@ -95,22 +113,36 @@ def table(mons, weights):
 
 # ─── Sources: [(location, method, version, {species id: percent}, map)] ───────────
 
+def sinnoh_table(place, version, data, area):
+    """The rows of one map; its encounters come as lists of species."""
+    if data["land_rate"]:
+        base = data["land_encounters"]
+        for time in (base[2:4], data["day"], data["night"]):
+            yield place, "wild", version, table(base[:2] + time + base[4:], LAND), area
+        yield place, "swarm", version, table(data["swarms"], (1, 1))
+        yield place, "radar", version, table(data["radar"], (1, 1, 1, 1))
+        for cartridge in ("ruby", "sapphire", "emerald", "firered", "leafgreen"):
+            yield place, "dual_slot", version, table(data[cartridge], (1, 1))
+    for method, weights in {"surf": SURF, **RODS["platinum"]}.items():
+        if data[f"{method}_rate"]:
+            yield place, method, version, table(data[f"{method}_encounters"], weights)
+
+
+ENCOUNTERS = {f"{method}_encounters" for method in ("land", "surf", *RODS["platinum"])}
+
+
 def platinum_tables(src):
     names = {m["id"]: m["en_US"] for m in read(src / "res/text/location_names.json")["messages"]}
     for path in sorted((src / "res/field/maps").glob("*/encounters.json")):
-        data = read(path)
-        place = names[read(path.parent / "header.json")["locationName"]]
-        if data["land_rate"]:
-            base = [m["species"] for m in data["land_encounters"]]
-            for time in (base[2:4], data["day"], data["night"]):
-                yield place, "wild", "", table(base[:2] + time + base[4:], LAND), path.parent.name
-            yield place, "swarm", "", table(data["swarms"], (1, 1))
-            yield place, "radar", "", table(data["radar"], (1, 1, 1, 1))
-            for cartridge in ("ruby", "sapphire", "emerald", "firered", "leafgreen"):
-                yield place, "dual_slot", "", table(data[cartridge], (1, 1))
-        for method, weights in {"surf": SURF, **RODS["platinum"]}.items():
-            if data[f"{method}_rate"]:
-                yield place, method, "", table([m["species"] for m in data[f"{method}_encounters"]], weights)
+        data = {k: [m["species"] for m in v] if k in ENCOUNTERS else v for k, v in read(path).items()}
+        yield from sinnoh_table(names[read(path.parent / "header.json")["locationName"]], "", data, path.parent.name)
+
+
+def dp_tables(src):
+    maps = Maps(src.parent)
+    for area, (place, _, _, number) in maps.maps.items():
+        for version in VERSIONS["dp"] if number is not None else ():
+            yield from sinnoh_table(place, version, maps.wild(version[0].lower(), number), area)
 
 
 def hgss_places(src):
@@ -180,7 +212,7 @@ def average(tables):
 
 
 def split(versions, means, known):
-    """{"": shared species, "hg_only": ..., "ss_only": ...}, likeliest first."""
+    """{"": shared species, "hg_only": ..., "ss_only": ... or the keys of the other pair}, likeliest first."""
     order = {v: sorted(means[v], key=lambda s: -means[v][s]) for v in versions if v in means}
     if len(order) < 2:
         only = next(iter(order), "")
@@ -197,7 +229,7 @@ def rebuild(game, src, write):
     known = {norm(s): s for s in read(folder / "species.json")}
     found = defaultdict(lambda: defaultdict(list))
     needs, order = defaultdict(lambda: defaultdict(set)), [*read(folder / "key_item_progression.json"), "postgame"]
-    for place, method, version, mons, *area in {"platinum": platinum_tables, "hgss": hgss_tables}[game](src):
+    for place, method, version, mons, *area in {"dp": dp_tables, "platinum": platinum_tables, "hgss": hgss_tables}[game](src):
         if mons:
             place = ALIASES[game].get(place, place)
             found[place, method][version].append(mons)
@@ -209,9 +241,11 @@ def rebuild(game, src, write):
         land.setdefault(place, {})["static"] = species
     for place, lists in STATIC_ONLY.get(game, {}).items():
         land[place].update(lists)
-    if game == "platinum":
+    if game in ("platinum", "dp"):
         for place in HONEY_PLACES:
             land.setdefault(place, {})["honey"] = HONEY
+            if game == "dp":
+                land[place].update(d_only_honey=["Silcoon"], p_only_honey=["Cascoon"])
     else:
         rows = (src / "files/data/mushi/mushi_encount.csv").read_text(encoding="utf-8").split()[1:]
         land["National Park"]["bug_contest"] = list(dict.fromkeys(known[norm(r.split(",")[0][8:])] for r in rows))
@@ -245,7 +279,7 @@ def rebuild(game, src, write):
         entry.setdefault("pokemon", [])
         if later := {s: min(items, key=order.index) for s, items in needs[place].items() if None not in items}:
             entry["needs"] = later
-        plain = {s for k in ("pokemon", "hg_only", "ss_only") for s in entry.get(k, [])}
+        plain = {s for k in ("pokemon", *ONLY.values()) for s in entry.get(k, [])}
         for key in ("swarm", "radar", "dual_slot", "radio"):
             for name in [k for k in entry if k.endswith(key)]:
                 entry[name] = [s for s in entry[name] if s not in plain]
@@ -256,7 +290,7 @@ def rebuild(game, src, write):
         if lost := sorted(set((old or {}).get("pokemon", [])) - every):
             print("  no longer listed:", place, lost)
     if write:
-        order = ["pokemon", "hg_only", "ss_only", "static", *SPECIAL]
+        order = ["pokemon", *ONLY.values(), "static", *SPECIAL]
         for name, book in (("encounters", land), ("water_encounters", water)):
             if name == "encounters":
                 book = {p: dict(sorted(e.items(), key=lambda kv: order.index(kv[0]) if kv[0] in order else 99))
@@ -268,5 +302,5 @@ def rebuild(game, src, write):
 
 if __name__ == "__main__":
     game_id = sys.argv[2]
-    rebuild(game_id, Path(sys.argv[1]) / {"platinum": "pokeplatinum", "hgss": "pokeheartgold"}[game_id],
+    rebuild(game_id, Path(sys.argv[1]) / {"dp": "pokediamond", "platinum": "pokeplatinum", "hgss": "pokeheartgold"}[game_id],
             "--write" in sys.argv)

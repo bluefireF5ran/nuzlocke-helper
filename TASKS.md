@@ -54,8 +54,8 @@
 - [ ] **Pokelink integration**: Connect to existing Pokelink WebSocket for live tracker sync
 
 ### Data Quality
-- [ ] **TM locations**: Gen 4/5 TM locations + badge requirements (currently missing for non-FRLG games)
-- [ ] **Evolution stone locations**: Gen 4/5 stone locations by game
+- [ ] **TM locations**: Gen 5 TM locations + badge requirements
+- [ ] **Evolution stone locations**: Gen 5 stone locations by game
 - [ ] **Encounter met IDs**: Non-FRLG encounter→met_location mappings (needed for save parsing)
 - [ ] **Gym leader data**: `gym_leaders.json` enrichment for all games (boss badge grouping)
 - [ ] `extract_pret_met_locations.py` — MAP_ labels from wild_encounters.json → met_locations.json

@@ -7,87 +7,136 @@
     ]
   },
   "Twinleaf Town": {
-    "pokemon": [
-      "Psyduck",
-      "Golduck",
-      "Goldeen",
-      "Seaking",
-      "Magikarp",
-      "Gyarados"
-    ]
+    "pokemon": []
   },
   "Route 201": {
     "pokemon": [
-      "Nidoran-F",
-      "Nidoran-M",
-      "Growlithe",
-      "Doduo",
-      "Starly",
       "Bidoof",
-      "Kricketot"
+      "Starly"
+    ],
+    "swarm": [
+      "Doduo"
+    ],
+    "radar": [
+      "Nidoran-F",
+      "Nidoran-M"
+    ],
+    "dual_slot": [
+      "Growlithe"
+    ],
+    "encounter_rates": {
+      "Bidoof": 53.3,
+      "Starly": 46.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Lake Verity": {
     "pokemon": [
-      "Psyduck",
-      "Golduck",
-      "Goldeen",
-      "Seaking",
-      "Magikarp",
-      "Gyarados",
-      "Wobbuffet",
-      "Surskit",
-      "Lunatone",
-      "Solrock",
-      "Starly",
-      "Staravia",
       "Bidoof",
-      "Bibarel"
+      "Starly"
+    ],
+    "swarm": [
+      "Surskit"
+    ],
+    "radar": [
+      "Wobbuffet"
+    ],
+    "dual_slot": [
+      "Bibarel",
+      "Staravia",
+      "Solrock",
+      "Lunatone"
+    ],
+    "encounter_rates": {
+      "Bidoof": 53.3,
+      "Starly": 46.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 202": {
     "pokemon": [
-      "Growlithe",
-      "Sentret",
-      "Zigzagoon",
       "Starly",
+      "Shinx",
       "Bidoof",
-      "Kricketot",
-      "Shinx"
+      "Kricketot"
+    ],
+    "swarm": [
+      "Zigzagoon"
+    ],
+    "radar": [
+      "Sentret"
+    ],
+    "dual_slot": [
+      "Growlithe"
+    ],
+    "encounter_rates": {
+      "Starly": 30.0,
+      "Shinx": 30.0,
+      "Bidoof": 30.0,
+      "Kricketot": 10.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 203": {
     "pokemon": [
-      "Zubat",
-      "Psyduck",
-      "Golduck",
-      "Abra",
-      "Cubone",
-      "Goldeen",
-      "Seaking",
-      "Magikarp",
-      "Gyarados",
-      "Pineco",
-      "Lotad",
-      "Seedot",
-      "Ralts",
-      "Kirlia",
       "Starly",
+      "Shinx",
       "Bidoof",
+      "Abra",
       "Kricketot",
-      "Shinx"
+      "Zubat"
+    ],
+    "swarm": [
+      "Cubone"
+    ],
+    "radar": [
+      "Ralts",
+      "Kirlia"
+    ],
+    "dual_slot": [
+      "Seedot",
+      "Lotad",
+      "Pineco"
+    ],
+    "encounter_rates": {
+      "Starly": 35.0,
+      "Shinx": 25.0,
+      "Bidoof": 15.0,
+      "Abra": 15.0,
+      "Kricketot": 6.7,
+      "Zubat": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Oreburgh Gate": {
     "pokemon": [
+      "Geodude",
       "Zubat",
-      "Psyduck",
-      "Geodude"
-    ]
+      "Psyduck"
+    ],
+    "encounter_rates": {
+      "Geodude": 45.0,
+      "Zubat": 40.0,
+      "Psyduck": 15.0
+    },
+    "rates_vary": [
+      "wild"
+    ],
+    "needs": {
+      "Psyduck": "rock_smash"
+    }
   },
   "Oreburgh City": {
-    "pokemon": [
-      "Abra",
+    "pokemon": [],
+    "static": [
       "Omanyte",
       "Kabuto",
       "Aerodactyl",
@@ -99,809 +148,1776 @@
   },
   "Oreburgh Mine": {
     "pokemon": [
-      "Zubat",
       "Geodude",
+      "Zubat",
       "Onix"
-    ]
+    ],
+    "encounter_rates": {
+      "Geodude": 70.0,
+      "Zubat": 20.0,
+      "Onix": 10.0
+    }
   },
   "Route 207": {
     "pokemon": [
-      "Zubat",
-      "Machop",
       "Geodude",
-      "Ponyta",
-      "Gligar",
-      "Phanpy",
-      "Stantler",
-      "Larvitar",
-      "Kricketot"
+      "Machop",
+      "Kricketot",
+      "Zubat"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Phanpy"
+    ],
+    "dual_slot": [
+      "Gligar"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Geodude": 55.0,
+      "Machop": 35.0,
+      "Kricketot": 6.7,
+      "Zubat": 3.3
+    },
+    "rates_vary": [
+      "wild"
+    ],
+    "d_only_radar": [
+      "Larvitar"
+    ],
+    "p_only_radar": [
+      "Stantler"
     ]
   },
   "Route 204": {
     "pokemon": [
-      "Caterpie",
-      "Weedle",
-      "Zubat",
-      "Psyduck",
-      "Golduck",
-      "Goldeen",
-      "Seaking",
-      "Magikarp",
-      "Gyarados",
-      "Pineco",
-      "Wurmple",
-      "Lotad",
-      "Seedot",
-      "Ralts",
-      "Kirlia",
       "Starly",
       "Bidoof",
-      "Kricketot",
+      "Budew",
       "Shinx",
-      "Budew"
+      "Kricketot",
+      "Zubat"
+    ],
+    "radar": [
+      "Sunkern",
+      "Ralts",
+      "Kirlia"
+    ],
+    "dual_slot": [
+      "Seedot",
+      "Lotad",
+      "Pineco",
+      "Caterpie",
+      "Weedle"
+    ],
+    "encounter_rates": {
+      "Starly": 28.3,
+      "Bidoof": 25.0,
+      "Budew": 21.7,
+      "Shinx": 15.0,
+      "Kricketot": 6.7,
+      "Zubat": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Ravaged Path": {
     "pokemon": [
       "Zubat",
-      "Golbat",
-      "Psyduck",
-      "Golduck",
       "Geodude",
-      "Magikarp",
-      "Gyarados",
-      "Barboach",
-      "Whiscash"
-    ]
+      "Psyduck"
+    ],
+    "encounter_rates": {
+      "Zubat": 78.0,
+      "Geodude": 20.0,
+      "Psyduck": 2.0
+    }
   },
   "Floaroma Meadow": {
-    "pokemon": [
-      "Wurmple",
+    "pokemon": [],
+    "honey": [
       "Combee",
-      "Aipom",
+      "Wurmple",
       "Burmy",
       "Cherubi",
+      "Aipom",
       "Heracross",
       "Munchlax"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
     ]
   },
   "Route 205": {
     "pokemon": [
-      "Tentacool",
-      "Tentacruel",
-      "Shellder",
-      "Magikarp",
-      "Gyarados",
-      "Hoppip",
-      "Elekid",
-      "Wingull",
-      "Pelipper",
-      "Bidoof",
-      "Pachirisu",
       "Buizel",
       "Shellos",
-      "Gastrodon",
-      "Finneon",
-      "Lumineon",
-      "Hoothoot",
+      "Bidoof",
+      "Pachirisu"
+    ],
+    "honey": [
+      "Combee",
       "Wurmple",
-      "Silcoon",
-      "Beautifly",
-      "Cascoon",
-      "Dustox",
-      "Kricketot",
-      "Budew",
-      "Psyduck",
-      "Golduck",
-      "Barboach",
-      "Whiscash"
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "radar": [
+      "Hoppip"
+    ],
+    "dual_slot": [
+      "Elekid",
+      "Lotad"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Buizel": 35.0,
+      "Shellos": 27.5,
+      "Bidoof": 27.5,
+      "Pachirisu": 10.0
+    },
+    "rates_vary": [
+      "wild"
+    ],
+    "d_only_radar": [
+      "Skiploom"
+    ],
+    "p_only_radar": [
+      "Slowpoke"
     ]
   },
   "Valley Windworks": {
     "pokemon": [
-      "Tentacool",
-      "Tentacruel",
-      "Shellder",
-      "Magikarp",
-      "Gyarados",
-      "Mareep",
-      "Elekid",
-      "Wingull",
-      "Pelipper",
-      "Electrike",
-      "Bidoof",
-      "Shinx",
-      "Pachirisu",
       "Buizel",
       "Shellos",
-      "Gastrodon",
-      "Finneon",
-      "Lumineon"
-    ]
+      "Pachirisu",
+      "Bidoof"
+    ],
+    "static": [
+      "Drifloon"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Electrike"
+    ],
+    "radar": [
+      "Mareep"
+    ],
+    "dual_slot": [
+      "Elekid"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Buizel": 35.0,
+      "Shellos": 30.0,
+      "Pachirisu": 25.0,
+      "Bidoof": 10.0
+    }
   },
   "Eterna Forest": {
     "pokemon": [
-      "Caterpie",
-      "Metapod",
-      "Weedle",
-      "Kakuna",
-      "Gastly",
-      "Hoothoot",
-      "Murkrow",
-      "Misdreavus",
-      "Pineco",
       "Wurmple",
-      "Silcoon",
-      "Beautifly",
-      "Cascoon",
-      "Dustox",
-      "Seedot",
-      "Slakoth",
-      "Nincada",
-      "Bidoof",
-      "Kricketot",
       "Budew",
       "Buneary"
+    ],
+    "d_only": [
+      "Silcoon",
+      "Murkrow",
+      "Beautifly"
+    ],
+    "p_only": [
+      "Cascoon",
+      "Misdreavus",
+      "Dustox"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Slakoth"
+    ],
+    "radar": [
+      "Nincada"
+    ],
+    "dual_slot": [
+      "Seedot",
+      "Pineco",
+      "Metapod",
+      "Kakuna"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Wurmple": 26.7,
+      "Budew": 25.7,
+      "Buneary": 19.0,
+      "Silcoon": 20.0,
+      "Murkrow": 6.7,
+      "Beautifly": 2.0,
+      "Cascoon": 20.0,
+      "Misdreavus": 6.7,
+      "Dustox": 2.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "The Old Chateau": {
     "pokemon": [
-      "Gastly",
+      "Gastly"
+    ],
+    "static": [
       "Rotom"
-    ]
+    ],
+    "dual_slot": [
+      "Haunter",
+      "Gengar"
+    ],
+    "encounter_rates": {
+      "Gastly": 100.0
+    }
   },
   "Eterna City": {
-    "pokemon": [
-      "Psyduck",
-      "Golduck",
-      "Magikarp",
-      "Gyarados",
-      "Barboach",
-      "Whiscash"
-    ]
+    "pokemon": []
   },
   "Route 206": {
     "pokemon": [
-      "Zubat",
-      "Machop",
-      "Geodude",
       "Ponyta",
-      "Gligar",
-      "Larvitar",
-      "Nosepass",
-      "Baltoy",
-      "Kricketot",
       "Kricketune",
-      "Stunky",
-      "Bronzor"
+      "Geodude",
+      "Bronzor",
+      "Kricketot",
+      "Zubat"
+    ],
+    "d_only": [
+      "Stunky"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Nosepass"
+    ],
+    "radar": [
+      "Baltoy"
+    ],
+    "dual_slot": [
+      "Gligar"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Ponyta": 35.0,
+      "Kricketune": 13.3,
+      "Geodude": 10.0,
+      "Bronzor": 10.0,
+      "Kricketot": 3.3,
+      "Zubat": 3.3,
+      "Stunky": 25.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Wayward Cave": {
     "pokemon": [
-      "Sandshrew",
-      "Zubat",
-      "Machop",
-      "Geodude",
-      "Ponyta",
-      "Gligar",
-      "Larvitar",
-      "Nosepass",
-      "Baltoy",
-      "Kricketot",
-      "Kricketune",
-      "Stunky",
       "Bronzor",
-      "Gible",
-      "Onix"
+      "Zubat",
+      "Geodude",
+      "Gible"
+    ],
+    "dual_slot": [
+      "Sandshrew"
+    ],
+    "encounter_rates": {
+      "Bronzor": 40.0,
+      "Zubat": 40.0,
+      "Geodude": 12.5,
+      "Gible": 7.5
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Mt. Coronet": {
     "pokemon": [
-      "Clefairy",
-      "Zubat",
-      "Machop",
-      "Geodude",
-      "Cleffa",
-      "Nosepass",
-      "Meditite",
-      "Chingling",
-      "Bronzor",
-      "Golbat",
-      "Magikarp",
-      "Barboach",
-      "Gyarados",
-      "Whiscash",
-      "Machoke",
       "Graveler",
-      "Medicham",
       "Bronzong",
-      "Lunatone",
-      "Solrock",
-      "Noctowl",
-      "Absol",
+      "Clefairy",
+      "Machoke",
+      "Golbat",
+      "Chingling",
+      "Medicham",
+      "Meditite",
+      "Geodude",
       "Snover",
       "Abomasnow",
-      "Dratini",
-      "Dragonair",
+      "Machop",
+      "Zubat",
+      "Chimecho",
+      "Cleffa",
+      "Bronzor",
+      "Noctowl"
+    ],
+    "d_only": [
+      "Dialga"
+    ],
+    "p_only": [
+      "Palkia"
+    ],
+    "static": [
       "Feebas"
-    ]
+    ],
+    "radar": [
+      "Loudred"
+    ],
+    "dual_slot": [
+      "Solrock",
+      "Lunatone"
+    ],
+    "encounter_rates": {
+      "Graveler": 15.4,
+      "Bronzong": 11.9,
+      "Clefairy": 11.2,
+      "Machoke": 9.5,
+      "Golbat": 9.0,
+      "Chingling": 8.1,
+      "Medicham": 7.9,
+      "Meditite": 6.5,
+      "Geodude": 4.1,
+      "Snover": 3.1,
+      "Abomasnow": 3.1,
+      "Machop": 2.7,
+      "Zubat": 2.6,
+      "Chimecho": 1.9,
+      "Cleffa": 1.8,
+      "Bronzor": 0.8,
+      "Noctowl": 0.5
+    },
+    "rates_vary": [
+      "wild"
+    ],
+    "needs": {
+      "Bronzong": "rock_climb",
+      "Graveler": "strength",
+      "Machoke": "strength",
+      "Clefairy": "strength",
+      "Medicham": "rock_climb",
+      "Golbat": "strength",
+      "Bronzor": "rock_climb",
+      "Snover": "rock_climb",
+      "Abomasnow": "rock_climb",
+      "Noctowl": "rock_climb",
+      "Chimecho": "rock_climb"
+    }
   },
   "Route 208": {
     "pokemon": [
-      "Zubat",
       "Psyduck",
-      "Golduck",
-      "Machop",
-      "Goldeen",
-      "Seaking",
-      "Magikarp",
-      "Gyarados",
-      "Dunsparce",
-      "Smeargle",
-      "Tyrogue",
-      "Ralts",
-      "Meditite",
-      "Roselia",
-      "Zangoose",
-      "Seviper",
-      "Barboach",
-      "Whiscash",
       "Bidoof",
+      "Meditite",
+      "Machop",
       "Bibarel",
-      "Budew"
+      "Zubat"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Dunsparce"
+    ],
+    "radar": [
+      "Tyrogue"
+    ],
+    "dual_slot": [
+      "Zangoose",
+      "Seviper"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Psyduck": 30.0,
+      "Bidoof": 20.0,
+      "Meditite": 16.7,
+      "Machop": 16.7,
+      "Bibarel": 10.0,
+      "Zubat": 6.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Hearthome City": {
-    "pokemon": [
+    "pokemon": [],
+    "static": [
+      "Happiny",
       "Eevee"
     ]
   },
   "Route 209": {
     "pokemon": [
-      "Vulpix",
-      "Zubat",
-      "Psyduck",
-      "Golduck",
-      "Gastly",
-      "Chansey",
-      "Goldeen",
-      "Seaking",
-      "Tauros",
-      "Magikarp",
-      "Gyarados",
-      "Snubbull",
-      "Miltank",
-      "Ralts",
-      "Kirlia",
-      "Roselia",
-      "Duskull",
+      "Bibarel",
       "Starly",
       "Staravia",
-      "Bibarel",
-      "Bonsly",
+      "Chansey",
+      "Gastly",
+      "Zubat"
+    ],
+    "d_only": [
       "Mime Jr."
+    ],
+    "p_only": [
+      "Bonsly"
+    ],
+    "static": [
+      "Spiritomb"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Snubbull"
+    ],
+    "radar": [
+      "Tauros",
+      "Miltank"
+    ],
+    "dual_slot": [
+      "Vulpix"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Bibarel": 38.3,
+      "Starly": 20.0,
+      "Staravia": 18.3,
+      "Chansey": 5.0,
+      "Gastly": 3.3,
+      "Zubat": 3.3,
+      "Mime Jr.": 11.7,
+      "Bonsly": 11.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "The Lost Tower": {
     "pokemon": [
-      "Zubat",
-      "Golbat",
       "Gastly",
-      "Murkrow",
-      "Misdreavus",
-      "Duskull"
+      "Zubat",
+      "Golbat"
+    ],
+    "d_only": [
+      "Murkrow"
+    ],
+    "p_only": [
+      "Misdreavus"
+    ],
+    "encounter_rates": {
+      "Gastly": 46.7,
+      "Zubat": 43.5,
+      "Golbat": 3.2,
+      "Murkrow": 6.7,
+      "Misdreavus": 6.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Solaceon Ruins": {
     "pokemon": [
       "Unown"
-    ]
+    ],
+    "encounter_rates": {
+      "Unown": 100.0
+    }
   },
   "Route 210": {
     "pokemon": [
-      "Geodude",
       "Ponyta",
-      "Chansey",
-      "Scyther",
-      "Tauros",
-      "Hoothoot",
-      "Noctowl",
-      "Pineco",
-      "Miltank",
-      "Seedot",
-      "Nuzleaf",
-      "Roselia",
-      "Staravia",
+      "Geodude",
+      "Meditite",
+      "Psyduck",
+      "Bibarel",
       "Kricketune",
-      "Bonsly",
+      "Machop",
+      "Machoke",
+      "Chansey",
+      "Hoothoot",
+      "Noctowl"
+    ],
+    "d_only": [
       "Mime Jr."
-    ]
+    ],
+    "p_only": [
+      "Bonsly"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "radar": [
+      "Tauros",
+      "Miltank"
+    ],
+    "dual_slot": [
+      "Pineco",
+      "Zangoose",
+      "Seviper",
+      "Seedot",
+      "Nuzleaf"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Ponyta": 18.3,
+      "Geodude": 15.0,
+      "Meditite": 13.3,
+      "Psyduck": 10.0,
+      "Bibarel": 10.0,
+      "Kricketune": 8.3,
+      "Machop": 8.3,
+      "Machoke": 5.0,
+      "Chansey": 2.5,
+      "Hoothoot": 1.7,
+      "Noctowl": 1.7,
+      "Mime Jr.": 5.8,
+      "Bonsly": 5.8
+    },
+    "rates_vary": [
+      "wild"
+    ],
+    "d_only_radar": [
+      "Kecleon"
+    ],
+    "p_only_radar": [
+      "Bagon"
+    ],
+    "needs": {
+      "Psyduck": "surf",
+      "Bibarel": "surf",
+      "Meditite": "surf",
+      "Machop": "surf",
+      "Machoke": "surf",
+      "Hoothoot": "surf",
+      "Noctowl": "surf"
+    }
   },
   "Route 215": {
     "pokemon": [
-      "Abra",
-      "Kadabra",
-      "Geodude",
       "Ponyta",
-      "Drowzee",
-      "Lickitung",
-      "Scyther",
-      "Marill",
-      "Gligar",
-      "Houndoom",
-      "Mightyena",
-      "Staravia",
-      "Kricketune"
+      "Geodude",
+      "Kricketune",
+      "Kadabra",
+      "Abra"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Drowzee"
+    ],
+    "dual_slot": [
+      "Gligar"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Ponyta": 30.0,
+      "Geodude": 28.3,
+      "Kricketune": 16.7,
+      "Kadabra": 15.0,
+      "Abra": 10.0
+    },
+    "rates_vary": [
+      "wild"
+    ],
+    "d_only_radar": [
+      "Mightyena"
+    ],
+    "p_only_radar": [
+      "Houndoom"
     ]
   },
   "Veilstone City": {
-    "pokemon": [
-      "Porygon"
-    ]
+    "pokemon": []
   },
   "Trophy Garden": {
     "pokemon": [
-      "Pichu",
-      "Pikachu",
       "Roselia",
       "Staravia",
+      "Pichu",
       "Kricketune",
-      "Clefairy",
-      "Jigglypuff",
-      "Meowth",
-      "Chansey",
-      "Ditto",
-      "Eevee",
-      "Porygon",
-      "Igglybuff",
-      "Azurill",
-      "Marill",
-      "Plusle",
-      "Minun",
-      "Castform",
-      "Bonsly",
-      "Mime Jr.",
-      "Happiny"
+      "Pikachu"
+    ],
+    "encounter_rates": {
+      "Roselia": 30.0,
+      "Staravia": 26.7,
+      "Pichu": 16.7,
+      "Kricketune": 16.7,
+      "Pikachu": 10.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Pastoria City": {
-    "pokemon": [
-      "Tentacool",
-      "Tentacruel",
-      "Magikarp",
-      "Gyarados",
-      "Remoraid",
-      "Octillery",
-      "Wingull",
-      "Pelipper",
-      "Shellos",
-      "Gastrodon"
-    ]
+    "pokemon": []
   },
   "Route 212": {
     "pokemon": [
-      "Psyduck",
-      "Golduck",
-      "Goldeen",
-      "Seaking",
-      "Marill",
-      "Smeargle",
-      "Ralts",
-      "Kirlia",
-      "Budew",
-      "Starly",
-      "Staravia",
-      "Ekans",
-      "Tentacool",
-      "Tentacruel",
-      "Grimer",
-      "Magikarp",
-      "Gyarados",
-      "Wooper",
-      "Quagsire",
-      "Remoraid",
-      "Octillery",
-      "Lotad",
-      "Lombre",
       "Roselia",
-      "Barboach",
-      "Whiscash",
-      "Bibarel",
       "Kricketune",
-      "Buizel",
-      "Shellos",
-      "Gastrodon",
-      "Croagunk"
+      "Bibarel",
+      "Budew",
+      "Wooper",
+      "Starly",
+      "Staravia"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "radar": [
+      "Smeargle",
+      "Grimer"
+    ],
+    "dual_slot": [
+      "Ekans",
+      "Lombre",
+      "Lotad"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Roselia": 18.3,
+      "Kricketune": 18.3,
+      "Bibarel": 15.8,
+      "Budew": 15.0,
+      "Wooper": 15.0,
+      "Starly": 10.0,
+      "Staravia": 7.5
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 213": {
     "pokemon": [
-      "Tentacool",
-      "Tentacruel",
-      "Magikarp",
-      "Gyarados",
-      "Remoraid",
-      "Octillery",
-      "Swellow",
-      "Wingull",
-      "Pelipper",
-      "Sharpedo",
-      "Absol",
-      "Buizel",
-      "Floatzel",
       "Shellos",
-      "Gastrodon",
-      "Chatot"
+      "Buizel",
+      "Wingull",
+      "Floatzel"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Absol"
+    ],
+    "radar": [
+      "Swellow"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Shellos": 43.3,
+      "Buizel": 30.0,
+      "Wingull": 16.7,
+      "Floatzel": 10.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Valor Lakefront": {
     "pokemon": [
-      "Nidorina",
-      "Nidorino",
-      "Geodude",
-      "Graveler",
       "Girafarig",
-      "Houndour",
-      "Staravia",
+      "Geodude",
       "Bibarel",
-      "Kricketune"
+      "Kricketune",
+      "Staravia",
+      "Graveler"
+    ],
+    "radar": [
+      "Nidorina",
+      "Nidorino"
+    ],
+    "encounter_rates": {
+      "Girafarig": 30.0,
+      "Geodude": 20.0,
+      "Bibarel": 15.0,
+      "Kricketune": 11.7,
+      "Staravia": 11.7,
+      "Graveler": 11.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Lake Valor": {
     "pokemon": [
-      "Psyduck",
-      "Golduck",
-      "Lickitung",
-      "Goldeen",
-      "Seaking",
-      "Magikarp",
-      "Gyarados",
-      "Noctowl",
-      "Wobbuffet",
-      "Lunatone",
-      "Solrock",
-      "Staravia",
       "Bibarel",
-      "Chingling"
+      "Psyduck",
+      "Staravia",
+      "Chingling",
+      "Noctowl"
+    ],
+    "static": [
+      "Azelf"
+    ],
+    "swarm": [
+      "Lickitung"
+    ],
+    "radar": [
+      "Wobbuffet"
+    ],
+    "dual_slot": [
+      "Solrock",
+      "Lunatone"
+    ],
+    "encounter_rates": {
+      "Bibarel": 45.0,
+      "Psyduck": 20.0,
+      "Staravia": 18.3,
+      "Chingling": 10.0,
+      "Noctowl": 6.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 214": {
     "pokemon": [
-      "Vulpix",
-      "Zubat",
-      "Psyduck",
-      "Golduck",
-      "Geodude",
-      "Graveler",
       "Ponyta",
-      "Rhyhorn",
-      "Goldeen",
-      "Seaking",
-      "Magikarp",
-      "Gyarados",
-      "Sudowoodo",
-      "Girafarig",
-      "Gligar",
-      "Houndour",
-      "Houndoom",
-      "Poochyena",
-      "Mightyena",
-      "Spoink",
+      "Geodude",
       "Kricketune",
+      "Graveler",
+      "Girafarig"
+    ],
+    "d_only": [
       "Stunky"
+    ],
+    "p_only": [
+      "Sudowoodo"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Spoink"
+    ],
+    "dual_slot": [
+      "Gligar",
+      "Vulpix"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Ponyta": 31.7,
+      "Geodude": 20.0,
+      "Kricketune": 11.7,
+      "Graveler": 11.7,
+      "Girafarig": 10.0,
+      "Stunky": 15.0,
+      "Sudowoodo": 15.0
+    },
+    "rates_vary": [
+      "wild"
+    ],
+    "d_only_radar": [
+      "Mightyena"
+    ],
+    "p_only_radar": [
+      "Houndoom"
     ]
   },
   "Celestic Town": {
-    "pokemon": [
-      "Psyduck",
-      "Golduck",
-      "Goldeen",
-      "Seaking",
-      "Magikarp",
-      "Gyarados",
-      "Barboach",
-      "Whiscash",
-      "Corphish",
-      "Crawdaunt"
-    ]
+    "pokemon": []
   },
   "Fuego Ironworks": {
     "pokemon": [
-      "Psyduck",
-      "Golduck",
-      "Goldeen",
-      "Seaking",
-      "Magikarp",
-      "Gyarados",
-      "Barboach",
-      "Whiscash",
-      "Corphish",
-      "Crawdaunt",
-      "Magnemite",
-      "Magmar",
-      "Wingull",
-      "Shinx",
-      "Luxio",
-      "Pachirisu",
       "Floatzel",
-      "Gastrodon",
       "Shellos",
-      "Pelipper"
+      "Gastrodon",
+      "Shinx",
+      "Wingull",
+      "Luxio",
+      "Pachirisu"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Magnemite"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Floatzel": 25.0,
+      "Shellos": 20.0,
+      "Gastrodon": 15.0,
+      "Shinx": 10.0,
+      "Wingull": 10.0,
+      "Luxio": 10.0,
+      "Pachirisu": 10.0
+    },
+    "d_only_radar": [
+      "Aron"
+    ],
+    "p_only_radar": [
+      "Hoppip",
+      "Skiploom"
     ]
   },
   "Routes 219": {
-    "pokemon": [
-      "Tentacool",
-      "Tentacruel",
-      "Wingull",
-      "Pelipper",
-      "Magikarp",
-      "Gyarados",
-      "Finneon",
-      "Lumineon",
-      "Clamperl"
-    ]
+    "pokemon": []
   },
   "Route 220": {
-    "pokemon": [
-      "Tentacool",
-      "Tentacruel",
-      "Magikarp",
-      "Gyarados",
-      "Chinchou",
-      "Lanturn",
-      "Wingull",
-      "Pelipper",
-      "Finneon",
-      "Lumineon"
-    ]
+    "pokemon": []
   },
   "Route 221": {
     "pokemon": [
-      "Nidorina",
-      "Nidorino",
-      "Tentacool",
-      "Tentacruel",
-      "Farfetch’d",
-      "Magikarp",
-      "Gyarados",
-      "Sudowoodo",
-      "Girafarig",
-      "Wingull",
-      "Pelipper",
-      "Roselia",
-      "Clamperl",
       "Floatzel",
+      "Roselia",
       "Shellos",
-      "Gastrodon",
+      "Wingull",
+      "Gastrodon"
+    ],
+    "d_only": [
       "Stunky",
-      "Skuntank",
-      "Finneon",
-      "Lumineon"
-    ]
+      "Skuntank"
+    ],
+    "p_only": [
+      "Sudowoodo"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Farfetch’d"
+    ],
+    "radar": [
+      "Nidorina",
+      "Nidorino"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Floatzel": 25.0,
+      "Roselia": 10.0,
+      "Shellos": 10.0,
+      "Wingull": 10.0,
+      "Gastrodon": 10.0,
+      "Stunky": 20.0,
+      "Skuntank": 15.0,
+      "Sudowoodo": 15.0
+    }
   },
   "Route 218": {
     "pokemon": [
-      "Tentacool",
-      "Tentacruel",
-      "Voltorb",
-      "Mr. Mime",
-      "Magikarp",
-      "Gyarados",
-      "Ditto",
-      "Wingull",
-      "Pelipper",
       "Floatzel",
       "Shellos",
       "Gastrodon",
-      "Glameow",
-      "Chatot",
-      "Finneon",
-      "Lumineon"
-    ]
+      "Wingull"
+    ],
+    "d_only": [
+      "Mr. Mime"
+    ],
+    "p_only": [
+      "Glameow"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
+      "Voltorb"
+    ],
+    "radar": [
+      "Ditto"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Floatzel": 35.0,
+      "Shellos": 20.0,
+      "Gastrodon": 20.0,
+      "Wingull": 10.0,
+      "Mr. Mime": 15.0,
+      "Glameow": 15.0
+    }
   },
   "Canalave City": {
-    "pokemon": [
-      "Tentacool",
-      "Tentacruel",
-      "Staryu",
-      "Magikarp",
-      "Gyarados",
-      "Wingull",
-      "Pelipper",
-      "Shellos",
-      "Gastrodon",
-      "Finneon",
-      "Lumineon"
-    ]
+    "pokemon": []
   },
   "Iron Island": {
     "pokemon": [
-      "Tentacool",
-      "Tentacruel",
-      "Magikarp",
-      "Gyarados",
-      "Qwilfish",
-      "Wingull",
-      "Pelipper",
-      "Finneon",
-      "Lumineon",
-      "Geodude",
       "Graveler",
       "Onix",
-      "Sableye",
-      "Mawile",
+      "Golbat",
+      "Geodude",
       "Steelix",
+      "Zubat"
+    ],
+    "static": [
       "Riolu"
+    ],
+    "dual_slot": [
+      "Mawile",
+      "Sableye"
+    ],
+    "encounter_rates": {
+      "Graveler": 50.0,
+      "Onix": 20.0,
+      "Golbat": 18.3,
+      "Geodude": 6.7,
+      "Steelix": 3.3,
+      "Zubat": 1.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 211": {
     "pokemon": [
-      "Zubat",
-      "Machop",
-      "Geodude",
-      "Ponyta",
-      "Hoothoot",
-      "Teddiursa",
-      "Tyrogue",
       "Meditite",
       "Bidoof",
+      "Ponyta",
       "Chingling",
-      "Bronzor",
-      "Machoke",
       "Graveler",
-      "Noctowl",
+      "Machoke",
+      "Geodude",
+      "Zubat",
+      "Hoothoot",
+      "Noctowl"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "radar": [
+      "Tyrogue",
       "Swablu"
-    ]
+    ],
+    "dual_slot": [
+      "Teddiursa"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Meditite": 33.3,
+      "Bidoof": 15.8,
+      "Ponyta": 10.8,
+      "Chingling": 10.0,
+      "Graveler": 10.0,
+      "Machoke": 8.3,
+      "Geodude": 5.0,
+      "Zubat": 3.3,
+      "Hoothoot": 1.7,
+      "Noctowl": 1.7
+    },
+    "rates_vary": [
+      "wild"
+    ],
+    "needs": {
+      "Graveler": "surf",
+      "Machoke": "surf",
+      "Noctowl": "surf"
+    }
   },
   "Route 216": {
     "pokemon": [
-      "Zubat",
+      "Snover",
+      "Sneasel",
+      "Meditite",
       "Machoke",
       "Graveler",
-      "Noctowl",
-      "Sneasel",
-      "Ursaring",
-      "Delibird",
-      "Meditite",
-      "Snorunt",
-      "Snover"
+      "Zubat",
+      "Noctowl"
+    ],
+    "swarm": [
+      "Delibird"
+    ],
+    "radar": [
+      "Snorunt"
+    ],
+    "dual_slot": [
+      "Ursaring"
+    ],
+    "encounter_rates": {
+      "Snover": 25.0,
+      "Sneasel": 25.0,
+      "Meditite": 16.7,
+      "Machoke": 16.7,
+      "Graveler": 10.0,
+      "Zubat": 3.3,
+      "Noctowl": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 217": {
     "pokemon": [
-      "Zubat",
-      "Machoke",
-      "Noctowl",
+      "Snover",
       "Sneasel",
-      "Ursaring",
-      "Swinub",
-      "Piloswine",
-      "Delibird",
-      "Meditite",
       "Medicham",
-      "Snorunt",
-      "Snover"
+      "Machoke",
+      "Meditite",
+      "Zubat",
+      "Noctowl"
+    ],
+    "swarm": [
+      "Swinub"
+    ],
+    "radar": [
+      "Snorunt"
+    ],
+    "dual_slot": [
+      "Ursaring"
+    ],
+    "encounter_rates": {
+      "Snover": 25.0,
+      "Sneasel": 25.0,
+      "Medicham": 20.0,
+      "Machoke": 16.7,
+      "Meditite": 6.7,
+      "Zubat": 3.3,
+      "Noctowl": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Acuity Lakefront": {
     "pokemon": [
-      "Zubat",
-      "Machoke",
-      "Noctowl",
+      "Snover",
       "Sneasel",
-      "Ursaring",
-      "Swinub",
-      "Piloswine",
-      "Delibird",
-      "Meditite",
       "Medicham",
-      "Snorunt",
-      "Snover"
+      "Machoke",
+      "Meditite",
+      "Zubat",
+      "Noctowl"
+    ],
+    "radar": [
+      "Snorunt"
+    ],
+    "dual_slot": [
+      "Teddiursa"
+    ],
+    "encounter_rates": {
+      "Snover": 25.0,
+      "Sneasel": 25.0,
+      "Medicham": 20.0,
+      "Machoke": 16.7,
+      "Meditite": 6.7,
+      "Zubat": 3.3,
+      "Noctowl": 3.3
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Lake Acuity": {
     "pokemon": [
-      "Psyduck",
-      "Golduck",
-      "Goldeen",
-      "Seaking",
-      "Magikarp",
-      "Gyarados",
-      "Noctowl",
-      "Wobbuffet",
-      "Sneasel",
-      "Teddiursa",
-      "Ursaring",
-      "Smoochum",
-      "Lunatone",
-      "Solrock",
-      "Snorunt",
       "Bibarel",
+      "Psyduck",
+      "Sneasel",
       "Chingling",
-      "Snover"
+      "Noctowl"
+    ],
+    "static": [
+      "Uxie"
+    ],
+    "swarm": [
+      "Smoochum"
+    ],
+    "radar": [
+      "Wobbuffet"
+    ],
+    "dual_slot": [
+      "Solrock",
+      "Lunatone",
+      "Ursaring"
+    ],
+    "encounter_rates": {
+      "Bibarel": 31.7,
+      "Psyduck": 26.7,
+      "Sneasel": 25.0,
+      "Chingling": 10.0,
+      "Noctowl": 6.7
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Snowpoint Temple": {
     "pokemon": [
       "Golbat",
-      "Graveler",
-      "Onix",
-      "Steelix",
       "Sneasel",
-      "Smoochum",
-      "Jynx",
+      "Steelix",
+      "Graveler",
+      "Onix"
+    ],
+    "static": [
       "Regigigas"
+    ],
+    "encounter_rates": {
+      "Golbat": 35.0,
+      "Sneasel": 35.0,
+      "Steelix": 15.0,
+      "Graveler": 10.0,
+      "Onix": 5.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 222": {
     "pokemon": [
-      "Magnemite",
-      "Magneton",
-      "Mr. Mime",
-      "Electabuzz",
-      "Wingull",
-      "Pelipper",
-      "Luxio",
-      "Floatzel",
       "Gastrodon",
-      "Glameow",
-      "Purugly",
+      "Floatzel",
       "Chatot",
-      "Tentacool",
-      "Tentacruel",
-      "Magikarp",
-      "Remoraid",
-      "Gyarados",
-      "Octillery",
-      "Sharpedo",
+      "Wingull"
+    ],
+    "d_only": [
+      "Mr. Mime"
+    ],
+    "p_only": [
+      "Glameow",
+      "Purugly"
+    ],
+    "honey": [
+      "Combee",
+      "Wurmple",
+      "Burmy",
+      "Cherubi",
+      "Aipom",
+      "Heracross",
+      "Munchlax"
+    ],
+    "swarm": [
       "Skitty"
+    ],
+    "radar": [
+      "Flaaffy"
+    ],
+    "d_only_honey": [
+      "Silcoon"
+    ],
+    "p_only_honey": [
+      "Cascoon"
+    ],
+    "encounter_rates": {
+      "Gastrodon": 33.3,
+      "Floatzel": 28.3,
+      "Chatot": 13.3,
+      "Wingull": 10.0,
+      "Mr. Mime": 15.0,
+      "Glameow": 20.0,
+      "Purugly": 15.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Sunyshore City": {
-    "pokemon": [
-      "Tentacool",
-      "Tentacruel",
-      "Wingull",
-      "Pelipper",
-      "Mantyke",
-      "Magikarp",
-      "Remoraid",
-      "Staryu",
-      "Gyarados",
-      "Octillery"
-    ]
+    "pokemon": []
   },
   "Route 223": {
-    "pokemon": [
-      "Tentacruel",
-      "Magikarp",
-      "Gyarados",
-      "Remoraid",
-      "Octillery",
-      "Pelipper",
-      "Wailmer",
-      "Wailord",
-      "Mantyke"
-    ]
+    "pokemon": []
   },
   "Victory Road": {
     "pokemon": [
-      "Golbat",
       "Machoke",
-      "Graveler",
-      "Onix",
-      "Rhyhorn",
-      "Rhydon",
-      "Steelix",
+      "Golbat",
       "Medicham",
-      "Gabite",
-      "Kadabra",
-      "Magneton",
-      "Azumarill",
+      "Graveler",
       "Floatzel",
-      "Magikarp",
-      "Gyarados"
+      "Steelix",
+      "Onix",
+      "Kadabra"
+    ],
+    "encounter_rates": {
+      "Machoke": 20.8,
+      "Golbat": 20.0,
+      "Medicham": 15.0,
+      "Graveler": 13.3,
+      "Floatzel": 10.0,
+      "Steelix": 10.0,
+      "Onix": 6.7,
+      "Kadabra": 4.2
+    },
+    "rates_vary": [
+      "wild"
     ]
+  },
+  "Stark Mountain": {
+    "pokemon": [
+      "Magcargo",
+      "Graveler",
+      "Camerupt",
+      "Weezing",
+      "Golbat",
+      "Rhydon",
+      "Machoke",
+      "Fearow",
+      "Onix",
+      "Geodude",
+      "Slugma",
+      "Skarmory",
+      "Numel",
+      "Rhyhorn",
+      "Banette"
+    ],
+    "static": [
+      "Heatran"
+    ],
+    "radar": [
+      "Torkoal"
+    ],
+    "dual_slot": [
+      "Magby",
+      "Gligar"
+    ],
+    "encounter_rates": {
+      "Magcargo": 20.0,
+      "Graveler": 17.2,
+      "Camerupt": 10.0,
+      "Weezing": 10.0,
+      "Golbat": 7.8,
+      "Rhydon": 6.7,
+      "Machoke": 6.7,
+      "Fearow": 5.6,
+      "Onix": 3.3,
+      "Geodude": 3.3,
+      "Slugma": 3.3,
+      "Skarmory": 1.7,
+      "Numel": 1.7,
+      "Rhyhorn": 1.7,
+      "Banette": 1.1
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Turnback Cave": {
+    "pokemon": [
+      "Bronzong",
+      "Golbat",
+      "Haunter",
+      "Bronzor"
+    ],
+    "static": [
+      "Giratina"
+    ],
+    "dual_slot": [
+      "Solrock",
+      "Lunatone"
+    ],
+    "encounter_rates": {
+      "Bronzong": 35.0,
+      "Golbat": 30.0,
+      "Haunter": 30.0,
+      "Bronzor": 5.0
+    }
+  },
+  "Sendoff Spring": {
+    "pokemon": [
+      "Bibarel",
+      "Golduck",
+      "Staravia",
+      "Chimecho",
+      "Noctowl"
+    ],
+    "dual_slot": [
+      "Solrock",
+      "Lunatone"
+    ],
+    "encounter_rates": {
+      "Bibarel": 45.0,
+      "Golduck": 20.0,
+      "Staravia": 18.3,
+      "Chimecho": 10.0,
+      "Noctowl": 6.7
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Ruin Maniac's Cave": {
+    "pokemon": [
+      "Geodude",
+      "Hippopotas"
+    ],
+    "encounter_rates": {
+      "Geodude": 92.5,
+      "Hippopotas": 7.5
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Route 224": {
+    "pokemon": [
+      "Floatzel",
+      "Gastrodon",
+      "Roselia",
+      "Chatot",
+      "Gloom",
+      "Weepinbell",
+      "Beautifly",
+      "Buizel",
+      "Shellos"
+    ],
+    "swarm": [
+      "Natu"
+    ],
+    "radar": [
+      "Dusclops",
+      "Duskull"
+    ],
+    "dual_slot": [
+      "Shuckle"
+    ],
+    "encounter_rates": {
+      "Floatzel": 23.3,
+      "Gastrodon": 23.3,
+      "Roselia": 20.0,
+      "Chatot": 13.3,
+      "Gloom": 5.0,
+      "Weepinbell": 5.0,
+      "Beautifly": 5.0,
+      "Buizel": 4.0,
+      "Shellos": 1.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Route 225": {
+    "pokemon": [
+      "Fearow",
+      "Raticate",
+      "Banette",
+      "Machoke",
+      "Roselia",
+      "Spearow",
+      "Rattata"
+    ],
+    "d_only": [
+      "Skuntank"
+    ],
+    "swarm": [
+      "Makuhita"
+    ],
+    "radar": [
+      "Primeape",
+      "Mankey"
+    ],
+    "encounter_rates": {
+      "Fearow": 33.3,
+      "Raticate": 30.0,
+      "Banette": 6.7,
+      "Machoke": 5.0,
+      "Roselia": 5.0,
+      "Spearow": 5.0,
+      "Rattata": 5.0,
+      "Skuntank": 10.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Route 227": {
+    "pokemon": [
+      "Camerupt",
+      "Rhydon",
+      "Fearow",
+      "Graveler",
+      "Weezing",
+      "Skarmory",
+      "Numel",
+      "Rhyhorn",
+      "Banette",
+      "Golbat"
+    ],
+    "swarm": [
+      "Spinda"
+    ],
+    "radar": [
+      "Torkoal"
+    ],
+    "dual_slot": [
+      "Gligar",
+      "Magby"
+    ],
+    "encounter_rates": {
+      "Camerupt": 20.0,
+      "Rhydon": 20.0,
+      "Fearow": 16.7,
+      "Graveler": 11.7,
+      "Weezing": 10.0,
+      "Skarmory": 5.0,
+      "Numel": 5.0,
+      "Rhyhorn": 5.0,
+      "Banette": 3.3,
+      "Golbat": 3.3
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Route 228": {
+    "pokemon": [
+      "Dugtrio",
+      "Cacturne",
+      "Hippowdon",
+      "Rhydon",
+      "Diglett",
+      "Cacnea"
+    ],
+    "swarm": [
+      "Beldum"
+    ],
+    "radar": [
+      "Vibrava",
+      "Trapinch"
+    ],
+    "dual_slot": [
+      "Sandslash"
+    ],
+    "encounter_rates": {
+      "Dugtrio": 30.0,
+      "Cacturne": 26.7,
+      "Hippowdon": 16.7,
+      "Rhydon": 16.7,
+      "Diglett": 5.0,
+      "Cacnea": 5.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Route 229": {
+    "pokemon": [
+      "Weepinbell",
+      "Gloom",
+      "Illumise",
+      "Ledian",
+      "Ariados",
+      "Volbeat",
+      "Bellsprout",
+      "Oddish"
+    ],
+    "d_only": [
+      "Roselia",
+      "Scyther"
+    ],
+    "p_only": [
+      "Purugly",
+      "Pinsir"
+    ],
+    "swarm": [
+      "Pidgey"
+    ],
+    "radar": [
+      "Venomoth",
+      "Venonat"
+    ],
+    "dual_slot": [
+      "Nuzleaf",
+      "Lombre",
+      "Pineco"
+    ],
+    "encounter_rates": {
+      "Weepinbell": 23.3,
+      "Gloom": 23.3,
+      "Illumise": 10.0,
+      "Ledian": 6.7,
+      "Ariados": 6.7,
+      "Volbeat": 5.0,
+      "Bellsprout": 5.0,
+      "Oddish": 5.0,
+      "Roselia": 10.0,
+      "Scyther": 5.0,
+      "Purugly": 10.0,
+      "Pinsir": 5.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Route 226": {
+    "pokemon": [
+      "Fearow",
+      "Raticate",
+      "Machoke",
+      "Golduck",
+      "Banette",
+      "Spearow",
+      "Rattata"
+    ],
+    "swarm": [
+      "Krabby"
+    ],
+    "radar": [
+      "Primeape",
+      "Mankey"
+    ],
+    "encounter_rates": {
+      "Fearow": 33.3,
+      "Raticate": 30.0,
+      "Machoke": 10.0,
+      "Golduck": 10.0,
+      "Banette": 6.7,
+      "Spearow": 5.0,
+      "Rattata": 5.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Route 230": {
+    "pokemon": [
+      "Weepinbell",
+      "Gloom",
+      "Floatzel",
+      "Bellsprout",
+      "Oddish",
+      "Golduck",
+      "Gastrodon"
+    ],
+    "d_only": [
+      "Beautifly"
+    ],
+    "p_only": [
+      "Dustox"
+    ],
+    "swarm": [
+      "Corsola"
+    ],
+    "radar": [
+      "Togepi"
+    ],
+    "encounter_rates": {
+      "Weepinbell": 20.0,
+      "Gloom": 20.0,
+      "Floatzel": 13.0,
+      "Bellsprout": 11.0,
+      "Oddish": 11.0,
+      "Golduck": 10.0,
+      "Gastrodon": 5.0,
+      "Beautifly": 10.0,
+      "Dustox": 10.0
+    }
+  },
+  "Great Marsh": {
+    "pokemon": [
+      "Wooper",
+      "Bibarel",
+      "Marill",
+      "Quagsire",
+      "Psyduck",
+      "Budew",
+      "Starly",
+      "Hoothoot",
+      "Bidoof",
+      "Azurill",
+      "Noctowl"
+    ],
+    "dual_slot": [
+      "Arbok"
+    ],
+    "encounter_rates": {
+      "Wooper": 20.0,
+      "Bibarel": 20.0,
+      "Marill": 15.0,
+      "Quagsire": 15.0,
+      "Psyduck": 6.7,
+      "Budew": 6.7,
+      "Starly": 6.7,
+      "Hoothoot": 5.6,
+      "Bidoof": 1.7,
+      "Azurill": 1.7,
+      "Noctowl": 1.1
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Ruin Maniac's Tunnel": {
+    "pokemon": [
+      "Geodude",
+      "Hippopotas"
+    ],
+    "encounter_rates": {
+      "Geodude": 80.0,
+      "Hippopotas": 20.0
+    }
   }
 }

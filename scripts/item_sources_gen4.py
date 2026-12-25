@@ -1,10 +1,10 @@
-"""List every place where Platinum and HeartGold/SoulSilver give an item, from the pret decompilations.
+"""List every place where Diamond/Pearl, Platinum and HeartGold/SoulSilver give an item, from the pret decompilations.
 
 Prints {item: [[location, how, map], ...]} as JSON. "how" is one of: ground, hidden, gift
 (a character or an event), shop, prize (Game Corner), bp (Battle Points), athlete (Pokeathlon).
 
-Usage: python scripts/item_sources_gen4.py SOURCE_DIR platinum|hgss
-SOURCE_DIR holds pokeplatinum and pokeheartgold.
+Usage: python scripts/item_sources_gen4.py SOURCE_DIR dp|platinum|hgss
+SOURCE_DIR holds pokediamond, pokeplatinum and pokeheartgold.
 """
 
 import json
@@ -13,6 +13,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+from pret_dp import Maps
 from rebuild_encounters_gen4 import hgss_places, read
 
 # Commands that ask for an item, take it away or only name it
@@ -111,10 +112,14 @@ def hgss(src):
             yield item, "Pokéathlon Dome", "athlete", "pokeathlon"
 
 
+def diamond(src):
+    yield from Maps(src.parent).item_places()
+
+
 def sources(root, game):
-    src = Path(root) / {"platinum": "pokeplatinum", "hgss": "pokeheartgold"}[game]
+    src = Path(root) / {"dp": "pokediamond", "platinum": "pokeplatinum", "hgss": "pokeheartgold"}[game]
     out = defaultdict(set)
-    for item, *where in {"platinum": platinum, "hgss": hgss}[game](src):
+    for item, *where in {"dp": diamond, "platinum": platinum, "hgss": hgss}[game](src):
         out[item].add(tuple(where))
     return {item: sorted(where) for item, where in sorted(out.items())}
 

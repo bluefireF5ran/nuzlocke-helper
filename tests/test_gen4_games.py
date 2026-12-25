@@ -10,7 +10,7 @@ from core.game_registry import registry
 from web.helpers import ENABLED_GAMES, game_look, has_save, species_to_sprite, sprite_dir
 
 ROOT = Path(__file__).resolve().parent.parent
-GEN4 = ["platinum", "hgss"]
+GEN4 = ["dp", "platinum", "hgss"]
 
 
 @pytest.fixture
@@ -44,9 +44,9 @@ def test_tabs_without_a_save_answer_without_errors(client, game):
 
 @pytest.mark.parametrize("version,title,logo", [
     ("heartgold", "Pokemon HeartGold", "hooh"), ("soulsilver", "Pokemon SoulSilver", "lugia"),
-    (None, "HeartGold/SoulSilver", "hooh")])
+    (None, "HeartGold/SoulSilver", "hooh"), ("diamond", "Pokemon Diamond", "dialga"), ("pearl", "Pokemon Pearl", "palkia")])
 def test_version_gives_title_and_logo(client, version, title, logo):
-    client.post("/api/switch_game", json={"game_id": "hgss"})
+    client.post("/api/switch_game", json={"game_id": "dp" if version in ("diamond", "pearl") else "hgss"})
     client.post("/api/set_version", json={"version": version})
     assert game_look() == (title, logo)
 
@@ -93,7 +93,7 @@ def test_unreadable_save_says_why(client, tmp_path):
     assert response.status_code == 500 and "platinum.sav could not be read" in response.get_json()["error"]
 
 
-@pytest.mark.parametrize("game,count", [("crystal", 16), ("hgss", 16), ("platinum", 8), ("frlg", 8)])
+@pytest.mark.parametrize("game,count", [("crystal", 16), ("hgss", 16), ("dp", 8), ("platinum", 8), ("frlg", 8)])
 def test_badges_of_both_regions(client, game, count):
     client.post("/api/switch_game", json={"game_id": game})
     badges = client.get("/api/dashboard").get_json()["all_badges"]
@@ -102,3 +102,13 @@ def test_badges_of_both_regions(client, game, count):
     if folder.is_dir():
         from web.helpers import badge_dir
         assert all((folder / badge_dir() / f"{b}.png").exists() for b in badges)
+
+
+def test_diamond_and_pearl_have_their_own_data(client):
+    client.post("/api/switch_game", json={"game_id": "dp"})
+    assert registry.battle_moves()["Hypnosis"]["accuracy"] == 70  # 60 from Platinum on
+    forest = registry.encounters()["Eterna Forest"]
+    assert "Murkrow" in forest["d_only"] and "Misdreavus" in forest["p_only"] and "Gastly" not in forest["pokemon"]
+    bosses = registry.bosses()
+    assert [m["name"] for m in bosses["Flint"]["pokemon"]] == ["Rapidash", "Steelix", "Drifblim", "Lopunny", "Infernape"]
+    assert all(b["ai_flags"] == 1 for b in bosses.values())

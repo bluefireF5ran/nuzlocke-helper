@@ -1410,7 +1410,7 @@ def _is_cache_fresh(game_id: str) -> bool:
         return False
 
 
-_ALL_GAMES = ["frlg", "crystal", "emerald", "platinum", "hgss"]
+_ALL_GAMES = ["frlg", "crystal", "emerald", "dp", "platinum", "hgss"]
 
 
 def main():
