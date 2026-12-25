@@ -99,8 +99,9 @@ def badge_dir():
 
 
 def badge_list():
-    """Return the ordered badge name list for the active game's region."""
-    return REGION_BADGES.get(registry.region, REGION_BADGES["Kanto"])
+    """Return the ordered badge names of the active game (Johto's games go on to Kanto)."""
+    badges = REGION_BADGES.get(registry.region, REGION_BADGES["Kanto"])
+    return badges + REGION_BADGES["Kanto"] if registry.region == "Johto" else badges
 
 
 def species_to_sprite(species):

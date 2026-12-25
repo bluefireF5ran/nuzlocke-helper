@@ -4,6 +4,7 @@ Creates the Flask app and registers all API blueprints.
 Designed to be imported by ``app.py`` / ``web_app.py`` entry points.
 """
 
+import logging
 import os
 from flask import Flask
 
@@ -53,6 +54,8 @@ app.register_blueprint(evolution_bp)
 
 from flask import jsonify as _jsonify
 
+from core.save_parser import SaveReadError
+
 
 @app.errorhandler(404)
 def _not_found(exc):
@@ -62,6 +65,12 @@ def _not_found(exc):
 @app.errorhandler(405)
 def _method_not_allowed(exc):
     return _jsonify({"error": "Method not allowed", "status": "error"}), 405
+
+
+@app.errorhandler(SaveReadError)
+def _save_not_read(exc):
+    logging.getLogger(__name__).error("%s", exc)
+    return _jsonify({"error": str(exc), "status": "error"}), 500
 
 
 @app.errorhandler(500)

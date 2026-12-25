@@ -83,3 +83,22 @@ def test_tier_lists_respect_items_and_include_both_versions(client):
     assert _species_first_route("Falkner", 0, 13)["Weedle"] == "Route 30"
     client.post("/api/switch_game", json={"game_id": "frlg"})
     assert {"Shellder", "Staryu"} <= _obtainable_species_at_boss("Koga", 4, 43)  # FireRed's and LeafGreen's fishing
+
+
+def test_unreadable_save_says_why(client, tmp_path):
+    client.application.config["PROPAGATE_EXCEPTIONS"] = False
+    (tmp_path / "platinum.sav").write_bytes(b"\0" * 100)
+    client.post("/api/switch_game", json={"game_id": "platinum"})
+    response = client.get("/api/dashboard")
+    assert response.status_code == 500 and "platinum.sav could not be read" in response.get_json()["error"]
+
+
+@pytest.mark.parametrize("game,count", [("crystal", 16), ("hgss", 16), ("platinum", 8), ("frlg", 8)])
+def test_badges_of_both_regions(client, game, count):
+    client.post("/api/switch_game", json={"game_id": game})
+    badges = client.get("/api/dashboard").get_json()["all_badges"]
+    assert len(set(badges)) == count
+    folder = ROOT / "sprites" / "badges"
+    if folder.is_dir():
+        from web.helpers import badge_dir
+        assert all((folder / badge_dir() / f"{b}.png").exists() for b in badges)

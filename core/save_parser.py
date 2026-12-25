@@ -6,6 +6,7 @@ Supports Gen 2-5 (Crystal, FRLG/RSE, DP/Pt/HGSS, BW/B2W2).
 Falls back to the Python parser (Gen 2 or Gen 3) if PKHeX bridge unavailable.
 """
 import logging
+import os
 
 from core.move_names import canonical_move
 from core.species_names import canonical_species
@@ -19,9 +20,16 @@ _GEN4_GAMES = ("dp", "platinum", "hgss")
 _GEN5_GAMES = ("bw", "b2w2")
 
 
+class SaveReadError(RuntimeError):
+    """The save exists but no parser could read it; the message is for the player."""
+
+
 def read_save(sav_path, game_id=None):
     """Read a save and give its names the spelling used by the game data."""
-    state = _read_raw_save(sav_path, game_id)
+    try:
+        state = _read_raw_save(sav_path, game_id)
+    except Exception as exc:
+        raise SaveReadError(f"The save {os.path.basename(sav_path)} could not be read: {exc}") from exc
     for mon in state.get("party", []) + state.get("pc", []):
         if mon.get("pv") and not mon.get("pid"):
             mon["pid"] = mon["pv"]  # the Python Gen 3 parser uses another name
@@ -38,6 +46,7 @@ def _read_raw_save(sav_path, game_id=None):
              route to the correct parser when PKHeX bridge is unavailable.
     """
     # Try PKHeX bridge first (handles Gen 2-5 with proper string tables)
+    failure = None
     try:
         from bridge.pkhex_bridge import read_save_pkhex
         return read_save_pkhex(sav_path)
@@ -45,6 +54,7 @@ def _read_raw_save(sav_path, game_id=None):
         log.info("PKHeX Bridge not built; falling back to Python parser")
     except Exception as e:
         log.warning("PKHeX Bridge failed (%s); falling back to Python parser", e)
+        failure = e
 
     # Route to correct Python parser based on game
     if game_id in ("crystal", "gold", "silver", "gs"):
@@ -54,6 +64,8 @@ def _read_raw_save(sav_path, game_id=None):
 
     # Gen 4/5 require PKHeX bridge (no Python parser available)
     if game_id and (game_id in _GEN4_GAMES or game_id in _GEN5_GAMES):
+        if failure:
+            raise failure
         raise RuntimeError(
             f"Gen {'4' if game_id in _GEN4_GAMES else '5'} save parsing requires "
             f"PKHeX Bridge. Build it: cd repos/PKHeX-source/PKHeX.Bridge && "

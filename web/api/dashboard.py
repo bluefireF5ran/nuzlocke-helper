@@ -240,7 +240,7 @@ def api_export_report():
     items_html = ", ".join(collected) if collected else '<span style="color:#666">None</span>'
 
     # Progress
-    boss_progress = f'{badges_count}/8 badges'
+    boss_progress = f'{badges_count}/{len(badge_names)} badges'
     if boss_name:
         boss_progress += f' — Next boss: {boss_name}'
 
