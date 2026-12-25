@@ -6,820 +6,852 @@
       "Oshawott"
     ]
   },
-  "Route 1": {
+  "Icirrus City": {
     "pokemon": [
-      "Farfetch’d",
-      "Feebas",
-      "Milotic",
-      "Patrat",
-      "Watchog",
-      "Lillipup",
-      "Herdier",
-      "Audino",
-      "Basculin",
-      "Scraggy"
-    ]
-  },
-  "Route 2": {
-    "pokemon": [
-      "Wynaut",
-      "Patrat",
-      "Lillipup",
-      "Purrloin",
-      "Audino"
-    ]
-  },
-  "Striaton City": {
-    "pokemon": [
-      "Goldeen",
-      "Seaking",
-      "Basculin"
-    ]
+      "Palpitoad",
+      "Shelmet",
+      "Stunfisk"
+    ],
+    "encounter_rates": {
+      "Palpitoad": 40.0,
+      "Shelmet": 40.0,
+      "Stunfisk": 20.0
+    }
   },
   "Dreamyard": {
     "pokemon": [
-      "Raticate",
-      "Venomoth",
-      "Ledian",
-      "Ariados",
-      "Kricketune",
       "Patrat",
-      "Watchog",
       "Purrloin",
-      "Liepard",
+      "Munna"
+    ],
+    "encounter_rates": {
+      "Patrat": 40.0,
+      "Purrloin": 40.0,
+      "Munna": 20.0
+    },
+    "static": [
       "Pansage",
       "Pansear",
       "Panpour",
-      "Munna",
-      "Musharna",
-      "Audino"
-    ]
-  },
-  "Route 3": {
-    "pokemon": [
-      "Goldeen",
-      "Seaking",
-      "Volbeat",
-      "Patrat",
-      "Lillipup",
-      "Purrloin",
-      "Pidove",
-      "Blitzle",
-      "Audino",
-      "Basculin",
-      "Illumise"
-    ],
-    "black_only": [
-      "Volbeat"
-    ],
-    "white_only": [
-      "Illumise"
-    ]
-  },
-  "Wellspring Cave": {
-    "pokemon": [
-      "Poliwag",
-      "Poliwhirl",
-      "Poliwrath",
-      "Roggenrola",
-      "Woobat",
-      "Drilbur",
-      "Basculin"
-    ]
-  },
-  "Nacrene City": {
-    "pokemon": [
-      "Omanyte",
-      "Kabuto",
-      "Aerodactyl",
-      "Lileep",
-      "Anorith",
-      "Cranidos",
-      "Shieldon",
-      "Petilil",
-      "Tirtouga",
-      "Archen",
-      "Cottonee"
-    ],
-    "black_only": [
-      "Petilil"
-    ],
-    "white_only": [
-      "Cottonee"
+      "Musharna"
     ]
   },
   "Pinwheel Forest": {
     "pokemon": [
-      "Goldeen",
-      "Seaking",
-      "Pansage",
-      "Pansear",
-      "Panpour",
       "Pidove",
-      "Tranquill",
-      "Audino",
-      "Timburr",
       "Tympole",
-      "Throh",
-      "Sawk",
       "Sewaddle",
-      "Swadloon",
-      "Venipede",
-      "Whirlipede",
-      "Cottonee",
-      "Whimsicott",
-      "Basculin",
-      "Virizion",
-      "Lilligant",
-      "Petilil"
+      "Timburr",
+      "Venipede"
     ],
     "black_only": [
       "Cottonee",
-      "Whimsicott"
+      "Sawk"
     ],
     "white_only": [
-      "Lilligant",
-      "Petilil"
-    ]
-  },
-  "Castelia City": {
-    "pokemon": [
-      "Zorua"
-    ]
-  },
-  "Route 4": {
-    "pokemon": [
-      "Krabby",
-      "Kingler",
-      "Clamperl",
-      "Huntail",
-      "Relicanth",
-      "Luvdisc",
-      "Hippopotas",
-      "Sandile",
-      "Darumaka",
-      "Scraggy",
-      "Frillish",
-      "Jellicent",
-      "Alomomola",
-      "Gorebyss"
+      "Petilil",
+      "Throh"
     ],
-    "black_only": [
-      "Huntail"
+    "encounter_rates": {
+      "Pidove": 22.5,
+      "Tympole": 20.0,
+      "Sewaddle": 17.5,
+      "Timburr": 10.0,
+      "Venipede": 7.5,
+      "Cottonee": 17.5,
+      "Sawk": 5.0,
+      "Petilil": 17.5,
+      "Throh": 5.0
+    },
+    "rates_vary": [
+      "wild"
     ],
-    "white_only": [
-      "Gorebyss"
-    ]
+    "needs": {
+      "Cottonee": "after_lenora",
+      "Sewaddle": "after_lenora",
+      "Venipede": "after_lenora",
+      "Petilil": "after_lenora"
+    }
   },
   "Desert Resort": {
     "pokemon": [
       "Sandile",
       "Darumaka",
-      "Darmanitan",
       "Maractus",
       "Dwebble",
       "Scraggy",
       "Sigilyph"
+    ],
+    "encounter_rates": {
+      "Sandile": 40.0,
+      "Darumaka": 30.0,
+      "Maractus": 10.0,
+      "Dwebble": 10.0,
+      "Scraggy": 5.0,
+      "Sigilyph": 5.0
+    },
+    "rates_vary": [
+      "wild"
+    ],
+    "static": [
+      "Darmanitan"
     ]
   },
   "Relic Castle": {
     "pokemon": [
+      "Krokorok",
+      "Cofagrigus",
       "Sandslash",
       "Onix",
-      "Claydol",
       "Sandile",
-      "Krokorok",
       "Yamask",
-      "Cofagrigus",
+      "Claydol"
+    ],
+    "encounter_rates": {
+      "Krokorok": 32.6,
+      "Cofagrigus": 24.8,
+      "Sandslash": 15.5,
+      "Onix": 7.7,
+      "Sandile": 6.5,
+      "Yamask": 6.5,
+      "Claydol": 6.5
+    },
+    "rates_vary": [
+      "wild"
+    ],
+    "needs": {
+      "Krokorok": "after_brycen",
+      "Cofagrigus": "after_brycen",
+      "Sandslash": "postgame",
+      "Onix": "postgame",
+      "Claydol": "postgame"
+    },
+    "static": [
       "Volcarona"
     ]
   },
+  "Cold Storage": {
+    "pokemon": [
+      "Herdier",
+      "Vanillite",
+      "Minccino",
+      "Timburr"
+    ],
+    "encounter_rates": {
+      "Herdier": 35.0,
+      "Vanillite": 30.0,
+      "Minccino": 20.0,
+      "Timburr": 15.0
+    }
+  },
+  "Chargestone Cave": {
+    "pokemon": [
+      "Joltik",
+      "Klink",
+      "Ferroseed",
+      "Boldore",
+      "Tynamo"
+    ],
+    "encounter_rates": {
+      "Joltik": 38.0,
+      "Klink": 28.0,
+      "Ferroseed": 20.0,
+      "Boldore": 10.0,
+      "Tynamo": 4.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Twist Mountain": {
+    "pokemon": [
+      "Boldore",
+      "Gurdurr",
+      "Cubchoo",
+      "Woobat",
+      "Cryogonal"
+    ],
+    "encounter_rates": {
+      "Boldore": 43.2,
+      "Gurdurr": 25.0,
+      "Cubchoo": 17.2,
+      "Woobat": 12.5,
+      "Cryogonal": 2.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Dragonspiral Tower": {
+    "pokemon": [
+      "Mienfoo",
+      "Deerling",
+      "Tranquill",
+      "Golett",
+      "Druddigon",
+      "Vanillite",
+      "Cubchoo"
+    ],
+    "encounter_rates": {
+      "Mienfoo": 26.0,
+      "Deerling": 24.0,
+      "Tranquill": 18.0,
+      "Golett": 15.0,
+      "Druddigon": 9.0,
+      "Vanillite": 6.0,
+      "Cubchoo": 2.0
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Victory Road": {
+    "pokemon": [
+      "Durant",
+      "Boldore",
+      "Woobat",
+      "Mienfoo",
+      "Heatmor",
+      "Deino",
+      "Fraxure"
+    ],
+    "black_only": [
+      "Vullaby"
+    ],
+    "white_only": [
+      "Rufflet"
+    ],
+    "encounter_rates": {
+      "Durant": 37.3,
+      "Boldore": 26.7,
+      "Woobat": 17.3,
+      "Mienfoo": 10.3,
+      "Heatmor": 3.0,
+      "Deino": 2.7,
+      "Fraxure": 0.3,
+      "Vullaby": 2.3,
+      "Rufflet": 2.3
+    },
+    "rates_vary": [
+      "wild"
+    ]
+  },
+  "Trial Chamber": {
+    "pokemon": [
+      "Durant",
+      "Boldore",
+      "Woobat",
+      "Mienfoo"
+    ],
+    "encounter_rates": {
+      "Durant": 40.0,
+      "Boldore": 30.0,
+      "Woobat": 20.0,
+      "Mienfoo": 10.0
+    },
+    "static": [
+      "Terrakion"
+    ]
+  },
+  "Giant Chasm": {
+    "pokemon": [
+      "Piloswine",
+      "Golbat",
+      "Lunatone",
+      "Solrock",
+      "Clefairy",
+      "Tangela",
+      "Swellow",
+      "Sneasel",
+      "Delibird",
+      "Jynx",
+      "Ditto",
+      "Drifblim",
+      "Absol",
+      "Boldore",
+      "Metang"
+    ],
+    "encounter_rates": {
+      "Piloswine": 18.8,
+      "Golbat": 13.8,
+      "Lunatone": 10.0,
+      "Solrock": 10.0,
+      "Clefairy": 7.5,
+      "Tangela": 6.2,
+      "Swellow": 5.0,
+      "Sneasel": 5.0,
+      "Delibird": 5.0,
+      "Jynx": 5.0,
+      "Ditto": 3.8,
+      "Drifblim": 2.5,
+      "Absol": 2.5,
+      "Boldore": 2.5,
+      "Metang": 2.5
+    },
+    "rates_vary": [
+      "wild"
+    ],
+    "static": [
+      "Kyurem"
+    ]
+  },
+  "P2 Laboratory": {
+    "pokemon": [
+      "Watchog",
+      "Herdier",
+      "Klink",
+      "Scraggy"
+    ],
+    "encounter_rates": {
+      "Watchog": 36.0,
+      "Herdier": 36.0,
+      "Klink": 14.0,
+      "Scraggy": 14.0
+    }
+  },
+  "Village Bridge": {
+    "pokemon": [
+      "Golduck",
+      "Bibarel",
+      "Zangoose",
+      "Seviper"
+    ],
+    "black_only": [
+      "Vullaby"
+    ],
+    "white_only": [
+      "Rufflet"
+    ],
+    "encounter_rates": {
+      "Golduck": 25.0,
+      "Bibarel": 25.0,
+      "Zangoose": 15.0,
+      "Seviper": 15.0,
+      "Vullaby": 20.0,
+      "Rufflet": 20.0
+    }
+  },
+  "Route 1": {
+    "pokemon": [
+      "Patrat",
+      "Lillipup"
+    ],
+    "encounter_rates": {
+      "Patrat": 50.0,
+      "Lillipup": 50.0
+    }
+  },
+  "Route 2": {
+    "pokemon": [
+      "Patrat",
+      "Lillipup",
+      "Purrloin"
+    ],
+    "encounter_rates": {
+      "Patrat": 40.0,
+      "Lillipup": 40.0,
+      "Purrloin": 20.0
+    }
+  },
+  "Route 3": {
+    "pokemon": [
+      "Pidove",
+      "Patrat",
+      "Blitzle",
+      "Lillipup",
+      "Purrloin"
+    ],
+    "encounter_rates": {
+      "Pidove": 40.0,
+      "Patrat": 20.0,
+      "Blitzle": 20.0,
+      "Lillipup": 10.0,
+      "Purrloin": 10.0
+    }
+  },
+  "Wellspring Cave": {
+    "pokemon": [
+      "Roggenrola",
+      "Woobat"
+    ],
+    "encounter_rates": {
+      "Roggenrola": 50.0,
+      "Woobat": 50.0
+    }
+  },
+  "Route 4": {
+    "pokemon": [
+      "Sandile",
+      "Darumaka",
+      "Scraggy"
+    ],
+    "encounter_rates": {
+      "Sandile": 40.0,
+      "Darumaka": 40.0,
+      "Scraggy": 20.0
+    }
+  },
   "Route 5": {
     "pokemon": [
-      "Smeargle",
-      "Liepard",
-      "Audino",
-      "Trubbish",
       "Minccino",
-      "Cinccino",
-      "Gothita",
-      "Emolga",
-      "Solosis"
+      "Trubbish",
+      "Liepard"
     ],
     "black_only": [
       "Gothita"
     ],
     "white_only": [
       "Solosis"
-    ]
-  },
-  "Driftveil Drawbridge": {
-    "pokemon": [
-      "Ducklett"
-    ]
-  },
-  "Driftveil City": {
-    "pokemon": [
-      "Krabby",
-      "Kingler",
-      "Chinchou",
-      "Lanturn",
-      "Luvdisc",
-      "Basculin",
-      "Frillish",
-      "Jellicent",
-      "Alomomola"
-    ]
-  },
-  "Cold Storage": {
-    "pokemon": [
-      "Herdier",
-      "Stoutland",
-      "Audino",
-      "Timburr",
-      "Minccino",
-      "Cinccino",
-      "Vanillite"
-    ]
+    ],
+    "encounter_rates": {
+      "Minccino": 30.0,
+      "Trubbish": 20.0,
+      "Liepard": 20.0,
+      "Gothita": 30.0,
+      "Solosis": 30.0
+    }
   },
   "Route 6": {
     "pokemon": [
-      "Poliwag",
-      "Poliwhirl",
-      "Politoed",
-      "Plusle",
-      "Tranquill",
-      "Unfezant",
-      "Audino",
-      "Swadloon",
-      "Leavanny",
-      "Basculin",
-      "Vanillite",
       "Deerling",
-      "Emolga",
       "Karrablast",
       "Foongus",
-      "Minun"
+      "Tranquill",
+      "Swadloon",
+      "Vanillite"
     ],
-    "black_only": [
-      "Plusle"
-    ],
-    "white_only": [
-      "Minun"
+    "encounter_rates": {
+      "Deerling": 35.0,
+      "Karrablast": 25.0,
+      "Foongus": 15.0,
+      "Tranquill": 11.2,
+      "Swadloon": 10.0,
+      "Vanillite": 3.8
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Mistralton Cave": {
     "pokemon": [
       "Boldore",
       "Woobat",
-      "Drilbur",
-      "Axew",
-      "Cobalion"
-    ]
+      "Axew"
+    ],
+    "encounter_rates": {
+      "Boldore": 50.0,
+      "Woobat": 30.0,
+      "Axew": 20.0
+    }
   },
-  "Chargestone Cave": {
+  "Guidance Chamber": {
     "pokemon": [
       "Boldore",
-      "Drilbur",
-      "Joltik",
-      "Ferroseed",
-      "Klink",
-      "Tynamo"
+      "Woobat",
+      "Axew"
+    ],
+    "encounter_rates": {
+      "Boldore": 50.0,
+      "Woobat": 30.0,
+      "Axew": 20.0
+    },
+    "static": [
+      "Cobalion"
     ]
   },
   "Route 7": {
     "pokemon": [
-      "Sentret",
-      "Watchog",
       "Tranquill",
-      "Unfezant",
-      "Zebstrika",
-      "Audino",
       "Deerling",
-      "Emolga",
+      "Watchog",
+      "Zebstrika",
       "Foongus",
       "Cubchoo"
-    ]
-  },
-  "Route 17": {
-    "pokemon": [
-      "Horsea",
-      "Finneon",
-      "Frillish",
-      "Jellicent",
-      "Alomomola"
-    ]
-  },
-  "Route 18": {
-    "pokemon": [
-      "Exeggcute",
-      "Horsea",
-      "Chinchou",
-      "Finneon",
-      "Watchog",
-      "Audino",
-      "Throh",
-      "Sawk",
-      "Dwebble",
-      "Crustle",
-      "Scraggy",
-      "Frillish",
-      "Jellicent",
-      "Alomomola",
-      "Larvesta"
-    ]
-  },
-  "P2 Laboratory": {
-    "pokemon": [
-      "Horsea",
-      "Seadra",
-      "Qwilfish",
-      "Kingdra",
-      "Finneon",
-      "Lumineon",
-      "Watchog",
-      "Herdier",
-      "Scraggy",
-      "Frillish",
-      "Jellicent",
-      "Alomomola",
-      "Klink"
+    ],
+    "encounter_rates": {
+      "Tranquill": 22.5,
+      "Deerling": 20.0,
+      "Watchog": 20.0,
+      "Zebstrika": 20.0,
+      "Foongus": 10.0,
+      "Cubchoo": 7.5
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Celestial Tower": {
     "pokemon": [
-      "Elgyem",
-      "Litwick"
-    ]
-  },
-  "Twist Mountain": {
-    "pokemon": [
-      "Boldore",
-      "Woobat",
-      "Drilbur",
-      "Gurdurr",
-      "Cubchoo",
-      "Cryogonal"
-    ]
-  },
-  "Iccirus City": {
-    "pokemon": [
-      "Barboach",
-      "Whiscash",
-      "Palpitoad",
-      "Seismitoad",
-      "Shelmet",
-      "Stunfisk"
-    ]
-  },
-  "Dragonspiral Tower": {
-    "pokemon": [
-      "Dratini",
-      "Dragonair",
-      "Dragonite",
-      "Tranquill",
-      "Unfezant",
-      "Audino",
-      "Basculin",
-      "Vanillite",
-      "Vanillish",
-      "Deerling",
-      "Sawsbuck",
-      "Emolga",
-      "Cubchoo",
-      "Beartic",
-      "Mienfoo",
-      "Druddigon",
-      "Golett",
-      "Reshiram",
-      "Zekrom"
+      "Litwick",
+      "Elgyem"
     ],
-    "black_only": [
-      "Reshiram"
-    ],
-    "white_only": [
-      "Zekrom"
+    "encounter_rates": {
+      "Litwick": 76.2,
+      "Elgyem": 23.8
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 8": {
     "pokemon": [
-      "Barboach",
-      "Whiscash",
-      "Croagunk",
       "Palpitoad",
-      "Seismitoad",
       "Shelmet",
       "Stunfisk"
-    ]
+    ],
+    "encounter_rates": {
+      "Palpitoad": 40.0,
+      "Shelmet": 40.0,
+      "Stunfisk": 20.0
+    }
   },
   "Moor of Icirrus": {
     "pokemon": [
-      "Barboach",
-      "Whiscash",
       "Palpitoad",
-      "Seismitoad",
       "Shelmet",
       "Stunfisk"
-    ]
+    ],
+    "encounter_rates": {
+      "Palpitoad": 40.0,
+      "Shelmet": 40.0,
+      "Stunfisk": 20.0
+    }
   },
   "Route 9": {
     "pokemon": [
-      "Houndour",
-      "Liepard",
-      "Audino",
-      "Garbodor",
       "Minccino",
-      "Cinccino",
-      "Gothorita",
-      "Gothitelle",
-      "Emolga",
+      "Garbodor",
       "Pawniard",
-      "Poochyena",
-      "Duosion",
-      "Reuniclus"
+      "Liepard"
     ],
     "black_only": [
-      "Gothitelle",
-      "Gothorita",
-      "Houndour"
+      "Gothorita"
     ],
     "white_only": [
-      "Duosion",
-      "Poochyena",
-      "Reuniclus"
+      "Duosion"
+    ],
+    "encounter_rates": {
+      "Minccino": 20.0,
+      "Garbodor": 20.0,
+      "Pawniard": 20.0,
+      "Liepard": 10.0,
+      "Gothorita": 30.0,
+      "Duosion": 30.0
+    }
+  },
+  "Challenger's Cave": {
+    "pokemon": [
+      "Boldore",
+      "Woobat",
+      "Graveler",
+      "Lickitung",
+      "Sableye",
+      "Mawile",
+      "Riolu"
+    ],
+    "encounter_rates": {
+      "Boldore": 20.0,
+      "Woobat": 20.0,
+      "Graveler": 20.0,
+      "Lickitung": 15.0,
+      "Sableye": 10.0,
+      "Mawile": 10.0,
+      "Riolu": 5.0
+    },
+    "rates_vary": [
+      "wild"
     ]
   },
   "Route 10": {
     "pokemon": [
-      "Tyrogue",
       "Herdier",
-      "Stoutland",
-      "Audino",
-      "Throh",
-      "Sawk",
-      "Emolga",
-      "Foongus",
-      "Amoonguss",
       "Bouffalant",
-      "Vullaby",
-      "Rufflet"
+      "Foongus"
     ],
     "black_only": [
-      "Vullaby"
-    ],
-    "white_only": [
-      "Rufflet"
-    ]
-  },
-  "Victory Road": {
-    "pokemon": [
-      "Poliwag",
-      "Poliwhirl",
-      "Poliwrath",
-      "Boldore",
-      "Woobat",
-      "Excadrill",
-      "Basculin",
-      "Fraxure",
-      "Mienfoo",
       "Vullaby",
-      "Heatmor",
-      "Durant",
-      "Deino",
-      "Terrakion",
-      "Rufflet"
-    ],
-    "black_only": [
-      "Vullaby"
+      "Sawk"
     ],
     "white_only": [
-      "Rufflet"
-    ]
+      "Rufflet",
+      "Throh"
+    ],
+    "encounter_rates": {
+      "Herdier": 30.0,
+      "Bouffalant": 20.0,
+      "Foongus": 10.0,
+      "Vullaby": 30.0,
+      "Sawk": 10.0,
+      "Rufflet": 30.0,
+      "Throh": 10.0
+    }
   },
   "Route 11": {
     "pokemon": [
       "Golduck",
-      "Goldeen",
-      "Seaking",
       "Gligar",
-      "Shroomish",
-      "Zangoose",
-      "Seviper",
-      "Buizel",
-      "Floatzel",
-      "Gliscor",
-      "Audino",
-      "Basculin",
-      "Emolga",
-      "Karrablast",
       "Amoonguss",
-      "Pawniard",
-      "Bisharp",
-      "Vullaby",
-      "Mandibuzz",
-      "Rufflet",
-      "Paras",
-      "Braviary"
-    ],
-    "black_only": [
-      "Mandibuzz",
-      "Shroomish",
-      "Vullaby"
-    ],
-    "white_only": [
-      "Braviary",
-      "Paras",
-      "Rufflet"
-    ]
-  },
-  "Village Bridge": {
-    "pokemon": [
-      "Golduck",
-      "Lapras",
-      "Carvanha",
-      "Sharpedo",
       "Zangoose",
       "Seviper",
-      "Bibarel",
-      "Audino",
-      "Basculin",
-      "Emolga",
-      "Vullaby",
-      "Mandibuzz",
-      "Rufflet",
-      "Braviary"
+      "Karrablast",
+      "Pawniard"
     ],
     "black_only": [
-      "Mandibuzz",
       "Vullaby"
     ],
     "white_only": [
-      "Braviary",
       "Rufflet"
-    ]
+    ],
+    "encounter_rates": {
+      "Golduck": 20.0,
+      "Gligar": 15.0,
+      "Amoonguss": 10.0,
+      "Zangoose": 10.0,
+      "Seviper": 10.0,
+      "Karrablast": 5.0,
+      "Pawniard": 5.0,
+      "Vullaby": 25.0,
+      "Rufflet": 25.0
+    }
   },
   "Route 12": {
     "pokemon": [
-      "Kakuna",
-      "Beedrill",
-      "Rapidash",
-      "Doduo",
-      "Pinsir",
-      "Sunkern",
-      "Sunflora",
-      "Dunsparce",
-      "Heracross",
       "Combee",
-      "Vespiquen",
-      "Cherrim",
+      "Sunkern",
       "Tranquill",
-      "Unfezant",
-      "Audino",
-      "Emolga",
-      "Metapod",
-      "Butterfree"
+      "Rapidash",
+      "Cherrim",
+      "Heracross",
+      "Pinsir",
+      "Dunsparce"
     ],
     "black_only": [
-      "Beedrill",
       "Kakuna"
     ],
     "white_only": [
-      "Butterfree",
       "Metapod"
-    ]
+    ],
+    "encounter_rates": {
+      "Combee": 20.0,
+      "Sunkern": 20.0,
+      "Tranquill": 15.0,
+      "Rapidash": 10.0,
+      "Cherrim": 10.0,
+      "Heracross": 5.0,
+      "Pinsir": 5.0,
+      "Dunsparce": 5.0,
+      "Kakuna": 10.0,
+      "Metapod": 10.0
+    }
   },
   "Route 13": {
     "pokemon": [
-      "Golbat",
-      "Shellder",
-      "Cloyster",
-      "Krabby",
-      "Kingler",
       "Tangela",
-      "Staryu",
-      "Starmie",
-      "Crobat",
-      "Corsola",
       "Swellow",
-      "Wingull",
-      "Pelipper",
+      "Golbat",
       "Lunatone",
       "Solrock",
-      "Shuppet",
-      "Absol",
-      "Luvdisc",
       "Drifblim",
-      "Tangrowth",
-      "Audino"
-    ]
-  },
-  "Undella Town": {
-    "pokemon": [
-      "Shellder",
-      "Cloyster",
-      "Corsola",
-      "Remoraid",
-      "Octillery",
-      "Mantine",
-      "Wingull",
-      "Pelipper",
-      "Wailmer",
-      "Luvdisc",
-      "Munchlax",
-      "Mantyke"
-    ]
-  },
-  "Undella Bay": {
-    "pokemon": [
-      "Shellder",
-      "Cloyster",
-      "Remoraid",
-      "Octillery",
-      "Mantine",
-      "Wingull",
-      "Pelipper",
-      "Wailmer",
-      "Wailord",
-      "Spheal",
-      "Sealeo",
-      "Walrein",
-      "Luvdisc",
-      "Mantyke"
-    ]
+      "Absol"
+    ],
+    "encounter_rates": {
+      "Tangela": 25.0,
+      "Swellow": 20.0,
+      "Golbat": 15.0,
+      "Lunatone": 10.0,
+      "Solrock": 10.0,
+      "Drifblim": 10.0,
+      "Absol": 10.0
+    }
   },
   "Route 14": {
     "pokemon": [
-      "Jigglypuff",
-      "Wigglytuff",
       "Golduck",
-      "Goldeen",
-      "Seaking",
-      "Yanma",
-      "Shuckle",
-      "Altaria",
+      "Jigglypuff",
       "Tropius",
-      "Buizel",
-      "Floatzel",
-      "Drifblim",
-      "Audino",
-      "Basculin",
-      "Beheeyem",
       "Mienfoo",
-      "Mienshao"
-    ]
+      "Altaria",
+      "Drifblim",
+      "Beheeyem",
+      "Shuckle"
+    ],
+    "encounter_rates": {
+      "Golduck": 20.0,
+      "Jigglypuff": 20.0,
+      "Tropius": 15.0,
+      "Mienfoo": 10.0,
+      "Altaria": 10.0,
+      "Drifblim": 10.0,
+      "Beheeyem": 10.0,
+      "Shuckle": 5.0
+    }
   },
   "Abundant Shrine": {
     "pokemon": [
-      "Vulpix",
-      "Ninetales",
-      "Slowpoke",
-      "Slowbro",
-      "Goldeen",
-      "Seaking",
-      "Noctowl",
-      "Murkrow",
-      "Slowking",
-      "Stantler",
       "Chimecho",
-      "Honchkrow",
-      "Bronzong",
-      "Audino",
-      "Cottonee",
-      "Whimsicott",
-      "Basculin",
-      "Emolga",
-      "Landorus",
-      "Lilligant",
-      "Mismagius",
-      "Petilil",
-      "Misdreavus"
+      "Vulpix",
+      "Noctowl",
+      "Stantler",
+      "Bronzong"
     ],
     "black_only": [
       "Cottonee",
-      "Honchkrow",
-      "Murkrow",
-      "Whimsicott"
+      "Murkrow"
     ],
     "white_only": [
-      "Lilligant",
-      "Misdreavus",
-      "Mismagius",
-      "Petilil"
-    ]
-  },
-  "White Forest": {
-    "pokemon": [
-      "Pidgey",
-      "Nidoran-F",
-      "Nidoran-M",
-      "Oddish",
-      "Abra",
-      "Machop",
-      "Bellsprout",
-      "Magnemite",
-      "Gastly",
-      "Rhyhorn",
-      "Porygon",
-      "Togepi",
-      "Mareep",
-      "Hoppip",
-      "Elekid",
-      "Magby",
-      "Wurmple",
-      "Lotad",
-      "Seedot",
-      "Ralts",
-      "Slakoth",
-      "Whismur",
-      "Azurill",
-      "Aron",
-      "Trapinch",
-      "Bagon",
-      "Starly",
-      "Shinx",
-      "Budew",
-      "Happiny",
-      "Wooper",
-      "Surskit",
-      "Corphish"
+      "Petilil",
+      "Misdreavus"
+    ],
+    "encounter_rates": {
+      "Chimecho": 30.0,
+      "Vulpix": 20.0,
+      "Noctowl": 15.0,
+      "Stantler": 10.0,
+      "Bronzong": 10.0,
+      "Cottonee": 10.0,
+      "Murkrow": 5.0,
+      "Petilil": 10.0,
+      "Misdreavus": 5.0
+    },
+    "static": [
+      "Landorus"
     ]
   },
   "Route 15": {
     "pokemon": [
       "Fearow",
-      "Mankey",
       "Marowak",
-      "Kangaskhan",
       "Gligar",
-      "Pupitar",
-      "Tyranitar",
-      "Gliscor",
-      "Rotom",
-      "Watchog",
-      "Audino",
-      "Throh",
-      "Sawk",
-      "Emolga"
-    ]
-  },
-  "Marvelous Bridge": {
-    "pokemon": [
-      "Magikarp",
-      "Swanna"
-    ]
-  },
-  "Lostlorn Forest": {
-    "pokemon": [
-      "Goldeen",
-      "Seaking",
-      "Pansage",
-      "Pansear",
-      "Panpour",
-      "Tranquill",
-      "Unfezant",
-      "Audino",
-      "Swadloon",
-      "Leavanny",
-      "Venipede",
-      "Cottonee",
-      "Whimsicott",
-      "Basculin",
-      "Zoroark",
-      "Emolga",
-      "Lilligant",
-      "Petilil"
+      "Kangaskhan",
+      "Pupitar"
     ],
     "black_only": [
-      "Cottonee",
-      "Whimsicott"
+      "Sawk"
     ],
     "white_only": [
-      "Lilligant",
-      "Petilil"
-    ]
-  },
-  "Liberty Garden": {
-    "pokemon": [
-      "Victini"
-    ]
+      "Throh"
+    ],
+    "encounter_rates": {
+      "Fearow": 30.0,
+      "Marowak": 20.0,
+      "Gligar": 15.0,
+      "Kangaskhan": 10.0,
+      "Pupitar": 10.0,
+      "Sawk": 15.0,
+      "Throh": 15.0
+    }
   },
   "Route 16": {
     "pokemon": [
-      "Pineco",
-      "Liepard",
-      "Audino",
-      "Trubbish",
       "Minccino",
-      "Cinccino",
-      "Gothita",
-      "Emolga",
-      "Solosis"
+      "Trubbish",
+      "Liepard"
     ],
     "black_only": [
       "Gothita"
     ],
     "white_only": [
       "Solosis"
+    ],
+    "encounter_rates": {
+      "Minccino": 30.0,
+      "Trubbish": 20.0,
+      "Liepard": 20.0,
+      "Gothita": 30.0,
+      "Solosis": 30.0
+    }
+  },
+  "Lostlorn Forest": {
+    "pokemon": [
+      "Swadloon",
+      "Tranquill",
+      "Venipede"
+    ],
+    "black_only": [
+      "Cottonee"
+    ],
+    "white_only": [
+      "Petilil"
+    ],
+    "encounter_rates": {
+      "Swadloon": 35.0,
+      "Tranquill": 15.0,
+      "Venipede": 15.0,
+      "Cottonee": 35.0,
+      "Petilil": 35.0
+    },
+    "static": [
+      "Zoroark"
     ]
+  },
+  "Route 18": {
+    "pokemon": [
+      "Scraggy",
+      "Dwebble",
+      "Watchog"
+    ],
+    "black_only": [
+      "Sawk"
+    ],
+    "white_only": [
+      "Throh"
+    ],
+    "encounter_rates": {
+      "Scraggy": 40.0,
+      "Dwebble": 30.0,
+      "Watchog": 20.0,
+      "Sawk": 10.0,
+      "Throh": 10.0
+    },
+    "static": [
+      "Larvesta"
+    ]
+  },
+  "Nacrene City": {
+    "static": [
+      "Tirtouga",
+      "Archen",
+      "Omanyte",
+      "Kabuto",
+      "Aerodactyl",
+      "Lileep",
+      "Anorith",
+      "Cranidos",
+      "Shieldon"
+    ],
+    "pokemon": []
+  },
+  "Liberty Garden": {
+    "static": [
+      "Victini"
+    ],
+    "pokemon": []
+  },
+  "Castelia City": {
+    "static": [
+      "Zorua"
+    ],
+    "pokemon": []
+  },
+  "Rumination Field": {
+    "static": [
+      "Virizion"
+    ],
+    "pokemon": []
+  },
+  "N's Castle": {
+    "black_only": [
+      "Reshiram"
+    ],
+    "white_only": [
+      "Zekrom"
+    ],
+    "pokemon": []
+  },
+  "Marvelous Bridge": {
+    "static": [
+      "Magikarp"
+    ],
+    "pokemon": []
   }
 }

@@ -29,7 +29,10 @@ from core.game_logic._core import WATER_GATES
 from core.game_logic._core import compute_learnset_projection
 from core.game_logic._core import detect_player_starter
 from core.game_logic._core import format_encounter_context
+from core.game_logic._core import METHOD_ITEMS
 from core.game_logic._core import get_accessible_encounters
+from core.game_logic._core import method_species
+from core.game_logic._core import version_gifts
 from core.game_logic._core import within_reach
 from core.game_logic._core import get_all_routes_up_to
 from core.game_logic._core import get_available_key_items
@@ -73,7 +76,10 @@ __all__ = [
     "compute_learnset_projection",
     "detect_player_starter",
     "format_encounter_context",
+    "METHOD_ITEMS",
     "get_accessible_encounters",
+    "method_species",
+    "version_gifts",
     "within_reach",
     "get_all_routes_up_to",
     "get_available_key_items",

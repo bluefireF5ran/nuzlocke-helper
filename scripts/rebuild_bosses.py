@@ -24,6 +24,7 @@ VARIANTS = {
     "platinum": [f"If player chose {s}" for s in ("Turtwig", "Chimchar", "Piplup")],
     "dp": [f"If player chose {s}" for s in ("Turtwig", "Chimchar", "Piplup")],
     "hgss": [f"If player chose {s}" for s in ("Chikorita", "Cyndaquil", "Totodile")],
+    "bw": [f"If player chose {s}" for s in ("Snivy", "Tepig", "Oshawott")],
 }
 # Several trainers in one fight; Lance and the Kimono Girls' player stand alone in the app
 TOGETHER = {"Maxie & Tabitha", "Mars & Jupiter", "Executive Ariana & Grunt", "Kimono Girls"}
@@ -32,6 +33,7 @@ PARTNERS = {
     "Mars & Jupiter": ("Barry", [f"RIVAL_SPEAR_PILLAR_{s}" for s in ("TURTWIG", "CHIMCHAR", "PIPLUP")]),
     "Executive Ariana & Grunt": ("Lance", ["LANCE 675"]),
 }
+BY_VERSION = {"N": ("black", "white")}  # {boss: the version of each team}
 DP_BARRY = ["CEDRIC 607", "CEDRIC 619", "CEDRIC 620"]  # at the Spear Pillar
 NEW = {"platinum": {"Cyrus - Celestic Town": "Barry - Canalave City"}}  # {boss: the next one}
 ITEM_NAMES = {"fullrestore": "Full Restore", "hyperpotion": "Hyper Potion", "superpotion": "Super Potion",
@@ -60,7 +62,7 @@ def main(root, game):
     src, bosses = load(root, game), read(game, "bosses")
     trainers, base = src.trainers(), src.species()
     species, moves, items = read(game, "species"), read(game, "moves"), read(game, "items")
-    gen4 = game in ("platinum", "hgss", "dp")
+    gen4 = game in ("platinum", "hgss", "dp", "bw")
     names, move_names = {norm(k): k for k in species}, {norm(k): k for k in moves}
     held = {norm(p["item"]): p["item"] for b in bosses.values() for p in b["pokemon"] if p.get("item")}
 
@@ -78,7 +80,8 @@ def main(root, game):
             if game != "crystal":
                 # Bit 0 of a trainer mon's personality is always 0 but for some in HeartGold
                 abilities = species[name]["abilities"]
-                entry["ability"] = abilities[min(mon.get("ability_slot", 0), len(abilities) - 1)]
+                entry["ability"] = next((a for a in abilities if norm(a) == mon.get("ability")), None) \
+                    or abilities[min(mon.get("ability_slot", 0), len(abilities) - 1)]
                 entry["nature"] = mon["nature"]
                 entry["iv"] = mon["iv"]
             if "gender" in mon:
@@ -86,7 +89,9 @@ def main(root, game):
             if mon["item"]:
                 entry["item"] = known[mon["item"]]["name"] if known else (
                     held.get(mon["item"]) or items_name(items, mon["item"]))
-            if variant is not None:
+            if variant is not None and boss in BY_VERSION:
+                entry["version"] = BY_VERSION[boss][variant]
+            elif variant is not None:
                 entry["notes"] = VARIANTS[game][variant]
             team.append(entry)
         data["pokemon"] = team
@@ -103,6 +108,8 @@ def main(root, game):
             data["doubles"] = first["double"] or together and len(ids) == 2
         return data
 
+    if game == "bw":  # in the order of the story
+        bosses = {boss: bosses.get(boss, {}) for boss in BOSSES[game]}
     for boss, after in NEW.get(game, {}).items():
         if boss not in bosses:
             rows = list(bosses.items())

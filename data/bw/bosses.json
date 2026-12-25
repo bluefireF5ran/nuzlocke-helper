@@ -12,6 +12,9 @@
           "Tail Whip"
         ],
         "ability": "Torrent",
+        "nature": "Lax",
+        "iv": 0,
+        "gender": "M",
         "notes": "If player chose Snivy"
       },
       {
@@ -25,6 +28,9 @@
           "Leer"
         ],
         "ability": "Overgrow",
+        "nature": "Bold",
+        "iv": 0,
+        "gender": "M",
         "notes": "If player chose Tepig"
       },
       {
@@ -38,13 +44,35 @@
           "Tail Whip"
         ],
         "ability": "Blaze",
+        "nature": "Naughty",
+        "iv": 0,
+        "gender": "M",
         "notes": "If player chose Oshawott"
       }
     ],
-    "level_cap": 5
+    "level_cap": 5,
+    "trainer_items": [],
+    "ai_flags": 16,
+    "doubles": false
   },
   "Cheren - Nuvema Town": {
     "pokemon": [
+      {
+        "name": "Tepig",
+        "level": 5,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Tackle",
+          "Tail Whip"
+        ],
+        "ability": "Blaze",
+        "nature": "Impish",
+        "iv": 0,
+        "gender": "M",
+        "notes": "If player chose Snivy"
+      },
       {
         "name": "Oshawott",
         "level": 5,
@@ -56,6 +84,9 @@
           "Tail Whip"
         ],
         "ability": "Torrent",
+        "nature": "Quiet",
+        "iv": 0,
+        "gender": "M",
         "notes": "If player chose Tepig"
       },
       {
@@ -69,23 +100,16 @@
           "Leer"
         ],
         "ability": "Overgrow",
+        "nature": "Serious",
+        "iv": 0,
+        "gender": "M",
         "notes": "If player chose Oshawott"
-      },
-      {
-        "name": "Tepig",
-        "level": 5,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Tackle",
-          "Tail Whip"
-        ],
-        "ability": "Blaze",
-        "notes": "If player chose Snivy"
       }
     ],
-    "level_cap": 5
+    "level_cap": 5,
+    "trainer_items": [],
+    "ai_flags": 16,
+    "doubles": false
   },
   "N - Accumula Town": {
     "pokemon": [
@@ -99,10 +123,16 @@
           "Scratch",
           "Growl"
         ],
-        "ability": "Unburden"
+        "ability": "Unburden",
+        "nature": "Timid",
+        "iv": 50,
+        "gender": "M"
       }
     ],
-    "level_cap": 7
+    "level_cap": 7,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Bianca - Route 2": {
     "pokemon": [
@@ -117,56 +147,13 @@
           "Tackle",
           "Odor Sleuth"
         ],
-        "ability": "Vital Spirit"
-      },
-      {
-        "name": "Oshawott",
-        "level": 7,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Tackle",
-          "Tail Whip",
-          "Water Gun"
-        ],
-        "ability": "Torrent",
+        "ability": "Vital Spirit",
+        "nature": "Gentle",
+        "iv": 30,
+        "gender": "F",
         "notes": "If player chose Snivy"
       },
       {
-        "name": "Snivy",
-        "level": 7,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Tackle",
-          "Leer",
-          "Vine Whip"
-        ],
-        "ability": "Overgrow",
-        "notes": "If player chose Tepig"
-      },
-      {
-        "name": "Tepig",
-        "level": 7,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Tackle",
-          "Tail Whip",
-          "Ember"
-        ],
-        "ability": "Blaze",
-        "notes": "If player chose Oshawott"
-      }
-    ],
-    "level_cap": 7
-  },
-  "Cheren - Tranier's School": {
-    "pokemon": [
-      {
         "name": "Oshawott",
         "level": 7,
         "types": [
@@ -178,7 +165,26 @@
           "Water Gun"
         ],
         "ability": "Torrent",
-        "item": "Oran Berry",
+        "nature": "Sassy",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Lillipup",
+        "level": 6,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Leer",
+          "Tackle",
+          "Odor Sleuth"
+        ],
+        "ability": "Vital Spirit",
+        "nature": "Lonely",
+        "iv": 30,
+        "gender": "F",
         "notes": "If player chose Tepig"
       },
       {
@@ -193,7 +199,26 @@
           "Vine Whip"
         ],
         "ability": "Overgrow",
-        "item": "Oran Berry",
+        "nature": "Bashful",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Lillipup",
+        "level": 6,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Leer",
+          "Tackle",
+          "Odor Sleuth"
+        ],
+        "ability": "Vital Spirit",
+        "nature": "Relaxed",
+        "iv": 30,
+        "gender": "F",
         "notes": "If player chose Oshawott"
       },
       {
@@ -208,6 +233,36 @@
           "Ember"
         ],
         "ability": "Blaze",
+        "nature": "Quiet",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
+      }
+    ],
+    "level_cap": 7,
+    "trainer_items": [
+      "Potion"
+    ],
+    "ai_flags": 1,
+    "doubles": false
+  },
+  "Cheren - Striaton City": {
+    "pokemon": [
+      {
+        "name": "Tepig",
+        "level": 8,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Tackle",
+          "Tail Whip",
+          "Ember"
+        ],
+        "ability": "Blaze",
+        "nature": "Sassy",
+        "iv": 30,
+        "gender": "M",
         "item": "Oran Berry",
         "notes": "If player chose Snivy"
       },
@@ -222,9 +277,86 @@
           "Growl",
           "Assist"
         ],
-        "ability": "Limber"
+        "ability": "Unburden",
+        "nature": "Modest",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Oshawott",
+        "level": 8,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Tackle",
+          "Tail Whip",
+          "Water Gun"
+        ],
+        "ability": "Torrent",
+        "nature": "Docile",
+        "iv": 30,
+        "gender": "M",
+        "item": "Oran Berry",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Purrloin",
+        "level": 8,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Scratch",
+          "Growl",
+          "Assist"
+        ],
+        "ability": "Unburden",
+        "nature": "Careful",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Snivy",
+        "level": 8,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Tackle",
+          "Leer",
+          "Vine Whip"
+        ],
+        "ability": "Overgrow",
+        "nature": "Modest",
+        "iv": 30,
+        "gender": "M",
+        "item": "Oran Berry",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Purrloin",
+        "level": 8,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Scratch",
+          "Growl",
+          "Assist"
+        ],
+        "ability": "Unburden",
+        "nature": "Rash",
+        "iv": 30,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
       }
     ],
+    "trainer_items": [],
+    "ai_flags": 3,
+    "doubles": false,
     "level_cap": 8
   },
   "Chili, Cress or Cilan": {
@@ -239,7 +371,11 @@
           "Bite",
           "Work Up"
         ],
-        "ability": "Pickup"
+        "ability": "Pickup",
+        "nature": "Careful",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Pansear",
@@ -252,7 +388,26 @@
           "Work Up"
         ],
         "ability": "Gluttony",
+        "nature": "Naive",
+        "iv": 100,
+        "gender": "M",
         "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Lillipup",
+        "level": 12,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Bite",
+          "Work Up"
+        ],
+        "ability": "Pickup",
+        "nature": "Lax",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Tepig"
       },
       {
         "name": "Panpour",
@@ -265,7 +420,26 @@
           "Work Up"
         ],
         "ability": "Gluttony",
+        "nature": "Adamant",
+        "iv": 100,
+        "gender": "M",
         "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Lillipup",
+        "level": 12,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Bite",
+          "Work Up"
+        ],
+        "ability": "Pickup",
+        "nature": "Impish",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
       },
       {
         "name": "Pansage",
@@ -278,45 +452,21 @@
           "Work Up"
         ],
         "ability": "Gluttony",
+        "nature": "Hasty",
+        "iv": 100,
+        "gender": "M",
         "notes": "If player chose Oshawott"
       }
     ],
-    "level_cap": 14
+    "level_cap": 14,
+    "trainer_items": [
+      "Potion"
+    ],
+    "ai_flags": 5,
+    "doubles": false
   },
-  "Cheren - Preschool": {
+  "Cheren - Route 3": {
     "pokemon": [
-      {
-        "name": "Oshawott",
-        "level": 14,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Tackle",
-          "Tail Whip",
-          "Water Gun",
-          "Water Sport"
-        ],
-        "ability": "Torrent",
-        "item": "Oran Berry",
-        "notes": "If player chose Tepig"
-      },
-      {
-        "name": "Snivy",
-        "level": 14,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Tackle",
-          "Leer",
-          "Vine Whip",
-          "Wrap"
-        ],
-        "ability": "Overgrow",
-        "item": "Oran Berry",
-        "notes": "If player chose Oshawott"
-      },
       {
         "name": "Tepig",
         "level": 14,
@@ -324,12 +474,15 @@
           "Fire"
         ],
         "moves": [
-          "Tackle",
           "Tail Whip",
           "Ember",
+          "Odor Sleuth",
           "Defense Curl"
         ],
         "ability": "Blaze",
+        "nature": "Adamant",
+        "iv": 50,
+        "gender": "M",
         "item": "Oran Berry",
         "notes": "If player chose Snivy"
       },
@@ -340,14 +493,95 @@
           "Dark"
         ],
         "moves": [
-          "Fury Swipes",
           "Growl",
           "Assist",
-          "Sand Attack"
+          "Sand Attack",
+          "Fury Swipes"
         ],
-        "ability": "Limber"
+        "ability": "Unburden",
+        "nature": "Adamant",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Oshawott",
+        "level": 14,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Tail Whip",
+          "Water Gun",
+          "Water Sport",
+          "Focus Energy"
+        ],
+        "ability": "Torrent",
+        "nature": "Serious",
+        "iv": 50,
+        "gender": "M",
+        "item": "Oran Berry",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Purrloin",
+        "level": 12,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Growl",
+          "Assist",
+          "Sand Attack",
+          "Fury Swipes"
+        ],
+        "ability": "Unburden",
+        "nature": "Quirky",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Snivy",
+        "level": 14,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Leer",
+          "Vine Whip",
+          "Wrap",
+          "Growth"
+        ],
+        "ability": "Overgrow",
+        "nature": "Relaxed",
+        "iv": 50,
+        "gender": "M",
+        "item": "Oran Berry",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Purrloin",
+        "level": 12,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Growl",
+          "Assist",
+          "Sand Attack",
+          "Fury Swipes"
+        ],
+        "ability": "Unburden",
+        "nature": "Gentle",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
       }
     ],
+    "trainer_items": [],
+    "ai_flags": 131,
+    "doubles": false,
     "level_cap": 14
   },
   "N - Nacrene City": {
@@ -361,25 +595,14 @@
         ],
         "moves": [
           "Gust",
-          "Quick Attack",
+          "Growl",
           "Leer",
-          "Growl"
+          "Quick Attack"
         ],
-        "ability": "Super Luck"
-      },
-      {
-        "name": "Timburr",
-        "level": 13,
-        "types": [
-          "Fighting"
-        ],
-        "moves": [
-          "Low Kick",
-          "Focus Energy",
-          "Bide",
-          "Leer"
-        ],
-        "ability": "Guts"
+        "ability": "Super Luck",
+        "nature": "Sassy",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Tympole",
@@ -388,15 +611,38 @@
           "Water"
         ],
         "moves": [
-          "Bubble Beam",
-          "Supersonic",
           "Growl",
-          "Round"
+          "Supersonic",
+          "Round",
+          "Bubble Beam"
         ],
-        "ability": "Swift Swim"
+        "ability": "Hydration",
+        "nature": "Modest",
+        "iv": 100,
+        "gender": "M"
+      },
+      {
+        "name": "Timburr",
+        "level": 13,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Leer",
+          "Focus Energy",
+          "Bide",
+          "Low Kick"
+        ],
+        "ability": "Guts",
+        "nature": "Rash",
+        "iv": 100,
+        "gender": "M"
       }
     ],
-    "level_cap": 13
+    "level_cap": 13,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Lenora": {
     "pokemon": [
@@ -412,7 +658,10 @@
           "Retaliate",
           "Leer"
         ],
-        "ability": "Intimidate"
+        "ability": "Intimidate",
+        "nature": "Adamant",
+        "iv": 50,
+        "gender": "F"
       },
       {
         "name": "Watchog",
@@ -426,10 +675,18 @@
           "Retaliate",
           "Hypnosis"
         ],
-        "ability": "Illuminate"
+        "ability": "Illuminate",
+        "nature": "Modest",
+        "iv": 100,
+        "gender": "F"
       }
     ],
-    "level_cap": 20
+    "level_cap": 20,
+    "trainer_items": [
+      "Super Potion"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Burgh": {
     "pokemon": [
@@ -443,10 +700,13 @@
         "moves": [
           "Poison Tail",
           "Struggle Bug",
-          "Screech",
-          "Pursuit"
+          "Pursuit",
+          "Screech"
         ],
-        "ability": "Swarm"
+        "ability": "Swarm",
+        "nature": "Quiet",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Dwebble",
@@ -458,10 +718,13 @@
         "moves": [
           "Smack Down",
           "Struggle Bug",
-          "Sand Attack",
-          "Feint Attack"
+          "Feint Attack",
+          "Sand Attack"
         ],
-        "ability": "Shell Armor"
+        "ability": "Shell Armor",
+        "nature": "Calm",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Leavanny",
@@ -472,14 +735,23 @@
         ],
         "moves": [
           "Razor Leaf",
-          "Protect",
+          "Struggle Bug",
           "String Shot",
-          "Struggle Bug"
+          "Protect"
         ],
-        "ability": "Swarm"
+        "ability": "Swarm",
+        "nature": "Relaxed",
+        "iv": 150,
+        "gender": "M"
       }
     ],
-    "level_cap": 23
+    "level_cap": 23,
+    "trainer_items": [
+      "Hyper Potion",
+      "Hyper Potion"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Bianca - Castelia City": {
     "pokemon": [
@@ -490,12 +762,16 @@
           "Normal"
         ],
         "moves": [
-          "Bite",
           "Odor Sleuth",
-          "Take Down",
-          "Helping Hand"
+          "Bite",
+          "Helping Hand",
+          "Take Down"
         ],
-        "ability": "Intimidate"
+        "ability": "Intimidate",
+        "nature": "Naive",
+        "iv": 50,
+        "gender": "F",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Pansear",
@@ -510,7 +786,64 @@
           "Yawn"
         ],
         "ability": "Gluttony",
+        "nature": "Quirky",
+        "iv": 50,
+        "gender": "M",
         "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Munna",
+        "level": 18,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Yawn",
+          "Psybeam",
+          "Imprison",
+          "Moonlight"
+        ],
+        "ability": "Forewarn",
+        "nature": "Sassy",
+        "iv": 50,
+        "gender": "F",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Dewott",
+        "level": 20,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Water Sport",
+          "Focus Energy",
+          "Razor Shell",
+          "Fury Cutter"
+        ],
+        "ability": "Torrent",
+        "nature": "Sassy",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Herdier",
+        "level": 18,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Odor Sleuth",
+          "Bite",
+          "Helping Hand",
+          "Take Down"
+        ],
+        "ability": "Intimidate",
+        "nature": "Calm",
+        "iv": 50,
+        "gender": "F",
+        "notes": "If player chose Tepig"
       },
       {
         "name": "Panpour",
@@ -521,41 +854,32 @@
         "moves": [
           "Lick",
           "Water Gun",
-          "Water Sport",
-          "Fury Swipes"
+          "Fury Swipes",
+          "Water Sport"
         ],
         "ability": "Gluttony",
+        "nature": "Mild",
+        "iv": 50,
+        "gender": "M",
         "notes": "If player chose Tepig"
       },
       {
-        "name": "Pansage",
+        "name": "Munna",
         "level": 18,
         "types": [
-          "Grass"
+          "Psychic"
         ],
         "moves": [
-          "Lick",
-          "Vine Whip",
-          "Leech Seed",
-          "Fury Swipes"
+          "Yawn",
+          "Psybeam",
+          "Imprison",
+          "Moonlight"
         ],
-        "ability": "Gluttony",
-        "notes": "If player chose Oshawott"
-      },
-      {
-        "name": "Dewott",
-        "level": 20,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Water Sport",
-          "Razor Shell",
-          "Focus Energy",
-          "Fury Cutter"
-        ],
-        "ability": "Torrent",
-        "notes": "If player chose Snivy"
+        "ability": "Forewarn",
+        "nature": "Adamant",
+        "iv": 50,
+        "gender": "F",
+        "notes": "If player chose Tepig"
       },
       {
         "name": "Servine",
@@ -570,7 +894,64 @@
           "Leech Seed"
         ],
         "ability": "Overgrow",
+        "nature": "Bashful",
+        "iv": 50,
+        "gender": "M",
         "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Herdier",
+        "level": 18,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Odor Sleuth",
+          "Bite",
+          "Helping Hand",
+          "Take Down"
+        ],
+        "ability": "Intimidate",
+        "nature": "Lonely",
+        "iv": 50,
+        "gender": "F",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Pansage",
+        "level": 18,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Lick",
+          "Vine Whip",
+          "Fury Swipes",
+          "Leech Seed"
+        ],
+        "ability": "Gluttony",
+        "nature": "Quirky",
+        "iv": 50,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Munna",
+        "level": 18,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Yawn",
+          "Psybeam",
+          "Imprison",
+          "Moonlight"
+        ],
+        "ability": "Forewarn",
+        "nature": "Lax",
+        "iv": 50,
+        "gender": "F",
+        "notes": "If player chose Oshawott"
       },
       {
         "name": "Pignite",
@@ -586,24 +967,19 @@
           "Smog"
         ],
         "ability": "Blaze",
+        "nature": "Mild",
+        "iv": 50,
+        "gender": "M",
         "notes": "If player chose Oshawott"
-      },
-      {
-        "name": "Munna",
-        "level": 18,
-        "types": [
-          "Psychic"
-        ],
-        "moves": [
-          "Yawn",
-          "Moonlight",
-          "Psybeam",
-          "Imprison"
-        ],
-        "ability": "Forewarn"
       }
     ],
-    "level_cap": 20
+    "level_cap": 20,
+    "trainer_items": [
+      "Super Potion",
+      "Super Potion"
+    ],
+    "ai_flags": 3,
+    "doubles": false
   },
   "Cheren - Route 4": {
     "pokemon": [
@@ -615,105 +991,15 @@
           "Flying"
         ],
         "moves": [
-          "Quick Attack",
           "Leer",
+          "Quick Attack",
           "Air Cutter",
           "Roost"
         ],
-        "ability": "Super Luck"
-      },
-      {
-        "name": "Pansage",
-        "level": 20,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Bite",
-          "Fury Swipes",
-          "Vine Whip",
-          "Leech Seed"
-        ],
-        "ability": "Gluttony",
-        "notes": "If player chose Snivy"
-      },
-      {
-        "name": "Pansear",
-        "level": 20,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Bite",
-          "Incinerate",
-          "Yawn",
-          "Fury Swipes"
-        ],
-        "ability": "Gluttony",
-        "notes": "If player chose Tepig"
-      },
-      {
-        "name": "Panpour",
-        "level": 20,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Bite",
-          "Fury Swipes",
-          "Water Gun",
-          "Water Sport"
-        ],
-        "ability": "Gluttony",
-        "notes": "If player chose Oshawott"
-      },
-      {
-        "name": "Dewott",
-        "level": 22,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Fury Cutter",
-          "Focus Energy",
-          "Razor Shell",
-          "Water Sport"
-        ],
-        "ability": "Torrent",
-        "item": "Sitrus Berry",
-        "notes": "If player chose Tepig"
-      },
-      {
-        "name": "Servine",
-        "level": 22,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Leaf Tornado",
-          "Leech Seed",
-          "Growth",
-          "Wrap"
-        ],
-        "ability": "Overgrow",
-        "item": "Sitrus Berry",
-        "notes": "If player chose Oshawott"
-      },
-      {
-        "name": "Pignite",
-        "level": 22,
-        "types": [
-          "Fire",
-          "Fighting"
-        ],
-        "moves": [
-          "Flame Charge",
-          "Defense Curl",
-          "Arm Thrust",
-          "Smog"
-        ],
-        "ability": "Blaze",
-        "item": "Sitrus Berry",
+        "ability": "Super Luck",
+        "nature": "Naughty",
+        "iv": 80,
+        "gender": "M",
         "notes": "If player chose Snivy"
       },
       {
@@ -723,15 +1009,208 @@
           "Dark"
         ],
         "moves": [
-          "Pursuit",
-          "Torment",
           "Sand Attack",
-          "Fury Swipes"
+          "Fury Swipes",
+          "Pursuit",
+          "Torment"
         ],
-        "ability": "Unburden"
+        "ability": "Unburden",
+        "nature": "Naughty",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Pansage",
+        "level": 20,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Vine Whip",
+          "Fury Swipes",
+          "Leech Seed",
+          "Bite"
+        ],
+        "ability": "Gluttony",
+        "nature": "Serious",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Pignite",
+        "level": 22,
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "moves": [
+          "Defense Curl",
+          "Flame Charge",
+          "Arm Thrust",
+          "Smog"
+        ],
+        "ability": "Blaze",
+        "nature": "Mild",
+        "iv": 80,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Pidove",
+        "level": 20,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Leer",
+          "Quick Attack",
+          "Air Cutter",
+          "Roost"
+        ],
+        "ability": "Super Luck",
+        "nature": "Hardy",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Liepard",
+        "level": 20,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Sand Attack",
+          "Fury Swipes",
+          "Pursuit",
+          "Torment"
+        ],
+        "ability": "Unburden",
+        "nature": "Serious",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Pansear",
+        "level": 20,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Incinerate",
+          "Fury Swipes",
+          "Yawn",
+          "Bite"
+        ],
+        "ability": "Gluttony",
+        "nature": "Jolly",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Dewott",
+        "level": 22,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Water Sport",
+          "Focus Energy",
+          "Razor Shell",
+          "Fury Cutter"
+        ],
+        "ability": "Torrent",
+        "nature": "Quirky",
+        "iv": 80,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Pidove",
+        "level": 20,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Leer",
+          "Quick Attack",
+          "Air Cutter",
+          "Roost"
+        ],
+        "ability": "Super Luck",
+        "nature": "Impish",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Liepard",
+        "level": 20,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Sand Attack",
+          "Fury Swipes",
+          "Pursuit",
+          "Torment"
+        ],
+        "ability": "Unburden",
+        "nature": "Impish",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Panpour",
+        "level": 20,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Water Gun",
+          "Fury Swipes",
+          "Water Sport",
+          "Bite"
+        ],
+        "ability": "Gluttony",
+        "nature": "Quirky",
+        "iv": 80,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Servine",
+        "level": 22,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Wrap",
+          "Growth",
+          "Leaf Tornado",
+          "Leech Seed"
+        ],
+        "ability": "Overgrow",
+        "nature": "Rash",
+        "iv": 80,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Oshawott"
       }
     ],
-    "level_cap": 22
+    "level_cap": 22,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "N - Nimbasa City": {
     "pokemon": [
@@ -743,12 +1222,32 @@
           "Dark"
         ],
         "moves": [
-          "Assurance",
-          "Embargo",
           "Sand Tomb",
-          "Mud-Slap"
+          "Assurance",
+          "Mud-Slap",
+          "Embargo"
         ],
-        "ability": "Moxie"
+        "ability": "Moxie",
+        "nature": "Docile",
+        "iv": 150,
+        "gender": "M"
+      },
+      {
+        "name": "Darumaka",
+        "level": 22,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Headbutt",
+          "Uproar",
+          "Facade",
+          "Fire Punch"
+        ],
+        "ability": "Hustle",
+        "nature": "Naive",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Scraggy",
@@ -758,26 +1257,15 @@
           "Fighting"
         ],
         "moves": [
+          "Feint Attack",
+          "Headbutt",
           "Swagger",
-          "Headbutt",
-          "Brick Break",
-          "Feint Attack"
+          "Brick Break"
         ],
-        "ability": "Shed Skin"
-      },
-      {
-        "name": "Darumaka",
-        "level": 22,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Fire Punch",
-          "Headbutt",
-          "Facade",
-          "Uproar"
-        ],
-        "ability": "Hustle"
+        "ability": "Shed Skin",
+        "nature": "Lax",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Sigilyph",
@@ -787,15 +1275,21 @@
           "Flying"
         ],
         "moves": [
+          "Tailwind",
           "Whirlwind",
           "Psybeam",
-          "Tailwind",
           "Air Cutter"
         ],
-        "ability": "Magic Guard"
+        "ability": "Magic Guard",
+        "nature": "Gentle",
+        "iv": 150,
+        "gender": "M"
       }
     ],
-    "level_cap": 22
+    "level_cap": 22,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Elesa": {
     "pokemon": [
@@ -807,12 +1301,15 @@
           "Flying"
         ],
         "moves": [
-          "Volt Switch",
-          "Aerial Ace",
           "Pursuit",
-          "Quick Attack"
+          "Quick Attack",
+          "Volt Switch",
+          "Aerial Ace"
         ],
-        "ability": "Static"
+        "ability": "Static",
+        "nature": "Timid",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Emolga",
@@ -822,12 +1319,15 @@
           "Flying"
         ],
         "moves": [
-          "Volt Switch",
-          "Aerial Ace",
           "Pursuit",
-          "Quick Attack"
+          "Quick Attack",
+          "Volt Switch",
+          "Aerial Ace"
         ],
-        "ability": "Static"
+        "ability": "Static",
+        "nature": "Timid",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Zebstrika",
@@ -836,15 +1336,24 @@
           "Electric"
         ],
         "moves": [
-          "Flame Charge",
+          "Quick Attack",
           "Spark",
           "Volt Switch",
-          "Quick Attack"
+          "Flame Charge"
         ],
-        "ability": "Lightning Rod"
+        "ability": "Lightningrod",
+        "nature": "Lonely",
+        "iv": 150,
+        "gender": "M"
       }
     ],
-    "level_cap": 27
+    "level_cap": 27,
+    "trainer_items": [
+      "Hyper Potion",
+      "Hyper Potion"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Cheren - Route 5": {
     "pokemon": [
@@ -855,12 +1364,16 @@
           "Dark"
         ],
         "moves": [
+          "Fury Swipes",
           "Pursuit",
           "Torment",
-          "Fake Out",
-          "Fury Swipes"
+          "Fake Out"
         ],
-        "ability": "Unburden"
+        "ability": "Unburden",
+        "nature": "Bold",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Pansage",
@@ -869,94 +1382,16 @@
           "Grass"
         ],
         "moves": [
-          "Bite",
           "Fury Swipes",
-          "Seed Bomb",
-          "Leech Seed"
-        ],
-        "ability": "Gluttony",
-        "item": "Miracle Seed",
-        "notes": "If player chose Snivy"
-      },
-      {
-        "name": "Pansear",
-        "level": 24,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Bite",
-          "Flame Burst",
-          "Yawn",
-          "Fury Swipes"
-        ],
-        "ability": "Gluttony",
-        "item": "Charcoal",
-        "notes": "If player chose Tepig"
-      },
-      {
-        "name": "Panpour",
-        "level": 24,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Bite",
-          "Fury Swipes",
-          "Scald",
-          "Water Sport"
-        ],
-        "ability": "Gluttony",
-        "item": "Mystic Water",
-        "notes": "If player chose Oshawott"
-      },
-      {
-        "name": "Dewott",
-        "level": 26,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Fury Cutter",
-          "Focus Energy",
-          "Razor Shell",
-          "Water Pulse"
-        ],
-        "ability": "Torrent",
-        "item": "Sitrus Berry",
-        "notes": "If player chose Tepig"
-      },
-      {
-        "name": "Servine",
-        "level": 26,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Leaf Tornado",
           "Leech Seed",
-          "Mega Drain",
-          "Growth"
+          "Bite",
+          "Seed Bomb"
         ],
-        "ability": "Overgrow",
-        "item": "Sitrus Berry",
-        "notes": "If player chose Oshawott"
-      },
-      {
-        "name": "Pignite",
-        "level": 26,
-        "types": [
-          "Fire",
-          "Fighting"
-        ],
-        "moves": [
-          "Flame Charge",
-          "Rollout",
-          "Arm Thrust",
-          "Smog"
-        ],
-        "ability": "Blaze",
-        "item": "Sitrus Berry",
+        "ability": "Gluttony",
+        "nature": "Jolly",
+        "iv": 100,
+        "gender": "M",
+        "item": "Miracle Seed",
         "notes": "If player chose Snivy"
       },
       {
@@ -968,14 +1403,191 @@
         ],
         "moves": [
           "Quick Attack",
-          "Detect",
           "Air Cutter",
-          "Roost"
+          "Roost",
+          "Detect"
         ],
-        "ability": "Super Luck"
+        "ability": "Super Luck",
+        "nature": "Lonely",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Pignite",
+        "level": 26,
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "moves": [
+          "Flame Charge",
+          "Arm Thrust",
+          "Smog",
+          "Rollout"
+        ],
+        "ability": "Blaze",
+        "nature": "Mild",
+        "iv": 100,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Liepard",
+        "level": 24,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Fury Swipes",
+          "Pursuit",
+          "Torment",
+          "Fake Out"
+        ],
+        "ability": "Unburden",
+        "nature": "Jolly",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Pansear",
+        "level": 24,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Fury Swipes",
+          "Yawn",
+          "Bite",
+          "Flame Burst"
+        ],
+        "ability": "Gluttony",
+        "nature": "Jolly",
+        "iv": 100,
+        "gender": "M",
+        "item": "Charcoal",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Tranquill",
+        "level": 24,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Quick Attack",
+          "Air Cutter",
+          "Roost",
+          "Detect"
+        ],
+        "ability": "Super Luck",
+        "nature": "Lax",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Dewott",
+        "level": 26,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Focus Energy",
+          "Razor Shell",
+          "Fury Cutter",
+          "Water Pulse"
+        ],
+        "ability": "Torrent",
+        "nature": "Hardy",
+        "iv": 100,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Liepard",
+        "level": 24,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Fury Swipes",
+          "Pursuit",
+          "Torment",
+          "Fake Out"
+        ],
+        "ability": "Unburden",
+        "nature": "Lax",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Panpour",
+        "level": 24,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Fury Swipes",
+          "Water Sport",
+          "Bite",
+          "Scald"
+        ],
+        "ability": "Gluttony",
+        "nature": "Hardy",
+        "iv": 100,
+        "gender": "M",
+        "item": "Mystic Water",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Tranquill",
+        "level": 24,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Quick Attack",
+          "Air Cutter",
+          "Roost",
+          "Detect"
+        ],
+        "ability": "Super Luck",
+        "nature": "Bold",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Servine",
+        "level": 26,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Growth",
+          "Leaf Tornado",
+          "Leech Seed",
+          "Mega Drain"
+        ],
+        "ability": "Overgrow",
+        "nature": "Lax",
+        "iv": 100,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Oshawott"
       }
     ],
-    "level_cap": 26
+    "level_cap": 26,
+    "trainer_items": [],
+    "ai_flags": 135,
+    "doubles": false
   },
   "Clay": {
     "pokemon": [
@@ -987,12 +1599,15 @@
           "Dark"
         ],
         "moves": [
-          "Swagger",
           "Crunch",
+          "Swagger",
           "Bulldoze",
           "Torment"
         ],
-        "ability": "Moxie"
+        "ability": "Moxie",
+        "nature": "Bold",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Palpitoad",
@@ -1002,12 +1617,15 @@
           "Ground"
         ],
         "moves": [
+          "Muddy Water",
           "Aqua Ring",
           "Bulldoze",
-          "Muddy Water",
           "Bubble Beam"
         ],
-        "ability": "Swift Swim"
+        "ability": "Hydration",
+        "nature": "Careful",
+        "iv": 100,
+        "gender": "M"
       },
       {
         "name": "Excadrill",
@@ -1017,15 +1635,24 @@
           "Steel"
         ],
         "moves": [
-          "Hone Claws",
           "Slash",
           "Rock Slide",
-          "Bulldoze"
+          "Bulldoze",
+          "Hone Claws"
         ],
-        "ability": "Sand Rush"
+        "ability": "Sand Force",
+        "nature": "Hardy",
+        "iv": 150,
+        "gender": "M"
       }
     ],
-    "level_cap": 31
+    "level_cap": 31,
+    "trainer_items": [
+      "Hyper Potion",
+      "Hyper Potion"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Bianca - Driftveil City": {
     "pokemon": [
@@ -1036,12 +1663,16 @@
           "Normal"
         ],
         "moves": [
-          "Crunch",
-          "Odor Sleuth",
+          "Helping Hand",
           "Take Down",
-          "Work Up"
+          "Work Up",
+          "Crunch"
         ],
-        "ability": "Intimidate"
+        "ability": "Intimidate",
+        "nature": "Relaxed",
+        "iv": 100,
+        "gender": "F",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Pansear",
@@ -1050,43 +1681,34 @@
           "Fire"
         ],
         "moves": [
-          "Amnesia",
-          "Flame Burst",
+          "Yawn",
           "Bite",
-          "Yawn"
+          "Flame Burst",
+          "Amnesia"
         ],
         "ability": "Gluttony",
+        "nature": "Quiet",
+        "iv": 100,
+        "gender": "M",
         "notes": "If player chose Snivy"
       },
       {
-        "name": "Panpour",
+        "name": "Musharna",
         "level": 26,
         "types": [
-          "Water"
+          "Psychic"
         ],
         "moves": [
-          "Bite",
-          "Taunt",
-          "Scald",
-          "Water Sport"
+          "Defense Curl",
+          "Lucky Chant",
+          "Psybeam",
+          "Hypnosis"
         ],
-        "ability": "Gluttony",
-        "notes": "If player chose Tepig"
-      },
-      {
-        "name": "Pansage",
-        "level": 26,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Bite",
-          "Torment",
-          "Leech Seed",
-          "Seed Bomb"
-        ],
-        "ability": "Gluttony",
-        "notes": "If player chose Oshawott"
+        "ability": "Forewarn",
+        "nature": "Gentle",
+        "iv": 100,
+        "gender": "F",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Dewott",
@@ -1095,13 +1717,70 @@
           "Water"
         ],
         "moves": [
-          "Water Pulse",
           "Razor Shell",
-          "Revenge",
-          "Fury Cutter"
+          "Fury Cutter",
+          "Water Pulse",
+          "Revenge"
         ],
         "ability": "Torrent",
+        "nature": "Modest",
+        "iv": 100,
+        "gender": "M",
         "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Herdier",
+        "level": 26,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Helping Hand",
+          "Take Down",
+          "Work Up",
+          "Crunch"
+        ],
+        "ability": "Intimidate",
+        "nature": "Jolly",
+        "iv": 100,
+        "gender": "F",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Panpour",
+        "level": 26,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Water Sport",
+          "Bite",
+          "Scald",
+          "Taunt"
+        ],
+        "ability": "Gluttony",
+        "nature": "Timid",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Musharna",
+        "level": 26,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Defense Curl",
+          "Lucky Chant",
+          "Psybeam",
+          "Hypnosis"
+        ],
+        "ability": "Forewarn",
+        "nature": "Brave",
+        "iv": 100,
+        "gender": "F",
+        "notes": "If player chose Tepig"
       },
       {
         "name": "Servine",
@@ -1110,13 +1789,70 @@
           "Grass"
         ],
         "moves": [
-          "Slam",
-          "Mega Drain",
           "Leaf Tornado",
-          "Leech Seed"
+          "Leech Seed",
+          "Mega Drain",
+          "Slam"
         ],
         "ability": "Overgrow",
+        "nature": "Hasty",
+        "iv": 100,
+        "gender": "M",
         "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Herdier",
+        "level": 26,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Helping Hand",
+          "Take Down",
+          "Work Up",
+          "Crunch"
+        ],
+        "ability": "Intimidate",
+        "nature": "Rash",
+        "iv": 100,
+        "gender": "F",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Pansage",
+        "level": 26,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Leech Seed",
+          "Bite",
+          "Seed Bomb",
+          "Torment"
+        ],
+        "ability": "Gluttony",
+        "nature": "Quiet",
+        "iv": 100,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Musharna",
+        "level": 26,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Defense Curl",
+          "Lucky Chant",
+          "Psybeam",
+          "Hypnosis"
+        ],
+        "ability": "Forewarn",
+        "nature": "Impish",
+        "iv": 100,
+        "gender": "F",
+        "notes": "If player chose Oshawott"
       },
       {
         "name": "Pignite",
@@ -1132,24 +1868,19 @@
           "Take Down"
         ],
         "ability": "Blaze",
+        "nature": "Lax",
+        "iv": 100,
+        "gender": "M",
         "notes": "If player chose Oshawott"
-      },
-      {
-        "name": "Munna",
-        "level": 26,
-        "types": [
-          "Psychic"
-        ],
-        "moves": [
-          "Defense Curl",
-          "Lucky Chant",
-          "Psybeam",
-          "Hypnosis"
-        ],
-        "ability": "Forewarn"
       }
     ],
-    "level_cap": 28
+    "level_cap": 28,
+    "trainer_items": [
+      "Hyper Potion",
+      "Hyper Potion"
+    ],
+    "ai_flags": 3,
+    "doubles": false
   },
   "N - Chargestone Cave": {
     "pokemon": [
@@ -1165,7 +1896,10 @@
           "Smack Down",
           "Power Gem"
         ],
-        "ability": "Sturdy"
+        "ability": "Sturdy",
+        "nature": "Naive",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Ferroseed",
@@ -1175,12 +1909,15 @@
           "Steel"
         ],
         "moves": [
-          "Pin Missile",
           "Metal Claw",
+          "Pin Missile",
           "Gyro Ball",
           "Iron Defense"
         ],
-        "ability": "Iron Barbs"
+        "ability": "Iron Barbs",
+        "nature": "Bashful",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Joltik",
@@ -1195,7 +1932,10 @@
           "Gastro Acid",
           "Slash"
         ],
-        "ability": "Unnerve"
+        "ability": "Unnerve",
+        "nature": "Docile",
+        "iv": 200,
+        "gender": "M"
       },
       {
         "name": "Klink",
@@ -1204,15 +1944,21 @@
           "Steel"
         ],
         "moves": [
+          "Thunder Shock",
           "Gear Grind",
           "Bind",
-          "Thunder Shock",
           "Charge Beam"
         ],
-        "ability": "Plus"
+        "ability": "Plus",
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "N"
       }
     ],
-    "level_cap": 28
+    "level_cap": 28,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Skyla": {
     "pokemon": [
@@ -1224,12 +1970,15 @@
           "Flying"
         ],
         "moves": [
-          "Amnesia",
           "Heart Stamp",
+          "Amnesia",
           "Acrobatics",
           "Assurance"
         ],
-        "ability": "Unaware"
+        "ability": "Klutz",
+        "nature": "Adamant",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Unfezant",
@@ -1240,11 +1989,14 @@
         ],
         "moves": [
           "Quick Attack",
-          "Razor Wind",
           "Air Slash",
-          "Leer"
+          "Leer",
+          "Razor Wind"
         ],
-        "ability": "Big Pecks"
+        "ability": "Big Pecks",
+        "nature": "Lax",
+        "iv": 100,
+        "gender": "F"
       },
       {
         "name": "Swanna",
@@ -1259,12 +2011,21 @@
           "Air Slash",
           "Bubble Beam"
         ],
-        "ability": "Keen Eye"
+        "ability": "Big Pecks",
+        "nature": "Careful",
+        "iv": 150,
+        "gender": "F"
       }
     ],
-    "level_cap": 35
+    "level_cap": 35,
+    "trainer_items": [
+      "Hyper Potion",
+      "Hyper Potion"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
-  "Cheren - Route 7": {
+  "Cheren - Twist Mountain": {
     "pokemon": [
       {
         "name": "Unfezant",
@@ -1276,11 +2037,15 @@
         "moves": [
           "Roost",
           "Detect",
-          "Air Slash",
-          "Taunt"
+          "Taunt",
+          "Air Slash"
         ],
         "ability": "Super Luck",
-        "item": "Scope Lens"
+        "nature": "Modest",
+        "iv": 200,
+        "gender": "M",
+        "item": "Scope Lens",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Liepard",
@@ -1295,7 +2060,11 @@
           "Assurance"
         ],
         "ability": "Unburden",
-        "item": "Sitrus Berry"
+        "nature": "Sassy",
+        "iv": 200,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Simisage",
@@ -1310,72 +2079,11 @@
           "Seed Bomb"
         ],
         "ability": "Gluttony",
+        "nature": "Lonely",
+        "iv": 200,
+        "gender": "M",
         "item": "Miracle Seed",
         "notes": "If player chose Snivy"
-      },
-      {
-        "name": "Simisear",
-        "level": 33,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Leer",
-          "Lick",
-          "Fury Swipes",
-          "Flame Burst"
-        ],
-        "ability": "Gluttony",
-        "item": "Charcoal",
-        "notes": "If player chose Tepig"
-      },
-      {
-        "name": "Simipour",
-        "level": 33,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Leer",
-          "Lick",
-          "Fury Swipes",
-          "Scald"
-        ],
-        "ability": "Gluttony",
-        "item": "Mystic Water",
-        "notes": "If player chose Oshawott"
-      },
-      {
-        "name": "Dewott",
-        "level": 35,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Fury Cutter",
-          "Water Pulse",
-          "Revenge",
-          "Aqua Jet"
-        ],
-        "ability": "Torrent",
-        "item": "Leftovers",
-        "notes": "If player chose Tepig"
-      },
-      {
-        "name": "Servine",
-        "level": 35,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Leech Seed",
-          "Mega Drain",
-          "Slam",
-          "Leaf Blade"
-        ],
-        "ability": "Overgrow",
-        "item": "Leftovers",
-        "notes": "If player chose Oshawott"
       },
       {
         "name": "Pignite",
@@ -1391,10 +2099,170 @@
           "Heat Crash"
         ],
         "ability": "Blaze",
+        "nature": "Lax",
+        "iv": 200,
+        "gender": "M",
         "item": "Leftovers",
         "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Unfezant",
+        "level": 33,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Roost",
+          "Detect",
+          "Taunt",
+          "Air Slash"
+        ],
+        "ability": "Super Luck",
+        "nature": "Sassy",
+        "iv": 200,
+        "gender": "M",
+        "item": "Scope Lens",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Liepard",
+        "level": 33,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Torment",
+          "Fake Out",
+          "Hone Claws",
+          "Assurance"
+        ],
+        "ability": "Unburden",
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Simisear",
+        "level": 33,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Leer",
+          "Lick",
+          "Fury Swipes",
+          "Flame Burst"
+        ],
+        "ability": "Gluttony",
+        "nature": "Brave",
+        "iv": 200,
+        "gender": "M",
+        "item": "Charcoal",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Dewott",
+        "level": 35,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Fury Cutter",
+          "Water Pulse",
+          "Revenge",
+          "Aqua Jet"
+        ],
+        "ability": "Torrent",
+        "nature": "Docile",
+        "iv": 200,
+        "gender": "M",
+        "item": "Leftovers",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Unfezant",
+        "level": 33,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Roost",
+          "Detect",
+          "Taunt",
+          "Air Slash"
+        ],
+        "ability": "Super Luck",
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "M",
+        "item": "Scope Lens",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Liepard",
+        "level": 33,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Torment",
+          "Fake Out",
+          "Hone Claws",
+          "Assurance"
+        ],
+        "ability": "Unburden",
+        "nature": "Lonely",
+        "iv": 200,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Simipour",
+        "level": 33,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Leer",
+          "Lick",
+          "Fury Swipes",
+          "Scald"
+        ],
+        "ability": "Gluttony",
+        "nature": "Naive",
+        "iv": 200,
+        "gender": "M",
+        "item": "Mystic Water",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Servine",
+        "level": 35,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Leech Seed",
+          "Mega Drain",
+          "Slam",
+          "Leaf Blade"
+        ],
+        "ability": "Overgrow",
+        "nature": "Lonely",
+        "iv": 200,
+        "gender": "M",
+        "item": "Leftovers",
+        "notes": "If player chose Oshawott"
       }
     ],
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false,
     "level_cap": 35
   },
   "Brycen": {
@@ -1406,26 +2274,15 @@
           "Ice"
         ],
         "moves": [
-          "Frost Breath",
+          "Mirror Shot",
           "Acid Armor",
-          "Astonish",
-          "Mirror Shot"
+          "Frost Breath",
+          "Astonish"
         ],
-        "ability": "Ice Body"
-      },
-      {
-        "name": "Beartic",
-        "level": 39,
-        "types": [
-          "Ice"
-        ],
-        "moves": [
-          "Swagger",
-          "Icicle Crash",
-          "Slash",
-          "Brine"
-        ],
-        "ability": "Snow Cloak"
+        "ability": "Ice Body",
+        "nature": "Jolly",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Cryogonal",
@@ -1434,15 +2291,41 @@
           "Ice"
         ],
         "moves": [
-          "Aurora Beam",
           "Reflect",
+          "Aurora Beam",
           "Frost Breath",
           "Rapid Spin"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Impish",
+        "iv": 150,
+        "gender": "N"
+      },
+      {
+        "name": "Beartic",
+        "level": 39,
+        "types": [
+          "Ice"
+        ],
+        "moves": [
+          "Slash",
+          "Brine",
+          "Icicle Crash",
+          "Swagger"
+        ],
+        "ability": "Snow Cloak",
+        "nature": "Calm",
+        "iv": 200,
+        "gender": "M"
       }
     ],
-    "level_cap": 39
+    "level_cap": 39,
+    "trainer_items": [
+      "Hyper Potion",
+      "Hyper Potion"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Bianca - Route 8": {
     "pokemon": [
@@ -1453,12 +2336,16 @@
           "Normal"
         ],
         "moves": [
+          "Work Up",
           "Crunch",
           "Roar",
-          "Retaliate",
-          "Work Up"
+          "Retaliate"
         ],
-        "ability": "Intimidate"
+        "ability": "Intimidate",
+        "nature": "Modest",
+        "iv": 150,
+        "gender": "F",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Simisear",
@@ -1468,12 +2355,69 @@
         ],
         "moves": [
           "Leer",
-          "Fury Swipes",
           "Lick",
+          "Fury Swipes",
           "Flame Burst"
         ],
         "ability": "Gluttony",
+        "nature": "Hasty",
+        "iv": 150,
+        "gender": "M",
         "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Musharna",
+        "level": 38,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Defense Curl",
+          "Lucky Chant",
+          "Psybeam",
+          "Hypnosis"
+        ],
+        "ability": "Forewarn",
+        "nature": "Lax",
+        "iv": 150,
+        "gender": "F",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Samurott",
+        "level": 40,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Revenge",
+          "Aqua Jet",
+          "Slash",
+          "Encore"
+        ],
+        "ability": "Torrent",
+        "nature": "Careful",
+        "iv": 150,
+        "gender": "M",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Stoutland",
+        "level": 38,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Work Up",
+          "Crunch",
+          "Roar",
+          "Retaliate"
+        ],
+        "ability": "Intimidate",
+        "nature": "Relaxed",
+        "iv": 150,
+        "gender": "F",
+        "notes": "If player chose Tepig"
       },
       {
         "name": "Simipour",
@@ -1483,12 +2427,69 @@
         ],
         "moves": [
           "Leer",
-          "Fury Swipes",
           "Lick",
+          "Fury Swipes",
           "Scald"
         ],
         "ability": "Gluttony",
+        "nature": "Adamant",
+        "iv": 150,
+        "gender": "M",
         "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Musharna",
+        "level": 38,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Defense Curl",
+          "Lucky Chant",
+          "Psybeam",
+          "Hypnosis"
+        ],
+        "ability": "Forewarn",
+        "nature": "Modest",
+        "iv": 150,
+        "gender": "F",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Serperior",
+        "level": 40,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Mega Drain",
+          "Slam",
+          "Leaf Blade",
+          "Coil"
+        ],
+        "ability": "Overgrow",
+        "nature": "Rash",
+        "iv": 150,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Stoutland",
+        "level": 38,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Work Up",
+          "Crunch",
+          "Roar",
+          "Retaliate"
+        ],
+        "ability": "Intimidate",
+        "nature": "Jolly",
+        "iv": 150,
+        "gender": "F",
+        "notes": "If player chose Oshawott"
       },
       {
         "name": "Simisage",
@@ -1498,57 +2499,14 @@
         ],
         "moves": [
           "Leer",
-          "Fury Swipes",
           "Lick",
+          "Fury Swipes",
           "Seed Bomb"
         ],
         "ability": "Gluttony",
-        "notes": "If player chose Oshawott"
-      },
-      {
-        "name": "Samurott",
-        "level": 40,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Aqua Jet",
-          "Revenge",
-          "Slash",
-          "Encore"
-        ],
-        "ability": "Torrent",
-        "notes": "If player chose Snivy"
-      },
-      {
-        "name": "Serperior",
-        "level": 40,
-        "types": [
-          "Grass"
-        ],
-        "moves": [
-          "Slam",
-          "Coil",
-          "Mega Drain",
-          "Leaf Blade"
-        ],
-        "ability": "Overgrow",
-        "notes": "If player chose Tepig"
-      },
-      {
-        "name": "Emboar",
-        "level": 40,
-        "types": [
-          "Fire",
-          "Fighting"
-        ],
-        "moves": [
-          "Heat Crash",
-          "Assurance",
-          "Rollout",
-          "Take Down"
-        ],
-        "ability": "Blaze",
+        "nature": "Hasty",
+        "iv": 150,
+        "gender": "M",
         "notes": "If player chose Oshawott"
       },
       {
@@ -1563,12 +2521,41 @@
           "Psybeam",
           "Hypnosis"
         ],
-        "ability": "Forewarn"
+        "ability": "Forewarn",
+        "nature": "Gentle",
+        "iv": 150,
+        "gender": "F",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Emboar",
+        "level": 40,
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "moves": [
+          "Rollout",
+          "Take Down",
+          "Heat Crash",
+          "Assurance"
+        ],
+        "ability": "Blaze",
+        "nature": "Quiet",
+        "iv": 150,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
       }
     ],
-    "level_cap": 40
+    "level_cap": 40,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
-  "Iris": {
+  "Drayden or Iris": {
     "pokemon": [
       {
         "name": "Fraxure",
@@ -1577,12 +2564,15 @@
           "Dragon"
         ],
         "moves": [
-          "Dragon Tail",
           "Dragon Dance",
-          "Assurance",
-          "Dragon Rage"
+          "Dragon Rage",
+          "Dragon Tail",
+          "Assurance"
         ],
-        "ability": "Rivalry"
+        "ability": "Rivalry",
+        "nature": "Adamant",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Druddigon",
@@ -1591,12 +2581,15 @@
           "Dragon"
         ],
         "moves": [
-          "Night Slash",
+          "Chip Away",
           "Revenge",
           "Dragon Tail",
-          "Chip Away"
+          "Night Slash"
         ],
-        "ability": "Rough Skin"
+        "ability": "Rough Skin",
+        "nature": "Impish",
+        "iv": 150,
+        "gender": "M"
       },
       {
         "name": "Haxorus",
@@ -1605,61 +2598,23 @@
           "Dragon"
         ],
         "moves": [
-          "Dragon Tail",
           "Dragon Dance",
           "Slash",
+          "Dragon Tail",
           "Assurance"
         ],
-        "ability": "Mold Breaker"
+        "ability": "Rivalry",
+        "nature": "Gentle",
+        "iv": 200,
+        "gender": "M"
       }
     ],
-    "level_cap": 43
-  },
-  "Drayden": {
-    "pokemon": [
-      {
-        "name": "Fraxure",
-        "level": 41,
-        "types": [
-          "Dragon"
-        ],
-        "moves": [
-          "Dragon Tail",
-          "Dragon Dance",
-          "Assurance",
-          "Dragon Rage"
-        ],
-        "ability": "Rivalry"
-      },
-      {
-        "name": "Druddigon",
-        "level": 41,
-        "types": [
-          "Dragon"
-        ],
-        "moves": [
-          "Night Slash",
-          "Revenge",
-          "Dragon Tail",
-          "Chip Away"
-        ],
-        "ability": "Rough Skin"
-      },
-      {
-        "name": "Haxorus",
-        "level": 43,
-        "types": [
-          "Dragon"
-        ],
-        "moves": [
-          "Dragon Tail",
-          "Dragon Dance",
-          "Slash",
-          "Assurance"
-        ],
-        "ability": "Mold Breaker"
-      }
+    "trainer_items": [
+      "Hyper Potion",
+      "Hyper Potion"
     ],
+    "ai_flags": 7,
+    "doubles": false,
     "level_cap": 43
   },
   "Cheren - Route 10": {
@@ -1672,13 +2627,36 @@
           "Flying"
         ],
         "moves": [
-          "Razor Wind",
           "Detect",
+          "Taunt",
           "Air Slash",
-          "Taunt"
+          "Razor Wind"
         ],
         "ability": "Super Luck",
-        "item": "Scope Lens"
+        "nature": "Adamant",
+        "iv": 250,
+        "gender": "M",
+        "item": "Scope Lens",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Liepard",
+        "level": 43,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Assurance",
+          "Slash",
+          "Taunt",
+          "Night Slash"
+        ],
+        "ability": "Unburden",
+        "nature": "Quirky",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Simisage",
@@ -1688,13 +2666,75 @@
         ],
         "moves": [
           "Leer",
-          "Fury Swipes",
           "Lick",
+          "Fury Swipes",
           "Seed Bomb"
         ],
         "ability": "Gluttony",
+        "nature": "Naughty",
+        "iv": 250,
+        "gender": "M",
         "item": "Miracle Seed",
         "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Emboar",
+        "level": 45,
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "moves": [
+          "Take Down",
+          "Heat Crash",
+          "Assurance",
+          "Flamethrower"
+        ],
+        "ability": "Blaze",
+        "nature": "Impish",
+        "iv": 250,
+        "gender": "M",
+        "item": "Leftovers",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Unfezant",
+        "level": 43,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Detect",
+          "Taunt",
+          "Air Slash",
+          "Razor Wind"
+        ],
+        "ability": "Super Luck",
+        "nature": "Hardy",
+        "iv": 250,
+        "gender": "M",
+        "item": "Scope Lens",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Liepard",
+        "level": 43,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Assurance",
+          "Slash",
+          "Taunt",
+          "Night Slash"
+        ],
+        "ability": "Unburden",
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Tepig"
       },
       {
         "name": "Simisear",
@@ -1704,28 +2744,54 @@
         ],
         "moves": [
           "Leer",
-          "Fury Swipes",
           "Lick",
+          "Fury Swipes",
           "Flame Burst"
         ],
         "ability": "Gluttony",
+        "nature": "Mild",
+        "iv": 250,
+        "gender": "M",
         "item": "Charcoal",
         "notes": "If player chose Tepig"
       },
       {
-        "name": "Simipour",
-        "level": 43,
+        "name": "Samurott",
+        "level": 45,
         "types": [
           "Water"
         ],
         "moves": [
-          "Leer",
-          "Fury Swipes",
-          "Lick",
-          "Scald"
+          "Aqua Jet",
+          "Slash",
+          "Encore",
+          "Aqua Tail"
         ],
-        "ability": "Gluttony",
-        "item": "Mystic Water",
+        "ability": "Torrent",
+        "nature": "Mild",
+        "iv": 250,
+        "gender": "M",
+        "item": "Leftovers",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Unfezant",
+        "level": 43,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Detect",
+          "Taunt",
+          "Air Slash",
+          "Razor Wind"
+        ],
+        "ability": "Super Luck",
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "M",
+        "item": "Scope Lens",
         "notes": "If player chose Oshawott"
       },
       {
@@ -1736,28 +2802,35 @@
         ],
         "moves": [
           "Assurance",
-          "Night Slash",
+          "Slash",
           "Taunt",
-          "Slash"
+          "Night Slash"
         ],
         "ability": "Unburden",
-        "item": "Sitrus Berry"
+        "nature": "Naughty",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Oshawott"
       },
       {
-        "name": "Samurott",
-        "level": 45,
+        "name": "Simipour",
+        "level": 43,
         "types": [
           "Water"
         ],
         "moves": [
-          "Aqua Tail",
-          "Aqua Jet",
-          "Slash",
-          "Encore"
+          "Leer",
+          "Lick",
+          "Fury Swipes",
+          "Scald"
         ],
-        "ability": "Torrent",
-        "item": "Leftovers",
-        "notes": "If player chose Tepig"
+        "ability": "Gluttony",
+        "nature": "Mild",
+        "iv": 250,
+        "gender": "M",
+        "item": "Mystic Water",
+        "notes": "If player chose Oshawott"
       },
       {
         "name": "Serperior",
@@ -1766,499 +2839,348 @@
           "Grass"
         ],
         "moves": [
-          "Giga Drain",
+          "Slam",
           "Leaf Blade",
           "Coil",
-          "Slash"
+          "Giga Drain"
         ],
         "ability": "Overgrow",
+        "nature": "Hasty",
+        "iv": 250,
+        "gender": "M",
         "item": "Leftovers",
         "notes": "If player chose Oshawott"
-      },
-      {
-        "name": "Emboar",
-        "level": 45,
-        "types": [
-          "Fire",
-          "Fighting"
-        ],
-        "moves": [
-          "Flame Charge",
-          "Rollout",
-          "Arm Thrust",
-          "Smog"
-        ],
-        "ability": "Blaze",
-        "item": "Leftovers",
-        "notes": "If player chose Snivy"
       }
     ],
-    "level_cap": 45
+    "level_cap": 45,
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false
   },
-  "Shauntal - Shauntal": {
+  "Shauntal": {
     "pokemon": [
       {
         "name": "Cofagrigus",
-        "level": 71,
+        "level": 48,
         "types": [
           "Ghost"
         ],
         "moves": [
-          "Psychic",
           "Will-O-Wisp",
-          "Shadow Ball",
-          "Energy Ball"
+          "Grass Knot",
+          "Psychic",
+          "Shadow Ball"
         ],
-        "ability": "Mummy"
+        "ability": "Mummy",
+        "nature": "Gentle",
+        "iv": 200,
+        "gender": "F"
       },
       {
         "name": "Jellicent",
-        "level": 71,
+        "level": 48,
         "types": [
           "Water",
           "Ghost"
-        ],
-        "moves": [
-          "Sludge Wave",
-          "Shadow Ball",
-          "Hydro Pump",
-          "Psychic"
-        ],
-        "ability": "Cursed Body"
-      },
-      {
-        "name": "Golurk",
-        "level": 71,
-        "types": [
-          "Ground",
-          "Ghost"
-        ],
-        "moves": [
-          "Hammer Arm",
-          "Earthquake",
-          "Shadow Punch",
-          "Curse"
-        ],
-        "ability": "Iron Fist"
-      },
-      {
-        "name": "Froslass",
-        "level": 71,
-        "types": [
-          "Ice",
-          "Ghost"
-        ],
-        "moves": [
-          "Blizzard",
-          "Ice Shard",
-          "Shadow Ball",
-          "Psychic"
-        ],
-        "ability": "Snow Cloak"
-      },
-      {
-        "name": "Drifblim",
-        "level": 71,
-        "types": [
-          "Ghost",
-          "Flying"
-        ],
-        "moves": [
-          "Thunder",
-          "Shadow Ball",
-          "Acrobatics",
-          "Psychic"
-        ],
-        "ability": "Aftermath"
-      },
-      {
-        "name": "Chandelure",
-        "level": 73,
-        "types": [
-          "Ghost",
-          "Fire"
-        ],
-        "moves": [
-          "Fire Blast",
-          "Psychic",
-          "Shadow Ball",
-          "Payback"
-        ],
-        "ability": "Flame Body"
-      }
-    ],
-    "level_cap": 73
-  },
-  "Grimsley - Grimsley": {
-    "pokemon": [
-      {
-        "name": "Sharpedo",
-        "level": 71,
-        "types": [
-          "Water",
-          "Dark"
-        ],
-        "moves": [
-          "Waterfall",
-          "Night Slash",
-          "Earthquake",
-          "Aqua Jet"
-        ],
-        "ability": "Rough Skin"
-      },
-      {
-        "name": "Scrafty",
-        "level": 71,
-        "types": [
-          "Dark",
-          "Fighting"
-        ],
-        "moves": [
-          "Crunch",
-          "Poison Jab",
-          "Head Smash",
-          "Brick Break"
-        ],
-        "ability": "Moxie"
-      },
-      {
-        "name": "Krookodile",
-        "level": 71,
-        "types": [
-          "Ground",
-          "Dark"
-        ],
-        "moves": [
-          "Outrage",
-          "Earthquake",
-          "Foul Play",
-          "Smack Down"
-        ],
-        "ability": "Intimidate"
-      },
-      {
-        "name": "Liepard",
-        "level": 71,
-        "types": [
-          "Dark"
-        ],
-        "moves": [
-          "Sucker Punch",
-          "Fake Out",
-          "Attract",
-          "Aerial Ace"
-        ],
-        "ability": "Limber"
-      },
-      {
-        "name": "Drapion",
-        "level": 71,
-        "types": [
-          "Poison",
-          "Dark"
-        ],
-        "moves": [
-          "Poison Fang",
-          "Fire Fang",
-          "Thunder Fang",
-          "Crunch"
-        ],
-        "ability": "Battle Armor"
-      },
-      {
-        "name": "Bisharp",
-        "level": 73,
-        "types": [
-          "Dark",
-          "Steel"
-        ],
-        "moves": [
-          "X-Scissor",
-          "Night Slash",
-          "Guillotine",
-          "Aerial Ace"
-        ],
-        "ability": "Defiant"
-      }
-    ],
-    "level_cap": 73
-  },
-  "Caitlin - Caitlin": {
-    "pokemon": [
-      {
-        "name": "Musharna",
-        "level": 71,
-        "types": [
-          "Psychic"
-        ],
-        "moves": [
-          "Psychic",
-          "Reflect",
-          "Hypnosis",
-          "Dream Eater"
-        ],
-        "ability": "Synchronize"
-      },
-      {
-        "name": "Sigilyph",
-        "level": 71,
-        "types": [
-          "Psychic",
-          "Flying"
-        ],
-        "moves": [
-          "Air Slash",
-          "Flash Cannon",
-          "Ice Beam",
-          "Psychic"
-        ],
-        "ability": "Wonder Skin"
-      },
-      {
-        "name": "Reuniclus",
-        "level": 71,
-        "types": [
-          "Psychic"
         ],
         "moves": [
           "Energy Ball",
-          "Thunder",
-          "Focus Blast",
-          "Psychic"
+          "Brine",
+          "Surf",
+          "Shadow Ball"
         ],
-        "ability": "Magic Guard"
+        "ability": "Cursed Body",
+        "nature": "Sassy",
+        "iv": 200,
+        "gender": "F"
       },
       {
-        "name": "Gothitelle",
-        "level": 71,
+        "name": "Golurk",
+        "level": 48,
         "types": [
-          "Psychic"
+          "Ground",
+          "Ghost"
         ],
         "moves": [
-          "Flatter",
-          "Payback",
-          "Thunderbolt",
-          "Psychic"
-        ],
-        "ability": "Frisk"
-      },
-      {
-        "name": "Bronzong",
-        "level": 71,
-        "types": [
-          "Steel",
-          "Psychic"
-        ],
-        "moves": [
-          "Payback",
-          "Charge Beam",
-          "Flash Cannon",
-          "Psychic"
-        ],
-        "ability": "Levitate"
-      },
-      {
-        "name": "Metagross",
-        "level": 73,
-        "types": [
-          "Steel",
-          "Psychic"
-        ],
-        "moves": [
-          "Bullet Punch",
+          "Curse",
           "Earthquake",
-          "Zen Headbutt",
-          "Giga Impact"
+          "Brick Break",
+          "Shadow Punch"
         ],
-        "ability": "Clear Body"
-      }
-    ],
-    "level_cap": 73
-  },
-  "Marshal - Marshal": {
-    "pokemon": [
-      {
-        "name": "Breloom",
-        "level": 71,
-        "types": [
-          "Grass",
-          "Fighting"
-        ],
-        "moves": [
-          "Spore",
-          "Grass Knot",
-          "Sky Uppercut",
-          "Mach Punch"
-        ],
-        "ability": "Effect Spore"
+        "ability": "Iron Fist",
+        "nature": "Serious",
+        "iv": 200,
+        "gender": "N"
       },
       {
-        "name": "Throh",
-        "level": 71,
+        "name": "Chandelure",
+        "level": 50,
         "types": [
-          "Fighting"
-        ],
-        "moves": [
-          "Earthquake",
-          "Superpower",
-          "Retaliate",
-          "Grass Knot"
-        ],
-        "ability": "Guts"
-      },
-      {
-        "name": "Sawk",
-        "level": 71,
-        "types": [
-          "Fighting"
-        ],
-        "moves": [
-          "Close Combat",
-          "Stone Edge",
-          "Poison Jab",
-          "Retaliate"
-        ],
-        "ability": "Sturdy"
-      },
-      {
-        "name": "Toxicroak",
-        "level": 71,
-        "types": [
-          "Poison",
-          "Fighting"
-        ],
-        "moves": [
-          "Earthquake",
-          "Low Sweep",
-          "Toxic",
-          "Venoshock"
-        ],
-        "ability": "Anticipation"
-      },
-      {
-        "name": "Mienshao",
-        "level": 71,
-        "types": [
-          "Fighting"
-        ],
-        "moves": [
-          "U-turn",
-          "High Jump Kick",
-          "Fake Out",
-          "Acrobatics"
-        ],
-        "ability": "Inner Focus"
-      },
-      {
-        "name": "Conkeldurr",
-        "level": 73,
-        "types": [
-          "Fighting"
-        ],
-        "moves": [
-          "Stone Edge",
-          "Hammer Arm",
-          "Payback",
-          "Earthquake"
-        ],
-        "ability": "Sheer Force"
-      }
-    ],
-    "level_cap": 73
-  },
-  "N - N - White": {
-    "pokemon": [
-      {
-        "name": "Reshiram",
-        "level": 52,
-        "types": [
-          "Dragon",
+          "Ghost",
           "Fire"
         ],
         "moves": [
-          "Hyper Beam",
-          "Fusion Flare",
-          "Extrasensory",
-          "Reflect"
+          "Payback",
+          "Fire Blast",
+          "Psychic",
+          "Shadow Ball"
         ],
-        "ability": "Turboblaze"
-      },
+        "ability": "Flame Body",
+        "nature": "Careful",
+        "iv": 250,
+        "gender": "F"
+      }
+    ],
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false,
+    "level_cap": 50
+  },
+  "Grimsley": {
+    "pokemon": [
       {
-        "name": "Klinklang",
-        "level": 50,
+        "name": "Scrafty",
+        "level": 48,
         "types": [
-          "Steel"
+          "Dark",
+          "Fighting"
         ],
         "moves": [
-          "Flash Cannon",
-          "Metal Sound",
-          "Hyper Beam",
-          "Thunderbolt"
+          "Crunch",
+          "Brick Break",
+          "Poison Jab",
+          "Sand Attack"
         ],
-        "ability": "Plus"
+        "ability": "Moxie",
+        "nature": "Bold",
+        "iv": 200,
+        "gender": "M"
       },
       {
-        "name": "Zoroark",
-        "level": 50,
+        "name": "Liepard",
+        "level": 48,
         "types": [
           "Dark"
         ],
         "moves": [
-          "Flamethrower",
-          "Focus Blast",
           "Night Slash",
-          "Retaliate"
+          "Fake Out",
+          "Aerial Ace",
+          "Attract"
         ],
-        "ability": "Illusion"
+        "ability": "Limber",
+        "nature": "Lax",
+        "iv": 200,
+        "gender": "F"
       },
       {
-        "name": "Carracosta",
-        "level": 50,
+        "name": "Krookodile",
+        "level": 48,
         "types": [
-          "Water",
-          "Rock"
+          "Ground",
+          "Dark"
         ],
         "moves": [
-          "Stone Edge",
-          "Aqua Jet",
           "Crunch",
-          "Waterfall"
+          "Dragon Claw",
+          "Earthquake",
+          "Foul Play"
         ],
-        "ability": "Sturdy"
+        "ability": "Intimidate",
+        "nature": "Naive",
+        "iv": 200,
+        "gender": "F"
       },
       {
-        "name": "Archeops",
+        "name": "Bisharp",
         "level": 50,
         "types": [
-          "Rock",
+          "Dark",
+          "Steel"
+        ],
+        "moves": [
+          "Night Slash",
+          "X-Scissor",
+          "Metal Claw",
+          "Aerial Ace"
+        ],
+        "ability": "Defiant",
+        "nature": "Hardy",
+        "iv": 250,
+        "gender": "F"
+      }
+    ],
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false,
+    "level_cap": 50
+  },
+  "Caitlin": {
+    "pokemon": [
+      {
+        "name": "Reuniclus",
+        "level": 48,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Psychic",
+          "Energy Ball",
+          "Focus Blast",
+          "Thunder"
+        ],
+        "ability": "Magic Guard",
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "F"
+      },
+      {
+        "name": "Musharna",
+        "level": 48,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Psychic",
+          "Shadow Ball",
+          "Charge Beam",
+          "Reflect"
+        ],
+        "ability": "Synchronize",
+        "nature": "Calm",
+        "iv": 200,
+        "gender": "F"
+      },
+      {
+        "name": "Sigilyph",
+        "level": 48,
+        "types": [
+          "Psychic",
           "Flying"
         ],
         "moves": [
-          "Stone Edge",
-          "Acrobatics",
-          "Dragon Claw",
-          "Crunch"
+          "Psychic",
+          "Shadow Ball",
+          "Ice Beam",
+          "Air Slash"
         ],
-        "ability": "Defeatist"
+        "ability": "Wonder Skin",
+        "nature": "Rash",
+        "iv": 200,
+        "gender": "F"
       },
       {
-        "name": "Vanilluxe",
+        "name": "Gothitelle",
         "level": 50,
         "types": [
-          "Ice"
+          "Psychic"
         ],
         "moves": [
-          "Blizzard",
-          "Hail",
-          "Flash Cannon",
-          "Frost Breath"
+          "Psychic",
+          "Shadow Ball",
+          "Thunderbolt",
+          "Calm Mind"
         ],
-        "ability": "Ice Body"
+        "ability": "Frisk",
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "F"
       }
     ],
-    "level_cap": 52
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false,
+    "level_cap": 50
   },
-  "N - N - Black": {
+  "Marshal": {
+    "pokemon": [
+      {
+        "name": "Throh",
+        "level": 48,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Storm Throw",
+          "Bulldoze",
+          "Stone Edge",
+          "Payback"
+        ],
+        "ability": "Guts",
+        "nature": "Lax",
+        "iv": 200,
+        "gender": "M"
+      },
+      {
+        "name": "Sawk",
+        "level": 48,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Karate Chop",
+          "Grass Knot",
+          "Stone Edge",
+          "Retaliate"
+        ],
+        "ability": "Sturdy",
+        "nature": "Hasty",
+        "iv": 200,
+        "gender": "M"
+      },
+      {
+        "name": "Conkeldurr",
+        "level": 48,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Hammer Arm",
+          "Grass Knot",
+          "Stone Edge",
+          "Retaliate"
+        ],
+        "ability": "Sheer Force",
+        "nature": "Naughty",
+        "iv": 200,
+        "gender": "M"
+      },
+      {
+        "name": "Mienshao",
+        "level": 50,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Jump Kick",
+          "U-turn",
+          "Rock Slide",
+          "Retaliate"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "M"
+      }
+    ],
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false,
+    "level_cap": 50
+  },
+  "N": {
     "pokemon": [
       {
         "name": "Zekrom",
@@ -2268,40 +3190,16 @@
           "Electric"
         ],
         "moves": [
-          "Fusion Bolt",
           "Zen Headbutt",
           "Giga Impact",
-          "Light Screen"
+          "Light Screen",
+          "Fusion Bolt"
         ],
-        "ability": "Teravolt"
-      },
-      {
-        "name": "Klinklang",
-        "level": 50,
-        "types": [
-          "Steel"
-        ],
-        "moves": [
-          "Flash Cannon",
-          "Metal Sound",
-          "Hyper Beam",
-          "Thunderbolt"
-        ],
-        "ability": "Plus"
-      },
-      {
-        "name": "Zoroark",
-        "level": 50,
-        "types": [
-          "Dark"
-        ],
-        "moves": [
-          "Flamethrower",
-          "Focus Blast",
-          "Night Slash",
-          "Retaliate"
-        ],
-        "ability": "Illusion"
+        "ability": "Teravolt",
+        "nature": "Timid",
+        "iv": 250,
+        "gender": "N",
+        "version": "black"
       },
       {
         "name": "Carracosta",
@@ -2311,12 +3209,34 @@
           "Rock"
         ],
         "moves": [
-          "Stone Edge",
           "Aqua Jet",
-          "Crunch",
-          "Waterfall"
+          "Waterfall",
+          "Stone Edge",
+          "Crunch"
         ],
-        "ability": "Sturdy"
+        "ability": "Sturdy",
+        "nature": "Adamant",
+        "iv": 250,
+        "gender": "M",
+        "version": "black"
+      },
+      {
+        "name": "Vanilluxe",
+        "level": 50,
+        "types": [
+          "Ice"
+        ],
+        "moves": [
+          "Frost Breath",
+          "Blizzard",
+          "Hail",
+          "Flash Cannon"
+        ],
+        "ability": "Ice Body",
+        "nature": "Naive",
+        "iv": 250,
+        "gender": "M",
+        "version": "black"
       },
       {
         "name": "Archeops",
@@ -2326,12 +3246,90 @@
           "Flying"
         ],
         "moves": [
-          "Stone Edge",
-          "Acrobatics",
           "Dragon Claw",
+          "Acrobatics",
+          "Stone Edge",
           "Crunch"
         ],
-        "ability": "Defeatist"
+        "ability": "Defeatist",
+        "nature": "Impish",
+        "iv": 250,
+        "gender": "M",
+        "version": "black"
+      },
+      {
+        "name": "Zoroark",
+        "level": 50,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Night Slash",
+          "Flamethrower",
+          "Focus Blast",
+          "Retaliate"
+        ],
+        "ability": "Illusion",
+        "nature": "Bashful",
+        "iv": 250,
+        "gender": "M",
+        "version": "black"
+      },
+      {
+        "name": "Klinklang",
+        "level": 50,
+        "types": [
+          "Steel"
+        ],
+        "moves": [
+          "Thunderbolt",
+          "Flash Cannon",
+          "Hyper Beam",
+          "Metal Sound"
+        ],
+        "ability": "Minus",
+        "nature": "Rash",
+        "iv": 250,
+        "gender": "N",
+        "version": "black"
+      },
+      {
+        "name": "Reshiram",
+        "level": 52,
+        "types": [
+          "Dragon",
+          "Fire"
+        ],
+        "moves": [
+          "Extrasensory",
+          "Hyper Beam",
+          "Reflect",
+          "Fusion Flare"
+        ],
+        "ability": "Turboblaze",
+        "nature": "Jolly",
+        "iv": 250,
+        "gender": "N",
+        "version": "white"
+      },
+      {
+        "name": "Carracosta",
+        "level": 50,
+        "types": [
+          "Water",
+          "Rock"
+        ],
+        "moves": [
+          "Aqua Jet",
+          "Waterfall",
+          "Stone Edge",
+          "Crunch"
+        ],
+        "ability": "Sturdy",
+        "nature": "Jolly",
+        "iv": 250,
+        "gender": "M",
+        "version": "white"
       },
       {
         "name": "Vanilluxe",
@@ -2340,17 +3338,85 @@
           "Ice"
         ],
         "moves": [
+          "Frost Breath",
           "Blizzard",
           "Hail",
-          "Flash Cannon",
-          "Frost Breath"
+          "Flash Cannon"
         ],
-        "ability": "Ice Body"
+        "ability": "Ice Body",
+        "nature": "Careful",
+        "iv": 250,
+        "gender": "M",
+        "version": "white"
+      },
+      {
+        "name": "Archeops",
+        "level": 50,
+        "types": [
+          "Rock",
+          "Flying"
+        ],
+        "moves": [
+          "Dragon Claw",
+          "Acrobatics",
+          "Stone Edge",
+          "Crunch"
+        ],
+        "ability": "Defeatist",
+        "nature": "Bashful",
+        "iv": 250,
+        "gender": "M",
+        "version": "white"
+      },
+      {
+        "name": "Zoroark",
+        "level": 50,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Night Slash",
+          "Flamethrower",
+          "Focus Blast",
+          "Retaliate"
+        ],
+        "ability": "Illusion",
+        "nature": "Adamant",
+        "iv": 250,
+        "gender": "M",
+        "version": "white"
+      },
+      {
+        "name": "Klinklang",
+        "level": 50,
+        "types": [
+          "Steel"
+        ],
+        "moves": [
+          "Thunderbolt",
+          "Flash Cannon",
+          "Hyper Beam",
+          "Metal Sound"
+        ],
+        "ability": "Minus",
+        "nature": "Naughty",
+        "iv": 250,
+        "gender": "N",
+        "version": "white"
       }
     ],
+    "first_trainer_mons": 6,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 39,
+    "doubles": false,
     "level_cap": 52
   },
-  "Ghestsis": {
+  "Ghetsis": {
     "pokemon": [
       {
         "name": "Cofagrigus",
@@ -2359,12 +3425,15 @@
           "Ghost"
         ],
         "moves": [
-          "Toxic",
-          "Shadow Ball",
           "Protect",
-          "Psychic"
+          "Shadow Ball",
+          "Psychic",
+          "Toxic"
         ],
-        "ability": "Mummy"
+        "ability": "Mummy",
+        "nature": "Jolly",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Bouffalant",
@@ -2378,7 +3447,10 @@
           "Earthquake",
           "Poison Jab"
         ],
-        "ability": "Reckless"
+        "ability": "Reckless",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Seismitoad",
@@ -2389,11 +3461,14 @@
         ],
         "moves": [
           "Muddy Water",
-          "Rain Dance",
+          "Sludge Wave",
           "Earthquake",
-          "Sludge Wave"
+          "Rain Dance"
         ],
-        "ability": "Swift Swim"
+        "ability": "Poison Touch",
+        "nature": "Adamant",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Bisharp",
@@ -2404,11 +3479,14 @@
         ],
         "moves": [
           "Night Slash",
-          "Stone Edge",
           "X-Scissor",
+          "Stone Edge",
           "Metal Burst"
         ],
-        "ability": "Defiant"
+        "ability": "Inner Focus",
+        "nature": "Quiet",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Eelektross",
@@ -2418,11 +3496,14 @@
         ],
         "moves": [
           "Crunch",
+          "Wild Charge",
           "Flamethrower",
-          "Acrobatics",
-          "Wild Charge"
+          "Acrobatics"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Timid",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Hydreigon",
@@ -2433,16 +3514,366 @@
         ],
         "moves": [
           "Dragon Pulse",
-          "Fire Blast",
           "Surf",
+          "Fire Blast",
           "Focus Blast"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Timid",
+        "iv": 250,
+        "gender": "M"
       }
     ],
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false,
     "level_cap": 54
   },
-  "Cheren - Victory Road": {
+  "Bianca - Nuvema Town (postgame)": {
+    "pokemon": [
+      {
+        "name": "Stoutland",
+        "level": 63,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Return",
+          "Ice Fang",
+          "Surf",
+          "Wild Charge"
+        ],
+        "ability": "Intimidate",
+        "nature": "Mild",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Simisear",
+        "level": 63,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Return",
+          "Flamethrower",
+          "Rock Slide",
+          "Brick Break"
+        ],
+        "ability": "Gluttony",
+        "nature": "Lonely",
+        "iv": 250,
+        "gender": "M",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Musharna",
+        "level": 63,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Return",
+          "Yawn",
+          "Dream Eater",
+          "Psychic"
+        ],
+        "ability": "Forewarn",
+        "nature": "Quirky",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Mienshao",
+        "level": 63,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Return",
+          "Drain Punch",
+          "U-turn",
+          "Fake Out"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Modest",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Chandelure",
+        "level": 63,
+        "types": [
+          "Ghost",
+          "Fire"
+        ],
+        "moves": [
+          "Return",
+          "Shadow Ball",
+          "Psychic",
+          "Overheat"
+        ],
+        "ability": "Flash Fire",
+        "nature": "Brave",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Samurott",
+        "level": 65,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Return",
+          "Aqua Tail",
+          "X-Scissor",
+          "Aerial Ace"
+        ],
+        "ability": "Torrent",
+        "nature": "Quirky",
+        "iv": 250,
+        "gender": "M",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Stoutland",
+        "level": 63,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Return",
+          "Ice Fang",
+          "Surf",
+          "Wild Charge"
+        ],
+        "ability": "Intimidate",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Simipour",
+        "level": 63,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Return",
+          "Surf",
+          "Rock Slide",
+          "Brick Break"
+        ],
+        "ability": "Gluttony",
+        "nature": "Bashful",
+        "iv": 250,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Musharna",
+        "level": 63,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Return",
+          "Yawn",
+          "Dream Eater",
+          "Psychic"
+        ],
+        "ability": "Forewarn",
+        "nature": "Bold",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Mienshao",
+        "level": 63,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Return",
+          "Drain Punch",
+          "U-turn",
+          "Fake Out"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Gentle",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Chandelure",
+        "level": 63,
+        "types": [
+          "Ghost",
+          "Fire"
+        ],
+        "moves": [
+          "Return",
+          "Shadow Ball",
+          "Psychic",
+          "Overheat"
+        ],
+        "ability": "Flash Fire",
+        "nature": "Relaxed",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Serperior",
+        "level": 65,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Return",
+          "Leaf Storm",
+          "Dragon Tail",
+          "Coil"
+        ],
+        "ability": "Overgrow",
+        "nature": "Calm",
+        "iv": 250,
+        "gender": "M",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Stoutland",
+        "level": 63,
+        "types": [
+          "Normal"
+        ],
+        "moves": [
+          "Return",
+          "Ice Fang",
+          "Surf",
+          "Wild Charge"
+        ],
+        "ability": "Intimidate",
+        "nature": "Adamant",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Simisage",
+        "level": 63,
+        "types": [
+          "Grass"
+        ],
+        "moves": [
+          "Return",
+          "Energy Ball",
+          "Rock Slide",
+          "Brick Break"
+        ],
+        "ability": "Gluttony",
+        "nature": "Lonely",
+        "iv": 250,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Musharna",
+        "level": 63,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Return",
+          "Yawn",
+          "Dream Eater",
+          "Psychic"
+        ],
+        "ability": "Forewarn",
+        "nature": "Hasty",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Mienshao",
+        "level": 63,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Return",
+          "Drain Punch",
+          "U-turn",
+          "Fake Out"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Brave",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Chandelure",
+        "level": 63,
+        "types": [
+          "Ghost",
+          "Fire"
+        ],
+        "moves": [
+          "Return",
+          "Shadow Ball",
+          "Psychic",
+          "Overheat"
+        ],
+        "ability": "Flash Fire",
+        "nature": "Jolly",
+        "iv": 250,
+        "gender": "F",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Emboar",
+        "level": 65,
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "moves": [
+          "Return",
+          "Flare Blitz",
+          "Brick Break",
+          "Wild Charge"
+        ],
+        "ability": "Blaze",
+        "nature": "Bashful",
+        "iv": 250,
+        "gender": "M",
+        "notes": "If player chose Oshawott"
+      }
+    ],
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false,
+    "level_cap": 65
+  },
+  "Cheren - Victory Road (postgame)": {
     "pokemon": [
       {
         "name": "Liepard",
@@ -2452,12 +3883,16 @@
         ],
         "moves": [
           "Fake Out",
-          "Aerial Ace",
+          "Night Slash",
           "Shadow Claw",
-          "Night Slash"
+          "Aerial Ace"
         ],
         "ability": "Unburden",
-        "item": "Sitrus Berry"
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Simisage",
@@ -2467,45 +3902,16 @@
         ],
         "moves": [
           "Energy Ball",
-          "Rock Slide",
           "Brick Break",
-          "Payback"
+          "Payback",
+          "Rock Slide"
         ],
         "ability": "Gluttony",
+        "nature": "Lonely",
+        "iv": 250,
+        "gender": "M",
         "item": "Miracle Seed",
         "notes": "If player chose Snivy"
-      },
-      {
-        "name": "Simisear",
-        "level": 65,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Flamethrower",
-          "Rock Slide",
-          "Brick Break",
-          "Payback"
-        ],
-        "ability": "Gluttony",
-        "item": "Charcoal",
-        "notes": "If player chose Tepig"
-      },
-      {
-        "name": "Simipour",
-        "level": 65,
-        "types": [
-          "Water"
-        ],
-        "moves": [
-          "Surf",
-          "Rock Slide",
-          "Brick Break",
-          "Payback"
-        ],
-        "ability": "Gluttony",
-        "item": "Mystic Water",
-        "notes": "If player chose Oshawott"
       },
       {
         "name": "Unfezant",
@@ -2515,13 +3921,17 @@
           "Flying"
         ],
         "moves": [
-          "U-turn",
           "Air Slash",
           "Quick Attack",
-          "Facade"
+          "Facade",
+          "U-turn"
         ],
         "ability": "Super Luck",
-        "item": "Scope Lens"
+        "nature": "Hardy",
+        "iv": 250,
+        "gender": "M",
+        "item": "Scope Lens",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Gigalith",
@@ -2530,13 +3940,17 @@
           "Rock"
         ],
         "moves": [
-          "Giga Impact",
-          "Earthquake",
           "Stone Edge",
-          "Stealth Rock"
+          "Stealth Rock",
+          "Earthquake",
+          "Giga Impact"
         ],
         "ability": "Sturdy",
-        "item": "Leftovers"
+        "nature": "Bold",
+        "iv": 250,
+        "gender": "M",
+        "item": "Leftovers",
+        "notes": "If player chose Snivy"
       },
       {
         "name": "Haxorus",
@@ -2546,12 +3960,132 @@
         ],
         "moves": [
           "Outrage",
-          "X-Scissor",
           "Rock Slide",
+          "X-Scissor",
           "Surf"
         ],
         "ability": "Rivalry",
-        "item": "Dragon Gem"
+        "nature": "Modest",
+        "iv": 250,
+        "gender": "M",
+        "item": "Dragon Gem",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Emboar",
+        "level": 67,
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "moves": [
+          "Flare Blitz",
+          "Head Smash",
+          "Brick Break",
+          "Wild Charge"
+        ],
+        "ability": "Blaze",
+        "nature": "Mild",
+        "iv": 250,
+        "gender": "M",
+        "item": "Focus Sash",
+        "notes": "If player chose Snivy"
+      },
+      {
+        "name": "Liepard",
+        "level": 65,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Fake Out",
+          "Night Slash",
+          "Shadow Claw",
+          "Aerial Ace"
+        ],
+        "ability": "Unburden",
+        "nature": "Naughty",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Simisear",
+        "level": 65,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Flamethrower",
+          "Brick Break",
+          "Payback",
+          "Rock Slide"
+        ],
+        "ability": "Gluttony",
+        "nature": "Jolly",
+        "iv": 250,
+        "gender": "M",
+        "item": "Charcoal",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Unfezant",
+        "level": 65,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Air Slash",
+          "Quick Attack",
+          "Facade",
+          "U-turn"
+        ],
+        "ability": "Super Luck",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "M",
+        "item": "Scope Lens",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Gigalith",
+        "level": 65,
+        "types": [
+          "Rock"
+        ],
+        "moves": [
+          "Stone Edge",
+          "Stealth Rock",
+          "Earthquake",
+          "Giga Impact"
+        ],
+        "ability": "Sturdy",
+        "nature": "Jolly",
+        "iv": 250,
+        "gender": "M",
+        "item": "Leftovers",
+        "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Haxorus",
+        "level": 65,
+        "types": [
+          "Dragon"
+        ],
+        "moves": [
+          "Outrage",
+          "Rock Slide",
+          "X-Scissor",
+          "Surf"
+        ],
+        "ability": "Rivalry",
+        "nature": "Careful",
+        "iv": 250,
+        "gender": "M",
+        "item": "Dragon Gem",
+        "notes": "If player chose Tepig"
       },
       {
         "name": "Samurott",
@@ -2566,8 +4100,107 @@
           "X-Scissor"
         ],
         "ability": "Torrent",
+        "nature": "Jolly",
+        "iv": 250,
+        "gender": "M",
         "item": "Focus Sash",
         "notes": "If player chose Tepig"
+      },
+      {
+        "name": "Liepard",
+        "level": 65,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Fake Out",
+          "Night Slash",
+          "Shadow Claw",
+          "Aerial Ace"
+        ],
+        "ability": "Unburden",
+        "nature": "Lonely",
+        "iv": 250,
+        "gender": "M",
+        "item": "Sitrus Berry",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Simipour",
+        "level": 65,
+        "types": [
+          "Water"
+        ],
+        "moves": [
+          "Surf",
+          "Brick Break",
+          "Payback",
+          "Rock Slide"
+        ],
+        "ability": "Gluttony",
+        "nature": "Naive",
+        "iv": 250,
+        "gender": "M",
+        "item": "Mystic Water",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Unfezant",
+        "level": 65,
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "moves": [
+          "Air Slash",
+          "Quick Attack",
+          "Facade",
+          "U-turn"
+        ],
+        "ability": "Super Luck",
+        "nature": "Bold",
+        "iv": 250,
+        "gender": "M",
+        "item": "Scope Lens",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Gigalith",
+        "level": 65,
+        "types": [
+          "Rock"
+        ],
+        "moves": [
+          "Stone Edge",
+          "Stealth Rock",
+          "Earthquake",
+          "Giga Impact"
+        ],
+        "ability": "Sturdy",
+        "nature": "Timid",
+        "iv": 250,
+        "gender": "M",
+        "item": "Leftovers",
+        "notes": "If player chose Oshawott"
+      },
+      {
+        "name": "Haxorus",
+        "level": 65,
+        "types": [
+          "Dragon"
+        ],
+        "moves": [
+          "Outrage",
+          "Rock Slide",
+          "X-Scissor",
+          "Surf"
+        ],
+        "ability": "Rivalry",
+        "nature": "Rash",
+        "iv": 250,
+        "gender": "M",
+        "item": "Dragon Gem",
+        "notes": "If player chose Oshawott"
       },
       {
         "name": "Serperior",
@@ -2577,33 +4210,497 @@
         ],
         "moves": [
           "Leaf Storm",
-          "Leaf Blade",
           "Coil",
-          "Dragon Tail"
+          "Dragon Tail",
+          "Leaf Blade"
         ],
         "ability": "Overgrow",
+        "nature": "Impish",
+        "iv": 250,
+        "gender": "M",
         "item": "Focus Sash",
         "notes": "If player chose Oshawott"
+      }
+    ],
+    "trainer_items": [],
+    "ai_flags": 7,
+    "doubles": false,
+    "level_cap": 67
+  },
+  "Shauntal (rematch)": {
+    "pokemon": [
+      {
+        "name": "Cofagrigus",
+        "level": 71,
+        "types": [
+          "Ghost"
+        ],
+        "moves": [
+          "Shadow Ball",
+          "Psychic",
+          "Will-O-Wisp",
+          "Energy Ball"
+        ],
+        "ability": "Mummy",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "F"
       },
       {
-        "name": "Emboar",
-        "level": 67,
+        "name": "Jellicent",
+        "level": 71,
         "types": [
-          "Fire",
+          "Water",
+          "Ghost"
+        ],
+        "moves": [
+          "Shadow Ball",
+          "Psychic",
+          "Hydro Pump",
+          "Sludge Wave"
+        ],
+        "ability": "Cursed Body",
+        "nature": "Careful",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Froslass",
+        "level": 71,
+        "types": [
+          "Ice",
+          "Ghost"
+        ],
+        "moves": [
+          "Shadow Ball",
+          "Psychic",
+          "Blizzard",
+          "Ice Shard"
+        ],
+        "ability": "Snow Cloak",
+        "nature": "Impish",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Drifblim",
+        "level": 71,
+        "types": [
+          "Ghost",
+          "Flying"
+        ],
+        "moves": [
+          "Shadow Ball",
+          "Psychic",
+          "Acrobatics",
+          "Thunder"
+        ],
+        "ability": "Aftermath",
+        "nature": "Quirky",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Golurk",
+        "level": 71,
+        "types": [
+          "Ground",
+          "Ghost"
+        ],
+        "moves": [
+          "Shadow Punch",
+          "Earthquake",
+          "Hammer Arm",
+          "Curse"
+        ],
+        "ability": "Iron Fist",
+        "nature": "Jolly",
+        "iv": 250,
+        "gender": "N"
+      },
+      {
+        "name": "Chandelure",
+        "level": 73,
+        "types": [
+          "Ghost",
+          "Fire"
+        ],
+        "moves": [
+          "Shadow Ball",
+          "Psychic",
+          "Fire Blast",
+          "Payback"
+        ],
+        "ability": "Flame Body",
+        "nature": "Calm",
+        "iv": 250,
+        "gender": "F"
+      }
+    ],
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false,
+    "level_cap": 73
+  },
+  "Grimsley (rematch)": {
+    "pokemon": [
+      {
+        "name": "Sharpedo",
+        "level": 71,
+        "types": [
+          "Water",
+          "Dark"
+        ],
+        "moves": [
+          "Aqua Jet",
+          "Night Slash",
+          "Waterfall",
+          "Earthquake"
+        ],
+        "ability": "Rough Skin",
+        "nature": "Timid",
+        "iv": 250,
+        "gender": "M"
+      },
+      {
+        "name": "Liepard",
+        "level": 71,
+        "types": [
+          "Dark"
+        ],
+        "moves": [
+          "Sucker Punch",
+          "Fake Out",
+          "Aerial Ace",
+          "Attract"
+        ],
+        "ability": "Limber",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Scrafty",
+        "level": 71,
+        "types": [
+          "Dark",
           "Fighting"
         ],
         "moves": [
-          "Flame Charge",
-          "Rollout",
-          "Arm Thrust",
-          "Smog"
+          "Head Smash",
+          "Crunch",
+          "Brick Break",
+          "Poison Jab"
         ],
-        "ability": "Blaze",
-        "item": "Focus Sash",
-        "notes": "If player chose Snivy"
+        "ability": "Moxie",
+        "nature": "Docile",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Drapion",
+        "level": 71,
+        "types": [
+          "Poison",
+          "Dark"
+        ],
+        "moves": [
+          "Thunder Fang",
+          "Poison Fang",
+          "Fire Fang",
+          "Crunch"
+        ],
+        "ability": "Battle Armor",
+        "nature": "Rash",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Krookodile",
+        "level": 71,
+        "types": [
+          "Ground",
+          "Dark"
+        ],
+        "moves": [
+          "Smack Down",
+          "Earthquake",
+          "Foul Play",
+          "Outrage"
+        ],
+        "ability": "Intimidate",
+        "nature": "Lonely",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Bisharp",
+        "level": 73,
+        "types": [
+          "Dark",
+          "Steel"
+        ],
+        "moves": [
+          "Guillotine",
+          "Night Slash",
+          "X-Scissor",
+          "Aerial Ace"
+        ],
+        "ability": "Defiant",
+        "nature": "Quiet",
+        "iv": 250,
+        "gender": "F"
       }
     ],
-    "level_cap": 67
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false,
+    "level_cap": 73
+  },
+  "Caitlin (rematch)": {
+    "pokemon": [
+      {
+        "name": "Musharna",
+        "level": 71,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Psychic",
+          "Dream Eater",
+          "Hypnosis",
+          "Reflect"
+        ],
+        "ability": "Synchronize",
+        "nature": "Modest",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Sigilyph",
+        "level": 71,
+        "types": [
+          "Psychic",
+          "Flying"
+        ],
+        "moves": [
+          "Air Slash",
+          "Psychic",
+          "Flash Cannon",
+          "Ice Beam"
+        ],
+        "ability": "Wonder Skin",
+        "nature": "Lonely",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Bronzong",
+        "level": 71,
+        "types": [
+          "Steel",
+          "Psychic"
+        ],
+        "moves": [
+          "Payback",
+          "Flash Cannon",
+          "Psychic",
+          "Charge Beam"
+        ],
+        "ability": "Levitate",
+        "nature": "Adamant",
+        "iv": 250,
+        "gender": "N"
+      },
+      {
+        "name": "Reuniclus",
+        "level": 71,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Psychic",
+          "Thunder",
+          "Energy Ball",
+          "Focus Blast"
+        ],
+        "ability": "Magic Guard",
+        "nature": "Hardy",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Gothitelle",
+        "level": 71,
+        "types": [
+          "Psychic"
+        ],
+        "moves": [
+          "Psychic",
+          "Payback",
+          "Flatter",
+          "Thunderbolt"
+        ],
+        "ability": "Frisk",
+        "nature": "Lonely",
+        "iv": 250,
+        "gender": "F"
+      },
+      {
+        "name": "Metagross",
+        "level": 73,
+        "types": [
+          "Steel",
+          "Psychic"
+        ],
+        "moves": [
+          "Zen Headbutt",
+          "Bullet Punch",
+          "Earthquake",
+          "Giga Impact"
+        ],
+        "ability": "Clear Body",
+        "nature": "Mild",
+        "iv": 250,
+        "gender": "N"
+      }
+    ],
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false,
+    "level_cap": 73
+  },
+  "Marshal (rematch)": {
+    "pokemon": [
+      {
+        "name": "Breloom",
+        "level": 71,
+        "types": [
+          "Grass",
+          "Fighting"
+        ],
+        "moves": [
+          "Mach Punch",
+          "Spore",
+          "Grass Knot",
+          "Sky Uppercut"
+        ],
+        "ability": "Effect Spore",
+        "nature": "Bold",
+        "iv": 250,
+        "gender": "M"
+      },
+      {
+        "name": "Sawk",
+        "level": 71,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Close Combat",
+          "Retaliate",
+          "Stone Edge",
+          "Poison Jab"
+        ],
+        "ability": "Sturdy",
+        "nature": "Lonely",
+        "iv": 250,
+        "gender": "M"
+      },
+      {
+        "name": "Throh",
+        "level": 71,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Superpower",
+          "Retaliate",
+          "Earthquake",
+          "Grass Knot"
+        ],
+        "ability": "Guts",
+        "nature": "Quirky",
+        "iv": 250,
+        "gender": "M"
+      },
+      {
+        "name": "Toxicroak",
+        "level": 71,
+        "types": [
+          "Poison",
+          "Fighting"
+        ],
+        "moves": [
+          "Venoshock",
+          "Toxic",
+          "Low Sweep",
+          "Earthquake"
+        ],
+        "ability": "Anticipation",
+        "nature": "Docile",
+        "iv": 250,
+        "gender": "M"
+      },
+      {
+        "name": "Mienshao",
+        "level": 71,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "High Jump Kick",
+          "U-turn",
+          "Acrobatics",
+          "Fake Out"
+        ],
+        "ability": "Inner Focus",
+        "nature": "Brave",
+        "iv": 250,
+        "gender": "M"
+      },
+      {
+        "name": "Conkeldurr",
+        "level": 73,
+        "types": [
+          "Fighting"
+        ],
+        "moves": [
+          "Hammer Arm",
+          "Earthquake",
+          "Stone Edge",
+          "Payback"
+        ],
+        "ability": "Sheer Force",
+        "nature": "Lax",
+        "iv": 250,
+        "gender": "M"
+      }
+    ],
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false,
+    "level_cap": 73
   },
   "Alder": {
     "pokemon": [
@@ -2614,12 +4711,15 @@
           "Bug"
         ],
         "moves": [
-          "Bug Buzz",
           "Focus Blast",
+          "Bug Buzz",
           "Me First",
           "Energy Ball"
         ],
-        "ability": "Hydration"
+        "ability": "Sticky Hold",
+        "nature": "Quiet",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Bouffalant",
@@ -2630,10 +4730,13 @@
         "moves": [
           "Head Charge",
           "Megahorn",
-          "Stone Edge",
-          "Earthquake"
+          "Earthquake",
+          "Stone Edge"
         ],
-        "ability": "Sap Sipper"
+        "ability": "Sap Sipper",
+        "nature": "Brave",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Druddigon",
@@ -2642,12 +4745,15 @@
           "Dragon"
         ],
         "moves": [
-          "Night Slash",
-          "Payback",
           "Outrage",
-          "Superpower"
+          "Superpower",
+          "Night Slash",
+          "Payback"
         ],
-        "ability": "Rough Skin"
+        "ability": "Rough Skin",
+        "nature": "Hasty",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Vanilluxe",
@@ -2657,11 +4763,14 @@
         ],
         "moves": [
           "Blizzard",
-          "Light Screen",
           "Flash Cannon",
+          "Light Screen",
           "Acid Armor"
         ],
-        "ability": "Ice Body"
+        "ability": "Ice Body",
+        "nature": "Lonely",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Escavalier",
@@ -2672,11 +4781,14 @@
         ],
         "moves": [
           "X-Scissor",
-          "Giga Impact",
           "Iron Head",
-          "Aerial Ace"
+          "Aerial Ace",
+          "Giga Impact"
         ],
-        "ability": "Swarm"
+        "ability": "Shell Armor",
+        "nature": "Adamant",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Volcarona",
@@ -2687,14 +4799,25 @@
         ],
         "moves": [
           "Overheat",
-          "Hyper Beam",
+          "Quiver Dance",
           "Bug Buzz",
-          "Quiver Dance"
+          "Hyper Beam"
         ],
-        "ability": "Flame Body"
+        "ability": "Flame Body",
+        "nature": "Docile",
+        "iv": 250,
+        "gender": "M"
       }
     ],
-    "level_cap": 77
+    "level_cap": 77,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Cynthia": {
     "pokemon": [
@@ -2711,7 +4834,10 @@
           "Will-O-Wisp",
           "Double Team"
         ],
-        "ability": "Pressure"
+        "ability": "Pressure",
+        "nature": "Gentle",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Eelektross",
@@ -2725,7 +4851,10 @@
           "Dragon Claw",
           "Flamethrower"
         ],
-        "ability": "Levitate"
+        "ability": "Levitate",
+        "nature": "Mild",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Milotic",
@@ -2735,11 +4864,14 @@
         ],
         "moves": [
           "Hydro Pump",
-          "Dragon Tail",
           "Blizzard",
-          "Bulldoze"
+          "Bulldoze",
+          "Dragon Tail"
         ],
-        "ability": "Marvel Scale"
+        "ability": "Marvel Scale",
+        "nature": "Calm",
+        "iv": 250,
+        "gender": "F"
       },
       {
         "name": "Braviary",
@@ -2750,11 +4882,14 @@
         ],
         "moves": [
           "Brave Bird",
-          "Shadow Claw",
           "Crush Claw",
+          "Shadow Claw",
           "Retaliate"
         ],
-        "ability": "Sheer Force"
+        "ability": "Sheer Force",
+        "nature": "Naughty",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Lucario",
@@ -2769,7 +4904,10 @@
           "Close Combat",
           "Aura Sphere"
         ],
-        "ability": "Steadfast"
+        "ability": "Steadfast",
+        "nature": "Modest",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Garchomp",
@@ -2784,10 +4922,21 @@
           "Earthquake",
           "Stone Edge"
         ],
-        "ability": "Sand Veil"
+        "ability": "Sand Veil",
+        "nature": "Jolly",
+        "iv": 250,
+        "gender": "F"
       }
     ],
-    "level_cap": 77
+    "level_cap": 77,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   },
   "Morimoto": {
     "pokemon": [
@@ -2798,27 +4947,15 @@
           "Dark"
         ],
         "moves": [
-          "Fake Out",
-          "Grass Knot",
+          "Sucker Punch",
           "Night Slash",
-          "Sucker Punch"
+          "Fake Out",
+          "Grass Knot"
         ],
-        "ability": "Limber"
-      },
-      {
-        "name": "Simisear",
-        "level": 75,
-        "types": [
-          "Fire"
-        ],
-        "moves": [
-          "Flamethrower",
-          "Acrobatics",
-          "Crunch",
-          "Payback"
-        ],
-        "ability": "Gluttony",
-        "item": "Petaya Berry"
+        "ability": "Limber",
+        "nature": "Timid",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Simipour",
@@ -2828,11 +4965,32 @@
         ],
         "moves": [
           "Surf",
+          "Payback",
           "Acrobatics",
-          "Crunch",
-          "Payback"
+          "Crunch"
         ],
         "ability": "Gluttony",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "M",
+        "item": "Petaya Berry"
+      },
+      {
+        "name": "Simisear",
+        "level": 75,
+        "types": [
+          "Fire"
+        ],
+        "moves": [
+          "Flamethrower",
+          "Payback",
+          "Acrobatics",
+          "Crunch"
+        ],
+        "ability": "Gluttony",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "M",
         "item": "Petaya Berry"
       },
       {
@@ -2843,11 +5001,14 @@
         ],
         "moves": [
           "Energy Ball",
+          "Payback",
           "Acrobatics",
-          "Crunch",
-          "Payback"
+          "Crunch"
         ],
         "ability": "Gluttony",
+        "nature": "Lax",
+        "iv": 250,
+        "gender": "M",
         "item": "Petaya Berry"
       },
       {
@@ -2858,12 +5019,15 @@
           "Flying"
         ],
         "moves": [
-          "Air Slash",
-          "Endeavor",
           "Psychic",
+          "Endeavor",
+          "Air Slash",
           "Psyshock"
         ],
-        "ability": "Unaware"
+        "ability": "Klutz",
+        "nature": "Careful",
+        "iv": 250,
+        "gender": "M"
       },
       {
         "name": "Zebstrika",
@@ -2872,14 +5036,25 @@
           "Electric"
         ],
         "moves": [
+          "Wild Charge",
           "Pursuit",
           "Giga Impact",
-          "Flame Charge",
-          "Wild Charge"
+          "Flame Charge"
         ],
-        "ability": "Lightning Rod"
+        "ability": "Lightningrod",
+        "nature": "Sassy",
+        "iv": 250,
+        "gender": "M"
       }
     ],
-    "level_cap": 77
+    "level_cap": 77,
+    "trainer_items": [
+      "Full Restore",
+      "Full Restore",
+      "Full Restore",
+      "Full Restore"
+    ],
+    "ai_flags": 7,
+    "doubles": false
   }
 }

@@ -296,6 +296,9 @@ class Gen2:
 
 
 def load(root, game):
+    if game == "bw":
+        import pret_gen5
+        return pret_gen5.Black(root)
     if game in ("platinum", "hgss", "dp"):
         import pret_gen4
         return pret_gen4.load(root, game)

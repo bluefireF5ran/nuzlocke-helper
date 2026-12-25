@@ -150,6 +150,26 @@ BOSSES = {
         "Brock": ["BROCK 253"], "Silver - Mt Moon": silver(286, 287, 285), "Blaine": ["BLAINE 259"],
         "Blue": ["BLUE 261"], "Red": ["RED 260"],
     },
+    "bw": {  # by the player's starter: Snivy, Tepig, Oshawott
+        "Bianca - Nuvema Town": numbered("BIANCA", 59, 60, 61), "Cheren - Nuvema Town": numbered("CHEREN", 53, 54, 55),
+        "N - Accumula Town": ["N 64"], "Bianca - Route 2": numbered("BIANCA", 498, 499, 500),
+        "Cheren - Striaton City": numbered("CHEREN", 287, 288, 289),
+        "Chili, Cress or Cilan": ["CHILI 11", "CRESS 13", "CILAN 12"],
+        "Cheren - Route 3": numbered("CHEREN", 56, 57, 58), "N - Nacrene City": ["N 65"], "Lenora": ["LENORA 21"],
+        "Burgh": ["BURGH 22"], "Bianca - Castelia City": numbered("BIANCA", 507, 508, 509),
+        "Cheren - Route 4": numbered("CHEREN", 403, 404, 405), "N - Nimbasa City": ["N 89"], "Elesa": ["ELESA 23"],
+        "Cheren - Route 5": numbered("CHEREN", 90, 91, 92), "Clay": ["CLAY 24"],
+        "Bianca - Driftveil City": numbered("BIANCA", 491, 492, 493), "N - Chargestone Cave": ["N 218"],
+        "Skyla": ["SKYLA 25"], "Cheren - Twist Mountain": numbered("CHEREN", 539, 540, 541), "Brycen": ["BRYCEN 131"],
+        "Bianca - Route 8": numbered("BIANCA", 494, 495, 496), "Drayden or Iris": ["DRAYDEN 133"],
+        "Cheren - Route 10": numbered("CHEREN", 588, 589, 590), "Shauntal": ["SHAUNTAL 228"],
+        "Grimsley": ["GRIMSLEY 230"], "Caitlin": ["CAITLIN 231"], "Marshal": ["MARSHAL 229"],
+        "N": ["N 587", "N 586"], "Ghetsis": ["GHETSIS 232"], "Bianca - Nuvema Town (postgame)": numbered("BIANCA", 594, 595, 596),
+        "Cheren - Victory Road (postgame)": numbered("CHEREN", 591, 592, 593), "Shauntal (rematch)": ["SHAUNTAL 563"],
+        "Grimsley (rematch)": ["GRIMSLEY 565"], "Caitlin (rematch)": ["CAITLIN 566"],
+        "Marshal (rematch)": ["MARSHAL 564"], "Alder": ["ALDER 407"], "Cynthia": ["CYNTHIA 567"],
+        "Morimoto": ["MORIMOTO 542"],
+    },
 }
 
 

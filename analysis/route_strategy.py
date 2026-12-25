@@ -22,8 +22,8 @@ from analysis.matchup_eval import (
 )
 from analysis.moveset_utils import UNUSABLE_MOVES, candidate_moves
 from core.game_logic import (
-    BOSSES, ENCOUNTERS, GIFTS, HM_MOVES, LEARNSETS, ROUTE_ACCESS_REQUIREMENTS,
-    ROUTE_PROGRESSION, SURF_ONLY_ROUTES, TMS, WATER_ENCOUNTERS, WATER_GATES,
+    BOSSES, ENCOUNTERS, HM_MOVES, LEARNSETS, METHOD_ITEMS, ROUTE_ACCESS_REQUIREMENTS,
+    ROUTE_PROGRESSION, SURF_ONLY_ROUTES, TMS, WATER_ENCOUNTERS, WATER_GATES, version_gifts,
 )
 from core.game_registry import registry
 from core.mechanics import project_evolution
@@ -41,9 +41,11 @@ METHOD_LABELS = {
     "wild": "Grass / cave", "surf": "Surf", "old_rod": "Old Rod",
     "good_rod": "Good Rod", "super_rod": "Super Rod",
     "rock_smash": "Rock Smash", "headbutt": "Headbutt", "gift": "Gift",
-    "static": "Static",
+    "static": "Static", "dark_grass": "Dark grass", "shaking": "Shaking spot (grass, dust or shadow)",
+    "rippling": "Surf on rippling water", "rippling_rod": "Super Rod on rippling water",
 }
-WATER_METHODS = ("surf", "old_rod", "good_rod", "super_rod", "rock_smash")
+WATER_METHODS = ("dark_grass", "shaking", "surf", "old_rod", "good_rod", "super_rod", "rock_smash",
+                 "rippling", "rippling_rod")
 
 
 # ─── Team and candidate strength ─────────────────────────────────────────────
@@ -249,7 +251,7 @@ def _gift_entries(stage_of):
     from config import get_game_version
     areas = list(dict.fromkeys(list(ENCOUNTERS) + list(WATER_ENCOUNTERS)))
     out = []
-    for gift in GIFTS:
+    for gift in version_gifts():
         species = gift["pokemon"]
         if get_game_version() == "leafgreen" and gift.get("pokemon_lg"):
             species = gift["pokemon_lg"]
@@ -291,18 +293,22 @@ def _method_pools(route, gifts):
             pools.append({"method": method, "species": species, "rates": rates or {},
                           "rates_vary": method in vary})
 
+    def by_part(method, species, needs, rates, vary):
+        """One more table per part of the place that opens later."""
+        for item in [None, *dict.fromkeys(needs.values())]:
+            before = len(pools)
+            add(method, [sp for sp in species if needs.get(sp) in (None, item)], rates, vary)
+            if item and len(pools) > before:
+                pools[-1]["needs"] = item
+
     method = enc.get("method", "wild")
     if not enc.get("gift") and (method == "wild" or not _version_lists(water, method)):
-        species, needs = _version_lists(enc, "wild"), enc.get("needs", {})
-        for item in [None, *dict.fromkeys(needs.values())]:  # one more table per part of the place that opens later
-            add(method, [sp for sp in species if needs.get(sp) in (None, item)], enc.get("encounter_rates"),
+        by_part(method, _version_lists(enc, "wild"), enc.get("needs", {}), enc.get("encounter_rates"),
                 [method] if enc.get("rates_vary") else ())
-            if item:
-                pools[-1]["needs"] = item
     add("headbutt", _version_lists(enc, "headbutt"), None)
     for method in WATER_METHODS:
-        add(method, _version_lists(water, method), water.get(f"{method}_rates"),
-            water.get("rates_vary", []))
+        by_part(method, _version_lists(water, method), water.get(f"{method}_needs", {}),
+                water.get(f"{method}_rates"), water.get("rates_vary", []))
     return pools
 
 
@@ -319,8 +325,8 @@ def _method_stage(route, method, route_stage, item_stage, stage_of, needs=None):
         items.add(needs)
     if route in SURF_ONLY_ROUTES:
         items.add("surf")
-    if method in WATER_METHODS:
-        items.add(method)
+    if method in WATER_METHODS and (item := METHOD_ITEMS.get(method, method)):
+        items.add(item)
     stages = [route_stage] + [item_stage.get(item, NO_ROUTE) for item in items]
     if method == "headbutt":
         stages.append(_headbutt_stage(stage_of))
@@ -383,7 +389,8 @@ def _boss_at(stage):
 def _label(option):
     label = METHOD_LABELS.get(option["method"], option["method"])
     if needs := option.get("needs"):
-        label += " (after the league)" if needs == "postgame" else f" (with {needs.replace('_', ' ').title()})"
+        label += " (after the league)" if needs == "postgame" else \
+            f" (after {needs[6:].title()})" if needs.startswith("after_") else f" (with {needs.replace('_', ' ').title()})"
     return label
 
 
@@ -704,8 +711,9 @@ def plan_routes(state, run_state, boss_name, starter=None, horizon=HORIZON):
 
     unlocks = []
     for method in (*WATER_METHODS, "headbutt"):
+        item = METHOD_ITEMS.get(method, method)
         stage = (_headbutt_stage(stage_of) if method == "headbutt"
-                 else item_stage.get(method, NO_ROUTE))
+                 else item_stage.get(item, NO_ROUTE) if item else 0)
         routes = sorted(r for r, opts in open_areas.items()
                         if any(o["method"] == method for o in opts))
         if routes:

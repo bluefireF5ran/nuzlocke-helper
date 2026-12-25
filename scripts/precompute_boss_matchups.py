@@ -29,7 +29,7 @@ from core.game_logic import (
     BOSSES, ENCOUNTERS, GIFTS, ROUTE_PROGRESSION,
     TMS, TM_COMPAT, MOVE_TUTORS, LEARNSETS, HM_MOVES,
     STARTER_FAMILIES, GYM_LEADERS, get_rival_starter, reload_game,
-    WATER_ENCOUNTERS, EVOLUTION_STONES, WATER_GATES, KEY_ITEM_PROGRESSION,
+    WATER_ENCOUNTERS, EVOLUTION_STONES, WATER_GATES, KEY_ITEM_PROGRESSION, METHOD_ITEMS,
 )
 from core.boss_team import applies, mon_ivs, mon_key, number_repeats
 from core.pokemon_data import SPECIES_DATA, MOVE_DATA
@@ -107,6 +107,14 @@ def _route_pools(route: str) -> list[tuple[str, str | None, list[str]]]:
     pools += [("", KEY_ITEM_PROGRESSION.get(needs[sp], "never"), [sp]) for sp in wild if sp in needs]
     for method, gate in WATER_GATES.items():
         pools.append((f" ({method})", gate, both(enc if method == "headbutt" else water, method)))
+    for method, item in METHOD_ITEMS.items():
+        later = water.get(f"{method}_needs", {})
+        if method in WATER_GATES or not (names := both(water, method)):
+            continue
+        gate = KEY_ITEM_PROGRESSION.get(item, "never") if item else None
+        label = f" ({method.replace('_', ' ')})"
+        pools.append((label, gate, [sp for sp in names if sp not in later]))
+        pools += [(label, KEY_ITEM_PROGRESSION.get(later[sp], "never"), [sp]) for sp in names if sp in later]
     return pools
 
 
@@ -1410,7 +1418,7 @@ def _is_cache_fresh(game_id: str) -> bool:
         return False
 
 
-_ALL_GAMES = ["frlg", "crystal", "emerald", "dp", "platinum", "hgss"]
+_ALL_GAMES = ["frlg", "crystal", "emerald", "dp", "platinum", "hgss", "bw"]
 
 
 def main():

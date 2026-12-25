@@ -384,6 +384,30 @@ def within_reach(encounters, species, available_items):
     return needed is None or needed in available_items
 
 
+# Methods of water_encounters.json and the key item each one takes
+METHOD_ITEMS = {"surf": "surf", "old_rod": "old_rod", "good_rod": "good_rod", "super_rod": "super_rod",
+                "dark_grass": None, "shaking": None, "rippling": "surf", "rippling_rod": "super_rod"}
+
+
+def method_species(water, method, suffixes, available_items=None):
+    """Species of *method*, with the exclusives of *suffixes*. With *available_items*,
+    without those of the parts of the place that open later."""
+    species = [sp for key in (method, *(f"{s}_{method}" for s in suffixes)) for sp in water.get(key, [])]
+    needs = water.get(f"{method}_needs", {})
+    return [sp for sp in species if available_items is None or needs.get(sp) is None
+            or needs[sp] in available_items]
+
+
+def version_gifts():
+    """The gifts of the active version."""
+    from config import get_game_version
+    versions = registry.version_exclusive_config().get("versions", {})
+    version = get_game_version()
+    if version not in versions:
+        return list(GIFTS)
+    return [g for g in GIFTS if g.get("version") in (None, version)]
+
+
 def get_accessible_encounters(route_name, available_items):
     """Get the full encounter pool for a route, filtered by available key items
     and the active game version (version exclusives are data-driven)."""
@@ -412,25 +436,12 @@ def get_accessible_encounters(route_name, available_items):
 
     water_pool = []
     methods = set()
-    method_to_item = {
-        "surf": "surf",
-        "old_rod": "old_rod",
-        "good_rod": "good_rod",
-        "super_rod": "super_rod",
-    }
-    for method, item_needed in method_to_item.items():
-        if item_needed in available_items:
-            pokemon = water.get(method, [])
-            # Version-exclusive water encounters
-            ve_pokemon = []
-            for suffix in include_suffixes:
-                ve_pokemon += water.get(f"{suffix}_{method}", [])
-            if pokemon or ve_pokemon:
+    for method, item_needed in METHOD_ITEMS.items():
+        if item_needed is None or item_needed in available_items:
+            species = method_species(water, method, include_suffixes, available_items)
+            if species:
                 methods.add(method)
-                for p in pokemon:
-                    water_pool.append((p, method))
-                for p in ve_pokemon:
-                    water_pool.append((p, method))
+                water_pool += [(sp, method) for sp in species]
 
     return grass, water_pool, methods
 
@@ -479,7 +490,7 @@ def format_encounter_context(boss_name):
 
     boss_order = [b for b, _ in ROUTE_PROGRESSION]
     boss_idx = boss_order.index(boss_name) if boss_name in boss_order else -1
-    gifts = [g for g in GIFTS
+    gifts = [g for g in version_gifts()
              if g["when"] in boss_order and boss_order.index(g["when"]) <= boss_idx]
     if gifts:
         true_gifts = [g for g in gifts if g.get("type") != "trade"]

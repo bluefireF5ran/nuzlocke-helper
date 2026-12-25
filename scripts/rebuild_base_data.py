@@ -1,11 +1,12 @@
-"""Rewrites the base data of a Gen 3 or 4 game from its pret decompilation.
+"""Rewrites the base data of a game from its pret decompilation, or from the ROM (Black/White).
 
 Species (stats, types, abilities), catch rates, moves and level-up learnsets.
-In Gen 4 also growth rates, base experience and what each species learns from
+From Gen 4 on also growth rates, base experience and what each species learns from
 machines and tutors. The display names already used in data/ are kept. Run
 audit_game_data.py after.
 
-Usage: python scripts/rebuild_base_data.py PRET_DIR (emerald|platinum|hgss|dp)
+Usage: python scripts/rebuild_base_data.py PRET_DIR (emerald|platinum|hgss|dp|bw)
+For bw, PRET_DIR is the Black ROM or a folder that holds it.
 """
 
 import json
@@ -38,10 +39,15 @@ def main():
     ability_names = {norm(a): a for g in ("emerald", "frlg", game) for v in read(g, "species").values()
                      for a in v["abilities"]}
     real, real_moves = src.species(), src.moves()
-    gen4 = game in ("platinum", "hgss", "dp")
+    gen4 = game in ("platinum", "hgss", "dp", "bw")
+    if game == "bw":
+        ability_names.update({norm(a): a for a in src.ability_names})
     if gen4:
         moves.update({name: {"category": ""} for name in ("Destiny Bond", "Encore", "Lock-On", "Worry Seed")
                       if name not in moves})
+    if game == "bw":
+        have = {norm(name) for name in moves}
+        moves.update({name: {"category": ""} for name in src.move_names[1:] if norm(name) not in have})
     move_names = {norm(k): k for k in moves}
     for name, entry in species.items():
         r = real[norm(name)]

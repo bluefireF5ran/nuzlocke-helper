@@ -172,7 +172,7 @@
     "type": "Normal",
     "power": 60,
     "accuracy": 100,
-    "pp": 25,
+    "pp": 40,
     "category": "Physical"
   },
   "Aura Sphere": {
@@ -511,7 +511,7 @@
   "Coil": {
     "type": "Poison",
     "power": 0,
-    "accuracy": 1,
+    "accuracy": 0,
     "pp": 20,
     "category": "Status"
   },
@@ -666,7 +666,7 @@
   "Dark Void": {
     "type": "Dark",
     "power": 0,
-    "accuracy": 50,
+    "accuracy": 80,
     "pp": 10,
     "category": "Status"
   },
@@ -692,7 +692,7 @@
     "category": "Status"
   },
   "Rollout": {
-    "type": "Fighting",
+    "type": "Rock",
     "power": 30,
     "accuracy": 90,
     "pp": 20,
@@ -791,7 +791,7 @@
     "category": "Special"
   },
   "Ice Ball": {
-    "type": "Psychic",
+    "type": "Ice",
     "power": 30,
     "accuracy": 90,
     "pp": 20,
@@ -1155,7 +1155,7 @@
   "Flash": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 70,
+    "accuracy": 100,
     "pp": 20,
     "category": "Status"
   },
@@ -1697,7 +1697,7 @@
   "Hone Claws": {
     "type": "Dark",
     "power": 0,
-    "accuracy": 1,
+    "accuracy": 0,
     "pp": 15,
     "category": "Status"
   },
@@ -1950,15 +1950,15 @@
   "Leaf Tornado": {
     "type": "Grass",
     "power": 65,
-    "accuracy": -1,
+    "accuracy": 90,
     "pp": 10,
     "category": "Special"
   },
   "Leech Life": {
     "type": "Bug",
-    "power": 80,
+    "power": 20,
     "accuracy": 100,
-    "pp": 10,
+    "pp": 15,
     "category": "Physical"
   },
   "Leech Seed": {
@@ -2026,7 +2026,7 @@
   },
   "Luster Purge": {
     "type": "Psychic",
-    "power": 95,
+    "power": 70,
     "accuracy": 100,
     "pp": 5,
     "category": "Special"
@@ -2185,7 +2185,7 @@
     "type": "Normal",
     "power": 0,
     "accuracy": 0,
-    "pp": 5,
+    "pp": 10,
     "category": "Status"
   },
   "Mimic": {
@@ -2234,7 +2234,7 @@
   "Mirror Shot": {
     "type": "Steel",
     "power": 65,
-    "accuracy": -1,
+    "accuracy": 85,
     "pp": 10,
     "category": "Special"
   },
@@ -2247,7 +2247,7 @@
   },
   "Mist Ball": {
     "type": "Psychic",
-    "power": 95,
+    "power": 70,
     "accuracy": 100,
     "pp": 5,
     "category": "Special"
@@ -2269,7 +2269,7 @@
   "Mud Bomb": {
     "type": "Ground",
     "power": 65,
-    "accuracy": -1,
+    "accuracy": 85,
     "pp": 10,
     "category": "Special"
   },
@@ -2332,7 +2332,7 @@
   "Night Daze": {
     "type": "Dark",
     "power": 85,
-    "accuracy": -1,
+    "accuracy": 95,
     "pp": 10,
     "category": "Special"
   },
@@ -2640,11 +2640,11 @@
     "category": "Physical"
   },
   "Quick Guard": {
-    "type": "Normal",
-    "power": 50,
-    "accuracy": 75,
+    "type": "Fighting",
+    "power": 0,
+    "accuracy": 0,
     "pp": 15,
-    "priority": -7,
+    "priority": 3,
     "category": "Status"
   },
   "Quiver Dance": {
@@ -2678,7 +2678,7 @@
   },
   "Rapid Spin": {
     "type": "Normal",
-    "power": 50,
+    "power": 20,
     "accuracy": 100,
     "pp": 40,
     "category": "Physical"
@@ -2708,7 +2708,7 @@
     "type": "Normal",
     "power": 0,
     "accuracy": 0,
-    "pp": 5,
+    "pp": 10,
     "category": "Status"
   },
   "Recycle": {
@@ -2750,7 +2750,7 @@
     "type": "Psychic",
     "power": 0,
     "accuracy": 0,
-    "pp": 5,
+    "pp": 10,
     "category": "Status"
   },
   "Retaliate": {
@@ -2871,7 +2871,7 @@
     "type": "Flying",
     "power": 0,
     "accuracy": 0,
-    "pp": 5,
+    "pp": 10,
     "category": "Status"
   },
   "Round": {
@@ -3145,7 +3145,7 @@
     "type": "Normal",
     "power": 0,
     "accuracy": 0,
-    "pp": 5,
+    "pp": 10,
     "category": "Status"
   },
   "Slam": {
@@ -3258,7 +3258,7 @@
     "type": "Normal",
     "power": 0,
     "accuracy": 0,
-    "pp": 5,
+    "pp": 10,
     "category": "Status"
   },
   "Solar Beam": {
@@ -3339,10 +3339,10 @@
     "category": "Status"
   },
   "Thief": {
-    "type": "Normal",
-    "power": 60,
+    "type": "Dark",
+    "power": 40,
     "accuracy": 100,
-    "pp": 25,
+    "pp": 10,
     "category": "Physical"
   },
   "Stealth Rock": {
@@ -3452,7 +3452,7 @@
   },
   "Sucker Punch": {
     "type": "Dark",
-    "power": 70,
+    "power": 80,
     "accuracy": 100,
     "pp": 5,
     "priority": 1,
@@ -3496,7 +3496,7 @@
   "Swagger": {
     "type": "Normal",
     "power": 0,
-    "accuracy": 85,
+    "accuracy": 90,
     "pp": 15,
     "category": "Status"
   },
@@ -3558,7 +3558,7 @@
   },
   "Tackle": {
     "type": "Normal",
-    "power": 40,
+    "power": 50,
     "accuracy": 100,
     "pp": 35,
     "category": "Physical"
@@ -3631,12 +3631,12 @@
     "power": 0,
     "accuracy": 0,
     "pp": 20,
-    "priority": -6,
+    "priority": 0,
     "category": "Status"
   },
   "Uproar": {
-    "type": "Fighting",
-    "power": 40,
+    "type": "Normal",
+    "power": 90,
     "accuracy": 100,
     "pp": 10,
     "category": "Special"
@@ -3686,7 +3686,7 @@
   "Thunder Wave": {
     "type": "Electric",
     "power": 0,
-    "accuracy": 90,
+    "accuracy": 100,
     "pp": 20,
     "category": "Status"
   },
@@ -4017,5 +4017,47 @@
     "accuracy": 90,
     "pp": 15,
     "category": "Physical"
+  },
+  "Destiny Bond": {
+    "category": "Status",
+    "accuracy": 0,
+    "pp": 5,
+    "type": "Ghost",
+    "power": 0
+  },
+  "Encore": {
+    "category": "Status",
+    "accuracy": 100,
+    "pp": 5,
+    "type": "Normal",
+    "power": 0
+  },
+  "Lock-On": {
+    "category": "Status",
+    "accuracy": 0,
+    "pp": 5,
+    "type": "Normal",
+    "power": 0
+  },
+  "Worry Seed": {
+    "category": "Status",
+    "accuracy": 100,
+    "pp": 10,
+    "type": "Grass",
+    "power": 0
+  },
+  "Autotomize": {
+    "category": "Status",
+    "accuracy": 0,
+    "pp": 15,
+    "type": "Steel",
+    "power": 0
+  },
+  "Ally Switch": {
+    "category": "Status",
+    "accuracy": 0,
+    "pp": 15,
+    "type": "Psychic",
+    "power": 0
   }
 }

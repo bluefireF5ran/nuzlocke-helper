@@ -447,7 +447,8 @@ class Builder:
                 for key in dict.fromkeys(seen + fights):
                     yield self.place(places.get(code, "?")), key, code
 
-    def gauntlets(self):
+    def fighters(self):
+        """{trainer constant: trainer}"""
         trainers = self.pret.trainers()
         if self.game == "hgss":
             ids = dict(re.findall(r"#define TRAINER_(\w+)\s+(\d+)",
@@ -460,6 +461,10 @@ class Builder:
             find = trainers
             for key, value in trainers.items():
                 value["class"] = read(self.src / f"res/trainers/data/{key.lower()}.json")["class"][14:]
+        return find
+
+    def gauntlets(self):
+        find = self.fighters()
         teams = defaultdict(dict)
         for place, key, area in self.trainer_places():
             if key in find and find[key]["party"] and not re.search(r"RIVAL|PASSERBY|REMATCH|COUNTERPART|CHERYL|MIRA_|"

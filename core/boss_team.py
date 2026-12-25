@@ -4,6 +4,7 @@ One place for the rules every tool needs: which rival team applies, the real
 IVs/DVs of each mon, and a unique key per boss mon.
 """
 
+import config
 from core.game_registry import registry
 
 STATS = ("HP", "Atk", "Def", "SpA", "SpD", "Spd")
@@ -45,6 +46,8 @@ def number_repeats(mons, field="species"):
 
 def applies(mon, starter, rival_starter):
     """False for the mons of a rival team the player will not face."""
+    if mon.get("version"):  # N's dragon in Black and White
+        return mon["version"] == (config.get_game_version() or "black")
     note = mon.get("notes") or ""
     for name in registry.starter_families() or {}:
         if f"Rival starter: {name}" in note:

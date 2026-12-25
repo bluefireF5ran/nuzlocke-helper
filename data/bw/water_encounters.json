@@ -1,1 +1,1873 @@
-{}
+{
+  "Striaton City": {
+    "surf": [
+      "Basculin"
+    ],
+    "surf_rates": {
+      "Basculin": 100.0
+    },
+    "rippling": [
+      "Basculin"
+    ],
+    "rippling_rates": {
+      "Basculin": 100.0
+    },
+    "super_rod": [
+      "Goldeen",
+      "Basculin"
+    ],
+    "super_rod_rates": {
+      "Goldeen": 60.0,
+      "Basculin": 40.0
+    },
+    "rippling_rod": [
+      "Goldeen",
+      "Basculin",
+      "Seaking"
+    ],
+    "rippling_rod_rates": {
+      "Goldeen": 40.0,
+      "Basculin": 40.0,
+      "Seaking": 20.0
+    }
+  },
+  "Driftveil City": {
+    "surf": [
+      "Frillish"
+    ],
+    "surf_rates": {
+      "Frillish": 100.0
+    },
+    "rippling": [
+      "Alomomola",
+      "Jellicent"
+    ],
+    "rippling_rates": {
+      "Alomomola": 95.0,
+      "Jellicent": 5.0
+    },
+    "super_rod": [
+      "Krabby",
+      "Chinchou",
+      "Luvdisc"
+    ],
+    "super_rod_rates": {
+      "Krabby": 55.0,
+      "Chinchou": 40.0,
+      "Luvdisc": 5.0
+    },
+    "rippling_rod": [
+      "Chinchou",
+      "Luvdisc",
+      "Kingler",
+      "Lanturn"
+    ],
+    "rippling_rod_rates": {
+      "Chinchou": 40.0,
+      "Luvdisc": 40.0,
+      "Kingler": 15.0,
+      "Lanturn": 5.0
+    }
+  },
+  "Icirrus City": {
+    "surf": [
+      "Stunfisk"
+    ],
+    "surf_rates": {
+      "Stunfisk": 100.0
+    },
+    "rippling": [
+      "Stunfisk",
+      "Seismitoad"
+    ],
+    "rippling_rates": {
+      "Stunfisk": 95.0,
+      "Seismitoad": 5.0
+    },
+    "super_rod": [
+      "Barboach",
+      "Stunfisk"
+    ],
+    "super_rod_rates": {
+      "Barboach": 60.0,
+      "Stunfisk": 40.0
+    },
+    "rippling_rod": [
+      "Barboach",
+      "Stunfisk",
+      "Whiscash"
+    ],
+    "rippling_rod_rates": {
+      "Barboach": 40.0,
+      "Stunfisk": 40.0,
+      "Whiscash": 20.0
+    }
+  },
+  "Dreamyard": {
+    "dark_grass": [
+      "Raticate",
+      "Kricketune",
+      "Munna",
+      "Watchog",
+      "Liepard",
+      "Ledian",
+      "Ariados",
+      "Venomoth"
+    ],
+    "dark_grass_rates": {
+      "Raticate": 22.5,
+      "Kricketune": 22.5,
+      "Munna": 15.0,
+      "Watchog": 10.0,
+      "Liepard": 10.0,
+      "Ledian": 7.5,
+      "Ariados": 7.5,
+      "Venomoth": 5.0
+    },
+    "rates_vary": [
+      "dark_grass"
+    ],
+    "dark_grass_needs": {
+      "Watchog": "postgame",
+      "Liepard": "postgame",
+      "Raticate": "postgame",
+      "Munna": "postgame",
+      "Ledian": "postgame",
+      "Ariados": "postgame",
+      "Kricketune": "postgame",
+      "Venomoth": "postgame"
+    },
+    "shaking": [
+      "Audino",
+      "Musharna"
+    ],
+    "shaking_rates": {
+      "Audino": 95.0,
+      "Musharna": 5.0
+    }
+  },
+  "Pinwheel Forest": {
+    "dark_grass": [
+      "Tympole",
+      "Swadloon",
+      "Pidove",
+      "Timburr",
+      "Tranquill",
+      "Whirlipede"
+    ],
+    "black_only_dark_grass": [
+      "Cottonee",
+      "Sawk"
+    ],
+    "white_only_dark_grass": [
+      "Petilil",
+      "Throh"
+    ],
+    "dark_grass_rates": {
+      "Tympole": 20.0,
+      "Swadloon": 17.5,
+      "Pidove": 15.0,
+      "Timburr": 10.0,
+      "Tranquill": 7.5,
+      "Whirlipede": 7.5,
+      "Cottonee": 17.5,
+      "Sawk": 5.0,
+      "Petilil": 17.5,
+      "Throh": 5.0
+    },
+    "rates_vary": [
+      "dark_grass",
+      "shaking"
+    ],
+    "dark_grass_needs": {
+      "Cottonee": "after_lenora",
+      "Swadloon": "after_lenora",
+      "Tranquill": "after_lenora",
+      "Whirlipede": "after_lenora",
+      "Petilil": "after_lenora"
+    },
+    "shaking": [
+      "Audino",
+      "Pansage",
+      "Pansear",
+      "Panpour"
+    ],
+    "black_only_shaking": [
+      "Throh",
+      "Whimsicott"
+    ],
+    "white_only_shaking": [
+      "Sawk",
+      "Lilligant"
+    ],
+    "shaking_rates": {
+      "Audino": 80.0,
+      "Pansage": 5.0,
+      "Pansear": 5.0,
+      "Panpour": 5.0,
+      "Throh": 2.5,
+      "Whimsicott": 2.5,
+      "Sawk": 2.5,
+      "Lilligant": 2.5
+    },
+    "shaking_needs": {
+      "Pansage": "after_lenora",
+      "Pansear": "after_lenora",
+      "Panpour": "after_lenora",
+      "Whimsicott": "after_lenora",
+      "Lilligant": "after_lenora"
+    },
+    "surf": [
+      "Basculin"
+    ],
+    "surf_rates": {
+      "Basculin": 100.0
+    },
+    "surf_needs": {
+      "Basculin": "after_lenora"
+    },
+    "rippling": [
+      "Basculin"
+    ],
+    "rippling_rates": {
+      "Basculin": 100.0
+    },
+    "rippling_needs": {
+      "Basculin": "after_lenora"
+    },
+    "super_rod": [
+      "Goldeen",
+      "Basculin"
+    ],
+    "super_rod_rates": {
+      "Goldeen": 60.0,
+      "Basculin": 40.0
+    },
+    "super_rod_needs": {
+      "Goldeen": "after_lenora",
+      "Basculin": "after_lenora"
+    },
+    "rippling_rod": [
+      "Goldeen",
+      "Basculin",
+      "Seaking"
+    ],
+    "rippling_rod_rates": {
+      "Goldeen": 40.0,
+      "Basculin": 40.0,
+      "Seaking": 20.0
+    },
+    "rippling_rod_needs": {
+      "Goldeen": "after_lenora",
+      "Basculin": "after_lenora",
+      "Seaking": "after_lenora"
+    }
+  },
+  "Cold Storage": {
+    "dark_grass": [
+      "Herdier",
+      "Vanillite",
+      "Minccino",
+      "Timburr"
+    ],
+    "dark_grass_rates": {
+      "Herdier": 35.0,
+      "Vanillite": 30.0,
+      "Minccino": 20.0,
+      "Timburr": 15.0
+    },
+    "shaking": [
+      "Audino",
+      "Cinccino",
+      "Stoutland"
+    ],
+    "shaking_rates": {
+      "Audino": 90.0,
+      "Cinccino": 5.0,
+      "Stoutland": 5.0
+    }
+  },
+  "Chargestone Cave": {
+    "shaking": [
+      "Drilbur"
+    ],
+    "shaking_rates": {
+      "Drilbur": 100.0
+    }
+  },
+  "Twist Mountain": {
+    "shaking": [
+      "Drilbur"
+    ],
+    "shaking_rates": {
+      "Drilbur": 100.0
+    }
+  },
+  "Dragonspiral Tower": {
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Unfezant"
+    ],
+    "shaking_rates": {
+      "Audino": 86.2,
+      "Emolga": 10.0,
+      "Unfezant": 3.8
+    },
+    "rates_vary": [
+      "shaking",
+      "dark_grass"
+    ],
+    "dark_grass": [
+      "Sawsbuck",
+      "Mienfoo",
+      "Tranquill",
+      "Vanillish",
+      "Druddigon",
+      "Beartic"
+    ],
+    "dark_grass_rates": {
+      "Sawsbuck": 30.0,
+      "Mienfoo": 30.0,
+      "Tranquill": 18.0,
+      "Vanillish": 12.0,
+      "Druddigon": 6.0,
+      "Beartic": 4.0
+    },
+    "surf": [
+      "Basculin"
+    ],
+    "surf_rates": {
+      "Basculin": 100.0
+    },
+    "rippling": [
+      "Basculin"
+    ],
+    "rippling_rates": {
+      "Basculin": 100.0
+    },
+    "super_rod": [
+      "Dratini",
+      "Basculin",
+      "Dragonair"
+    ],
+    "super_rod_rates": {
+      "Dratini": 55.0,
+      "Basculin": 40.0,
+      "Dragonair": 5.0
+    },
+    "rippling_rod": [
+      "Dratini",
+      "Basculin",
+      "Dragonair",
+      "Dragonite"
+    ],
+    "rippling_rod_rates": {
+      "Dratini": 40.0,
+      "Basculin": 40.0,
+      "Dragonair": 19.0,
+      "Dragonite": 1.0
+    }
+  },
+  "Victory Road": {
+    "shaking": [
+      "Excadrill"
+    ],
+    "shaking_rates": {
+      "Excadrill": 100.0
+    },
+    "surf": [
+      "Basculin"
+    ],
+    "surf_rates": {
+      "Basculin": 100.0
+    },
+    "rippling": [
+      "Basculin"
+    ],
+    "rippling_rates": {
+      "Basculin": 100.0
+    },
+    "super_rod": [
+      "Poliwag",
+      "Basculin",
+      "Poliwhirl"
+    ],
+    "super_rod_rates": {
+      "Poliwag": 45.0,
+      "Basculin": 40.0,
+      "Poliwhirl": 15.0
+    },
+    "rippling_rod": [
+      "Poliwhirl",
+      "Basculin",
+      "Poliwrath"
+    ],
+    "rippling_rod_rates": {
+      "Poliwhirl": 55.0,
+      "Basculin": 40.0,
+      "Poliwrath": 5.0
+    }
+  },
+  "Trial Chamber": {
+    "shaking": [
+      "Excadrill"
+    ],
+    "shaking_rates": {
+      "Excadrill": 100.0
+    }
+  },
+  "Giant Chasm": {
+    "dark_grass": [
+      "Clefairy",
+      "Tangela",
+      "Piloswine",
+      "Swellow",
+      "Lunatone",
+      "Solrock",
+      "Golbat",
+      "Ditto",
+      "Drifblim",
+      "Absol",
+      "Metang"
+    ],
+    "dark_grass_rates": {
+      "Clefairy": 15.0,
+      "Tangela": 12.5,
+      "Piloswine": 12.5,
+      "Swellow": 10.0,
+      "Lunatone": 10.0,
+      "Solrock": 10.0,
+      "Golbat": 7.5,
+      "Ditto": 7.5,
+      "Drifblim": 5.0,
+      "Absol": 5.0,
+      "Metang": 5.0
+    },
+    "rates_vary": [
+      "dark_grass",
+      "shaking"
+    ],
+    "shaking": [
+      "Excadrill",
+      "Audino",
+      "Emolga",
+      "Crobat",
+      "Tangrowth",
+      "Mamoswine",
+      "Clefable",
+      "Metagross"
+    ],
+    "shaking_rates": {
+      "Excadrill": 50.0,
+      "Audino": 41.2,
+      "Emolga": 2.5,
+      "Crobat": 1.2,
+      "Tangrowth": 1.2,
+      "Mamoswine": 1.2,
+      "Clefable": 1.2,
+      "Metagross": 1.2
+    },
+    "surf": [
+      "Basculin",
+      "Seel"
+    ],
+    "surf_rates": {
+      "Basculin": 70.0,
+      "Seel": 30.0
+    },
+    "rippling": [
+      "Seel",
+      "Basculin",
+      "Dewgong"
+    ],
+    "rippling_rates": {
+      "Seel": 60.0,
+      "Basculin": 30.0,
+      "Dewgong": 10.0
+    },
+    "super_rod": [
+      "Poliwag",
+      "Basculin",
+      "Poliwhirl"
+    ],
+    "super_rod_rates": {
+      "Poliwag": 45.0,
+      "Basculin": 40.0,
+      "Poliwhirl": 15.0
+    },
+    "rippling_rod": [
+      "Poliwhirl",
+      "Basculin",
+      "Poliwrath"
+    ],
+    "rippling_rod_rates": {
+      "Poliwhirl": 55.0,
+      "Basculin": 40.0,
+      "Poliwrath": 5.0
+    }
+  },
+  "P2 Laboratory": {
+    "shaking": [
+      "Audino",
+      "Stoutland"
+    ],
+    "shaking_rates": {
+      "Audino": 95.0,
+      "Stoutland": 5.0
+    },
+    "surf": [
+      "Frillish"
+    ],
+    "surf_rates": {
+      "Frillish": 100.0
+    },
+    "rippling": [
+      "Alomomola",
+      "Jellicent"
+    ],
+    "rippling_rates": {
+      "Alomomola": 95.0,
+      "Jellicent": 5.0
+    },
+    "super_rod": [
+      "Horsea",
+      "Finneon"
+    ],
+    "super_rod_rates": {
+      "Horsea": 55.0,
+      "Finneon": 45.0
+    },
+    "rippling_rod": [
+      "Seadra",
+      "Qwilfish",
+      "Lumineon",
+      "Kingdra"
+    ],
+    "rippling_rod_rates": {
+      "Seadra": 40.0,
+      "Qwilfish": 40.0,
+      "Lumineon": 15.0,
+      "Kingdra": 5.0
+    }
+  },
+  "Undella Bay": {
+    "surf": [
+      "Wingull",
+      "Mantyke",
+      "Pelipper",
+      "Spheal"
+    ],
+    "surf_rates": {
+      "Wingull": 60.0,
+      "Mantyke": 22.5,
+      "Pelipper": 10.0,
+      "Spheal": 7.5
+    },
+    "rates_vary": [
+      "surf",
+      "rippling"
+    ],
+    "rippling": [
+      "Wailmer",
+      "Sealeo",
+      "Wailord",
+      "Mantine",
+      "Walrein"
+    ],
+    "rippling_rates": {
+      "Wailmer": 82.5,
+      "Sealeo": 7.5,
+      "Wailord": 5.0,
+      "Mantine": 3.8,
+      "Walrein": 1.2
+    },
+    "super_rod": [
+      "Remoraid",
+      "Shellder",
+      "Luvdisc"
+    ],
+    "super_rod_rates": {
+      "Remoraid": 55.0,
+      "Shellder": 40.0,
+      "Luvdisc": 5.0
+    },
+    "rippling_rod": [
+      "Shellder",
+      "Luvdisc",
+      "Octillery",
+      "Cloyster"
+    ],
+    "rippling_rod_rates": {
+      "Shellder": 40.0,
+      "Luvdisc": 40.0,
+      "Octillery": 15.0,
+      "Cloyster": 5.0
+    }
+  },
+  "Driftveil Drawbridge": {
+    "shaking": [
+      "Ducklett"
+    ],
+    "shaking_rates": {
+      "Ducklett": 100.0
+    }
+  },
+  "Village Bridge": {
+    "dark_grass": [
+      "Golduck",
+      "Bibarel",
+      "Zangoose",
+      "Seviper"
+    ],
+    "black_only_dark_grass": [
+      "Mandibuzz"
+    ],
+    "white_only_dark_grass": [
+      "Braviary"
+    ],
+    "dark_grass_rates": {
+      "Golduck": 25.0,
+      "Bibarel": 25.0,
+      "Zangoose": 15.0,
+      "Seviper": 15.0,
+      "Mandibuzz": 20.0,
+      "Braviary": 20.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga"
+    ],
+    "shaking_rates": {
+      "Audino": 90.0,
+      "Emolga": 10.0
+    },
+    "surf": [
+      "Basculin"
+    ],
+    "surf_rates": {
+      "Basculin": 100.0
+    },
+    "rippling": [
+      "Basculin",
+      "Lapras"
+    ],
+    "rippling_rates": {
+      "Basculin": 95.0,
+      "Lapras": 5.0
+    },
+    "super_rod": [
+      "Carvanha",
+      "Basculin"
+    ],
+    "super_rod_rates": {
+      "Carvanha": 60.0,
+      "Basculin": 40.0
+    },
+    "rippling_rod": [
+      "Carvanha",
+      "Basculin",
+      "Sharpedo"
+    ],
+    "rippling_rod_rates": {
+      "Carvanha": 40.0,
+      "Basculin": 40.0,
+      "Sharpedo": 20.0
+    }
+  },
+  "Marvelous Bridge": {
+    "shaking": [
+      "Swanna"
+    ],
+    "shaking_rates": {
+      "Swanna": 100.0
+    }
+  },
+  "Route 1": {
+    "dark_grass": [
+      "Herdier",
+      "Watchog",
+      "Scraggy"
+    ],
+    "dark_grass_rates": {
+      "Herdier": 39.0,
+      "Watchog": 36.0,
+      "Scraggy": 25.0
+    },
+    "dark_grass_needs": {
+      "Watchog": "surf",
+      "Herdier": "surf",
+      "Scraggy": "surf"
+    },
+    "shaking": [
+      "Audino"
+    ],
+    "shaking_rates": {
+      "Audino": 100.0
+    },
+    "surf": [
+      "Basculin"
+    ],
+    "surf_rates": {
+      "Basculin": 100.0
+    },
+    "rippling": [
+      "Basculin"
+    ],
+    "rippling_rates": {
+      "Basculin": 100.0
+    },
+    "super_rod": [
+      "Basculin",
+      "Feebas"
+    ],
+    "super_rod_rates": {
+      "Basculin": 95.0,
+      "Feebas": 5.0
+    },
+    "rippling_rod": [
+      "Basculin",
+      "Feebas",
+      "Milotic"
+    ],
+    "rippling_rod_rates": {
+      "Basculin": 55.0,
+      "Feebas": 40.0,
+      "Milotic": 5.0
+    }
+  },
+  "Route 2": {
+    "shaking": [
+      "Audino"
+    ],
+    "shaking_rates": {
+      "Audino": 100.0
+    }
+  },
+  "Route 3": {
+    "dark_grass": [
+      "Pidove",
+      "Patrat",
+      "Blitzle",
+      "Lillipup",
+      "Purrloin"
+    ],
+    "dark_grass_rates": {
+      "Pidove": 40.0,
+      "Patrat": 20.0,
+      "Blitzle": 20.0,
+      "Lillipup": 10.0,
+      "Purrloin": 10.0
+    },
+    "shaking": [
+      "Audino"
+    ],
+    "shaking_rates": {
+      "Audino": 100.0
+    },
+    "surf": [
+      "Basculin"
+    ],
+    "surf_rates": {
+      "Basculin": 100.0
+    },
+    "rippling": [
+      "Basculin"
+    ],
+    "rippling_rates": {
+      "Basculin": 100.0
+    },
+    "super_rod": [
+      "Goldeen",
+      "Basculin"
+    ],
+    "super_rod_rates": {
+      "Goldeen": 60.0,
+      "Basculin": 40.0
+    },
+    "rippling_rod": [
+      "Goldeen",
+      "Basculin",
+      "Seaking"
+    ],
+    "rippling_rod_rates": {
+      "Goldeen": 40.0,
+      "Basculin": 40.0,
+      "Seaking": 20.0
+    }
+  },
+  "Wellspring Cave": {
+    "shaking": [
+      "Drilbur"
+    ],
+    "shaking_rates": {
+      "Drilbur": 100.0
+    },
+    "surf": [
+      "Basculin"
+    ],
+    "surf_rates": {
+      "Basculin": 100.0
+    },
+    "rippling": [
+      "Basculin"
+    ],
+    "rippling_rates": {
+      "Basculin": 100.0
+    },
+    "super_rod": [
+      "Poliwag",
+      "Basculin",
+      "Poliwhirl"
+    ],
+    "super_rod_rates": {
+      "Poliwag": 45.0,
+      "Basculin": 40.0,
+      "Poliwhirl": 15.0
+    },
+    "rippling_rod": [
+      "Poliwhirl",
+      "Basculin",
+      "Poliwrath"
+    ],
+    "rippling_rod_rates": {
+      "Poliwhirl": 55.0,
+      "Basculin": 40.0,
+      "Poliwrath": 5.0
+    }
+  },
+  "Route 4": {
+    "surf": [
+      "Frillish"
+    ],
+    "surf_rates": {
+      "Frillish": 100.0
+    },
+    "rippling": [
+      "Alomomola",
+      "Jellicent"
+    ],
+    "rippling_rates": {
+      "Alomomola": 95.0,
+      "Jellicent": 5.0
+    },
+    "super_rod": [
+      "Krabby",
+      "Clamperl",
+      "Luvdisc"
+    ],
+    "super_rod_rates": {
+      "Krabby": 55.0,
+      "Clamperl": 40.0,
+      "Luvdisc": 5.0
+    },
+    "rippling_rod": [
+      "Relicanth",
+      "Luvdisc",
+      "Kingler"
+    ],
+    "black_only_rippling_rod": [
+      "Huntail"
+    ],
+    "white_only_rippling_rod": [
+      "Gorebyss"
+    ],
+    "rippling_rod_rates": {
+      "Relicanth": 40.0,
+      "Luvdisc": 40.0,
+      "Kingler": 15.0,
+      "Huntail": 5.0,
+      "Gorebyss": 5.0
+    }
+  },
+  "Route 5": {
+    "dark_grass": [
+      "Minccino",
+      "Trubbish",
+      "Liepard"
+    ],
+    "black_only_dark_grass": [
+      "Gothita"
+    ],
+    "white_only_dark_grass": [
+      "Solosis"
+    ],
+    "dark_grass_rates": {
+      "Minccino": 30.0,
+      "Trubbish": 20.0,
+      "Liepard": 20.0,
+      "Gothita": 30.0,
+      "Solosis": 30.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Cinccino"
+    ],
+    "shaking_rates": {
+      "Audino": 85.0,
+      "Emolga": 10.0,
+      "Cinccino": 5.0
+    }
+  },
+  "Route 6": {
+    "dark_grass": [
+      "Deerling",
+      "Karrablast",
+      "Foongus",
+      "Tranquill",
+      "Swadloon",
+      "Vanillite"
+    ],
+    "dark_grass_rates": {
+      "Deerling": 35.0,
+      "Karrablast": 25.0,
+      "Foongus": 15.0,
+      "Tranquill": 11.2,
+      "Swadloon": 10.0,
+      "Vanillite": 3.8
+    },
+    "rates_vary": [
+      "dark_grass",
+      "shaking"
+    ],
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Leavanny",
+      "Unfezant"
+    ],
+    "shaking_rates": {
+      "Audino": 71.2,
+      "Emolga": 20.0,
+      "Leavanny": 5.0,
+      "Unfezant": 3.8
+    },
+    "surf": [
+      "Basculin"
+    ],
+    "surf_rates": {
+      "Basculin": 100.0
+    },
+    "rippling": [
+      "Basculin"
+    ],
+    "rippling_rates": {
+      "Basculin": 100.0
+    },
+    "super_rod": [
+      "Poliwag",
+      "Basculin",
+      "Poliwhirl"
+    ],
+    "super_rod_rates": {
+      "Poliwag": 45.0,
+      "Basculin": 40.0,
+      "Poliwhirl": 15.0
+    },
+    "rippling_rod": [
+      "Poliwhirl",
+      "Basculin",
+      "Politoed"
+    ],
+    "rippling_rod_rates": {
+      "Poliwhirl": 55.0,
+      "Basculin": 40.0,
+      "Politoed": 5.0
+    }
+  },
+  "Mistralton Cave": {
+    "shaking": [
+      "Drilbur"
+    ],
+    "shaking_rates": {
+      "Drilbur": 100.0
+    }
+  },
+  "Guidance Chamber": {
+    "shaking": [
+      "Drilbur"
+    ],
+    "shaking_rates": {
+      "Drilbur": 100.0
+    }
+  },
+  "Route 7": {
+    "dark_grass": [
+      "Tranquill",
+      "Deerling",
+      "Watchog",
+      "Zebstrika",
+      "Foongus",
+      "Cubchoo"
+    ],
+    "dark_grass_rates": {
+      "Tranquill": 22.5,
+      "Deerling": 20.0,
+      "Watchog": 20.0,
+      "Zebstrika": 20.0,
+      "Foongus": 10.0,
+      "Cubchoo": 7.5
+    },
+    "rates_vary": [
+      "dark_grass",
+      "shaking"
+    ],
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Unfezant"
+    ],
+    "shaking_rates": {
+      "Audino": 86.2,
+      "Emolga": 10.0,
+      "Unfezant": 3.8
+    }
+  },
+  "Route 8": {
+    "surf": [
+      "Stunfisk"
+    ],
+    "surf_rates": {
+      "Stunfisk": 100.0
+    },
+    "rippling": [
+      "Stunfisk",
+      "Seismitoad"
+    ],
+    "rippling_rates": {
+      "Stunfisk": 95.0,
+      "Seismitoad": 5.0
+    },
+    "super_rod": [
+      "Barboach",
+      "Stunfisk"
+    ],
+    "super_rod_rates": {
+      "Barboach": 60.0,
+      "Stunfisk": 40.0
+    },
+    "rippling_rod": [
+      "Barboach",
+      "Stunfisk",
+      "Whiscash"
+    ],
+    "rippling_rod_rates": {
+      "Barboach": 40.0,
+      "Stunfisk": 40.0,
+      "Whiscash": 20.0
+    }
+  },
+  "Moor of Icirrus": {
+    "surf": [
+      "Stunfisk"
+    ],
+    "surf_rates": {
+      "Stunfisk": 100.0
+    },
+    "rippling": [
+      "Stunfisk",
+      "Seismitoad"
+    ],
+    "rippling_rates": {
+      "Stunfisk": 95.0,
+      "Seismitoad": 5.0
+    },
+    "super_rod": [
+      "Barboach",
+      "Stunfisk"
+    ],
+    "super_rod_rates": {
+      "Barboach": 60.0,
+      "Stunfisk": 40.0
+    },
+    "rippling_rod": [
+      "Barboach",
+      "Stunfisk",
+      "Whiscash"
+    ],
+    "rippling_rod_rates": {
+      "Barboach": 40.0,
+      "Stunfisk": 40.0,
+      "Whiscash": 20.0
+    }
+  },
+  "Route 9": {
+    "dark_grass": [
+      "Minccino",
+      "Garbodor",
+      "Pawniard",
+      "Liepard"
+    ],
+    "black_only_dark_grass": [
+      "Gothorita"
+    ],
+    "white_only_dark_grass": [
+      "Duosion"
+    ],
+    "dark_grass_rates": {
+      "Minccino": 20.0,
+      "Garbodor": 20.0,
+      "Pawniard": 20.0,
+      "Liepard": 10.0,
+      "Gothorita": 30.0,
+      "Duosion": 30.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Cinccino"
+    ],
+    "black_only_shaking": [
+      "Gothitelle"
+    ],
+    "white_only_shaking": [
+      "Reuniclus"
+    ],
+    "shaking_rates": {
+      "Audino": 80.0,
+      "Emolga": 10.0,
+      "Cinccino": 5.0,
+      "Gothitelle": 5.0,
+      "Reuniclus": 5.0
+    }
+  },
+  "Challenger's Cave": {
+    "shaking": [
+      "Excadrill"
+    ],
+    "shaking_rates": {
+      "Excadrill": 100.0
+    },
+    "surf": [
+      "Basculin"
+    ],
+    "surf_rates": {
+      "Basculin": 100.0
+    },
+    "rippling": [
+      "Basculin"
+    ],
+    "rippling_rates": {
+      "Basculin": 100.0
+    },
+    "super_rod": [
+      "Poliwag",
+      "Basculin",
+      "Poliwhirl"
+    ],
+    "super_rod_rates": {
+      "Poliwag": 45.0,
+      "Basculin": 40.0,
+      "Poliwhirl": 15.0
+    },
+    "rippling_rod": [
+      "Poliwhirl",
+      "Basculin",
+      "Poliwrath"
+    ],
+    "rippling_rod_rates": {
+      "Poliwhirl": 55.0,
+      "Basculin": 40.0,
+      "Poliwrath": 5.0
+    }
+  },
+  "Route 10": {
+    "dark_grass": [
+      "Herdier",
+      "Bouffalant",
+      "Amoonguss"
+    ],
+    "black_only_dark_grass": [
+      "Vullaby",
+      "Sawk"
+    ],
+    "white_only_dark_grass": [
+      "Rufflet",
+      "Throh"
+    ],
+    "dark_grass_rates": {
+      "Herdier": 30.0,
+      "Bouffalant": 20.0,
+      "Amoonguss": 10.0,
+      "Vullaby": 30.0,
+      "Sawk": 10.0,
+      "Rufflet": 30.0,
+      "Throh": 10.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Stoutland"
+    ],
+    "black_only_shaking": [
+      "Throh"
+    ],
+    "white_only_shaking": [
+      "Sawk"
+    ],
+    "shaking_rates": {
+      "Audino": 80.0,
+      "Emolga": 10.0,
+      "Stoutland": 5.0,
+      "Throh": 5.0,
+      "Sawk": 5.0
+    }
+  },
+  "Route 11": {
+    "dark_grass": [
+      "Golduck",
+      "Gligar",
+      "Amoonguss",
+      "Zangoose",
+      "Seviper",
+      "Karrablast",
+      "Bisharp"
+    ],
+    "black_only_dark_grass": [
+      "Mandibuzz"
+    ],
+    "white_only_dark_grass": [
+      "Braviary"
+    ],
+    "dark_grass_rates": {
+      "Golduck": 20.0,
+      "Gligar": 15.0,
+      "Amoonguss": 10.0,
+      "Zangoose": 10.0,
+      "Seviper": 10.0,
+      "Karrablast": 5.0,
+      "Bisharp": 5.0,
+      "Mandibuzz": 25.0,
+      "Braviary": 25.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Gliscor"
+    ],
+    "shaking_rates": {
+      "Audino": 85.0,
+      "Emolga": 10.0,
+      "Gliscor": 5.0
+    },
+    "surf": [
+      "Basculin",
+      "Buizel"
+    ],
+    "surf_rates": {
+      "Basculin": 70.0,
+      "Buizel": 30.0
+    },
+    "rippling": [
+      "Buizel",
+      "Basculin",
+      "Floatzel"
+    ],
+    "rippling_rates": {
+      "Buizel": 60.0,
+      "Basculin": 30.0,
+      "Floatzel": 10.0
+    },
+    "super_rod": [
+      "Goldeen",
+      "Basculin"
+    ],
+    "super_rod_rates": {
+      "Goldeen": 60.0,
+      "Basculin": 40.0
+    },
+    "rippling_rod": [
+      "Goldeen",
+      "Basculin",
+      "Seaking"
+    ],
+    "rippling_rod_rates": {
+      "Goldeen": 40.0,
+      "Basculin": 40.0,
+      "Seaking": 20.0
+    }
+  },
+  "Route 12": {
+    "dark_grass": [
+      "Combee",
+      "Sunkern",
+      "Tranquill",
+      "Rapidash",
+      "Cherrim",
+      "Heracross",
+      "Pinsir",
+      "Dunsparce"
+    ],
+    "black_only_dark_grass": [
+      "Kakuna"
+    ],
+    "white_only_dark_grass": [
+      "Metapod"
+    ],
+    "dark_grass_rates": {
+      "Combee": 20.0,
+      "Sunkern": 20.0,
+      "Tranquill": 15.0,
+      "Rapidash": 10.0,
+      "Cherrim": 10.0,
+      "Heracross": 5.0,
+      "Pinsir": 5.0,
+      "Dunsparce": 5.0,
+      "Kakuna": 10.0,
+      "Metapod": 10.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Unfezant",
+      "Vespiquen",
+      "Sunflora"
+    ],
+    "black_only_shaking": [
+      "Beedrill"
+    ],
+    "white_only_shaking": [
+      "Butterfree"
+    ],
+    "shaking_rates": {
+      "Audino": 70.0,
+      "Emolga": 10.0,
+      "Unfezant": 5.0,
+      "Vespiquen": 5.0,
+      "Sunflora": 5.0,
+      "Beedrill": 5.0,
+      "Butterfree": 5.0
+    }
+  },
+  "Route 13": {
+    "dark_grass": [
+      "Tangela",
+      "Swellow",
+      "Golbat",
+      "Lunatone",
+      "Solrock",
+      "Drifblim",
+      "Absol"
+    ],
+    "dark_grass_rates": {
+      "Tangela": 25.0,
+      "Swellow": 20.0,
+      "Golbat": 15.0,
+      "Lunatone": 10.0,
+      "Solrock": 10.0,
+      "Drifblim": 10.0,
+      "Absol": 10.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Crobat",
+      "Tangrowth"
+    ],
+    "shaking_rates": {
+      "Audino": 80.0,
+      "Emolga": 10.0,
+      "Crobat": 5.0,
+      "Tangrowth": 5.0
+    },
+    "surf": [
+      "Wingull",
+      "Staryu",
+      "Pelipper"
+    ],
+    "surf_rates": {
+      "Wingull": 60.0,
+      "Staryu": 30.0,
+      "Pelipper": 10.0
+    },
+    "rippling": [
+      "Staryu",
+      "Corsola",
+      "Starmie"
+    ],
+    "rippling_rates": {
+      "Staryu": 60.0,
+      "Corsola": 30.0,
+      "Starmie": 10.0
+    },
+    "super_rod": [
+      "Krabby",
+      "Shellder",
+      "Luvdisc"
+    ],
+    "super_rod_rates": {
+      "Krabby": 55.0,
+      "Shellder": 40.0,
+      "Luvdisc": 5.0
+    },
+    "rippling_rod": [
+      "Shellder",
+      "Luvdisc",
+      "Kingler",
+      "Cloyster"
+    ],
+    "rippling_rod_rates": {
+      "Shellder": 40.0,
+      "Luvdisc": 40.0,
+      "Kingler": 15.0,
+      "Cloyster": 5.0
+    }
+  },
+  "Route 14": {
+    "dark_grass": [
+      "Golduck",
+      "Jigglypuff",
+      "Tropius",
+      "Mienshao",
+      "Altaria",
+      "Drifblim",
+      "Beheeyem",
+      "Shuckle"
+    ],
+    "dark_grass_rates": {
+      "Golduck": 20.0,
+      "Jigglypuff": 20.0,
+      "Tropius": 15.0,
+      "Mienshao": 10.0,
+      "Altaria": 10.0,
+      "Drifblim": 10.0,
+      "Beheeyem": 10.0,
+      "Shuckle": 5.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Wigglytuff"
+    ],
+    "shaking_rates": {
+      "Audino": 85.0,
+      "Emolga": 10.0,
+      "Wigglytuff": 5.0
+    },
+    "surf": [
+      "Basculin",
+      "Buizel"
+    ],
+    "surf_rates": {
+      "Basculin": 70.0,
+      "Buizel": 30.0
+    },
+    "rippling": [
+      "Buizel",
+      "Basculin",
+      "Floatzel"
+    ],
+    "rippling_rates": {
+      "Buizel": 60.0,
+      "Basculin": 30.0,
+      "Floatzel": 10.0
+    },
+    "super_rod": [
+      "Goldeen",
+      "Basculin"
+    ],
+    "super_rod_rates": {
+      "Goldeen": 60.0,
+      "Basculin": 40.0
+    },
+    "rippling_rod": [
+      "Goldeen",
+      "Basculin",
+      "Seaking"
+    ],
+    "rippling_rod_rates": {
+      "Goldeen": 40.0,
+      "Basculin": 40.0,
+      "Seaking": 20.0
+    }
+  },
+  "Abundant Shrine": {
+    "dark_grass": [
+      "Chimecho",
+      "Vulpix",
+      "Noctowl",
+      "Stantler",
+      "Bronzong"
+    ],
+    "black_only_dark_grass": [
+      "Cottonee",
+      "Murkrow"
+    ],
+    "white_only_dark_grass": [
+      "Petilil",
+      "Misdreavus"
+    ],
+    "dark_grass_rates": {
+      "Chimecho": 30.0,
+      "Vulpix": 20.0,
+      "Noctowl": 15.0,
+      "Stantler": 10.0,
+      "Bronzong": 10.0,
+      "Cottonee": 10.0,
+      "Murkrow": 5.0,
+      "Petilil": 10.0,
+      "Misdreavus": 5.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Ninetales"
+    ],
+    "black_only_shaking": [
+      "Honchkrow",
+      "Whimsicott"
+    ],
+    "white_only_shaking": [
+      "Mismagius",
+      "Lilligant"
+    ],
+    "shaking_rates": {
+      "Audino": 75.0,
+      "Emolga": 10.0,
+      "Ninetales": 5.0,
+      "Honchkrow": 5.0,
+      "Whimsicott": 5.0,
+      "Mismagius": 5.0,
+      "Lilligant": 5.0
+    },
+    "surf": [
+      "Basculin",
+      "Slowpoke"
+    ],
+    "surf_rates": {
+      "Basculin": 70.0,
+      "Slowpoke": 30.0
+    },
+    "rippling": [
+      "Slowpoke",
+      "Basculin",
+      "Slowbro",
+      "Slowking"
+    ],
+    "rippling_rates": {
+      "Slowpoke": 60.0,
+      "Basculin": 30.0,
+      "Slowbro": 5.0,
+      "Slowking": 5.0
+    },
+    "super_rod": [
+      "Goldeen",
+      "Basculin"
+    ],
+    "super_rod_rates": {
+      "Goldeen": 60.0,
+      "Basculin": 40.0
+    },
+    "rippling_rod": [
+      "Goldeen",
+      "Basculin",
+      "Seaking"
+    ],
+    "rippling_rod_rates": {
+      "Goldeen": 40.0,
+      "Basculin": 40.0,
+      "Seaking": 20.0
+    }
+  },
+  "Route 15": {
+    "dark_grass": [
+      "Fearow",
+      "Marowak",
+      "Gligar",
+      "Kangaskhan",
+      "Pupitar",
+      "Watchog"
+    ],
+    "black_only_dark_grass": [
+      "Sawk"
+    ],
+    "white_only_dark_grass": [
+      "Throh"
+    ],
+    "dark_grass_rates": {
+      "Fearow": 30.0,
+      "Marowak": 20.0,
+      "Gligar": 10.0,
+      "Kangaskhan": 10.0,
+      "Pupitar": 10.0,
+      "Watchog": 5.0,
+      "Sawk": 15.0,
+      "Throh": 15.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Gliscor",
+      "Tyranitar"
+    ],
+    "black_only_shaking": [
+      "Throh"
+    ],
+    "white_only_shaking": [
+      "Sawk"
+    ],
+    "shaking_rates": {
+      "Audino": 75.0,
+      "Emolga": 10.0,
+      "Gliscor": 5.0,
+      "Tyranitar": 5.0,
+      "Throh": 5.0,
+      "Sawk": 5.0
+    }
+  },
+  "Route 16": {
+    "dark_grass": [
+      "Minccino",
+      "Trubbish",
+      "Liepard"
+    ],
+    "black_only_dark_grass": [
+      "Gothita"
+    ],
+    "white_only_dark_grass": [
+      "Solosis"
+    ],
+    "dark_grass_rates": {
+      "Minccino": 30.0,
+      "Trubbish": 20.0,
+      "Liepard": 20.0,
+      "Gothita": 30.0,
+      "Solosis": 30.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Cinccino"
+    ],
+    "shaking_rates": {
+      "Audino": 85.0,
+      "Emolga": 10.0,
+      "Cinccino": 5.0
+    }
+  },
+  "Lostlorn Forest": {
+    "dark_grass": [
+      "Swadloon",
+      "Tranquill",
+      "Venipede"
+    ],
+    "black_only_dark_grass": [
+      "Cottonee"
+    ],
+    "white_only_dark_grass": [
+      "Petilil"
+    ],
+    "dark_grass_rates": {
+      "Swadloon": 35.0,
+      "Tranquill": 15.0,
+      "Venipede": 15.0,
+      "Cottonee": 35.0,
+      "Petilil": 35.0
+    },
+    "shaking": [
+      "Audino",
+      "Emolga",
+      "Pansage",
+      "Pansear",
+      "Panpour",
+      "Unfezant",
+      "Leavanny"
+    ],
+    "black_only_shaking": [
+      "Whimsicott"
+    ],
+    "white_only_shaking": [
+      "Lilligant"
+    ],
+    "shaking_rates": {
+      "Audino": 45.0,
+      "Emolga": 10.0,
+      "Pansage": 10.0,
+      "Pansear": 10.0,
+      "Panpour": 10.0,
+      "Unfezant": 5.0,
+      "Leavanny": 5.0,
+      "Whimsicott": 5.0,
+      "Lilligant": 5.0
+    },
+    "surf": [
+      "Basculin"
+    ],
+    "surf_rates": {
+      "Basculin": 100.0
+    },
+    "rippling": [
+      "Basculin"
+    ],
+    "rippling_rates": {
+      "Basculin": 100.0
+    },
+    "super_rod": [
+      "Goldeen",
+      "Basculin"
+    ],
+    "super_rod_rates": {
+      "Goldeen": 60.0,
+      "Basculin": 40.0
+    },
+    "rippling_rod": [
+      "Goldeen",
+      "Basculin"
+    ],
+    "rippling_rod_rates": {
+      "Goldeen": 60.0,
+      "Basculin": 40.0
+    }
+  },
+  "Route 18": {
+    "dark_grass": [
+      "Scraggy",
+      "Crustle",
+      "Watchog"
+    ],
+    "black_only_dark_grass": [
+      "Sawk"
+    ],
+    "white_only_dark_grass": [
+      "Throh"
+    ],
+    "dark_grass_rates": {
+      "Scraggy": 40.0,
+      "Crustle": 30.0,
+      "Watchog": 20.0,
+      "Sawk": 10.0,
+      "Throh": 10.0
+    },
+    "shaking": [
+      "Audino"
+    ],
+    "black_only_shaking": [
+      "Throh"
+    ],
+    "white_only_shaking": [
+      "Sawk"
+    ],
+    "shaking_rates": {
+      "Audino": 95.0,
+      "Throh": 5.0,
+      "Sawk": 5.0
+    },
+    "surf": [
+      "Frillish"
+    ],
+    "surf_rates": {
+      "Frillish": 100.0
+    },
+    "rippling": [
+      "Alomomola",
+      "Jellicent"
+    ],
+    "rippling_rates": {
+      "Alomomola": 95.0,
+      "Jellicent": 5.0
+    },
+    "super_rod": [
+      "Horsea",
+      "Finneon",
+      "Chinchou"
+    ],
+    "super_rod_rates": {
+      "Horsea": 55.0,
+      "Finneon": 44.0,
+      "Chinchou": 1.0
+    },
+    "rippling_rod": [
+      "Seadra",
+      "Qwilfish",
+      "Lumineon",
+      "Kingdra"
+    ],
+    "rippling_rod_rates": {
+      "Seadra": 40.0,
+      "Qwilfish": 40.0,
+      "Lumineon": 15.0,
+      "Kingdra": 5.0
+    }
+  },
+  "Undella Town": {
+    "surf": [
+      "Wingull",
+      "Mantyke",
+      "Pelipper"
+    ],
+    "surf_rates": {
+      "Wingull": 60.0,
+      "Mantyke": 30.0,
+      "Pelipper": 10.0
+    },
+    "rippling": [
+      "Wailmer",
+      "Corsola",
+      "Mantine"
+    ],
+    "rippling_rates": {
+      "Wailmer": 60.0,
+      "Corsola": 30.0,
+      "Mantine": 10.0
+    },
+    "super_rod": [
+      "Remoraid",
+      "Shellder",
+      "Luvdisc"
+    ],
+    "super_rod_rates": {
+      "Remoraid": 55.0,
+      "Shellder": 40.0,
+      "Luvdisc": 5.0
+    },
+    "rippling_rod": [
+      "Shellder",
+      "Luvdisc",
+      "Octillery",
+      "Cloyster"
+    ],
+    "rippling_rod_rates": {
+      "Shellder": 40.0,
+      "Luvdisc": 40.0,
+      "Octillery": 15.0,
+      "Cloyster": 5.0
+    }
+  },
+  "Route 17": {
+    "surf": [
+      "Frillish"
+    ],
+    "surf_rates": {
+      "Frillish": 100.0
+    },
+    "rippling": [
+      "Alomomola",
+      "Jellicent"
+    ],
+    "rippling_rates": {
+      "Alomomola": 95.0,
+      "Jellicent": 5.0
+    },
+    "super_rod": [
+      "Horsea",
+      "Finneon"
+    ],
+    "super_rod_rates": {
+      "Horsea": 55.0,
+      "Finneon": 45.0
+    },
+    "rippling_rod": [
+      "Seadra",
+      "Qwilfish",
+      "Lumineon",
+      "Kingdra"
+    ],
+    "rippling_rod_rates": {
+      "Seadra": 40.0,
+      "Qwilfish": 40.0,
+      "Lumineon": 15.0,
+      "Kingdra": 5.0
+    }
+  }
+}
